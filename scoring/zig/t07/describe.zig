@@ -39,6 +39,18 @@ fn isShape(comptime T: type, comptime name: []const u8) bool {
     return @hasDecl(F, "min") and @hasDecl(F, "max") and @hasDecl(F, "fixed");
 }
 
+// A field struct declares exactly `min: u32`, `max: u32` and `fixed: bool`: anything else in
+// it, or one of the three with another type, is reported as an "X" line.
+fn extraInShape(comptime Field: type, comptime t: [:0]const u8, comptime f: [:0]const u8) void {
+    inline for (comptime std.meta.declarations(Field)) |leaf| {
+        const known = comptime std.mem.eql(u8, leaf, "min") or std.mem.eql(u8, leaf, "max") or std.mem.eql(u8, leaf, "fixed");
+        if (comptime !known) _ = printf("X\t%s.%s.%s\n", t.ptr, f.ptr, leaf.ptr);
+    }
+    if (comptime @TypeOf(Field.min) != u32) _ = printf("X\t%s.%s.min:type\n", t.ptr, f.ptr);
+    if (comptime @TypeOf(Field.max) != u32) _ = printf("X\t%s.%s.max:type\n", t.ptr, f.ptr);
+    if (comptime @TypeOf(Field.fixed) != bool) _ = printf("X\t%s.%s.fixed:type\n", t.ptr, f.ptr);
+}
+
 // One line per declaration: "T <table>" for a table struct, "F <table> <field> <min> <max> <fixed>"
 // for an array struct inside it, "X <name>" for anything else.
 fn list(comptime Unit: type) void {
@@ -56,6 +68,7 @@ fn list(comptime Unit: type) void {
                     const fixed: bool = Field.fixed;
                     const word: [*:0]const u8 = if (fixed) "true" else "false";
                     _ = printf("F\t%s\t%s\t%u\t%u\t%s\n", t.ptr, f.ptr, @as(c_uint, min), @as(c_uint, max), word);
+                    extraInShape(Field, t, f);
                 } else {
                     _ = printf("X\t%s.%s\n", t.ptr, f.ptr);
                 }

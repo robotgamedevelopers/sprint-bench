@@ -102,3 +102,36 @@ implementation at the head of the schema repository; for the emitter rows they a
 text and the checker's IR. Through the scorer: BASE is fail, a reference implementation is pass,
 and a mutant reproducing each finding is fail with a named case. The receipts are kept with the
 private referee.
+
+## zig/table-fixed-and-counted-arrays: revision 5
+
+**Root cause.** Review found three gaps, each of which a reader could miss without failing a
+case. An unknown timestamp field (kind `36`) placed before a known field could be refused, when
+SPEC-TABLES says it is skipped as eight bytes. An unknown bool whose byte is neither `0` nor `1`
+could be accepted, when SPEC-TABLES calls that damage. And no case read a file longer than 4096
+bytes, so a reader with a fixed 4096-byte input buffer passed.
+
+**The fix.**
+- Brief: an unknown field of any kind of §3's closed set is skipped by its length. Its bytes are
+  held to what a read of them would hold: a bool byte other than `0` or `1` is `wire_damaged`,
+  even in an unknown field. An id-table entry no field uses is `wire_damaged`. A kind `36`
+  timestamp is eight bytes.
+- Ledger: the private ledger gains rows for an unknown timestamp before a known field, an unknown
+  bool of `2` and of `1`, a valid file of more than 4096 bytes, and id-table entries no field
+  uses. The ledger is still fresh.
+
+A further review found two more gaps in the emitter checks. An exported emitter that accepted a
+nil unit passed, as long as the hook refused nil, and a field struct with a fourth public constant
+passed. The hook observation now also calls `EmitT07Arrays` on a nil unit. The whole-file listing
+reports any declaration in a field struct other than `min: u32`, `max: u32` and `fixed: bool`, and
+any of the three declared with another type. The ledger also gains rows for an unknown u8 and an
+unknown 128-bit integer (skipped), the same unknown field twice and an unknown string holding a
+zero byte (both damage), and an unknown string that makes the file exactly 4096 and 4097 bytes.
+
+**What it voids.** Every result for zig/table-fixed-and-counted-arrays on revision 4.
+
+**Proof.** Every new expected value was derived twice, and the two derivations agree: a codec
+written from SPEC-TABLES at BASE, and the format's reference implementation at the head of the
+schema repository. Through the scorer: BASE is fail, a reference implementation is pass, and a
+mutant reproducing each finding is fail with a named case. The receipts are kept with the
+private referee.

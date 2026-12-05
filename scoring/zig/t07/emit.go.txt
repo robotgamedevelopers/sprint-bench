@@ -32,7 +32,8 @@ func main() {
 }
 
 // hook calls the slot hook on the unit (the brief: it returns the emitter's
-// error, nil for a checked unit) and on a nil unit (the emitter refuses it).
+// error, nil for a checked unit) and on a nil unit (the emitter refuses it), and
+// the exported emitter itself on a nil unit.
 func hook(dir string) {
 	paths, err := compiler.GatherPaths([]string{dir})
 	if err != nil {
@@ -44,6 +45,18 @@ func hook(dir string) {
 	}
 	unitErr, unitPanic := zig.SprintBenchT07Hook(unit)
 	nilErr, nilPanic := zig.SprintBenchT07Hook(nil)
-	fmt.Printf("{\"ok\":true,\"value\":{\"unit_returns_nil\":%t,\"nil_unit_returns_error\":%t}}\n",
-		unitErr == nil && !unitPanic, nilErr != nil && !nilPanic)
+	emitErr, emitPanic := emitNil()
+	fmt.Printf("{\"ok\":true,\"value\":{\"unit_returns_nil\":%t,\"nil_unit_returns_error\":%t,\"emitter_nil_returns_error\":%t}}\n",
+		unitErr == nil && !unitPanic, nilErr != nil && !nilPanic, emitErr != nil && !emitPanic)
+}
+
+// emitNil calls the exported emitter itself on a nil unit (the brief: it returns an error).
+func emitNil() (err error, panicked bool) {
+	defer func() {
+		if recover() != nil {
+			panicked = true
+		}
+	}()
+	_, err = zig.EmitT07Arrays(nil)
+	return err, false
 }
