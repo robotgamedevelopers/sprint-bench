@@ -109,7 +109,7 @@ case on the added rows. Receipts: `perfection/receipts/kotlin/table-pointer-list
 in its numbering, its labels, its elision or its range check and still be held to account only by
 cases whose answers were public.
 
-**The fix.** Ledger: 86 cases (65 kept, 21 added), every added case an encode, on both units:
+**The fix.** Ledger: 98 cases (65 kept, 33 added), every added case an encode, on both units:
 
 - pre-order numbering of records reached twice, through a list and through a scalar pointer: in
   `listdemo` the pointer field names a node the list reached second, in `gallery` a node is
@@ -123,7 +123,11 @@ cases whose answers were public.
 - five write-range refusals (`invalid_value`, SPEC-TABLES §22.2): a `uint32` past `2^32 - 1` and
   below `0`, the ranged `int16` past its declared maximum and below its declared minimum (the
   latter behind an onward pointer), a `uint8` and a `uint16` past their kind; each beside a lawful
-  neighbour of the same shape with the value back in range.
+  neighbour of the same shape with the value back in range;
+- list counts of 127, 128 and 129 (all `null` slots), where the count's LEB128 grows from one byte
+  to two;
+- a record shared through a list and a pointer field labelled `2^63 - 1`, `2^63` and `2^64 - 1`:
+  a label is an exact unsigned 64-bit value (§16.7).
 
 The brief is unchanged: it already says that absent keys read as defaults, that labels are any
 positive integers, that the writer elides fields at their §22.2 elision condition, and that a
@@ -133,8 +137,8 @@ value outside its field's declared range refuses `invalid_value`.
 
 **Proof.** Every new expected value was derived twice and the two agree: by a codec written from
 SPEC-TABLES at BASE and by a reference implementation run on the same requests. Through the scorer:
-BASE is fail; a reference is pass on all 86 cases; one-change wrong writers (post-order numbering,
+BASE is fail; a reference is pass on all 98 cases; one-change wrong writers (post-order numbering,
 the pointer field numbered before the lists, a shared record written twice, labels taken as
 `1..n` in definition order, defaults written, zero taken as every field's default, empty lists
-written, no range check on write) are each fail with a named case on the added encodes, and the
+written, no range check on write, a one-byte list count, labels held as signed 64-bit) are each fail with a named case on the added encodes, and the
 earlier mutants stay fail. Receipts: `perfection/receipts/kotlin/table-pointer-lists/`.

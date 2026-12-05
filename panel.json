@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-3",
- "digest": "b8656a5bc4dc7d71908bb14a1569842adbd1aaa595abbf3e2e32c91e53dd31a8",
+ "digest": "44fbc0430b0daff02770c8df565330eeae9c850504d0562fcffe55f0ad337259",
  "version": "3",
  "scoring_sha256": "d895c679edbea2cd15dae2836d2911a1fbb800856ae03db55ddad6b9f6972a95",
  "cards": [
@@ -812,7 +812,7 @@
    "revision": 4,
    "brief_sha256": "17cdf17a08f440eeaa06a9e60a1f41dba4c34ed04646ab80810a9ddf5daa4db4",
    "cases_sha256": "04549eb419aa20ab025a3d3618eb920a4cfbba715a4e9a3e5e206e17cb8021ae",
-   "pinned_cases_sha256": "192476c33f767b456f68026c0f005e93925b323e9691ca9b9b0365cc2325cbae"
+   "pinned_cases_sha256": "57143b440a733f599bae31a6379a133141a2ef6fa54d3813e0df1aefa407758c"
   },
   {
    "card": "kotlin/table-scalars",
