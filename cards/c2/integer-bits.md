@@ -58,7 +58,7 @@ NegativeControl: copy `probebits.bin` into `t.TempDir()`, write the copy back tr
 - The referee copies only `internal/codegen/c2/runtime/slot_p02-int-bits.h` next to its own `driver.c`, which `#include "slot_p02-int-bits.h"` and then declares the two prototypes below. It builds with `cc -std=c11 -O1 -Wall -Werror -o driver driver.c` and runs one request per process. The header must provide:
   - `int p02_decode(const int *widths, size_t count, const unsigned char *in, size_t n, uint64_t *values, int *bits);`
   - `int p02_encode(const int *widths, size_t count, const uint64_t *values, unsigned char *out, size_t cap, size_t *nout, int *bits);`
-- `widths[0..count)` are the field widths in declaration order (bool is 1, `bits(N)` is N, bare `intN`/`uintN` is N). A width outside [1,64] refuses with code 5 on both calls.
+- `widths[0..count)` are the field widths in declaration order (bool is 1, `bits(N)` is N, bare `intN`/`uintN` is N). A width outside [1,64] (0 and 65 included) refuses with code 5 on both calls; the referee passes every width it is given. The referee itself refuses, as `invalid_value`, only what this surface cannot carry: an encode value that is not a decimal number below 2^64 (leading zeros are the same number), or a value count that differs from the field count. Every other request reaches your two functions.
 - Return codes. Every refusal is one code, and each code is exactly one refusal token of the specification. The driver prints `refuse <token>` for the code; any other nonzero code fails the case.
 
 | code | token | the refusal | where BASE names the token |
@@ -68,14 +68,14 @@ NegativeControl: copy `probebits.bin` into `t.TempDir()`, write the copy back tr
 | 2 | `nonzero_padding` | nonzero align padding, or nonzero unused bits in the final byte | PACKET-WIRE-ALGORITHM §1.2 `ALIGN_READ` and §3 `END`; third_party/serialize.py/conformance/align.txt |
 | 3 | `trailing_data` | a whole byte or more left after the object | PACKET-WIRE-ALGORITHM §3 `END`; third_party/serialize.py/conformance/end.txt |
 | 4 | `value_out_of_range` | read side: a decoded value, length or step above its declared range | PACKET-WIRE-ALGORITHM §3.2 and §3.4; third_party/serialize.py/conformance/compressed_float.txt and string.txt |
-| 5 | `invalid_value` | write side: a value, length or step the declaration does not admit (also a bad parameter or a `cap` too small, which the referee never sends) | docs/SPEC.md §5.1 table, row 10 ("recommended name `invalid_value` on write") |
+| 5 | `invalid_value` | write side: a value, length or step the declaration does not admit (also a bad parameter or a `cap` too small, which the referee never sends) | docs/SPEC.md §5.1 table: row 2 (a `bits(N)` value wider than `N` bits is refused) and row 11 (a bare `intN`/`uintN` value outside its width; this surface's `uint64_t` carrier can hold one, so the write refuses it), with the name `invalid_value` on write from row 10 |
 | 6 | `non_finite_float` | a NaN or an infinity, on read or write | PACKET-WIRE-ALGORITHM §2.4 and §3.3 float rows; third_party/serialize.py/conformance/float.txt |
 | 7 | `embedded_nul` | a 0x00 among the used bytes of a `string` | PACKET-WIRE-ALGORITHM §3.6; third_party/serialize.py/conformance/string.txt |
 | 8 | `invalid_utf8` | ill-formed UTF-8 in a `string` (Unicode Table 3-7) | PACKET-WIRE-ALGORITHM §3.6; third_party/serialize.py/conformance/string.txt |
 
   This card uses read-side `value_out_of_range` and write-side `invalid_value` for an off-range value.
 - Codes 4, 6, 7 and 8 never apply to this slot.
-- `p02_decode` reads `in[0..n)` (exactly `n` bytes, no slack): each field LSB-first in order (low 32 bits first above 32), refusing exhaustion mid-field (1), then `END` (a whole byte left over is 3, a nonzero padding bit is 2). On success it sets `values[i]` (the field's unsigned bit pattern) and `*bits` = the sum of the widths.
+- `p02_decode` reads `in[0..n)` (exactly `n` bytes, no slack): each field LSB-first in order (low 32 bits first above 32), refusing exhaustion mid-field (1), then `END` (a whole byte left over is 3, a nonzero padding bit is 2). On success it sets `values[i]` (the field's unsigned bit pattern) and `*bits` = the sum of the widths. The referee checks `*bits` on every accepted decode: a different count fails the case.
 - `p02_encode` refuses (5) any `values[i]` that does not fit `widths[i]` bits (`values[i] >> widths[i] != 0` for widths below 64) and a `cap` below `(total + 7) / 8`, writes the fields LSB-first with zero padding in the final byte, sets `*nout = (total + 7) / 8` and `*bits = total`, and writes nothing past `out[*nout - 1]`.
 
 ## PUBLIC TEXT
