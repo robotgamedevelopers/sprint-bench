@@ -1,10 +1,19 @@
 // Trial driver for js2 p04-floats-compressed: speaks tools/line_bridge.py's
 // token line over the candidate's public p04 call surface.
 // Usage: node driver.mjs <slot_p04-floats-compressed.mjs> <op> <layout> ...
+import { writeSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 
 function fail() {
   process.exit(1);
+}
+
+// The solver was called and failed: it threw, or returned a shape the contract never
+// allows. That is a completed observation, one reply the scorer reads as a named
+// mismatch (tools/compare_cases.py SOLVER_FAULTS), never a missing reply.
+function solverFault(kind) {
+  writeSync(1, "refuse solver_" + kind + "\n");
+  process.exit(0);
 }
 
 function say(line) {
@@ -29,7 +38,7 @@ function call(fn, ...a) {
   try {
     return fn(...a);
   } catch {
-    fail();
+    solverFault("exception");
   }
 }
 
@@ -70,11 +79,11 @@ if (layout === "float32" || layout === "float64") {
       let b;
       if (wide && typeof v === "bigint") b = v;
       else if (!wide && Number.isSafeInteger(v)) b = BigInt(v);
-      else fail();
-      if (b < 0n || b >> BigInt(4 * digits) !== 0n) fail();
+      else solverFault("wrong_shape");
+      if (b < 0n || b >> BigInt(4 * digits) !== 0n) solverFault("wrong_shape");
       say("ok " + b.toString(16).padStart(digits, "0"));
     } else {
-      fail();
+      solverFault("wrong_shape");
     }
   } else if (op === "encode") {
     const tok = args[3];
@@ -86,7 +95,7 @@ if (layout === "float32" || layout === "float64") {
     } else if (okHex(got, wide ? 64 : 32)) {
       say("ok " + got[2] + " " + (got[1] === "" ? "-" : got[1]));
     } else {
-      fail();
+      solverFault("wrong_shape");
     }
   } else {
     fail();
@@ -104,7 +113,7 @@ if (layout === "float32" || layout === "float64") {
                got[1] >= 0 && Number.isSafeInteger(got[2]) && got[2] >= 0) {
       say("ok " + got[2] + " " + got[1]);
     } else {
-      fail();
+      solverFault("wrong_shape");
     }
   } else if (op === "encode") {
     if (!/^(?:0|[1-9][0-9]*)$/.test(args[6])) fail();
@@ -114,7 +123,7 @@ if (layout === "float32" || layout === "float64") {
     } else if (okHex(got)) {
       say("ok " + got[2] + " " + (got[1] === "" ? "-" : got[1]));
     } else {
-      fail();
+      solverFault("wrong_shape");
     }
   } else {
     fail();

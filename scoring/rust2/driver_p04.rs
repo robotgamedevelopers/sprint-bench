@@ -18,6 +18,25 @@ fn die() -> ! {
     exit(1);
 }
 
+/// The solver's call, with a panic inside it caught: a panicking solver was called and
+/// failed, a completed observation, so the driver replies "refuse solver_<kind>"
+/// and exits 0, which the scorer reads as a named mismatch (tools/compare_cases.py
+/// SOLVER_FAULTS), never a missing reply. The default hook still prints the panic on stderr.
+fn solver<T>(call: impl FnOnce() -> T) -> T {
+    match std::panic::catch_unwind(std::panic::AssertUnwindSafe(call)) {
+        Ok(value) => value,
+        Err(_) => solver_fault("exception"),
+    }
+}
+
+/// A solver result of a shape its contract never allows (see solver).
+fn solver_fault(kind: &str) -> ! {
+    let mut out = std::io::stdout().lock();
+    let _ = std::io::Write::write_all(&mut out, format!("refuse solver_{kind}\n").as_bytes());
+    let _ = std::io::Write::flush(&mut out);
+    exit(0);
+}
+
 fn say(line: &str) {
     let mut out = io::stdout().lock();
     let _ = out.write_all(line.as_bytes());
@@ -93,26 +112,26 @@ fn main() {
     }
     let op = args[0].as_str();
     match (op, args[1].as_str(), args.len()) {
-        ("decode", "float32", 3) => match slot::decode_float32(&unhex(&args[2])) {
+        ("decode", "float32", 3) => match solver(|| slot::decode_float32(&unhex(&args[2]))) {
             Ok(bits) => say(&format!("ok {bits:08x}")),
             Err(r) => refuse(r),
         },
-        ("encode", "float32", 3) => match slot::encode_float32(ieee(&args[2], 8) as u32) {
+        ("encode", "float32", 3) => match solver(|| slot::encode_float32(ieee(&args[2], 8) as u32)) {
             Ok(bytes) => say(&format!("ok 32 {}", hex(&bytes))),
             Err(r) => refuse(r),
         },
-        ("decode", "float64", 3) => match slot::decode_float64(&unhex(&args[2])) {
+        ("decode", "float64", 3) => match solver(|| slot::decode_float64(&unhex(&args[2]))) {
             Ok(bits) => say(&format!("ok {bits:016x}")),
             Err(r) => refuse(r),
         },
-        ("encode", "float64", 3) => match slot::encode_float64(ieee(&args[2], 16)) {
+        ("encode", "float64", 3) => match solver(|| slot::encode_float64(ieee(&args[2], 16))) {
             Ok(bytes) => say(&format!("ok 64 {}", hex(&bytes))),
             Err(r) => refuse(r),
         },
         (_, "compressed_float", 6) => {
             let (lo, hi, res) = (real(&args[2]), real(&args[3]), real(&args[4]));
             if op == "decode" {
-                match slot::decode_compressed(lo, hi, res, &unhex(&args[5])) {
+                match solver(|| slot::decode_compressed(lo, hi, res, &unhex(&args[5]))) {
                     Ok((step, bits)) => say(&format!("ok {bits} {step}")),
                     Err(r) => refuse(r),
                 }
@@ -126,7 +145,7 @@ fn main() {
                     say("refuse invalid_value");
                     return;
                 };
-                match slot::encode_compressed(lo, hi, res, step) {
+                match solver(|| slot::encode_compressed(lo, hi, res, step)) {
                     Ok((bytes, bits)) => say(&format!("ok {bits} {}", hex(&bytes))),
                     Err(r) => refuse(r),
                 }

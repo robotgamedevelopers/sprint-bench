@@ -2,6 +2,15 @@ local function fail()
   os.exit(1)
 end
 
+-- The solver was called and failed: it raised an error, or returned a shape the contract
+-- never allows. A completed observation, one reply the scorer reads as a named mismatch
+-- (tools/compare_cases.py SOLVER_FAULTS), never a missing reply.
+local function solver_fault(kind)
+  io.write('{"ok":false,"reason":"solver_' .. kind .. '"}\n')
+  io.flush()
+  os.exit(0)
+end
+
 local function parse_i64(s)
   if type(s) ~= "string" or s == "" then return nil end
   local neg = false
@@ -245,9 +254,9 @@ local function packet(req)
         say('{"ok":false,"reason":"wire"}\n')
         return
       end
-      fail()
+      solver_fault("exception")
     end
-    if math.type(bits) ~= "integer" then fail() end
+    if math.type(bits) ~= "integer" then solver_fault("wrong_shape") end
     say(string.format('{"ok":true,"value":{"integers":"%s","bits":%d}}\n', table.concat(values, ","), bits))
     return
   end
@@ -269,9 +278,9 @@ local function packet(req)
         say('{"ok":false,"reason":"range"}\n')
         return
       end
-      fail()
+      solver_fault("exception")
     end
-    if type(out) ~= "string" or math.type(bits) ~= "integer" then fail() end
+    if type(out) ~= "string" or math.type(bits) ~= "integer" then solver_fault("wrong_shape") end
     say(string.format('{"ok":true,"value":{"bytes":"%s","bits":%d}}\n',
       (out:gsub(".", function(c) return string.format("%02x", c:byte()) end)), bits))
     return
@@ -313,12 +322,12 @@ local function main()
       return
     end
     local ok, kind, a, b = pcall(env.decode, lo, hi, bytes)
-    if not ok then fail() end
+    if not ok then solver_fault("exception") end
     if kind == "wire" then
       say('{"ok":false,"reason":"wire"}\n')
       return
     end
-    if kind ~= "ok" or math.type(a) ~= "integer" or math.type(b) ~= "integer" then fail() end
+    if kind ~= "ok" or math.type(a) ~= "integer" or math.type(b) ~= "integer" then solver_fault("wrong_shape") end
     say(string.format('{"ok":true,"value":{"integer":"%d","bits":%d}}\n', a, b))
     return
   end
@@ -330,12 +339,12 @@ local function main()
       return
     end
     local ok, kind, a, b = pcall(env.encode, lo, hi, value)
-    if not ok then fail() end
+    if not ok then solver_fault("exception") end
     if kind == "range" then
       say('{"ok":false,"reason":"range"}\n')
       return
     end
-    if kind ~= "ok" or type(a) ~= "string" or math.type(b) ~= "integer" then fail() end
+    if kind ~= "ok" or type(a) ~= "string" or math.type(b) ~= "integer" then solver_fault("wrong_shape") end
     say(string.format('{"ok":true,"value":{"bytes":"%s","bits":%d}}\n', a, b))
     return
   end

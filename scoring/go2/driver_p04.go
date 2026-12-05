@@ -11,6 +11,29 @@ import (
 
 func trialDie() { os.Exit(1) }
 
+// trialInSolver is set just before the driver first calls the solver. A panic after that is
+// the solver's (the driver's own checks before the call exit, never panic): a completed
+// observation, one reply the scorer reads as a named mismatch (tools/compare_cases.py
+// SOLVER_FAULTS), never a missing reply. A panic before it, or in another goroutine, is
+// not recovered: no record, a hold.
+var trialInSolver bool
+
+func trialGuard() {
+	if r := recover(); r != nil {
+		if !trialInSolver {
+			panic(r)
+		}
+		trialFault("exception")
+	}
+}
+
+// trialFault replies for a solver that was called and failed: it panicked, or returned a
+// result of a shape its contract never allows.
+func trialFault(kind string) {
+	_, _ = os.Stdout.WriteString("refuse solver_" + kind + "\n")
+	os.Exit(0)
+}
+
 func trialSay(s string) {
 	_, _ = os.Stdout.WriteString(s + "\n")
 	os.Exit(0)
@@ -39,12 +62,12 @@ func trialRefuse(reason string) {
 	case "non_finite_float", "value_out_of_range", "past_end", "trailing_data", "nonzero_padding":
 		trialSay("refuse " + reason)
 	}
-	trialDie()
+	trialFault("wrong_shape")
 }
 
 func trialBitsOut(out []byte, bits int) string {
 	if bits < 0 || (bits+7)/8 != len(out) {
-		trialDie()
+		trialFault("wrong_shape")
 	}
 	return "ok " + strconv.Itoa(bits) + " " + trialHexOut(out)
 }
@@ -58,6 +81,7 @@ func trialF32(s string) float32 {
 }
 
 func main() {
+	defer trialGuard()
 	args := os.Args[1:]
 	if len(args) < 3 {
 		trialDie()
@@ -76,12 +100,14 @@ func main() {
 		case "decode":
 			in := trialUnhex(args[2])
 			if width == 32 {
+				trialInSolver = true
 				bits, reason := p04DecodeFloat32(in)
 				if reason != "" {
 					trialRefuse(reason)
 				}
 				trialSay(fmt.Sprintf("ok %08x", bits))
 			}
+			trialInSolver = true
 			bits, reason := p04DecodeFloat64(in)
 			if reason != "" {
 				trialRefuse(reason)
@@ -99,8 +125,10 @@ func main() {
 			var bits int
 			var reason string
 			if width == 32 {
+				trialInSolver = true
 				out, bits, reason = p04EncodeFloat32(uint32(raw))
 			} else {
+				trialInSolver = true
 				out, bits, reason = p04EncodeFloat64(raw)
 			}
 			if reason != "" {
@@ -116,12 +144,13 @@ func main() {
 		lo, hi, res := trialF32(args[2]), trialF32(args[3]), trialF32(args[4])
 		switch op {
 		case "decode":
+			trialInSolver = true
 			integer, bits, reason := p04DecodeCompressed(lo, hi, res, trialUnhex(args[5]))
 			if reason != "" {
 				trialRefuse(reason)
 			}
 			if bits < 0 {
-				trialDie()
+				trialFault("wrong_shape")
 			}
 			trialSay("ok " + strconv.Itoa(bits) + " " + strconv.FormatUint(uint64(integer), 10))
 		case "encode":
@@ -130,6 +159,7 @@ func main() {
 				// a step index past 2^64-1 is above any steps
 				trialSay("refuse value_out_of_range")
 			}
+			trialInSolver = true
 			out, bits, reason := p04EncodeCompressed(lo, hi, res, integer)
 			if reason != "" {
 				trialRefuse(reason)

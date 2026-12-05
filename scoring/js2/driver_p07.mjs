@@ -2,10 +2,18 @@
 // over the candidate's public p07Run call surface.
 // Usage: node driver.mjs <slot_p07-packet-arrays.mjs> <tokens...>
 import { pathToFileURL } from "node:url";
-import { readFileSync } from "node:fs";
+import { readFileSync, writeSync } from "node:fs";
 
 function fail() {
   process.exit(1);
+}
+
+// The solver was called and failed: it threw, or returned a shape the contract never
+// allows. That is a completed observation, one reply the scorer reads as a named
+// mismatch (tools/compare_cases.py SOLVER_FAULTS), never a missing reply.
+function solverFault(kind) {
+  writeSync(1, "refuse solver_" + kind + "\n");
+  process.exit(0);
 }
 
 const args = process.argv.slice(2);
@@ -32,7 +40,7 @@ let reply;
 try {
   reply = mod.p07Run(tokens);
 } catch {
-  fail();
+  solverFault("exception");
 }
-if (typeof reply !== "string" || reply.includes("\n") || reply.includes("\r")) fail();
+if (typeof reply !== "string" || reply.includes("\n") || reply.includes("\r")) solverFault("wrong_shape");
 process.stdout.write(reply + "\n");

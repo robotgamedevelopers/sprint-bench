@@ -10,7 +10,8 @@
 // decode: NewBitReader over the packet, one p01DecodeSample call; on nil it runs
 // the shared read-side END (Finish) and answers BitsRead() and both fields. An
 // error must be a *Refused. Any other error is "refuse other_error", which no
-// ledger row expects.
+// ledger row expects. A helper that panics is "refuse solver_exception": a named
+// mismatch, as the standalone drivers reply (tools/compare_cases.py SOLVER_FAULTS).
 package main
 
 import (
@@ -20,6 +21,22 @@ import (
 )
 
 func trialDie() { os.Exit(1) }
+
+// trialInSolver is set just before the driver first calls a template helper. A panic after
+// that is the candidate's (the driver's own checks before the call exit, never panic): one
+// reply the scorer reads as a named mismatch, never a missing reply. A panic before it, or
+// in another goroutine, is not recovered: no record, a hold.
+var trialInSolver bool
+
+func trialGuard() {
+	if r := recover(); r != nil {
+		if !trialInSolver {
+			panic(r)
+		}
+		_, _ = os.Stdout.WriteString("refuse solver_exception\n")
+		os.Exit(0)
+	}
+}
 
 func trialSay(s string) {
 	_, _ = os.Stdout.WriteString(s + "\n")
@@ -54,6 +71,7 @@ func trialInt(tok string) int {
 }
 
 func main() {
+	defer trialGuard()
 	args := os.Args[1:]
 	switch {
 	case len(args) == 5 && args[0] == "encode" && args[1] == "Sample" && args[4] == "template":
@@ -67,6 +85,7 @@ func main() {
 
 func trialEncode(state, mask int) {
 	w := NewBitWriter(make([]byte, 16))
+	trialInSolver = true
 	if err := p01EncodeSample(w, state, mask); err != nil {
 		if _, ok := err.(*InvalidValue); ok {
 			trialSay("refuse invalid_value")
@@ -78,6 +97,7 @@ func trialEncode(state, mask int) {
 
 func trialDecode(data []byte) {
 	r := NewBitReader(data)
+	trialInSolver = true
 	state, mask, err := p01DecodeSample(r)
 	if err != nil {
 		if _, ok := err.(*Refused); ok {

@@ -3,6 +3,16 @@ import .p03;
 
 fn die() { exit(1); }
 
+// The solver was called and returned a result of a shape its contract never allows: a
+// completed observation, one reply the scorer reads as a named mismatch
+// (tools/compare_cases.py SOLVER_FAULTS), never a missing reply. (A Goose runtime abort
+// inside the solver is not catchable: it stays a hold.)
+fn solver_wrong_shape() {
+    write_stdout("{\"ok\":false,\"reason\":\"solver_wrong_shape\"}\n");
+    flush_stdout();
+    exit(0);
+}
+
 fn eq(a: u8[:], b: u8[:]) -> bool { return a == b; }
 
 fn skip(text: u8[:], i: i64&) {
@@ -141,7 +151,7 @@ fn say_int(value: i64, bits: i64) {
 }
 
 fn say_bytes(bytes: u8[:], n: i64, bits: i64) {
-    if n < 0 || n > bytes.len { die(); }
+    if n < 0 || n > bytes.len { solver_wrong_shape(); }
     var out: u8[>..] = [];
     out.append("{\"ok\":true,\"value\":{\"bytes\":\"");
     let hex = "0123456789abcdef";
@@ -279,7 +289,7 @@ fn main() {
         if !parse_i64(integer, value) { say_range(); return; }
         let got = encode(lo, hi, value);
         if got.status != 0 { say_range(); return; }
-        if got.n < 0 || got.n > got.bytes.len { die(); }
+        if got.n < 0 || got.n > got.bytes.len { solver_wrong_shape(); }
         say_bytes(got.bytes, got.n, got.bits);
         return;
     }
