@@ -20,6 +20,25 @@ fn die() -> ! {
     exit(1);
 }
 
+/// The solver's call, with a panic inside it caught: a panicking solver was called and
+/// failed, a completed observation, so the driver replies "refuse solver_<kind>"
+/// and exits 0, which the scorer reads as a named mismatch (tools/compare_cases.py
+/// SOLVER_FAULTS), never a missing reply. The default hook still prints the panic on stderr.
+fn solver<T>(call: impl FnOnce() -> T) -> T {
+    match std::panic::catch_unwind(std::panic::AssertUnwindSafe(call)) {
+        Ok(value) => value,
+        Err(_) => solver_fault("exception"),
+    }
+}
+
+/// A solver result of a shape its contract never allows (see solver).
+fn solver_fault(kind: &str) -> ! {
+    let mut out = std::io::stdout().lock();
+    let _ = std::io::Write::write_all(&mut out, format!("refuse solver_{kind}\n").as_bytes());
+    let _ = std::io::Write::flush(&mut out);
+    exit(0);
+}
+
 fn say(line: &str) {
     let mut out = io::stdout().lock();
     let _ = out.write_all(line.as_bytes());
@@ -111,14 +130,14 @@ fn main() {
         Some("uint128") if args.len() == 3 => {
             if encode {
                 match parse_u128(&args[2]) {
-                    Some(v) => match slot::encode_uint128(v) {
+                    Some(v) => match solver(|| slot::encode_uint128(v)) {
                         Ok((bytes, bits)) => say(&format!("ok {bits} {}", hex(&bytes))),
                         Err(r) => say(&refusal(r)),
                     },
                     None => say(bad_write),
                 }
             } else {
-                match slot::decode_uint128(&unhex(&args[2])) {
+                match solver(|| slot::decode_uint128(&unhex(&args[2]))) {
                     Ok((v, bits)) => say(&format!("ok {bits} {v}")),
                     Err(r) => say(&refusal(r)),
                 }
@@ -134,14 +153,14 @@ fn main() {
             };
             if encode {
                 match parse_i128(&args[4]) {
-                    Some(v) => match slot::encode_int128(min, max, v) {
+                    Some(v) => match solver(|| slot::encode_int128(min, max, v)) {
                         Ok((bytes, bits)) => say(&format!("ok {bits} {}", hex(&bytes))),
                         Err(r) => say(&refusal(r)),
                     },
                     None => say(bad_write),
                 }
             } else {
-                match slot::decode_int128(min, max, &unhex(&args[4])) {
+                match solver(|| slot::decode_int128(min, max, &unhex(&args[4]))) {
                     Ok((v, bits)) => say(&format!("ok {bits} {v}")),
                     Err(r) => say(&refusal(r)),
                 }
@@ -165,14 +184,14 @@ fn main() {
                 };
                 if encode {
                     match parse_i128(&args[6]) {
-                        Some(v) => match slot::encode_fixed(ib, fb, min, max, v) {
+                        Some(v) => match solver(|| slot::encode_fixed(ib, fb, min, max, v)) {
                             Ok((bytes, bits)) => say(&format!("ok {bits} {}", hex(&bytes))),
                             Err(r) => say(&refusal(r)),
                         },
                         None => say(bad_write),
                     }
                 } else {
-                    match slot::decode_fixed(ib, fb, min, max, &unhex(&args[6])) {
+                    match solver(|| slot::decode_fixed(ib, fb, min, max, &unhex(&args[6]))) {
                         Ok((v, bits)) => say(&format!("ok {bits} {v}")),
                         Err(r) => say(&refusal(r)),
                     }
@@ -187,14 +206,14 @@ fn main() {
                 };
                 if encode {
                     match parse_u128(&args[6]) {
-                        Some(v) => match slot::encode_ufixed(ib, fb, min, max, v) {
+                        Some(v) => match solver(|| slot::encode_ufixed(ib, fb, min, max, v)) {
                             Ok((bytes, bits)) => say(&format!("ok {bits} {}", hex(&bytes))),
                             Err(r) => say(&refusal(r)),
                         },
                         None => say(bad_write),
                     }
                 } else {
-                    match slot::decode_ufixed(ib, fb, min, max, &unhex(&args[6])) {
+                    match solver(|| slot::decode_ufixed(ib, fb, min, max, &unhex(&args[6]))) {
                         Ok((v, bits)) => say(&format!("ok {bits} {v}")),
                         Err(r) => say(&refusal(r)),
                     }

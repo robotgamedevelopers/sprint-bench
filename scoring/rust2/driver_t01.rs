@@ -14,6 +14,25 @@ fn die() -> ! {
     exit(1);
 }
 
+/// The solver's call, with a panic inside it caught: a panicking solver was called and
+/// failed, a completed observation, so the driver replies "refuse solver_<kind>"
+/// and exits 0, which the scorer reads as a named mismatch (tools/compare_cases.py
+/// SOLVER_FAULTS), never a missing reply. The default hook still prints the panic on stderr.
+fn solver<T>(call: impl FnOnce() -> T) -> T {
+    match std::panic::catch_unwind(std::panic::AssertUnwindSafe(call)) {
+        Ok(value) => value,
+        Err(_) => solver_fault("exception"),
+    }
+}
+
+/// A solver result of a shape its contract never allows (see solver).
+fn solver_fault(kind: &str) -> ! {
+    let mut out = std::io::stdout().lock();
+    let _ = std::io::Write::write_all(&mut out, format!("refuse solver_{kind}\n").as_bytes());
+    let _ = std::io::Write::flush(&mut out);
+    exit(0);
+}
+
 fn say(line: &str) {
     let mut out = io::stdout().lock();
     let _ = out.write_all(line.as_bytes());
@@ -80,7 +99,7 @@ fn main() {
                 field(&args[5], "delta"),
             );
             match values {
-                (Some(a), Some(b), Some(g), Some(d)) => match slot::encode(a, b, g, d) {
+                (Some(a), Some(b), Some(g), Some(d)) => match solver(|| slot::encode(a, b, g, d)) {
                     Ok((bytes, bits)) => say(&format!("ok {bits} {}", hex(&bytes))),
                     Err(slot::Reason::Wire) => say("refuse wire_damaged"),
                 },
@@ -88,7 +107,7 @@ fn main() {
             }
         }
         Some("decode") if args.len() == 3 && args[1] == "Pilot" => {
-            match slot::decode(&unhex(&args[2])) {
+            match solver(|| slot::decode(&unhex(&args[2]))) {
                 Ok((a, b, g, d, _bits)) => say(&format!("ok alpha={a} beta={b} gamma={g} delta={d}")),
                 Err(slot::Reason::Wire) => say("refuse wire_damaged"),
             }

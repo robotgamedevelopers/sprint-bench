@@ -14,6 +14,31 @@ card.
 Results are identified by panel digest, card, revision and brief SHA-256 (the card file's bytes
 after the front matter). `VOID.tsv` is the same void list in machine-readable form.
 
+## A caught solver fault keeps its red kind in the result
+
+Scorer change; no card revision, no brief and no ledger change, so no result is voided by it. The
+referee's red witness `case-N: mismatch (solver_exception)` (or `solver_wrong_shape`) was classified
+`unknown` in the result's `referee_red_kind`, so the counting rule and the bench summary did not name
+it a mismatch although the verdict and witness were right. It is now `mismatch`, its reason kept in the
+witness (`referee_case`); any other parenthesised reason still names nothing. Verdicts are unchanged.
+
+## A solver failure the trusted driver catches is a named mismatch
+
+Scorer change; no card revision and no ledger change. A driver that called the solver and caught it
+failing (it threw, raised or panicked where the language lets the driver recover, or it returned a
+value or status its contract never allows) used to exit with no reply, which the scorer held as
+missing output. That is a completed observation of wrong behaviour, not process loss: the driver now
+replies `{"ok": false, "reason": "solver_exception"}` or `"solver_wrong_shape"` (behind
+`tools/line_bridge.py`, `refuse solver_exception` / `refuse solver_wrong_shape`, passed on as that
+record for every slot), and `tools/compare_cases.py` scores it red, `mismatch (solver_exception)`.
+No ledger may expect either reason. A driver or harness failure before the solver is called, a
+signal, and a runtime abort the language cannot recover (Goose, Lobster, C, Zig and Odin panics,
+GDScript script errors) are unchanged holds. Covered: js2, python2, lua2, moo2, rust2, go2, java2,
+csharp2 (exceptions and wrong shapes); cpp2 (exceptions); c2, goose2, lobster2, zig, odin (wrong
+shapes; a Zig slot `run` error); the Lua and Moo hook observers. A BASE that used to hold because it
+throws (python2 and the other raising stubs) is now red at the referee. References' replies are
+unchanged byte for byte.
+
 ## Next pin: a panel row names the ledger its card declares
 
 Scorer and panel change; no card revision, no brief and no ledger change, so no result is voided by it.
@@ -575,3 +600,7 @@ The native referee now observes exact packet-end status codes, decoded bit count
 The previous six cases used one packet layout and merged three distinct end-of-packet refusal names. Revision 2 tests other layouts, exact refusal names and the rendered template helpers. It specifies the helper signatures so a fresh implementation has the same call contract as the grader. All outcomes on Go integer-bits revision 1 are superseded.
 
 Go integer bits revision 3 corrects the explanation of a negative signed value and of partial progress during a failed wide-field read. The callable interfaces and observations are identical to revision 2. Receipts continue to identify their original brief revision.
+
+## Rust table strings and bytes, revision 3
+
+Revision 3 checks the returned decode bit count, unknown-field framing and stored types in the Note codec. It replaces revision 2 and voids its results. The Rust trial reports a caught solver panic as a solver exception.

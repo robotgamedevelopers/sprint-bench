@@ -4,6 +4,14 @@ local function die()
 	error("transport", 0)
 end
 
+-- The solver was called and failed: it raised an error, or returned a shape the contract
+-- never allows. A completed observation: the one reply the scorer reads as a named
+-- mismatch (tools/compare_cases.py SOLVER_FAULTS), never a missing reply. The caller
+-- returns right after it.
+local function solver_fault(kind)
+	print('{"ok":false,"reason":"solver_' .. kind .. '"}')
+end
+
 local function hexv(c)
 	if c >= 48 and c <= 57 then
 		return c - 48
@@ -199,7 +207,8 @@ local function halt_or_die(ok, err)
 	if err == "stop" then
 		return true
 	end
-	die()
+	solver_fault("exception")
+	return true
 end
 
 local function finish_encode(ok, a, b)
@@ -211,15 +220,15 @@ local function finish_encode(ok, a, b)
 		return
 	end
 	if type(a) ~= "string" or type(b) ~= "number" or b ~= math.floor(b) or b < 0 or b > 64 then
-		die()
+		return solver_fault("wrong_shape")
 	end
 	if #a % 2 ~= 0 or not unhex(a) then
-		die()
+		return solver_fault("wrong_shape")
 	end
 	for i = 1, #a do
 		local c = string.byte(a, i)
 		if not ((c >= 48 and c <= 57) or (c >= 97 and c <= 102)) then
-			die()
+			return solver_fault("wrong_shape")
 		end
 	end
 	say(string.format('{"ok":true,"value":{"bytes":"%s","bits":%d}}', a, b))
@@ -234,16 +243,16 @@ local function finish_decode(ok, a, b)
 		return
 	end
 	if type(a) ~= "string" or type(b) ~= "number" or b ~= math.floor(b) or b < 0 or b > 64 then
-		die()
+		return solver_fault("wrong_shape")
 	end
 	if a == "-0" or string.match(a, "^-?%d+$") ~= a then
-		die()
+		return solver_fault("wrong_shape")
 	end
 	if #a > 1 and string.byte(a, 1) == 48 then
-		die()
+		return solver_fault("wrong_shape")
 	end
 	if #a > 2 and string.byte(a, 1) == 45 and string.byte(a, 2) == 48 then
-		die()
+		return solver_fault("wrong_shape")
 	end
 	say(string.format('{"ok":true,"value":{"integer":"%s","bits":%d}}', a, b))
 end

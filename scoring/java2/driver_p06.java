@@ -6,7 +6,30 @@ package schema;
 //   encode string|bytes MAX HEX   -> "ok BITS WIREHEX"    | "refuse REASON"
 // It only parses tokens and formats results; every verdict comes from P06.
 public final class Driver {
-    public static void main(String[] args) {
+    // trialInSolver is set just before the driver calls the solver. An exception after that is
+    // the solver's (the driver's own checks before the call exit, never throw): a completed
+    // observation, one reply the scorer reads as a named mismatch (tools/compare_cases.py
+    // SOLVER_FAULTS), never a missing reply. One before it is rethrown: no record, a hold.
+    private static boolean trialInSolver;
+
+    public static void main(String[] args) throws Throwable {
+        try {
+            trialMain(args);
+        } catch (Throwable t) {
+            if (!trialInSolver) throw t;
+            solverFault("exception");
+        }
+    }
+
+    // The solver was called and failed: it threw, or returned a result of a shape its
+    // contract never allows.
+    private static void solverFault(String kind) {
+        System.out.print("refuse solver_" + kind + "\n");
+        System.out.flush();
+        System.exit(0);
+    }
+
+    private static void trialMain(String[] args) throws Exception {
         if (args.length != 4) die();
         String op = args[0];
         boolean isString;
@@ -21,9 +44,10 @@ public final class Driver {
         if ("decode".equals(op)) {
             byte[][] payload = new byte[1][];
             int[] bits = new int[1];
+            trialInSolver = true;
             int rc = P06.decode(isString, max, data, payload, bits);
             if (rc != 0) { refuse(rc); return; }
-            if (payload[0] == null) die();
+            if (payload[0] == null) solverFault("wrong_shape");
             say("ok " + bits[0] + " " + hexOut(payload[0], payload[0].length));
             return;
         }
@@ -31,9 +55,10 @@ public final class Driver {
             byte[] out = new byte[((data.length + 4 + 7) / 8 + 1) * 8];
             int[] nout = new int[1];
             int[] bits = new int[1];
+            trialInSolver = true;
             int rc = P06.encode(isString, max, data, out, nout, bits);
             if (rc != 0) { refuse(rc); return; }
-            if (nout[0] < 0 || nout[0] > out.length) die();
+            if (nout[0] < 0 || nout[0] > out.length) solverFault("wrong_shape");
             say("ok " + bits[0] + " " + hexOut(out, nout[0]));
             return;
         }
@@ -49,7 +74,7 @@ public final class Driver {
             case 5: return "trailing_data";
             case 6: return "embedded_nul";
             case 7: return "invalid_utf8";
-            default: die(); return "";
+            default: solverFault("wrong_shape"); return "";
         }
     }
 

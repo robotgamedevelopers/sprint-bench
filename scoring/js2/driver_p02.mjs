@@ -1,10 +1,19 @@
 // Trial driver for js2 p02-int-bits: speaks tools/line_bridge.py's token line
 // over the candidate's public p02 call surface (p02Encode / p02Decode).
 // Usage: node driver.mjs <slot_p02-int-bits.mjs> <op> <widths> <data>
+import { writeSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 
 function fail() {
   process.exit(1);
+}
+
+// The solver was called and failed: it threw, or returned a shape the contract never
+// allows. That is a completed observation, one reply the scorer reads as a named
+// mismatch (tools/compare_cases.py SOLVER_FAULTS), never a missing reply.
+function solverFault(kind) {
+  writeSync(1, "refuse solver_" + kind + "\n");
+  process.exit(0);
 }
 
 function say(line) {
@@ -40,7 +49,7 @@ function call(fn, ...a) {
   try {
     return fn(...a);
   } catch {
-    fail();
+    solverFault("exception");
   }
 }
 
@@ -63,13 +72,13 @@ if (op === "decode") {
       let b;
       if (typeof v === "bigint") b = v;
       else if (Number.isSafeInteger(v)) b = BigInt(v);
-      else fail();
-      if (b < 0n || b >> BigInt(widths[i]) !== 0n) fail();
+      else solverFault("wrong_shape");
+      if (b < 0n || b >> BigInt(widths[i]) !== 0n) solverFault("wrong_shape");
       return b.toString();
     });
     say("ok " + vals.join(" "));
   } else {
-    fail();
+    solverFault("wrong_shape");
   }
 } else if (op === "encode") {
   const toks = data.split(",");
@@ -85,7 +94,7 @@ if (op === "decode") {
                /^(?:[0-9a-f]{2})*$/.test(got[1]) && Number.isSafeInteger(got[2]) && got[2] >= 0) {
       say("ok " + got[2] + " " + (got[1] === "" ? "-" : got[1]));
     } else {
-      fail();
+      solverFault("wrong_shape");
     }
   }
 } else {
