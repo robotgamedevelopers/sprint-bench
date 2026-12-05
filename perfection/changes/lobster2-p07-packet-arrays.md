@@ -78,3 +78,23 @@ checks, wrong count widths or count codes, alignment after the count, byte-swapp
 the order of the read refusals, a clamped or unchecked count code, a missing or partial packet end,
 bits counted with the padding, hard-coded bounds, an empty list with no byte) is fail with a named case.
 The receipts are kept with the private referee.
+
+## lobster2/packet-arrays: revision 4
+
+**Root cause.** Four revision-3 cases (the empty list of a counted array from 0: its encode and decode,
+a trailing byte after it, and an empty packet) repeat requests that other public ledgers of this slot
+had already published, once the scorer's own reporting flag is set aside.
+
+**The fix.** Those four cases leave the scored ledger for a calibration ledger, kept with the private
+referee, that is run against the reference but never scored. The scored ledger, pinned by the card's
+`cases_sha256`, keeps the other 84 cases and adds 7 new held-back ones of the same classes (empty lists
+both ways under other bounds, a whole byte left after an empty count, an empty packet), so every mutant
+those four cases caught still fails on a scored case. Overlap with every ledger of this slot ever
+published is now checked on the request without the scorer's own flags. The brief and the driver are
+unchanged.
+
+**What it voids.** Every result for lobster2/packet-arrays on revision 3.
+
+**Proof.** Every expected value was derived twice and the two agree. Through the scorer: BASE is fail;
+the reference is pass on every scored case and on every calibration case; every hand mutant is fail on a
+named scored case. The receipts are kept with the private referee.

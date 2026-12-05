@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-next-pin-public-ledgers-development-source",
- "digest": "c670b7c4de3224a7ccd8ef06540cf0faf125c0c576d9a66e5552d069a05508ae",
+ "digest": "33152cf0d6184f620ca211f0c81d49f6e1ad9ac7eb5a318d6ef5b481c34c0849",
  "version": "next-pin-public-ledgers-development-source",
  "scoring_sha256": "8dc33ad5b42ae9ef10106adc9fc7cc45659140b1de644af06380d4c5b4247674",
  "cards": [
@@ -881,10 +881,10 @@
    "card": "lobster2/packet-arrays",
    "slot": "p07-packet-arrays",
    "base": "c2b8f453befb1d5562d376f4b4ba9e9990889b04",
-   "revision": 3,
+   "revision": 4,
    "brief_sha256": "0fd51c9633e7aca3e699502d070e94fbe30a75eb5a1ecaa0f60a775f6c18cc05",
    "cases_sha256": "c6954ac45f592ab8caf84947a36f2b051035755737ef8a838b8213dfd4b80ccc",
-   "pinned_cases_sha256": "fddc50fc33337ffc328e5f9dd1bab1048ede7a5eec726f916ad0a1e2da2c518a"
+   "pinned_cases_sha256": "e91bb17ec823a224fa84cdbc3544149b7b3af093e9f2867d86c20f1ce2808751"
   },
   {
    "card": "lobster2/packet-structs-and-unions",
