@@ -292,7 +292,8 @@ def p08_tokens(req):
         return [op, layout, item["lead"], str(int(item["flag"])), item["a"], item["b"], item["tail"]]
     union = item["u"]
     tag = union["tag"]
-    if tag in ("0", "3"):  # 3 is the reserved tag with no arm: the driver's writer refuses it
+    # The reserved tag has no arm. Pass it to the codec to decide the writer refusal.
+    if tag in ("0", "3"):
         arm = "0"
     elif tag == "1":
         arm = union["narrow"]["n"]
