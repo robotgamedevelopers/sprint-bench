@@ -5,7 +5,7 @@ slot: p01-const-enum-flags
 base: 62c698bc9e6abc31ea0cc1cc9caa978d88577beb
 schema: https://github.com/mas-bandwidth/schema
 revision: 3
-cases_sha256: add56a12a80d4cd0e7f0cb4bb9d3ddc1236ea15d353ba257a27144a8313c9cd6
+cases_sha256: 5369e8beae9ae98963ee670a9d1b0aadfb4b3182ff3c08b61192cde86a9ac68f
 canary: sprint-cards-3f84e11e-71cd-4350-8b9c-71ccb2cf5dc6
 proven: A card counts as proven when its public gate (DONE-WHEN) and the referee both fail on the unmodified BASE tree, and a genuine implementation written from this brief alone makes both pass. The bodies of proven cards are published unchanged.
 ---
