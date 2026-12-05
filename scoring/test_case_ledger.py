@@ -20,6 +20,7 @@ class LedgerTest(unittest.TestCase):
             d = root / "scoring"
             shutil.copytree(panel.ROOT / "scoring", d)
             shutil.copytree(panel.ROOT / "cards", root / "cards")
+            shutil.copytree(panel.ROOT / "incoming", root / "incoming")
             slot = "p04-floats-compressed"
             shared = d / "cases" / (slot + ".jsonl")
             separate = shared.parent / "goose2" / shared.name
@@ -134,7 +135,7 @@ class PinnedDigestIdentityTest(unittest.TestCase):
     the card's panel row and the panel digest change; put it back and they return."""
 
     def digest_with(self, declared):
-        card = panel.ROOT / "cards" / "python2" / "ranged-integers.md"
+        card = panel.ROOT / "incoming" / "python2" / "ranged-integers.md"
         original = card.read_bytes()
         front, body = original[4:].split(b"\n---\n", 1)
         lines = [l for l in front.split(b"\n") if not l.startswith(b"cases_sha256: ")]

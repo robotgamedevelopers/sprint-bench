@@ -927,7 +927,7 @@ class HarnessFailureTest(unittest.TestCase):
     def run_one(self, command):
         import argparse
         import bench
-        card = panel.ROOT / "cards" / "python2" / "ranged-integers.md"
+        card = panel.ROOT / "incoming" / "python2" / "ranged-integers.md"
         args = argparse.Namespace(harness_command=command, card_timeout=60, keep_candidates="")
         scored = []
         real = (run_card.schema_export, run_card.score_candidate, toolchains.hold_reason)
@@ -988,10 +988,11 @@ class PanelTest(unittest.TestCase):
         self.assertEqual(panel.verify(), "", "panel.json is stale: python3 scoring/panel.py write <new version>")
 
     def test_every_card_is_listed_once(self):
-        cards = [c["card"] for c in panel.load()["cards"]]
+        import catalog
+        cards = [(c["catalog"], c["card"]) for c in panel.load()["cards"]]
         self.assertEqual(len(cards), len(set(cards)))
-        root = panel.ROOT / "cards"
-        files = {p.relative_to(root).with_suffix("").as_posix() for p in root.rglob("*.md")}
+        files = {(where, catalog.card_name(p, panel.ROOT)) for where in catalog.roots(panel.ROOT)
+                 for p in catalog.card_files(where, panel.ROOT)}
         self.assertEqual(set(cards), files)
 
     # --- review finding 4: the stored rows are checked, not only the stored digest
@@ -1066,7 +1067,7 @@ class FinalReceiptTest(unittest.TestCase):
         from unittest.mock import patch
 
         card = "cpp2/integer-bits"
-        meta = run_card.parse_card(panel.ROOT / "cards" / (card + ".md"))
+        meta = run_card.parse_card(panel.ROOT / "incoming" / (card + ".md"))
         names = run_card.gate_tests(meta["done_when"])
         gate_output = "\n".join(f"--- {gate_result}: {name} (0.1s)" for name in names)
         gate = run_card.subprocess.CompletedProcess([], int(gate_result == "FAIL"), gate_output.encode(), b"")

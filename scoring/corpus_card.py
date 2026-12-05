@@ -15,8 +15,10 @@ the manifest's BASE; the owned files are in the base and are the brief's PATHS; 
 corpus gate; the base carries NOTICE.md and its licence line; the referee spec is for the same
 card (canary) and needs nothing this scorer does not run (an interactor, a pinned dataset file).
 
-It writes cards/corpus/<language>/<card>.md (front matter, then BRIEF.md byte for byte) and
-cards/corpus/<language>/<card>.base/. Run `python3 scoring/panel.py write <version>` after.
+It writes incoming/corpus/<language>/<card>.md (front matter, then BRIEF.md byte for byte) and
+incoming/corpus/<language>/<card>.base/: a new card is an unproven candidate. --catalog cards puts
+it in cards/ (READY), only for a card on the admission ledger. Run `python3 scoring/panel.py write
+<version>` after.
 """
 from __future__ import annotations
 
@@ -60,7 +62,7 @@ def field(text: str, name: str) -> str:
     return m.group(1).strip()
 
 
-def build(row: dict, exports: Path, private: Path, revision: int) -> tuple[Path, str]:
+def build(row: dict, exports: Path, private: Path, revision: int, catalog: str = "incoming") -> tuple[Path, str]:
     card = row["card"]
     src = exports / card
     brief = (src / "BRIEF.md").read_bytes()
@@ -98,9 +100,9 @@ def build(row: dict, exports: Path, private: Path, revision: int) -> tuple[Path,
     meta = {"family": "corpus", "slot": card, "language": lang, "corpus_language": corpus_lang,
             "revision": str(revision), "base": row["base"], "base_files_sha256": C.files_sha256(files),
             "cases_sha256": C.sha(referee), "owned": owned, "licence": licence.group(1).strip(),
-            "notice": f"cards/corpus/{lang}/{card}.base/NOTICE.md"}
+            "notice": f"{catalog}/corpus/{lang}/{card}.base/NOTICE.md"}
     C.validate(meta)
-    dest = ROOT / "cards" / "corpus" / lang
+    dest = ROOT / catalog / "corpus" / lang
     dest.mkdir(parents=True, exist_ok=True)
     out = dest / (card + ".base")
     if out.exists():
@@ -118,6 +120,9 @@ def main(argv) -> int:
     ap.add_argument("--manifest", type=Path, required=True)
     ap.add_argument("--referee-store", type=Path, required=True)
     ap.add_argument("--revision", type=int, default=1)
+    ap.add_argument("--catalog", choices=["incoming", "cards"], default="incoming",
+                    help="where the card lands: incoming/ (default; a candidate) or cards/ (READY, only for a "
+                         "card on the admission ledger)")
     ap.add_argument("cards", nargs="*")
     a = ap.parse_args(argv)
     rows = json.loads(a.manifest.read_text())
@@ -126,7 +131,7 @@ def main(argv) -> int:
     refused = 0
     for row in rows:
         try:
-            md, _ = build(row, a.exports, a.referee_store, a.revision)
+            md, _ = build(row, a.exports, a.referee_store, a.revision, a.catalog)
             print(f"card\t{md.relative_to(ROOT)}")
         except (OSError, ValueError, KeyError, subprocess.CalledProcessError) as exc:
             refused += 1

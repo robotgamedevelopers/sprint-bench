@@ -1,9 +1,10 @@
 """Corpus cards: cards exported by sprint-corpus's cardgen, scored by its vendored judge.
 
-A corpus card is three things (docs/README.md, "Corpus cards"):
+A corpus card is three things (docs/README.md, "Corpus cards"); <catalog> is cards/ (READY) or
+incoming/ (a candidate):
 
-  cards/corpus/<language>/<card>.md       front matter + the export's BRIEF.md, byte for byte
-  cards/corpus/<language>/<card>.base/    the export's base tree (stub, public driver, tests/check.json,
+  <catalog>/corpus/<language>/<card>.md       front matter + the export's BRIEF.md, byte for byte
+  <catalog>/corpus/<language>/<card>.base/    the export's base tree (stub, public driver, tests/check.json,
                                           tests/check.py, NOTICE.md), pinned by base_files_sha256
   $SPRINT_BENCH_CORPUS_REFEREE/<card>/referee.json
                                           the referee spec (held-back cases, referee driver), private,
@@ -67,7 +68,7 @@ def validate(meta) -> None:
 
 
 def base_dir(meta) -> Path:
-    return ROOT / "cards" / "corpus" / meta["language"] / (meta["slot"] + ".base")
+    return Path(meta.get("catalog_root") or ROOT / "cards") / "corpus" / meta["language"] / (meta["slot"] + ".base")
 
 
 def tree_files(tree: Path) -> dict[str, bytes]:

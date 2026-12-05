@@ -1,0 +1,89 @@
+{
+ "canary": "sprint-corpus-a8f61232-336e-4e12-9e2a-18244965aaf9",
+ "language": "python",
+ "toolchain": [
+  {
+   "cmd": [
+    "python3",
+    "--version"
+   ],
+   "min": "3.11"
+  }
+ ],
+ "env": {
+  "PYTHONDONTWRITEBYTECODE": "1"
+ },
+ "build": [
+  [
+   "python3",
+   "-I",
+   "-B",
+   "-c",
+   "import ast, sys; ast.parse(open(sys.argv[1]).read(), sys.argv[1])",
+   "293.py"
+  ]
+ ],
+ "run": [
+  "python3",
+  "-I",
+  "-B",
+  "tests/gate_driver.py"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "otherside_rightangle",
+    "params": [
+     {
+      "name": "w",
+      "type": "int"
+     },
+     {
+      "name": "h",
+      "type": "int"
+     }
+    ],
+    "returns": "float",
+    "compare": "float",
+    "tolerance": 0.0001,
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "otherside_rightangle",
+   "args": [
+    7,
+    8
+   ],
+   "expected": {
+    "value": 10.63014581273465
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "otherside_rightangle",
+   "args": [
+    3,
+    4
+   ],
+   "expected": {
+    "value": 5.0
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "otherside_rightangle",
+   "args": [
+    7,
+    15
+   ],
+   "expected": {
+    "value": 16.55294535724685
+   }
+  }
+ ]
+}

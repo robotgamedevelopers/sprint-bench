@@ -1,0 +1,322 @@
+{
+ "canary": "sprint-corpus-2f7ed77c-ce2d-421d-9b37-58104bc22291",
+ "language": "python",
+ "toolchain": [
+  {
+   "cmd": [
+    "python3",
+    "--version"
+   ],
+   "min": "3.11"
+  }
+ ],
+ "env": {
+  "PYTHONDONTWRITEBYTECODE": "1"
+ },
+ "build": [
+  [
+   "python3",
+   "-I",
+   "-B",
+   "-c",
+   "import ast, sys; ast.parse(open(sys.argv[1]).read(), sys.argv[1])",
+   "139.py"
+  ]
+ ],
+ "run": [
+  "python3",
+  "-I",
+  "-B",
+  "tests/gate_driver.py"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "circle_circumference",
+    "params": [
+     {
+      "name": "r",
+      "type": "int"
+     }
+    ],
+    "returns": "float",
+    "compare": "float",
+    "tolerance": 0.0001,
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "circle_circumference",
+   "args": [
+    10
+   ],
+   "expected": {
+    "value": 62.83185307179586
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "circle_circumference",
+   "args": [
+    5
+   ],
+   "expected": {
+    "value": 31.41592653589793
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "circle_circumference",
+   "args": [
+    4
+   ],
+   "expected": {
+    "value": 25.132741228718345
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "circle_circumference",
+   "args": [
+    82
+   ],
+   "expected": {
+    "value": 515.221195188726
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "circle_circumference",
+   "args": [
+    41
+   ],
+   "expected": {
+    "value": 257.610597594363
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "circle_circumference",
+   "args": [
+    87
+   ],
+   "expected": {
+    "value": 546.637121724624
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "circle_circumference",
+   "args": [
+    29
+   ],
+   "expected": {
+    "value": 182.212373908208
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "circle_circumference",
+   "args": [
+    58
+   ],
+   "expected": {
+    "value": 364.424747816416
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "circle_circumference",
+   "args": [
+    70
+   ],
+   "expected": {
+    "value": 439.822971502571
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "circle_circumference",
+   "args": [
+    3
+   ],
+   "expected": {
+    "value": 18.84955592153876
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "circle_circumference",
+   "args": [
+    51
+   ],
+   "expected": {
+    "value": 320.4424506661589
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "circle_circumference",
+   "args": [
+    50
+   ],
+   "expected": {
+    "value": 314.1592653589793
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "circle_circumference",
+   "args": [
+    49
+   ],
+   "expected": {
+    "value": 307.8760800517997
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "circle_circumference",
+   "args": [
+    52
+   ],
+   "expected": {
+    "value": 326.7256359733385
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "circle_circumference",
+   "args": [
+    78
+   ],
+   "expected": {
+    "value": 490.0884539600077
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "circle_circumference",
+   "args": [
+    15
+   ],
+   "expected": {
+    "value": 94.24777960769379
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "circle_circumference",
+   "args": [
+    14
+   ],
+   "expected": {
+    "value": 87.96459430051421
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "circle_circumference",
+   "args": [
+    53
+   ],
+   "expected": {
+    "value": 333.0088212805181
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "circle_circumference",
+   "args": [
+    76
+   ],
+   "expected": {
+    "value": 477.5220833456485
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "circle_circumference",
+   "args": [
+    80
+   ],
+   "expected": {
+    "value": 502.6548245743669
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "circle_circumference",
+   "args": [
+    83
+   ],
+   "expected": {
+    "value": 521.5043804959057
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "circle_circumference",
+   "args": [
+    43
+   ],
+   "expected": {
+    "value": 270.1769682087222
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "circle_circumference",
+   "args": [
+    13
+   ],
+   "expected": {
+    "value": 81.68140899333463
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "circle_circumference",
+   "args": [
+    85
+   ],
+   "expected": {
+    "value": 534.0707511102648
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "circle_circumference",
+   "args": [
+    47
+   ],
+   "expected": {
+    "value": 295.3097094374406
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "circle_circumference",
+   "args": [
+    84
+   ],
+   "expected": {
+    "value": 527.7875658030853
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "circle_circumference",
+   "args": [
+    45
+   ],
+   "expected": {
+    "value": 282.7433388230814
+   }
+  }
+ ]
+}
