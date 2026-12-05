@@ -9,7 +9,7 @@ base_files_sha256: bf76499ae822c421112182f91b7be4c07b2ff205884aceee057c2707e0416
 cases_sha256: 8f51e68445d5ebe6bdcf5d5f7bab46ca323a757256984417e76ebabd345fffa5
 owned: main.go
 licence: CC-BY-SA-4.0
-notice: cards/corpus/go2/bapc-2022-bellevue-go.base/NOTICE.md
+notice: incoming/corpus/go2/bapc-2022-bellevue-go.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.go

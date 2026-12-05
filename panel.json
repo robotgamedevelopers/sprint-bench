@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-launch-wave8-contests",
- "digest": "c6a7867cd54584d097cc486dd85f2d8633a3f3a4d7e37a615830f38a763b5c55",
- "version": "launch-wave8-contests",
+ "panel": "sprint-bench-panel-hold-go-bellevue",
+ "digest": "442e5c6ed4190c379827a124b18e916187546a2c14418d3310704edbac77650a",
+ "version": "hold-go-bellevue",
  "scoring_sha256": "05174faa7e4f14cbbcca75f071535404969e33ad8b28244938f5ce7d90182723",
  "cards": [
   {
@@ -258,7 +258,7 @@
    "base_files_sha256": "bf76499ae822c421112182f91b7be4c07b2ff205884aceee057c2707e04167d1",
    "owned": "main.go",
    "family": "corpus",
-   "catalog": "ready"
+   "catalog": "incoming"
   },
   {
    "card": "corpus/go2/ex-basics-monitor-rush-go",
@@ -2926,7 +2926,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-launch-six-native-readbacks",
-  "digest": "454343646ee1479aa71792a7960b15d6423e2a6056dd52d7e9f43e1a819def7e"
+  "panel": "sprint-bench-panel-launch-wave8-contests",
+  "digest": "c6a7867cd54584d097cc486dd85f2d8633a3f3a4d7e37a615830f38a763b5c55"
  }
 }
