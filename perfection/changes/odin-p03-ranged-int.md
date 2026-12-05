@@ -68,3 +68,30 @@ Through `./run.sh --diagnose odin/ranged-integers <solution>` on this revision (
   reply controls (silent exit, reply written twice) are inert on this card and scored pass: they hook
   `run_p03`, which this slot's driver never calls. The reply is printed by the driver, outside the
   submission, so a submission cannot leave it out or double it.
+
+## odin/ranged-integers: revision 3
+
+**Root cause.** The revision-2 case ledger was published by mistake, so its cases no longer test
+anything a solver could not have read.
+
+**The fix.** A fresh ledger of 68 cases, kept with the private referee and pinned by the card's
+`cases_sha256`. It covers the same classes as before with new ranges and values (whole-packet decode
+and encode at both ends of a range, power-of-two spans, a span above 2^32, the full 64-bit span and a
+span of 2^63, singletons, `out` at exactly its length, one byte short and empty, and the two-field form
+with a field at a nonzero cursor), and every refusal the brief names on each side: an offset above the
+span, a truncated packet, a trailing byte, nonzero padding, a non-empty singleton packet, a zero-bit read
+on a failed stream, values below and above the range, a short `out`, and a refused lead or field write.
+It shares no request with the revision-2 ledger or with any other ledger of this slot ever published.
+The brief and the driver are unchanged.
+
+**What it voids.** Every result for odin/ranged-integers on revision 2.
+
+**Proof.** Every expected value was derived twice and the two agree: two models written apart from the
+spec at BASE, and a reference implementation through the scorer. Through the scorer: BASE is fail; the
+reference is pass on every case; every hand mutant of the earlier review (wrong bit widths, a lost signed
+compare, a clamped or wrongly named read refusal, a zero-bit read on a failed stream, a missing or partial
+packet end, swapped 32-bit groups, a write that moves the cursor before its range check, bits counted
+with the padding, hard-coded ranges, an `out` capacity check that answers wrongly) is fail with a named
+case. Two more mutants, an `encode_p03` that ignores the capacity of `out` and one that writes in place
+into `out`, stop on a bounds-check trap on the capacity cases; a trap is a hold by the scorer's rule, so
+neither can pass. The receipts are kept with the private referee.
