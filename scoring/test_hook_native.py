@@ -34,6 +34,8 @@ class Contracts(unittest.TestCase):
             for slot in hook_native.REGISTERED_SLOTS:
                 self.assertTrue(hook_native.applies(lang, slot), (lang, slot))
         self.assertTrue(hook_native.applies("odin", "p03-ranged-int"))
+        self.assertTrue(hook_native.applies("odin", "p02-int-bits"))
+        self.assertTrue(hook_native.applies("zig", "p02-int-bits"))
         for pair in IR_HELPERS + [("zig", "p06-strings-bytes"), ("odin", "p04-floats-compressed"), ("go2", "p03-ranged-int")]:
             self.assertFalse(hook_native.applies(*pair), pair)
             with self.assertRaises(ValueError):
@@ -57,6 +59,15 @@ class Contracts(unittest.TestCase):
         _, odin = hook_native.sources("odin", "p03-ranged-int")[0]
         self.assertIn('emitRangedInt(&ir.Unit{Package: "probe"}) == nil', odin)
         self.assertIn("emitRangedInt(nil) != nil", odin)
+        for lang in ("odin", "zig"):
+            (_, pkg), (_, main) = hook_native.sources(lang, "p02-int-bits")
+            self.assertTrue(pkg.startswith(f"package {lang}\n"))
+            self.assertIn('import "github.com/mas-bandwidth/schema/v3/ir"', pkg)
+            self.assertIn('emitIntBits(&ir.Unit{Package: "probe"}) == nil', pkg)
+            self.assertIn("emitIntBits(nil) != nil", pkg)
+            self.assertNotIn("emitRangedInt", pkg)
+            self.assertIn("recover()", pkg)
+            self.assertIn(f'"github.com/mas-bandwidth/schema/v3/internal/codegen/{lang}"', main)
 
     def test_expected_and_hook_rows(self):
         self.assertEqual(hook_native.expected("c2", "p01-const-enum-flags"),
@@ -66,6 +77,10 @@ class Contracts(unittest.TestCase):
         self.assertEqual(hook_native.hook_rows("cpp2", "p02-int-bits"), [{
             "request": {"v": 1, "slot": "p02-int-bits", "op": hook_native.OP, "params": {}, "input": {}},
             "expected": {"ok": True, "value": {"registered": True, "returned_success": True}}}])
+        for lang in ("odin", "zig"):
+            self.assertEqual(hook_native.hook_rows(lang, "p02-int-bits"), [{
+                "request": {"v": 1, "slot": "p02-int-bits", "op": hook_native.OP, "params": {}, "input": {}},
+                "expected": {"ok": True, "value": {"returned_success": True, "nil_unit_refused": True}}}])
 
     def test_case_list_appends_the_hook_case_once(self):
         import hook_cases
@@ -107,6 +122,24 @@ class Recipes(unittest.TestCase):
             self.assertNotIn("hook", trial_native.recipe("odin", slot, ROOT)[0][2])
         for slot in ("p04-floats-compressed", "t07-table-fixed-counted-arrays", "p06-strings-bytes"):
             self.assertNotIn(hook_native.OP, " ".join(trial_native.recipe("zig", slot, ROOT)[1]))
+
+    def test_trial_native_p02_hooks(self):
+        for lang in ("odin", "zig"):
+            build, launch = trial_native.recipe(lang, "p02-int-bits", ROOT)
+            self.assertEqual(build[7:], [text for _, text in hook_native.sources(lang, "p02-int-bits")])
+            self.assertIn('printf \'%s\' "$4" > hook_observer_pkg.go.txt', build[2])
+            self.assertIn(f"go build -tags schema_leg_{lang} -overlay", build[2])
+            self.assertEqual(launch[4:8], ["p02-int-bits", hook_native.OP, "./.trial-hook/inspect", "/bin/sh"])
+            # every other request still runs the card's own driver on the raw request
+            self.assertIn('exec ./.trial-native/driver < "$SPRINT_BENCH_REQUEST"', launch[-1])
+
+    def test_case_list_p02_hook_case(self):
+        import hook_cases
+        ledger = ROOT / "cases/p02-int-bits.jsonl"
+        for lang in ("odin", "zig"):
+            cases = hook_cases.case_list(lang, "p02-int-bits", ledger)
+            self.assertEqual([c.id for c in cases if c.source == "hook"], ["case-hook-0"])
+            self.assertEqual(cases[-1].expected["value"], {"returned_success": True, "nil_unit_refused": True})
 
 
 class Step(unittest.TestCase):

@@ -24,11 +24,12 @@ THE STANDARD. Never skip when the toolchain is present, weaken an assertion, cla
 THE TASK (p02-int-bits: int bits).
 - Spec: docs/SPEC.md §4.3, §4.6; PACKET-WIRE-ALGORITHM §1.1, §1.4, §2.4.
 - bits(N): PUT_VALUE(value,N), N in [1,64]; wider than 32 splits low-32 first.
-- bare intN/uintN: exactly N raw bits; signed casts to same-width unsigned first (sign-extension corrupts).
-- bool: one bit. Exhaustion mid-field refuses (bits_read+n <= 8*num_bytes checked first).
-- PUT_BITS/GET_BITS width is [1,32]; degenerate widths emit no call.
+- A `uint` field of width N is exactly N raw bits, like bits(N). Every field is an unsigned value of exactly its width; signed intN and bool fields are not part of this card.
+- Exhaustion mid-field refuses (bits_read+n <= 8*num_bytes checked first).
+- PUT_BITS/GET_BITS width is [1,32]. A field width outside [1,64] is refused, never emitted as a degenerate call.
+- This card supersedes docs/briefs/zig/zig-p02-int-bits.md where they differ.
 - Hooks to fill in:
-  1. `internal/codegen/zig/slot_p02-int-bits.go`: `emitIntBits(u *ir.Unit) error` — emit this construct for the generated Zig surface.
+  1. `internal/codegen/zig/slot_p02-int-bits.go`: `emitIntBits(u *ir.Unit) error`: return nil for a non-nil unit (the runtime carries the construct) and an error for a nil unit. The referee calls it under this package and scores both returns; your test calls it too.
   2. `internal/codegen/zig/runtime/slot_p02-int-bits.zig`: the pre-wired entry point (`pub fn run`, exactly as the stub names it) — implement the runtime surface for this construct over the foundation runtime in internal/codegen/zig/runtime.
 - Shared corpus vectors to execute via `Run` (zig test) in `slot_p02-int-bits_test.go`:
   - Positive round-trip (decode -> verify fields -> re-encode byte-identical): examples/Wire.schema (bits 9/33/64); testdata/wire/probebits.bin/.bits (the `ProbeBits` type in examples/Wire.schema); testdata/wire/bench_bits.bin/.bits.
@@ -39,8 +40,10 @@ THE TASK (p02-int-bits: int bits).
   - NegativeControl (`TestSlot_Zig_P02IntBitsNegativeControl`): Truncate probebits by one byte in temp copy; reads past the end must refuse. Do it in a `t.TempDir()` copy and require failure.
 
 TRIAL DRIVER CONTRACT (TRUSTED DRIVER SURFACE).
-- In `internal/codegen/zig/runtime/slot_p02-int-bits.zig`, the referee compiles `pub fn main() !void { try @import("slot_p02-int-bits.zig").run(); }` and feeds one UTF-8 JSON request line on stdin (`{"v":1,"slot":"p02-int-bits","op":"decode"|"encode","params":{"schema":{"type":"ProbeBits","fields":[{"name":...,"kind":...,"width":"<dec>"},...]}},"input":...}`), expecting one JSON line on stdout.
-- On `decode`, parse `input.bytes` (lowercase hex), read each field width in LSB-first bit order, verify exact byte count and zero high padding bits (`{"ok":false,"reason":"wire"}` on mismatch), and print `{"ok":true,"value":{<name>:"<unsigned dec>",...}}`. On `encode`, parse each decimal field in `input` (`{"ok":false,"reason":"range"}` if outside `width` bits), pack LSB-first, and print `{"ok":true,"value":{"bytes":"<lowercase hex>","bits":<total_bits>}}`.
+- In `internal/codegen/zig/runtime/slot_p02-int-bits.zig`, the referee compiles `pub fn main() !void { try @import("slot_p02-int-bits.zig").run(); }` and feeds one UTF-8 JSON request line on stdin (`{"v":1,"slot":"p02-int-bits","op":"decode"|"encode","params":{"schema":{"type":"<type name>","fields":[{"name":...,"kind":...,"width":"<dec>"},...]}},"input":...}`), expecting one JSON line on stdout. `kind` is `bits` or `uint` and is informational: it does not change the answer.
+- On `decode`, parse `input.bytes` (lowercase hex), read each field width in LSB-first bit order, verify exact byte count and zero high padding bits (`{"ok":false,"reason":"wire"}` on mismatch), and print `{"ok":true,"value":{<name>:"<unsigned dec>",...}}`. On `encode`, parse each decimal field in `input` (`{"ok":false,"reason":"range"}` if outside `width` bits): a value is one or more ASCII digits `0-9`, leading zeros allowed and not changing the number; empty text, a sign, any other character, or a number at or above 2^width refuses `range`. Then pack LSB-first, and print `{"ok":true,"value":{"bytes":"<lowercase hex>","bits":<total_bits>}}`.
+- A field `width` outside [1,64] refuses `{"ok":false,"reason":"range"}` on both `decode` and `encode`, before any input is read.
+- When `params.value_list` is `true`, the `encode` input is `{"values":["<dec>",...]}` instead: one value per field, in field order; a count different from the number of fields refuses `{"ok":false,"reason":"range"}`.
 
 PUBLIC TEXT. Describe the technical change only; never name people, hosts, or internal tools. Open no PR; never rebase or force-push.
 

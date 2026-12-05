@@ -9,8 +9,9 @@ BASE package, and reports typed metadata about the result:
 - registered-success with a stipulated return (rust2): {"registered",
   "returned_success", "nil_files"}: the hook, called on a unit, returned a nil
   error and a nil output map. An empty hook is the contracted result.
-- typed-hook-return (odin p03): {"returned_success", "nil_unit_refused"}:
-  emitRangedInt returned nil for a non-nil unit and an error for a nil unit.
+- typed-hook-return (odin p03, odin p02, zig p02): {"returned_success",
+  "nil_unit_refused"}: the brief's emitter hook (TYPED_RETURN names it)
+  returned nil for a non-nil unit and an error for a nil unit.
 
 The build phase runs the card's normal build, then compiles an observer: a
 probe file added to the package with `go build -overlay` (it replaces any
@@ -47,8 +48,12 @@ REGISTERED_SLOTS = frozenset({
     "t01-table-scalars", "t04-table-strings-bytes",
 })
 REGISTERED_LANGS = frozenset({"c2", "cpp2", "rust2"})
-# (lang, slot) pairs with a typed-hook-return contract.
-TYPED_RETURN = frozenset({("odin", "p03-ranged-int")})
+# (lang, slot) pairs with a typed-hook-return contract, and the hook each brief names.
+TYPED_RETURN = {
+    ("odin", "p03-ranged-int"): "emitRangedInt",
+    ("odin", "p02-int-bits"): "emitIntBits",
+    ("zig", "p02-int-bits"): "emitIntBits",
+}
 
 
 def applies(lang: str, slot: str) -> bool:
@@ -62,7 +67,7 @@ def _check(lang, slot):
 
 def keys(lang: str, slot: str) -> tuple[str, ...]:
     _check(lang, slot)
-    if lang == "odin":
+    if (lang, slot) in TYPED_RETURN:
         return ("returned_success", "nil_unit_refused")
     if lang == "rust2":
         return ("registered", "returned_success", "nil_files")
@@ -82,7 +87,8 @@ def hook_rows(lang: str, slot: str) -> list[dict]:
 
 def _package_observer(lang: str, slot: str) -> str:
     _check(lang, slot)
-    needs_ir = lang in ("rust2", "odin")
+    typed = TYPED_RETURN.get((lang, slot))
+    needs_ir = lang == "rust2" or typed is not None
     out = [f"package {lang}", ""]
     if needs_ir:
         out += [f'import "{MODULE}/ir"', ""]
@@ -91,9 +97,9 @@ def _package_observer(lang: str, slot: str) -> str:
     out.append("\tobservation = map[string]bool{" + ", ".join(f'"{k}": false' for k in keys(lang, slot)) + "}")
     # A hook that panics did not return success: the observation stays as filled so far.
     out += ["\tdefer func() { _ = recover() }()"]
-    if lang == "odin":
-        out += ['\tobservation["returned_success"] = emitRangedInt(&ir.Unit{Package: "probe"}) == nil',
-                '\tobservation["nil_unit_refused"] = emitRangedInt(nil) != nil']
+    if typed is not None:
+        out += [f'\tobservation["returned_success"] = {typed}(&ir.Unit{{Package: "probe"}}) == nil',
+                f'\tobservation["nil_unit_refused"] = {typed}(nil) != nil']
     else:
         lookup = f'slotHookFor("{slot}")' if lang == "c2" else f'slotHooks["{slot}"]'
         out += [f"\thook, present := {lookup}",

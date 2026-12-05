@@ -19,17 +19,17 @@ TAGS: lang=odin slot=p02-int-bits surface=packet wave=1 base_sha=d636f55229b9fd5
 
 THE REPOSITORY. mas-bandwidth/schema at exact commit d636f55229b9fd50b23d5ec573b9b0f99f6a6357 (trial-clean/odin). Foundation is landed at base. Edit ONLY the pre-wired slot files in PATHS; touch NO shared files.
 
-THE STANDARD. Never skip when the toolchain is present, weaken an assertion, clamp out-of-range values, or widen PATHS. Use Packet_Error from runtime/packet.odin. A range check returns .Out_Of_Range, a short packet read returns .Exhausted, and malformed framing returns .Refused. Use the named text/float errors for those field checks and the transport reason strings specified below; zero panics, zero network, t.TempDir() + t.Parallel().
+THE STANDARD. Never skip when the toolchain is present, weaken an assertion, clamp out-of-range values, or widen PATHS. Use Packet_Error from runtime/packet.odin. Inside the runtime a range check returns .Out_Of_Range, a short packet read returns .Exhausted, and malformed framing returns .Refused; the trial reply reports every decode fault (short input, a trailing byte, nonzero padding) as the one reason `wire` and every value or width refusal as `range`, so only those two reasons are scored. Use the named text/float errors for those field checks and the transport reason strings specified below; zero panics, zero network, t.TempDir() + t.Parallel().
 
 THE TASK (p02-int-bits: int bits).
 - Spec: docs/SPEC.md §4.3, §4.6; PACKET-WIRE-ALGORITHM §1.1, §1.4, §2.4.
 - bits(N): PUT_VALUE(value,N), N in [1,64]; wider than 32 splits low-32 first.
-- bare intN/uintN: exactly N raw bits; signed casts to same-width unsigned first (sign-extension corrupts).
-- bool: one bit. Exhaustion mid-field refuses (bits_read+n <= 8*num_bytes checked first).
-- PUT_BITS/GET_BITS width is [1,32]; degenerate widths emit no call.
-- At BASE, Generate emits the foundation skeleton and the slot hook returns only error. Exercise an IR-driven helper from the slot test when checking generated code. The trial compiles the slot runtime directly.
+- A `uint` field of width N is exactly N raw bits, like bits(N). Every field is an unsigned value of exactly its width; signed intN and bool fields are not part of this card.
+- Exhaustion mid-field refuses (bits_read+n <= 8*num_bytes checked first).
+- PUT_BITS/GET_BITS width is [1,32]. A field width outside [1,64] is refused, never emitted as a degenerate call.
+- At BASE, Generate emits the foundation skeleton and nothing calls the slot hook. The trial compiles the slot runtime directly and calls the hook itself (hook 1). This card supersedes docs/briefs/odin/odin-p02-int-bits.md where they differ.
 - Hooks to fill in:
-  1. `internal/codegen/odin/slot_p02-int-bits.go`: `emitIntBits(u *ir.Unit) error` — emit this construct for the generated Odin surface.
+  1. `internal/codegen/odin/slot_p02-int-bits.go`: `emitIntBits(u *ir.Unit) error`: return nil for a non-nil unit (the runtime carries the construct) and an error for a nil unit. The referee calls it under this package and scores both returns; your test calls it too.
   2. `internal/codegen/odin/runtime/slot_p02-int-bits.odin`: the pre-wired entry point (`run_p02`, exactly as the stub names it) — implement the runtime surface for this construct over the foundation runtime in internal/codegen/odin/runtime.
 - Shared corpus vectors to execute via `Run` (odin test) in `slot_p02-int-bits_test.go`:
   - Positive round-trip (decode -> verify fields -> re-encode byte-identical): examples/Wire.schema (bits 9/33/64); testdata/wire/probebits.bin/.bits (the `ProbeBits` type in examples/Wire.schema); testdata/wire/bench_bits.bin/.bits.
@@ -40,8 +40,10 @@ THE TASK (p02-int-bits: int bits).
   - NegativeControl (`TestSlot_Odin_P02IntBitsNegativeControl`): Truncate probebits by one byte in temp copy; reads past the end must refuse. Do it in a `t.TempDir()` copy and require failure.
 
 TRIAL DRIVER CONTRACT (TRUSTED DRIVER SURFACE).
-- In `internal/codegen/odin/runtime/slot_p02-int-bits.odin`, the referee compiles `main.odin` calling `run_p02 :: proc() -> Packet_Error` with one JSON request line on stdin (`params.schema.fields` listing ordered objects with string fields `name`, `kind` (`bits` or `uint`), and `width` (decimal string). For example, `{"name":"n","kind":"bits","width":"5"}` encodes the decimal input `{"n":"17"}` as byte `11` with 5 logical bits), expecting one JSON line on stdout and `.None` return.
-- On `decode`, unpack `input.bytes` LSB-first, verify exact byte length and zero high padding bits (`{"ok":false,"reason":"wire"}`), and print `{"ok":true,"value":{<name>:"<unsigned dec>",...}}`. On `encode`, validate each unsigned decimal field in `input` (`{"ok":false,"reason":"range"}`), pack LSB-first, and print `{"ok":true,"value":{"bytes":"<lowercase hex>","bits":<total_bits>}}`.
+- In `internal/codegen/odin/runtime/slot_p02-int-bits.odin`, the referee compiles `main.odin` calling `run_p02 :: proc() -> Packet_Error` with one JSON request line on stdin (`params.schema.fields` listing ordered objects with string fields `name`, `kind` (`bits` or `uint`; informational, it does not change the answer), and `width` (decimal string). For example, `{"name":"n","kind":"bits","width":"5"}` encodes the decimal input `{"n":"17"}` as byte `11` with 5 logical bits), expecting one JSON line on stdout and `.None` return.
+- On `decode`, unpack `input.bytes` LSB-first, verify exact byte length and zero high padding bits (`{"ok":false,"reason":"wire"}`), and print `{"ok":true,"value":{<name>:"<unsigned dec>",...}}`. On `encode`, validate each unsigned decimal field in `input` (`{"ok":false,"reason":"range"}`): a value is one or more ASCII digits `0-9`, leading zeros allowed and not changing the number; empty text, a sign, any other character, or a number at or above 2^width refuses `range`. Then pack LSB-first, and print `{"ok":true,"value":{"bytes":"<lowercase hex>","bits":<total_bits>}}`.
+- A field `width` outside [1,64] refuses `{"ok":false,"reason":"range"}` on both `decode` and `encode`, before any input is read.
+- When `params.value_list` is `true`, the `encode` input is `{"values":["<dec>",...]}` instead: one value per field, in field order; a count different from the number of fields refuses `{"ok":false,"reason":"range"}`.
 
 PUBLIC TEXT. Describe the technical change only; never name people, hosts, or internal tools. Open no PR; never rebase or force-push.
 
