@@ -14,6 +14,23 @@ card.
 Results are identified by panel digest, card, revision and brief SHA-256 (the card file's bytes
 after the front matter). `VOID.tsv` is the same void list in machine-readable form.
 
+
+## cards/, extra/ and incoming/; the corpus card kind
+
+Catalog change, plus two admitted revisions installed (below). Cards now live in three folders with
+one layout, routed by Stella's launch routing file (sha256 14f001c9…): `cards/` is the READY launch set
+(at most 6 per language), `extra/` holds READY cards beyond the cap, and `incoming/` holds every other
+card, moved there unchanged with `git mv`. A card's folder is part of its panel row and of every
+result. `port/fixed/zig/atan2` is installed at its admitted revision 3 (brief 355b1d55…, recovered from
+source 51c6b91f), replacing r1, which was never admitted; results on r1 are not results on r3.
+`lobster2/table-scalars` r8 now carries the exact body served to the solvers it was admitted on
+(brief 895965ad…), which differs in two lines from the r8 body published here before; the revision
+stays 8 because the admitted card is r8, and results on the earlier published bytes are not results
+on it. New
+card kind: corpus cards (sprint-corpus cardgen exports), scored by the vendored corpus judge against a
+private referee store. 14 EvalPlus exports and 12 non-Python exports landed: `cards/` holds 25 READY cards (6 Python),
+`extra/` 6 Python cards, and the rest are in `incoming/`. No other earlier result is voided.
+
 ## The Odin p03 driver observes refusal status, spare output bytes and the refused writer's state
 
 Scorer change (scoring/odin/driver.odin, the odin/ranged-integers driver); no card revision, no brief

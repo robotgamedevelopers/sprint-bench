@@ -27,6 +27,16 @@ source of candidate cards: a large pool with mechanical checks that is
 not itself vetted. A corpus card joins sprint-bench only after it has
 been re-proved, run against real models, and had any defects fixed.
 
+**Three folders.** `cards/` is the launch set: **READY** cards only (machine
+proof, every gauntlet mutant red, three independent blind reads, a
+first-attempt blind Flash pass and a native replay), at most 6 per language;
+25 today. **Headline counts and scores use `cards/`
+only.** `extra/` holds READY cards beyond their language's cap of 6.
+`incoming/` holds **unproven candidates, not ready to use**. `./bench` runs
+`cards/`; `--extra` runs `extra/` alone and `--incoming` runs `incoming/`
+alone, never mixed. Stella's routing file decides which card is in which
+folder (`python3 scoring/route.py ROUTING.tsv`).
+
 ## Run the whole benchmark
 
 Scoring requires Linux with bubblewrap and the card’s toolchain. See the
@@ -36,7 +46,7 @@ Scoring requires Linux with bubblewrap and the card’s toolchain. See the
 ./bench --width 8 --api openai --base-url https://your-endpoint --model your-model
 ```
 
-This fans all 174 cards out at the chosen width against any OpenAI-style
+This fans every READY card out at the chosen width against any OpenAI-style
 (`/v1/chat/completions`) or Anthropic-style (`/v1/messages`) endpoint,
 one agent attempt per card, scores each attempt with the card's gate and
 referee, and prints the per-language table and passing cards per hour.
@@ -47,7 +57,8 @@ loop in minutes.
 ## Score one card
 
 ```sh
-./run.sh cards/python2/ranged-integers.md /path/to/solution
+./run.sh corpus/python2/humaneval-108 /path/to/solution
+./run.sh incoming/python2/ranged-integers /path/to/solution   # a candidate
 ```
 
 A solution is a directory of files at schema-repository-relative paths.

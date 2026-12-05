@@ -18,7 +18,7 @@ class ScriptingHookTests(unittest.TestCase):
     def test_catalog_schedules(self):
         seen = set()
         for lang in hook.EXTENSIONS:
-            for card in (ROOT.parent / "cards" / lang).glob("*.md"):
+            for card in [*(ROOT.parent / "cards" / lang).glob("*.md"), *(ROOT.parent / "incoming" / lang).glob("*.md")]:
                 head = card.read_text().split("---", 2)[1]
                 slot = next(line.split(": ", 1)[1] for line in head.splitlines() if line.startswith("slot: "))
                 self.assertTrue(hook.applies(lang, slot))

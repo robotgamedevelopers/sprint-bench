@@ -57,13 +57,15 @@ def parse_card(path: Path) -> dict:
         raise ValueError(f"{path}: missing front matter")
     front, body = text[4:].split("\n---\n", 1)
     meta = {}
+    import catalog
+    meta_catalog, croot = catalog.of(path, ROOT)
     for line in front.splitlines():
         if ": " in line:
             k, v = line.split(": ", 1)
             meta[k.strip()] = v.strip()
     if meta.get("family") == "policy":
         import policy_adapter
-        if path.parent.resolve() != (ROOT/"cards").resolve() or path.stem != meta.get("slot"):
+        if path.parent.resolve() != croot.resolve() or path.stem != meta.get("slot"):
             raise ValueError("policy card metadata differs from its catalog path")
         meta["card_id"] = path.stem
         policy_adapter.validate(meta)
@@ -71,6 +73,20 @@ def parse_card(path: Path) -> dict:
             raise ValueError("policy task differs from the pinned owned path or gate")
         meta["base_sha"] = meta["base"]
         meta["done_when"] = "sh gate.sh"
+        meta["catalog"] = meta_catalog
+        return meta
+    if meta.get("family") == "corpus":
+        import corpus_adapter
+        corpus_adapter.validate(meta)
+        if (path.parent.name != meta["language"] or path.parent.parent.resolve() != (croot/"corpus").resolve()
+                or path.stem != meta["slot"]):
+            raise ValueError("corpus card metadata differs from its catalog path")
+        if f"PATHS: {meta['owned']}" not in body.splitlines() or f"DONE-WHEN: {corpus_adapter.DONE_WHEN}" not in body.splitlines():
+            raise ValueError("corpus brief differs from its owned paths or gate")
+        meta["card_id"] = f"corpus/{meta['language']}/{meta['slot']}"
+        meta["catalog"], meta["catalog_root"] = meta_catalog, str(croot)
+        meta["base_sha"] = meta["base"]
+        meta["done_when"] = corpus_adapter.DONE_WHEN
         return meta
     base = re.search(r"^BASE: ([0-9a-f]{40})$", body, re.M)
     done = re.search(r"^DONE-WHEN: (.+)$", body, re.M)
@@ -82,7 +98,7 @@ def parse_card(path: Path) -> dict:
     meta["base_sha"] = base.group(1)
     meta["done_when"] = done.group(1)
     if "library" in meta:
-        key = path.relative_to(ROOT / "cards").with_suffix("").parts
+        key = path.relative_to(croot).with_suffix("").parts
         if (key != ("port", meta["library"], meta["language"], meta.get("unit"))
                 or meta["slot"] != f"port-{meta['library']}-{meta['unit']}"):
             raise ValueError("port identity differs from its catalog path")
@@ -91,6 +107,7 @@ def parse_card(path: Path) -> dict:
         if not re.fullmatch(r"[a-f0-9]{64}", meta.get("cases_sha256", "")):
             raise ValueError("port card requires a pinned private ledger")
         meta["card_id"] = "/".join(key)
+    meta["catalog"] = meta_catalog
     return meta
 
 
@@ -98,6 +115,9 @@ def export_card(meta: dict, dest: Path) -> None:
     if meta.get("family") == "policy":
         import policy_adapter
         return policy_adapter.export_base(meta,dest)
+    if meta.get("family") == "corpus":
+        import corpus_adapter
+        return corpus_adapter.export_base(meta, dest)
     if "library" in meta:
         import port_adapter
         port_adapter.export_base(meta, dest)
@@ -436,6 +456,11 @@ def combine(gate: str, referee: str) -> str:
     return "pass" if sides == {"pass"} else "hold"
 
 
+def own_cases(meta: dict) -> bool:
+    """Cards whose adapter reports its own case count and list (no ledger in scoring/cases)."""
+    return "library" in meta or meta.get("family") in ("policy", "corpus")
+
+
 def score_candidate(meta: dict, candidate: Path, diagnose: bool = False,
                     gate_timeout: float | None = 900, referee_timeout: float | None = 1800) -> dict:
     """Run a card's gate and referee on a prepared candidate tree and judge both."""
@@ -445,6 +470,9 @@ def score_candidate(meta: dict, candidate: Path, diagnose: bool = False,
     if meta.get("family") == "policy":
         import policy_adapter
         return policy_adapter.score(meta,candidate,gate_timeout,referee_timeout)
+    if meta.get("family") == "corpus":
+        import corpus_adapter
+        return corpus_adapter.score(meta, candidate, gate_timeout, referee_timeout)
     if "library" in meta:
         import port_adapter
         return port_adapter.score(meta, candidate, gate_timeout, referee_timeout)
@@ -540,18 +568,20 @@ def main() -> int:
         print("usage: run.sh [--diagnose] <card> <solution-dir>", file=sys.stderr)
         return 2
     card_arg, solution_arg = args[0], Path(args[1]).absolute()
+    import catalog
     card_path = Path(card_arg)
     if not card_path.is_file():
-        card_path = ROOT / "cards" / (card_arg if card_arg.endswith(".md") else card_arg + ".md")
+        card_path = catalog.find(card_arg, ROOT) or ROOT / "cards" / (card_arg if card_arg.endswith(".md") else card_arg + ".md")
     if not card_path.is_file() or not solution_arg.is_dir():
         print(f"card {card_path} or solution {solution_arg} not found", file=sys.stderr)
         return 2
     try:
         panel = panel_id()
         resolved = card_path.resolve(strict=True)
-        if (not resolved.is_relative_to(ROOT/"cards") or resolved.suffix != ".md"
-                or card_path.is_symlink() or not any(x["card"] == resolved.relative_to(ROOT/"cards").with_suffix("").as_posix()
-                                                     for x in json.loads((ROOT/"panel.json").read_bytes())["cards"])):
+        where, croot = catalog.of(resolved, ROOT)
+        if (resolved.suffix != ".md" or card_path.is_symlink()
+                or not any(x["card"] == resolved.relative_to(croot).with_suffix("").as_posix() and x.get("catalog") == where
+                           for x in json.loads((ROOT/"panel.json").read_bytes())["cards"])):
             raise ValueError("card does not belong to the verified scorer panel")
         meta = parse_card(resolved)
         lang, slot = meta["language"], meta["slot"]
@@ -572,14 +602,14 @@ def main() -> int:
         scored = score_candidate(meta, candidate, diagnose=diagnose)
         sys.stdout.write(scored["gate_output"][-4000:])
         sys.stdout.write(scored["referee_output"])
-        ledger = None if "library" in meta or meta.get("family") == "policy" else ledger_path(ROOT / "scoring", lang, slot)
+        ledger = None if own_cases(meta) else ledger_path(ROOT / "scoring", lang, slot)
         cases = (sum(1 for line in ledger.read_text().splitlines() if line.strip()) if ledger and ledger.is_file()
                  else scored.get("cases", 0))
         # the one ordered case list the referee judges: the ledger's cases, then the scorer's hook cases
         try:
             sys.path.insert(0, str(ROOT / "scoring" / "tools"))
             import hook_cases
-            if "library" in meta or meta.get("family") == "policy":
+            if own_cases(meta):
                 case_ids = [f"case-{i:04d}" for i in range(cases)]
                 case_list_sha = scored["case_list_sha256"]
             else:
@@ -589,6 +619,7 @@ def main() -> int:
             case_ids, case_list_sha = [], ""
         result = {
             "card": meta.get("card_id", f"{lang}/{card_path.stem}"),
+            "catalog": meta["catalog"],
             "slot": slot,
             "revision": int(meta.get("revision", 1)),
             "base": meta["base_sha"],

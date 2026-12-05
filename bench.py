@@ -45,6 +45,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "scoring"))
+import catalog  # noqa: E402
 import run_card  # noqa: E402
 import toolchains  # noqa: E402
 
@@ -129,12 +130,15 @@ def run_one(args, card_path: Path) -> dict:
     # Three states are kept apart: whether a submission was made (the harness's
     # side), what the gate said and what the referee said (the scorer's side).
     # The verdict is drawn from them; none of them stands in for another.
-    outcome = {"card": meta.get("card_id", f"{lang}/{card_path.stem}"), "slot": slot,
+    outcome = {"card": meta.get("card_id", f"{lang}/{card_path.stem}"), "catalog": meta["catalog"], "slot": slot,
                "revision": int(meta.get("revision", 1)), "passed": False, "verdict": "hold",
                "cause": "", "submission": "none", "harness_exit": None,
                "gate_exit": None, "gate": "not-run", "referee": "not-run", "error": ""}
     limit = args.card_timeout or None  # 0 means no time limit
-    if "library" in meta:
+    if meta.get("family") == "corpus":
+        import corpus_adapter
+        held = corpus_adapter.preflight(meta)
+    elif "library" in meta:
         import port_adapter
         held = port_adapter.preflight(meta)
     elif meta.get("family") == "policy":
@@ -217,6 +221,12 @@ def run_one(args, card_path: Path) -> dict:
     return outcome
 
 
+def table_language(card: str) -> str:
+    """The per-language table's row: a corpus card (corpus/<language>/<card>) counts under its language."""
+    parts = card.split("/")
+    return parts[1] if parts[0] == "corpus" and len(parts) == 3 else parts[0]
+
+
 def summary_counts(results):
     """pass / fail / hold / timeout apart; the fails by named kind; and how many fails are
     mismatches (the only red that is a card-proof witness). Holds and timeouts are never fails."""
@@ -268,22 +278,36 @@ def main() -> int:
     ap.add_argument("--keep-candidates", metavar="DIR", default="",
                     help="copy each attempt's candidate tree to DIR/<language>_<slot> after scoring "
                          "(for ./run.sh --diagnose and referee debugging)")
+    ap.add_argument("--incoming", action="store_true",
+                    help="run the unproven candidate cards in incoming/ instead of the READY cards in "
+                         "cards/ (never both; an incoming score is not a headline score)")
+    ap.add_argument("--extra", action="store_true",
+                    help="run the READY cards in extra/ (beyond each language's cap in cards/) instead "
+                         "of cards/; not a headline score")
     ap.add_argument("--out", default="bench-results.json",
                     help="results file (default bench-results.json)")
     args = ap.parse_args()
     if not args.api_key_env:
         args.api_key_env = "OPENAI_API_KEY" if args.api == "openai" else "ANTHROPIC_API_KEY"
 
-    cards = sorted((ROOT / "cards").rglob("*.md"))
+    # cards/ (READY) by default; incoming/ (unproven candidates) only with --incoming, and then
+    # alone: the two are never mixed into one score
+    if args.incoming and args.extra:
+        print("--incoming and --extra are separate runs: give one", file=sys.stderr)
+        return 2
+    where = catalog.INCOMING if args.incoming else catalog.EXTRA if args.extra else catalog.READY
+    base = catalog.roots(ROOT)[where]
+    cards = catalog.card_files(where, ROOT)
     if args.lang:
         cards = [c for c in cards if run_card.parse_card(c)["language"] == args.lang]
     if args.cards:
         wanted = set(args.cards.split(","))
-        cards = [c for c in cards if c.relative_to(ROOT / "cards").with_suffix("").as_posix() in wanted]
+        cards = [c for c in cards if c.relative_to(base).with_suffix("").as_posix() in wanted]
     elif args.limit:
         cards = cards[: args.limit]
     if not cards:
-        print("no cards selected", file=sys.stderr)
+        print(f"no cards selected in {base.name}/" + ("" if args.incoming else
+              " (unproven candidates are in incoming/: pass --incoming to run them)"), file=sys.stderr)
         return 2
 
     try:
@@ -293,6 +317,10 @@ def main() -> int:
         return 2
     harness = args.harness_command or "bench-harness v1 (stock, one greedy completion)"
     print(f"bench: {len(cards)} cards at width {args.width}, model {args.model}, harness: {harness}")
+    if args.incoming:
+        print("bench: incoming/ — unproven candidate cards, not ready to use; this is not a headline score")
+    elif args.extra:
+        print("bench: extra/ — READY cards beyond their language's launch cap; this is not a headline score")
     started = time.time()
     with ThreadPoolExecutor(max_workers=args.width) as pool:
         def one(c):
@@ -306,7 +334,7 @@ def main() -> int:
 
     by_lang: dict[str, list[int]] = {}
     for r in results:
-        lang = r["card"].split("/")[0]
+        lang = table_language(r["card"])
         by_lang.setdefault(lang, [0, 0])
         by_lang[lang][1] += 1
         by_lang[lang][0] += 1 if r["passed"] else 0
@@ -321,7 +349,7 @@ def main() -> int:
     print(f"\npassed {passed}/{len(results)} cards in {wall:.0f}s at width {args.width}: "
           f"{passed / hours:.2f} passing cards per hour")
     print(summary_line(counts, kinds, witnesses))
-    report = {"model": args.model, "api": args.api, "width": args.width, "harness": harness,
+    report = {"catalog": where, "model": args.model, "api": args.api, "width": args.width, "harness": harness,
               "panel": panel,
               "wall_seconds": round(wall, 1), "passed": passed, "cards": len(results),
               "failed": counts["fail"], "held": counts["hold"], "timed_out": counts["timeout"],

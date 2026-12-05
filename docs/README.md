@@ -29,9 +29,65 @@ width, keeping the work in the cards rather than in any model's
 context, and reviews every result before it merges.
 
 sprint-bench is that same unit of work, published with its scoring:
-the cards under `cards/` are the ones that were run at full width and
-proven under the rule below, and anyone can re-run and re-score them
+the cards under `cards/` are the READY ones, at the top bar below; the
+cards under `incoming/` are unproven candidates in the same layout, not
+ready to use and never part of a headline score, and anyone can re-run and re-score them
 locally with the runner in this repository.
+
+## cards/, extra/ and incoming/
+
+`cards/` is the launch set: READY cards only (machine proof, gauntlet
+all-red, three independent blind reads, a first-attempt blind Flash pass and
+a native replay), at most 6 per language. `extra/` holds READY cards beyond
+their language's cap. `incoming/` holds every other card: unproven
+candidates, not ready to use. All three use the same layout. `./bench`
+scores `cards/`, `--extra` scores `extra/` alone and `--incoming` scores
+`incoming/` alone; they are never mixed, and only `cards/` is a headline
+score. The folder is part of each card's row in `panel.json` and of every
+result.
+
+Stella's routing file (TSV: card, language, directory, brief_sha256) is the
+single source of truth. `python3 scoring/route.py ROUTING.tsv` moves every
+card it names into `cards/` or `extra/` with `git mv`, and moves every other
+card back to `incoming/`. It refuses a card whose brief here is not the
+routed one, and it refuses more than 6 cards of one language in `cards/`.
+`--skip-missing` reports such rows and routes the rest, `--check` reports
+without moving, and `--move CARD FOLDER` moves one card by hand. Then run
+`python3 scoring/panel.py write <version>`.
+
+## Corpus cards
+
+A corpus card is exported by sprint-corpus's cardgen (a problem record, a
+language adapter): `corpus/<language>/<card>.md` (front matter, then the
+export's `BRIEF.md` byte for byte) and `corpus/<language>/<card>.base/`
+(the base tree: stub, public driver, `tests/check.json`, `tests/check.py`
+and `NOTICE.md`), pinned by `base_files_sha256`. Its referee spec, with
+the held-back cases, is private: it is read from
+`$SPRINT_BENCH_CORPUS_REFEREE/<card>/referee.json`, pinned by
+`cases_sha256`, and never published here. Without it the card holds.
+
+Scoring runs the vendored judge (`scoring/corpus/check.py`, see
+`scoring/corpus/VENDORED.md`) in the trusted parent, on the public spec (the
+gate) and on the referee spec, over a tree of the pinned base plus only the
+card's owned files from the submission. Every build, run and toolchain
+command the spec names runs inside the candidate wall, offline, so the
+candidate never sees an expected value. The verdict is the usual one: pass,
+fail (with its kind: mismatch, build-error, case-exit, malformed-reply,
+gate-test-failure), hold, or timeout with the limit named; a timeout is never
+a failure.
+
+**Licence.** Each corpus card keeps its source's licence and attribution in
+its base tree's `NOTICE.md` (named by the card's `notice:` and `licence:`
+front matter); it is never relabelled. The rest of this repository is
+AGPL-3.0.
+
+**Importing exports.** `python3 scoring/corpus_card.py import --exports DIR
+--manifest public-exports.json --referee-store PRIVATE_DIR` writes each
+export into `incoming/` after checking it: brief digest, the base tree commits
+to the manifest's BASE, owned files are the brief's PATHS, the gate is
+`python3 tests/check.py`, `NOTICE.md` names a licence, the referee is the same
+card's, and nothing needs an interactor or a pinned dataset file. Project
+Euler answers are refused unless hashed.
 
 ## The proven rule
 
@@ -53,7 +109,8 @@ rule caught while the cards were made).
 
 ## Layout
 
-- `cards/<language>/<feature>.md` — the 174 proven cards. Front matter
+- `cards/` — the READY launch set; `extra/` — READY beyond the cap; `incoming/` — candidates; one layout.
+- `<catalog>/<language>/<feature>.md` — schema cards. Front matter
   names the language, feature, slot, the pinned schema commit (`base`),
   and a canary GUID (below). The body is the brief a solver receives.
 - `scoring/` — the referee: the trial driver, per-language build/launch

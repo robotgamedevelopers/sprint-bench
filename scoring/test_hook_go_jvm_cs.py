@@ -12,7 +12,7 @@ import compare_cases  # noqa: E402
 import hook_go_jvm_cs as hook  # noqa: E402
 import trial_other  # noqa: E402
 
-CARDS = ROOT.parent / "cards"
+CARDS = ROOT.parent / "incoming"
 
 
 def front(card):

@@ -105,11 +105,29 @@ def utc() -> str:
 
 # ---- the card -----------------------------------------------------------------------------
 
+FOLDERS = ("cards", "extra", "incoming")  # READY, READY beyond the cap, candidates (one layout)
+
+
+def card_file(root: Path, card: str) -> Path:
+    """The card's file in whichever folder holds it (scoring/catalog.py, without importing scoring/)."""
+    for folder in FOLDERS:
+        path = root / folder / (card + ".md")
+        if path.is_file():
+            return path
+    raise FileNotFoundError(f"{card}: in none of {', '.join(FOLDERS)}")
+
+
+def schema_cards(root: Path) -> list[str]:
+    return [f"{p.parent.name}/{p.stem}" for folder in FOLDERS for p in sorted((root / folder).glob("*/*.md"))]
+
+
 def load_card(root: Path, card: str) -> dict:
     """Everything prove.py needs about one card, from the card file and panel.json."""
-    card = card.removeprefix("cards/").removesuffix(".md")
+    for folder in FOLDERS:
+        card = card.removeprefix(folder + "/")
+    card = card.removesuffix(".md")
     lang, stem = card.split("/")
-    text = (root / "cards" / lang / (stem + ".md")).read_text(encoding="utf-8")
+    text = card_file(root, f"{lang}/{stem}").read_text(encoding="utf-8")
     front, body = text[4:].split("\n---\n", 1)
     meta = dict(line.split(": ", 1) for line in front.splitlines() if ": " in line)
     paths = [p.strip() for p in re.search(r"^PATHS: (.+)$", body, re.M).group(1).split(",")]
@@ -769,7 +787,7 @@ def current_digests(root: Path) -> tuple[str, dict]:
 def summary(out: Path, root: Path = ROOT) -> str:
     """PERFECTION receipts table: one row per card, one cell per receipt (verdict as the scorer gave it)."""
     scoring, rows = current_digests(root)
-    cards = [f"{p.parent.name}/{p.stem}" for p in sorted((root / "cards").glob("*/*.md"))]
+    cards = sorted(schema_cards(root))
     table = ["| card | " + " | ".join(c.replace("control-", "c-") for c in COLUMNS) + " |",
              "|" + "---|" * (len(COLUMNS) + 1)]
     family_rows, per_lang = [], {}
@@ -867,8 +885,8 @@ def main(argv=None) -> int:
         watch(prover, (lambda: fixed + discover(*rd)) if rd else fixed, langs, a.jobs, once=a.once)
         return 0
     if a.base:
-        cards = [f"{p.parent.name}/{p.stem}" for p in sorted((ROOT / "cards").glob("*/*.md"))
-                 if not langs or p.parent.name in langs]
+        cards = [c for c in sorted(schema_cards(ROOT))
+                 if not langs or c.split("/")[0] in langs]
         with ThreadPoolExecutor(max_workers=a.jobs) as pool:
             list(pool.map(lambda c: prover.base_red(load_card(ROOT, c)), cards))
         return 0
