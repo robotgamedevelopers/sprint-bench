@@ -79,9 +79,9 @@ beside the first, never replacing it.
 
 <!-- results:begin -->
 
-## Results (2026-12-05 15:35Z)
+## Results (2026-12-05 15:46Z)
 
-Spend: $39.09 at registry prices of the $45 ceiling for all arms together (7673 calls; proxy refusals at the cap: 0).
+Spend: $39.34 at registry prices of the $45 ceiling for all arms together (7779 calls; proxy refusals at the cap: 0).
 
 Counts are standing attempts per card (see `tools/summarize.py`): a hold that was re-run is replaced by its
 re-run and counted under "re-run holds"; a re-score replaces the verdict of the attempt it scored again.
@@ -94,11 +94,12 @@ time limit is a **timeout**, never a fail. Per-attempt rows: `<arm>.tsv`.
 | language | attempt | pass | fail | format | void | hold | timeout | re-run holds |
 |---|---|---|---|---|---|---|---|---|
 | goose2 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| lobster2 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
 | port | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | starlark-nexus-client-window-prompt | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| **all** | 1 | **3** | **0** | **0** | **0** | **0** | **0** | **0** |
+| **all** | 1 | **3** | **1** | **0** | **0** | **0** | **0** | **0** |
 
-### agent-dsflash, spend $16.09
+### agent-dsflash, spend $16.34
 
 | language | attempt | pass | fail | format | void | hold | timeout | re-run holds |
 |---|---|---|---|---|---|---|---|---|
@@ -111,7 +112,7 @@ time limit is a **timeout**, never a fail. Per-attempt rows: `<arm>.tsv`.
 | goose2 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | java2 | 1 | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | js2 | 1 | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| kotlin | 1 | 1 | 2 | 0 | 0 | 1 | 8 | 0 |
+| kotlin | 1 | 2 | 2 | 0 | 0 | 1 | 7 | 0 |
 | lobster2 | 1 | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | lua2 | 1 | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | moo2 | 1 | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -121,7 +122,7 @@ time limit is a **timeout**, never a fail. Per-attempt rows: `<arm>.tsv`.
 | scala | 1 | 4 | 0 | 0 | 0 | 0 | 7 | 0 |
 | zig | 1 | 0 | 1 | 0 | 0 | 1 | 2 | 0 |
 | zig | 2 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
-| **all** | 1 | **135** | **9** | **0** | **0** | **3** | **21** | **1** |
+| **all** | 1 | **136** | **9** | **0** | **0** | **3** | **20** | **1** |
 | **all** | 2 | **1** | **1** | **0** | **0** | **0** | **0** | **0** |
 
 ### agent-dsv4pro, spend $12.77
