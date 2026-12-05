@@ -1,30 +1,35 @@
 {
-  "raw_sha256": "cdc4566354a3e9416674dfc11d261f2a394cb710674c79bb7653516768c32a9e",
   "receipt": "control-missing-silent",
+  "raw_sha256": "713041c1756e5d573a43ea4f1c22787224304b2809a060a05ffb4853698cd370",
   "card": "goose2/integer-bits",
   "slot": "p02-int-bits",
-  "revision": 1,
+  "revision": 3,
   "base": "e35229aaec013b5878b1445d450708ff95cf1378",
-  "brief_sha256": "e83b71e8ce92acebb889e0ee0d0116958f458ed8718e1276d4ac115e6b7028c5",
-  "cases_sha256": "b21f645c9133be444e29b1ac2c44ead85dd5d2bed89b1989187a3942e1ad7f29",
-  "scoring_sha256": "c39f80407ae45774b49f8f3c6de1f6e4c7b2cb24fc407bf4cf71c1beecfe2ae9",
-  "panel": "f7a0beaa3fc87e97c310397ba128d7443e9b153764cdabb6c62054e9a066ac44",
+  "brief_sha256": "488c8dd1f128e97aca80f29ff72b027ea6855fcf01b7fdb8ccebfb09d572fa5d",
+  "cases_sha256": "aac7d53718670b408e1cbe6dd769ad4bd3cd45691a6e04f6eae0a7e8d3d18279",
+  "pinned_cases_sha256": "aac7d53718670b408e1cbe6dd769ad4bd3cd45691a6e04f6eae0a7e8d3d18279",
+  "case_list_sha256": "a7cc72d857a3399e079d6c63c4e874eced4a32c343b228830cbb3bcbd8d08d05",
+  "scoring_sha256": "0d50d2af181bc774298ded647f1c44fcfb96a6d521926d37ea2d52b4637ddfb9",
+  "panel": "857c6cc743c3b3852ce62734536e5f92c2b79a2cfe3328e5694b831ffaaa4355",
   "reference_sha256": "e18acd057c9b809fa1bcb925cecfb1de37adfd803b53c1481f2d2dd588159d69",
-  "checkout": "f8dfa296ed0fdae0b2c011f3c961c220c7f994fc",
   "host": "linux-x86_64",
+  "checkout": "e5a898d95743a2f2de2097b5e36c12e95e83bbdf",
   "verdict": {
     "verdict": "hold",
     "gate": "pass",
     "referee": "hold"
   },
-  "red_kind": "not-red",
   "reason_kind": "missing-output",
+  "matches_bar": true,
+  "red_kind": "not-red",
   "case_ids": [
     "case-0000",
     "case-0001",
     "case-0002",
     "case-0003",
-    "case-0005"
-  ],
-  "matches_bar": true
+    "case-0005",
+    "case-0006",
+    "case-0007",
+    "case-0008"
+  ]
 }
