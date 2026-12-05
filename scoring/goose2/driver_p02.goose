@@ -4,6 +4,11 @@
 //   decode WIDTHS HEX    -> ok V1 ... Vn | refuse TOKEN
 //   encode WIDTHS V1,... -> ok BITS HEX  | refuse TOKEN
 // TOKEN is the spec refusal name for the slot's status code.
+// Every width (0 and 65 included) and the value list as given (its count may
+// differ from the width count) reach the candidate. A value text that is not
+// decimal digits (empty, signed, other characters) or exceeds 2^64-1 cannot be
+// carried in u64, so the driver answers value_out_of_range itself; leading
+// zeros are the same number.
 import os;
 import .p02;
 
@@ -21,8 +26,7 @@ fn split(s: u8[:], sep: u8, out: u8[:][>..]&) {
 }
 
 fn parse_u64(s: u8[:], out: u64&) -> bool {
-    if s.len == 0 || s.len > 20 { return false; }
-    if s[0] == '0' && s.len > 1 { return false; }
+    if s.len == 0 { return false; }
     var acc: u64 = 0;
     let umax: u64 = 18446744073709551615;
     for c in s {
@@ -83,7 +87,7 @@ fn main() {
     var widths: i64[>..] = [];
     for t in wtoks {
         var w: u64 = 0;
-        if !parse_u64(t, w) || w < 1 || w > 64 { die(); }
+        if !parse_u64(t, w) || w > 1000000 { die(); }
         widths.push(w as i64);
     }
     let hex = "0123456789abcdef";
@@ -106,13 +110,10 @@ fn main() {
     if toks[0] == "encode" {
         var vtoks: u8[:][>..] = [];
         split(toks[2], ',', vtoks);
-        if vtoks.len != widths.len { die(); }
         var values: u64[>..] = [];
         for t in vtoks {
             var v: u64 = 0;
             if !parse_u64(t, v) {
-                if t.len == 0 { die(); }
-                for c in t { if c < '0' || c > '9' { die(); } }
                 say("refuse value_out_of_range");
                 return;
             }
