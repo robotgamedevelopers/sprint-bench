@@ -5,7 +5,9 @@
       --referee-store PRIVATE_DIR [card ...]
 
 An export is what the corpus factory publishes per card: DIR/<card>/BRIEF.md and DIR/<card>/base/
-(the card's base tree), and one manifest row {card, base, brief_sha256, owned}. The referee half
+(the card's base tree), and one manifest row {card, base, brief_sha256, owned}, plus port_of
+("<problem_key>@<language>#<revision>" of the installed card it ports) for a port: a card whose
+brief says TAGS kind=port, or whose row carries port_of, is refused without a valid one. The referee half
 stays private: PRIVATE_DIR/<card>/referee.json is read only to pin its SHA-256 in the card
 (cases_sha256); it is never copied here. Scoring reads it from $SPRINT_BENCH_CORPUS_REFEREE.
 
@@ -15,8 +17,12 @@ the manifest's BASE; the owned files are in the base and are the brief's PATHS; 
 corpus gate; the base carries NOTICE.md and its licence line; the referee spec is for the same
 card (canary) and needs nothing this scorer does not run (an interactor, a pinned dataset file).
 
-It refuses a card whose problem is already installed in its language (scoring/identity.py), and
-writes its identity sidecar <card>.identity.json. It writes incoming/corpus/<language>/<card>.md (front matter, then BRIEF.md byte for byte) and
+Import is all or nothing: every export is checked, then the whole catalog with every proposed card
+in place (scoring/identity.py: one problem, one card per language, in any folder; ports name an
+installed source card and revision), and only then is anything written. A refused import leaves
+every file as it was. Each card gets its identity sidecar <card>.identity.json: the export's own
+(identity.json beside BRIEF.md, or the row's "identity") when it supplies one, else the identity its
+upstream id implies. It writes incoming/corpus/<language>/<card>.md (front matter, then BRIEF.md byte for byte) and
 incoming/corpus/<language>/<card>.base/: a new card is an unproven candidate until the routing file
 moves it (scoring/route.py). Run `python3 scoring/panel.py write <version>` after.
 """
@@ -63,7 +69,9 @@ def field(text: str, name: str) -> str:
     return m.group(1).strip()
 
 
-def build(row: dict, exports: Path, private: Path, revision: int, catalog: str = "incoming") -> tuple[Path, str]:
+def build(row: dict, exports: Path, private: Path, revision: int, catalog: str = "incoming",
+          root: Path = ROOT) -> dict:
+    """Check one export and return what would be written; writes nothing."""
     card = row["card"]
     src = exports / card
     brief = (src / "BRIEF.md").read_bytes()
@@ -103,25 +111,54 @@ def build(row: dict, exports: Path, private: Path, revision: int, catalog: str =
             "cases_sha256": C.sha(referee), "owned": owned, "licence": licence.group(1).strip(),
             "notice": f"{catalog}/corpus/{lang}/{card}.base/NOTICE.md"}
     C.validate(meta)
-    dest = ROOT / catalog / "corpus" / lang
-    dest.mkdir(parents=True, exist_ok=True)
-    out = dest / (card + ".base")
+    md = root / catalog / "corpus" / lang / (card + ".md")
+    name = f"corpus/{lang}/{card}"
+    implied = identity.derive_from(meta, text, name)
+    # the export's own identity when it supplies one (identity.json beside BRIEF.md, or the row's
+    # "identity"), else the one its upstream id implies; a row's port_of is applied to either
+    supplied = row.get("identity")
+    if supplied is None and (src / "identity.json").is_file():
+        supplied = json.loads((src / "identity.json").read_text(encoding="utf-8"))
+    ident = dict(supplied) if isinstance(supplied, dict) else dict(implied)
+    if "port_of" in row:
+        ident["port_of"] = row["port_of"]
+    # a port (TAGS kind=port, or a row with port_of) must name the card and revision it ports
+    if (tags.get("kind") == "port" or "port_of" in row) and not ident.get("port_of"):
+        raise ValueError("a port without port_of (<problem_key>@<language>#<revision> of its source card)")
+    return {"md": md, "bytes": ("---\n" + "".join(f"{k}: {v}\n" for k, v in meta.items()) + "---\n").encode() + brief,
+            "base": base, "ident": ident,
+            "entry": identity.Entry(md, ident, implied, f"{catalog}/{name}")}
+
+
+def write(proposal: dict) -> None:
+    md = proposal["md"]
+    md.parent.mkdir(parents=True, exist_ok=True)
+    out = md.with_name(md.stem + ".base")
     if out.exists():
         shutil.rmtree(out)
-    shutil.copytree(base, out)
-    md = dest / (card + ".md")
-    md.write_bytes(("---\n" + "".join(f"{k}: {v}\n" for k, v in meta.items()) + "---\n").encode() + brief)
-    side = identity.sidecar(md)
-    side.write_text(json.dumps(identity.derive(md, ROOT), indent=1) + "\n", encoding="utf-8")
-    # one problem, one card per language across every folder: refuse a duplicate and leave nothing
-    name = identity.catalog.card_name(md, ROOT)
-    clash = [line for line in identity.problems(ROOT) if name in line]
-    if clash:
-        md.unlink()
-        side.unlink()
-        shutil.rmtree(out)
-        raise ValueError("identity: " + "; ".join(clash))
-    return md, lang
+    shutil.copytree(proposal["base"], out)
+    md.write_bytes(proposal["bytes"])
+    identity.sidecar(md).write_text(json.dumps(proposal["ident"], indent=1) + "\n", encoding="utf-8")
+
+
+def import_all(rows, exports: Path, private: Path, revision: int = 1, catalog: str = "incoming",
+               root: Path = ROOT) -> tuple[list[dict], list[str]]:
+    """All or nothing: every export is checked, then the whole catalog with every proposed card in
+    place is checked for identity problems, and only when nothing is refused is anything written."""
+    proposals, refused = [], []
+    for row in rows:
+        try:
+            proposals.append(build(row, exports, private, revision, catalog, root))
+        except (OSError, ValueError, KeyError, TypeError, subprocess.CalledProcessError) as exc:
+            refused.append(f"{row.get('card')}\t{exc}")
+    if not refused:
+        for kind, paths, message in identity.problems(root, [p["entry"] for p in proposals]):
+            refused.append(f"{kind}\t{message}")
+    if refused:
+        return [], refused
+    for proposal in proposals:
+        write(proposal)
+    return proposals, []
 
 
 def main(argv) -> int:
@@ -138,15 +175,15 @@ def main(argv) -> int:
     rows = json.loads(a.manifest.read_text())
     if a.cards:
         rows = [r for r in rows if r["card"] in set(a.cards)]
-    refused = 0
-    for row in rows:
-        try:
-            md, _ = build(row, a.exports, a.referee_store, a.revision, a.catalog)
-            print(f"card\t{md.relative_to(ROOT)}")
-        except (OSError, ValueError, KeyError, subprocess.CalledProcessError) as exc:
-            refused += 1
-            print(f"refused\t{row.get('card')}\t{exc}")
-    return 1 if refused else 0
+    written, refused = import_all(rows, a.exports, a.referee_store, a.revision, a.catalog)
+    for line in refused:
+        print("refused\t" + line)
+    if refused:
+        print("nothing written", file=sys.stderr)
+        return 1
+    for proposal in written:
+        print(f"card\t{proposal['md'].relative_to(ROOT)}")
+    return 0
 
 
 if __name__ == "__main__":

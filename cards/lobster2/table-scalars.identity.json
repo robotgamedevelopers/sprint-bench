@@ -3,9 +3,15 @@
  "problem_key": "schema:t01-table-scalars",
  "language": "lobster",
  "revision": 8,
- "aliases": [],
+ "aliases": [
+  "w24:lobster2/t01-table-scalars",
+  "w24:rank-46"
+ ],
  "port_of": null,
  "source_ids": [
-  "mas-bandwidth/schema@c2b8f453befb1d5562d376f4b4ba9e9990889b04"
+  "mas-bandwidth/schema@c2b8f453befb1d5562d376f4b4ba9e9990889b04",
+  "schema/lobster2/t01-table-scalars",
+  "w24/lobster2/t01-table-scalars",
+  "w24/rank-46"
  ]
 }

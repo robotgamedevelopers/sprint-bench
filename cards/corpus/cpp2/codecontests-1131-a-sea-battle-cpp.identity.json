@@ -8,6 +8,7 @@
  ],
  "port_of": null,
  "source_ids": [
-  "codecontests/1131-a-sea-battle"
+  "codecontests/1131-a-sea-battle",
+  "https://codeforces.com/problemset/problem/1131/A"
  ]
 }

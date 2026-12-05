@@ -124,7 +124,7 @@ def main(argv) -> int:
     # one problem, one card per language: refuse before anything moves (scoring/identity.py)
     clash = identity.problems(ROOT)
     if clash:
-        for line in clash:
+        for _, _, line in clash:
             print("identity: " + line, file=sys.stderr)
         print("refused: card identity problems; nothing moved", file=sys.stderr)
         return 2

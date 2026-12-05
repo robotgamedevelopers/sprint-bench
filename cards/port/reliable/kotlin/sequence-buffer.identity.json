@@ -6,6 +6,7 @@
  "aliases": [],
  "port_of": null,
  "source_ids": [
-  "port/reliable/sequence-buffer"
+  "port/reliable/sequence-buffer",
+  "reliable/sequence-buffer"
  ]
 }

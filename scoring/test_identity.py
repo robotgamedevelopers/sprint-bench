@@ -13,6 +13,7 @@ from pathlib import Path
 from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).parent))
+import corpus_card  # noqa: E402
 import identity  # noqa: E402
 import route  # noqa: E402
 
@@ -38,7 +39,7 @@ class IdentityTest(unittest.TestCase):
         self.root = Path(self.tmp.name)
 
     def check(self):
-        return identity.problems(self.root)
+        return [message for _, _, message in identity.problems(self.root)]
 
     def test_derived_keys(self):
         cc = corpus(self.root, "cards", "cpp2", "codecontests-1131-a-sea-battle-cpp", "codecontests/1131-a-sea-battle")
@@ -65,6 +66,12 @@ class IdentityTest(unittest.TestCase):
         install(corpus(self.root, "incoming", "java2", "he-159-java-again", "humaneval/159"), self.root)
         found = self.check()
         self.assertTrue(any(line.startswith("duplicate:") and "humaneval:159" in line for line in found), found)
+
+    def test_same_name_and_pair_in_two_folders(self):
+        install(corpus(self.root, "cards", "java2", "humaneval-159-java", "humaneval/159"), self.root)
+        install(corpus(self.root, "incoming", "java2", "humaneval-159-java", "humaneval/159"), self.root)
+        found = identity.problems(self.root)
+        self.assertTrue(any(kind == "duplicate" and len({str(p) for p in paths}) == 2 for kind, paths, _ in found), found)
 
     def test_alias_collision(self):
         install(corpus(self.root, "cards", "cpp2", "codecontests-1131-a-sea-battle-cpp",
@@ -106,11 +113,105 @@ class IdentityTest(unittest.TestCase):
 
     def test_route_refuses_before_any_move(self):
         moved = []
-        with mock.patch.object(route.identity, "problems", lambda root: ["duplicate: a and b are both x in go"]), \
+        with mock.patch.object(route.identity, "problems", lambda root: [("duplicate", (), "duplicate: a and b are both x in go")]), \
                 mock.patch.object(route, "move", lambda *a, **k: moved.append(a)), \
                 redirect_stderr(io.StringIO()), redirect_stdout(io.StringIO()):
             code = route.main(["--move", "go2/ranged-integers", "cards"])
         self.assertEqual((code, moved), (2, []))
+
+
+class ImportTest(unittest.TestCase):
+    """corpus_card import against a populated catalog: checked whole before anything is written."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.root = Path(self.tmp.name) / "bench"
+        self.exports = Path(self.tmp.name) / "exports"
+        self.private = Path(self.tmp.name) / "private"
+        # a populated catalog: humaneval:159 in java (READY) and codeforces:1131A in cpp (incoming)
+        install(corpus(self.root, "cards", "java2", "humaneval-159-java", "humaneval/159", revision=2), self.root)
+        install(corpus(self.root, "incoming", "cpp2", "codecontests-1131-a-sea-battle-cpp",
+                       "codecontests/1131-a-sea-battle"), self.root)
+        self.before = self.snapshot()
+
+    def snapshot(self):
+        return {str(p.relative_to(self.root)): p.read_bytes() for p in sorted(self.root.rglob("*")) if p.is_file()}
+
+    def export(self, card, lang, source, kind="spec-impl"):
+        src = self.exports / card
+        (src / "base" / "tests").mkdir(parents=True)
+        spec = {"language": "x", "canary": "c-" + card, "cases": []}
+        (src / "base" / "tests" / "check.json").write_text(json.dumps(spec))
+        (src / "base" / "main.x").write_text("stub\n")
+        (src / "base" / "NOTICE.md").write_text("Licence: MIT\n")
+        brief = (f"PATHS: main.x\nDONE-WHEN: python3 tests/check.py\nTAGS: lang={lang} source={source} kind={kind}\n")
+        (src / "BRIEF.md").write_text(brief)
+        (self.private / card).mkdir(parents=True)
+        (self.private / card / "referee.json").write_text(json.dumps(spec))
+        base = sorted(corpus_card.base_commits(src / "base", card, "x"))[0]
+        return {"card": card, "base": base, "brief_sha256": identity_sha(brief), "owned": ["main.x"]}
+
+    def run_import(self, rows):
+        with mock.patch.object(corpus_card.C, "validate", lambda meta: None):
+            return corpus_card.import_all(rows, self.exports, self.private, root=self.root)
+
+    def test_new_port_with_port_of_is_written(self):
+        row = dict(self.export("humaneval-159-rust", "rust2", "humaneval/159", kind="port"),
+                   port_of="humaneval:159@java#2")
+        written, refused = self.run_import([row])
+        self.assertEqual(refused, [])
+        side = json.loads(identity.sidecar(self.root / "incoming/corpus/rust2/humaneval-159-rust.md").read_text())
+        self.assertEqual(side["port_of"], "humaneval:159@java#2")
+
+    def test_duplicate_import_leaves_no_residue(self):
+        row = self.export("he-159-java-again", "java2", "humaneval/159")
+        written, refused = self.run_import([row])
+        self.assertEqual(written, [])
+        self.assertTrue(any(line.startswith("duplicate") for line in refused), refused)
+        self.assertEqual(self.snapshot(), self.before)
+
+    def test_alias_conflict_import(self):
+        row = dict(self.export("sea-battle-cpp", "cpp2", "codeforces/1131A"))
+        written, refused = self.run_import([row])
+        self.assertTrue(any(line.startswith("duplicate") and "codeforces:1131A" in line for line in refused), refused)
+        self.assertEqual(self.snapshot(), self.before)
+
+    def test_supplied_alias_conflict(self):
+        row = self.export("humaneval-160-cpp", "cpp2", "humaneval/160")
+        row["identity"] = {"identity": "card-identity/1", "problem_key": "humaneval:160", "language": "cpp",
+                           "revision": 1, "aliases": ["codecontests:1131-a-sea-battle"], "port_of": None,
+                           "source_ids": ["humaneval/160"]}
+        written, refused = self.run_import([row])
+        self.assertTrue(any(line.startswith("duplicate") for line in refused), refused)
+        self.assertEqual(self.snapshot(), self.before)
+
+    def test_port_of_conflicts(self):
+        for port_of in ("humaneval:159@java#1", "humaneval:159@go#2", "humaneval:160@java#2"):
+            with self.subTest(port_of=port_of):
+                row = dict(self.export(f"p-{port_of[-6:].replace('@', '').replace('#', '')}-rust".lower(),
+                                       "rust2", "humaneval/159", kind="port"), port_of=port_of)
+                written, refused = self.run_import([row])
+                self.assertTrue(any(line.startswith("port") for line in refused), refused)
+                self.assertEqual(self.snapshot(), self.before)
+
+    def test_port_without_port_of_is_refused(self):
+        row = self.export("humaneval-159-go", "go2", "humaneval/159", kind="port")
+        written, refused = self.run_import([row])
+        self.assertTrue(any("without port_of" in line for line in refused), refused)
+        self.assertEqual(self.snapshot(), self.before)
+
+    def test_one_bad_card_writes_none_of_the_batch(self):
+        good = self.export("humaneval-1-cpp", "cpp2", "humaneval/1")
+        bad = self.export("he-159-java-again", "java2", "humaneval/159")
+        written, refused = self.run_import([good, bad])
+        self.assertEqual(written, [])
+        self.assertEqual(self.snapshot(), self.before)
+
+
+def identity_sha(text):
+    import hashlib
+    return hashlib.sha256(text.encode()).hexdigest()
 
 
 if __name__ == "__main__":

@@ -43,6 +43,7 @@ SCHEMA = "card-identity/1"
 CROSSWALK = "scoring/identity-crosswalk.tsv"
 FIELDS = {"identity", "problem_key", "language", "revision", "aliases", "port_of", "source_ids"}
 KEY = re.compile(r"[a-z][a-z0-9-]*:[A-Za-z0-9][A-Za-z0-9._/-]*")
+PORT_OF = re.compile(r"[a-z][a-z0-9-]*:[A-Za-z0-9][A-Za-z0-9._/-]*@[a-z0-9]+#\d+")
 
 
 def sidecar(card: Path) -> Path:
@@ -73,7 +74,11 @@ def source_key(source: str) -> tuple[str, list[str]]:
 def derive(card: Path, root: Path = ROOT) -> dict:
     """The identity a card's own content implies (its explicit upstream ids)."""
     meta, body = front(card)
-    name = catalog.card_name(card, root)
+    return derive_from(meta, body, catalog.card_name(card, root))
+
+
+def derive_from(meta: dict, body: str, name: str) -> dict:
+    """derive() for a card that is not written yet: its front matter, its body and its catalog name."""
     parts = name.split("/")
     aliases: list[str] = []
     sources: list[str] = []
@@ -120,47 +125,98 @@ def all_cards(root: Path = ROOT) -> list[Path]:
     return [p for where in catalog.DIRS for p in catalog.card_files(where, root)]
 
 
-def problems(root: Path = ROOT, extra: list[tuple[Path, dict]] = ()) -> list[str]:
-    """Every identity problem in the tree, plus any (card, identity) about to be installed."""
-    walk = crosswalk(root)
-    found = []
-    seen: dict[tuple[str, str], str] = {}
-    entries = []
+class Entry:
+    """One card for the identity check: its physical path (folder included), its sidecar identity
+    (None when unreadable) and the identity its own content implies."""
+
+    def __init__(self, path: Path, ident: dict | None, implied: dict | None, label: str, note: str = ""):
+        self.path, self.ident, self.implied, self.label, self.note = path, ident, implied, label, note
+
+
+def installed(root: Path = ROOT) -> list[Entry]:
+    out = []
     for card in all_cards(root):
+        label = catalog.DIRS[catalog.of(card, root)[0]] + "/" + catalog.card_name(card, root)
         try:
             ident = json.loads(sidecar(card).read_text(encoding="utf-8"))
         except (OSError, ValueError) as exc:
-            found.append(f"{catalog.card_name(card, root)}: no readable identity sidecar ({exc.__class__.__name__})")
-            continue
-        entries.append((card, ident))
-    entries += list(extra)
-    for card, ident in entries:
-        name = catalog.card_name(card, root) if card.is_relative_to(root) else card.stem
-        if set(ident) != FIELDS or ident["identity"] != SCHEMA or not KEY.fullmatch(ident["problem_key"]) \
-                or not isinstance(ident["revision"], int) or not all(KEY.fullmatch(a) for a in ident["aliases"]) \
-                or not (ident["port_of"] is None or re.fullmatch(r"\S+@[a-z0-9]+#\d+", ident["port_of"])):
-            found.append(f"{name}: malformed identity sidecar")
+            out.append(Entry(card, None, None, label, f"no readable identity sidecar ({exc.__class__.__name__})"))
             continue
         try:
             implied = derive(card, root)
         except (OSError, ValueError, KeyError, AttributeError) as exc:
-            found.append(f"{name}: cannot read its explicit ids ({exc})")
+            out.append(Entry(card, ident, None, label, f"cannot read its explicit ids ({exc})"))
+            continue
+        out.append(Entry(card, ident, implied, label))
+    return out
+
+
+def valid(ident) -> bool:
+    return (isinstance(ident, dict) and set(ident) == FIELDS and ident["identity"] == SCHEMA
+            and isinstance(ident["problem_key"], str) and KEY.fullmatch(ident["problem_key"]) is not None
+            and type(ident["revision"]) is int and isinstance(ident["language"], str)
+            and isinstance(ident["aliases"], list) and all(isinstance(a, str) and KEY.fullmatch(a) for a in ident["aliases"])
+            and isinstance(ident["source_ids"], list)
+            and (ident["port_of"] is None or (isinstance(ident["port_of"], str) and PORT_OF.fullmatch(ident["port_of"]) is not None)))
+
+
+def port_problem(port_of: str, ident: dict, entries: list[Entry]) -> str:
+    """"" when port_of ("<problem_key>@<language>#<revision>") names a card of the same problem in
+    another language, installed at exactly that revision, else why not."""
+    key, _, rest = port_of.rpartition("@")
+    lang, _, revision = rest.partition("#")
+    if key not in [ident["problem_key"], *ident["aliases"]]:
+        return f"port_of names {key}, but this card is {ident['problem_key']}"
+    if lang == ident["language"]:
+        return "port_of names this card's own language"
+    for e in entries:
+        if e.ident and valid(e.ident) and e.ident["language"] == lang and key in [e.ident["problem_key"], *e.ident["aliases"]]:
+            if e.ident["revision"] == int(revision):
+                return ""
+            return f"port_of names {lang} r{revision}, but {e.label} is r{e.ident['revision']}"
+    return f"port_of names {port_of}, which is not an installed card"
+
+
+def problems(root: Path = ROOT, proposed: list[Entry] = ()) -> list[tuple[str, tuple[Path, ...], str]]:
+    """Every identity problem as (kind, the physical paths involved, message), for the installed
+    catalog with the proposed entries put in place (a proposed entry replaces an installed card at
+    the same path). Kinds: sidecar, language-revision, upstream, crosswalk, port, duplicate."""
+    walk = crosswalk(root)
+    taking = {e.path.resolve() for e in proposed}
+    entries = [e for e in installed(root) if e.path.resolve() not in taking] + list(proposed)
+    found = []
+    seen: dict[tuple[str, str], Entry] = {}
+    for e in entries:
+        here = (e.path,)
+        if e.note:
+            found.append(("sidecar", here, f"{e.label}: {e.note}"))
+            continue
+        ident, implied = e.ident, e.implied
+        if not valid(ident):
+            found.append(("sidecar", here, f"{e.label}: malformed identity sidecar"))
             continue
         if ident["language"] != implied["language"] or ident["revision"] != implied["revision"]:
-            found.append(f"{name}: sidecar says {ident['language']} r{ident['revision']}, "
-                         f"the card is {implied['language']} r{implied['revision']}")
+            found.append(("language-revision", here, f"{e.label}: sidecar says {ident['language']} r{ident['revision']}, "
+                          f"the card is {implied['language']} r{implied['revision']}"))
         keys = [ident["problem_key"], *ident["aliases"]]
         upstream = [implied["problem_key"], *implied["aliases"]]
-        if not implied["problem_key"].startswith("unresolved:") and not set(upstream) & set(keys):
-            found.append(f"{name}: sidecar keys {keys} conflict with its upstream id {implied['problem_key']}")
+        if not implied["problem_key"].startswith("unresolved:") and implied["problem_key"] not in keys:
+            found.append(("upstream", here, f"{e.label}: sidecar keys {keys} conflict with its upstream id {implied['problem_key']}"))
         for k in keys:
             if walk.get(k, ident["problem_key"]) != ident["problem_key"]:
-                found.append(f"{name}: {k} is {walk[k]} in the crosswalk, not {ident['problem_key']}")
-        for k in dict.fromkeys(keys + [walk[k] for k in keys if k in walk]):
+                found.append(("crosswalk", here, f"{e.label}: {k} is {walk[k]} in the crosswalk, not {ident['problem_key']}"))
+        if ident["port_of"] is not None:
+            why = port_problem(ident["port_of"], ident, entries)
+            if why:
+                found.append(("port", here, f"{e.label}: {why}"))
+        resolved = e.path.resolve()
+        for k in dict.fromkeys(keys + [u for u in upstream if not u.startswith("unresolved:")]
+                               + [walk[k] for k in keys if k in walk]):
             slot = (k, ident["language"])
-            if slot in seen and seen[slot] != name:
-                found.append(f"duplicate: {seen[slot]} and {name} are both {k} in {ident['language']}")
-            seen.setdefault(slot, name)
+            first = seen.setdefault(slot, e)
+            if first is not e and first.path.resolve() != resolved:
+                found.append(("duplicate", (first.path, e.path),
+                              f"duplicate: {first.label} and {e.label} are both {k} in {ident['language']}"))
     return found
 
 
@@ -169,7 +225,7 @@ def main(argv) -> int:
         n = 0
         for card in all_cards():
             path = sidecar(card)
-            if not path.exists():
+            if not path.exists():  # never rewrites a sidecar
                 path.write_text(json.dumps(derive(card), indent=1) + "\n", encoding="utf-8")
                 n += 1
         print(f"wrote {n} identity sidecars")
@@ -179,7 +235,7 @@ def main(argv) -> int:
         return 0
     if argv == ["check"]:
         found = problems()
-        for line in found:
+        for _, _, line in found:
             print(line)
         print(f"{len(all_cards())} cards, {len(found)} identity problem(s)")
         return 1 if found else 0
