@@ -57,3 +57,47 @@ fail (gate fail, referee red); a reference implementation is pass; the hard-code
 above (Album and Photo written in, the IR used only to claim tables) passes the gate and the six
 shared cases and is fail on the added `gallery` cases. Receipts:
 `perfection/receipts/kotlin/table-pointer-lists/`.
+
+## kotlin/table-pointer-lists — revision 3
+
+**Root cause.** Revision 2's cases left four parts of what the brief and SPEC-TABLES ask unscored:
+
+- the kind identity of a pointer slot: every declared `*T` arrived as kind `17` and every declared
+  `[]*T` with element kind `17`, so a decoder that ignored the field kind or the element kind and
+  read indices regardless passed; and the brief's refusal list did not name `kind_mismatch`, the
+  class §3, §3.1 and §4 give a retyped pointer field or pointer-list element;
+- unknown fields other than fixed-width integers: no unknown `*T`, `[]*T`, string or table field,
+  none between declared fields, none in the second unit, so a decoder that refused them, or skipped
+  them without holding their indices to the node table and the pointer graph (§6.5), passed;
+- three id-table and node-table rules: an entry no reference uses, one id carried twice, and a
+  node-table field with a node count of `0`;
+- a node record of a type the unit does not declare (it keeps its index; a pointer to it reads
+  null, §3.1).
+
+The brief also said the encode input was a "canonical" §16 object while one case left keys out, and
+did not say that `&node` labels are arbitrary positive integers.
+
+**The fix.**
+
+- Brief: the decode refusal list names `kind_mismatch` (a declared field under another kind that
+  is not a §4 widening, or a declared `[]*T` whose element kind is another kind on §3's closed list)
+  and spells out the id-table and node-table damage, including an element kind off the closed list;
+  the unknown-field sentence says every kind is skipped but held to the wire rules (first-use order,
+  the closed element kinds, kind-`17` indices as graph edges) and that an undeclared record type
+  keeps its index and reads null; the encode sentence says an absent key reads as its declared
+  default and `&node` labels are any positive integers.
+- Ledger: 65 cases (46 kept, 19 added) over both units: five `kind_mismatch` decodes (a `[]*T` with
+  element kind 8 and with element kind 13, a `*T` as kind 8 and as kind 13, a `*T` as kind 8 inside a
+  record); element kinds off the closed list in a declared and an unknown field; unknown `*T`,
+  `[]*T`, string and table fields in the middle of root and record bodies (a record reached only
+  through an unknown pointer or list loads, an unknown index past the node table and two unknown
+  cycles refuse); an unused id-table entry, a repeated id, and a node count of `0`; an undeclared
+  record type read as null with the next record keeping its index.
+
+**What it voids.** Every result for kotlin/table-pointer-lists on revision 2: the brief and the
+cases changed.
+
+**Proof.** Every new expected value was derived twice and the two agree: by a codec written from
+SPEC-TABLES at BASE and by a reference implementation run on the same requests. Through the scorer:
+BASE is fail; a reference is pass on all 65 cases; a mutant for each gap above is fail with a named
+case on the added rows. Receipts: `perfection/receipts/kotlin/table-pointer-lists/`.
