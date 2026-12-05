@@ -92,6 +92,10 @@ beside the first, never replacing it.
   (290 rows; panel `cb9ebf0e`). The model was given the served r9 brief (`34a97c01`, `$LOBSTER` written as the bench's
   interpreter path). Pass: the gate green, the referee green on all 290 ledger cases, the 7 public conformance checks
   (counted apart from the ledger) and the registration hook.
+  `odin/ranged-integers` r3 (2026-12-05) is scored by the integrated scorer at `3ac30150` unchanged (scoring
+  `bfc259a8`) with its private ledger `e3dbcbf1` installed (68 rows plus the registration hook; panel `fde531ca`).
+  bench.py served the whole card file (`72b2e13e`) to the unchanged `tools/harness.sh`. Pass: the gate green, the
+  referee green on all 68 ledger cases and the hook.
 
 <!-- results:begin -->
 
