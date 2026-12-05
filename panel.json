@@ -1,8 +1,8 @@
 {
  "panel": "sprint-bench-panel-next-pin-lobster-t04-r9",
- "digest": "8b28d8a0995357148bb5ab516d81545aa63d153eecea791ee0bb56c11a6f8357",
+ "digest": "4c07774e72fe6cd5a8d03dbc38400ec90cad707945aaae96ca152337149dde50",
  "version": "next-pin-lobster-t04-r9",
- "scoring_sha256": "ea415950d4c2e05d906b31576243555aed92b8f3bcb8b2fcdde729be46e1d5ee",
+ "scoring_sha256": "66b14c8f4ea4e5a8cc1850d9e11dbac62c38fe94c71927db7840069c8d33e681",
  "cards": [
   {
    "card": "c2/128-bit-integers-and-fixed-point",
@@ -395,10 +395,10 @@
    "card": "go2/floats-and-compressed-floats",
    "slot": "p04-floats-compressed",
    "base": "62c698bc9e6abc31ea0cc1cc9caa978d88577beb",
-   "revision": 1,
-   "brief_sha256": "9c789ed7e5c9eac678531a3c4f8600105e1723909cc6dc2dad5fea480dc7c854",
-   "cases_sha256": "c4567d39dc742c13149671ce7fbe8806cedd6235ff09bf78cea04b27c5ae1915",
-   "pinned_cases_sha256": ""
+   "revision": 2,
+   "brief_sha256": "136bbdde50f29bf930476c9d0eaef0d4a1a39a7f9bea34cf40f074e8b69e14df",
+   "cases_sha256": "aa5bdbf71a7723ee0f5f6bd903da6da99d5a76a694622b987ea293efea263831",
+   "pinned_cases_sha256": "aa5bdbf71a7723ee0f5f6bd903da6da99d5a76a694622b987ea293efea263831"
   },
   {
    "card": "go2/integer-bits",

@@ -175,3 +175,32 @@ class P03Template(TemplateDriver, unittest.TestCase):
              {"ok": True, "value": {"integer": "5", "bits": 3}}),
         ))
         self.holds_before_the_call(exe, [], b'{"v":1}\n')
+
+
+class P04Template(TemplateDriver, unittest.TestCase):
+    SLOT = "p04-floats-compressed"
+    HELPERS = ("func p04ReadFloat32(r *BitReader) (uint32, error) {\n" + MODE +
+               "\tv, _ := r.GetValue(32); return uint32(v), nil\n}\n\n"
+               "func p04ReadFloat64(r *BitReader) (uint64, error) {\n" + MODE +
+               "\tv, _ := r.GetValue(64); return v, nil\n}\n\n"
+               "func p04WriteFloat32(w *BitWriter, bits uint32) error {\n" + MODE +
+               "\tw.PutBits(uint64(bits), 32); return nil\n}\n\n"
+               "func p04WriteFloat64(w *BitWriter, bits uint64) error {\n" + MODE +
+               "\tw.PutBits(bits, 64); return nil\n}\n\n"
+               "func p04CompressedFold(min, max, res float32) (steps uint32, wireBits int) {\n" + MODE +
+               "\treturn 3, 2\n}\n\n"
+               "func p04ReadCompressed(r *BitReader, min, max, res float32) (float32, error) {\n" + MODE +
+               "\tv, _ := r.GetValue(2); return min + float32(v)*res, nil\n}\n\n"
+               "func p04WriteCompressed(w *BitWriter, min, max, res, value float32) error {\n" + MODE +
+               "\tw.PutBits(uint64((value-min)/res), 2); return nil\n}\n")
+
+    def test_a_panicking_helper_is_a_named_mismatch(self):
+        exe = self.build("p04", self.HELPERS)
+        dec = template(self.SLOT, "decode", {"layout": "float32"}, {"bytes": "0000803f"})
+        enc = template(self.SLOT, "encode", {"layout": "float32"}, {"bits": "3f800000"})
+        val = template(self.SLOT, "decode", {"layout": "compressed_value", "min": "0", "max": "1.5",
+                                             "resolution": "0.5"}, {"integer": "2"})
+        self.modes(self.SLOT, exe, ((dec, lb.answer(self.SLOT, dec, "ok 3f800000")),
+                                    (enc, lb.answer(self.SLOT, enc, "ok 32 0000803f")),
+                                    (val, lb.answer(self.SLOT, val, "ok 3f800000"))))
+        self.holds_before_the_call(exe, ["decode", "float32", "0", "template"])
