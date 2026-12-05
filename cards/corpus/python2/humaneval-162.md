@@ -9,7 +9,8 @@ base_files_sha256: 5b814ef927c274c199f2c144b2b553bf13ca3372b481fc56aed18edc7e19e
 cases_sha256: 3de02fd7685dc873e3289a875d5f2a2285ea5415f2eeea0b5397b604f61791d8
 owned: 162.py
 licence: Apache-2.0 AND MIT
-notice: incoming/corpus/python2/humaneval-162.base/NOTICE.md
+notice: cards/corpus/python2/humaneval-162.base/NOTICE.md
+admission: a3146aa4f78d7d2adfe1bf5f49e9216605d428e396e166a50bb7ca37da09bf59
 ---
 tier: flash
 PATHS: 162.py

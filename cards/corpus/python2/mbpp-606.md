@@ -9,7 +9,8 @@ base_files_sha256: dd5c9d5147ec1232b040ee2e28a4b6d437b778eb985e2fe9fd49db0759260
 cases_sha256: 1c3da3457278da0564f7fd7215bffc22c1f40b2124cb51094330e3f4cc613395
 owned: 606.py
 licence: Apache-2.0 AND CC-BY-4.0
-notice: incoming/corpus/python2/mbpp-606.base/NOTICE.md
+notice: cards/corpus/python2/mbpp-606.base/NOTICE.md
+admission: a26eca3ec7f35e0cc81c11303535f121e86229e17bb822093ff37eec682d4ae9
 ---
 tier: flash
 PATHS: 606.py

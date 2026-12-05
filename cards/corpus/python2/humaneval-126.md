@@ -9,7 +9,8 @@ base_files_sha256: 46d8af425ec974607262a253bd73aba26fa07fdceb6e06011ed1de28dcd50
 cases_sha256: 4742a6795b42096ed61d10231f8e3e0451ae592b2002c5ebef30c52e0d5d276e
 owned: 126.py
 licence: Apache-2.0 AND MIT
-notice: incoming/corpus/python2/humaneval-126.base/NOTICE.md
+notice: cards/corpus/python2/humaneval-126.base/NOTICE.md
+admission: ca2bd4ae73f802f84626814aa86b3cb02917fb1489a86bf98b0637288636a028
 ---
 tier: flash
 PATHS: 126.py

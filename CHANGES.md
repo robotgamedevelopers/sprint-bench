@@ -14,6 +14,17 @@ card.
 Results are identified by panel digest, card, revision and brief SHA-256 (the card file's bytes
 after the front matter). `VOID.tsv` is the same void list in machine-readable form.
 
+
+## READY and incoming; the corpus card kind
+
+Catalog change; no card revision, no brief and no ledger change. `cards/` now holds READY cards only
+(the admission ledger's top bar); every other card moved, unchanged, to `incoming/` (`git mv`, same
+layout). A card's catalog is part of its panel row and of every result, so a result on a card names
+whether it was READY. `port/fixed/zig/atan2` is in `incoming/`: the ledger admits revision 3 and
+this tree has revision 1. New card kind: corpus cards (sprint-corpus cardgen exports), scored by the
+vendored corpus judge with a private referee store; the first 14 EvalPlus exports landed in
+`incoming/corpus/python2/`, and the 12 admitted ones moved to `cards/`. No earlier result is voided.
+
 ## The Odin p03 driver observes refusal status, spare output bytes and the refused writer's state
 
 Scorer change (scoring/odin/driver.odin, the odin/ranged-integers driver); no card revision, no brief

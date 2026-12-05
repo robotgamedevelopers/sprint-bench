@@ -1,8 +1,8 @@
 {
- "panel": "sprint-bench-panel-next-pin-ready-incoming-corpus-r1",
- "digest": "47a6244f5328513cabb03198dd1cecef3e29ddbded6abd0f86167d2574d3afe3",
- "version": "next-pin-ready-incoming-corpus-r1",
- "scoring_sha256": "31d1e71f1d2a7a82e8a7eb60b02c8f096e769b2d52585b1d226f7830d32d97c7",
+ "panel": "sprint-bench-panel-next-pin-ready-incoming-corpus-r2",
+ "digest": "9ac595a9d5bd9ce98016f518262495d8f2ae3ffe05915fff143e77e0d0271816",
+ "version": "next-pin-ready-incoming-corpus-r2",
+ "scoring_sha256": "8d755c2b18ae5ed264219cf9ae78aca9a77ba86f75a897f9612f675e4402ee6e",
  "cards": [
   {
    "card": "c2/128-bit-integers-and-fixed-point",
@@ -115,7 +115,7 @@
    "base_files_sha256": "331c1fe65d396dbb5c41dd90201a274da8adce63ba6534c253ad11ec332de22f",
    "owned": "108.py",
    "family": "corpus",
-   "catalog": "incoming"
+   "catalog": "ready"
   },
   {
    "card": "corpus/python2/humaneval-115",
@@ -128,7 +128,7 @@
    "base_files_sha256": "d6b1d979ba56d4c5ec4d78420bb1d0f0dfd5da6e2585357bde074edf36413e48",
    "owned": "115.py",
    "family": "corpus",
-   "catalog": "incoming"
+   "catalog": "ready"
   },
   {
    "card": "corpus/python2/humaneval-117",
@@ -154,7 +154,7 @@
    "base_files_sha256": "46d8af425ec974607262a253bd73aba26fa07fdceb6e06011ed1de28dcd50ac2",
    "owned": "126.py",
    "family": "corpus",
-   "catalog": "incoming"
+   "catalog": "ready"
   },
   {
    "card": "corpus/python2/humaneval-131",
@@ -167,7 +167,7 @@
    "base_files_sha256": "7c901e3b85e3ffd78bbb44a70a662c43eee1d16db644a341945b752c2e2a0539",
    "owned": "131.py",
    "family": "corpus",
-   "catalog": "incoming"
+   "catalog": "ready"
   },
   {
    "card": "corpus/python2/humaneval-14",
@@ -180,7 +180,7 @@
    "base_files_sha256": "a8782ee126c0e9e3c0ef1fcab3a1aa42c78dcf77b7aad96737fa00001ee19fc4",
    "owned": "14.py",
    "family": "corpus",
-   "catalog": "incoming"
+   "catalog": "ready"
   },
   {
    "card": "corpus/python2/humaneval-155",
@@ -193,7 +193,7 @@
    "base_files_sha256": "ec4bcd19ff209787a36aa145d6983eded68fb6b93b51398c5350f906582f396d",
    "owned": "155.py",
    "family": "corpus",
-   "catalog": "incoming"
+   "catalog": "ready"
   },
   {
    "card": "corpus/python2/humaneval-162",
@@ -206,7 +206,7 @@
    "base_files_sha256": "5b814ef927c274c199f2c144b2b553bf13ca3372b481fc56aed18edc7e19ea99",
    "owned": "162.py",
    "family": "corpus",
-   "catalog": "incoming"
+   "catalog": "ready"
   },
   {
    "card": "corpus/python2/humaneval-43",
@@ -219,7 +219,7 @@
    "base_files_sha256": "1d82a35c75845355ea63dca1c8515f06f508a818cbf65ba171190261beda7d42",
    "owned": "43.py",
    "family": "corpus",
-   "catalog": "incoming"
+   "catalog": "ready"
   },
   {
    "card": "corpus/python2/humaneval-52",
@@ -232,7 +232,7 @@
    "base_files_sha256": "6cd22f81fa83b4d524074f0c9855b019528c63d54c456f7bd8e0f44f3b2edb0b",
    "owned": "52.py",
    "family": "corpus",
-   "catalog": "incoming"
+   "catalog": "ready"
   },
   {
    "card": "corpus/python2/humaneval-82",
@@ -245,7 +245,7 @@
    "base_files_sha256": "c4961316d7adadda5cd165e57dc8fdcd084220de91d213a67c090fba9ab4fe4a",
    "owned": "82.py",
    "family": "corpus",
-   "catalog": "incoming"
+   "catalog": "ready"
   },
   {
    "card": "corpus/python2/mbpp-139",
@@ -258,7 +258,7 @@
    "base_files_sha256": "37de56b79b850df05772c9e7f9d3800e55f027f6decec587f7e06b5bee6a9e98",
    "owned": "139.py",
    "family": "corpus",
-   "catalog": "incoming"
+   "catalog": "ready"
   },
   {
    "card": "corpus/python2/mbpp-293",
@@ -284,7 +284,7 @@
    "base_files_sha256": "dd5c9d5147ec1232b040ee2e28a4b6d437b778eb985e2fe9fd49db0759260a8e",
    "owned": "606.py",
    "family": "corpus",
-   "catalog": "incoming"
+   "catalog": "ready"
   },
   {
    "card": "cpp2/128-bit-integers-and-fixed-point",
@@ -2212,7 +2212,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-next-pin-lobster-t04-r9",
-  "digest": "b82fa867e36fce67513915020751b72ea7c5f3742ed532b17b646b9fef27d339"
+  "panel": "sprint-bench-panel-next-pin-ready-incoming-corpus-r1",
+  "digest": "47a6244f5328513cabb03198dd1cecef3e29ddbded6abd0f86167d2574d3afe3"
  }
 }

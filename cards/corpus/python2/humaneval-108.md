@@ -9,7 +9,8 @@ base_files_sha256: 331c1fe65d396dbb5c41dd90201a274da8adce63ba6534c253ad11ec332de
 cases_sha256: 474a76450e67cb7b443969f5e70be3eb6b2644fb96fc97b56a2e4e19b69fa634
 owned: 108.py
 licence: Apache-2.0 AND MIT
-notice: incoming/corpus/python2/humaneval-108.base/NOTICE.md
+notice: cards/corpus/python2/humaneval-108.base/NOTICE.md
+admission: b435c433811e649d98227e7547d513b17223df0a98b3736b0c27c94f19bf2881
 ---
 tier: flash
 PATHS: 108.py

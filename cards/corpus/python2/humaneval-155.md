@@ -9,7 +9,8 @@ base_files_sha256: ec4bcd19ff209787a36aa145d6983eded68fb6b93b51398c5350f906582f3
 cases_sha256: bdd932fcda65cc1cff782c46a97b9fd83092520e152405f31813c8187932904d
 owned: 155.py
 licence: Apache-2.0 AND MIT
-notice: incoming/corpus/python2/humaneval-155.base/NOTICE.md
+notice: cards/corpus/python2/humaneval-155.base/NOTICE.md
+admission: eb1f9b2948953bc1bf5f1668ff1bff171c7375af447ed94ae5845844d9d3d9b0
 ---
 tier: flash
 PATHS: 155.py
