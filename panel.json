@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-next-pin-launch-routing-cb70d408",
- "digest": "76a9c623ac75d94176067786f8ea8328e7d52d03029d3da0b860a86368689695",
- "version": "next-pin-launch-routing-cb70d408",
+ "panel": "sprint-bench-panel-next-pin-launch-routing-14f001c9",
+ "digest": "1db991648858b4ae8908939ace693deade9ff64745fb21c29836c4cb641b654a",
+ "version": "next-pin-launch-routing-14f001c9",
  "scoring_sha256": "29d746b93356e3599781a15b8dd1aec5051bd002dbc7a43b6afd9087d220e51f",
  "cards": [
   {
@@ -114,6 +114,32 @@
    "pinned_cases_sha256": "d1e101ed1d3471d7e72c2a036943f6371e978f63c518c613a570948a813c5ec0",
    "base_files_sha256": "1fc46e2b6fc26342656c219bb2649664ebf87c5206903bf3d7a591f7ba021646",
    "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
+   "card": "corpus/cpp2/codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-cpp",
+   "slot": "codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-cpp",
+   "base": "c2ff413d880a16a46280c986afcf555aacd462ad",
+   "revision": 1,
+   "brief_sha256": "628224c11628e9a77b673e5125b75b657842860a31d39d706a7b048a26970568",
+   "cases_sha256": "95791fc80d53238bc5085683da530a97fc5879b93737c92c615b6544af0080fa",
+   "pinned_cases_sha256": "95791fc80d53238bc5085683da530a97fc5879b93737c92c615b6544af0080fa",
+   "base_files_sha256": "0f22af928d88cff3d1e64c8a073ebb79eb23d221a7ffe154f51119fa22adf7a1",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
+   "card": "corpus/cpp2/humaneval-159-cpp",
+   "slot": "humaneval-159-cpp",
+   "base": "442a7b15dd6c151a64f6e7532aacf9bdeb17fce4",
+   "revision": 1,
+   "brief_sha256": "72c249b084712b6ffb017a3b100f74009fcd60a58d5dbbdf1e196049885de754",
+   "cases_sha256": "8851447646d6104bbbbc8c6810c79e45b529f76db73de93bea9e676dc1fa4e03",
+   "pinned_cases_sha256": "8851447646d6104bbbbc8c6810c79e45b529f76db73de93bea9e676dc1fa4e03",
+   "base_files_sha256": "762dfd66a05583fb3d0907ba481a3b85f49eed8854229041136a8422bc454301",
+   "owned": "solution.cpp",
    "family": "corpus",
    "catalog": "ready"
   },
@@ -1331,10 +1357,10 @@
    "slot": "t01-table-scalars",
    "base": "c2b8f453befb1d5562d376f4b4ba9e9990889b04",
    "revision": 8,
-   "brief_sha256": "8c8c530b7fdff7f06f99f7782585e98daff741569be893654d18f6a4a13e7b6b",
+   "brief_sha256": "895965ad88cf8298768a91309743a77a95abe4298301ca41a800f7f47c35ce88",
    "cases_sha256": "9d821a1f41c0197968749fcd68d34840af6fe0eac3621b8a3a7a89786ac268d7",
    "pinned_cases_sha256": "9d821a1f41c0197968749fcd68d34840af6fe0eac3621b8a3a7a89786ac268d7",
-   "catalog": "incoming"
+   "catalog": "ready"
   },
   {
    "card": "lobster2/table-strings-and-bytes",
@@ -1734,13 +1760,13 @@
    "card": "port/fixed/zig/atan2",
    "slot": "port-fixed-atan2",
    "base": "49fd5ea588f800960908e770c6ef15f9f90a8b02",
-   "revision": 1,
-   "brief_sha256": "3670805eaed28a5cfa070097030eb494861ecfc8895a3430a187dc90112b8c59",
-   "cases_sha256": "b61fd769c829f5a02d3b87be36cc39ff671028c9caf8a92252875ef16800f5ac",
-   "pinned_cases_sha256": "b61fd769c829f5a02d3b87be36cc39ff671028c9caf8a92252875ef16800f5ac",
+   "revision": 3,
+   "brief_sha256": "355b1d555aa8bd6d6846d2781279663ff8f2360d19bd4b2b2cdc03c4e9a782f3",
+   "cases_sha256": "6142e5e86debfebf0fb43ead15884598afd22672d5ff8ef8c88a3718e09db6fb",
+   "pinned_cases_sha256": "6142e5e86debfebf0fb43ead15884598afd22672d5ff8ef8c88a3718e09db6fb",
    "base_files_sha256": "d28302742c8cf629f2c5ed8726500d9fcb8f8c87e21eef40b3b1a01239002e6e",
    "owned": "src/atan2.zig",
-   "catalog": "incoming"
+   "catalog": "ready"
   },
   {
    "card": "port/reliable/c2/endpoint",
@@ -2342,7 +2368,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-next-pin-launch-routing-ac719585",
-  "digest": "21d5bd4d16305c9b6950b04c69970fe5ee59ff5a51a111c74ff1f4d0ebc2d225"
+  "panel": "sprint-bench-panel-next-pin-launch-routing-cb70d408",
+  "digest": "76a9c623ac75d94176067786f8ea8328e7d52d03029d3da0b860a86368689695"
  }
 }

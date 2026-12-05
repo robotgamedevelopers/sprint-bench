@@ -30,7 +30,7 @@ been re-proved, run against real models, and had any defects fixed.
 **Three folders.** `cards/` is the launch set: **READY** cards only (machine
 proof, every gauntlet mutant red, three independent blind reads, a
 first-attempt blind Flash pass and a native replay), at most 6 per language;
-18 today across 12 languages. **Headline counts and scores use `cards/`
+25 today. **Headline counts and scores use `cards/`
 only.** `extra/` holds READY cards beyond their language's cap of 6.
 `incoming/` holds **unproven candidates, not ready to use**. `./bench` runs
 `cards/`; `--extra` runs `extra/` alone and `--incoming` runs `incoming/`

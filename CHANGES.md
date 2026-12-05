@@ -17,16 +17,19 @@ after the front matter). `VOID.tsv` is the same void list in machine-readable fo
 
 ## cards/, extra/ and incoming/; the corpus card kind
 
-Catalog change; no card revision, no brief and no ledger change. Cards now live in three folders with
-one layout, routed by Stella's launch routing file (sha256 ac719585…): `cards/` is the READY launch set
+Catalog change, plus two admitted revisions installed (below). Cards now live in three folders with
+one layout, routed by Stella's launch routing file (sha256 14f001c9…): `cards/` is the READY launch set
 (at most 6 per language), `extra/` holds READY cards beyond the cap, and `incoming/` holds every other
 card, moved there unchanged with `git mv`. A card's folder is part of its panel row and of every
-result. `port/fixed/zig/atan2` and `lobster2/table-scalars` stay in `incoming/`: the routed briefs are
-not the ones in this tree (zig is admitted at r3 and this tree has r1; lobster r8 differs here). New
+result. `port/fixed/zig/atan2` is installed at its admitted revision 3 (brief 355b1d55…, recovered from
+source 51c6b91f), replacing r1, which was never admitted; results on r1 are not results on r3.
+`lobster2/table-scalars` r8 now carries the exact body served to the solvers it was admitted on
+(brief 895965ad…), which differs in two lines from the r8 body published here before; the revision
+stays 8 because the admitted card is r8, and results on the earlier published bytes are not results
+on it. New
 card kind: corpus cards (sprint-corpus cardgen exports), scored by the vendored corpus judge against a
-private referee store. 14 EvalPlus exports and 7 non-Python exports landed: 6 Python and 7 non-Python
-cards are in `cards/`, 6 Python cards are in `extra/`, and the rest are in `incoming/`. No earlier
-result is voided.
+private referee store. 14 EvalPlus exports and 12 non-Python exports landed: `cards/` holds 25 READY cards (6 Python),
+`extra/` 6 Python cards, and the rest are in `incoming/`. No other earlier result is voided.
 
 ## The Odin p03 driver observes refusal status, spare output bytes and the refused writer's state
 

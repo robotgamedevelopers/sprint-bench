@@ -5,7 +5,7 @@
 mode=$1; shift
 cd "$P100/sprint-bench" || exit 2
 for lang in "$@"; do
-  card=$(ls cards/$lang/*.md | head -1)
+  card=$(ls cards/$lang/*.md extra/$lang/*.md incoming/$lang/*.md 2>/dev/null | head -1)
   d=$(mktemp -d "$TMPDIR/hc-XXXXXX")
   python3 -c 'import sys; sys.path.insert(0, "scoring"); import run_card; from pathlib import Path
 m = run_card.parse_card(Path(sys.argv[1])); run_card.schema_export(m["base_sha"], m["language"], Path(sys.argv[2]))' "$card" "$d/candidate"

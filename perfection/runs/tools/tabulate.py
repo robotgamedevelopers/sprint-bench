@@ -117,13 +117,13 @@ def rows(arm, host, model, harness, files, root: Path, keep: Path, rescore_file=
         lang = card.split("/")[0]
         tree = keep / f"{lang}_{r['slot']}"
         if resc:
-            kept = tree_digest(tree, paths_of(root / "cards" / f"{card}.md")) if tree.is_dir() else "absent"
+            kept = tree_digest(tree, paths_of(next((root / d / f"{card}.md" for d in ("cards", "extra", "incoming") if (root / d / f"{card}.md").is_file()), root / "cards" / f"{card}.md"))) if tree.is_dir() else "absent"
         elif reached == "no":
             kept = ""
         elif last_tree.get(card) != i:
             kept = "superseded"
         elif tree.is_dir():
-            kept = tree_digest(tree, paths_of(root / "cards" / f"{card}.md"))
+            kept = tree_digest(tree, paths_of(next((root / d / f"{card}.md" for d in ("cards", "extra", "incoming") if (root / d / f"{card}.md").is_file()), root / "cards" / f"{card}.md")))
         else:
             kept = "absent"
         scoring = r.get("scoring_sha256") if resc else panel_doc.get("scoring_sha256", "")

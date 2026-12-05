@@ -4,7 +4,7 @@
 cd "$P100/sprint-bench" || exit 2
 mkdir -p "$P100/proof" "$TMPDIR"; empty="$P100/proof/empty"; rm -rf "$empty"; mkdir -p "$empty"
 for lang in "$@"; do
-  card=$(ls cards/$lang/*.md | head -1)
+  card=$(ls cards/$lang/*.md extra/$lang/*.md incoming/$lang/*.md 2>/dev/null | head -1)
   python3 scoring/toolchains.py check "$lang"
   ./run.sh "$card" "$empty" > "$P100/proof/$lang.log" 2>&1
   echo "$lang $(tail -1 "$P100/proof/$lang.log")"
