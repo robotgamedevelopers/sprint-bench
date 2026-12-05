@@ -171,6 +171,10 @@ def table_tokens(slot, req):
             native = dict(req, params={k: v for k, v in params.items() if k != flag})
             return ["@module", *table_tokens(slot, native)]
     native_vector = slot == "t01-table-scalars" and params.get("lobster_native_result") is True
+    if native_vector and params.get("unit") == "t01alternate":
+        # the second declaration the Lobster t01 trial compiles: beta is its 64-bit field
+        unit = "t01alternate"
+        fields = (("alpha", "int"), ("beta", "int64"), ("gamma", "int"), ("delta", "int"))
     if native_vector:
         params = {k: v for k, v in params.items() if k != "lobster_native_result"}
     if slot == "t04-table-strings-bytes" and params.get("lobster_return_bits") is True:
@@ -530,6 +534,11 @@ def main(argv):
         runner = runner[1:]
     try:
         req = json.loads(sys.stdin.buffer.read().decode("utf-8"))
+        if runner == ["@lobster-t01"]:
+            unit = req["params"]["unit"]
+            if slot != "t01-table-scalars" or unit not in ("t01pilot", "t01alternate"):
+                raise ValueError("invalid Lobster T01 unit")
+            runner = [sys.executable, "-I", "launch_t01.py", unit]
         toks = tokens(slot, req)
     except Exception as exc:  # the trusted request, not the submission: never a red
         return ending(97, f"bridge error: cannot translate the request ({type(exc).__name__})")
