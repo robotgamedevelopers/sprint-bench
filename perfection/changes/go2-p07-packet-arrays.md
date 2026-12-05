@@ -100,3 +100,62 @@ template read that names a short count `value_out_of_range` passes the gate and 
 case-0085; a template with no helpers fails the build, so every case; a standalone codec that swaps
 `trailing_data` and `nonzero_padding` is red on case-0005. Every expected value was derived twice:
 an independent computation from the BASE spec and the reference through the scorer.
+
+# go2/packet-arrays (p07-packet-arrays): revisions 4 to 7
+
+## Root cause
+
+- Revisions 4 to 6 (template surface): the referee now observes a refused template write on an
+  empty writer and on one holding a partial-byte prefix, a spare counted-array code as a terminal
+  read (the cursor advanced by exactly the count width, the reader poisoned), and each helper
+  between caller-owned fields before and after the array. The brief states these contracts.
+- Revision 7: two gaps remained.
+  - No standalone row had both a whole byte after the field and set unused bits in the last byte
+    of the field. The brief and PACKET-WIRE-ALGORITHM §3 (`END`) check the whole trailing byte
+    first, so such a packet is `trailing_data`; an END that checks the padding first passed every
+    row.
+  - A refused template write was judged by the writer's bit count and the prefix byte only. A
+    helper that writes elements as it validates them and then restores the writer's fields leaves
+    the flushed words in the caller's buffer, and passed.
+
+## The fix
+
+- Ledger (the card's own, 103 rows): the 87 revision-6 requests are kept in order; 16 rows are
+  added. Standalone decode: counted `[1..4]`, `[0..6]` and `[0..300]` packets with dirty padding
+  alone (`nonzero_padding`) and with dirty padding plus one or two whole bytes (`trailing_data`),
+  and an empty `[0..6]` list with dirty padding and a trailing byte. Template encode: fixed `[3]`
+  and `[5]`, counted `[1..4]` and `[2..2]` lists whose late element is past `uint16`
+  (`invalid_value`, after earlier valid elements), with accept rows for the fixed `[5]` and
+  counted `[2..2]` shapes in both directions.
+- `scoring/go2/driver_p07_template.go`: on a refused write, `Finish()` of the empty writer must
+  return no bytes, and neither writer's buffer may hold a bit of the refused field after it is
+  flushed. Any such bit is `refuse writer_modified_on_refusal`.
+- `scoring/test_go2_p07_template.py`: the driver is built against a small stand-in of the shared
+  runtime. A helper that checks first is answered as given. A helper that writes before refusing
+  is red, and so is one that writes and then rewinds. The test also checks the driver's scope: no
+  other card's recipe carries it, every public p07 ledger row keeps five tokens, and the runner
+  sends only six-token requests to it.
+- The go2 p07 recipe on this pin builds the standalone file with the shared token driver and the
+  rendered template with `driver_p07_template.go`. The revision-2 driver `scoring/go2/driver_p07.go`
+  is removed: every refusal row names its native token, so the judge tells the five refusals
+  apart.
+- The brief body is unchanged from revision 6. Front matter: `revision: 7` and the new
+  `cases_sha256`.
+
+## Results voided
+
+Every result for go2/packet-arrays on revisions 1 to 6.
+
+## Proof
+
+BASE is fail (gate fail, referee red). A reference is pass on all 103 cases plus the hook case.
+The mutants of that reference fail through the same scorer:
+- a standalone END that checks the padding before the trailing byte is red at `case-0088`
+  (dirty padding plus a whole byte, `trailing_data`);
+- a template fixed write that writes elements as it validates them is red at `case-0095`
+  (fixed `[3]`, last element past `uint16`);
+- a template fixed write that writes and then restores the writer's fields is red at
+  `case-0096` (fixed `[5]`, fifth element past `uint16`), which only revision 7's buffer check
+  observes.
+In each case the public gate of the reference's own tests passed, so the referee alone names the
+defect.
