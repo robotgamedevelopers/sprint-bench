@@ -1,0 +1,14 @@
+// A second p02 packet declaration: eight raw bits fields of mixed widths.
+package trial
+
+type BenchBits
+{
+    b7  bits(7)
+    b13 bits(13)
+    b23 bits(23)
+    b3  bits(3)
+    b32 bits(32)
+    b11 bits(11)
+    b19 bits(19)
+    b48 bits(48)
+}

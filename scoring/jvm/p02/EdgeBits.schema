@@ -1,0 +1,9 @@
+// A fourth p02 packet declaration: a full-range uint64 field first, then a
+// narrow raw field.
+package trial
+
+type EdgeBits
+{
+    head uint64 | min = 0, max = 18446744073709551615
+    tail bits(5)
+}

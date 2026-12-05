@@ -1,0 +1,14 @@
+// A third p02 packet declaration: narrow and 63-bit raw fields between
+// full-range uint8 and uint16 fields, a whole number of bytes long.
+package trial
+
+type GaugeBits
+{
+    flag  bits(1)
+    level uint8  | min = 0, max = 255
+    mode  bits(3)
+    count uint16 | min = 0, max = 65535
+    nib   bits(4)
+    span  bits(63)
+    tick  bits(1)
+}
