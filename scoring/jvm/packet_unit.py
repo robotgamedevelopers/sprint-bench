@@ -1,8 +1,49 @@
 """Build a public packet unit from the layouts requested by the scored observations."""
+import re
+
 from compare_cases import InfrastructureError, parse
 
-PROBE = [("bits9", "bits", 9), ("bits33", "bits", 33), ("bits64", "bits", 64),
-         ("uint32", "uint", 32), ("uint64", "uint", 64)]
+# The adapter's own answer to a p02 request no compiled declaration can express.
+RANGE = {"ok": False, "reason": "range"}
+
+
+def p02_split(ledger, root):
+    """p02-int-bits rows by packet declaration, each declaration compiled on its own.
+
+    The declarations are the published ProbeBits unit and the further ones of
+    tools/trial_jvm.py (_PACKET_ALTERNATES, jvm/p02/*.schema under root). Returns
+    ([(unit text, rows)], answered): a row whose params.schema names a field
+    width outside 1..64, or a value list (params.value_list), cannot be declared
+    and is answered RANGE by the adapter itself, never reaching the candidate.
+    """
+    from trial_jvm import _PACKET_ALTERNATES, _PACKET_UNITS, packet_layout
+    slot = "p02-int-bits"
+    texts = [_PACKET_UNITS[slot], *((root / path).read_text(encoding="utf-8") for path in _PACKET_ALTERNATES[slot])]
+    units = {}
+    for text in texts:
+        name, shape = packet_layout(text)
+        units[name] = (text, shape, [])
+    answered = []
+    for payload, expected in ledger:
+        params = parse(payload)["params"]
+        if set(params) - {"schema", "value_list"}:
+            raise InfrastructureError("unexpected p02 parameters")
+        if "value_list" in params:
+            if params["value_list"] is not True:
+                raise InfrastructureError("invalid value_list")
+            answered.append((payload, expected))
+            continue
+        fields = params["schema"]["fields"]
+        if any(not isinstance(f["width"], str) or not re.fullmatch(r"[0-9]{1,4}", f["width"]) for f in fields):
+            raise InfrastructureError("invalid p02 width")
+        if any(not 1 <= int(f["width"]) <= 64 for f in fields):
+            answered.append((payload, expected))
+            continue
+        unit = units.get(params["schema"]["type"])
+        if unit is None or unit[1] != [[f["kind"], int(f["width"])] for f in fields]:
+            raise InfrastructureError("unapproved p02 layout")
+        unit[2].append((payload, expected))
+    return [(text, rows) for text, _, rows in units.values() if rows], answered
 
 
 def prepare(slot, ledger, build):
@@ -10,17 +51,9 @@ def prepare(slot, ledger, build):
     for payload, _ in ledger:
         params = parse(payload)["params"]
         if slot == "p02-int-bits":
-            schema = params["schema"]
-            shape = [(f["name"], f["kind"], int(f["width"])) for f in schema["fields"]]
-            if shape != PROBE or schema.get("type") != "ProbeBits":
-                raise InfrastructureError("unapproved ProbeBits layout")
-            fields = [f"{name} bits({width})" if kind == "bits" else
-                      f"{name} uint{width} | min = 0, max = {(1 << width)-1}"
-                      for name, kind, width in shape]
-            # Use schema field names from the public unit; the protocol names observations by width.
-            names = ["small", "boundary", "wide", "sensor", "nonce"]
-            declarations["ProbeBits"] = [n + " " + f.split(" ", 1)[1] for n, f in zip(names, fields)]
-        elif slot == "p04-floats-compressed":
+            # Each p02 declaration is its own unit: p02_split.
+            raise InfrastructureError("p02 units come from p02_split")
+        if slot == "p04-floats-compressed":
             layout = params["layout"]
             if layout in ("float32", "float64") and params == {"layout": layout}:
                 declarations[layout.capitalize()] = ["value " + layout]
