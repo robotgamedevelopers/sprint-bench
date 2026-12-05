@@ -11,7 +11,8 @@
 // shared read-side END (Finish), and replies "ok BITS VALUES" (BitsRead after
 // the helper). A write error must be *InvalidValue; a read error must be
 // *Refused with Reason value_out_of_range or past_end; any other error is
-// passed on as a reply the bridge does not accept. A refused write must
+// passed on as a reply the bridge does not accept, and a panic in a helper is
+// "refuse solver_exception". A refused write must
 // preserve both the current bit count and any existing packet prefix, and must
 // leave no byte of output: Finish returns nothing on the empty writer and the
 // caller's buffer holds no bit of the refused field.
@@ -28,6 +29,21 @@ import (
 )
 
 func trialDie() { os.Exit(1) }
+
+// trialInSolver is set just before the driver first calls a template helper: a panic after
+// that is the candidate's, replied as "refuse solver_exception" (a named mismatch, as the
+// token driver does); a panic before it is not recovered.
+var trialInSolver bool
+
+func trialGuard() {
+	if r := recover(); r != nil {
+		if !trialInSolver {
+			panic(r)
+		}
+		_, _ = os.Stdout.WriteString("refuse solver_exception\n")
+		os.Exit(0)
+	}
+}
 
 func trialSay(s string) {
 	_, _ = os.Stdout.WriteString(s + "\n")
@@ -104,6 +120,7 @@ func trialEnvelope(field []byte, fieldBits int64, prefix int) []byte {
 }
 
 func main() {
+	defer trialGuard()
 	args := os.Args[1:]
 	if len(args) != 6 || args[5] != "template" || (args[1] != "fixed" && args[1] != "counted") {
 		trialDie()
@@ -130,6 +147,7 @@ func main() {
 		bufSize := (len(values)/4 + 3) * 8
 		emptyBuf := make([]byte, bufSize)
 		writer := NewBitWriter(emptyBuf)
+		trialInSolver = true
 		if err := write(writer); err != nil {
 			if _, ok := err.(*InvalidValue); !ok {
 				trialSay("refuse unexpected_write_error")
@@ -190,6 +208,7 @@ func main() {
 			data = b
 		}
 		reader := NewBitReader(data)
+		trialInSolver = true
 		start := reader.BitsRead()
 		read := func(r *BitReader) ([]uint64, error) {
 			if args[1] == "fixed" {

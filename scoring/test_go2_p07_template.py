@@ -47,8 +47,11 @@ class Routing(unittest.TestCase):
                 except ValueError:
                     continue
                 self.assertNotIn(TEMPLATE, build, (lang, slot))
-                self.assertNotIn("driver_template", build[2], (lang, slot))
-                self.assertNotIn("driver_template", " ".join(launch), (lang, slot))
+                # Only a go2 slot with its own template driver builds a driver_template (the generic route).
+                own = lang == "go2" and trial_other.go2_template_driver(ROOT, slot) is not None
+                if not own:
+                    self.assertNotIn("driver_template", build[2], (lang, slot))
+                    self.assertNotIn("driver_template", " ".join(launch), (lang, slot))
 
     def test_rows_without_the_template_surface_keep_five_tokens(self):
         # Every public ledger row of the slot is translated as before: five tokens, no "template".
@@ -240,6 +243,18 @@ func p07WriteFixedU16(w *BitWriter, n int, values []uint64) error {
 for _name in list(WRITES):
     WRITES[_name] += COUNTED_STUB
 
+# Helpers that panic: the driver replies solver_exception once a helper has been called.
+WRITES["panics"] = r'''
+func p07WriteFixedU16(w *BitWriter, n int, values []uint64) error { panic("helper") }
+
+func p07WriteCountedU16(w *BitWriter, min, max int, values []uint64) error { panic("helper") }
+'''
+PANIC_READS = r'''
+func p07ReadFixedU16(r *BitReader, n int) ([]uint64, error) { panic("helper") }
+
+func p07ReadCountedU16(r *BitReader, min, max int) ([]uint64, error) { panic("helper") }
+'''
+
 # A counted-array write helper that validates each element as it writes it and restores the
 # writer's fields on refusal (the fixed helper checks first). Its count code and the valid
 # elements ahead of the bad one reach the caller's buffer once they fill a 64-bit word.
@@ -279,7 +294,8 @@ class RefusedWrites(unittest.TestCase):
             (pkg / "go.mod").write_text("module trial\n\ngo 1.22\n", encoding="utf-8")
             (pkg / "foundation.go").write_text(RUNTIME, encoding="utf-8")
             (pkg / "slot_template.go").write_text("package main\n\nimport \"math/bits\"\n\nvar _ = bits.Len64\n"
-                                                 + READS + writes, encoding="utf-8")
+                                                 + (PANIC_READS if name == "panics" else READS) + writes,
+                                                 encoding="utf-8")
             (pkg / "driver.go").write_text(TEMPLATE, encoding="utf-8")
             subprocess.run(["go", "build", "-o", "driver_template", "."], cwd=pkg, env=env, check=True,
                            capture_output=True)
@@ -322,6 +338,19 @@ class RefusedWrites(unittest.TestCase):
                          "refuse invalid_value")
         self.assertEqual(self.reply("counted-rewinds", "encode", "counted", "0", "8", "1,2,3,4,65535"),
                          "ok 84 1500200030004000f0ff0f")
+
+    def test_a_helper_that_panics_is_a_solver_exception(self):
+        self.assertEqual(self.reply("panics", "encode", "fixed", "2", "2", "1,2"), "refuse solver_exception")
+        self.assertEqual(self.reply("panics", "decode", "counted", "0", "3", "00"), "refuse solver_exception")
+
+
+class TemplateNames(unittest.TestCase):
+    def test_a_template_that_does_not_build_is_a_named_refusal(self):
+        for op, data in (("encode", {"values": ["1"]}), ("decode", {"bytes": "0100"})):
+            req = {"v": 1, "slot": SLOT, "op": op, "input": data,
+                   "params": {"element": {"kind": "uint16"}, "count": "1", "surface": "template"}}
+            self.assertEqual(line_bridge.answer(SLOT, req, "refuse template_build_failed"),
+                             {"ok": False, "reason": "template_build_failed"})
 
 
 if __name__ == "__main__":

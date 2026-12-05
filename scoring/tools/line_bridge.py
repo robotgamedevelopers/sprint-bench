@@ -89,10 +89,11 @@ _WIRE = {"past_end": "wire", "nonzero_padding": "wire", "trailing_data": "wire",
 _RANGE = ("value_out_of_range", "invalid_value")
 P04_NATIVE = ("past_end", "trailing_data", "nonzero_padding", "value_out_of_range", "non_finite_float")
 P07_NATIVE = ("past_end", "nonzero_padding", "trailing_data", "value_out_of_range", "invalid_value")
+# template_build_failed: the generic go2 template route's reply when the rendered template does not compile.
 P07_TEMPLATE_READ = ("wrong_cursor_on_spare_count", "reader_live_after_spare_count", "inconsistent_read_error",
-                     "reader_field_composition")
+                     "reader_field_composition", "template_build_failed")
 P07_TEMPLATE_WRITE = ("writer_modified_on_refusal", "inconsistent_write_error", "unexpected_write_error",
-                      "writer_field_composition")
+                      "writer_field_composition", "template_build_failed")
 SPEC_TO_LEDGER = {
     "p01-const-enum-flags": {**_WIRE, "rejected": "wire", "invalid_value": "range"},
     "t01-table-scalars": {},
