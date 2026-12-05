@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-4",
- "digest": "854c4c8cf9edcace5feb5639dd6c28725220682036920bc2f5c8b386be3ad940",
+ "digest": "4fe304d899f941a0e0dbd00a436b835cac92082f884e28253db94fd117390faa",
  "version": "4",
  "scoring_sha256": "5ac9db94689890274f491af3b1f28acae28ebbf3edf83846c3a3dc70ebf44ff9",
  "cards": [
@@ -512,10 +512,10 @@
    "card": "goose2/packet-structs-and-unions",
    "slot": "p08-packet-structs-unions",
    "base": "e35229aaec013b5878b1445d450708ff95cf1378",
-   "revision": 5,
+   "revision": 6,
    "brief_sha256": "7850c8caa7a652d444b9e311d2b173b1ddba2fcbe9e86ab15dd2f7814aa7723a",
    "cases_sha256": "58988f21d391fc3fb90fcc2029916983eac68a2eef16f7c40696f57c46c7cd6b",
-   "pinned_cases_sha256": "62d5958aa954abe67a6305c92ea3cabfd2b62f164f08c41d7511e51a74b9c8bc"
+   "pinned_cases_sha256": "331d391ada1465f7e924356d16053069677ddd5938ec5461fc0bdece589efc5c"
   },
   {
    "card": "goose2/ranged-integers",

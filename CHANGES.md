@@ -554,3 +554,7 @@ The referee checks empty input and terminal padding with caller-owned output alr
 ### Goose packet structs and unions revision 5
 
 The referee checks the in-domain maximum of every `ArmsDisagree` field (LEAD 31, A 2047, B 7, TAIL 127) on encode and decode. The brief names the `goose check` binary as the one `gooseBinary(t)` in `foundation_test.go` returns. The contract and native driver are unchanged. Grades on revision 4 remain associated with revision 4.
+
+### Goose packet structs and unions revision 6
+
+The referee checks an `ArmsDisagree` decode whose B branch carries the maximum TAIL of 127. The brief, contract and native driver are unchanged. Grades on revision 5 remain associated with revision 5.
