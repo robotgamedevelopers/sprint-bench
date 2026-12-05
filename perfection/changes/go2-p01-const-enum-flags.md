@@ -1,0 +1,16 @@
+## go2/constants-enums-and-flags: revision 3 (rendered template surface)
+
+**Root cause.** The brief asks for `p01`-prefixed template helpers in `internal/codegen/go2/runtime/slot_p01-const-enum-flags.go.tmpl` and for a standalone `run` in `internal/codegen/go2/runtime/slot_p01-const-enum-flags.go`, but the referee compiled and called only the standalone file. A candidate that left the template at the BASE stub (two comment lines and `package {{.Package}}`) could be green on every referee case. The brief also did not name the helpers' signatures, so no trusted driver could call them.
+
+**The fix.**
+
+- Brief: THE TASK step 1 names the two required helpers, `func p01EncodeSample(w *BitWriter, state, mask int) error` and `func p01DecodeSample(r *BitReader) (state, mask int, err error)`, their error types (`*InvalidValue` on a write outside the domain, `*Refused` on a malformed read) and that the packet-end checks stay with the shared `(*BitReader).Finish`. A new section, RENDERED TEMPLATE CALL SURFACE, says how the referee renders the shared runtime and this slot's template with package `main`, builds them with its own driver apart from the standalone file, what it calls for `encode` and `decode`, and what it checks. No rule of the wire changed.
+- `scoring/go2/driver_p01_template.go`: the trusted template driver. It answers `encode Sample STATE MASK template` with one `p01EncodeSample` call on a fresh `*BitWriter` (`BitsWritten()` and the bytes of `Finish()`), and `decode Sample HEX template` with one `p01DecodeSample` call followed by the shared `Finish()` (`BitsRead()` and both fields). A write error must be `*InvalidValue` and a read error `*Refused`; any other error type is answered as a reason no case expects.
+- The card's ledger (pinned by `cases_sha256`) keeps the revision 2 rows unchanged and in order and adds 21 rows on the template surface: both helpers, accepted packets in both directions, and each refusal kind (state above the enum, mask above five bits, a negative state, a negative mask; a wrong constant, a set reserved bit, each spare ordinal, a trailing byte, nonzero terminal padding). Their inputs appear in no earlier public case, card vector or BASE conformance vector. A packet too short for its fields has no such fresh input (every one-byte packet whose prefix is legal is already public), so the short-packet rule stays covered by the revision 2 rows.
+- `panel.json` regenerated (same version string).
+
+Every expected value was derived twice: by an independent bit-level model of the BASE wire algorithm, and by the card's reference solution run through the scorer. They agree on every row.
+
+**Results voided.** Every result recorded on go2/constants-enums-and-flags before revision 3, for every model and harness: none of them called the template helpers.
+
+**Proof.** On the unmodified BASE tree the gate fails and the referee is red. The reference (template helpers, standalone `run`, tests, hook returning nil) passes the gate and every referee case, including all template rows. With the reference's template reverted to the BASE stub, the referee is red on the first template row (`template_build_failed`). With the right signatures but a template read that admits spare ordinals, the referee is red on the template row with ordinal 5, while every standalone row stays green.
