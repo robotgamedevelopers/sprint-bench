@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-hold-go-bellevue",
- "digest": "442e5c6ed4190c379827a124b18e916187546a2c14418d3310704edbac77650a",
- "version": "hold-go-bellevue",
+ "panel": "sprint-bench-panel-hold-lobster-he108",
+ "digest": "503927457ee8325ff3b0988e7a0b1f07eeabb31ef0212269ec11a4aae758899a",
+ "version": "hold-lobster-he108",
  "scoring_sha256": "05174faa7e4f14cbbcca75f071535404969e33ad8b28244938f5ce7d90182723",
  "cards": [
   {
@@ -544,7 +544,7 @@
    "base_files_sha256": "13913fe8fdaa52f4788072f7edda16ead82b81ff36fa21f47979ba43b6ed61bb",
    "owned": "solution.lobster",
    "family": "corpus",
-   "catalog": "ready"
+   "catalog": "incoming"
   },
   {
    "card": "corpus/lobster2/humaneval-43-lobster",
@@ -2926,7 +2926,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-launch-wave8-contests",
-  "digest": "c6a7867cd54584d097cc486dd85f2d8633a3f3a4d7e37a615830f38a763b5c55"
+  "panel": "sprint-bench-panel-hold-go-bellevue",
+  "digest": "442e5c6ed4190c379827a124b18e916187546a2c14418d3310704edbac77650a"
  }
 }
