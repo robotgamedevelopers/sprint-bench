@@ -73,9 +73,9 @@ beside the first, never replacing it.
 
 <!-- results:begin -->
 
-## Results (2026-12-05 14:52Z)
+## Results (2026-12-05 15:03Z)
 
-Spend: $38.29 at registry prices of the $45 ceiling for all arms together (7369 calls; proxy refusals at the cap: 0).
+Spend: $38.52 at registry prices of the $45 ceiling for all arms together (7428 calls; proxy refusals at the cap: 0).
 
 Counts are standing attempts per card (see `tools/summarize.py`): a hold that was re-run is replaced by its
 re-run and counted under "re-run holds"; a re-score replaces the verdict of the attempt it scored again.
@@ -83,7 +83,7 @@ re-run and counted under "re-run holds"; a re-score replaces the verdict of the 
 reply that was not a file map (never scored: it shows nothing about the card); **void** is a red caused
 by a scorer defect (F4, csharp2 in the wall), never a fail; a referee case killed at the scorer's own case
 time limit is a **timeout**, never a fail. Per-attempt rows: `<arm>.tsv`.
-### agent-dsflash, spend $15.69
+### agent-dsflash, spend $15.73
 
 | language | attempt | pass | fail | format | void | hold | timeout | re-run holds |
 |---|---|---|---|---|---|---|---|---|
@@ -103,13 +103,13 @@ time limit is a **timeout**, never a fail. Per-attempt rows: `<arm>.tsv`.
 | odin | 1 | 8 | 1 | 0 | 0 | 1 | 0 | 0 |
 | python2 | 1 | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | rust2 | 1 | 10 | 0 | 0 | 0 | 0 | 0 | 1 |
-| scala | 1 | 3 | 0 | 0 | 0 | 0 | 5 | 0 |
+| scala | 1 | 3 | 0 | 0 | 0 | 0 | 6 | 0 |
 | zig | 1 | 0 | 1 | 0 | 0 | 0 | 2 | 0 |
 | zig | 2 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
-| **all** | 1 | **134** | **9** | **0** | **0** | **2** | **19** | **1** |
+| **all** | 1 | **134** | **9** | **0** | **0** | **2** | **20** | **1** |
 | **all** | 2 | **1** | **1** | **0** | **0** | **0** | **0** | **0** |
 
-### agent-dsv4pro, spend $12.58
+### agent-dsv4pro, spend $12.70
 
 | language | attempt | pass | fail | format | void | hold | timeout | re-run holds |
 |---|---|---|---|---|---|---|---|---|
