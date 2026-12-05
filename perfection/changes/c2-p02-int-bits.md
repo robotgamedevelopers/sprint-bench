@@ -61,6 +61,10 @@ wire faults stay one ledger token; each has rows only its own check catches (`ca
 
 **Proof.** `perfection/receipts/c2/integer-bits/`: the unmodified BASE is fail (gate fail, referee
 red); a reference is pass, green on all 58 rows and the hook case. Hand mutants of the reference,
-each fail with a named row: widths hard-coded to the first layout; the range check done in signed
-64-bit; decode bit count reported as eight times the byte count; no width check; an assert in place
-of the write refusal; and each wire check removed in turn.
+each fail with a named row: widths hard-coded to the first layout (`case-0015`); the range check
+done in signed 64-bit (`case-0024`); decode bit count reported as eight times the byte count
+(`case-0000`); no width check (gate pass, referee red, `case-0052`); an assert in place of the write
+refusal (`case-0005`); no padding check (`case-0003`); no trailing check (`case-0006`); no exhaustion
+check (`case-0002`); a trailing byte missed only on a byte-aligned total (gate pass, referee red,
+`case-0027`). A mutant that swaps two wire codes stays green on the referee, as the single wire token
+intends.
