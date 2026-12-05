@@ -101,3 +101,40 @@ cases changed.
 SPEC-TABLES at BASE and by a reference implementation run on the same requests. Through the scorer:
 BASE is fail; a reference is pass on all 65 cases; a mutant for each gap above is fail with a named
 case on the added rows. Receipts: `perfection/receipts/kotlin/table-pointer-lists/`.
+
+## kotlin/table-pointer-lists — revision 4
+
+**Root cause.** Every case added in revision 3 was a decode. Every accepted encode and both
+`invalid_value` encodes were cases already published before revision 3, so a writer could be wrong
+in its numbering, its labels, its elision or its range check and still be held to account only by
+cases whose answers were public.
+
+**The fix.** Ledger: 86 cases (65 kept, 21 added), every added case an encode, on both units:
+
+- pre-order numbering of records reached twice, through a list and through a scalar pointer: in
+  `listdemo` the pointer field names a node the list reached second, in `gallery` a node is
+  descended into (its onward pointer numbered) before the next slot, and a three-node chain is
+  shared from a later list;
+- `&node` labels that are neither `1..n` nor in order (descending, large, starting past `1`), and a
+  definition whose label is never referred to;
+- elision: all-default records written as empty bodies, absent keys read as their defaults, empty
+  lists and a default-valued root field elided, a zero that is not the declared default written,
+  a list holding only `null` written;
+- five write-range refusals (`invalid_value`, SPEC-TABLES §22.2): a `uint32` past `2^32 - 1` and
+  below `0`, the ranged `int16` past its declared maximum and below its declared minimum (the
+  latter behind an onward pointer), a `uint8` and a `uint16` past their kind; each beside a lawful
+  neighbour of the same shape with the value back in range.
+
+The brief is unchanged: it already says that absent keys read as defaults, that labels are any
+positive integers, that the writer elides fields at their §22.2 elision condition, and that a
+value outside its field's declared range refuses `invalid_value`.
+
+**What it voids.** Every result for kotlin/table-pointer-lists on revision 3: the cases changed.
+
+**Proof.** Every new expected value was derived twice and the two agree: by a codec written from
+SPEC-TABLES at BASE and by a reference implementation run on the same requests. Through the scorer:
+BASE is fail; a reference is pass on all 86 cases; one-change wrong writers (post-order numbering,
+the pointer field numbered before the lists, a shared record written twice, labels taken as
+`1..n` in definition order, defaults written, zero taken as every field's default, empty lists
+written, no range check on write) are each fail with a named case on the added encodes, and the
+earlier mutants stay fail. Receipts: `perfection/receipts/kotlin/table-pointer-lists/`.
