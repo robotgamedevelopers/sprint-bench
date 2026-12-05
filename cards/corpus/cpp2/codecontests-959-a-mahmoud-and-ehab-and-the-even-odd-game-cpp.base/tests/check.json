@@ -25,12 +25,12 @@
   "tests/main.bin"
  ],
  "interface": {
-  "kind": "stdio",
-  "compare": "tokens",
   "checker": null,
+  "compare": "tokens",
+  "kind": "stdio",
   "limits": {
-   "time_ms": 1000,
-   "memory_mb": 256
+   "memory_mb": 256,
+   "time_ms": 1000
   }
  },
  "cases": [

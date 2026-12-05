@@ -721,3 +721,7 @@ Revision 2 names the template helpers' signatures and adds a rendered template c
 ## Go table strings and bytes, revision 2
 
 Revision 2 names the template helpers' signatures and adds a rendered template call surface: the referee now builds the slot's `.go.tmpl` with the shared runtime and its own trusted driver (`scoring/go2/driver_t04_template.go`) and grades template rows in a fresh private ledger (pinned by `cases_sha256`), so a template left at the BASE stub is red. A template helper that panics is a named mismatch (`solver_exception`). It replaces the earlier revisions and voids their results. See `perfection/changes/go2-t04-table-strings-bytes.md`.
+
+## Codeforces 959A, C++ revision 2
+
+The repaired brief restores the exponent in the source input bound. All grades on revision 1 are void. Revision 2 has a fresh solver attempt on the corrected brief.

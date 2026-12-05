@@ -3,13 +3,13 @@ family: corpus
 slot: codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-cpp
 language: cpp2
 corpus_language: cpp
-revision: 1
-base: c2ff413d880a16a46280c986afcf555aacd462ad
-base_files_sha256: 0f22af928d88cff3d1e64c8a073ebb79eb23d221a7ffe154f51119fa22adf7a1
-cases_sha256: 95791fc80d53238bc5085683da530a97fc5879b93737c92c615b6544af0080fa
+revision: 2
+base: 326ed809fbd4976bbc5cb82ea08e691cc8a0a3f7
+base_files_sha256: a4fb64b35e36fffe49e2ac89ef731eb267b3f55d969a3402be6fa6bb6b947b76
+cases_sha256: 8d0a8fd1a23714c6ad11bb7b6567e4a1d6803eb558d87df86bdbf30424bec135
 owned: main.cpp
 licence: CC-BY-4.0
-notice: incoming/corpus/cpp2/codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-cpp.base/NOTICE.md
+notice: cards/corpus/cpp2/codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-cpp.base/NOTICE.md
 ---
 tier: flash
 PATHS: main.cpp
@@ -33,7 +33,7 @@ If the current player can't choose any number satisfying the conditions, he lose
 
 Input
 
-The only line contains an integer n (1 ≤ n ≤ 109), the number at the beginning of the game.
+The only line contains an integer n (1 ≤ n ≤ 10^9), the number at the beginning of the game.
 
 Output
 
