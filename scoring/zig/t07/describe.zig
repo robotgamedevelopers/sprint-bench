@@ -1,4 +1,5 @@
-// Reads one array shape out of the emitted declarations of a unit.
+// Reads one array shape out of the emitted declarations of a unit, or lists
+// every declaration the unit's emitted file holds.
 const std = @import("std");
 
 const units = struct {
@@ -28,7 +29,49 @@ fn shape(comptime Unit: type, table: []const u8, field: []const u8) bool {
     return false;
 }
 
+fn isType(comptime T: type, comptime name: []const u8) bool {
+    return @TypeOf(@field(T, name)) == type;
+}
+
+fn isShape(comptime T: type, comptime name: []const u8) bool {
+    if (!isType(T, name)) return false;
+    const F = @field(T, name);
+    return @hasDecl(F, "min") and @hasDecl(F, "max") and @hasDecl(F, "fixed");
+}
+
+// One line per declaration: "T <table>" for a table struct, "F <table> <field> <min> <max> <fixed>"
+// for an array struct inside it, "X <name>" for anything else.
+fn list(comptime Unit: type) void {
+    inline for (comptime std.meta.declarations(Unit)) |t| {
+        if (comptime !isType(Unit, t)) {
+            _ = printf("X\t%s\n", t.ptr);
+        } else {
+            const Table = @field(Unit, t);
+            _ = printf("T\t%s\n", t.ptr);
+            inline for (comptime std.meta.declarations(Table)) |f| {
+                if (comptime isShape(Table, f)) {
+                    const Field = @field(Table, f);
+                    const min: u32 = Field.min;
+                    const max: u32 = Field.max;
+                    const fixed: bool = Field.fixed;
+                    const word: [*:0]const u8 = if (fixed) "true" else "false";
+                    _ = printf("F\t%s\t%s\t%u\t%u\t%s\n", t.ptr, f.ptr, @as(c_uint, min), @as(c_uint, max), word);
+                } else {
+                    _ = printf("X\t%s.%s\n", t.ptr, f.ptr);
+                }
+            }
+        }
+    }
+}
+
 pub export fn main(argc: c_int, argv: [*][*:0]u8) c_int {
+    if (argc == 2) {
+        const unit = std.mem.span(argv[1]);
+        inline for (comptime std.meta.declarations(units)) |u| {
+            if (std.mem.eql(u8, u, unit)) list(@field(units, u));
+        }
+        return 0;
+    }
     if (argc != 4) return 2;
     const unit = std.mem.span(argv[1]);
     const table = std.mem.span(argv[2]);

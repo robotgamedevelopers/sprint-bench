@@ -13,11 +13,16 @@ printf '%s' "$1" > main.zig
 zig build-exe main.zig -lc -O ReleaseSafe --cache-dir "$work/cache" \
     --global-cache-dir "$work/global-cache" -femit-bin="$artifact/driver"
 
-# The emitter: the pilot unit of the checkout and a second unit.
+# The emitter: the pilot unit of the checkout and a second unit of two source files.
 printf '%s' "$2" > "$repo/t07emit/main.go"
 printf '%s' "$3" > "$work/t07shape/Depot.schema"
+printf '%s' "$6" > "$work/t07shape/Annex.schema"
 cd "$repo"
-go build -tags schema_leg_zig -o "$work/emit" ./t07emit
+# The slot hook is reached through an overlay file in its package (the checkout is not written).
+printf '%s' "$7" > "$work/hook_probe.go"
+printf '{"Replace":{"%s":"%s"}}' "$repo/internal/codegen/zig/zz_sprint_bench_t07_hook.go" "$work/hook_probe.go" > "$work/overlay.json"
+go build -tags schema_leg_zig -overlay "$work/overlay.json" -o "$work/emit" ./t07emit
+"$work/emit" -hook "$repo/tables/t07pilot" > "$artifact/hook.json"
 "$work/emit" "$repo/tables/t07pilot" > "$work/shape/t07pilot.zig"
 "$work/emit" "$work/t07shape" > "$work/shape/t07shape.zig"
 cd "$work/shape"

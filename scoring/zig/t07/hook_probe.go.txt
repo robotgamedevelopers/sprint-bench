@@ -1,0 +1,15 @@
+// Overlaid into the submitted zig package at build time (never written into the
+// checkout): calls the slot hook the brief names and reports what it returned.
+package zig
+
+import "github.com/mas-bandwidth/schema/v3/ir"
+
+// SprintBenchT07Hook calls emitTableFixedCountedArrays; a panic is reported, not raised.
+func SprintBenchT07Hook(u *ir.Unit) (err error, panicked bool) {
+	defer func() {
+		if recover() != nil {
+			panicked = true
+		}
+	}()
+	return emitTableFixedCountedArrays(u), false
+}

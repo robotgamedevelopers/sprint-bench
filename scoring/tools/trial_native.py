@@ -51,7 +51,7 @@ def recipe(lang, slot, root):
         adapter = root / "zig" / "t07"
         main = f'pub fn main() !void {{ try @import("slot_{slot}.zig").run(); }}\n'
         texts = [(adapter / name).read_text(encoding="utf-8")
-                 for name in ("emit.go.txt", "Depot.schema", "describe.zig", "launch.py")]
+                 for name in ("emit.go.txt", "Depot.schema", "describe.zig", "launch.py", "Annex.schema", "hook_probe.go.txt")]
         build = ["/bin/sh", "-c", (adapter / "build.sh").read_text(encoding="utf-8"),
                  "zig-t07-build", main, *texts]
         return build, ["/bin/sh", "-c", "exec /usr/bin/python3 -I ./.trial-native/launch.py"]

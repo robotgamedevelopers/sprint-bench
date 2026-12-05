@@ -1,0 +1,22 @@
+// The second source file of the emitter's second unit: more tables of the
+// same package, so the unit's tables span two files.
+package t07shape
+
+table Vault
+{
+    keys [2..8]uint16
+    seal int32 = 9
+    rows [3]int64
+}
+
+table Pallet
+{
+    grid   [..5]int16
+    weight uint32
+}
+
+table Tag
+{
+    code uint16
+    note int32 = -4
+}

@@ -1,6 +1,6 @@
 // Compiled inside the submitted schema checkout. It loads one schema unit
 // with the checkout's own compiler and prints what the submitted emitter
-// returns for it.
+// returns for it; with -hook it reports what the slot hook returns.
 package main
 
 import (
@@ -12,6 +12,10 @@ import (
 )
 
 func main() {
+	if len(os.Args) == 3 && os.Args[1] == "-hook" {
+		hook(os.Args[2])
+		return
+	}
 	paths, err := compiler.GatherPaths(os.Args[1:2])
 	if err != nil {
 		panic(err)
@@ -25,4 +29,21 @@ func main() {
 		panic(err)
 	}
 	fmt.Print(source)
+}
+
+// hook calls the slot hook on the unit (the brief: it returns the emitter's
+// error, nil for a checked unit) and on a nil unit (the emitter refuses it).
+func hook(dir string) {
+	paths, err := compiler.GatherPaths([]string{dir})
+	if err != nil {
+		panic(err)
+	}
+	unit, err := compiler.New().Load(paths)
+	if err != nil {
+		panic(err)
+	}
+	unitErr, unitPanic := zig.SprintBenchT07Hook(unit)
+	nilErr, nilPanic := zig.SprintBenchT07Hook(nil)
+	fmt.Printf("{\"ok\":true,\"value\":{\"unit_returns_nil\":%t,\"nil_unit_returns_error\":%t}}\n",
+		unitErr == nil && !unitPanic, nilErr != nil && !nilPanic)
 }

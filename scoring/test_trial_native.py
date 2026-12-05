@@ -20,7 +20,7 @@ class ZigT07Recipe(unittest.TestCase):
         adapter = HERE / "zig" / "t07"
         self.assertEqual(build[2], (adapter / "build.sh").read_text(encoding="utf-8"))
         self.assertIn('@import("slot_t07-table-fixed-counted-arrays.zig").run()', build[4])
-        for i, name in enumerate(("emit.go.txt", "Depot.schema", "describe.zig", "launch.py")):
+        for i, name in enumerate(("emit.go.txt", "Depot.schema", "describe.zig", "launch.py", "Annex.schema", "hook_probe.go.txt")):
             self.assertEqual(build[5 + i], (adapter / name).read_text(encoding="utf-8"))
         self.assertIn("launch.py", launch[-1])
 

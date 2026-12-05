@@ -71,3 +71,34 @@ SPEC-TABLES at BASE, and the format's reference implementation at the head of th
 repository; for the emitter rows, the checker's IR of the new unit. Through the scorer:
 BASE is fail; a reference implementation is pass on every case; the earlier hand mutants are
 fail with a named case. The receipts are kept with the private referee.
+
+## zig/table-fixed-and-counted-arrays: revision 4
+
+**Root cause.** Review found three things the referee did not observe. An emitter that reads
+only the first source file of a unit passed, because the referee's second unit was one file. The
+brief promises one struct per table, but no case checked a table with no array field, and the
+reference left it out. And the slot hook's result was never observed, so a hook that returns nil
+without calling the emitter passed.
+
+**The fix.**
+- Brief: the emitter returns an error for a nil unit. It declares one struct per table of every
+  file of the unit, and a table with no array field still gets its empty struct. The file declares
+  nothing else. The referee's own unit is declared across more than one source file, and the
+  referee calls the hook on the pilot unit (expecting nil) and on a nil unit (expecting the
+  emitter's error).
+- Driver (`scoring/zig/t07/`): the second unit gains a second source file, `Annex.schema`, which
+  includes a table with no array field. A `describe` request with an empty input lists every
+  declaration of a unit's emitted file. A `hook` request reports what the slot hook returned. The
+  hook is called by a probe file that is overlaid into the slot's package at build time; the
+  checkout is not written.
+- Ledger: the private ledger gains rows for the new file's tables, a whole-file listing of each
+  unit, and the hook observation. The ledger is still fresh.
+
+**What it voids.** Every result for zig/table-fixed-and-counted-arrays on revision 3.
+
+**Proof.** Every new expected value was derived twice, and the two derivations agree. For the
+runtime rows they are a codec written from SPEC-TABLES at BASE and the format's reference
+implementation at the head of the schema repository; for the emitter rows they are the schema
+text and the checker's IR. Through the scorer: BASE is fail, a reference implementation is pass,
+and a mutant reproducing each finding is fail with a named case. The receipts are kept with the
+private referee.
