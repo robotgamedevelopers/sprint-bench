@@ -380,7 +380,7 @@ def red_kind(witness: str, ids: list[str] | None = None) -> str:
     item, _, reason = witness.partition(": ")
     if item == "build":
         return "output-limit" if reason == "output limit" else "build-error"
-    if (item not in ids) if ids is not None else not re.fullmatch(r"case-(?:hook-)?\d+", item):
+    if (item not in ids) if ids is not None else not re.fullmatch(r"case-(?:(?:public|hook)-)?\d+", item):
         return "unknown"
     # A solver failure the trusted driver caught (tools/compare_cases.py SOLVER_FAULTS) is a
     # completed observation: a named mismatch, its reason kept in the witness itself.
@@ -514,7 +514,7 @@ def score_snapshot(meta, snapshot, gate_workspace, source, out, diagnose, gate_t
         out["referee_case"] = timed[0][:240] if len(timed) == 1 else ""
         referee_cause = "referee timeout: " + (out["referee_case"] or "the referee exceeded its time limit")
     elif out["referee"] in ("hold", "not-run"):
-        case = re.search(r"\b(case-(?:hook-)?\d+)\b", referee_cause)
+        case = re.search(r"\b(case-(?:(?:public|hook)-)?\d+)\b", referee_cause)
         out["referee_case"] = case.group(1) if case else ""
     out["referee_cause"] = referee_cause
     out["verdict"] = combine(out["gate"], out["referee"])
@@ -603,6 +603,7 @@ def main() -> int:
             "fail_kind": scored.get("fail_kind"),
             "cases": cases,
             "case_list": len(case_ids),
+            "public_conformance": [c for c in case_ids if c.startswith("case-public-")],
             "hook_cases": [c for c in case_ids if c.startswith("case-hook-")],
             "case_list_sha256": case_list_sha,
             "verdict": scored["verdict"],
