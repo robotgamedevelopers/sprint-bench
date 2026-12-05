@@ -14,7 +14,35 @@ namespace Schema
     {
         static readonly string[] Reasons = { null, "past_end", "nonzero_padding", "trailing_data", "value_out_of_range", "invalid_value", "non_finite_float", "embedded_nul", "invalid_utf8" };
 
+        // trialInSolver is set just before the driver calls the solver. An exception after that is
+        // the solver's (the driver's own checks before the call return or exit, never throw): a
+        // completed observation, one reply the scorer reads as a named mismatch
+        // (tools/compare_cases.py SOLVER_FAULTS), never a missing reply. One before it is not
+        // caught: no record, a hold.
+        static bool trialInSolver;
+
         public static int Main(string[] args)
+        {
+            try
+            {
+                return TrialMain(args);
+            }
+            catch (Exception) when (trialInSolver)
+            {
+                return SolverFault("exception");
+            }
+        }
+
+        // The solver was called and failed: it threw, or returned a result of a shape its
+        // contract never allows.
+        static int SolverFault(string kind)
+        {
+            Console.Out.Write("refuse solver_" + kind + "\n");
+            Console.Out.Flush();
+            return 0;
+        }
+
+        static int TrialMain(string[] args)
         {
             if (args.Length < 3) return 1;
             bool native = args[0] == "encode-abi" || args[0] == "decode-abi";
@@ -29,6 +57,7 @@ namespace Schema
                 if (src == null) return 1;
                 var values = new ulong[widths.Length];
                 var bits = new int[] { -1 };
+                trialInSolver = true;
                 int rc = P02IntBits.Decode(widths, src, values, bits);
                 if (rc != 0) return native ? Say("ok " + rc) : Refuse(rc);
                 var sb = new StringBuilder(native ? "ok 0 " + bits[0] : "ok");
@@ -57,9 +86,10 @@ namespace Schema
                 if (native) Array.Fill(dst, (byte)255);
                 var written = new int[] { -1 };
                 var bits = new int[] { -1 };
+                trialInSolver = true;
                 int rc = P02IntBits.Encode(widths, values, dst, written, bits);
                 if (rc != 0) return native ? Say("ok " + rc) : Refuse(rc);
-                if (written[0] < 0 || written[0] > dst.Length) return 1;
+                if (written[0] < 0 || written[0] > dst.Length) return SolverFault("wrong_shape");
                 if (native) return Say("ok 0 " + bits[0] + " " + written[0] + " " + ToHex(dst, written[0]));
                 return Say("ok " + bits[0].ToString(CultureInfo.InvariantCulture) + " " + ToHex(dst, written[0]));
             }
@@ -68,7 +98,7 @@ namespace Schema
 
         static int Refuse(int rc)
         {
-            if (rc < 0 || rc >= Reasons.Length || Reasons[rc] == null) return 1;
+            if (rc < 0 || rc >= Reasons.Length || Reasons[rc] == null) return SolverFault("wrong_shape");
             return Say("refuse " + Reasons[rc]);
         }
 

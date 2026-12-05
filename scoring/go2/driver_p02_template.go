@@ -15,6 +15,21 @@ import (
 
 func trialDie() { os.Exit(1) }
 
+// trialInSolver is set just before the driver first calls a template helper: a panic after
+// that is the candidate's, replied as "refuse solver_exception" (a named mismatch, as
+// driver_p02.go does); a panic before it is not recovered.
+var trialInSolver bool
+
+func trialGuard() {
+    if r := recover(); r != nil {
+        if !trialInSolver {
+            panic(r)
+        }
+        _, _ = os.Stdout.WriteString("refuse solver_exception\n")
+        os.Exit(0)
+    }
+}
+
 func trialSay(s string) {
     _, _ = os.Stdout.WriteString(s + "\n")
     os.Exit(0)
@@ -39,6 +54,7 @@ func trialHexOut(b []byte) string {
 }
 
 func main() {
+    defer trialGuard()
     args := os.Args[1:]
     if len(args) != 5 || args[4] != "template" {
         trialDie()
@@ -51,6 +67,7 @@ func main() {
         }
         widths = append(widths, n)
     }
+    trialInSolver = true
     trialTemplate(args[0], strings.Split(args[3], ","), widths, args[2])
 }
 

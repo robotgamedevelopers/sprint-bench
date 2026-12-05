@@ -32,6 +32,8 @@
   the step; the driver checks the width written, zero padding and the step bound). A read error
   that is not a `*Refused`, a write error that is not an `*InvalidValue` or that moved the writer,
   and a wrong width each answer a refusal name no ledger row expects.
+- A template helper that panics is answered `refuse solver_exception`: a named mismatch, as the standalone go2
+  drivers answer a panicking solver; a failure before the driver's first helper call still holds.
 - The card's own ledger (`scoring/cases/go2/p04-floats-compressed.jsonl`, private): the 20 shared
   rows unchanged and in order, then 48 rows on the template surface covering every helper in both
   directions, accepts and each refusal kind (non-finite, past end, trailing byte, nonzero padding,
@@ -54,3 +56,6 @@ compressed write is red on the template row that writes the top value of a decla
 step count is odd and at least 2^23. Every expected value was derived twice: by an independent
 float32 model of the BASE spec (exact rational rounding, checked first against every record of
 the BASE compressed-float corpus), and by the reference through the scorer.
+
+The reference with a panic planted in `p04ReadFloat32` is red on the first template row that calls it,
+as `mismatch (solver_exception)`.

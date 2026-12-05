@@ -24,6 +24,23 @@ import (
 
 func trialDie() { os.Exit(1) }
 
+// trialInSolver is set just before the driver first calls a template helper. A panic after
+// that is the candidate's (the driver's own checks before the call exit, never panic): one
+// reply the scorer reads as a named mismatch (solver_exception, as the standalone go2 drivers
+// reply), never a missing reply. A panic before it, or in another goroutine, is not
+// recovered: no record, a hold.
+var trialInSolver bool
+
+func trialGuard() {
+	if r := recover(); r != nil {
+		if !trialInSolver {
+			panic(r)
+		}
+		_, _ = os.Stdout.WriteString("refuse solver_exception\n")
+		os.Exit(0)
+	}
+}
+
 func trialSay(s string) {
 	_, _ = os.Stdout.WriteString(s + "\n")
 	os.Exit(0)
@@ -89,6 +106,7 @@ func trialLowBits(b []byte, n int) uint64 {
 // trialFold asks the template's fold for steps and wire bits and checks only that
 // the width is one the stream can carry.
 func trialFold(lo, hi, res float32) (uint32, int) {
+	trialInSolver = true
 	steps, wireBits := p04CompressedFold(lo, hi, res)
 	if wireBits < 1 || wireBits > 32 {
 		trialSay("refuse fold_width_out_of_range")
@@ -97,6 +115,7 @@ func trialFold(lo, hi, res float32) (uint32, int) {
 }
 
 func main() {
+	defer trialGuard()
 	args := os.Args[1:]
 	if len(args) < 4 || args[len(args)-1] != "template" {
 		trialDie()
@@ -135,6 +154,7 @@ func trialFloat(op string, wide bool, tok string) {
 	switch op {
 	case "decode":
 		r := NewBitReader(trialUnhex(tok))
+		trialInSolver = true
 		var reply string
 		if wide {
 			v, err := p04ReadFloat64(r)
@@ -165,6 +185,7 @@ func trialFloat(op string, wide bool, tok string) {
 			trialDie()
 		}
 		w := NewBitWriter(make([]byte, 16))
+		trialInSolver = true
 		if wide {
 			err = p04WriteFloat64(w, raw)
 		} else {
