@@ -66,6 +66,13 @@ def card_rows() -> list[dict]:
         rows.append(dict(card=path.stem,slot=meta["slot"],base=meta["base"],revision=int(meta["revision"]),
                          brief_sha256=sha(body),cases_sha256=meta["cases_sha256"],pinned_cases_sha256=meta["cases_sha256"],
                          bundle_sha256=meta["bundle_sha256"],owned=meta["owned"],family="policy"))
+    for path in sorted((ROOT / "cards" / "corpus").glob("*/*.md")):
+        front, body = path.read_bytes()[4:].split(b"\n---\n", 1)
+        meta = dict(line.split(": ", 1) for line in front.decode().splitlines() if ": " in line)
+        rows.append(dict(card=f"corpus/{path.parent.name}/{path.stem}", slot=meta["slot"], base=meta["base"],
+                         revision=int(meta["revision"]), brief_sha256=sha(body), cases_sha256=meta["cases_sha256"],
+                         pinned_cases_sha256=meta["cases_sha256"], base_files_sha256=meta["base_files_sha256"],
+                         owned=meta["owned"], family="corpus"))
     return sorted(rows, key=lambda row: row["card"])
 
 

@@ -72,6 +72,18 @@ def parse_card(path: Path) -> dict:
         meta["base_sha"] = meta["base"]
         meta["done_when"] = "sh gate.sh"
         return meta
+    if meta.get("family") == "corpus":
+        import corpus_adapter
+        corpus_adapter.validate(meta)
+        if (path.parent.name != meta["language"] or path.parent.parent.resolve() != (ROOT/"cards"/"corpus").resolve()
+                or path.stem != meta["slot"]):
+            raise ValueError("corpus card metadata differs from its catalog path")
+        if f"PATHS: {meta['owned']}" not in body.splitlines() or f"DONE-WHEN: {corpus_adapter.DONE_WHEN}" not in body.splitlines():
+            raise ValueError("corpus brief differs from its owned paths or gate")
+        meta["card_id"] = f"corpus/{meta['language']}/{meta['slot']}"
+        meta["base_sha"] = meta["base"]
+        meta["done_when"] = corpus_adapter.DONE_WHEN
+        return meta
     base = re.search(r"^BASE: ([0-9a-f]{40})$", body, re.M)
     done = re.search(r"^DONE-WHEN: (.+)$", body, re.M)
     if not base or not done:
@@ -98,6 +110,9 @@ def export_card(meta: dict, dest: Path) -> None:
     if meta.get("family") == "policy":
         import policy_adapter
         return policy_adapter.export_base(meta,dest)
+    if meta.get("family") == "corpus":
+        import corpus_adapter
+        return corpus_adapter.export_base(meta, dest)
     if "library" in meta:
         import port_adapter
         port_adapter.export_base(meta, dest)
@@ -436,6 +451,11 @@ def combine(gate: str, referee: str) -> str:
     return "pass" if sides == {"pass"} else "hold"
 
 
+def own_cases(meta: dict) -> bool:
+    """Cards whose adapter reports its own case count and list (no ledger in scoring/cases)."""
+    return "library" in meta or meta.get("family") in ("policy", "corpus")
+
+
 def score_candidate(meta: dict, candidate: Path, diagnose: bool = False,
                     gate_timeout: float | None = 900, referee_timeout: float | None = 1800) -> dict:
     """Run a card's gate and referee on a prepared candidate tree and judge both."""
@@ -445,6 +465,9 @@ def score_candidate(meta: dict, candidate: Path, diagnose: bool = False,
     if meta.get("family") == "policy":
         import policy_adapter
         return policy_adapter.score(meta,candidate,gate_timeout,referee_timeout)
+    if meta.get("family") == "corpus":
+        import corpus_adapter
+        return corpus_adapter.score(meta, candidate, gate_timeout, referee_timeout)
     if "library" in meta:
         import port_adapter
         return port_adapter.score(meta, candidate, gate_timeout, referee_timeout)
@@ -572,14 +595,14 @@ def main() -> int:
         scored = score_candidate(meta, candidate, diagnose=diagnose)
         sys.stdout.write(scored["gate_output"][-4000:])
         sys.stdout.write(scored["referee_output"])
-        ledger = None if "library" in meta or meta.get("family") == "policy" else ledger_path(ROOT / "scoring", lang, slot)
+        ledger = None if own_cases(meta) else ledger_path(ROOT / "scoring", lang, slot)
         cases = (sum(1 for line in ledger.read_text().splitlines() if line.strip()) if ledger and ledger.is_file()
                  else scored.get("cases", 0))
         # the one ordered case list the referee judges: the ledger's cases, then the scorer's hook cases
         try:
             sys.path.insert(0, str(ROOT / "scoring" / "tools"))
             import hook_cases
-            if "library" in meta or meta.get("family") == "policy":
+            if own_cases(meta):
                 case_ids = [f"case-{i:04d}" for i in range(cases)]
                 case_list_sha = scored["case_list_sha256"]
             else:

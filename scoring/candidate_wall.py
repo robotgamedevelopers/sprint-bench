@@ -59,11 +59,13 @@ def identity_fds(uid=None, gid=None):
     return tuple(fds)
 
 
-def command(argv, cwd, env, request=None, protected=(), identity_files=None):
+def command(argv, cwd, env, request=None, protected=(), identity_files=None, identity_paths=None):
     """The bwrap argv for one submitted command.
 
     identity_files is (passwd_fd, group_fd) from identity_fds(); with it the wall
-    has a synthetic /etc/passwd and /etc/group. run() always provides them."""
+    has a synthetic /etc/passwd and /etc/group. run() always provides them.
+    identity_paths is the same as two grader-owned files holding identity()'s text,
+    for a wall argv another trusted process launches (scoring/corpus_adapter.py)."""
     binary = Path('/usr/bin/bwrap')
     if sys.platform != 'linux' or not binary.is_file():
         raise WallError('Linux with /usr/bin/bwrap is required to score submitted code')
@@ -128,6 +130,9 @@ def command(argv, cwd, env, request=None, protected=(), identity_files=None):
         passwd_fd, group_fd = identity_files
         args.extend(['--ro-bind-data', str(passwd_fd), '/etc/passwd',
                      '--ro-bind-data', str(group_fd), '/etc/group'])
+    elif identity_paths is not None:
+        passwd_path, group_path = (Path(p).resolve(strict=True) for p in identity_paths)
+        args.extend(['--ro-bind', str(passwd_path), '/etc/passwd', '--ro-bind', str(group_path), '/etc/group'])
     args.extend(['--bind', str(cwd), '/work', '--chdir', '/work'])
     if request is not None:
         if request.is_symlink() or not request.is_file():

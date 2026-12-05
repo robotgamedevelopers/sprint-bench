@@ -134,7 +134,10 @@ def run_one(args, card_path: Path) -> dict:
                "cause": "", "submission": "none", "harness_exit": None,
                "gate_exit": None, "gate": "not-run", "referee": "not-run", "error": ""}
     limit = args.card_timeout or None  # 0 means no time limit
-    if "library" in meta:
+    if meta.get("family") == "corpus":
+        import corpus_adapter
+        held = corpus_adapter.preflight(meta)
+    elif "library" in meta:
         import port_adapter
         held = port_adapter.preflight(meta)
     elif meta.get("family") == "policy":
@@ -217,6 +220,12 @@ def run_one(args, card_path: Path) -> dict:
     return outcome
 
 
+def table_language(card: str) -> str:
+    """The per-language table's row: a corpus card (corpus/<language>/<card>) counts under its language."""
+    parts = card.split("/")
+    return parts[1] if parts[0] == "corpus" and len(parts) == 3 else parts[0]
+
+
 def summary_counts(results):
     """pass / fail / hold / timeout apart; the fails by named kind; and how many fails are
     mismatches (the only red that is a card-proof witness). Holds and timeouts are never fails."""
@@ -274,7 +283,9 @@ def main() -> int:
     if not args.api_key_env:
         args.api_key_env = "OPENAI_API_KEY" if args.api == "openai" else "ANTHROPIC_API_KEY"
 
-    cards = sorted((ROOT / "cards").rglob("*.md"))
+    # a corpus card's base tree (cards/corpus/<language>/<card>.base/) is not a card
+    cards = sorted(c for c in (ROOT / "cards").rglob("*.md")
+                   if not any(part.endswith(".base") for part in c.relative_to(ROOT / "cards").parts))
     if args.lang:
         cards = [c for c in cards if run_card.parse_card(c)["language"] == args.lang]
     if args.cards:
@@ -306,7 +317,7 @@ def main() -> int:
 
     by_lang: dict[str, list[int]] = {}
     for r in results:
-        lang = r["card"].split("/")[0]
+        lang = table_language(r["card"])
         by_lang.setdefault(lang, [0, 0])
         by_lang[lang][1] += 1
         by_lang[lang][0] += 1 if r["passed"] else 0
