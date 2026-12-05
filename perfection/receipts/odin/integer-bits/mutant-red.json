@@ -1,0 +1,36 @@
+{
+  "receipt": "mutant-red",
+  "raw_sha256": "ee3b3746203efbe0e4e20f127df3c132d1f5df86e24309c4d4df424939b99970",
+  "card": "odin/integer-bits",
+  "slot": "p02-int-bits",
+  "revision": 3,
+  "base": "d636f55229b9fd50b23d5ec573b9b0f99f6a6357",
+  "brief_sha256": "2c140b4bf29126541b94417c1f320a565702410acc6f8fb947b8b3d5f483fc35",
+  "cases_sha256": "aac7d53718670b408e1cbe6dd769ad4bd3cd45691a6e04f6eae0a7e8d3d18279",
+  "pinned_cases_sha256": "aac7d53718670b408e1cbe6dd769ad4bd3cd45691a6e04f6eae0a7e8d3d18279",
+  "case_list_sha256": "38f0e217a1d804496ccd075081ce39cedad63de525af162e531d35b160efc5b4",
+  "scoring_sha256": "86af28084e8a396aecf8d45360c0beb8c80f4a568b9591f53653bf46ea7d2cd3",
+  "panel": "f74fff981de6e9fd777cf6e3b8539e7663b3d67c580109e9fcdcb65ed564a99e",
+  "reference_sha256": "77948f1b984795fc3fcb020c869673e22c1b8ec9ebeae653eefa72986c28be8d",
+  "host": "linux-x86_64",
+  "checkout": "8490cdcb1f9a85026e2fa5973b9feb67d8d23d08",
+  "verdict": {
+    "verdict": "fail",
+    "gate": "fail",
+    "referee": "red"
+  },
+  "meets_bar": true,
+  "found": true,
+  "gate_caught_mutant": true,
+  "red_kind": "named-mismatch",
+  "case_ids": [
+    "case-0001",
+    "case-0012",
+    "case-0014",
+    "case-0015",
+    "case-0023",
+    "case-0024",
+    "case-0034",
+    "case-0035"
+  ]
+}
