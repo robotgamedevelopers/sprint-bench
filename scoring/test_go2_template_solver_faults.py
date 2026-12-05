@@ -15,6 +15,7 @@ import tempfile
 import unittest
 
 from test_solver_faults import FAULT, ROOT, bridged, direct
+import line_bridge as lb  # noqa: E402  (test_solver_faults puts tools/ on the path)
 
 # A stand-in for the BASE shared runtime (internal/codegen/go2/runtime.go.tmpl): the same
 # names and signatures the template drivers use, with plain bit cursors.
@@ -77,6 +78,8 @@ func (r *BitReader) GetBits(n int) (uint32, bool) {
 }
 
 func (r *BitReader) Finish() bool { return (r.bitsRead+7)/8 == int64(len(r.data)) }
+
+func IsFiniteFloat32(bits uint32) bool { return bits&0x7f800000 != 0x7f800000 }
 """
 
 MODE = 'mode := os.Getenv("SOLVER_MODE"); if mode == "panic" { panic("planted template helper") }; _ = mode\n'
