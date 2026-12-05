@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-next-pin-bapc-2024-jumbledscoreboards-kotlin",
- "digest": "745d92fd5069ff6e6cc03339ee69de7ea1e376aaf97ecfd677dd3ade656989e7",
- "version": "next-pin-bapc-2024-jumbledscoreboards-kotlin",
+ "panel": "sprint-bench-panel-next-pin-four-suspensions",
+ "digest": "462d30fce2beb5fe7822076f88fc4cd4ad1921becad81deb402917292fe580e0",
+ "version": "next-pin-four-suspensions",
  "scoring_sha256": "04eb41ac62bb2845df6cbf4315c2ea4005a97b82d42f6b77924fa7319f35d1db",
  "cards": [
   {
@@ -128,7 +128,7 @@
    "base_files_sha256": "0f22af928d88cff3d1e64c8a073ebb79eb23d221a7ffe154f51119fa22adf7a1",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "ready"
+   "catalog": "incoming"
   },
   {
    "card": "corpus/cpp2/humaneval-159-cpp",
@@ -349,7 +349,7 @@
    "base_files_sha256": "ec4bcd19ff209787a36aa145d6983eded68fb6b93b51398c5350f906582f396d",
    "owned": "155.py",
    "family": "corpus",
-   "catalog": "ready"
+   "catalog": "incoming"
   },
   {
    "card": "corpus/python2/humaneval-162",
@@ -388,7 +388,7 @@
    "base_files_sha256": "6cd22f81fa83b4d524074f0c9855b019528c63d54c456f7bd8e0f44f3b2edb0b",
    "owned": "52.py",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "incoming"
   },
   {
    "card": "corpus/python2/humaneval-82",
@@ -401,7 +401,7 @@
    "base_files_sha256": "c4961316d7adadda5cd165e57dc8fdcd084220de91d213a67c090fba9ab4fe4a",
    "owned": "82.py",
    "family": "corpus",
-   "catalog": "ready"
+   "catalog": "incoming"
   },
   {
    "card": "corpus/python2/mbpp-139",
@@ -2381,7 +2381,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-next-pin-card-identity-r2",
-  "digest": "8c9cdd671bdb654abdd697632786257272c77ac022beab34b15d879f7393fb02"
+  "panel": "sprint-bench-panel-next-pin-bapc-2024-jumbledscoreboards-kotlin",
+  "digest": "745d92fd5069ff6e6cc03339ee69de7ea1e376aaf97ecfd677dd3ade656989e7"
  }
 }
