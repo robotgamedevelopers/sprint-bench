@@ -71,6 +71,11 @@ beside the first, never replacing it.
   written with `tools/tabulate.py` against that scorer tree; `kept_tree_sha256` is taken from the directory
   bench.py kept (`<language>_<slot>`, the language from the card's front matter), which `tabulate.py` now
   names for port and policy card ids too (before, it took the card id's first part and wrote `absent`).
+  `lobster2/table-scalars` r7 (2026-12-05) is scored by `b319fc18` plus the r7 source change (tree `960fe715`,
+  scoring `b457ffcd`), scored ledger `9d821a1f` (305 rows; panel `b446168a`); the same kept tree was also scored
+  against the calibration ledger `afc81bc8` (87 rows) on a separate copy, reported apart and not a row. The attempt
+  finished on its own with the public gate green and the referee red at build: the generated module does
+  `import wire`, which the public test helper supplies beside it and the referee's standalone build does not.
 
 <!-- results:begin -->
 
