@@ -226,3 +226,24 @@ class P05Template(TemplateDriver, unittest.TestCase):
                                     (enc, lb.answer(self.SLOT, enc, "ok 8 05")),
                                     (rng, lb.answer(self.SLOT, rng, "ok 8 5"))))
         self.holds_before_the_call(exe, ["decode", "uint128", "0", "template"])
+
+
+class P08Template(TemplateDriver, unittest.TestCase):
+    SLOT = "p08-packet-structs-unions"
+    HELPERS = ("func p08ReadArmsDisagree(r *BitReader) (lead uint64, flag bool, a, b, tail uint64, err error) {\n" + MODE +
+               "\tr.GetValue(8); return 1, true, 2, 3, 4, nil\n}\n\n"
+               "func p08ReadHoldsUneven(r *BitReader) (lead, tag, arm, tail uint64, err error) {\n" + MODE +
+               "\tr.GetValue(8); return 1, 0, 0, 4, nil\n}\n\n"
+               "func p08WriteArmsDisagree(w *BitWriter, lead uint64, flag bool, a, b, tail uint64) error {\n" + MODE +
+               "\tw.PutBits(lead, 8); return nil\n}\n\n"
+               "func p08WriteHoldsUneven(w *BitWriter, lead, tag, arm, tail uint64) error {\n" + MODE +
+               "\tw.PutBits(lead, 8); return nil\n}\n")
+
+    def test_a_panicking_helper_is_a_named_mismatch(self):
+        exe = self.build("p08", self.HELPERS)
+        dec = template(self.SLOT, "decode", {"layout": "ArmsDisagree"}, {"bytes": "00"})
+        enc = template(self.SLOT, "encode", {"layout": "HoldsUneven"},
+                       {"lead": "1", "u": {"tag": "0"}, "tail": "4"})
+        self.modes(self.SLOT, exe, ((dec, lb.answer(self.SLOT, dec, "ok 8 1 1 2 3 4")),
+                                    (enc, lb.answer(self.SLOT, enc, "ok 8 01"))))
+        self.holds_before_the_call(exe, ["decode", "ArmsDisagree", "0", "template"])

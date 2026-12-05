@@ -1,8 +1,8 @@
 {
  "panel": "sprint-bench-panel-next-pin-lobster-t04-r9",
- "digest": "57e1b53b6b4dba9dcb2b43ced0fb53123a73c869305d3d3c0e63e3d7f4f4615f",
+ "digest": "3bc2b5ee523832e386abb7f59649ad308c24604640b96757181dbbb5acb62e09",
  "version": "next-pin-lobster-t04-r9",
- "scoring_sha256": "c7aa95b8670615bc36f5df8ea20b14096005c906013447d7d703d2c7e7bc1e7c",
+ "scoring_sha256": "3a894dc7ef0f2c209ce5c41d7b7b0468389f2888d450d078cb47ee5a0bdcf26d",
  "cards": [
   {
    "card": "c2/128-bit-integers-and-fixed-point",
@@ -422,10 +422,10 @@
    "card": "go2/packet-structs-and-unions",
    "slot": "p08-packet-structs-unions",
    "base": "62c698bc9e6abc31ea0cc1cc9caa978d88577beb",
-   "revision": 1,
-   "brief_sha256": "2b7b01a8e316821407f7af1ca4ba0502b227f34d002f6f3fcb6c4e34644a9b9c",
-   "cases_sha256": "58988f21d391fc3fb90fcc2029916983eac68a2eef16f7c40696f57c46c7cd6b",
-   "pinned_cases_sha256": ""
+   "revision": 2,
+   "brief_sha256": "2fb44267e0c0537c4389a92fe2bf4db19537b3b74d92a6b7f4a6169720cc1a29",
+   "cases_sha256": "c954cdafa9b84df63792c34290bc57abfdccb6fa17e858b6be2e927c9ff623e3",
+   "pinned_cases_sha256": "c954cdafa9b84df63792c34290bc57abfdccb6fa17e858b6be2e927c9ff623e3"
   },
   {
    "card": "go2/ranged-integers",
