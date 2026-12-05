@@ -1,8 +1,8 @@
 {
- "panel": "sprint-bench-panel-next-pin-solver-exception-is-mismatch",
- "digest": "e41740c4a9fe5b700ff4d3bc771ced70a2d0fe6e1ea2f52cca3f31543e714a35",
- "version": "next-pin-solver-exception-is-mismatch",
- "scoring_sha256": "216db5f011ea6a8073ec86e777bd004074dbc8b4a823dcf7378416c50456500e",
+ "panel": "sprint-bench-panel-3",
+ "digest": "d99a051883a8378ee7bb2719abd609c4484945738b35db85b339d0bf37cffc7f",
+ "version": "3",
+ "scoring_sha256": "e5367bc69033b06a2dc8360c38f3806d671a3de7867bc006b9ab7fec5553c388",
  "cards": [
   {
    "card": "c2/128-bit-integers-and-fixed-point",
@@ -1580,10 +1580,10 @@
    "card": "rust2/table-scalars",
    "slot": "t01-table-scalars",
    "base": "1b6f9ddd667ab15fa2893955b385b3b92713c33a",
-   "revision": 1,
-   "brief_sha256": "fe07f85d12fc1aa0f02272ccb4fd11f6287e0867be93b7244a64f6d897c31ff8",
-   "cases_sha256": "2487ffd7c491d240a3120be53ce5c169877a1e2a7c9ca22005a7e0d35fb730c4",
-   "pinned_cases_sha256": ""
+   "revision": 6,
+   "brief_sha256": "3fdacf98d42d7af5fe39843a41e428805f528c92e9896a3e4a7d13c623533833",
+   "cases_sha256": "dff7edb437359ec1026d7a6c7b3f3f93dd1fb56e5264045accdf32f0f4dcb0fc",
+   "pinned_cases_sha256": "dff7edb437359ec1026d7a6c7b3f3f93dd1fb56e5264045accdf32f0f4dcb0fc"
   },
   {
    "card": "rust2/table-strings-and-bytes",
@@ -1833,7 +1833,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-next-pin-declared-ledgers-development-source",
-  "digest": "a212aabfe48f8132abbff63e7865a2d15ad6db61b7db6c06dde2aa989879d35b"
+  "panel": "sprint-bench-panel-next-pin-public-ledgers-development-source",
+  "digest": "4c854dc6a37fe85143aeb89fbce0743e5bb92235d706724b6dc8acb3da9aa2e2"
  }
 }
