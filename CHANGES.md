@@ -620,3 +620,7 @@ Go integer bits revision 3 corrects the explanation of a negative signed value a
 ## Rust table strings and bytes, revision 3
 
 Revision 3 checks the returned decode bit count, unknown-field framing and stored types in the Note codec. It replaces revision 2 and voids its results. The Rust trial reports a caught solver panic as a solver exception.
+
+## Odin ranged integers, revision 3
+
+The revision-2 case ledger (bafd2e2f) was published by mistake. Revision 3 pins a fresh ledger of 68 cases (e3dbcbf1), kept with the private referee, that covers the same classes with new values and shares no request with any ledger of this slot ever published. The brief and the driver are unchanged. It replaces revision 2 and voids its results. See `perfection/changes/odin-p03-ranged-int.md`.
