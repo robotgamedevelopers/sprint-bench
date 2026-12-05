@@ -247,3 +247,21 @@ class P08Template(TemplateDriver, unittest.TestCase):
         self.modes(self.SLOT, exe, ((dec, lb.answer(self.SLOT, dec, "ok 8 1 1 2 3 4")),
                                     (enc, lb.answer(self.SLOT, enc, "ok 8 01"))))
         self.holds_before_the_call(exe, ["decode", "ArmsDisagree", "0", "template"])
+
+
+class T01Template(TemplateDriver, unittest.TestCase):
+    SLOT = "t01-table-scalars"
+    HELPERS = ("type t01Pilot struct {\n\tAlpha int16\n\tBeta  int32\n\tGamma int64\n\tDelta uint16\n}\n\n"
+               "func t01EncodePilot(v t01Pilot) ([]byte, error) {\n" + MODE +
+               "\treturn []byte{byte(v.Alpha)}, nil\n}\n\n"
+               "func t01DecodePilot(packet []byte) (t01Pilot, error) {\n" + MODE +
+               "\treturn t01Pilot{Alpha: 1, Beta: -2, Gamma: 3, Delta: 4}, nil\n}\n")
+
+    def test_a_panicking_helper_is_a_named_mismatch(self):
+        exe = self.build("t01", self.HELPERS)
+        params = {"unit": "t01pilot", "root": "Pilot"}
+        dec = template(self.SLOT, "decode", params, {"bytes": "00"})
+        enc = template(self.SLOT, "encode", params, {"alpha": 1, "beta": -2, "gamma": "3", "delta": 4})
+        self.modes(self.SLOT, exe, ((dec, lb.answer(self.SLOT, dec, "ok alpha=1 beta=-2 gamma=3 delta=4")),
+                                    (enc, lb.answer(self.SLOT, enc, "ok 8 01"))))
+        self.holds_before_the_call(exe, ["decode", "Pilot", "0", "template"])
