@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-3",
- "digest": "ebf08b2dada34e8c9891f3a16c6fc14f4c97303b9ab80012ed7b1d4cb704b9bf",
+ "digest": "c3932917d5445240b2206380d3e7f71626df269c1f409e12d73a8e83cb91fe2c",
  "version": "3",
  "scoring_sha256": "d895c679edbea2cd15dae2836d2911a1fbb800856ae03db55ddad6b9f6972a95",
  "cards": [
@@ -809,10 +809,10 @@
    "card": "kotlin/table-pointer-lists",
    "slot": "t09-table-pointer-lists",
    "base": "6fdf1beabd6d540e61db226adebfa034dd6805fd",
-   "revision": 2,
-   "brief_sha256": "ee9e5bd871906794f4546fb43239a4242010b9d8a628c8703974fb2716e8c630",
+   "revision": 3,
+   "brief_sha256": "17cdf17a08f440eeaa06a9e60a1f41dba4c34ed04646ab80810a9ddf5daa4db4",
    "cases_sha256": "04549eb419aa20ab025a3d3618eb920a4cfbba715a4e9a3e5e206e17cb8021ae",
-   "pinned_cases_sha256": "f18c4f19d189209d41031b15fe933337982f4e349060585b8aebb43009d56153"
+   "pinned_cases_sha256": "b66cdcb243141cbc128b54bef89e8e621f036773ccb9f4f4ce7e09ca219ec719"
   },
   {
    "card": "kotlin/table-scalars",
