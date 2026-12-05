@@ -1,0 +1,11 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "schema:p03-ranged-int",
+ "language": "gdscript",
+ "revision": 1,
+ "aliases": [],
+ "port_of": null,
+ "source_ids": [
+  "mas-bandwidth/schema@9c9067e00273ecbff7c62822594b9cd88437d872"
+ ]
+}

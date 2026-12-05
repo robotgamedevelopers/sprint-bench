@@ -1,0 +1,11 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "schema:p05-int128-fixed",
+ "language": "moo",
+ "revision": 4,
+ "aliases": [],
+ "port_of": null,
+ "source_ids": [
+  "mas-bandwidth/schema@6f89f09c1bfacbdd0e71fcdf88a919d328b779a3"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "schema:t07-table-fixed-counted-arrays",
+ "language": "kotlin",
+ "revision": 1,
+ "aliases": [],
+ "port_of": null,
+ "source_ids": [
+  "mas-bandwidth/schema@6fdf1beabd6d540e61db226adebfa034dd6805fd"
+ ]
+}

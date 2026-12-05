@@ -1,0 +1,11 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "schema:t01-table-scalars",
+ "language": "lua",
+ "revision": 4,
+ "aliases": [],
+ "port_of": null,
+ "source_ids": [
+  "mas-bandwidth/schema@e44817ab4e08228cb2e42533e71db74a309d5bb7"
+ ]
+}

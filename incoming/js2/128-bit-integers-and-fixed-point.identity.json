@@ -1,0 +1,11 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "schema:p05-int128-fixed",
+ "language": "js",
+ "revision": 4,
+ "aliases": [],
+ "port_of": null,
+ "source_ids": [
+  "mas-bandwidth/schema@3096874ffc05f4fdf71ba0d43c465a8165e17b71"
+ ]
+}

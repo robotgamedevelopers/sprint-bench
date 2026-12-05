@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:959A",
+ "language": "cpp",
+ "revision": 1,
+ "aliases": [
+  "codecontests:959-a-mahmoud-and-ehab-and-the-even-odd-game"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/959-a-mahmoud-and-ehab-and-the-even-odd-game"
+ ]
+}

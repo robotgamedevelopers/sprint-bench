@@ -1,8 +1,8 @@
 {
- "panel": "sprint-bench-panel-next-pin-launch-routing-14f001c9",
- "digest": "1db991648858b4ae8908939ace693deade9ff64745fb21c29836c4cb641b654a",
- "version": "next-pin-launch-routing-14f001c9",
- "scoring_sha256": "29d746b93356e3599781a15b8dd1aec5051bd002dbc7a43b6afd9087d220e51f",
+ "panel": "sprint-bench-panel-next-pin-card-identity-r1",
+ "digest": "d7b2398211b968ffb8b70bf6ea27c0f6861681c0cdf846d5dcba83480cad176b",
+ "version": "next-pin-card-identity-r1",
+ "scoring_sha256": "5a768105730220da2f2d35984436330b95c0d55e8846ff451f4f6e56b010f568",
  "cards": [
   {
    "card": "c2/128-bit-integers-and-fixed-point",
@@ -2368,7 +2368,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-next-pin-launch-routing-cb70d408",
-  "digest": "76a9c623ac75d94176067786f8ea8328e7d52d03029d3da0b860a86368689695"
+  "panel": "sprint-bench-panel-next-pin-launch-routing-14f001c9",
+  "digest": "1db991648858b4ae8908939ace693deade9ff64745fb21c29836c4cb641b654a"
  }
 }

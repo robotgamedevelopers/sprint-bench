@@ -15,7 +15,8 @@ the manifest's BASE; the owned files are in the base and are the brief's PATHS; 
 corpus gate; the base carries NOTICE.md and its licence line; the referee spec is for the same
 card (canary) and needs nothing this scorer does not run (an interactor, a pinned dataset file).
 
-It writes incoming/corpus/<language>/<card>.md (front matter, then BRIEF.md byte for byte) and
+It refuses a card whose problem is already installed in its language (scoring/identity.py), and
+writes its identity sidecar <card>.identity.json. It writes incoming/corpus/<language>/<card>.md (front matter, then BRIEF.md byte for byte) and
 incoming/corpus/<language>/<card>.base/: a new card is an unproven candidate until the routing file
 moves it (scoring/route.py). Run `python3 scoring/panel.py write <version>` after.
 """
@@ -33,6 +34,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import corpus_adapter as C  # noqa: E402
+import identity  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 GIT_ENV = {"GIT_AUTHOR_NAME": "sprint-corpus", "GIT_AUTHOR_EMAIL": "cards@sprint-corpus.invalid",
@@ -109,6 +111,16 @@ def build(row: dict, exports: Path, private: Path, revision: int, catalog: str =
     shutil.copytree(base, out)
     md = dest / (card + ".md")
     md.write_bytes(("---\n" + "".join(f"{k}: {v}\n" for k, v in meta.items()) + "---\n").encode() + brief)
+    side = identity.sidecar(md)
+    side.write_text(json.dumps(identity.derive(md, ROOT), indent=1) + "\n", encoding="utf-8")
+    # one problem, one card per language across every folder: refuse a duplicate and leave nothing
+    name = identity.catalog.card_name(md, ROOT)
+    clash = [line for line in identity.problems(ROOT) if name in line]
+    if clash:
+        md.unlink()
+        side.unlink()
+        shutil.rmtree(out)
+        raise ValueError("identity: " + "; ".join(clash))
     return md, lang
 
 

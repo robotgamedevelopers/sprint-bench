@@ -1,0 +1,11 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "schema:t04-table-strings-bytes",
+ "language": "goose",
+ "revision": 1,
+ "aliases": [],
+ "port_of": null,
+ "source_ids": [
+  "mas-bandwidth/schema@e35229aaec013b5878b1445d450708ff95cf1378"
+ ]
+}

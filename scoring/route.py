@@ -11,6 +11,10 @@ the file does not name goes back to incoming/. A row's card is a catalog name
 (port/fixed/moo2/sqrt, lobster2/table-scalars, a policy card's name) or a corpus card's bare id
 (humaneval-108), found under corpus/<language>/ in any folder.
 
+Refused before anything moves: any card identity problem (scoring/identity.py: two installed cards
+of one problem in one language, in any folders, or a sidecar that contradicts the card's upstream
+id). Each card's <card>.identity.json moves with it.
+
 Refused, with nothing moved (unless --skip-missing, which reports those rows and routes the rest): a row whose card is in no folder, or whose brief there is not the
 routed brief_sha256 (another revision); or more than CAP (6) cards of one language in cards/.
 Moves are `git mv`, so history follows; a corpus card's <card>.base/ moves with it. --check
@@ -28,6 +32,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import catalog  # noqa: E402
+import identity  # noqa: E402
 
 ROOT = catalog.ROOT
 FOLDERS = {"cards": catalog.READY, "extra": catalog.EXTRA, "incoming": catalog.INCOMING}
@@ -92,6 +97,8 @@ def move(path: Path, target: str, root: Path = ROOT) -> Path:
     if dest.exists():
         raise ValueError(f"{name}: already in {catalog.DIRS[target]}/")
     pairs = [(path, dest)]
+    if identity.sidecar(path).exists():
+        pairs.append((identity.sidecar(path), identity.sidecar(dest)))
     base = path.with_name(path.stem + ".base")
     if base.is_dir():
         pairs.append((base, dest.with_name(dest.stem + ".base")))
@@ -114,6 +121,13 @@ def main(argv) -> int:
     ap.add_argument("--skip-missing", action="store_true",
                     help="route the rest when a row's card is absent or at another revision (reported)")
     a = ap.parse_args(argv)
+    # one problem, one card per language: refuse before anything moves (scoring/identity.py)
+    clash = identity.problems(ROOT)
+    if clash:
+        for line in clash:
+            print("identity: " + line, file=sys.stderr)
+        print("refused: card identity problems; nothing moved", file=sys.stderr)
+        return 2
     try:
         if a.move:
             path = locate(a.move[0])
