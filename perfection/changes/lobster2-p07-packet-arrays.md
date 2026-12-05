@@ -54,3 +54,27 @@ candidate prints no reply line (`control-missing-silent`, `control-duplicate-rep
 runner's warning filter exits nonzero when it filters every line, a runner matter outside this card. Every expected value was derived twice: by an independent
 computation from the BASE spec (the packet built as one integer), and by the reference through
 the scorer.
+
+## lobster2/packet-arrays: revision 3
+
+**Root cause.** The revision-2 case ledger was published by mistake, so its cases no longer test
+anything a solver could not have read.
+
+**The fix.** A fresh ledger of 88 cases, kept with the private referee and pinned by the card's
+`cases_sha256`. It covers the same classes as before with new bounds and elements: fixed arrays of
+one, two, three, five and eight elements; counted arrays whose count takes 1, 2, 3, 8, 9 and 10 bits,
+with and without spare codes, at the minimum, the maximum and between, the empty list where the
+minimum is 0, and elements at 0, 32768 and 65535; and every refusal by its own token, with the
+first-failure order the brief states (a spare count code on a packet too short for any element, a
+whole byte left over whatever the padding holds). It shares no request with the revision-2 ledger or
+with any other ledger of this slot ever published. The brief and the driver are unchanged.
+
+**What it voids.** Every result for lobster2/packet-arrays on revision 2.
+
+**Proof.** Every expected value was derived twice and the two agree: two models written apart from the
+spec at BASE, and a reference implementation through the scorer. Through the scorer: BASE is fail; the
+reference is pass on every case; every hand mutant of the earlier review (missing length or element
+checks, wrong count widths or count codes, alignment after the count, byte-swapped or signed elements,
+the order of the read refusals, a clamped or unchecked count code, a missing or partial packet end,
+bits counted with the padding, hard-coded bounds, an empty list with no byte) is fail with a named case.
+The receipts are kept with the private referee.
