@@ -33,6 +33,10 @@ without it is translated exactly as before:
                              unmapped (the wire faults stay apart)
   "surface": "template"      p07: the token line ends in "template" and the
                              template-surface refusal names are graded as given
+  "goose_append": true       goose2 p07: "encode-buffer"/"decode-buffer" lead the token
+                             line; the driver calls with caller-owned output already
+                             holding elements and replies "observed STATUS BITS|- V...",
+                             graded as {status, output (the whole array), bits on status 0}
   "initial_buffer": HEX      p02 native ABI encode: the caller-owned buffer is
                              passed in and the driver returns it after the write
   "lua_load"/"goose_load": "module"   t01 / t04: "@module" leads the token line
@@ -243,6 +247,17 @@ def p07_tokens(req):
         payload = data["bytes"]
     else:
         raise ValueError("p07 operation")
+    if params.get("goose_append") is True:
+        # goose2 p07: the driver calls the solver with caller-owned output already holding
+        # elements and replies with the status and the whole array afterwards.
+        if "surface" in params or "native_reason" in params:
+            raise ValueError("p07 buffer row")
+        if op == "encode" and any(re.fullmatch(r"0|[1-9][0-9]*", v) is None or int(v) >= 2**64
+                                  for v in data["values"]):
+            raise ValueError("p07 buffer element")
+        if op == "decode" and re.fullmatch(r"(?:[0-9a-f]{2})*", payload) is None:
+            raise ValueError("p07 buffer hex")
+        return [op + "-buffer", *bounds, payload or "-"]
     out = [op, *bounds, payload or "-"]
     if params.get("surface") == "template":
         out.append("template")
@@ -252,6 +267,18 @@ def p07_tokens(req):
 def p07_answer(req, line):
     import re
     parts = line.split(" ")
+    if req["params"].get("goose_append") is True:
+        signed = r"0|-?[1-9][0-9]*"
+        if len(parts) < 3 or parts[0] != "observed" or re.fullmatch(signed, parts[1]) is None:
+            raise ValueError("p07 buffer response")
+        if any(re.fullmatch(r"0|[1-9][0-9]*", v) is None for v in parts[3:]):
+            raise ValueError("p07 buffer contents")
+        value = {"status": parts[1], "output": parts[3:]}
+        if parts[1] == "0" and re.fullmatch(signed, parts[2]):
+            value["bits"] = int(parts[2])
+        elif parts[1] == "0" or parts[2] != "-":
+            raise ValueError("p07 status and bit count")
+        return {"ok": True, "value": value}
     decode = req["op"] == "decode"
     if len(parts) == 2 and parts[0] == "refuse":
         if req["params"].get("surface") == "template" and parts[1] in (

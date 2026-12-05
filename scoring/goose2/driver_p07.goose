@@ -2,6 +2,10 @@
 // The referee copies the candidate's runtime/slot_p07-packet-arrays.goose to
 // p07.goose beside this file. Tokens arrive on stdin as one line:
 //   encode|decode fixed|counted MIN MAX PAYLOAD -> ok ... | refuse TOKEN
+//   encode-buffer|decode-buffer fixed|counted MIN MAX PAYLOAD -> observed STATUS BITS|- V...
+//     (the call is made with a caller-owned output that already holds elements; the
+//      reply is the returned status, the bit count when the status is 0, and the whole
+//      output array afterwards, prefix included, whatever the status)
 import os;
 import .p07;
 
@@ -77,6 +81,49 @@ fn refuse(status: i64) {
     solver_wrong_shape();
 }
 
+// Call the solver with caller-owned output that already holds elements and report the
+// returned status and the whole array afterwards, prefix included. The parent compares
+// the full array on success and on refusal alike.
+fn observed(status: i64, bits: i64, values: u64[:]) {
+    var line: u8[>..] = [];
+    line.append("observed ");
+    format(line, status);
+    line.push(' ');
+    if status == 0 { format(line, bits); } else { line.push('-'); }
+    for v in values {
+        line.push(' ');
+        format(line, v);
+    }
+    say(line[..]);
+}
+
+fn observe_call(toks: u8[:][:], counted: bool, mn: u64, mx: u64) {
+    if toks[0] == "decode-buffer" {
+        var raw: u8[>..] = [];
+        unhex(toks[4], raw);
+        var values: u64[>..] = [701, 9901];
+        let status, bits = p07_decode(counted, mn, mx, raw[..], values);
+        observed(status, bits, values[..]);
+        return;
+    }
+    if toks[0] != "encode-buffer" { die(); }
+    var elems: u64[>..] = [];
+    if !(toks[4].len == 1 && toks[4][0] == '-') {
+        var vtoks: u8[:][>..] = [];
+        split(toks[4], ',', vtoks);
+        for t in vtoks {
+            var v: u64 = 0;
+            if !parse_u64(t, v) { die(); }
+            elems.push(v);
+        }
+    }
+    var bytes: u8[>..] = [174, 57];
+    let status, bits = p07_encode(counted, mn, mx, elems[..], bytes);
+    var values: u64[>..] = [];
+    for b in bytes { values.push(b as u64); }
+    observed(status, bits, values[..]);
+}
+
 fn main() {
     var line: u8[>..] = [];
     if !read_line(line) { die(); }
@@ -90,6 +137,7 @@ fn main() {
     var mn: u64 = 0;
     var mx: u64 = 0;
     if !parse_u64(toks[2], mn) || !parse_u64(toks[3], mx) { die(); }
+    if toks[0] == "encode-buffer" || toks[0] == "decode-buffer" { observe_call(toks[..], counted, mn, mx); return; }
     let hex = "0123456789abcdef";
     if toks[0] == "encode" {
         var values: u64[>..] = [];
