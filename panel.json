@@ -1,8 +1,8 @@
 {
- "panel": "sprint-bench-panel-next-pin-redkind-rust-t04",
- "digest": "b4801df60137c702e8f4b1ef5c56ba6b38764b31792477707f6ceacc917e3127",
- "version": "next-pin-redkind-rust-t04",
- "scoring_sha256": "79c0286e2a8a82146053d54bcfc97cf5ebffc32338012419f44ea21299309dfd",
+ "panel": "sprint-bench-panel-next-pin-odin-p03-drivers",
+ "digest": "1efb85fa9fe82087c9b8c3d3a043f6a3926a64bb60797cda03445be8fa97c6ae",
+ "version": "next-pin-odin-p03-drivers",
+ "scoring_sha256": "504cbd141b4ecc20b628dc97671513e397b2d4d36610a5f3a00ab576e1793060",
  "cards": [
   {
    "card": "c2/128-bit-integers-and-fixed-point",
@@ -1833,7 +1833,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-next-pin-rust-t04-r3c-guarded",
-  "digest": "1eeab9584102124f637134a0f1f36f20f9c6afdc06e20fa73c97531efd06c463"
+  "panel": "sprint-bench-panel-next-pin-redkind-rust-t04",
+  "digest": "c7cc9dcda334942212777836fd42f012dd3e16f85da0e1abf995f14bd1edae85"
  }
 }

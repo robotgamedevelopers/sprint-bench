@@ -4,6 +4,7 @@ named mismatch; a crash inside the solver (a signal) stays a hold.
 Each test builds the real driver with a planted slot using the recipe's compiler flags and runs it
 through the real line bridge (or directly, for p03) and compare_cases. No real time or network.
 """
+import json
 import os
 from pathlib import Path
 import shutil
@@ -12,7 +13,7 @@ import tempfile
 import sys
 import unittest
 
-from test_solver_faults import FAULT, SHAPE, ROOT, bridged, direct
+from test_solver_faults import FAULT, SHAPE, ROOT, bridged, direct, outcome_of
 
 sys.path.insert(0, str(ROOT / "tools"))
 
@@ -174,40 +175,79 @@ class Zig(Native):
 ODIN_RT = """package trial_runtime
 Refusal :: enum { None, Wire, Range }
 Read_Stream :: struct { data: []u8, num_bytes: int, failed: bool, bits_read: int }
-Write_Stream :: struct { data: []u8, bits_written: int }
+Write_Stream :: struct { data: []u8, scratch: u64, scratch_bits: int, bits_written: int, word_index: int }
 read_ranged :: proc(r: ^Read_Stream, lo, hi: i128) -> (i128, Refusal) { return 0, .Wire }
 stream_end :: proc(r: ^Read_Stream) -> Refusal { return .None }
 write_stream_init :: proc(b: []u8) -> Write_Stream { return Write_Stream{data = b} }
-write_ranged :: proc(w: ^Write_Stream, lo, hi, v: i128) -> Refusal { return .Range }
+write_ranged :: proc(w: ^Write_Stream, lo, hi, v: i128) -> Refusal {
+    if MODE == "scratch" do w.scratch = ~w.scratch
+    return .Range
+}
 flush_writer :: proc(w: ^Write_Stream) {}
 bytes_written :: proc(w: ^Write_Stream) -> int { return 0 }
-decode_p03 :: proc(lo, hi: i128, raw: []u8) -> (i128, int, Refusal) { return 5, 3, .None }
+decode_p03 :: proc(lo, hi: i128, raw: []u8) -> (i128, int, Refusal) {
+    return 5, 3, (Refusal.Range if MODE == "status" else Refusal.None)
+}
 encode_p03 :: proc(lo, hi, v: i128, out: []u8) -> (int, int, Refusal) {
     out[0] = 5
-    return (99 if len(out) > 0 && OVERLONG else 1), 3, .None
+    if MODE == "tail" do for i in 1..<len(out) do out[i] = 0
+    return (99 if len(out) > 0 && MODE == "overlong" else 1), 3, .None
 }
 """
+P03_ENCODE = dict(P03, op="encode", input={"integer": "5"})
+P03_ENCODE_OK = {"ok": True, "value": {"bytes": "05", "bits": 3}}
+# the two-field form at the cursor: the stub refuses the lead write, as the request expects
+P03_CURSOR = {"v": 1, "slot": "p03-ranged-int", "op": "encode",
+              "params": {"min": "0", "max": "7", "lead_min": "0", "lead_max": "3"},
+              "input": {"lead": "9", "integer": "5"}}
+P03_REFUSED = {"ok": False, "reason": "range"}
+WRONG = ("wrong", "mismatch")
+
+
+def staged(argv, request, expected):
+    """Run the p03 driver on one request as the scorer stages it (compact JSON, compare_cases.suite)."""
+    done = subprocess.run(argv, input=json.dumps(request, separators=(",", ":")).encode() + b"\n",
+                          capture_output=True)
+    return outcome_of(done.returncode, done.stdout, done.stderr, False, expected), done
 
 
 class Odin(Native):
     tool = "odin"
 
-    def build(self, overlong):
+    def build(self, mode):
         work = Path(tempfile.mkdtemp(dir=self.dir))
         (work / "main").mkdir()
         (work / "runtime").mkdir()
         shutil.copyfile(ROOT / "odin/driver.odin", work / "main/main.odin")
-        (work / "runtime/rt.odin").write_text(ODIN_RT + f"OVERLONG :: {'true' if overlong else 'false'}\n")
+        (work / "runtime/rt.odin").write_text(ODIN_RT + f'MODE :: "{mode}"\n')
         env = dict(os.environ, ODIN_CLANG_PATH="/usr/bin/clang", HOME=str(self.dir))
         subprocess.run(["odin", "build", "main", "-out:" + str(work / "driver"), "-extra-linker-flags:--ld-path=/usr/bin/ld"],
                        check=True, capture_output=True, cwd=work, env=env)
         return [str(work / "driver")]
 
     def test_p03_encode_length_past_the_buffer_is_a_named_mismatch(self):
-        request = dict(P03, op="encode", input={"integer": "5"})
-        expected = {"ok": True, "value": {"bytes": "05", "bits": 3}}
-        self.assertEqual(direct(self.build(True), request, expected)[0], SHAPE)
-        self.assertEqual(direct(self.build(False), request, expected)[0], ("ok", ""))
+        self.assertEqual(direct(self.build("overlong"), P03_ENCODE, P03_ENCODE_OK)[0], SHAPE)
+        self.assertEqual(direct(self.build("good"), P03_ENCODE, P03_ENCODE_OK)[0], ("ok", ""))
+
+    # The three solvers below passed every case through the earlier driver: each now replies with
+    # a completed reply that differs from the expected one, a named mismatch, never a hold.
+
+    def test_p03_decode_refusing_with_a_status_the_driver_did_not_print(self):
+        self.assertEqual(staged(self.build("status"), P03, P03_OK)[0], WRONG)
+        self.assertEqual(staged(self.build("good"), P03, P03_OK)[0], ("ok", ""))
+
+    def test_p03_encode_changing_caller_bytes_past_its_length(self):
+        outcome, done = staged(self.build("tail"), P03_ENCODE, P03_ENCODE_OK)
+        self.assertEqual(outcome, WRONG)
+        self.assertIn(b"changed bytes after output", done.stdout)
+        capped = dict(P03_ENCODE, params=dict(P03["params"], cap="1"))
+        self.assertEqual(staged(self.build("tail"), capped, P03_ENCODE_OK)[0], ("ok", ""))
+
+    def test_p03_refused_write_changing_the_pending_scratch_word(self):
+        outcome, done = staged(self.build("scratch"), P03_CURSOR, P03_REFUSED)
+        self.assertEqual(outcome, WRONG)
+        self.assertIn(b"a refused write wrote bits", done.stdout)
+        self.assertEqual(staged(self.build("good"), P03_CURSOR, P03_REFUSED)[0], ("ok", ""))
 
 
 del Native
