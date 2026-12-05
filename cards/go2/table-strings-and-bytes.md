@@ -4,6 +4,8 @@ feature: table strings and bytes
 slot: t04-table-strings-bytes
 base: 62c698bc9e6abc31ea0cc1cc9caa978d88577beb
 schema: https://github.com/mas-bandwidth/schema
+revision: 2
+cases_sha256: 3be28886f3f072f645f2eaacc80397a603649e0a0fd04498a062d72e7b82b15b
 canary: sprint-cards-0ed36d14-8d73-4cd3-a0c8-312b06497c0e
 proven: A card counts as proven when its public gate (DONE-WHEN) and the referee both fail on the unmodified BASE tree, and a genuine implementation written from this brief alone makes both pass. The bodies of proven cards are published unchanged.
 ---
@@ -46,7 +48,11 @@ A Form-1 packet is the form byte `1`, then one entry per field whose value diffe
 
 ## THE TASK
 
-1. Template: in `internal/codegen/go2/runtime/slot_t04-table-strings-bytes.go.tmpl`, add `t04`-prefixed helpers that encode a Note record to its Form-1 packet and decode a packet back (the shared `Fnv1a64` is the id hash). A field outside its domain on write returns `*InvalidValue`; every damaged frame returns `*Refused` and decodes nothing further. Helpers check every length before reading and never panic on short or malformed input.
+1. Template: in `internal/codegen/go2/runtime/slot_t04-table-strings-bytes.go.tmpl`, add `t04`-prefixed helpers that encode a Note record to its Form-1 packet and decode a packet back (the shared `Fnv1a64` is the id hash), with exactly this carrier type and these signatures:
+   - `type t04Note struct { Title string; Payload []byte; Seq int32 }` (the three fields with exactly these names and types; more fields are allowed; `Title` holds the text's bytes as a Go string, which may hold bytes that are not well-formed UTF-8);
+   - `func t04EncodeNote(v t04Note) ([]byte, error)`, which returns the whole Form-1 packet;
+   - `func t04DecodeNote(packet []byte) (t04Note, error)`, which reads one whole packet (the packet is the entire slice).
+   A field outside its domain on write returns `&InvalidValue{Reason: "wire_damaged"}`; every damaged frame returns `&Refused{Reason: "wire_damaged"}` and decodes nothing further. Helpers check every length before reading and never panic on short or malformed input.
 2. Standalone: create `internal/codegen/go2/runtime/slot_t04-table-strings-bytes.go` with `func run` below. It cannot import the template or the shared runtime, so it carries its own FNV-1a-64, ULEB128, UTF-8 and little-endian helpers (Go's `unicode/utf8` package is standard library and available). Repeat the same rules. Every package-level name other than `run` starts with `t04`.
 3. Tests: replace both stubs in `internal/codegen/go2/slot_t04-table-strings-bytes_test.go`. Use `go2run(t, pkg, generated, testSrc)` from `foundation_test.go` (`module go2test`, `go 1.26`, rendered `runtime.go`, every rendered slot template, 60-second `go test -count=1 ./...`). Pass `nil` for `generated` and drive the template helpers from `testSrc` (`package <pkg>`). Also copy the standalone file plus a `package main` `_test.go` into a module in `t.TempDir()` (`go.mod`: `module trial`, `go 1.26`) and run `go test -count=1 ./...` there (`exec.CommandContext`, timeout, inherited environment, `cmd.Dir` set). Keep `t.Parallel()`. No network. Both tests fail at base and pass only through this slot's codec. Assert every field value, the bit count and the bytes in both directions.
 
@@ -77,6 +83,15 @@ The one refusal token is `wire_damaged`, for every damaged frame and every out-o
 - The tokens arrive as the program arguments and as the same space-separated line plus one newline on stdin. `run` returns the reply text without a newline. An empty byte string is the token `-`. Numbers are canonical decimal (no leading zero, no `+`). Hex is lowercase, two digits per byte.
 - `encode Note title=s:UTF8HEX payload=b:BYTEHEX seq=INT` returns `ok BITS HEX`; `decode Note HEX` (lowercase hex, a hyphen for an empty packet) returns `ok title=s:UTF8HEX payload=b:BYTEHEX seq=INT`. Field tokens appear in the order shown, integers in canonical signed decimal. A successful write reports eight times the byte count as BITS.
 - Return exactly those strings and do not panic. A panic, a missing function, a newline inside the reply, or any other shape fails the case.
+
+## RENDERED TEMPLATE CALL SURFACE
+
+The referee also calls the template helpers of THE TASK step 1, built apart from the standalone file (the two may repeat `t04` names). It renders `internal/codegen/go2/runtime.go.tmpl` and `internal/codegen/go2/runtime/slot_t04-table-strings-bytes.go.tmpl` with the package name `main`, exactly as `go2run` substitutes it, and builds them with its own `driver.go` (helpers named `trial...`) in one package, with CGO disabled and module downloads off. A missing helper, a missing field, or a signature other than those above fails the build, and so every case. It sends the same requests as the native call surface with one more token, `template`, last:
+
+- `encode Note title=s:UTF8HEX payload=b:BYTEHEX seq=INT template`: one call of `t04EncodeNote` with a `t04Note` holding the three values (`Title` is the title's bytes exactly as sent, well-formed or not; `Payload` the payload's bytes). On `nil` it checks the returned bytes, and eight times their count as BITS. An error must be an `*InvalidValue` whose `Reason` is `wire_damaged`.
+- `decode Note HEX template`: one call of `t04DecodeNote` over the packet bytes. On `nil` it checks all three fields. An error must be a `*Refused` whose `Reason` is `wire_damaged`.
+
+Any other error, or a reason other than `wire_damaged`, fails the case.
 
 ## PUBLIC TEXT
 
