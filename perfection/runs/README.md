@@ -85,7 +85,7 @@ beside the first, never replacing it.
 
 <!-- results:begin -->
 
-## Results (2026-12-05 17:14Z)
+## Results (2026-12-05 17:20Z)
 
 Spend: $40.47 at registry prices of the $45 ceiling for all arms together (8228 calls; proxy refusals at the cap: 0).
 
@@ -118,17 +118,17 @@ time limit is a **timeout**, never a fail. Per-attempt rows: `<arm>.tsv`.
 | goose2 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | java2 | 1 | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | js2 | 1 | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| kotlin | 1 | 6 | 3 | 0 | 0 | 1 | 2 | 0 |
+| kotlin | 1 | 7 | 3 | 0 | 0 | 1 | 1 | 0 |
 | lobster2 | 1 | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | lua2 | 1 | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | moo2 | 1 | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | odin | 1 | 8 | 1 | 0 | 0 | 1 | 0 | 0 |
 | python2 | 1 | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | rust2 | 1 | 10 | 0 | 0 | 0 | 0 | 0 | 1 |
-| scala | 1 | 8 | 1 | 0 | 0 | 0 | 2 | 0 |
+| scala | 1 | 9 | 1 | 0 | 0 | 0 | 1 | 0 |
 | zig | 1 | 3 | 5 | 0 | 0 | 1 | 1 | 0 |
 | zig | 2 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
-| **all** | 1 | **147** | **15** | **0** | **0** | **3** | **9** | **1** |
+| **all** | 1 | **149** | **15** | **0** | **0** | **3** | **7** | **1** |
 | **all** | 2 | **1** | **1** | **0** | **0** | **0** | **0** | **0** |
 
 ### agent-dsv4pro, spend $12.77
