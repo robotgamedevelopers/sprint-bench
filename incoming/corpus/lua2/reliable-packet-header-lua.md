@@ -9,7 +9,7 @@ base_files_sha256: d9e0ac13de8193c54286f012d791ac5d6cef856df9562ec51e4f2943f2ab9
 cases_sha256: 4936890b0881977f249f7cca909117cf3c2213ff419c69a02470805a507f21df
 owned: packet_header.lua
 licence: BSD-3-Clause
-notice: cards/corpus/lua2/reliable-packet-header-lua.base/NOTICE.md
+notice: incoming/corpus/lua2/reliable-packet-header-lua.base/NOTICE.md
 ---
 tier: flash
 PATHS: packet_header.lua

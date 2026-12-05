@@ -9,7 +9,7 @@ base_files_sha256: c976cfa2fdcec704788c372a39fbafce9590d4fc86b4e6f735f159cb07cc5
 cases_sha256: ee528c9e0867c95f9164cb26b9fdcefd07b3c44afbb08472282ba1e7e39c70e7
 owned: solution.rs
 licence: BSD-3-Clause
-notice: cards/corpus/rust2/reliable-packet-header-rust.base/NOTICE.md
+notice: incoming/corpus/rust2/reliable-packet-header-rust.base/NOTICE.md
 ---
 tier: flash
 PATHS: solution.rs
