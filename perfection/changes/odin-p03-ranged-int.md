@@ -90,6 +90,8 @@ The brief and the driver are unchanged.
 spec at BASE, and a reference implementation through the scorer. Through the scorer: BASE is fail; the
 reference is pass on every case; every hand mutant of the earlier review (wrong bit widths, a lost signed
 compare, a clamped or wrongly named read refusal, a zero-bit read on a failed stream, a missing or partial
-packet end, an ignored `out` capacity, swapped 32-bit groups, a write that moves the cursor before its
-range check, bits counted with the padding, `out` written in place, hard-coded ranges) is fail with a
-named case. The receipts are kept with the private referee.
+packet end, swapped 32-bit groups, a write that moves the cursor before its range check, bits counted
+with the padding, hard-coded ranges, an `out` capacity check that answers wrongly) is fail with a named
+case. Two more mutants, an `encode_p03` that ignores the capacity of `out` and one that writes in place
+into `out`, stop on a bounds-check trap on the capacity cases; a trap is a hold by the scorer's rule, so
+neither can pass. The receipts are kept with the private referee.
