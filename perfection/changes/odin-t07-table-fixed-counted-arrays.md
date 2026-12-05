@@ -99,3 +99,22 @@ implementation at the head of the schema repository; for the emitter rows they a
 text and the checker's IR. Through the scorer: BASE is fail, a reference implementation is pass,
 and a mutant reproducing each finding is fail with a named case. The receipts are kept with the
 private referee.
+
+## odin/table-fixed-and-counted-arrays: the declared type name is bound
+
+**Root cause.** The referee's reader iterated `array_shapes` without naming its element type, so
+an emitter that renamed the required type `Array_Shape` passed.
+
+**The fix.** The build compiles the emitted file unchanged, in a directory named `t07arrays`,
+beside a trusted file of `package t07arrays` that names `Array_Shape` and `array_shapes`.
+`scoring/odin/t07/describe.odin` imports that package under its own name, with no alias, and
+reads `t07arrays.array_shapes` as `[]t07arrays.Array_Shape`. An emitted file of another package
+(Odin refuses two package names in one directory), a renamed type or variable, or another element
+type does not build. The brief and the ledger are
+unchanged, so the revision stays 4. The scoring digest changes, so results scored under the
+earlier driver are on another panel.
+
+**Proof.** Through the scorer, with the revision-4 ledger unchanged: BASE is fail, a reference
+implementation is pass, an emitter that renames `Array_Shape` to `Field_Shape` and one that declares another package are
+both fail (neither builds against the referee's reader), and an emitter that walks the files in
+reverse order is pass. The receipts are kept with the private referee.

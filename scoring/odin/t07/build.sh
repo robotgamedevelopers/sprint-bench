@@ -21,9 +21,13 @@ cd "$repo"
 go build -tags schema_leg_odin -o "$work/emit" ./t07emit
 # Each unit's emitted file is its own package, read by its own describe build.
 for unit in t07pilot t07shape; do
-    /bin/mkdir "$work/$unit" "$work/$unit/unit" "$work/$unit/describe"
+    /bin/mkdir "$work/$unit" "$work/$unit/t07arrays" "$work/$unit/describe"
     if [ "$unit" = t07pilot ]; then src="$repo/tables/t07pilot"; else src="$work/depot"; fi
-    "$work/emit" "$src" > "$work/$unit/unit/arrays.odin"
+    "$work/emit" "$src" > "$work/$unit/t07arrays/arrays.odin"
+    # The emitted file is compiled unchanged, in a directory named for its declared package,
+    # beside a trusted file of that package that names Array_Shape and array_shapes: another
+    # package name (Odin refuses two in one directory) or another type name does not build.
+    printf 'package t07arrays\n\n_referee_shapes :: proc() -> []Array_Shape {\n\treturn array_shapes[:]\n}\n' > "$work/$unit/t07arrays/zz_referee.odin"
     printf '%s' "$4" > "$work/$unit/describe/main.odin"
     cd "$work/$unit"
     ODIN_CLANG_PATH=/usr/bin/clang odin build describe -out:"$artifact/describe-$unit" \

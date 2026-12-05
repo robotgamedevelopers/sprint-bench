@@ -1,11 +1,19 @@
 // Reads one array shape, or lists every element of array_shapes, out of the
 // emitted declarations of one unit. The
-// build compiles it once per unit, with that unit's emitted file in ../unit.
+// build compiles it once per unit, with that unit's emitted file in ../t07arrays.
 package main
 
 import "core:fmt"
 import "core:os"
-import arrays "../unit"
+import "../t07arrays"
+
+// The declared public names, imported under the package's own name with no alias: a file that
+// renames the package, the type or the variable, or gives the variable another element type,
+// does not build.
+shapes :: proc() -> []t07arrays.Array_Shape {
+	declared: []t07arrays.Array_Shape = t07arrays.array_shapes[:]
+	return declared
+}
 
 Found :: struct {
 	count: int,
@@ -15,7 +23,7 @@ Found :: struct {
 }
 
 look :: proc(table, field: string) -> (f: Found) {
-	for s in arrays.array_shapes {
+	for s in shapes() {
 		if s.table == table && s.field == field {
 			f.count += 1
 			f.min = s.min
@@ -29,7 +37,7 @@ look :: proc(table, field: string) -> (f: Found) {
 main :: proc() {
 	if len(os.args) == 1 {
 		// Every element of array_shapes, one line each, in its order.
-		for s in arrays.array_shapes {
+		for s in shapes() {
 			fmt.printf("S\t%s\t%s\t%d\t%d\t%v\n", s.table, s.field, s.min, s.max, s.fixed)
 		}
 		return
