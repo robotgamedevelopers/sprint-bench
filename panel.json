@@ -1,8 +1,8 @@
 {
  "panel": "sprint-bench-panel-next-pin-odin-p03-drivers",
- "digest": "fde531cafa65f3547b36a4e6681638ab77e06373e2bf36c1bc606c107783dc37",
+ "digest": "6b90df0e5387d79d0e96335e6e1d8fceb6410ef22a06e5a939ef0845edca9202",
  "version": "next-pin-odin-p03-drivers",
- "scoring_sha256": "bfc259a8f1069af0e5e9e64f432ad8ee5c2367727d181629668a63c700cd3f1d",
+ "scoring_sha256": "504cbd141b4ecc20b628dc97671513e397b2d4d36610a5f3a00ab576e1793060",
  "cards": [
   {
    "card": "c2/128-bit-integers-and-fixed-point",
