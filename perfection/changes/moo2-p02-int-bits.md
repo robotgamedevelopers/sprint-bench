@@ -61,3 +61,22 @@ each has rows only its own check catches (`case-0002`, `case-0017`, `case-0028` 
 The decode call returns no bit count on this card, so there is none to check.
 
 **What it voids.** Every result for moo2/integer-bits on revision 2.
+
+**Proof.** `perfection/receipts/moo2/integer-bits/`: the unmodified BASE is fail (gate fail, referee
+red: the stub does not load standalone); a reference is pass, green on all 58 rows and both hook
+cases (`case-hook-0` registered slot, `case-hook-1` assembled runtime). Hand mutants of the
+reference, each fail with the rows named (the first one is the referee's case):
+- widths hard-coded to ProbeBits: `case-0015` (and every other non-ProbeBits row);
+- the value range checked as signed 64-bit (values at or above 2^63 refused): `case-0001`,
+  `case-0012`, `case-0035`, `case-0043`;
+- no width check: `case-0052`..`case-0055` (gate pass);
+- no value-count check: `case-0057` (gate pass);
+- leading zeros refused: `case-0046` (gate pass);
+- an empty value read as zero: `case-0048` (gate pass);
+- a leading `+` stripped: `case-0049` (gate pass); a leading sign of either kind stripped and the
+  empty value read as zero: `case-0044`, `case-0045`, `case-0048`, `case-0049` (gate pass);
+- an error raised on a non-digit instead of the refusal: `case-0044`, `case-0045`, `case-0049`,
+  `case-0050`, `case-0051`, each a completed wrong answer;
+- no padding check: `case-0003`, `case-0018`, `case-0037`;
+- no trailing check: `case-0006`, `case-0007`, `case-0019`, `case-0027`.
+A mutant that swaps two wire refusals stays green on the referee, as the single wire token intends.
