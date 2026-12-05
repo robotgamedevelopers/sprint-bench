@@ -24,10 +24,15 @@ for unit in t07pilot t07shape; do
     /bin/mkdir "$work/$unit" "$work/$unit/t07arrays" "$work/$unit/describe"
     if [ "$unit" = t07pilot ]; then src="$repo/tables/t07pilot"; else src="$work/depot"; fi
     "$work/emit" "$src" > "$work/$unit/t07arrays/arrays.odin"
-    # The emitted file is compiled unchanged, in a directory named for its declared package,
-    # beside a trusted file of that package that names Array_Shape and array_shapes: another
-    # package name (Odin refuses two in one directory) or another type name does not build.
-    printf 'package t07arrays\n\n_referee_shapes :: proc() -> []Array_Shape {\n\treturn array_shapes[:]\n}\n' > "$work/$unit/t07arrays/zz_referee.odin"
+    # The emitted file is compiled unchanged, in a directory named for its declared package. Its
+    # first line must be exactly that declaration, and a sibling file that declares only the
+    # package (no names, so none can collide) makes Odin refuse any other package name; the
+    # typed reader in describe/ names t07arrays.Array_Shape and t07arrays.array_shapes.
+    if ! /usr/bin/awk 'NR == 1 { ok = ($0 ~ /^[[:space:]]*package[[:space:]]+t07arrays([[:space:]]|[/]|$)/) } END { exit !ok }' "$work/$unit/t07arrays/arrays.odin"; then
+        echo "expected the t07arrays package declaration on the first line" >&2
+        exit 1
+    fi
+    printf 'package t07arrays\n' > "$work/$unit/t07arrays/zz_package.odin"
     printf '%s' "$4" > "$work/$unit/describe/main.odin"
     cd "$work/$unit"
     ODIN_CLANG_PATH=/usr/bin/clang odin build describe -out:"$artifact/describe-$unit" \

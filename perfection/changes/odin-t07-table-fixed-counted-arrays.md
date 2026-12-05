@@ -118,3 +118,22 @@ earlier driver are on another panel.
 implementation is pass, an emitter that renames `Array_Shape` to `Field_Shape` and one that declares another package are
 both fail (neither builds against the referee's reader), and an emitter that walks the files in
 reverse order is pass. The receipts are kept with the private referee.
+
+## odin/table-fixed-and-counted-arrays: the trusted sibling file declares no name
+
+**Root cause.** The trusted file placed beside the emitted file declared a helper procedure in
+the solver's package. A conforming emitted file that used the same private name would not build.
+
+**The fix.** The sibling file now declares only `package t07arrays`, so no name of the solver's
+can collide with it. Odin still refuses a different package name in the same directory. The
+build also checks that the first physical line of the emitted file declares `package t07arrays`,
+as the brief requires, so an emitted file with a comment line above that declaration is refused. The typed
+reader in `describe/` still names `t07arrays.Array_Shape` and `t07arrays.array_shapes`. The brief
+and the ledger are unchanged (revision 4).
+
+**Proof.** Through the scorer: BASE is fail, and a reference implementation is pass, as are an
+emitted file that declares its own `_referee_shapes` and one that lists the shapes in reverse
+order. Each of these is fail because the file no longer builds: a renamed type, a renamed
+package, a private `Array_Shape`, an `array_shapes` of a structurally identical but distinct
+element type, and a comment line above the package declaration. The earlier mutants are fail
+with a named case. The receipts are kept with the private referee.
