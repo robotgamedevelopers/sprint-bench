@@ -59,6 +59,18 @@ beside the first, never replacing it.
   harness gives it no tools. Those rows have `reached_scorer=no` and are counted under **format**, apart from fails
   that reached the gate or referee; they say nothing about the card.
 
+- **Single-card runs on revised cards** (`agent-dsflash-single.tsv`). A card revised after the sweep gets one
+  blind `agent-dsflash` attempt on its exact revision, as its own run of the arm (`agent-dsflash-<card>-r<N>`):
+  the same `tools/harness.sh` (p100-harness v1, opencode 1.18.20 in nova-sandbox, the sweep's key proxy),
+  bench.py with `--card-timeout 0`, one card at width 1. The model gets the card file and its BASE only. Each is
+  scored by the scorer its revision was qualified on, with the private ledger installed outside every wall:
+  `port/fixed/zig/atan2` r3 by `72b41552` plus the card's r3 files (scoring `8dc33ad5`), ledger `6142e5e8`
+  (3,221 rows); `goose2/packet-structs-and-unions` r4 by its card branch at `1d2ccaa6` (scoring `5ac9db94`),
+  ledger `db835ad9` (74 rows); `starlark-nexus-client-window-prompt` r2 by `76aebf9` plus the r2 export
+  (scoring `14dead6e`), ledger `9453c281` (1,020 rows, 646 of them not in the public vectors). These rows are
+  written with `tools/tabulate.py` against that scorer tree; `kept_tree_sha256` is taken from the directory
+  bench.py kept (`<language>_<slot>`), which `tabulate.py` does not name for port and policy card ids.
+
 <!-- results:begin -->
 
 ## Results (2026-12-05 14:52Z)
