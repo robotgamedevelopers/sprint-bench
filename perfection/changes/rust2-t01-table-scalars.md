@@ -46,7 +46,7 @@ Receipts in `perfection/receipts/rust2/table-scalars/` are on revision 6.
   against the driver).
 - `reference-green.json`: a reference solution is pass (gate pass, referee green on all 152 ledger
   cases and the hook case).
-- `mutant-red.json` and the control receipts: the standard bar controls, all meeting the bar.
+- `mutant-red.json` and the control receipts: the standard bar controls (prove.py exited 0).
 
 Targeted mutants of that reference, each scored the same way (verdict fail, referee red), with
 the cases that went red:
