@@ -9,7 +9,7 @@ base_files_sha256: a8782ee126c0e9e3c0ef1fcab3a1aa42c78dcf77b7aad96737fa00001ee19
 cases_sha256: 100a84ac4c3ca5344c053c63fb593e5ce5ac0dd70f4c10e7ca3ab846ac0ccf33
 owned: 14.py
 licence: Apache-2.0 AND MIT
-notice: cards/corpus/python2/humaneval-14.base/NOTICE.md
+notice: extra/corpus/python2/humaneval-14.base/NOTICE.md
 admission: 9306bcd463a907807bdecf9698300e6c3503d45924fcbcfafb84e59c315089e6
 ---
 tier: flash

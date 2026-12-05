@@ -27,14 +27,15 @@ source of candidate cards: a large pool with mechanical checks that is
 not itself vetted. A corpus card joins sprint-bench only after it has
 been re-proved, run against real models, and had any defects fixed.
 
-**READY cards and incoming cards.** `cards/` holds the **READY** cards
-only: 18 today, each at the top bar (machine proof, every gauntlet mutant
-red, three independent blind reads, a first-attempt blind Flash pass and a
-native replay), as the admission ledger records them. **The headline score
-is READY cards only.** `incoming/` (same layout, about 200 cards) holds
-**unproven candidates: they are not ready to use**, and a score on them is
-not a sprint-bench score. `./bench` runs `cards/` alone; `./bench --incoming`
-runs `incoming/` alone, never both.
+**Three folders.** `cards/` is the launch set: **READY** cards only (machine
+proof, every gauntlet mutant red, three independent blind reads, a
+first-attempt blind Flash pass and a native replay), at most 6 per language;
+18 today across 12 languages. **Headline counts and scores use `cards/`
+only.** `extra/` holds READY cards beyond their language's cap of 6.
+`incoming/` holds **unproven candidates, not ready to use**. `./bench` runs
+`cards/`; `--extra` runs `extra/` alone and `--incoming` runs `incoming/`
+alone, never mixed. Stella's routing file decides which card is in which
+folder (`python3 scoring/route.py ROUTING.tsv`).
 
 ## Run the whole benchmark
 

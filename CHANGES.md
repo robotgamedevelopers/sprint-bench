@@ -15,15 +15,18 @@ Results are identified by panel digest, card, revision and brief SHA-256 (the ca
 after the front matter). `VOID.tsv` is the same void list in machine-readable form.
 
 
-## READY and incoming; the corpus card kind
+## cards/, extra/ and incoming/; the corpus card kind
 
-Catalog change; no card revision, no brief and no ledger change. `cards/` now holds READY cards only
-(the admission ledger's top bar); every other card moved, unchanged, to `incoming/` (`git mv`, same
-layout). A card's catalog is part of its panel row and of every result, so a result on a card names
-whether it was READY. `port/fixed/zig/atan2` is in `incoming/`: the ledger admits revision 3 and
-this tree has revision 1. New card kind: corpus cards (sprint-corpus cardgen exports), scored by the
-vendored corpus judge with a private referee store; the first 14 EvalPlus exports landed in
-`incoming/corpus/python2/`, and the 12 admitted ones moved to `cards/`. No earlier result is voided.
+Catalog change; no card revision, no brief and no ledger change. Cards now live in three folders with
+one layout, routed by Stella's launch routing file (sha256 ac719585…): `cards/` is the READY launch set
+(at most 6 per language), `extra/` holds READY cards beyond the cap, and `incoming/` holds every other
+card, moved there unchanged with `git mv`. A card's folder is part of its panel row and of every
+result. `port/fixed/zig/atan2` and `lobster2/table-scalars` stay in `incoming/`: the routed briefs are
+not the ones in this tree (zig is admitted at r3 and this tree has r1; lobster r8 differs here). New
+card kind: corpus cards (sprint-corpus cardgen exports), scored by the vendored corpus judge against a
+private referee store. 14 EvalPlus exports and 7 non-Python exports landed: 6 Python and 7 non-Python
+cards are in `cards/`, 6 Python cards are in `extra/`, and the rest are in `incoming/`. No earlier
+result is voided.
 
 ## The Odin p03 driver observes refusal status, spare output bytes and the refused writer's state
 

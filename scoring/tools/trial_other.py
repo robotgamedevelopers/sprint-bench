@@ -146,8 +146,7 @@ def go2_template_driver(root, slot):
 
 def _card_paths(root, lang, slot):
     """PATHS of the one card of this language and slot ([] when there is none)."""
-    for card in (sorted((Path(root).parent / "cards" / lang).glob("*.md"))
-                 + sorted((Path(root).parent / "incoming" / lang).glob("*.md"))):
+    for card in [p for d in ("cards", "extra", "incoming") for p in sorted((Path(root).parent / d / lang).glob("*.md"))]:
         text = card.read_text(encoding="utf-8")
         if not text.startswith("---\n") or "\n---\n" not in text[4:]:
             continue

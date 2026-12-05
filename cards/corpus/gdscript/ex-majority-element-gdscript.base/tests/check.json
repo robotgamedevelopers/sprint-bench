@@ -1,0 +1,127 @@
+{
+ "canary": "sprint-corpus-89ddad69-6537-4e10-923f-c1884b0621df",
+ "language": "gdscript",
+ "toolchain": [
+  {
+   "cmd": [
+    "godot",
+    "--version"
+   ],
+   "min": "4.7.2"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "python3",
+   "-I",
+   "-B",
+   "tests/run_godot.py",
+   "--check-only",
+   "res://solution.gd"
+  ]
+ ],
+ "run": [
+  "python3",
+  "-I",
+  "-B",
+  "tests/run_godot.py",
+  "res://tests/gate_driver.gd"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "majority_finder",
+    "params": [
+     {
+      "name": "colors",
+      "type": "list<string>"
+     }
+    ],
+    "returns": "string",
+    "errors": false,
+    "compare": "exact",
+    "ascii": true,
+    "doc": "the color occurring more than half the time, or \"\" when there is none"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "fn": "majority_finder",
+   "args": [
+    [
+     "Red",
+     "Blue",
+     "Red",
+     "Red",
+     "Yellow"
+    ]
+   ],
+   "expected": {
+    "value": "Red"
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "majority_finder",
+   "args": [
+    [
+     "Red",
+     "Blue",
+     "Green",
+     "Yellow"
+    ]
+   ],
+   "expected": {
+    "value": ""
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "majority_finder",
+   "args": [
+    [
+     "Red",
+     "Blue",
+     "Red",
+     "Green",
+     "Red",
+     "Yellow"
+    ]
+   ],
+   "expected": {
+    "value": ""
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "majority_finder",
+   "args": [
+    [
+     "Red",
+     "Red",
+     "Blue",
+     "Blue",
+     "Red",
+     "Blue"
+    ]
+   ],
+   "expected": {
+    "value": ""
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "majority_finder",
+   "args": [
+    []
+   ],
+   "expected": {
+    "value": ""
+   }
+  }
+ ]
+}

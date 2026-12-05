@@ -9,7 +9,7 @@ base_files_sha256: 1d82a35c75845355ea63dca1c8515f06f508a818cbf65ba171190261beda7
 cases_sha256: 47e0e5d31553b7ef262b045b60e6e997b7a50aab39d6f7ab1a340ad3f88186b0
 owned: 43.py
 licence: Apache-2.0 AND MIT
-notice: cards/corpus/python2/humaneval-43.base/NOTICE.md
+notice: extra/corpus/python2/humaneval-43.base/NOTICE.md
 admission: d47cf46343c8c7a8caaa65923b0b66c4d2581ebb6f2fbc884e151ebc5532dd99
 ---
 tier: flash

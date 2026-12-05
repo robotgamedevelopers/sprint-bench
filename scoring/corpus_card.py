@@ -16,9 +16,8 @@ corpus gate; the base carries NOTICE.md and its licence line; the referee spec i
 card (canary) and needs nothing this scorer does not run (an interactor, a pinned dataset file).
 
 It writes incoming/corpus/<language>/<card>.md (front matter, then BRIEF.md byte for byte) and
-incoming/corpus/<language>/<card>.base/: a new card is an unproven candidate. --catalog cards puts
-it in cards/ (READY), only for a card on the admission ledger. Run `python3 scoring/panel.py write
-<version>` after.
+incoming/corpus/<language>/<card>.base/: a new card is an unproven candidate until the routing file
+moves it (scoring/route.py). Run `python3 scoring/panel.py write <version>` after.
 """
 from __future__ import annotations
 
@@ -120,9 +119,8 @@ def main(argv) -> int:
     ap.add_argument("--manifest", type=Path, required=True)
     ap.add_argument("--referee-store", type=Path, required=True)
     ap.add_argument("--revision", type=int, default=1)
-    ap.add_argument("--catalog", choices=["incoming", "cards"], default="incoming",
-                    help="where the card lands: incoming/ (default; a candidate) or cards/ (READY, only for a "
-                         "card on the admission ledger)")
+    ap.add_argument("--catalog", choices=["incoming"], default="incoming",
+                    help="new cards land in incoming/; scoring/route.py moves them by the routing file")
     ap.add_argument("cards", nargs="*")
     a = ap.parse_args(argv)
     rows = json.loads(a.manifest.read_text())

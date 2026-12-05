@@ -9,7 +9,7 @@ base_files_sha256: 7c901e3b85e3ffd78bbb44a70a662c43eee1d16db644a341945b752c2e2a0
 cases_sha256: 23104ee9065494271aba0d0e21cf1bb95fc2830059a9e306cb16b68b1fe25007
 owned: 131.py
 licence: Apache-2.0 AND MIT
-notice: cards/corpus/python2/humaneval-131.base/NOTICE.md
+notice: extra/corpus/python2/humaneval-131.base/NOTICE.md
 admission: 4147620a0a40f495a5281703fe84208e136723ea89d86ca411377f93d569d682
 ---
 tier: flash

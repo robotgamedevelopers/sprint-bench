@@ -281,6 +281,9 @@ def main() -> int:
     ap.add_argument("--incoming", action="store_true",
                     help="run the unproven candidate cards in incoming/ instead of the READY cards in "
                          "cards/ (never both; an incoming score is not a headline score)")
+    ap.add_argument("--extra", action="store_true",
+                    help="run the READY cards in extra/ (beyond each language's cap in cards/) instead "
+                         "of cards/; not a headline score")
     ap.add_argument("--out", default="bench-results.json",
                     help="results file (default bench-results.json)")
     args = ap.parse_args()
@@ -289,7 +292,10 @@ def main() -> int:
 
     # cards/ (READY) by default; incoming/ (unproven candidates) only with --incoming, and then
     # alone: the two are never mixed into one score
-    where = catalog.INCOMING if args.incoming else catalog.READY
+    if args.incoming and args.extra:
+        print("--incoming and --extra are separate runs: give one", file=sys.stderr)
+        return 2
+    where = catalog.INCOMING if args.incoming else catalog.EXTRA if args.extra else catalog.READY
     base = catalog.roots(ROOT)[where]
     cards = catalog.card_files(where, ROOT)
     if args.lang:
@@ -313,6 +319,8 @@ def main() -> int:
     print(f"bench: {len(cards)} cards at width {args.width}, model {args.model}, harness: {harness}")
     if args.incoming:
         print("bench: incoming/ — unproven candidate cards, not ready to use; this is not a headline score")
+    elif args.extra:
+        print("bench: extra/ — READY cards beyond their language's launch cap; this is not a headline score")
     started = time.time()
     with ThreadPoolExecutor(max_workers=args.width) as pool:
         def one(c):

@@ -149,6 +149,8 @@ class JudgeTest(unittest.TestCase):
         self.assertEqual((red["outcome"], red["case"], red["red_kind"]), ("red", "c2: mismatch", "mismatch"))
         infra = C.judge(1, "No space left on device\nBUILD FAILED: x\nRESULT fail 0/2\n", 2)
         self.assertEqual(infra["outcome"], "hold")
+        module = C.judge(1, "main.go:17:2: module lookup disabled by GOPROXY=off\nBUILD FAILED: go\nRESULT fail 0/2\n", 2)
+        self.assertEqual(module["outcome"], "hold")
 
     def test_witness_kinds(self):
         self.assertEqual(C.red_witness(["FAIL c1: crashed: boom"])[1], "case-exit")

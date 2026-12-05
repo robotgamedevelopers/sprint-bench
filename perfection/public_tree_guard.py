@@ -136,7 +136,8 @@ def problems(root: Path, hosts: list[str] | None = None) -> list[str]:
             found.append(f"{name}: an archive; sprint-bench holds no archives")
             continue
         if b"\0" not in data[:8192]:  # text: no machine names or home directories
-            hit = pattern.search(data.decode("utf-8", "replace"))
+            # sprint-corpus cardgen's fixed Go module prefix (module exercism.local/<pkg>) names no machine
+            hit = pattern.search(data.decode("utf-8", "replace").replace("exercism.local/", "exercism-module/"))
             if hit:
                 line = data[:hit.start()].count(b"\n") + 1
                 found.append(f"{name}:{line}: a machine name or home directory ({len(hit.group(0))} characters); "

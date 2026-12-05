@@ -9,7 +9,7 @@ base_files_sha256: 37de56b79b850df05772c9e7f9d3800e55f027f6decec587f7e06b5bee6a9
 cases_sha256: e476937ce6ec5eae18eb2a35fa18b9f6937cfde8083334cf54b8acc7da964948
 owned: 139.py
 licence: Apache-2.0 AND CC-BY-4.0
-notice: cards/corpus/python2/mbpp-139.base/NOTICE.md
+notice: extra/corpus/python2/mbpp-139.base/NOTICE.md
 admission: 9770bde2c57569ace899828001eeaef17cb5d2f7fbedd691a63e80789d8abb95
 ---
 tier: flash

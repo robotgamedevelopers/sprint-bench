@@ -34,17 +34,26 @@ cards under `incoming/` are unproven candidates in the same layout, not
 ready to use and never part of a headline score, and anyone can re-run and re-score them
 locally with the runner in this repository.
 
-## READY and incoming
+## cards/, extra/ and incoming/
 
-`cards/` holds READY cards only: machine proof, gauntlet all-red, three
-independent blind reads, a first-attempt blind Flash pass and a native
-replay, as Stella's admission ledger records them. Everything else is in
-`incoming/<language>/...`, the same layout. `./bench` scores `cards/`;
-`./bench --incoming` scores `incoming/` alone and says so; the two are never
-mixed. The catalog is part of each card's row in `panel.json` and of every
-result. A card is admitted with `python3 scoring/admit.py <admission.json>`
-(a `git mv` from `incoming/` to `cards/`, refused unless the BASE and brief
-are the admitted ones), then `python3 scoring/panel.py write <version>`.
+`cards/` is the launch set: READY cards only (machine proof, gauntlet
+all-red, three independent blind reads, a first-attempt blind Flash pass and
+a native replay), at most 6 per language. `extra/` holds READY cards beyond
+their language's cap. `incoming/` holds every other card: unproven
+candidates, not ready to use. All three use the same layout. `./bench`
+scores `cards/`, `--extra` scores `extra/` alone and `--incoming` scores
+`incoming/` alone; they are never mixed, and only `cards/` is a headline
+score. The folder is part of each card's row in `panel.json` and of every
+result.
+
+Stella's routing file (TSV: card, language, directory, brief_sha256) is the
+single source of truth. `python3 scoring/route.py ROUTING.tsv` moves every
+card it names into `cards/` or `extra/` with `git mv`, and moves every other
+card back to `incoming/`. It refuses a card whose brief here is not the
+routed one, and it refuses more than 6 cards of one language in `cards/`.
+`--skip-missing` reports such rows and routes the rest, `--check` reports
+without moving, and `--move CARD FOLDER` moves one card by hand. Then run
+`python3 scoring/panel.py write <version>`.
 
 ## Corpus cards
 
@@ -100,7 +109,7 @@ rule caught while the cards were made).
 
 ## Layout
 
-- `cards/` — READY cards; `incoming/` — candidates, same layout.
+- `cards/` — the READY launch set; `extra/` — READY beyond the cap; `incoming/` — candidates; one layout.
 - `<catalog>/<language>/<feature>.md` — schema cards. Front matter
   names the language, feature, slot, the pinned schema commit (`base`),
   and a canary GUID (below). The body is the brief a solver receives.

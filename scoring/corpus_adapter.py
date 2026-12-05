@@ -44,6 +44,7 @@ LANG = re.compile(r"[a-z][a-z0-9]*")
 DIGEST = re.compile(r"[a-f0-9]{64}")
 OWNED = re.compile(r"[A-Za-z0-9_][A-Za-z0-9_.-]*(?:/[A-Za-z0-9_][A-Za-z0-9_.-]*)*")
 DONE_WHEN = "python3 tests/check.py"
+GO_MODULE_MISSING = ("module lookup disabled by GOPROXY=off", "cannot find module providing package")
 RESULT = re.compile(r"^RESULT (pass|fail|hold|timeout)\b(.*)$")
 
 
@@ -196,7 +197,9 @@ def judge(code, output: str, cases: int) -> dict:
         out["cause"] = f"judge ended without a matching RESULT (exit {code})"
     if out["outcome"] in ("green", "red"):
         from toolchains import infra_signature
-        infra = infra_signature(output)
+        # a card's own host or driver that needs a Go module the wall's cache lacks: the machine, not
+        # the submission (corpus briefs allow the standard library only)
+        infra = infra_signature(output) or next((s for s in GO_MODULE_MISSING if s in output), "")
         if infra or "bwrap: " in output:
             out.update(outcome="hold", case="", red_kind=None,
                        cause="infrastructure: " + (infra or "bubblewrap could not start the wall"))
