@@ -655,6 +655,32 @@ On this pin the card moves from revision 2 to revision 8, with the r8 grader: th
 
 On this pin the card moves from revision 1 to revision 8. Lengths are parsed within the input before their payload is read. The generated Carrier is graded on small declarations with blob and optional uint32 fields through the real compiler: a fresh save elides null blobs, a reload and resave keeps a populated uint32, a loaded blob is observable, and a uint32 followed by one final blob is saved after an edit or from another loaded table. The Catalog contract states single-owner blobs, node-directory framing, unknown scalar kinds, narrowing, held kind numbers, body terminators and pre-order node numbering. The grader runs the generated-Carrier checks through `scoring/tools/gd_t05.py`. The revision-8 ledger (ac6f795e, 247 cases) stays with the private referee. The proven line now says the unmodified BASE tree fails the public gate and the referee records a failure or a missing-output hold. Results on revision 1 are void.
 
+## Lobster2 table strings and bytes, revision 4
+
+Revision 4 distinguishes damaged framing, incompatible kinds and unsupported file forms. The grader compares the returned bit count on both encode and decode. Results on revision 3 are void across models. The card pins its revised private ledger.
+
+## Lobster2 table strings and bytes, revision 5
+
+The brief now specifies first-use ordering and the element-kind domain inside a bytes field. The revision binds new checks for skipped integer fields, later known data and the bit counts returned by the codec.
+
+## Lobster2 table strings and bytes, revision 6
+
+Structural text validation also applies to unknown fields. A valid unknown string can be longer than the declared Note title.
+
+## Lobster2 table strings and bytes, revision 7
+
+Invalid directory order, repeated IDs and wrong field kinds are checked independently. A multiply invalid packet may return any applicable refusal. Both native functions retain their returned bit counts.
+
+## Lobster2 table strings and bytes, revision 8
+
+Qualifies repeated and out-of-range directory references, short-input conformance and standalone native compilation.
+
+## Lobster2 table strings and bytes, revision 9
+
+Checks declared bounds on narrow signed integers after widening, and title bounds measured in UTF-8 bytes on read and write.
+
+On this pin the card moves from revision 2 to revision 9, with the bit-aware Lobster driver (every refusal named by its own status, the decode bit count returned) and the seven public conformance checks (case-public-0 to case-public-6) that run after the ledger and hook cases on every run, counted apart from the ledger. Revisions 3 to 8 were never pinned here. The revision-9 ledger (0783c6a1, 290 cases) stays with the private referee.
+
 ## Go ranged integers, revision 2
 
 Revision 2 names the template helpers' signatures and adds a rendered template call surface: the referee now builds the slot's `.go.tmpl` with the shared runtime and its own trusted driver (`scoring/go2/driver_p03_template.go`) and grades template rows in a fresh private ledger (pinned by `cases_sha256`), so a template left at the BASE stub is red. A template helper that panics is a named mismatch (`solver_exception`). It replaces the earlier revisions and voids their results. See `perfection/changes/go2-p03-ranged-int.md`.

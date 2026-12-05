@@ -91,7 +91,7 @@ GATE_CONTROLS = [
     ("control-duplicate-gate-fail", "gate-dup-fail"),
     ("control-duplicate-gate-forged", "gate-forged"),
 ]
-CASE_LINE = re.compile(r"^(case-(?:hook-)?\d+): exit=(\S+) (.*)$", re.M)
+CASE_LINE = re.compile(r"^(case-(?:(?:public|hook)-)?\d+): exit=(\S+) (.*)$", re.M)
 BUILD_LINE = re.compile(r"^build: exit=(\S+)(.*)$", re.M)
 
 
