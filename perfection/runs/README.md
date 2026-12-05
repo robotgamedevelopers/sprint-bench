@@ -76,6 +76,12 @@ beside the first, never replacing it.
   against the calibration ledger `afc81bc8` (87 rows) on a separate copy, reported apart and not a row. The attempt
   finished on its own with the public gate green and the referee red at build: the generated module does
   `import wire`, which the public test helper supplies beside it and the referee's standalone build does not.
+  `lobster2/table-scalars` r8 (2026-12-05, source `e220c12f`, tree `585a9071`) builds the public gate's slot
+  standalone, as the referee does, and changes nothing else (same scorer `b457ffcd`, same ledgers). Its attempt is a
+  new run of the arm on the new revision, recorded beside the r7 fail, which stands. The model was given the served
+  r8 brief (`895965ad`: the public body `8c8c530b` with `$LOBSTER` written as the bench's interpreter path) piped into
+  the unchanged `tools/harness.sh`. Scored ledger `9d821a1f` (305 rows; panel `2b9fa86b`); calibration `afc81bc8`
+  (87 rows; panel `6478fd54`) on a separate copy, reported apart and not a row: green on both.
 
 <!-- results:begin -->
 
