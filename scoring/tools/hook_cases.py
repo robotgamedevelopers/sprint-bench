@@ -2,7 +2,7 @@
 
 Plan and stage, the staged judge and the parent comparison all call case_list and nothing else.
 
-1. Ledger cases: exactly compare_cases.cases(slot, ledger) in file order, ids case-0000, case-0001, ...
+1. Ledger cases: exactly compare_cases.cases(slot, ledger, lang) in file order, ids case-0000, case-0001, ...
 2. Hook cases: the first family module in FAMILIES whose applies(lang, slot) is true supplies
    hook_rows(lang, slot) -> [{"request": {...}, "expected": {...}}]; ids case-hook-0, case-hook-1, ...
    They are part of the scorer (bound by the scorer digest), never written into a ledger.
@@ -72,7 +72,7 @@ def case_list(lang: str, slot: str, ledger_path: Path) -> list[Case]:
             if line.strip() and _names_hook_id(compare_cases.parse(line)):
                 raise compare_cases.InfrastructureError("ledger row names a scorer-owned hook case id")
     cases = [Case(f"case-{index:04d}", "ledger", payload, expected)
-             for index, (payload, expected) in enumerate(compare_cases.cases(slot, ledger_path))]
+             for index, (payload, expected) in enumerate(compare_cases.cases(slot, ledger_path, lang))]
     family = _family(lang, slot)
     if family is not None:
         cases += [_hook_case(slot, index, row) for index, row in enumerate(family.hook_rows(lang, slot))]
