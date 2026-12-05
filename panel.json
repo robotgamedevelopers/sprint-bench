@@ -1,8 +1,8 @@
 {
- "panel": "sprint-bench-panel-next-pin-redkind-rust-t04",
- "digest": "c7cc9dcda334942212777836fd42f012dd3e16f85da0e1abf995f14bd1edae85",
- "version": "next-pin-redkind-rust-t04",
- "scoring_sha256": "17d1d644dd6e51cf473f22b8417e8baa79dc5e70f2226f78333fb54de72f7992",
+ "panel": "sprint-bench-panel-3",
+ "digest": "b18348a7f9ca3ec7ad484fa6c3dfb381664ddcbcdfb7d25875010384860258cc",
+ "version": "3",
+ "scoring_sha256": "fc64d9251a9d203cdabc98f87371d34e0dfaf868acf03818de601b0412e8c466",
  "cards": [
   {
    "card": "c2/128-bit-integers-and-fixed-point",
@@ -413,10 +413,10 @@
    "card": "go2/packet-arrays",
    "slot": "p07-packet-arrays",
    "base": "62c698bc9e6abc31ea0cc1cc9caa978d88577beb",
-   "revision": 2,
-   "brief_sha256": "a0ed3988bbc9df810920b42cb29790810baabfc140f5cb1750e249ada96ef549",
-   "cases_sha256": "031176f44f1f26e3f66b51ead617b0a81e0e452fe4d3ff0476d493d014cba545",
-   "pinned_cases_sha256": "031176f44f1f26e3f66b51ead617b0a81e0e452fe4d3ff0476d493d014cba545"
+   "revision": 7,
+   "brief_sha256": "97d5fc9846f8f0fdfecd8784df8de46e519bb1687d9242537e02d2364c696862",
+   "cases_sha256": "87b6c7cc5daf2dec8ff63de7a403b2092a37aaeac77ce324f811d87a74cdfe03",
+   "pinned_cases_sha256": "87b6c7cc5daf2dec8ff63de7a403b2092a37aaeac77ce324f811d87a74cdfe03"
   },
   {
    "card": "go2/packet-structs-and-unions",
@@ -1833,7 +1833,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-next-pin-rust-t04-r3c-guarded",
-  "digest": "1eeab9584102124f637134a0f1f36f20f9c6afdc06e20fa73c97531efd06c463"
+  "panel": "sprint-bench-panel-next-pin-redkind-rust-t04",
+  "digest": "c7cc9dcda334942212777836fd42f012dd3e16f85da0e1abf995f14bd1edae85"
  }
 }
