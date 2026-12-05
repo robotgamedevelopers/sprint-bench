@@ -4,7 +4,10 @@
   python3 scoring/admit.py ADMISSION.json... && python3 scoring/panel.py write <version>
 
 An admission record is Stella's (the admission ledger): it names the card (bench_card, the name
-inside a catalog, e.g. corpus/python2/humaneval-108), its BASE and its brief's SHA-256. Only the
+inside a catalog: corpus/python2/humaneval-108, go2/ranged-integers, port/fixed/zig/atan2 or a
+policy card's name), its BASE and its brief's SHA-256, and optionally its revision and the case
+ledger digest the card pins (cases_sha256). Schema cards' ledgers stay where they are
+(scoring/cases/, or the operator's private ledger the card pins); only the card file moves. Only the
 public card moves; nothing private from the record is copied. The card must be in incoming/ with
 exactly that BASE and brief, or it is refused. It is moved with `git mv`, so history follows,
 and its front matter gains `admission: <SHA-256 of the record>`.
@@ -38,6 +41,10 @@ def admit(record_path: Path) -> str:
     meta = dict(line.split(": ", 1) for line in front.decode().splitlines() if ": " in line)
     if meta.get("base") != rec["base"] or hashlib.sha256(body).hexdigest() != rec["brief_sha256"]:
         raise ValueError(f"{name}: the incoming card is not the admitted BASE and brief")
+    if "revision" in rec and int(meta.get("revision", 1)) != int(rec["revision"]):
+        raise ValueError(f"{name}: incoming is revision {meta.get('revision', 1)}, the ledger admits {rec['revision']}")
+    if "cases_sha256" in rec and meta.get("cases_sha256", "") != rec["cases_sha256"]:
+        raise ValueError(f"{name}: the card pins another case ledger than the admitted one")
     moves = [(src, dst)]
     base = src.with_name(src.stem + ".base")
     if base.is_dir():
