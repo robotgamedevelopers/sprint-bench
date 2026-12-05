@@ -1,8 +1,12 @@
 -- p02-int-bits line driver (tools/line_bridge.py protocol). The tokens arrive
 -- as script arguments (moo driver.moo -a TOKENS...). The slot module
 -- slot_p02-int-bits.moo supplies decode/encode; this file only parses tokens
--- and formats the one reply line. Any transport fault raises, so moo exits
--- nonzero and the case fails.
+-- and formats the one reply line. Every width (0 and 65 included), every value
+-- text (empty, signed or non-digit included) and every value count reaches the
+-- candidate as given: the candidate's own refusal is graded. A candidate that
+-- raises answers "raise"; a candidate reply outside the contract answers
+-- "refuse malformed_reply"; both are completed wrong answers. Only a transport
+-- fault (a token line the bridge never sends) raises, so moo exits nonzero.
 local function die()
 	error("transport", 0)
 end
@@ -66,40 +70,50 @@ end
 local op, wtok, data = ...
 local widths = {}
 for i, w in ipairs(split(wtok)) do
-	if not is_dec(w) or #w > 2 then
+	if not is_dec(w) or #w > 3 then
 		die()
 	end
-	local n = tonumber(w)
-	if n < 1 or n > 64 then
-		die()
-	end
-	widths[i] = n
+	widths[i] = tonumber(w)
 end
 if #widths == 0 then
 	die()
 end
 
+local REFUSALS = { past_end = true, trailing_data = true, nonzero_padding = true, invalid_value = true }
+
+local function malformed()
+	print("refuse malformed_reply")
+end
+
 local loaded, mod = pcall(require, "./slot_p02-int-bits")
-if not loaded or type(mod) ~= "table" or type(mod.encode) ~= "function" or type(mod.decode) ~= "function" then
-	die()
+if not loaded then
+	print("raise")
+	return
+end
+if type(mod) ~= "table" or type(mod.encode) ~= "function" or type(mod.decode) ~= "function" then
+	malformed()
+	return
 end
 
 if op == "decode" then
 	local raw = unhex(data)
 	local ok, a, b = pcall(mod.decode, widths, raw)
 	if not ok then
-		die()
+		print("raise")
+		return
 	end
-	if (a == "past_end" or a == "trailing_data" or a == "nonzero_padding") and b == nil then
+	if type(a) == "string" and REFUSALS[a] and b == nil then
 		print("refuse " .. a)
 		return
 	end
 	if type(a) ~= "table" or #a ~= #widths then
-		die()
+		malformed()
+		return
 	end
 	for i = 1, #a do
 		if not is_dec(a[i]) then
-			die()
+			malformed()
+			return
 		end
 	end
 	print("ok " .. table.concat(a, " "))
@@ -107,20 +121,21 @@ if op == "decode" then
 end
 
 if op == "encode" then
+	-- the value texts as given (an empty item between commas is the empty string)
+	-- and their count as given, which may differ from #widths
 	local values = split(data)
-	if #values ~= #widths then
-		die()
-	end
 	local ok, a, b = pcall(mod.encode, widths, values)
 	if not ok then
-		die()
+		print("raise")
+		return
 	end
-	if a == "invalid_value" and b == nil then
-		print("refuse invalid_value")
+	if type(a) == "string" and REFUSALS[a] and b == nil then
+		print("refuse " .. a)
 		return
 	end
 	if type(a) ~= "string" or type(b) ~= "number" or b ~= math.floor(b) or b < 0 or #a ~= (b + 7) // 8 then
-		die()
+		malformed()
+		return
 	end
 	print(string.format("ok %d %s", b, tohex(a)))
 	return
