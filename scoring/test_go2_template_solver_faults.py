@@ -204,3 +204,25 @@ class P04Template(TemplateDriver, unittest.TestCase):
                                     (enc, lb.answer(self.SLOT, enc, "ok 32 0000803f")),
                                     (val, lb.answer(self.SLOT, val, "ok 3f800000"))))
         self.holds_before_the_call(exe, ["decode", "float32", "0", "template"])
+
+
+class P05Template(TemplateDriver, unittest.TestCase):
+    SLOT = "p05-int128-fixed"
+    HELPERS = ("func p05WriteUint128(w *BitWriter, v *big.Int) error {\n" + MODE +
+               "\tw.PutBits(v.Uint64(), 8); return nil\n}\n\n"
+               "func p05ReadUint128(r *BitReader) (*big.Int, error) {\n" + MODE +
+               "\tv, _ := r.GetValue(8); return new(big.Int).SetUint64(v), nil\n}\n\n"
+               "func p05WriteRanged(w *BitWriter, v, min, max *big.Int) error {\n" + MODE +
+               "\tw.PutBits(new(big.Int).Sub(v, min).Uint64(), 8); return nil\n}\n\n"
+               "func p05ReadRanged(r *BitReader, min, max *big.Int) (*big.Int, error) {\n" + MODE +
+               "\tv, _ := r.GetValue(8); return new(big.Int).Add(min, new(big.Int).SetUint64(v)), nil\n}\n")
+
+    def test_a_panicking_helper_is_a_named_mismatch(self):
+        exe = self.build("p05", self.HELPERS, imports=("math/big", "os"))
+        dec = template(self.SLOT, "decode", {"layout": "uint128"}, {"bytes": "05"})
+        enc = template(self.SLOT, "encode", {"layout": "uint128"}, {"integer": "5"})
+        rng = template(self.SLOT, "decode", {"layout": "int128", "min": "-2", "max": "9"}, {"bytes": "07"})
+        self.modes(self.SLOT, exe, ((dec, lb.answer(self.SLOT, dec, "ok 8 5")),
+                                    (enc, lb.answer(self.SLOT, enc, "ok 8 05")),
+                                    (rng, lb.answer(self.SLOT, rng, "ok 8 5"))))
+        self.holds_before_the_call(exe, ["decode", "uint128", "0", "template"])
