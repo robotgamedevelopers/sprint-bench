@@ -41,3 +41,24 @@ Every result recorded on revisions 1 to 5 of this card.
 ## Proof
 
 Receipts in `perfection/receipts/rust2/table-scalars/` are on revision 6.
+
+- `base-red.json`: the unmodified BASE is fail (gate fail, referee red: the module does not build
+  against the driver).
+- `reference-green.json`: a reference solution is pass (gate pass, referee green on all 152 ledger
+  cases and the hook case).
+- `mutant-red.json` and the control receipts: the standard bar controls, all meeting the bar.
+
+Targeted mutants of that reference, each scored the same way (verdict fail, referee red), with
+the cases that went red:
+
+- every refusal answered as `wire_damaged`: cases 0039-0043, 0053-0071 and 0138-0141;
+- `invalid_value` and `out_of_range` swapped: cases 0057-0071;
+- `kind_mismatch` answered as `out_of_range`: cases 0053-0056 and 0138-0141;
+- an encode that accepts one past the upper bound: cases 0060, 0063, 0067, 0070;
+- a decode that accepts one below the lower bound: cases 0059, 0062, 0066;
+- the unsigned field accepting a wider unsigned kind: cases 0138 and 0141 only (new);
+- no first-use order check: case 0142 only (new);
+- an undeclared field refused between two known fields, accepted first or last: cases 0131-0133,
+  0136 and 0137 only (new; the gate passed this mutant);
+- every undeclared field refused, or the read stopping at the first one: red on revision 5 cases and
+  on new cases 0131-0137.
