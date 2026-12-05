@@ -9,7 +9,7 @@ base_files_sha256: d1c45f8bce7243054bb30f14e18efacb7eb296f2d165e4064cd248ff8bc49
 cases_sha256: 42b9df779407eff3f7b17e54ebfb662891bdbd5ed3de182d6ebb8be79487ebcc
 owned: Solution.java
 licence: BSD-3-Clause
-notice: cards/corpus/java2/reliable-packet-header-java.base/NOTICE.md
+notice: incoming/corpus/java2/reliable-packet-header-java.base/NOTICE.md
 ---
 tier: flash
 PATHS: Solution.java

@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-launch-wave9-and-wave10",
- "digest": "9d3a6bc413f0071c8a3e1bd5dba3e10a681eb2dc3366f1df55e49ef68fde10be",
- "version": "launch-wave9-and-wave10",
+ "panel": "sprint-bench-panel-46",
+ "digest": "f7dd97a9ddac68e203b1dc75302a4aa9eaa042fb115ab6db0be956560be93985",
+ "version": "46",
  "scoring_sha256": "05174faa7e4f14cbbcca75f071535404969e33ad8b28244938f5ce7d90182723",
  "cards": [
   {
@@ -206,7 +206,7 @@
    "base_files_sha256": "e4557ba9d9a9118c39b13d92b2cd2d1751eaca3ee1ce9725fe01001548ce603b",
    "owned": "solution.cpp",
    "family": "corpus",
-   "catalog": "ready"
+   "catalog": "incoming"
   },
   {
    "card": "corpus/csharp2/humaneval-117-csharp",
@@ -349,7 +349,7 @@
    "base_files_sha256": "330c873173c45504e75f9156295f278e987ed41a1529dac97e7c4e15ef329626",
    "owned": "packetheader.go",
    "family": "corpus",
-   "catalog": "ready"
+   "catalog": "incoming"
   },
   {
    "card": "corpus/goose2/humaneval-131-goose",
@@ -466,7 +466,7 @@
    "base_files_sha256": "d1c45f8bce7243054bb30f14e18efacb7eb296f2d165e4064cd248ff8bc497dc",
    "owned": "Solution.java",
    "family": "corpus",
-   "catalog": "ready"
+   "catalog": "incoming"
   },
   {
    "card": "corpus/js2/ex-basics-monitor-rush-js",
@@ -544,7 +544,7 @@
    "base_files_sha256": "ccec004d17400d874c44fd6d6e77f135583931b0f61485a60d078ffe51dd64e5",
    "owned": "solution.js",
    "family": "corpus",
-   "catalog": "ready"
+   "catalog": "incoming"
   },
   {
    "card": "corpus/kotlin/bapc-2024-jumbledscoreboards-kotlin",
@@ -570,7 +570,7 @@
    "base_files_sha256": "2ca8bab24d87b6a6dc7ef1a3ad140d814062b6d1f815dba2dcb71a2d95ad8d2d",
    "owned": "Solution.kt",
    "family": "corpus",
-   "catalog": "ready"
+   "catalog": "incoming"
   },
   {
    "card": "corpus/lobster2/humaneval-108-lobster",
@@ -674,7 +674,7 @@
    "base_files_sha256": "d9e0ac13de8193c54286f012d791ac5d6cef856df9562ec51e4f2943f2ab9115",
    "owned": "packet_header.lua",
    "family": "corpus",
-   "catalog": "ready"
+   "catalog": "incoming"
   },
   {
    "card": "corpus/moo2/ex-basics-monitor-rush-moo",
@@ -1012,7 +1012,7 @@
    "base_files_sha256": "c976cfa2fdcec704788c372a39fbafce9590d4fc86b4e6f735f159cb07cc54d8",
    "owned": "solution.rs",
    "family": "corpus",
-   "catalog": "ready"
+   "catalog": "incoming"
   },
   {
    "card": "corpus/scala/humaneval-155-scala",
@@ -3004,7 +3004,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-hold-lobster-he43",
-  "digest": "ea8e42bde374883417b80f0b249a3bd414415dab9aa9be65d9c54fc7797ca52d"
+  "panel": "sprint-bench-panel-launch-wave9-and-wave10",
+  "digest": "9d3a6bc413f0071c8a3e1bd5dba3e10a681eb2dc3366f1df55e49ef68fde10be"
  }
 }

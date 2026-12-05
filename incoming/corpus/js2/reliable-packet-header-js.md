@@ -9,7 +9,7 @@ base_files_sha256: ccec004d17400d874c44fd6d6e77f135583931b0f61485a60d078ffe51dd6
 cases_sha256: 2a696a75834a35bee3719ccb7d33d2625010275cae2b7c824a814af0eba51f8a
 owned: solution.js
 licence: BSD-3-Clause
-notice: cards/corpus/js2/reliable-packet-header-js.base/NOTICE.md
+notice: incoming/corpus/js2/reliable-packet-header-js.base/NOTICE.md
 ---
 tier: flash
 PATHS: solution.js

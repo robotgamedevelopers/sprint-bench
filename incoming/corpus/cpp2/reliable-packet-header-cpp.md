@@ -9,7 +9,7 @@ base_files_sha256: e4557ba9d9a9118c39b13d92b2cd2d1751eaca3ee1ce9725fe01001548ce6
 cases_sha256: d185e7d935bb096357a6b0e71daf26ed4b9ac8cc631911d28c79e4a6cd0fb65c
 owned: solution.cpp
 licence: BSD-3-Clause
-notice: cards/corpus/cpp2/reliable-packet-header-cpp.base/NOTICE.md
+notice: incoming/corpus/cpp2/reliable-packet-header-cpp.base/NOTICE.md
 ---
 tier: flash
 PATHS: solution.cpp

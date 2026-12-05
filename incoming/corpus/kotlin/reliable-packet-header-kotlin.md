@@ -1,24 +1,24 @@
 ---
 family: corpus
-slot: reliable-packet-header-go
-language: go2
-corpus_language: go
+slot: reliable-packet-header-kotlin
+language: kotlin
+corpus_language: kotlin
 revision: 1
-base: 4cbf61c4da9fdb0feff39afd3db600ffc241c4f9
-base_files_sha256: 330c873173c45504e75f9156295f278e987ed41a1529dac97e7c4e15ef329626
-cases_sha256: dc3a4bac2586f8c7ef3be1d1551c4bbdc704db73e2cde957169280f26f15b729
-owned: packetheader.go
+base: b2d67ab34cc428361ab257374d179b0c99b6e386
+base_files_sha256: 2ca8bab24d87b6a6dc7ef1a3ad140d814062b6d1f815dba2dcb71a2d95ad8d2d
+cases_sha256: 77d811ee272f4b2d9722c43d46ea204e80cca0c91fde22a352951c97b1cbddb1
+owned: Solution.kt
 licence: BSD-3-Clause
-notice: cards/corpus/go2/reliable-packet-header-go.base/NOTICE.md
+notice: incoming/corpus/kotlin/reliable-packet-header-kotlin.base/NOTICE.md
 ---
 tier: flash
-PATHS: packetheader.go
+PATHS: Solution.kt
 NEEDS: none
 TEST: python3 tests/check.py
 DONE-WHEN: python3 tests/check.py
-TAGS: lang=go2 source=reliable/packet-header kind=spec-impl
+TAGS: lang=kotlin source=reliable/packet-header kind=spec-impl
 
-# Encode a Reliable packet header (Go)
+# Encode a Reliable packet header (Kotlin)
 
 ## The task
 
@@ -26,18 +26,17 @@ Return the exact bytes of a regular packet header as a list of integers (0–255
 
 ## Interface
 
-Implement these functions in `packetheader.go`, package `packetheader` (Go 1.26 or newer, standard library only):
+Implement the top-level functions in `Solution.kt`, package `solution`, using the Kotlin standard library (Kotlin 2.4+, JVM 21).
 
-```go
-func PacketHeader(sequence int, acknowledgement int, acknowledgementBits int) []int
+```kotlin
+fun `packetHeader`(`sequence`: Long, `acknowledgement`: Long, `acknowledgementBits`: Long): List<Long>
 ```
 
-Types: `int` values fit in 64 bits; a nil slice and an empty slice are the same answer.
-Do not print to standard output.
+Integers are signed 64-bit `Long`. Return the result directly.
 
 ## Checking
 
-`python3 tests/check.py` (Python 3.11 or newer) builds and runs the public driver (cmd/gate/main.go) on every case in `tests/check.json` and prints `RESULT pass <n>/<n>` when every case is right. A referee with further cases of the same functions, not in this tree, also scores the work, so implement everything the description promises, not only what the public cases pin down.
+`python3 tests/check.py` (Python 3.11 or newer) builds and runs the public driver (tests/gate.calls, tests/gate.kt) on every case in `tests/check.json` and prints `RESULT pass <n>/<n>` when every case is right. A referee with further cases of the same functions, not in this tree, also scores the work, so implement everything the description promises, not only what the public cases pin down.
 
 Edit only the files in PATHS. Do not edit `tests/`, the other files, or the toolchain. Use the standard library only; nothing may use the network, the clock, or files outside the tree.
 
