@@ -82,6 +82,16 @@ beside the first, never replacing it.
   r8 brief (`895965ad`: the public body `8c8c530b` with `$LOBSTER` written as the bench's interpreter path) piped into
   the unchanged `tools/harness.sh`. Scored ledger `9d821a1f` (305 rows; panel `2b9fa86b`); calibration `afc81bc8`
   (87 rows; panel `6478fd54`) on a separate copy, reported apart and not a row: green on both.
+  `gdscript/table-blobs` r8 (2026-12-05, card `c62f306d`) is scored by the mapped parent `4add5f00` plus the r8
+  source-only change (`scoring/tools/gd_t05.py`; scoring `c536a40d`), private ledger `ac6f795e` (247 rows, all held
+  back; panel `2d1df74b`). The model was given the served r8 brief (`19396745`: the public body with `$GODOT` written
+  as the bench's Godot path) piped into the unchanged `tools/harness.sh`. It finished on its own with the public gate
+  green and the referee red (mismatch from case-0047; 236 of 247 cases matched).
+  `lobster2/table-strings-and-bytes` r9 (2026-12-05, source `7de7d832`) is scored by the integrated route: `72b41552`
+  plus the public conformance change, the r9 card and its driver (scoring `f0cebff6`), private ledger `0783c6a1`
+  (290 rows; panel `cb9ebf0e`). The model was given the served r9 brief (`34a97c01`, `$LOBSTER` written as the bench's
+  interpreter path). Pass: the gate green, the referee green on all 290 ledger cases, the 7 public conformance checks
+  (counted apart from the ledger) and the registration hook.
 
 <!-- results:begin -->
 
