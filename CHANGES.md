@@ -628,3 +628,25 @@ The revision-2 case ledger (bafd2e2f) was published by mistake. Revision 3 pins 
 ## Go constants, enums and flags, revision 3
 
 Revision 3 names the two template helpers' signatures and adds a rendered template call surface: the referee now builds the slot's `.go.tmpl` with the shared runtime and its own trusted driver (`scoring/go2/driver_p01_template.go`) and grades template rows in a fresh private ledger (pinned by `cases_sha256`), so a template left at the BASE stub is red. A template helper that panics is a named mismatch (`solver_exception`). It carries revision 2's ledger rows and section corrections, replaces revisions 1 and 2 and voids their results. See `perfection/changes/go2-p01-const-enum-flags.md`.
+
+## Lobster table-scalars revision 4
+
+The external grader checks every returned scalar and both native bit counts. Revision 3 outcomes are void across models. The private case digest identifies the revised expectations.
+
+## Lobster table-scalars revision 5
+
+The reader must consume every trailer field ID in first-use order, including unknown fields. The revised reference and ledger exercise lawful field reordering and both damaged-frame refusals. Revision 4 outcomes are void across models.
+
+## Lobster table-scalars revision 6
+
+The grader compiles two checked Pilot declarations through the submission’s generator. The brief defines exact byte consumption, field-ID validation, unknown integer and bool handling, and separate read and write range refusals. Previous grades apply to their original revisions.
+
+## Lobster table-scalars revision 7
+
+The all-default encoding shown in the public brief now belongs to calibration. A fresh partial-elision encoding replaces it in the scored set. The task and the two compiled layouts are unchanged. Revision 6 receipts remain bound to revision 6.
+
+## Lobster table-scalars revision 8
+
+The public gate now compiles and runs the module returned by the generator for both public declarations with the same application files available to the referee. The BASE helper’s implicit wire.lobster is excluded. Prior attempts remain bound to their original revision.
+
+On this pin the card moves from revision 2 to revision 8, with the r8 grader: the Lobster trial builds the submission's generator, compiles the module it returns for the primary and the alternate declaration, and reads the full native result vector and bit count. Revisions 3 to 7 were never pinned here. The revision-8 ledger (9d821a1f) stays with the private referee.
