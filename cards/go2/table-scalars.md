@@ -4,6 +4,8 @@ feature: table scalars
 slot: t01-table-scalars
 base: 62c698bc9e6abc31ea0cc1cc9caa978d88577beb
 schema: https://github.com/mas-bandwidth/schema
+revision: 2
+cases_sha256: PENDING
 canary: sprint-cards-76d8730d-30f8-49f9-87b3-805ee261fb16
 proven: A card counts as proven when its public gate (DONE-WHEN) and the referee both fail on the unmodified BASE tree, and a genuine implementation written from this brief alone makes both pass. The bodies of proven cards are published unchanged.
 ---
@@ -47,7 +49,11 @@ A Form-1 packet is the form byte `1`, then one entry per field whose value diffe
 
 ## THE TASK
 
-1. Template: in `internal/codegen/go2/runtime/slot_t01-table-scalars.go.tmpl`, add `t01`-prefixed helpers that encode a Pilot record to its Form-1 packet and decode a packet back (the shared `Fnv1a64` is the id hash). A write outside a field's declared range returns `*InvalidValue`; every damaged frame returns `*Refused` and decodes nothing further. Helpers check every length before reading and never panic on short or malformed input.
+1. Template: in `internal/codegen/go2/runtime/slot_t01-table-scalars.go.tmpl`, add `t01`-prefixed helpers that encode a Pilot record to its Form-1 packet and decode a packet back (the shared `Fnv1a64` is the id hash), with exactly this carrier type and these signatures:
+   - `type t01Pilot struct { Alpha int16; Beta int32; Gamma int64; Delta uint16 }` (the four fields with exactly these names and types; more fields are allowed);
+   - `func t01EncodePilot(v t01Pilot) ([]byte, error)`, which returns the whole Form-1 packet;
+   - `func t01DecodePilot(packet []byte) (t01Pilot, error)`, which reads one whole packet (the packet is the entire slice).
+   A write outside a field's declared range returns `&InvalidValue{Reason: "wire_damaged"}`; every damaged frame returns `&Refused{Reason: "wire_damaged"}` and decodes nothing further. Helpers check every length before reading and never panic on short or malformed input.
 2. Standalone: create `internal/codegen/go2/runtime/slot_t01-table-scalars.go` with `func run` below. It cannot import the template or the shared runtime, so it carries its own FNV-1a-64, ULEB128 and little-endian helpers. Repeat the same rules. Every package-level name other than `run` starts with `t01`.
 3. Tests: replace both stubs in `internal/codegen/go2/slot_t01-table-scalars_test.go`. Use `go2run(t, pkg, generated, testSrc)` from `foundation_test.go` (`module go2test`, `go 1.26`, rendered `runtime.go`, every rendered slot template, 60-second `go test -count=1 ./...`). Pass `nil` for `generated` and drive the template helpers from `testSrc` (`package <pkg>`). Also copy the standalone file plus a `package main` `_test.go` into a module in `t.TempDir()` (`go.mod`: `module trial`, `go 1.26`) and run `go test -count=1 ./...` there (`exec.CommandContext`, timeout, inherited environment, `cmd.Dir` set). Keep `t.Parallel()`. No network. Both tests fail at base and pass only through this slot's codec. Assert every field value, the bit count and the bytes in both directions.
 
@@ -78,6 +84,15 @@ The one refusal token is `wire_damaged`, for every damaged frame and every out-o
 - The tokens arrive as the program arguments and as the same space-separated line plus one newline on stdin. `run` returns the reply text without a newline. An empty byte string is the token `-`. Numbers are canonical decimal (no leading zero, no `+`). Hex is lowercase, two digits per byte.
 - `encode Pilot alpha=INT beta=INT gamma=INT delta=INT` returns `ok BITS HEX`; `decode Pilot HEX` (lowercase hex, a hyphen for an empty packet) returns `ok alpha=INT beta=INT gamma=INT delta=INT`. Field tokens appear in the order shown, integers in canonical signed decimal. A successful write reports eight times the byte count as BITS.
 - Return exactly those strings and do not panic. A panic, a missing function, a newline inside the reply, or any other shape fails the case.
+
+## RENDERED TEMPLATE CALL SURFACE
+
+The referee also calls the template helpers of THE TASK step 1, built apart from the standalone file (the two may repeat `t01` names). It renders `internal/codegen/go2/runtime.go.tmpl` and `internal/codegen/go2/runtime/slot_t01-table-scalars.go.tmpl` with the package name `main`, exactly as `go2run` substitutes it, and builds them with its own `driver.go` (helpers named `trial...`) in one package, with CGO disabled and module downloads off. A missing helper, a missing field, or a signature other than those above fails the build, and so every case. It sends the same requests as the native call surface with one more token, `template`, last:
+
+- `encode Pilot alpha=INT beta=INT gamma=INT delta=INT template`: one call of `t01EncodePilot` with a `t01Pilot` holding the four values. On `nil` it checks the returned bytes, and eight times their count as BITS. An error must be an `*InvalidValue` whose `Reason` is `wire_damaged`.
+- `decode Pilot HEX template`: one call of `t01DecodePilot` over the packet bytes. On `nil` it checks all four fields. An error must be a `*Refused` whose `Reason` is `wire_damaged`.
+
+Any other error, or a reason other than `wire_damaged`, fails the case.
 
 ## PUBLIC TEXT
 
