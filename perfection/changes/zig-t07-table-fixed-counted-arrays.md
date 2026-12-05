@@ -135,3 +135,28 @@ written from SPEC-TABLES at BASE, and the format's reference implementation at t
 schema repository. Through the scorer: BASE is fail, a reference implementation is pass, and a
 mutant reproducing each finding is fail with a named case. The receipts are kept with the
 private referee.
+
+## zig/table-fixed-and-counted-arrays: revision 6
+
+**Root cause.** Review compared the reference with the BASE decoder on unknown fields and found
+three disagreements. SPEC-TABLES at BASE settles each one.
+- An unknown array of strings, an empty one included, is a valid field that is skipped. The
+  reference refused it; the reference is fixed.
+- A NaN or infinity in an unknown float is refused `non_finite_float`, because every read refuses
+  one on its raw bits and a skipped value is held to what a read of it would hold. The reference
+  accepted it; the reference is fixed.
+- An id table that carries one id twice, even at two reference numbers, is malformed (§3: the
+  entries are distinct). The BASE decoder accepts it. The reference keeps the spec's rule, and
+  the brief now states it, so a solver who follows the BASE decoder is not trapped.
+
+**The fix.** The brief states all three rules and adds `non_finite_float` as a decode refusal for an
+unknown float. The private ledger gains rows for each rule in both directions: a lawful file that
+reads and a one-fault file that refuses.
+
+**What it voids.** Every result for zig/table-fixed-and-counted-arrays on revision 5.
+
+**Proof.** Every new expected value was derived twice, and the two derivations agree: a codec
+written from SPEC-TABLES at BASE, and the format's reference implementation at the head of the
+schema repository. Through the scorer: BASE is fail, a reference implementation is pass, and a
+mutant reproducing each finding is fail with a named case. The receipts are kept with the
+private referee.
