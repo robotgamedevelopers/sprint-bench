@@ -243,6 +243,27 @@ def recipe(lang, slot, root):
         assets.append(("materialize_runtime.py", root / "c2/materialize_runtime.py"))
     if lang == "csharp2":
         assets += [(name, root / lang / name) for name in ("NuGet.Config", "global.json", "driver.csproj")]
+    lobster_units = lang == "lobster2" and slot == "t01-table-scalars"
+    if lobster_units:
+        assets.extend((name, root / "lobster2" / name) for name in
+                      ("emit_t01.go", "t01alternate.schema", "launch_t01.py"))
+        compiler = r'''
+cd ..
+CGO_ENABLED=0 GOTOOLCHAIN=local GOPROXY=off GOWORK=off GOFLAGS=-mod=readonly go build \
+    -tags schema_leg_lobster2 -o .trial-other/emit-t01 .trial-other/emit_t01.go
+mkdir .trial-other/unit
+for variant in primary alternate; do
+    if [ "$variant" = primary ]; then
+        cp tables/t01pilot/Pilot.schema .trial-other/unit/Pilot.schema
+    else
+        cp .trial-other/t01alternate.schema .trial-other/unit/Pilot.schema
+    fi
+    .trial-other/emit-t01 > ".trial-other/$slot.lobster"
+    cp ".trial-other/$slot.lobster" ".trial-other/$variant-module.lobster"
+    (cd .trial-other && lobster --rpak driver.lobster && mv default.lpak "$variant.lpak")
+done
+cd .trial-other
+'''
     probe_assets = []
     if hook_go_jvm_cs.applies(lang, slot):
         # The brief keeps the slot registered and requires its hook to return nil:
@@ -296,6 +317,8 @@ while [ "$#" -gt 0 ]; do printf '%s' "$2" > "$1"; shift 2; done
             runner += " --observe-bits"
         launch = ["/bin/sh", "-c", head + f'exec /usr/bin/python3 -I line_bridge.py {bridge_args} /bin/sh -c "$1 \\"\\$@\\"" {tag} < "$SPRINT_BENCH_REQUEST"',
                   "trial-launch", runner]
+    if lobster_units:
+        launch = ["/bin/sh", "-c", head + 'exec /usr/bin/python3 -I line_bridge.py t01-table-scalars @lobster-t01 < "$SPRINT_BENCH_REQUEST"']
     if hook_go_jvm_cs.applies(lang, slot):
         # The op "registered-slot" request reads the hook observation; every other request is unchanged.
         launch = hook_go_jvm_cs.launch(slot, launch)
