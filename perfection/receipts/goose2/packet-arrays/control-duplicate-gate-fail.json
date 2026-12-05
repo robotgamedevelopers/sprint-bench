@@ -1,0 +1,26 @@
+{
+  "receipt": "control-duplicate-gate-fail",
+  "raw_sha256": "a35e4899c22d282042da4bdc9776dbd2c6d616477976a3409f471ff8beaf00e5",
+  "card": "goose2/packet-arrays",
+  "slot": "p07-packet-arrays",
+  "revision": 4,
+  "base": "e35229aaec013b5878b1445d450708ff95cf1378",
+  "brief_sha256": "be2805029ad4a4ce98844936ee866badfdf7284597a6fa62ae795cbc14519cb5",
+  "cases_sha256": "eb6a05a054a96cf82abcda45dfb62e2c787691ab6e505f1da5164bb1d927ba83",
+  "pinned_cases_sha256": "eb6a05a054a96cf82abcda45dfb62e2c787691ab6e505f1da5164bb1d927ba83",
+  "case_list_sha256": "5d04a1f76e8dd94b58d5d4af9f3d29ef579baed06f13a52a87ff603a8adc28b9",
+  "scoring_sha256": "35b67c560dcc33461c01cad61520e1de5ab259adcff490f8e29a3ffe5d569557",
+  "panel": "b84343e8a1c51373f252373aef581d936bd212a29ae266747f88e0506547ff56",
+  "reference_sha256": "03c459c6cea8a97a8dde451d40a9f1b3a74ddf1202bf98da6f2e68c663630b8b",
+  "host": "linux-x86_64",
+  "checkout": "bb4fe6fba7676e8fa02798263d5e8c9bca02d59a",
+  "verdict": {
+    "verdict": "hold",
+    "gate": "hold",
+    "referee": "green"
+  },
+  "reason_kind": "terminal results",
+  "matches_bar": true,
+  "red_kind": "not-red",
+  "case_ids": []
+}

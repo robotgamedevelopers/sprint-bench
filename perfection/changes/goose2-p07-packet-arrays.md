@@ -90,3 +90,14 @@ did one that appended to `out` before refusing.
   value is unspecified on refusal. `revision: 4`, `cases_sha256` updated.
 
 **What it voids.** Every result for goose2/packet-arrays on revisions 1 to 3.
+
+**Proof.** BASE is fail (gate fail, referee red, build error). A reference is pass at gate and
+referee on all 93 rows and the three hook cases; on revision 3 the same reference and the three
+mutants below are all pass. Each mutant of the reference is red at the referee on a named row:
+- the caller's first element overwritten by the first new byte or element: `case-0075` (gate pass);
+- data appended before refusing (encode writes the packed bytes before the element check,
+  decode appends each element as it reads it): `case-0085` (gate pass), also `case-0089` to `case-0091`;
+- data written from index 0 of the caller's output: `case-0075` (gate pass);
+- the revision 3 mutants stay red where they were: `case-0071`, `case-0027`, `case-0032`,
+  `case-0037`, `case-0021`, `case-0032`.
+Receipts: `perfection/receipts/goose2/packet-arrays/`.
