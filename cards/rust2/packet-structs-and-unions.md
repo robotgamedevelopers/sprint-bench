@@ -4,7 +4,8 @@ feature: packet structs and unions
 slot: p08-packet-structs-unions
 base: 1b6f9ddd667ab15fa2893955b385b3b92713c33a
 schema: https://github.com/mas-bandwidth/schema
-revision: 2
+revision: 3
+cases_sha256: 649e3a4d76257da7f31d9f1a56187a9fa4b3e71fe191682fe72ea3d9a21cf0c8
 canary: sprint-cards-643d1a4b-964f-48b7-a1a7-089d7d23d63d
 proven: A card counts as proven when its public gate (DONE-WHEN) and the referee both fail on the unmodified BASE tree, and a genuine implementation written from this brief alone makes both pass. The bodies of proven cards are published unchanged.
 ---
@@ -35,7 +36,7 @@ Bits pack LSB-first, fields in wire order, each field at its declared width with
 
 | layout | fields in wire order |
 |---|---|
-| `ArmsDisagree` | LEAD (5 bits), FLAG (1 bit), then A (11 bits) when FLAG = 1 or B (3 bits) when FLAG = 0, then TAIL (7 bits). Both A and B are passed on encode; the untaken side consumes zero bits and reads back as zero. |
+| `ArmsDisagree` | LEAD (5 bits), FLAG (1 bit), then A (11 bits) when FLAG = 1 or B (3 bits) when FLAG = 0, then TAIL (7 bits). Both A and B are passed on encode; the untaken side is neither written nor checked against its width, consumes zero bits and reads back as zero. |
 | `HoldsUneven` | LEAD (5 bits), TAG (2 bits), then the selected arm, then TAIL (11 bits). TAG = 0 selects None (zero payload bits, ARM = 0 on the wire surface), TAG = 1 selects a 3-bit arm, TAG = 2 selects a 37-bit arm. TAG = 3 refuses on decode. |
 
 A whole packet ends per §3 (`END`, finished once, after the tail): a whole byte left after the packet body refuses as `trailing_data`, and that check takes precedence over a set bit in the unused portion of the final byte, which refuses as `nonzero_padding`. A field running past the end of the packet refuses as `past_end`. A bad union tag ends decoding at the tag.
@@ -69,7 +70,7 @@ Each `decode` of those packets returns the same fields (`ok BITS LEAD FLAG A B T
 - a short field: dropping the last byte of the 55-bit wide packet refuses as `past_end`;
 - a trailing whole byte refuses as `trailing_data`, and that verdict takes precedence over nonzero final-byte padding;
 - nonzero terminal padding refuses as `nonzero_padding`;
-- an out-of-domain writer argument refuses as `invalid_value`: a LEAD of 32, an A of 2048 on the taken side, a TAG of 3 on encode, an arm past its width, or a TAIL past its width.
+- an out-of-domain writer argument refuses as `invalid_value`: a LEAD of 32, an A of 2048 or a B of 8 on the taken side, a TAG of 3 on encode, an arm past its width, or a TAIL past its width.
 
 `TestSlot_Rust2_P08PacketStructsUnionsNegativeControl`: take the valid wide packet `550a8d4c5fce5d` in memory, drop its last byte, and require the read to refuse as `past_end`, while the unmodified packet read the same way succeeds. Never modify a checked-in fixture.
 
@@ -79,7 +80,7 @@ Every refusal is named by the trial surface's own tokens: `past_end` (a short fi
 
 ## TRIAL DRIVER CONTRACT (PUBLIC NATIVE CALL SURFACE)
 
-- The referee copies only `internal/codegen/rust2/runtime/slot_p08-packet-structs-unions.rs` next to its own `driver.rs`, which says `#[path = "slot_p08-packet-structs-unions.rs"] mod slot;` and calls the functions below. It builds with `rustc --edition 2021 -O -o driver driver.rs` (1.98.1, `std` only, no `runtime.rs`). The module must expose:
+- The referee copies only `internal/codegen/rust2/runtime/slot_p08-packet-structs-unions.rs` next to the referee's own driver source, which says `#[path = "slot_p08-packet-structs-unions.rs"] mod slot;` and calls the functions below. It builds that source with `rustc --edition 2021 -O` (1.98.1, `std` only, no `runtime.rs`). The module must expose:
   - `pub enum Reason { PastEnd, NonzeroPadding, TrailingData, ValueOutOfRange, InvalidValue }` (exactly these five variants: the driver matches them exhaustively; derives are up to you)
   - `pub fn encode_arms(lead: u64, flag: u64, a: u64, b: u64, tail: u64) -> Result<(Vec<u8>, u64), Reason>` and `pub fn decode_arms(raw: &[u8]) -> Result<(u64, u64, u64, u64, u64, u64), Reason>` returning `Ok((bits, lead, flag, a, b, tail))`.
   - `pub fn encode_holds(lead: u64, tag: u64, arm: u64, tail: u64) -> Result<(Vec<u8>, u64), Reason>` and `pub fn decode_holds(raw: &[u8]) -> Result<(u64, u64, u64, u64, u64), Reason>` returning `Ok((bits, lead, tag, arm, tail))`.
