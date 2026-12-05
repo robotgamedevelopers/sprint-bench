@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-3",
- "digest": "91dbc4505134d02f3ea4bd99f33f9f779ed37912b762ba6e4b735d6c516f66da",
+ "digest": "693abee6b40906be7966a82a36cf1ae11c875105ed59bdc2f35ae7a530560410",
  "version": "3",
  "scoring_sha256": "e5367bc69033b06a2dc8360c38f3806d671a3de7867bc006b9ab7fec5553c388",
  "cards": [
@@ -1582,8 +1582,8 @@
    "base": "1b6f9ddd667ab15fa2893955b385b3b92713c33a",
    "revision": 7,
    "brief_sha256": "3fdacf98d42d7af5fe39843a41e428805f528c92e9896a3e4a7d13c623533833",
-   "cases_sha256": "e7aeeeca899e2b4684931eeee04d9bd625cec109642ac5d3cf1567bbe88c7e41",
-   "pinned_cases_sha256": "e7aeeeca899e2b4684931eeee04d9bd625cec109642ac5d3cf1567bbe88c7e41"
+   "cases_sha256": "3fde0d7dd2844eccad064fbfe8b0ca71ed41ca2e9a38551a8e81f580d608b0ed",
+   "pinned_cases_sha256": "3fde0d7dd2844eccad064fbfe8b0ca71ed41ca2e9a38551a8e81f580d608b0ed"
   },
   {
    "card": "rust2/table-strings-and-bytes",
