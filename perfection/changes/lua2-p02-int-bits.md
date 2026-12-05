@@ -62,3 +62,14 @@ only its own check catches (`case-0002`, `case-0017`, `case-0028` exhaustion; `c
 byte-aligned total). The lua2 card's decode returns no bit count, so no decode bit-count check applies.
 
 **What it voids.** Every result for lua2/integer-bits on revision 2.
+
+**Proof.** `perfection/receipts/lua2/integer-bits/`: the unmodified BASE is now fail (gate fail,
+referee red: the missing functions are a raised Lua error, graded wrong on `case-0000`); a reference
+is pass, green on all 58 rows and both hook cases (`case-hook-0` registration, `case-hook-1` the
+assembled runtime loads). Hand mutants of the reference, each fail with a named row:
+widths ignored and the first layout hard-coded (`case-0015`); the range check done as signed 64-bit,
+so values at or above 2^63 pass in narrower fields (`case-0029`); no width check (gate pass, referee
+red, `case-0052`); no value-count check (gate pass, referee red, `case-0056`); a Lua error raised in
+place of the trailing-data refusal (referee red, `case-0006`, the reply graded as a raised error;
+the private referee's bridge grades the same reply wrong); no exhaustion check (`case-0002`); no
+padding check (`case-0003`); no trailing check (`case-0006`).
