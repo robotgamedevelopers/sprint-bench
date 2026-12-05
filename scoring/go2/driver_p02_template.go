@@ -1,10 +1,75 @@
-// Trusted adapter for the Go2 P02 helpers that render into a generated package.
+// Trusted template driver for the Go2 P02 helpers. Built as package main with the
+// rendered shared runtime and the rendered slot template, apart from the
+// standalone file (tools/trial_other.py), it answers the token line that ends in
+// "template" (tools/line_bridge.py):
+//
+//	decode WIDTHS HEX KINDS template | encode WIDTHS V1,...,Vn KINDS template
 package main
 
 import (
+    "encoding/hex"
+    "os"
     "strconv"
     "strings"
 )
+
+func trialDie() { os.Exit(1) }
+
+// trialInSolver is set just before the driver first calls a template helper: a panic after
+// that is the candidate's, replied as "refuse solver_exception" (a named mismatch, as
+// driver_p02.go does); a panic before it is not recovered.
+var trialInSolver bool
+
+func trialGuard() {
+    if r := recover(); r != nil {
+        if !trialInSolver {
+            panic(r)
+        }
+        _, _ = os.Stdout.WriteString("refuse solver_exception\n")
+        os.Exit(0)
+    }
+}
+
+func trialSay(s string) {
+    _, _ = os.Stdout.WriteString(s + "\n")
+    os.Exit(0)
+}
+
+func trialUnhex(tok string) []byte {
+    if tok == "-" {
+        return []byte{}
+    }
+    b, err := hex.DecodeString(tok)
+    if err != nil || len(b) == 0 {
+        trialDie()
+    }
+    return b
+}
+
+func trialHexOut(b []byte) string {
+    if len(b) == 0 {
+        return "-"
+    }
+    return hex.EncodeToString(b)
+}
+
+func main() {
+    defer trialGuard()
+    args := os.Args[1:]
+    if len(args) != 5 || args[4] != "template" {
+        trialDie()
+    }
+    var widths []int
+    for _, w := range strings.Split(args[1], ",") {
+        n, err := strconv.Atoi(w)
+        if err != nil {
+            trialDie()
+        }
+        widths = append(widths, n)
+    }
+    trialInSolver = true
+    trialTemplate(args[0], strings.Split(args[3], ","), widths, args[2])
+}
 
 func trialTemplate(op string, fields []string, widths []int, raw string) {
     if len(fields)!=len(widths) { trialDie() }
