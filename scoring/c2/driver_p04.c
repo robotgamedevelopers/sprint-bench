@@ -25,6 +25,15 @@ int p04_compressed_encode(float min, float max, float resolution, uint32_t integ
 
 static void die(void) { exit(1); }
 
+/* The solver was called and returned a status or result of a shape its contract never
+   allows: a completed observation, one reply the scorer reads as a named mismatch
+   (tools/compare_cases.py SOLVER_FAULTS), never a missing reply. (A crash inside the
+   solver, a signal, is not recoverable in C: it stays a hold.) */
+static void solver_wrong_shape(void) {
+    fputs("refuse solver_wrong_shape\n", stdout);
+    exit(0);
+}
+
 static int hexval(int c) {
     if (c >= '0' && c <= '9') return c - '0';
     if (c >= 'a' && c <= 'f') return c - 'a' + 10;
@@ -69,14 +78,14 @@ static const char *const spec_token[9] = {
 };
 
 static void refuse(int rc) {
-    if (rc < 1 || rc > 8) die();
+    if (rc < 1 || rc > 8) solver_wrong_shape();
     printf("refuse %s\n", spec_token[rc]);
     exit(0);
 }
 
 static void say_wire(const unsigned char *b, size_t nout, int bits) {
     size_t i;
-    if (bits < 0 || nout != ((size_t)bits + 7) / 8 || nout > MAXB) die();
+    if (bits < 0 || nout != ((size_t)bits + 7) / 8 || nout > MAXB) solver_wrong_shape();
     printf("ok %d ", bits);
     if (nout == 0) fputs("-", stdout);
     for (i = 0; i < nout; i++) printf("%02x", b[i]);

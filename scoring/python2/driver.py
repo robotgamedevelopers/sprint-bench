@@ -19,6 +19,15 @@ def loads(raw):
 def fail():
     raise SystemExit(1)
 
+
+def solver_fault(kind):
+    """The solver was called and failed: it raised, or returned a shape the contract never
+    allows. A completed observation: one reply the scorer reads as a named mismatch
+    (tools/compare_cases.py SOLVER_FAULTS), never a missing reply."""
+    sys.stdout.write('{"ok":false,"reason":"solver_%s"}\n' % kind)
+    sys.stdout.flush()
+    raise SystemExit(0)
+
 def main():
     if len(sys.argv) != 2:
         fail()
@@ -66,11 +75,11 @@ def main():
         except SystemExit:
             raise
         except Exception:
-            fail()
+            solver_fault("exception")
         if got == ("wire",):
             sys.stdout.write('{"ok":false,"reason":"wire"}\n'); return
         if not (isinstance(got, tuple) and len(got) == 3 and got[0] == "ok" and isinstance(got[1], int) and not isinstance(got[1], bool) and isinstance(got[2], int) and not isinstance(got[2], bool)):
-            fail()
+            solver_fault("wrong_shape")
         sys.stdout.write('{"ok":true,"value":{"integer":"%d","bits":%d}}\n' % (got[1], got[2])); return
     if op == "encode":
         if set(data) != {"integer"} or not isinstance(data["integer"], str):
@@ -84,11 +93,11 @@ def main():
         except SystemExit:
             raise
         except Exception:
-            fail()
+            solver_fault("exception")
         if got == ("range",):
             sys.stdout.write('{"ok":false,"reason":"range"}\n'); return
         if not (isinstance(got, tuple) and len(got) == 3 and got[0] == "ok" and isinstance(got[1], str) and isinstance(got[2], int) and not isinstance(got[2], bool)):
-            fail()
+            solver_fault("wrong_shape")
         sys.stdout.write('{"ok":true,"value":{"bytes":"%s","bits":%d}}\n' % (got[1], got[2])); return
     fail()
 

@@ -71,8 +71,9 @@ def diagnose(results: Path, plan_dir: Path, lang: str, slot: str, ledger: Path) 
     manifest = json.loads((plan_dir / "plan.json").read_text(encoding="utf-8"))
     total = sum(1 for line in ledger.read_text().splitlines() if line.strip())
     hooks = sum(1 for case in case_list if case.source == "hook")
-    print(f"diagnose: {len(rows)} scored cases ({len(rows) - hooks} from the ledger, which has {total} rows, "
-          f"the rest smoke controls the judge skips; {hooks} hook cases from the scorer)")
+    public = sum(1 for case in case_list if case.source == "public")
+    print(f"diagnose: {len(rows)} total checks ({len(rows) - hooks - public} scored from a ledger with {total} rows, "
+          f"the rest smoke controls the judge skips; {hooks} hook cases and {public} public conformance checks from the scorer)")
     build = results / "build"
     build_exit = (build / "exit").read_text().strip() if (build / "exit").is_file() else "missing"
     if build_exit != "0":

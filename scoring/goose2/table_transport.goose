@@ -19,10 +19,23 @@ fn table_read_tokens(line: u8[>..]&, tokens: u8[:][>..]&) {
     tokens.push(line[start..]);
 }
 
+// The solver's run was called: a failure it reports (ok false) or a reply that is not one
+// nonempty printable ASCII line is a completed observation, one reply the scorer reads as a
+// named mismatch (tools/compare_cases.py SOLVER_FAULTS), never a missing reply.
 fn table_send_reply(ok: bool, reply: u8[:]) {
-    if !ok || reply.len == 0 { exit(1); }
+    if !ok {
+        write_stdout("refuse solver_exception\n");
+        flush_stdout();
+        exit(0);
+    }
+    var printable = reply.len != 0;
     for c in reply {
-        if c < 32 || c > 126 { exit(1); }
+        if c < 32 || c > 126 { printable = false; }
+    }
+    if !printable {
+        write_stdout("refuse solver_wrong_shape\n");
+        flush_stdout();
+        exit(0);
     }
     write_stdout(reply);
     write_stdout("\n");

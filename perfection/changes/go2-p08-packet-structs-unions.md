@@ -24,6 +24,8 @@
   a `*Refused` with one of the slot's read-side reasons, and a refused union tag must leave the
   cursor just after the tag; a failed `Finish` is named by the driver (`trailing_data` when a whole
   byte is left, else `nonzero_padding`); anything else is a reply the ledger never expects.
+- A template helper that panics is answered `refuse solver_exception`: a named mismatch, as the standalone go2
+  drivers answer a panicking solver; a failure before the driver's first helper call still holds.
 - The card's private ledger keeps every revision-1 row unchanged and in order, and adds rows on the
   template surface (`"surface": "template"`) with fresh inputs: both layouts in both directions
   (each FLAG side, each union arm), each write refusal the brief names (a LEAD of 32, an A past
@@ -45,3 +47,6 @@ the BASE stub is red on a named template row (`template_build_failed`); the refe
 template read helper that does not refuse the reserved union tag is red on a named template row.
 Every expected value was derived twice: by an independent computation from the BASE spec (each
 packet as one integer, fields LSB-first) and by the reference through the scorer.
+
+The reference with a panic planted in `p08ReadArmsDisagree` is red on the first template row that calls it,
+as `mismatch (solver_exception)`.

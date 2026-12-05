@@ -1,0 +1,9 @@
+package t01pilot
+
+table Pilot
+{
+    delta uint32 = 93 | min = 10, max = 4000000000
+    gamma int32 = -31 | min = -2000000000, max = 2000000000
+    alpha int8 = 6 | min = -100, max = 100
+    beta int64 = 100 | min = -6000000000, max = 6000000000
+}

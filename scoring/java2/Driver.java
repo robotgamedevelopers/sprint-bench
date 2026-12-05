@@ -16,7 +16,30 @@ public final class Driver {
         boolean sawV, sawSlot, sawOp, sawParams, sawInput, sawBytes, sawInteger;
     }
 
-    public static void main(String[] args) {
+    // trialInSolver is set just before the driver calls the solver. An exception after that is
+    // the solver's (the driver's own checks before the call exit, never throw): a completed
+    // observation, one reply the scorer reads as a named mismatch (tools/compare_cases.py
+    // SOLVER_FAULTS), never a missing reply. One before it is rethrown: no record, a hold.
+    private static boolean trialInSolver;
+
+    public static void main(String[] args) throws Throwable {
+        try {
+            trialMain(args);
+        } catch (Throwable t) {
+            if (!trialInSolver) throw t;
+            solverFault("exception");
+        }
+    }
+
+    // The solver was called and failed: it threw, or returned a result of a shape its
+    // contract never allows.
+    private static void solverFault(String kind) {
+        System.out.print("{\"ok\":false,\"reason\":\"solver_" + kind + "\"}\n");
+        System.out.flush();
+        System.exit(0);
+    }
+
+    private static void trialMain(String[] args) throws Exception {
         byte[] raw;
         try {
             raw = System.in.readAllBytes();
@@ -60,6 +83,7 @@ public final class Driver {
             }
             long[] value = new long[1];
             int[] bits = new int[1];
+            trialInSolver = true;
             if (P03.decode(lo, hi, data, value, bits) != 0) {
                 sayWire();
                 return;
@@ -79,6 +103,7 @@ public final class Driver {
             byte[] out = new byte[8];
             int[] nout = new int[1];
             int[] bits = new int[1];
+            trialInSolver = true;
             if (P03.encode(lo, hi, value, out, nout, bits) != 0) {
                 sayRange();
                 return;

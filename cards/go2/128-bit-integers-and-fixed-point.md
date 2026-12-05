@@ -4,10 +4,10 @@ feature: 128-bit integers and fixed point
 slot: p05-int128-fixed
 base: 62c698bc9e6abc31ea0cc1cc9caa978d88577beb
 schema: https://github.com/mas-bandwidth/schema
-revision: 3
+revision: 4
 canary: sprint-cards-e65a9e91-9381-48cc-9d5c-e5d89aabc35a
 proven: A card counts as proven when its public gate (DONE-WHEN) and the referee both fail on the unmodified BASE tree, and a genuine implementation written from this brief alone makes both pass. The bodies of proven cards are published unchanged.
-cases_sha256: 86c95d4f972e57c3c7522f56140c59cef243132ec8e68266784c439a2b68f1a5
+cases_sha256: ec16041660dcbccdd81077956cafc7939dfecab2fee8dede3e2253758f15d076
 ---
 tier: pro
 BASE: 62c698bc9e6abc31ea0cc1cc9caa978d88577beb
@@ -42,7 +42,10 @@ The wire for this slot is `docs/SPEC.md` §4.3 (the `uint128`, `int128`, `fixed(
 
 ## THE TASK
 
-1. Template: in `internal/codegen/go2/runtime/slot_p05-int128-fixed.go.tmpl`, add `p05`-prefixed helpers over `*BitWriter` / `*BitReader` that write and read a bare `uint128` and a ranged offset value (the natural Go carrier is `*big.Int`; the stream itself is bits, split into at most 64-bit `PutValue`/`GetValue` groups, low group first). Writes that fail the domain return `*InvalidValue` before writing. Reads that fail the packet return `*Refused` and decode nothing further. `PutValue` masks and `PutBits` panics outside [1,32], so the helpers check widths and domains themselves and never call either with a width of 0 or above 64.
+1. Template: in `internal/codegen/go2/runtime/slot_p05-int128-fixed.go.tmpl`, add `p05`-prefixed helpers over `*BitWriter` / `*BitReader` that write and read a bare `uint128` and a ranged offset value (the carrier is `*big.Int`; the stream itself is bits, split into at most 64-bit `PutValue`/`GetValue` groups, low group first), with exactly these signatures:
+   - `func p05WriteUint128(w *BitWriter, v *big.Int) error` and `func p05ReadUint128(r *BitReader) (*big.Int, error)` for a bare `uint128` (128 raw bits);
+   - `func p05WriteRanged(w *BitWriter, v, min, max *big.Int) error` and `func p05ReadRanged(r *BitReader, min, max *big.Int) (*big.Int, error)` for the ranged offset `v - min` in `bits_required(0, max - min)` bits (zero bits when `min == max`). `min` and `max` are the bounds on the wire: an `int128`'s `MIN`/`MAX`, or a `fixed`/`ufixed` field's raw bounds `MIN * 2^F`/`MAX * 2^F`, so `v` is then the raw scaled integer.
+   The helpers import `math/big` and never modify their `*big.Int` arguments. Writes that fail the domain (a `uint128` below 0 or at least `2^128`, a ranged `v` below `min` or above `max`) return `*InvalidValue` before writing any bit. Reads that fail the packet return `*Refused` and decode nothing further: `&Refused{Reason: "past_end"}` for a packet too short for the field, `&Refused{Reason: "value_out_of_range"}` for an offset above the span. A read helper reads only the field; the packet-end checks belong to the shared `(*BitReader).Finish`, which the caller runs after it. You may add further `p05` helpers (for example fixed-point wrappers that scale the bounds), but these four must exist with these signatures. `PutValue` masks and `PutBits` panics outside [1,32], so the helpers check widths and domains themselves and never call either with a width of 0 or above 64.
 2. Standalone: create `internal/codegen/go2/runtime/slot_p05-int128-fixed.go` with `func run` below. It cannot import the template or the shared runtime, so it carries its own bit cursor. Repeat the same rules. Every package-level name other than `run` starts with `p05`.
 3. Tests: replace both stubs in `internal/codegen/go2/slot_p05-int128-fixed_test.go`. Use `go2run(t, pkg, generated, testSrc)` from `foundation_test.go` (`module go2test`, `go 1.26`, rendered `runtime.go`, every rendered slot template, 60-second `go test -count=1 ./...`). Pass `nil` for `generated` and drive the template helpers from `testSrc` (`package <pkg>`). Also copy the standalone file plus a `package main` `_test.go` into a module in `t.TempDir()` (`go.mod`: `module trial`, `go 1.26`) and run `go test -count=1 ./...` there (`exec.CommandContext`, timeout, inherited environment, `cmd.Dir` set). Keep `t.Parallel()`. No network. Both tests fail at base and pass only through this slot's codec. Read every corpus file from the repository at test time; never hard-code fixture bytes in the runtime or the test.
 
@@ -72,6 +75,14 @@ Every refusal is named by the trial surface's own tokens: `value_out_of_range` (
 - The tokens arrive as the program arguments and as the same space-separated line plus one newline on stdin. `run` returns the reply text without a newline. An empty byte string is the token `-`. Numbers are canonical decimal (no leading zero, no `+`). Hex is lowercase, two digits per byte.
 - Layouts: `encode uint128 VALUE` / `decode uint128 HEX`; `encode int128 MIN MAX VALUE` / `decode int128 MIN MAX HEX`; `encode fixed I F MIN MAX RAW` / `decode fixed I F MIN MAX HEX`; `encode ufixed I F MIN MAX RAW` / `decode ufixed I F MIN MAX HEX`. `encode` returns `ok BITS HEX`; `decode` returns `ok BITS INTEGER`. BITS counts field bits before terminal byte padding.
 - Return exactly those strings and do not panic. A panic, a missing function, a newline inside the reply, or any other shape fails the case.
+
+## RENDERED TEMPLATE CALL SURFACE
+
+The referee also calls the template helpers of THE TASK step 1, built apart from the standalone file (the two may repeat `p05` names). It renders `internal/codegen/go2/runtime.go.tmpl` and `internal/codegen/go2/runtime/slot_p05-int128-fixed.go.tmpl` with the package name `main`, exactly as `go2run` substitutes it, and builds them with its own `driver.go` (helpers named `trial...`) in one package, with CGO disabled and module downloads off. A missing helper or a signature other than the four above fails the build, and so every case on this surface. It sends the requests of the trial driver contract with a last token `template` (for example `decode fixed I F MIN MAX HEX template`) and expects the replies of that contract:
+
+- `encode`: one fresh `*BitWriter`, one call of `p05WriteUint128(w, VALUE)` for `uint128`, or `p05WriteRanged(w, VALUE, MIN, MAX)` for `int128`, or `p05WriteRanged(w, RAW, MIN * 2^F, MAX * 2^F)` for `fixed` and `ufixed`; on `nil` it answers `ok BITS HEX` from `BitsWritten()` and the bytes of `Finish()`. An error must be an `*InvalidValue` with no bit written (answered `refuse invalid_value`).
+- `decode`: `NewBitReader` over the packet, one call of `p05ReadUint128(r)` or `p05ReadRanged(r, MIN, MAX)` (at the raw bounds for `fixed` and `ufixed`); on `nil` it takes `BitsRead()`, then runs `Finish()`, and answers `ok BITS INTEGER`. An error must be a `*Refused` whose `Reason` is the token the rules assign (`past_end` or `value_out_of_range`). A false `Finish()` is answered `refuse trailing_data` when a whole byte is left after the field, else `refuse nonzero_padding`.
+- Any other error type, reason or shape is a failed case.
 
 ## PUBLIC TEXT
 

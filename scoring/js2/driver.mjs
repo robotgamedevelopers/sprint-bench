@@ -1,8 +1,16 @@
-import { readFileSync } from "node:fs";
+import { readFileSync, writeSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 
 function fail() {
   process.exit(1);
+}
+
+// The solver was called and failed: it threw, or returned a shape the contract never
+// allows. That is a completed observation, one reply the scorer reads as a named
+// mismatch (tools/compare_cases.py SOLVER_FAULTS), never a missing reply.
+function solverFault(kind) {
+  writeSync(1, JSON.stringify({ ok: false, reason: "solver_" + kind }) + "\n");
+  process.exit(0);
 }
 
 function keysExact(obj, keys) {
@@ -83,7 +91,7 @@ if (req.op === "decode") {
     try {
       got = mod.decode(lo, hi, bytes);
     } catch {
-      fail();
+      solverFault("exception");
     }
     const bits = Array.isArray(got) ? bitsOf(got[2]) : null;
     if (Array.isArray(got) && got.length === 1 && got[0] === "wire") {
@@ -91,7 +99,7 @@ if (req.op === "decode") {
     } else if (Array.isArray(got) && got.length === 3 && got[0] === "ok" && typeof got[1] === "bigint" && bits !== null) {
       write({ ok: true, value: { integer: got[1].toString(), bits } });
     } else {
-      fail();
+      solverFault("wrong_shape");
     }
   }
 } else if (req.op === "encode") {
@@ -103,7 +111,7 @@ if (req.op === "decode") {
     try {
       got = mod.encode(lo, hi, value);
     } catch {
-      fail();
+      solverFault("exception");
     }
     const bits = Array.isArray(got) ? bitsOf(got[2]) : null;
     if (Array.isArray(got) && got.length === 1 && got[0] === "range") {
@@ -114,7 +122,7 @@ if (req.op === "decode") {
     ) {
       write({ ok: true, value: { bytes: got[1], bits } });
     } else {
-      fail();
+      solverFault("wrong_shape");
     }
   }
 } else {
