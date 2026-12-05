@@ -49,18 +49,20 @@ def drv_hex(s: string) -> string:
         i = i + 1
     return out
 
-// An unsigned decimal token as an int bit pattern; false when above 2^64-1.
+// A decimal token ([0-9]+, leading zeros allowed) as an int bit pattern; false when the
+// token is empty, has a sign or another non-digit, or is above 2^64-1: such a value has no
+// int pattern of its own (a negative text must not alias a value of 2^63 or more).
 def drv_u64(t: string) -> int, bool:
     let n = length(t)
     if n == 0:
-        drv_fail()
+        return 0, false
     var v = 0
     var ok = true
     var i = 0
     while i < n:
         let d = t[i] - '0'
         if d < 0 or d > 9:
-            drv_fail()
+            return 0, false
         if v > 1844674407370955161 or (v == 1844674407370955161 and d > 5):
             ok = false
         if ok:
@@ -100,25 +102,38 @@ def drv_main():
     let args = command_line_arguments()
     if length(args) != 3:
         drv_fail()
+    // Every width reaches the candidate as given (0 and 65 included); a width token with no
+    // non-negative int of its own is answered here as a value off its range.
     let widths = []
+    var drv_wcarried = true
+    var drv_total = 0
     for(drv_split(args[1])) drv_wt:
         let drv_w, drv_wok = drv_u64(drv_wt)
-        if not drv_wok or drv_w < 1 or drv_w > 64:
-            drv_fail()
+        if not drv_wok or drv_w < 0:
+            drv_wcarried = false
         widths.push(drv_w)
-    if args[0] == "decode":
+        drv_total = drv_total + drv_w
+    if not drv_wcarried:
+        print "refuse invalid_value"
+    elif args[0] == "decode":
         let drv_raw = drv_unhex(args[2])
-        let drv_st, drv_values, _ = p02_decode(widths, drv_raw)
+        let drv_st, drv_values, drv_bits = p02_decode(widths, drv_raw)
         if drv_st == 0 and length(drv_values) == length(widths):
-            var drv_line = "ok"
-            for(drv_values) drv_v:
-                drv_line = drv_line + " " + drv_udec(drv_v)
-            print drv_line
+            if drv_bits != drv_total:
+                // the decode bit count is part of the contract: the sum of the widths
+                print "refuse wrong_decode_bits"
+            else:
+                var drv_line = "ok"
+                for(drv_values) drv_v:
+                    drv_line = drv_line + " " + drv_udec(drv_v)
+                print drv_line
         elif drv_st != 0:
             drv_refuse(drv_st)
         else:
             drv_fail()
     elif args[0] == "encode":
+        // The value list reaches the candidate as given, its count included; a value text
+        // with no int pattern of its own is answered here.
         let drv_vals = []
         var drv_fits = true
         for(drv_split(args[2])) drv_vt:
@@ -126,8 +141,6 @@ def drv_main():
             if not drv_vok:
                 drv_fits = false
             drv_vals.push(drv_v)
-        if length(drv_vals) != length(widths):
-            drv_fail()
         if not drv_fits:
             print "refuse invalid_value"
         else:

@@ -46,7 +46,7 @@ Tests, in `internal/codegen/lobster2/slot_p02-int-bits_test.go`:
 - The referee copies `internal/codegen/lobster2/runtime/slot_p02-int-bits.lobster` alone into an empty directory. It compiles it with `lobster --pak`, then builds a driver that does `import "slot_p02-int-bits.lobster"` and calls `p02_decode`/`p02_encode`, under `lobster-v2026.8`. Define exactly:
   - `def p02_decode(widths: [int], raw: string) -> int, [int], int:`
   - `def p02_encode(widths: [int], values: [int]) -> int, string, int:`
-- `widths` lists the field widths in declaration order, each in 1..64. `raw` is a binary string of packet bytes. `values` holds one `int` per width, the 64-bit pattern of the unsigned value (a value of 2^63 or more arrives negative).
+- `widths` lists the field widths in declaration order; a valid width is in 1..64, and a width outside 1..64 (0, or 65 and above) makes either call return `4` before anything else is checked. `raw` is a binary string of packet bytes. `values` holds one `int` per width, the 64-bit pattern of the unsigned value (a value of 2^63 or more arrives negative); the referee also passes lists of another length, which `p02_encode` refuses.
 - The referee scores the conformance corpus's tokens (`third_party/serialize.py/conformance/*.txt`); `docs/PACKET-WIRE-ALGORITHM.md` END writes a bare REFUSE, `docs/SPEC.md` §5.1 rows 2 and 11 say only "refused", and SPEC §5.1 row 10's read-side `out_of_range` is not accepted. The first returned `int` is `status`: `0` is ok, and every nonzero status returns one refusal token:
 
   | return shape | token | where the token is spelled at BASE |
@@ -54,9 +54,9 @@ Tests, in `internal/codegen/lobster2/slot_p02-int-bits_test.go`:
   | returns status 1 | `past_end` | a read past the packet end: `third_party/serialize.py/conformance/bits.txt:154` (`expect refused past_end`) |
   | returns status 2 | `nonzero_padding` | a set bit among the final byte's unused bits: `third_party/serialize.py/conformance/end.txt:14` |
   | returns status 3 | `trailing_data` | a whole byte left after the last field: `third_party/serialize.py/conformance/end.txt:11,39` |
-  | returns status 4 | `invalid_value` | a write of a value the declaration does not admit: `docs/SPEC.md` §5.1 line 2645 (row 10's write-side name; this contract's choice for rows 2 and 11) |
+  | returns status 4 | `invalid_value` | a write of a value the declaration does not admit, or a width outside 1..64 on either call: `docs/SPEC.md` §5.1 line 2645 (row 10's write-side name; this contract's choice for rows 2 and 11) |
 
-- `p02_decode`: ok returns `(0, values, total_bits)`: one value per width, each the unsigned value's 64-bit pattern, and `total_bits` the sum of the widths. In this order: `1` when `raw.length * 8 < total_bits`; `3` when `raw.length > (total_bits + 7) / 8`; `2` when a bit after the last field is set.
+- `p02_decode`: ok returns `(0, values, total_bits)`: one value per width, each the unsigned value's 64-bit pattern, and `total_bits` the sum of the widths (the referee checks this count). In this order, after the width check: `1` when `raw.length * 8 < total_bits`; `3` when `raw.length > (total_bits + 7) / 8`; `2` when a bit after the last field is set.
 - `p02_encode`: ok returns `(0, packet_bytes, total_bits)`: `(total_bits + 7) / 8` bytes, the unused high bits of the final byte zero. `4` when a value does not fit its width, or `values.length != widths.length`.
 - On a refusal the other two results are ignored but keep their declared types (for example `return 1, [], 0`).
 
