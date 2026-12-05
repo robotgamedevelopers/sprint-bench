@@ -65,4 +65,17 @@ check. The three wire faults stay one ledger token; each has rows only its own c
 
 **What it voids.** Every result for java2/integer-bits on revision 2.
 
-**Proof.** (in progress)
+**Proof.** `perfection/receipts/java2/integer-bits/` (revision 3, the 58-row suite and the
+registered-hook case): the unmodified BASE is fail (gate fail, referee red); a reference is pass
+(gate pass, referee green on all 58 rows and `case-hook-0`). Hand mutants of the reference, each
+fail with a named row:
+- a value-count check missing: gate pass, referee red, `case-0056` (and `case-0057`);
+- no width check on decode: gate pass, referee red, `case-0052` (and `case-0054`);
+- no width check on encode: gate pass, referee red, `case-0053` (and `case-0055`);
+- the ProbeBits widths hard-coded: gate fail, referee red, `case-0015`;
+- the width check done as a signed comparison, so values from 2^63 up pass a narrower field:
+  gate pass, referee red, `case-0029` (and `case-0033`, `case-0040`..`case-0042`);
+- an exception thrown on a short packet: gate fail, referee red, `case-0002` (graded as a raised
+  error, also `case-0017`, `case-0028`);
+- no trailing check: referee red, `case-0006`; no padding check: referee red, `case-0003`.
+A mutant that swaps two wire codes stays green on the referee, as the single wire token intends.
