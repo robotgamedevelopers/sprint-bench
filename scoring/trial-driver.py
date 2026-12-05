@@ -25,7 +25,6 @@ def stage(lang, slot, staged):
         from trial_jvm import recipe
     else:
         from trial_other import recipe
-    build, launch = recipe(lang, slot, ROOT)
     from case_ledger import ledger_path
     ledger = ledger_path(ROOT, lang, slot)
     if lang == "go2":
@@ -35,6 +34,7 @@ def stage(lang, slot, staged):
         if problem:
             print("sprint-bench: " + problem, file=sys.stderr)  # names the pair only, never candidate data
             raise ValueError(problem)
+    build, launch = recipe(lang, slot, ROOT)
     hook_cases.case_list(lang, slot, ledger)
     (staged / "tools").mkdir(exist_ok=True)
     shutil.copyfile(__file__, staged / "trial-driver.py")
