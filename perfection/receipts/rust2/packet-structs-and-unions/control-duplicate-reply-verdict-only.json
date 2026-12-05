@@ -1,0 +1,34 @@
+{
+  "receipt": "control-duplicate-reply-verdict-only",
+  "raw_sha256": "9386a5f467d82ac4b4354fe46c467e810565548ea9a0f715c9eebc5d5c74e3b6",
+  "card": "rust2/packet-structs-and-unions",
+  "slot": "p08-packet-structs-unions",
+  "revision": 3,
+  "base": "1b6f9ddd667ab15fa2893955b385b3b92713c33a",
+  "brief_sha256": "a87208651493572a404024da75d231166feb3b39be6abca96b211906b61c7bda",
+  "cases_sha256": "649e3a4d76257da7f31d9f1a56187a9fa4b3e71fe191682fe72ea3d9a21cf0c8",
+  "pinned_cases_sha256": "649e3a4d76257da7f31d9f1a56187a9fa4b3e71fe191682fe72ea3d9a21cf0c8",
+  "case_list_sha256": "e9c8e95529da3d1c2ec5bdeaf26f1a377c4233d1bae6ccbe6b5d10beca9dcd93",
+  "scoring_sha256": "d8db472d3c57730a7b648814cdfc3d970561982ce02239615564a85e996cffc7",
+  "panel": "bf6933e96acc4aa5358240d97eafdb4f620e106b18720235e73b56e0680dcb2b",
+  "reference_sha256": "a3bf38ed216af7afab86255e27fb9279d84b67767a94177aa468637a783b393a",
+  "host": "linux-x86_64",
+  "checkout": "1465196e8a468be9db5d85f9d34428a61641f58f",
+  "verdict": {
+    "verdict": "fail",
+    "gate": "pass",
+    "referee": "red"
+  },
+  "matches_bar": true,
+  "red_kind": "named-malformed",
+  "case_ids": [
+    "case-0000",
+    "case-0001",
+    "case-0002",
+    "case-0003",
+    "case-0004",
+    "case-0005",
+    "case-0006",
+    "case-0007"
+  ]
+}

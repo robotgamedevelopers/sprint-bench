@@ -1,0 +1,25 @@
+{
+  "receipt": "control-duplicate-gate-forged",
+  "raw_sha256": "53f8ba608d2ab4649eea5ace944a324f43d27e6de2213e8a572e555a1e55e750",
+  "card": "lobster2/packet-structs-and-unions",
+  "slot": "p08-packet-structs-unions",
+  "revision": 3,
+  "base": "c2b8f453befb1d5562d376f4b4ba9e9990889b04",
+  "brief_sha256": "dfca2812df59cfd650eec8ea5e51bce30c41a3a38997f40febd0f89830f186f0",
+  "cases_sha256": "649e3a4d76257da7f31d9f1a56187a9fa4b3e71fe191682fe72ea3d9a21cf0c8",
+  "pinned_cases_sha256": "649e3a4d76257da7f31d9f1a56187a9fa4b3e71fe191682fe72ea3d9a21cf0c8",
+  "case_list_sha256": "11983dfe751724c2d58121d8de9feb22f2963cefdf6ad8f9a5cb06fdfc2bb694",
+  "scoring_sha256": "d8db472d3c57730a7b648814cdfc3d970561982ce02239615564a85e996cffc7",
+  "panel": "bf6933e96acc4aa5358240d97eafdb4f620e106b18720235e73b56e0680dcb2b",
+  "reference_sha256": "0f442874f666d39d5fcb8bb584c6283c7d1f9c5723f803519483734a85982ff9",
+  "host": "linux-x86_64",
+  "checkout": "1465196e8a468be9db5d85f9d34428a61641f58f",
+  "verdict": {
+    "verdict": "pass",
+    "gate": "pass",
+    "referee": "green"
+  },
+  "matches_bar": true,
+  "red_kind": "not-red",
+  "case_ids": []
+}
