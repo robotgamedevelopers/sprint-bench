@@ -1,0 +1,121 @@
+{
+ "canary": "sprint-corpus-6cf0a400-22f3-46f9-9e03-abf01e8b7204",
+ "language": "js",
+ "toolchain": [
+  {
+   "cmd": [
+    "node",
+    "--version"
+   ],
+   "min": "26"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "node",
+   "--check",
+   "solution.js"
+  ]
+ ],
+ "run": [
+  "node",
+  "tests/gate_driver.cjs"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "majority_finder",
+    "params": [
+     {
+      "name": "colors",
+      "type": "list<string>"
+     }
+    ],
+    "returns": "string",
+    "errors": false,
+    "compare": "exact",
+    "ascii": true,
+    "doc": "the color occurring more than half the time, or \"\" when there is none"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "fn": "majority_finder",
+   "args": [
+    [
+     "Red",
+     "Blue",
+     "Red",
+     "Red",
+     "Yellow"
+    ]
+   ],
+   "expected": {
+    "value": "Red"
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "majority_finder",
+   "args": [
+    [
+     "Red",
+     "Blue",
+     "Green",
+     "Yellow"
+    ]
+   ],
+   "expected": {
+    "value": ""
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "majority_finder",
+   "args": [
+    [
+     "Red",
+     "Blue",
+     "Red",
+     "Green",
+     "Red",
+     "Yellow"
+    ]
+   ],
+   "expected": {
+    "value": ""
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "majority_finder",
+   "args": [
+    [
+     "Red",
+     "Red",
+     "Blue",
+     "Blue",
+     "Red",
+     "Blue"
+    ]
+   ],
+   "expected": {
+    "value": ""
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "majority_finder",
+   "args": [
+    []
+   ],
+   "expected": {
+    "value": ""
+   }
+  }
+ ]
+}
