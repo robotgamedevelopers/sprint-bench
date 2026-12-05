@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-3",
- "digest": "ec2ffcaf67406af26beed740def5ab87953975d0c781497f0cab4d4eae9c63a1",
+ "digest": "bdeb12c363f6b1803c561713765d3cccab0d573ce520135945858e78c6157461",
  "version": "3",
  "scoring_sha256": "82835e878b4c36bd78e4f9a6b11c8e844b7ce634a7b52c964a5786333d0155c0",
  "cards": [
@@ -712,8 +712,8 @@
    "card": "kotlin/table-fixed-and-counted-arrays",
    "slot": "t07-table-fixed-counted-arrays",
    "base": "6fdf1beabd6d540e61db226adebfa034dd6805fd",
-   "revision": 4,
-   "brief_sha256": "98c34d6c0f52f9c05aef6f2719a389cbf90188e993865f2d8b25c10ff4dca31c",
+   "revision": 5,
+   "brief_sha256": "c74d90b61660a138497b83d1895a7c957074843f9fa694c7fbe737c27d7117d2",
    "cases_sha256": "393a516e81b38bed0d9d9ed5619ddbd2acb2a9a76c4986cb6beb4b29cef3ea6f"
   },
   {

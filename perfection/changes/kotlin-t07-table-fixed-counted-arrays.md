@@ -100,3 +100,25 @@ implementation at the head of the schema repository; for the emitter rows they a
 text and the checker's IR. Through the scorer: BASE is fail, a reference implementation is pass,
 and a mutant reproducing each finding is fail with a named case. The receipts are kept with the
 private referee.
+
+## kotlin/table-fixed-and-counted-arrays: revision 5
+
+**Root cause.** Review found that a reader with the trailer's complete-use check deleted passed
+every case: it accepts an id-table entry that no field uses.
+
+**The fix.**
+- Brief: an id-table entry no field uses is `wire_damaged`, and so is a bool byte other than `0`
+  or `1`, even in an unknown field.
+- Ledger: the private ledger gains rows for `Basket` and for `Hamper`: an empty root with one
+  unused id-table entry, a used entry followed by an unused one, an unknown timestamp field before
+  a known one, an unknown bool of `2` and of `1`, an unknown u8 and an unknown 128-bit integer
+  (skipped), the same unknown field twice and an unknown string holding a zero byte (both damage).
+  The ledger is still fresh.
+
+**What it voids.** Every result for kotlin/table-fixed-and-counted-arrays on revision 4.
+
+**Proof.** Every new expected value was derived twice, and the two derivations agree: a codec
+written from SPEC-TABLES at BASE, and the format's reference implementation at the head of the
+schema repository. Through the scorer: BASE is fail, a reference implementation is pass, and a
+mutant reproducing each finding is fail with a named case. The receipts are kept with the
+private referee.
