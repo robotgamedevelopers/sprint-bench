@@ -9,7 +9,7 @@ base_files_sha256: 702c7a16265a2f5636f587cd73a5863d9936da131f11997e314a4743e61ed
 cases_sha256: a1920b1c3b4c6900784a6ac84c043ea2f753bafa11e6b65da77b1ebc17d7cd5f
 owned: solution.lobster
 licence: Apache-2.0 AND MIT
-notice: cards/corpus/lobster2/humaneval-43-lobster.base/NOTICE.md
+notice: incoming/corpus/lobster2/humaneval-43-lobster.base/NOTICE.md
 ---
 tier: flash
 PATHS: solution.lobster

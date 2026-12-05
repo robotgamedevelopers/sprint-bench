@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-hold-lobster-he108",
- "digest": "503927457ee8325ff3b0988e7a0b1f07eeabb31ef0212269ec11a4aae758899a",
- "version": "hold-lobster-he108",
+ "panel": "sprint-bench-panel-hold-lobster-he43",
+ "digest": "ea8e42bde374883417b80f0b249a3bd414415dab9aa9be65d9c54fc7797ca52d",
+ "version": "hold-lobster-he43",
  "scoring_sha256": "05174faa7e4f14cbbcca75f071535404969e33ad8b28244938f5ce7d90182723",
  "cards": [
   {
@@ -557,7 +557,7 @@
    "base_files_sha256": "702c7a16265a2f5636f587cd73a5863d9936da131f11997e314a4743e61edc9b",
    "owned": "solution.lobster",
    "family": "corpus",
-   "catalog": "ready"
+   "catalog": "incoming"
   },
   {
    "card": "corpus/lua2/ex-basics-monitor-rush-lua",
@@ -2926,7 +2926,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-hold-go-bellevue",
-  "digest": "442e5c6ed4190c379827a124b18e916187546a2c14418d3310704edbac77650a"
+  "panel": "sprint-bench-panel-hold-lobster-he108",
+  "digest": "503927457ee8325ff3b0988e7a0b1f07eeabb31ef0212269ec11a4aae758899a"
  }
 }
