@@ -64,7 +64,12 @@ def recipe(lang, slot, root):
         source = (adapter / f"main.{lang}").read_text(encoding="utf-8")
         bridge = (adapter / "bridge.py").read_text(encoding="utf-8")
     elif lang == "zig":
-        source = f'pub fn main() !void {{ try @import("slot_{slot}.zig").run(); }}\n'
+        # The slot's run is the whole program; an error it returns is a completed observation
+        # of the solver failing: one reply the scorer reads as a named mismatch
+        # (tools/compare_cases.py SOLVER_FAULTS), never a missing reply. A panic stays a hold.
+        source = (f'pub fn main() void {{\n    @import("slot_{slot}.zig").run() catch {{\n'
+                  '        _ = puts("{\\"ok\\":false,\\"reason\\":\\"solver_exception\\"}");\n'
+                  '    };\n}\nextern "c" fn puts([*:0]const u8) c_int;\n')
     else:
         template = (root / "odin" / "native-main.odin.in").read_text(encoding="utf-8")
         source = template.replace("run_SLOT", "run_" + slot.split("-", 1)[0])

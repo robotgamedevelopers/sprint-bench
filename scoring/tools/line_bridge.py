@@ -45,6 +45,10 @@ without it is translated exactly as before:
 p08 encode passes the reserved union tag 3 (no arm) to the driver, whose writer
 refuses it.
 
+A driver that called the solver and caught it failing (an exception or panic the driver
+recovers, or a result of a shape the contract never allows) replies "refuse solver_exception"
+or "refuse solver_wrong_shape"; for every slot the bridge passes that on as the record
+{"ok": false, "reason": ...}, which tools/compare_cases.py scores as a named mismatch.
 REASON is [a-z0-9_]+. A driver should send the refusal token the conformance
 corpus third_party/serialize.py/conformance/*.txt at BASE spells (SPEC.md
 §5.1 row 10's recommended read-side `out_of_range` is NOT accepted; its
@@ -77,6 +81,7 @@ import sys
 DEC = re.compile(r"(0|[1-9][0-9]*)\Z")
 HEX = re.compile(r"(-|(?:[0-9a-f]{2})+)\Z")
 REASON = re.compile(r"[a-z0-9_]+\Z")
+SOLVER_FAULT = re.compile(r"refuse (solver_exception|solver_wrong_shape)")
 
 _WIRE = {"past_end": "wire", "nonzero_padding": "wire", "trailing_data": "wire", "wire": "wire"}
 _RANGE = ("value_out_of_range", "invalid_value")
@@ -558,7 +563,12 @@ def main(argv):
         out = proc.stdout.decode("ascii")
         if not out.endswith("\n") or out.count("\n") != 1:
             raise ValueError("framing")
-        record = answer(slot, req, out[:-1].rstrip("\r"), observe_bits)
+        line = out[:-1].rstrip("\r")
+        fault = SOLVER_FAULT.fullmatch(line)
+        # the trusted driver caught the solver failing after the call (tools/compare_cases.py
+        # SOLVER_FAULTS): the same record for every slot, a completed mismatch
+        record = ({"ok": False, "reason": fault.group(1)} if fault
+                  else answer(slot, req, line, observe_bits))
     except Exception:  # anything the reply makes the reader trip on is a malformed reply
         return ending(96, "driver exited 0 with a malformed reply")
     sys.stdout.write(json.dumps(record, separators=(",", ":")) + "\n")

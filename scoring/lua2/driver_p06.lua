@@ -4,6 +4,15 @@ local function fail()
   os.exit(1)
 end
 
+-- The solver was called and failed: it raised an error, or returned a shape the contract
+-- never allows. A completed observation, one reply the scorer reads as a named mismatch
+-- (tools/compare_cases.py SOLVER_FAULTS), never a missing reply.
+local function solver_fault(kind)
+  io.write("refuse solver_" .. kind .. "\n")
+  io.flush()
+  os.exit(0)
+end
+
 local function say(line)
   io.write(line, "\n")
   io.flush()
@@ -63,7 +72,7 @@ end
 
 local function call(fn, ...)
   local r = table.pack(pcall(fn, ...))
-  if not r[1] then fail() end
+  if not r[1] then solver_fault("exception") end
   return table.unpack(r, 2, r.n)
 end
 
@@ -83,14 +92,14 @@ local function main()
     local allowed = { value_out_of_range = true, past_end = true, nonzero_padding = true, trailing_data = true }
     if layout == "string" then allowed.embedded_nul = true; allowed.invalid_utf8 = true end
     if allowed[kind] then return refuse(kind) end
-    if kind ~= "ok" or type(payload) ~= "string" or not isint(bits) or bits < 0 then fail() end
+    if kind ~= "ok" or type(payload) ~= "string" or not isint(bits) or bits < 0 then solver_fault("wrong_shape") end
     return say("ok " .. bits .. " " .. hexarg(tohex(payload)))
   elseif op == "encode" then
     local kind, hex, bits = call(env.p06_encode, layout, max, data)
     local allowed = { invalid_value = true }
     if layout == "string" then allowed.embedded_nul = true; allowed.invalid_utf8 = true end
     if allowed[kind] then return refuse(kind) end
-    if kind ~= "ok" or not hexok(hex) or not isint(bits) or bits < 0 then fail() end
+    if kind ~= "ok" or not hexok(hex) or not isint(bits) or bits < 0 then solver_fault("wrong_shape") end
     return say("ok " .. bits .. " " .. hexarg(hex))
   end
   fail()

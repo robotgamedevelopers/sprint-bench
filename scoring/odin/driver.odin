@@ -113,6 +113,9 @@ main :: proc() {
 		if strings.contains(line, "\"cap\":\"") do capacity = int(parse_i128(find_str(line, "\"cap\":\"")))
 		length, bits, ref := rt.encode_p03(min, max, val, out[:capacity])
 		if ref == .Range { fmt.println("{\"ok\":false,\"reason\":\"range\"}"); return }
+		// a length past the caller's buffer is a result of a shape the contract never allows: a
+		// named mismatch (tools/compare_cases.py SOLVER_FAULTS), not a bounds trap and no reply
+		if length < 0 || length > capacity { fmt.println("{\"ok\":false,\"reason\":\"solver_wrong_shape\"}"); return }
 		fmt.print("{\"ok\":true,\"value\":{\"bytes\":\"")
 		for b in out[:length] { fmt.printf("%02x", b) }
 		fmt.printf("\",\"bits\":%d}}}}\n", bits)

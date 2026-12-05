@@ -18,6 +18,15 @@ int p06_encode(int is_string, uint32_t max, const unsigned char *payload, size_t
 
 static void die(void) { exit(1); }
 
+/* The solver was called and returned a status or result of a shape its contract never
+   allows: a completed observation, one reply the scorer reads as a named mismatch
+   (tools/compare_cases.py SOLVER_FAULTS), never a missing reply. (A crash inside the
+   solver, a signal, is not recoverable in C: it stays a hold.) */
+static void solver_wrong_shape(void) {
+    fputs("refuse solver_wrong_shape\n", stdout);
+    exit(0);
+}
+
 static int hexval(int c) {
     if (c >= '0' && c <= '9') return c - '0';
     if (c >= 'a' && c <= 'f') return c - 'a' + 10;
@@ -42,7 +51,7 @@ static const char *const spec_token[9] = {
 };
 
 static void refuse(int rc) {
-    if (rc < 1 || rc > 8) die();
+    if (rc < 1 || rc > 8) solver_wrong_shape();
     printf("refuse %s\n", spec_token[rc]);
     exit(0);
 }
@@ -77,14 +86,14 @@ int main(int argc, char **argv) {
     if (!strcmp(argv[1], "decode")) {
         rc = p06_decode(is_string, max, in, n, out, (size_t)max + 1, &got, &bits);
         if (rc) refuse(rc);
-        if (got > max) die();
+        if (got > max) solver_wrong_shape();
         say(bits, out, got);
         return 0;
     }
     if (!strcmp(argv[1], "encode")) {
         rc = p06_encode(is_string, max, in, n, out, sizeof out, &got, &bits);
         if (rc) refuse(rc);
-        if (got != ((size_t)bits + 7) / 8 || got > sizeof out) die();
+        if (got != ((size_t)bits + 7) / 8 || got > sizeof out) solver_wrong_shape();
         say(bits, out, got);
         return 0;
     }

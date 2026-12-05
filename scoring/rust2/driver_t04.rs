@@ -14,6 +14,25 @@ fn die() -> ! {
     exit(1);
 }
 
+/// The solver's call, with a panic inside it caught: a panicking solver was called and
+/// failed, a completed observation, so the driver replies "refuse solver_<kind>"
+/// and exits 0, which the scorer reads as a named mismatch (tools/compare_cases.py
+/// SOLVER_FAULTS), never a missing reply. The default hook still prints the panic on stderr.
+fn solver<T>(call: impl FnOnce() -> T) -> T {
+    match std::panic::catch_unwind(std::panic::AssertUnwindSafe(call)) {
+        Ok(value) => value,
+        Err(_) => solver_fault("exception"),
+    }
+}
+
+/// A solver result of a shape its contract never allows (see solver).
+fn solver_fault(kind: &str) -> ! {
+    let mut out = std::io::stdout().lock();
+    let _ = std::io::Write::write_all(&mut out, format!("refuse solver_{kind}\n").as_bytes());
+    let _ = std::io::Write::flush(&mut out);
+    exit(0);
+}
+
 fn say(line: &str) {
     let mut out = io::stdout().lock();
     let _ = out.write_all(line.as_bytes());
@@ -89,7 +108,7 @@ fn main() {
             let payload = args[3].strip_prefix("payload=b:").and_then(unhex);
             let seq = args[4].strip_prefix("seq=").and_then(parse_i64);
             match (title, payload, seq) {
-                (Some(t), Some(p), Some(s)) => match slot::encode(&t, &p, s) {
+                (Some(t), Some(p), Some(s)) => match solver(|| slot::encode(&t, &p, s)) {
                     Ok((bytes, bits)) => say(&format!("ok {bits} {}", hex(&bytes))),
                     Err(reason) => say(&format!("refuse {}", name(reason))),
                 },
@@ -97,7 +116,7 @@ fn main() {
             }
         }
         Some("decode") if args.len() == 3 && args[1] == "Note" => {
-            match slot::decode(&unhex_packet(&args[2])) {
+            match solver(|| slot::decode(&unhex_packet(&args[2]))) {
                 Ok((t, p, s, _bits)) => say(&format!("ok title=s:{} payload=b:{} seq={s}", hex(&t), hex(&p))),
                 Err(reason) => say(&format!("refuse {}", name(reason))),
             }

@@ -14,6 +14,23 @@ card.
 Results are identified by panel digest, card, revision and brief SHA-256 (the card file's bytes
 after the front matter). `VOID.tsv` is the same void list in machine-readable form.
 
+## A solver failure the trusted driver catches is a named mismatch
+
+Scorer change; no card revision and no ledger change. A driver that called the solver and caught it
+failing (it threw, raised or panicked where the language lets the driver recover, or it returned a
+value or status its contract never allows) used to exit with no reply, which the scorer held as
+missing output. That is a completed observation of wrong behaviour, not process loss: the driver now
+replies `{"ok": false, "reason": "solver_exception"}` or `"solver_wrong_shape"` (behind
+`tools/line_bridge.py`, `refuse solver_exception` / `refuse solver_wrong_shape`, passed on as that
+record for every slot), and `tools/compare_cases.py` scores it red, `mismatch (solver_exception)`.
+No ledger may expect either reason. A driver or harness failure before the solver is called, a
+signal, and a runtime abort the language cannot recover (Goose, Lobster, C, Zig and Odin panics,
+GDScript script errors) are unchanged holds. Covered: js2, python2, lua2, moo2, rust2, go2, java2,
+csharp2 (exceptions and wrong shapes); cpp2 (exceptions); c2, goose2, lobster2, zig, odin (wrong
+shapes; a Zig slot `run` error); the Lua and Moo hook observers. A BASE that used to hold because it
+throws (python2 and the other raising stubs) is now red at the referee. References' replies are
+unchanged byte for byte.
+
 ## Next pin freeze: one line bridge, neutral receipts, public tree guard
 
 Scorer change; no card revision and no ledger change, so no result is voided by it. `tools/line_bridge.py`

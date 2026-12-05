@@ -13,7 +13,35 @@ namespace Schema
     {
         static readonly string[] Reasons = { null, "past_end", "nonzero_padding", "trailing_data", "value_out_of_range", "invalid_value", "non_finite_float", "embedded_nul", "invalid_utf8" };
 
+        // trialInSolver is set just before the driver calls the solver. An exception after that is
+        // the solver's (the driver's own checks before the call return or exit, never throw): a
+        // completed observation, one reply the scorer reads as a named mismatch
+        // (tools/compare_cases.py SOLVER_FAULTS), never a missing reply. One before it is not
+        // caught: no record, a hold.
+        static bool trialInSolver;
+
         public static int Main(string[] args)
+        {
+            try
+            {
+                return TrialMain(args);
+            }
+            catch (Exception) when (trialInSolver)
+            {
+                return SolverFault("exception");
+            }
+        }
+
+        // The solver was called and failed: it threw, or returned a result of a shape its
+        // contract never allows.
+        static int SolverFault(string kind)
+        {
+            Console.Out.Write("refuse solver_" + kind + "\n");
+            Console.Out.Flush();
+            return 0;
+        }
+
+        static int TrialMain(string[] args)
         {
             if (args.Length < 3) return 1;
             string op = args[0], layout = args[1];
@@ -32,12 +60,14 @@ namespace Schema
                     if (wide)
                     {
                         var p = new ulong[1];
+                        trialInSolver = true;
                         rc = P04FloatsCompressed.DecodeFloat64(src, p, bits);
                         pattern = p[0].ToString("x16", CultureInfo.InvariantCulture);
                     }
                     else
                     {
                         var p = new uint[1];
+                        trialInSolver = true;
                         rc = P04FloatsCompressed.DecodeFloat32(src, p, bits);
                         pattern = p[0].ToString("x8", CultureInfo.InvariantCulture);
                     }
@@ -50,6 +80,7 @@ namespace Schema
                     if (t.Length != (wide ? 16 : 8) || Hex(t) == null) return 1;
                     ulong pattern = ulong.Parse(t, NumberStyles.AllowHexSpecifier, CultureInfo.InvariantCulture);
                     var dst = new byte[16];
+                    trialInSolver = true;
                     int rc = wide ? P04FloatsCompressed.EncodeFloat64(pattern, dst, written, bits)
                                   : P04FloatsCompressed.EncodeFloat32((uint)pattern, dst, written, bits);
                     if (rc != 0) return Refuse(rc);
@@ -67,6 +98,7 @@ namespace Schema
                     byte[] src = Hex(args[5]);
                     if (src == null) return 1;
                     var step = new ulong[1];
+                    trialInSolver = true;
                     int rc = P04FloatsCompressed.DecodeCompressed(min, max, res, src, step, bits);
                     if (rc != 0) return Refuse(rc);
                     return Say("ok " + bits[0].ToString(CultureInfo.InvariantCulture) + " " + step[0].ToString(CultureInfo.InvariantCulture));
@@ -78,6 +110,7 @@ namespace Schema
                     if (!ulong.TryParse(args[5], NumberStyles.None, CultureInfo.InvariantCulture, out step))
                         return Say("refuse invalid_value");
                     var dst = new byte[16];
+                    trialInSolver = true;
                     int rc = P04FloatsCompressed.EncodeCompressed(min, max, res, step, dst, written, bits);
                     if (rc != 0) return Refuse(rc);
                     return Bytes(dst, written[0], bits[0]);
@@ -88,13 +121,13 @@ namespace Schema
 
         static int Refuse(int rc)
         {
-            if (rc < 0 || rc >= Reasons.Length || Reasons[rc] == null) return 1;
+            if (rc < 0 || rc >= Reasons.Length || Reasons[rc] == null) return SolverFault("wrong_shape");
             return Say("refuse " + Reasons[rc]);
         }
 
         static int Bytes(byte[] dst, int n, int bits)
         {
-            if (n < 0 || n > dst.Length) return 1;
+            if (n < 0 || n > dst.Length) return SolverFault("wrong_shape");
             return Say("ok " + bits.ToString(CultureInfo.InvariantCulture) + " " + ToHex(dst, n));
         }
 

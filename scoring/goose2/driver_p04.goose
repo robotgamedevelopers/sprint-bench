@@ -12,6 +12,16 @@ import .p04;
 
 fn die() { exit(1); }
 
+// The solver was called and returned a result (or status) of a shape its contract never
+// allows: a completed observation, one reply the scorer reads as a named mismatch
+// (tools/compare_cases.py SOLVER_FAULTS), never a missing reply. (A Goose runtime abort
+// inside the solver is not catchable: it stays a hold.)
+fn solver_wrong_shape() {
+    write_stdout("refuse solver_wrong_shape\n");
+    flush_stdout();
+    exit(0);
+}
+
 fn split(s: u8[:], sep: u8, out: u8[:][>..]&) {
     var start: i64 = 0;
     for i in s.len {
@@ -89,7 +99,7 @@ fn refuse(status: i64) {
     if status == 5 { say("refuse non_finite_float"); return; }
     if status == 6 { say("refuse embedded_nul"); return; }
     if status == 7 { say("refuse invalid_utf8"); return; }
-    die();
+    solver_wrong_shape();
 }
 
 fn push_hex(out: u8[>..]&, bytes: u8[:]) {
@@ -149,7 +159,7 @@ fn main() {
         if wide { status = p04_float64_encode(bits, out); }
         else { status = p04_float32_encode(bits as! u32, out); }
         if status != 0 { refuse(status); return; }
-        if out.len != digits / 2 { die(); }
+        if out.len != digits / 2 { solver_wrong_shape(); }
         reply.append("ok ");
         format(reply, digits * 4);
         reply.push(' ');
@@ -170,7 +180,7 @@ fn main() {
             var values: f32[>..] = [];
             values.push(value);
             let img = to_bytes(values);
-            if img.len != 5 || img[0] != 4 { die(); }
+            if img.len != 5 || img[0] != 4 { solver_wrong_shape(); }
             let raw = (img[1] as u32) | ((img[2] as u32) << 8)
                     | ((img[3] as u32) << 16) | ((img[4] as u32) << 24);
             reply.append("ok ");
@@ -199,7 +209,7 @@ fn main() {
             unhex(toks[5], raw);
             let status, step, bits = p04_compressed_decode(min, max, res, raw[..]);
             if status != 0 { refuse(status); return; }
-            if bits < 0 { die(); }
+            if bits < 0 { solver_wrong_shape(); }
             reply.append("ok ");
             format(reply, bits);
             reply.push(' ');
@@ -216,7 +226,7 @@ fn main() {
         var out: u8[>..] = [];
         let status, bits = p04_compressed_encode(min, max, res, step, out);
         if status != 0 { refuse(status); return; }
-        if bits < 0 || out.len != (bits + 7) / 8 { die(); }
+        if bits < 0 || out.len != (bits + 7) / 8 { solver_wrong_shape(); }
         reply.append("ok ");
         format(reply, bits);
         reply.push(' ');
