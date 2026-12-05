@@ -12,6 +12,9 @@ from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "tools"))
+sys.path.insert(0, str(ROOT / "jvm"))
+import compare_cases
+import packet_unit
 import trial_jvm
 
 SLOT = "p02-int-bits"
@@ -159,6 +162,27 @@ class Launch(unittest.TestCase):
         for body in bad:
             with self.subTest(body=body), self.assertRaises((ValueError, TypeError, KeyError)):
                 self.run_requests([body])
+
+
+class PacketUnitSplit(unittest.TestCase):
+    """The referee's judge route (jvm/packet_unit.py) splits the same way as the launch."""
+
+    def test_rows_split_by_declaration_and_inexpressible_rows_are_answered(self):
+        layouts = json.loads(trial_jvm.recipe("kotlin", SLOT, ROOT)[1][-1])
+        rows = [request("decode", "EdgeBits", layouts["EdgeBits"], {"bytes": "00"}),
+                request("decode", "ProbeBits", PROBE, {"bytes": "00"}),
+                request("decode", "ZeroWidth", [["bits", 7], ["bits", 0]], {"bytes": "05"}),
+                request("encode", "EdgeBits", layouts["EdgeBits"], {"values": ["1"]}, value_list=True),
+                request("encode", "EdgeBits", layouts["EdgeBits"], {"f0": "1", "f1": "2"})]
+        ledger = [(json.dumps(r).encode(), {"ok": False, "reason": "range"}) for r in rows]
+        units, answered = packet_unit.p02_split(ledger, ROOT)
+        self.assertEqual([trial_jvm.packet_layout(text)[0] for text, _ in units], ["ProbeBits", "EdgeBits"])
+        self.assertEqual([len(group) for _, group in units], [1, 2])
+        self.assertEqual([json.loads(raw)["params"]["schema"]["type"] for raw, _ in answered], ["ZeroWidth", "EdgeBits"])
+        self.assertEqual(packet_unit.RANGE, {"ok": False, "reason": "range"})
+        bad = [(json.dumps(request("decode", "EdgeBits", PROBE, {"bytes": "00"})).encode(), {})]
+        with self.assertRaises(compare_cases.InfrastructureError):
+            packet_unit.p02_split(bad, ROOT)
 
 
 if __name__ == "__main__":
