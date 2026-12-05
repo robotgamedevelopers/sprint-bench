@@ -1,0 +1,156 @@
+{
+ "canary": "sprint-corpus-6fe35015-47f6-4e50-9132-55b149d245d1",
+ "language": "js",
+ "toolchain": [
+  {
+   "cmd": [
+    "node",
+    "--version"
+   ],
+   "min": "26"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "node",
+   "--check",
+   "solution.js"
+  ]
+ ],
+ "run": [
+  "node",
+  "tests/gate_driver.cjs"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "score",
+    "params": [
+     {
+      "name": "word",
+      "type": "string"
+     }
+    ],
+    "returns": "int",
+    "errors": false,
+    "compare": "exact",
+    "ascii": true,
+    "doc": "Score an ASCII word using the table in the instructions. Ignore letter case. The empty word scores zero."
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "fn": "score",
+   "args": [
+    "a"
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "score",
+   "args": [
+    "A"
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "score",
+   "args": [
+    "f"
+   ],
+   "expected": {
+    "value": 4
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "score",
+   "args": [
+    "at"
+   ],
+   "expected": {
+    "value": 2
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "score",
+   "args": [
+    "zoo"
+   ],
+   "expected": {
+    "value": 12
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "score",
+   "args": [
+    "street"
+   ],
+   "expected": {
+    "value": 6
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "score",
+   "args": [
+    "quirky"
+   ],
+   "expected": {
+    "value": 22
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "score",
+   "args": [
+    "OxyphenButazone"
+   ],
+   "expected": {
+    "value": 41
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "score",
+   "args": [
+    "pinata"
+   ],
+   "expected": {
+    "value": 8
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "score",
+   "args": [
+    ""
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "score",
+   "args": [
+    "abcdefghijklmnopqrstuvwxyz"
+   ],
+   "expected": {
+    "value": 87
+   }
+  }
+ ]
+}

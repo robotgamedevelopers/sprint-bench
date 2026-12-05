@@ -1,0 +1,132 @@
+{
+ "canary": "sprint-corpus-867ea66a-4d70-4306-9691-3855ecbca720",
+ "language": "go",
+ "toolchain": [
+  {
+   "cmd": [
+    "go",
+    "env",
+    "GOVERSION"
+   ],
+   "min": "1.26",
+   "pattern": "go(\\d+\\.\\d+(?:\\.\\d+)?)"
+  }
+ ],
+ "env": {
+  "CGO_ENABLED": "0",
+  "GOTOOLCHAIN": "local",
+  "GOPROXY": "off",
+  "GOFLAGS": "-mod=mod -buildvcs=false",
+  "GOWORK": "off",
+  "GONOSUMDB": "*",
+  "GOSUMDB": "off"
+ },
+ "build": [
+  [
+   "go",
+   "build",
+   "-o",
+   "tests/gate.bin",
+   "./cmd/gate"
+  ]
+ ],
+ "run": [
+  "tests/gate.bin"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "majority_finder",
+    "params": [
+     {
+      "name": "colors",
+      "type": "list<string>"
+     }
+    ],
+    "returns": "string",
+    "errors": false,
+    "compare": "exact",
+    "ascii": true,
+    "doc": "the color occurring more than half the time, or \"\" when there is none"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "fn": "majority_finder",
+   "args": [
+    [
+     "Red",
+     "Blue",
+     "Red",
+     "Red",
+     "Yellow"
+    ]
+   ],
+   "expected": {
+    "value": "Red"
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "majority_finder",
+   "args": [
+    [
+     "Red",
+     "Blue",
+     "Green",
+     "Yellow"
+    ]
+   ],
+   "expected": {
+    "value": ""
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "majority_finder",
+   "args": [
+    [
+     "Red",
+     "Blue",
+     "Red",
+     "Green",
+     "Red",
+     "Yellow"
+    ]
+   ],
+   "expected": {
+    "value": ""
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "majority_finder",
+   "args": [
+    [
+     "Red",
+     "Red",
+     "Blue",
+     "Blue",
+     "Red",
+     "Blue"
+    ]
+   ],
+   "expected": {
+    "value": ""
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "majority_finder",
+   "args": [
+    []
+   ],
+   "expected": {
+    "value": ""
+   }
+  }
+ ]
+}

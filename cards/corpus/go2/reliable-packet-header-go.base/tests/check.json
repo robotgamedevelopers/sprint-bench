@@ -1,0 +1,217 @@
+{
+ "canary": "sprint-corpus-73042f4c-8359-49af-90fa-92190cd9d736",
+ "language": "go",
+ "toolchain": [
+  {
+   "cmd": [
+    "go",
+    "env",
+    "GOVERSION"
+   ],
+   "min": "1.26",
+   "pattern": "go(\\d+\\.\\d+(?:\\.\\d+)?)"
+  }
+ ],
+ "env": {
+  "CGO_ENABLED": "0",
+  "GOTOOLCHAIN": "local",
+  "GOPROXY": "off",
+  "GOFLAGS": "-mod=mod -buildvcs=false",
+  "GOWORK": "off",
+  "GONOSUMDB": "*",
+  "GOSUMDB": "off"
+ },
+ "build": [
+  [
+   "go",
+   "build",
+   "-o",
+   "tests/gate.bin",
+   "./cmd/gate"
+  ]
+ ],
+ "run": [
+  "tests/gate.bin"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "packet_header",
+    "params": [
+     {
+      "name": "sequence",
+      "type": "int"
+     },
+     {
+      "name": "acknowledgement",
+      "type": "int"
+     },
+     {
+      "name": "acknowledgement_bits",
+      "type": "int"
+     }
+    ],
+    "returns": "list<int>",
+    "compare": "exact"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "packet_header",
+   "args": [
+    0,
+    0,
+    4294967295
+   ],
+   "expected": {
+    "value": [
+     32,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "packet_header",
+   "args": [
+    255,
+    0,
+    0
+   ],
+   "expected": {
+    "value": [
+     62,
+     255,
+     0,
+     255,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "packet_header",
+   "args": [
+    256,
+    0,
+    4278255360
+   ],
+   "expected": {
+    "value": [
+     10,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "packet_header",
+   "args": [
+    7,
+    65535,
+    3735928559
+   ],
+   "expected": {
+    "value": [
+     62,
+     7,
+     0,
+     8,
+     239,
+     190,
+     173,
+     222
+    ]
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "packet_header",
+   "args": [
+    65535,
+    255,
+    4294967040
+   ],
+   "expected": {
+    "value": [
+     2,
+     255,
+     255,
+     255,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "packet_header",
+   "args": [
+    32768,
+    32760,
+    16777215
+   ],
+   "expected": {
+    "value": [
+     48,
+     0,
+     128,
+     8,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "packet_header",
+   "args": [
+    1,
+    254,
+    255
+   ],
+   "expected": {
+    "value": [
+     28,
+     1,
+     0,
+     254,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "packet_header",
+   "args": [
+    1000,
+    999,
+    4294902015
+   ],
+   "expected": {
+    "value": [
+     36,
+     232,
+     3,
+     1,
+     0
+    ]
+   }
+  }
+ ]
+}
