@@ -1,8 +1,8 @@
 {
- "panel": "sprint-bench-panel-next-pin-public-ledgers-development-source",
- "digest": "4c854dc6a37fe85143aeb89fbce0743e5bb92235d706724b6dc8acb3da9aa2e2",
- "version": "next-pin-public-ledgers-development-source",
- "scoring_sha256": "8dc33ad5b42ae9ef10106adc9fc7cc45659140b1de644af06380d4c5b4247674",
+ "panel": "sprint-bench-panel-3",
+ "digest": "4acd576d8109bf4f4d8d5e7c00e4b7ffd2e91b701015444970afb40b1b7e8475",
+ "version": "3",
+ "scoring_sha256": "d8db472d3c57730a7b648814cdfc3d970561982ce02239615564a85e996cffc7",
  "cards": [
   {
    "card": "c2/128-bit-integers-and-fixed-point",
@@ -890,10 +890,10 @@
    "card": "lobster2/packet-structs-and-unions",
    "slot": "p08-packet-structs-unions",
    "base": "c2b8f453befb1d5562d376f4b4ba9e9990889b04",
-   "revision": 1,
-   "brief_sha256": "a74d88d9b0e1a85d8d5b667a3dc5811a9d9342f57e05e7f7115fe9ba366434b3",
+   "revision": 3,
+   "brief_sha256": "dfca2812df59cfd650eec8ea5e51bce30c41a3a38997f40febd0f89830f186f0",
    "cases_sha256": "58988f21d391fc3fb90fcc2029916983eac68a2eef16f7c40696f57c46c7cd6b",
-   "pinned_cases_sha256": ""
+   "pinned_cases_sha256": "649e3a4d76257da7f31d9f1a56187a9fa4b3e71fe191682fe72ea3d9a21cf0c8"
   },
   {
    "card": "lobster2/ranged-integers",
@@ -1553,10 +1553,10 @@
    "card": "rust2/packet-structs-and-unions",
    "slot": "p08-packet-structs-unions",
    "base": "1b6f9ddd667ab15fa2893955b385b3b92713c33a",
-   "revision": 1,
-   "brief_sha256": "7f63165743b9a170f5f74f33b18a34e2959b0d858a69eb37d263492168e68d1b",
+   "revision": 3,
+   "brief_sha256": "a87208651493572a404024da75d231166feb3b39be6abca96b211906b61c7bda",
    "cases_sha256": "58988f21d391fc3fb90fcc2029916983eac68a2eef16f7c40696f57c46c7cd6b",
-   "pinned_cases_sha256": ""
+   "pinned_cases_sha256": "649e3a4d76257da7f31d9f1a56187a9fa4b3e71fe191682fe72ea3d9a21cf0c8"
   },
   {
    "card": "rust2/ranged-integers",
@@ -1833,7 +1833,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-next-pin-freeze-development-source",
-  "digest": "84e0dd21438d5a0f42e5928f912c29eba6dd27cfa5f0d3ab0b277173a0c7b3e6"
+  "panel": "sprint-bench-panel-next-pin-public-ledgers-development-source",
+  "digest": "4c854dc6a37fe85143aeb89fbce0743e5bb92235d706724b6dc8acb3da9aa2e2"
  }
 }
