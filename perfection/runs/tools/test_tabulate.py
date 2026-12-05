@@ -72,5 +72,25 @@ class TabulateTest(unittest.TestCase):
         self.assertEqual(d, want)
 
 
+    def test_kept_tree_of_port_and_policy_cards_is_named_by_front_matter_language(self):
+        # bench.py keeps <language>_<slot>, the language from the card's front matter: a port card id
+        # (port/fixed/zig/atan2) and a policy card id (starlark-...) do not start with it.
+        col = {c: i for i, c in enumerate(tb.COLUMNS)}
+        cards = [("port/fixed/zig/atan2", "zig", "port-fixed-atan2", "src/atan2.zig"),
+                 ("starlark-nexus-client-window-prompt", "starlark", "starlark-nexus-client-window-prompt", "rules/client/window.star")]
+        for card, lang, slot, path in cards:
+            md = self.root / "cards" / f"{card}.md"
+            md.parent.mkdir(parents=True, exist_ok=True)
+            md.write_text(f"---\nlanguage: {lang}\nslot: {slot}\n---\nPATHS: {path}\n")
+            tree = self.keep / f"{lang}_{slot}"
+            (tree / path).parent.mkdir(parents=True, exist_ok=True)
+            (tree / path).write_text("solved")
+            a = self.write(slot, [dict(self.entry("pass"), card=card, slot=slot)])
+            out = tb.rows("arm", "h", "m", "hn", [a], self.root, self.keep)
+            self.assertEqual(out[0][col["kept_tree_sha256"]], tb.tree_digest(tree, [path]))
+            self.assertNotIn(out[0][col["kept_tree_sha256"]], ("absent", ""))
+        self.assertEqual(tb.card_language(self.root / "cards" / "c2" / "x.md"), "c2")
+        self.assertEqual(tb.card_language(self.root / "cards" / "none.md"), "")
+
 if __name__ == "__main__":
     unittest.main()

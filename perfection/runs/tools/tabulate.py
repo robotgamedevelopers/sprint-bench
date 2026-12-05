@@ -44,6 +44,17 @@ def referee_case_timeout(r):
     return r.get("verdict") == "fail" and "exit=timeout" in str(r.get("cause") or "")
 
 
+def card_language(card_md: Path) -> str:
+    """The card's front-matter language, which names bench.py's kept tree (<language>_<slot>); for a port card
+    (port/fixed/zig/atan2) or a policy card (starlark-nexus-...) it is not the card id's first part. "" if unknown."""
+    try:
+        m = re.search(r"\A---\n(.*?)\n---\n", card_md.read_text(encoding="utf-8"), re.S)
+    except OSError:
+        return ""
+    lang = re.search(r"^language: *(\S+) *$", m.group(1), re.M) if m else None
+    return lang.group(1) if lang else ""
+
+
 def paths_of(card_md: Path) -> list:
     m = re.search(r"^PATHS: (.+)$", card_md.read_text(encoding="utf-8"), re.M)
     return sorted(p.strip() for p in m.group(1).split(",")) if m else []
@@ -114,7 +125,7 @@ def rows(arm, host, model, harness, files, root: Path, keep: Path, rescore_file=
             if verdict == "fail" and reached == "no":
                 # no code was graded, so nothing finished red: a harness or format incident, a hold, never a fail
                 verdict, cause = "hold", clean(f"harness-reply: {cause}")
-        lang = card.split("/")[0]
+        lang = card_language(root / "cards" / f"{card}.md") or card.split("/")[0]  # bench.py keeps <language>_<slot>
         tree = keep / f"{lang}_{r['slot']}"
         if resc:
             kept = tree_digest(tree, paths_of(root / "cards" / f"{card}.md")) if tree.is_dir() else "absent"

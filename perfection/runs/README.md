@@ -69,7 +69,8 @@ beside the first, never replacing it.
   ledger `db835ad9` (74 rows); `starlark-nexus-client-window-prompt` r2 by `76aebf9` plus the r2 export
   (scoring `14dead6e`), ledger `9453c281` (1,020 rows, 646 of them not in the public vectors). These rows are
   written with `tools/tabulate.py` against that scorer tree; `kept_tree_sha256` is taken from the directory
-  bench.py kept (`<language>_<slot>`), which `tabulate.py` does not name for port and policy card ids.
+  bench.py kept (`<language>_<slot>`, the language from the card's front matter), which `tabulate.py` now
+  names for port and policy card ids too (before, it took the card id's first part and wrote `absent`).
 
 <!-- results:begin -->
 
