@@ -116,10 +116,19 @@ def build(row: dict, exports: Path, private: Path, revision: int, catalog: str =
     implied = identity.derive_from(meta, text, name)
     # the export's own identity when it supplies one (identity.json beside BRIEF.md, or the row's
     # "identity"), else the one its upstream id implies; a row's port_of is applied to either
-    supplied = row.get("identity")
-    if supplied is None and (src / "identity.json").is_file():
-        supplied = json.loads((src / "identity.json").read_text(encoding="utf-8"))
-    ident = dict(supplied) if isinstance(supplied, dict) else dict(implied)
+    ident = dict(implied)
+    sidecar_path = src / "identity.json"
+    supplied = []
+    if "identity" in row:
+        supplied.append(row["identity"])
+    if sidecar_path.is_file():
+        supplied.append(json.loads(sidecar_path.read_text(encoding="utf-8")))
+    if supplied:
+        if not all(identity.valid(item) for item in supplied):
+            raise ValueError("malformed supplied identity")
+        if len(supplied) == 2 and supplied[0] != supplied[1]:
+            raise ValueError("manifest and export identities disagree")
+        ident = dict(supplied[0])
     if "port_of" in row:
         ident["port_of"] = row["port_of"]
     # a port (TAGS kind=port, or a row with port_of) must name the card and revision it ports

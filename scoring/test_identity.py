@@ -186,6 +186,33 @@ class ImportTest(unittest.TestCase):
         self.assertTrue(any(line.startswith("duplicate") for line in refused), refused)
         self.assertEqual(self.snapshot(), self.before)
 
+    def test_invalid_supplied_identity_leaves_catalog_unchanged(self):
+        row = self.export("humaneval-162-rust", "rust2", "humaneval/162")
+        path = self.exports / row["card"] / "identity.json"
+        for value in (None, [], "humaneval:162"):
+            for placement in ("row", "file"):
+                with self.subTest(value=value, placement=placement):
+                    if placement == "file":
+                        path.write_text(json.dumps(value))
+                    candidate = dict(row, identity=value) if placement == "row" else row
+                    written, refused = self.run_import([candidate])
+                    self.assertFalse(written)
+                    self.assertIn("malformed supplied identity", " ".join(refused))
+                    self.assertEqual(self.snapshot(), self.before)
+                    if path.exists():
+                        path.unlink()
+
+    def test_conflicting_supplied_identities_leave_catalog_unchanged(self):
+        row = self.export("humaneval-162-rust", "rust2", "humaneval/162")
+        ident = {"identity": "card-identity/1", "problem_key": "humaneval:162", "language": "rust",
+                 "revision": 1, "aliases": [], "port_of": None, "source_ids": ["humaneval/162"]}
+        path = self.exports / row["card"] / "identity.json"
+        path.write_text(json.dumps(dict(ident, aliases=["archive:162"])))
+        written, refused = self.run_import([dict(row, identity=ident)])
+        self.assertFalse(written)
+        self.assertIn("manifest and export identities disagree", " ".join(refused))
+        self.assertEqual(self.snapshot(), self.before)
+
     def test_port_of_conflicts(self):
         for port_of in ("humaneval:159@java#1", "humaneval:159@go#2", "humaneval:160@java#2"):
             with self.subTest(port_of=port_of):
