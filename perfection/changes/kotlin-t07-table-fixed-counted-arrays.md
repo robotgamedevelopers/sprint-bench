@@ -122,3 +122,24 @@ written from SPEC-TABLES at BASE, and the format's reference implementation at t
 schema repository. Through the scorer: BASE is fail, a reference implementation is pass, and a
 mutant reproducing each finding is fail with a named case. The receipts are kept with the
 private referee.
+
+## kotlin/table-fixed-and-counted-arrays: revision 6
+
+**Root cause.** Review found that the reference accepted an unknown bool whose byte has the high
+bit set (`0x80`, `0xfe`, `0xff`). It compared the signed byte with `1`, so those bytes read as
+negative and passed.
+
+**The fix.** The reference compares the unsigned octet. The brief also states, as it does for zig,
+the rules for unknown arrays of any element kind, unknown non-finite floats (`non_finite_float`)
+and duplicate id-table entries. The private ledger gains, for `Basket` and for `Hamper`, unknown
+bools of `0x80`, `0xfe` and `0xff` (damage) and of `0x00` (skipped), unknown floats with finite and non-finite values,
+unknown arrays of strings (lawful, empty, and one holding a zero byte), and a duplicated id-table
+entry against its lawful twin.
+
+**What it voids.** Every result for kotlin/table-fixed-and-counted-arrays on revision 5.
+
+**Proof.** Every new expected value was derived twice, and the two derivations agree: a codec
+written from SPEC-TABLES at BASE, and the format's reference implementation at the head of the
+schema repository. Through the scorer: BASE is fail, a reference implementation is pass, and a
+mutant reproducing each finding is fail with a named case. The receipts are kept with the
+private referee.
