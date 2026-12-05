@@ -85,7 +85,7 @@ beside the first, never replacing it.
 
 <!-- results:begin -->
 
-## Results (2026-12-05 17:25Z)
+## Results (2026-12-05 17:30Z)
 
 Spend: $40.47 at registry prices of the $45 ceiling for all arms together (8228 calls; proxy refusals at the cap: 0).
 
@@ -126,9 +126,9 @@ time limit is a **timeout**, never a fail. Per-attempt rows: `<arm>.tsv`.
 | python2 | 1 | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | rust2 | 1 | 10 | 0 | 0 | 0 | 0 | 0 | 1 |
 | scala | 1 | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
-| zig | 1 | 3 | 5 | 0 | 0 | 1 | 1 | 0 |
+| zig | 1 | 4 | 5 | 0 | 0 | 1 | 0 | 0 |
 | zig | 2 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
-| **all** | 1 | **150** | **15** | **0** | **0** | **3** | **6** | **1** |
+| **all** | 1 | **151** | **15** | **0** | **0** | **3** | **5** | **1** |
 | **all** | 2 | **1** | **1** | **0** | **0** | **0** | **0** | **0** |
 
 ### agent-dsv4pro, spend $12.77
