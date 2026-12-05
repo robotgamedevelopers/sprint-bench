@@ -1,0 +1,507 @@
+{
+ "canary": "sprint-corpus-349cc4ec-e9be-487f-942d-3a85759e14f9",
+ "language": "zig",
+ "toolchain": [
+  {
+   "cmd": [
+    "zig",
+    "version"
+   ],
+   "min": "0.17.1"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "zig",
+   "build-exe",
+   "gate_driver.zig",
+   "-O",
+   "ReleaseSafe",
+   "--cache-dir",
+   "tests/zig-cache",
+   "--global-cache-dir",
+   "tests/zig-global",
+   "-femit-bin=tests/gate.bin"
+  ]
+ ],
+ "run": [
+  "tests/gate.bin"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "eat",
+    "params": [
+     {
+      "name": "number",
+      "type": "int"
+     },
+     {
+      "name": "need",
+      "type": "int"
+     },
+     {
+      "name": "remaining",
+      "type": "int"
+     }
+    ],
+    "returns": "list<int>",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "eat",
+   "args": [
+    5,
+    6,
+    10
+   ],
+   "expected": {
+    "value": [
+     11,
+     4
+    ]
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "eat",
+   "args": [
+    4,
+    8,
+    9
+   ],
+   "expected": {
+    "value": [
+     12,
+     1
+    ]
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "eat",
+   "args": [
+    1,
+    10,
+    10
+   ],
+   "expected": {
+    "value": [
+     11,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "eat",
+   "args": [
+    2,
+    11,
+    5
+   ],
+   "expected": {
+    "value": [
+     7,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "eat",
+   "args": [
+    4,
+    5,
+    7
+   ],
+   "expected": {
+    "value": [
+     9,
+     2
+    ]
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "eat",
+   "args": [
+    4,
+    5,
+    1
+   ],
+   "expected": {
+    "value": [
+     5,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "eat",
+   "args": [
+    0,
+    0,
+    0
+   ],
+   "expected": {
+    "value": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "eat",
+   "args": [
+    5,
+    0,
+    5
+   ],
+   "expected": {
+    "value": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "eat",
+   "args": [
+    2,
+    2,
+    2
+   ],
+   "expected": {
+    "value": [
+     4,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "eat",
+   "args": [
+    0,
+    0,
+    5
+   ],
+   "expected": {
+    "value": [
+     0,
+     5
+    ]
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "eat",
+   "args": [
+    0,
+    0,
+    1
+   ],
+   "expected": {
+    "value": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "eat",
+   "args": [
+    1,
+    0,
+    1
+   ],
+   "expected": {
+    "value": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "eat",
+   "args": [
+    6,
+    0,
+    6
+   ],
+   "expected": {
+    "value": [
+     6,
+     6
+    ]
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "eat",
+   "args": [
+    0,
+    4,
+    0
+   ],
+   "expected": {
+    "value": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "eat",
+   "args": [
+    0,
+    5,
+    1
+   ],
+   "expected": {
+    "value": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "eat",
+   "args": [
+    3,
+    9,
+    4
+   ],
+   "expected": {
+    "value": [
+     7,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "eat",
+   "args": [
+    4,
+    5,
+    5
+   ],
+   "expected": {
+    "value": [
+     9,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "eat",
+   "args": [
+    0,
+    1,
+    1
+   ],
+   "expected": {
+    "value": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "eat",
+   "args": [
+    9,
+    0,
+    7
+   ],
+   "expected": {
+    "value": [
+     9,
+     7
+    ]
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "eat",
+   "args": [
+    1,
+    9,
+    0
+   ],
+   "expected": {
+    "value": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "eat",
+   "args": [
+    0,
+    6,
+    7
+   ],
+   "expected": {
+    "value": [
+     6,
+     1
+    ]
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "eat",
+   "args": [
+    0,
+    7,
+    7
+   ],
+   "expected": {
+    "value": [
+     7,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "eat",
+   "args": [
+    0,
+    5,
+    5
+   ],
+   "expected": {
+    "value": [
+     5,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "eat",
+   "args": [
+    6,
+    1,
+    7
+   ],
+   "expected": {
+    "value": [
+     7,
+     6
+    ]
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "eat",
+   "args": [
+    2,
+    3,
+    1
+   ],
+   "expected": {
+    "value": [
+     3,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "eat",
+   "args": [
+    0,
+    10,
+    5
+   ],
+   "expected": {
+    "value": [
+     5,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "eat",
+   "args": [
+    1,
+    10,
+    5
+   ],
+   "expected": {
+    "value": [
+     6,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p027",
+   "fn": "eat",
+   "args": [
+    5,
+    6,
+    6
+   ],
+   "expected": {
+    "value": [
+     11,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p028",
+   "fn": "eat",
+   "args": [
+    5,
+    5,
+    5
+   ],
+   "expected": {
+    "value": [
+     10,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p029",
+   "fn": "eat",
+   "args": [
+    7,
+    7,
+    6
+   ],
+   "expected": {
+    "value": [
+     13,
+     0
+    ]
+   }
+  }
+ ]
+}

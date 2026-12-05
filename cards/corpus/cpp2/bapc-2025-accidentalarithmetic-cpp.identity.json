@@ -1,0 +1,11 @@
+{
+ "aliases": [],
+ "identity": "card-identity/1",
+ "language": "cpp",
+ "port_of": null,
+ "problem_key": "bapc:2025-accidentalarithmetic",
+ "revision": 1,
+ "source_ids": [
+  "bapc/2025-accidentalarithmetic"
+ ]
+}

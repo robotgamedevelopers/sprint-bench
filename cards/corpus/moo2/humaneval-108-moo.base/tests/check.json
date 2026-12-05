@@ -1,0 +1,506 @@
+{
+ "canary": "sprint-corpus-1bbca152-b2f3-47d9-9144-9331acc027b6",
+ "language": "moo",
+ "toolchain": [
+  {
+   "cmd": [
+    "moo",
+    "--version"
+   ],
+   "min": "1.3",
+   "pattern": "moo (\\d+\\.\\d+\\.\\d+)"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "moo",
+   "solution.moo"
+  ]
+ ],
+ "run": [
+  "moo",
+  "tests/gate_driver.moo"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "count_nums",
+    "params": [
+     {
+      "name": "arr",
+      "type": "list<int>"
+     }
+    ],
+    "returns": "int",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "count_nums",
+   "args": [
+    []
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "count_nums",
+   "args": [
+    [
+     -1,
+     -2,
+     0
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "count_nums",
+   "args": [
+    [
+     1,
+     1,
+     2,
+     -2,
+     3,
+     4,
+     5
+    ]
+   ],
+   "expected": {
+    "value": 6
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "count_nums",
+   "args": [
+    [
+     1,
+     6,
+     9,
+     -6,
+     0,
+     1,
+     5
+    ]
+   ],
+   "expected": {
+    "value": 5
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "count_nums",
+   "args": [
+    [
+     1,
+     100,
+     98,
+     -7,
+     1,
+     -1
+    ]
+   ],
+   "expected": {
+    "value": 4
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "count_nums",
+   "args": [
+    [
+     12,
+     23,
+     34,
+     -45,
+     -56,
+     0
+    ]
+   ],
+   "expected": {
+    "value": 5
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "count_nums",
+   "args": [
+    [
+     0,
+     1
+    ]
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "count_nums",
+   "args": [
+    [
+     1
+    ]
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "count_nums",
+   "args": [
+    [
+     0
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "count_nums",
+   "args": [
+    [
+     -7
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "count_nums",
+   "args": [
+    [
+     42
+    ]
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "count_nums",
+   "args": [
+    [
+     0,
+     0
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "count_nums",
+   "args": [
+    [
+     -30
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "count_nums",
+   "args": [
+    [
+     -2,
+     0
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "count_nums",
+   "args": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "count_nums",
+   "args": [
+    [
+     0,
+     666
+    ]
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "count_nums",
+   "args": [
+    [
+     -1,
+     0,
+     1
+    ]
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "count_nums",
+   "args": [
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "count_nums",
+   "args": [
+    [
+     0,
+     1,
+     -1,
+     0
+    ]
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "count_nums",
+   "args": [
+    [
+     -1,
+     0,
+     1,
+     -1
+    ]
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "count_nums",
+   "args": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "count_nums",
+   "args": [
+    [
+     0,
+     -1,
+     -20,
+     30
+    ]
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "count_nums",
+   "args": [
+    [
+     -1,
+     0,
+     1,
+     -1,
+     0
+    ]
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "count_nums",
+   "args": [
+    [
+     99,
+     -250,
+     375
+    ]
+   ],
+   "expected": {
+    "value": 3
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "count_nums",
+   "args": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "count_nums",
+   "args": [
+    [
+     123,
+     -456,
+     789
+    ]
+   ],
+   "expected": {
+    "value": 3
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "count_nums",
+   "args": [
+    [
+     100,
+     -250,
+     375
+    ]
+   ],
+   "expected": {
+    "value": 3
+   }
+  },
+  {
+   "id": "p027",
+   "fn": "count_nums",
+   "args": [
+    [
+     303,
+     -404,
+     -606
+    ]
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p028",
+   "fn": "count_nums",
+   "args": [
+    [
+     999,
+     666,
+     -5555
+    ]
+   ],
+   "expected": {
+    "value": 3
+   }
+  },
+  {
+   "id": "p029",
+   "fn": "count_nums",
+   "args": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p030",
+   "fn": "count_nums",
+   "args": [
+    [
+     -10,
+     -20,
+     -30,
+     -40
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p031",
+   "fn": "count_nums",
+   "args": [
+    [
+     -1,
+     303,
+     1,
+     -1,
+     0,
+     1
+    ]
+   ],
+   "expected": {
+    "value": 3
+   }
+  }
+ ]
+}

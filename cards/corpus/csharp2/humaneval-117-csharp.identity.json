@@ -1,0 +1,11 @@
+{
+ "aliases": [],
+ "identity": "card-identity/1",
+ "language": "csharp",
+ "port_of": "humaneval:117@python#1",
+ "problem_key": "humaneval:117",
+ "revision": 1,
+ "source_ids": [
+  "humaneval/117"
+ ]
+}
