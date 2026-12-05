@@ -1,0 +1,26 @@
+{
+  "receipt": "control-duplicate-gate-fail",
+  "raw_sha256": "1afdc8cf4260753482283b539cb72d201e0dfe8bd78cbf3b3c38a68b66f72831",
+  "card": "rust2/table-scalars",
+  "slot": "t01-table-scalars",
+  "revision": 6,
+  "base": "1b6f9ddd667ab15fa2893955b385b3b92713c33a",
+  "brief_sha256": "3fdacf98d42d7af5fe39843a41e428805f528c92e9896a3e4a7d13c623533833",
+  "cases_sha256": "dff7edb437359ec1026d7a6c7b3f3f93dd1fb56e5264045accdf32f0f4dcb0fc",
+  "pinned_cases_sha256": "dff7edb437359ec1026d7a6c7b3f3f93dd1fb56e5264045accdf32f0f4dcb0fc",
+  "case_list_sha256": "a9388fd0269d59939a58cf076a993aced03b74a69635666c92ee7895e737b7be",
+  "scoring_sha256": "15fb2f297b10a46398cec6aa1fc4aa6d872ee7707461b72e2cee92d2c8ae4075",
+  "panel": "1692f5549e4617e59d7b41a03aab95ecaca8f1a01fbeef2b431c413ccda08e7a",
+  "reference_sha256": "97fe23cbf1760ef4b2606b2ae95904603516eac3ecee056d977bdbcbbe31d692",
+  "host": "linux-x86_64",
+  "checkout": "7da310ac30c50223404c3cca72389624293e522f",
+  "verdict": {
+    "verdict": "hold",
+    "gate": "hold",
+    "referee": "green"
+  },
+  "reason_kind": "terminal results",
+  "matches_bar": true,
+  "red_kind": "not-red",
+  "case_ids": []
+}

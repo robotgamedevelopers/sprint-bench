@@ -620,3 +620,15 @@ Go integer bits revision 3 corrects the explanation of a negative signed value a
 ## Rust table strings and bytes, revision 3
 
 Revision 3 checks the returned decode bit count, unknown-field framing and stored types in the Note codec. It replaces revision 2 and voids its results. The Rust trial reports a caught solver panic as a solver exception.
+
+### Rust table scalars revision 3
+
+Revisions 1 and 2 collapse write-range and read-range refusals into framing damage, accept no observable test of decoded bit count, and leave added integer fields unspecified. Revision 3 distinguishes the native refusal cases, scopes the input to the integer Pilot wire, and requires the reader to skip a well-formed unknown integer field. The versioned private ledger checks both directions and the registered hook runs as a separate scorer observation. All previous outcomes belong to the superseded revisions.
+
+## Rust table scalars, revision 4
+
+The native driver reads the Rust module’s slot constant and the parent compares its value. The brief makes helper visibility the solver’s choice. Runtime wire behavior is unchanged. Earlier evidence identifies the revision and ledger it exercised.
+
+## Rust table scalars, revision 5
+
+The referee exercises writer ordering and the byte width of undeclared integer fields. Read and write use the same four-field runtime API.
