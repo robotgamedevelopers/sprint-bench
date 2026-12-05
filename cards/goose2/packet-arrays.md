@@ -5,7 +5,7 @@ slot: p07-packet-arrays
 base: e35229aaec013b5878b1445d450708ff95cf1378
 schema: https://github.com/mas-bandwidth/schema
 revision: 3
-cases_sha256: PENDING
+cases_sha256: 778c30227710ef26709f4325a367f9b0228d8d68a31fa09860adc86b33fd676f
 canary: sprint-cards-97a597ca-fd00-48f9-a0c3-575b48727fc9
 proven: A card counts as proven when its public gate (DONE-WHEN) and the referee both fail on the unmodified BASE tree, and a genuine implementation written from this brief alone makes both pass. The bodies of proven cards are published unchanged.
 ---

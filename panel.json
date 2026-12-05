@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-next-pin-public-ledgers-development-source",
- "digest": "4c854dc6a37fe85143aeb89fbce0743e5bb92235d706724b6dc8acb3da9aa2e2",
- "version": "next-pin-public-ledgers-development-source",
+ "panel": "sprint-bench-panel-3",
+ "digest": "7ac1b9b610160a8bd782d6cf188d2daffafb36ac82bc7815b4e6aceae0e0c25b",
+ "version": "3",
  "scoring_sha256": "8dc33ad5b42ae9ef10106adc9fc7cc45659140b1de644af06380d4c5b4247674",
  "cards": [
   {
@@ -503,10 +503,10 @@
    "card": "goose2/packet-arrays",
    "slot": "p07-packet-arrays",
    "base": "e35229aaec013b5878b1445d450708ff95cf1378",
-   "revision": 1,
-   "brief_sha256": "309efff1a93720c88fd5d0108bcba455e466cec2fb7cd91f33a9c150dadcfc3a",
+   "revision": 3,
+   "brief_sha256": "f49413dce1b94da686ed7628bdc8973c8fb6dc0b1a70e4d34ba43ea655457a76",
    "cases_sha256": "c6954ac45f592ab8caf84947a36f2b051035755737ef8a838b8213dfd4b80ccc",
-   "pinned_cases_sha256": ""
+   "pinned_cases_sha256": "778c30227710ef26709f4325a367f9b0228d8d68a31fa09860adc86b33fd676f"
   },
   {
    "card": "goose2/packet-structs-and-unions",
@@ -1833,7 +1833,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-next-pin-freeze-development-source",
-  "digest": "84e0dd21438d5a0f42e5928f912c29eba6dd27cfa5f0d3ab0b277173a0c7b3e6"
+  "panel": "sprint-bench-panel-next-pin-public-ledgers-development-source",
+  "digest": "4c854dc6a37fe85143aeb89fbce0743e5bb92235d706724b6dc8acb3da9aa2e2"
  }
 }
