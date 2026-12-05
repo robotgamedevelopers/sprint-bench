@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-3",
- "digest": "d99a051883a8378ee7bb2719abd609c4484945738b35db85b339d0bf37cffc7f",
+ "digest": "91dbc4505134d02f3ea4bd99f33f9f779ed37912b762ba6e4b735d6c516f66da",
  "version": "3",
  "scoring_sha256": "e5367bc69033b06a2dc8360c38f3806d671a3de7867bc006b9ab7fec5553c388",
  "cards": [
@@ -1580,10 +1580,10 @@
    "card": "rust2/table-scalars",
    "slot": "t01-table-scalars",
    "base": "1b6f9ddd667ab15fa2893955b385b3b92713c33a",
-   "revision": 6,
+   "revision": 7,
    "brief_sha256": "3fdacf98d42d7af5fe39843a41e428805f528c92e9896a3e4a7d13c623533833",
-   "cases_sha256": "dff7edb437359ec1026d7a6c7b3f3f93dd1fb56e5264045accdf32f0f4dcb0fc",
-   "pinned_cases_sha256": "dff7edb437359ec1026d7a6c7b3f3f93dd1fb56e5264045accdf32f0f4dcb0fc"
+   "cases_sha256": "e7aeeeca899e2b4684931eeee04d9bd625cec109642ac5d3cf1567bbe88c7e41",
+   "pinned_cases_sha256": "e7aeeeca899e2b4684931eeee04d9bd625cec109642ac5d3cf1567bbe88c7e41"
   },
   {
    "card": "rust2/table-strings-and-bytes",
