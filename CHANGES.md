@@ -14,6 +14,47 @@ card.
 Results are identified by panel digest, card, revision and brief SHA-256 (the card file's bytes
 after the front matter). `VOID.tsv` is the same void list in machine-readable form.
 
+## The Odin p03 driver observes refusal status, spare output bytes and the refused writer's state
+
+Scorer change (scoring/odin/driver.odin, the odin/ranged-integers driver); no card revision, no brief
+and no ledger change. Stella showed three implementations that each break a requirement of the brief
+and passed every case through the earlier driver: a whole-packet decode or encode that refuses with
+the wrong status (the driver printed only the status it expected, so `range` from a decode or `wire`
+from an encode read as success), an encode that changes the caller's bytes past the length it returns,
+and a refused cursor write that changes the writer's pending scratch word without advancing its bit
+count. The driver now prints every refusal by its own name, prefills `out` up to its capacity with a
+position-varying sentinel and replies `changed bytes after output` when a byte past the returned length
+differs, and on a refused write compares the whole writer (bit count, scratch word, scratch bits, word
+index) and its storage with their state before the call. Each is a completed reply that differs from the
+expected one: a named mismatch, never a hold. A returned length past the buffer stays `solver_wrong_shape`;
+a bounds trap stays a hold. A result on odin/ranged-integers that passed under the earlier scorer is
+not a pass under this one until re-run; no other card uses this driver.
+
+## A caught solver fault keeps its red kind in the result
+
+Scorer change; no card revision, no brief and no ledger change, so no result is voided by it. The
+referee's red witness `case-N: mismatch (solver_exception)` (or `solver_wrong_shape`) was classified
+`unknown` in the result's `referee_red_kind`, so the counting rule and the bench summary did not name
+it a mismatch although the verdict and witness were right. It is now `mismatch`, its reason kept in the
+witness (`referee_case`); any other parenthesised reason still names nothing. Verdicts are unchanged.
+
+## A solver failure the trusted driver catches is a named mismatch
+
+Scorer change; no card revision and no ledger change. A driver that called the solver and caught it
+failing (it threw, raised or panicked where the language lets the driver recover, or it returned a
+value or status its contract never allows) used to exit with no reply, which the scorer held as
+missing output. That is a completed observation of wrong behaviour, not process loss: the driver now
+replies `{"ok": false, "reason": "solver_exception"}` or `"solver_wrong_shape"` (behind
+`tools/line_bridge.py`, `refuse solver_exception` / `refuse solver_wrong_shape`, passed on as that
+record for every slot), and `tools/compare_cases.py` scores it red, `mismatch (solver_exception)`.
+No ledger may expect either reason. A driver or harness failure before the solver is called, a
+signal, and a runtime abort the language cannot recover (Goose, Lobster, C, Zig and Odin panics,
+GDScript script errors) are unchanged holds. Covered: js2, python2, lua2, moo2, rust2, go2, java2,
+csharp2 (exceptions and wrong shapes); cpp2 (exceptions); c2, goose2, lobster2, zig, odin (wrong
+shapes; a Zig slot `run` error); the Lua and Moo hook observers. A BASE that used to hold because it
+throws (python2 and the other raising stubs) is now red at the referee. References' replies are
+unchanged byte for byte.
+
 ## Next pin: a panel row names the ledger its card declares
 
 Scorer and panel change; no card revision, no brief and no ledger change, so no result is voided by it.
@@ -575,3 +616,91 @@ The native referee now observes exact packet-end status codes, decoded bit count
 The previous six cases used one packet layout and merged three distinct end-of-packet refusal names. Revision 2 tests other layouts, exact refusal names and the rendered template helpers. It specifies the helper signatures so a fresh implementation has the same call contract as the grader. All outcomes on Go integer-bits revision 1 are superseded.
 
 Go integer bits revision 3 corrects the explanation of a negative signed value and of partial progress during a failed wide-field read. The callable interfaces and observations are identical to revision 2. Receipts continue to identify their original brief revision.
+
+## Rust table strings and bytes, revision 3
+
+Revision 3 checks the returned decode bit count, unknown-field framing and stored types in the Note codec. It replaces revision 2 and voids its results. The Rust trial reports a caught solver panic as a solver exception.
+
+## Odin ranged integers, revision 3
+
+The revision-2 case ledger (bafd2e2f) was published by mistake. Revision 3 pins a fresh ledger of 68 cases (e3dbcbf1), kept with the private referee, that covers the same classes with new values and shares no request with any ledger of this slot ever published. The brief and the driver are unchanged. It replaces revision 2 and voids its results. See `perfection/changes/odin-p03-ranged-int.md`.
+
+## Go constants, enums and flags, revision 3
+
+Revision 3 names the two template helpers' signatures and adds a rendered template call surface: the referee now builds the slot's `.go.tmpl` with the shared runtime and its own trusted driver (`scoring/go2/driver_p01_template.go`) and grades template rows in a fresh private ledger (pinned by `cases_sha256`), so a template left at the BASE stub is red. A template helper that panics is a named mismatch (`solver_exception`). It carries revision 2's ledger rows and section corrections, replaces revisions 1 and 2 and voids their results. See `perfection/changes/go2-p01-const-enum-flags.md`.
+
+## Lobster table-scalars revision 4
+
+The external grader checks every returned scalar and both native bit counts. Revision 3 outcomes are void across models. The private case digest identifies the revised expectations.
+
+## Lobster table-scalars revision 5
+
+The reader must consume every trailer field ID in first-use order, including unknown fields. The revised reference and ledger exercise lawful field reordering and both damaged-frame refusals. Revision 4 outcomes are void across models.
+
+## Lobster table-scalars revision 6
+
+The grader compiles two checked Pilot declarations through the submission’s generator. The brief defines exact byte consumption, field-ID validation, unknown integer and bool handling, and separate read and write range refusals. Previous grades apply to their original revisions.
+
+## Lobster table-scalars revision 7
+
+The all-default encoding shown in the public brief now belongs to calibration. A fresh partial-elision encoding replaces it in the scored set. The task and the two compiled layouts are unchanged. Revision 6 receipts remain bound to revision 6.
+
+## Lobster table-scalars revision 8
+
+The public gate now compiles and runs the module returned by the generator for both public declarations with the same application files available to the referee. The BASE helper’s implicit wire.lobster is excluded. Prior attempts remain bound to their original revision.
+
+On this pin the card moves from revision 2 to revision 8, with the r8 grader: the Lobster trial builds the submission's generator, compiles the module it returns for the primary and the alternate declaration, and reads the full native result vector and bit count. Revisions 3 to 7 were never pinned here. The revision-8 ledger (9d821a1f) stays with the private referee.
+
+## GDScript table-blobs revision 8
+
+On this pin the card moves from revision 1 to revision 8. Lengths are parsed within the input before their payload is read. The generated Carrier is graded on small declarations with blob and optional uint32 fields through the real compiler: a fresh save elides null blobs, a reload and resave keeps a populated uint32, a loaded blob is observable, and a uint32 followed by one final blob is saved after an edit or from another loaded table. The Catalog contract states single-owner blobs, node-directory framing, unknown scalar kinds, narrowing, held kind numbers, body terminators and pre-order node numbering. The grader runs the generated-Carrier checks through `scoring/tools/gd_t05.py`. The revision-8 ledger (ac6f795e, 247 cases) stays with the private referee. The proven line now says the unmodified BASE tree fails the public gate and the referee records a failure or a missing-output hold. Results on revision 1 are void.
+
+## Lobster2 table strings and bytes, revision 4
+
+Revision 4 distinguishes damaged framing, incompatible kinds and unsupported file forms. The grader compares the returned bit count on both encode and decode. Results on revision 3 are void across models. The card pins its revised private ledger.
+
+## Lobster2 table strings and bytes, revision 5
+
+The brief now specifies first-use ordering and the element-kind domain inside a bytes field. The revision binds new checks for skipped integer fields, later known data and the bit counts returned by the codec.
+
+## Lobster2 table strings and bytes, revision 6
+
+Structural text validation also applies to unknown fields. A valid unknown string can be longer than the declared Note title.
+
+## Lobster2 table strings and bytes, revision 7
+
+Invalid directory order, repeated IDs and wrong field kinds are checked independently. A multiply invalid packet may return any applicable refusal. Both native functions retain their returned bit counts.
+
+## Lobster2 table strings and bytes, revision 8
+
+Qualifies repeated and out-of-range directory references, short-input conformance and standalone native compilation.
+
+## Lobster2 table strings and bytes, revision 9
+
+Checks declared bounds on narrow signed integers after widening, and title bounds measured in UTF-8 bytes on read and write.
+
+On this pin the card moves from revision 2 to revision 9, with the bit-aware Lobster driver (every refusal named by its own status, the decode bit count returned) and the seven public conformance checks (case-public-0 to case-public-6) that run after the ledger and hook cases on every run, counted apart from the ledger. Revisions 3 to 8 were never pinned here. The revision-9 ledger (0783c6a1, 290 cases) stays with the private referee.
+
+## Go ranged integers, revision 2
+
+Revision 2 names the template helpers' signatures and adds a rendered template call surface: the referee now builds the slot's `.go.tmpl` with the shared runtime and its own trusted driver (`scoring/go2/driver_p03_template.go`) and grades template rows in a fresh private ledger (pinned by `cases_sha256`), so a template left at the BASE stub is red. A template helper that panics is a named mismatch (`solver_exception`). It replaces the earlier revisions and voids their results. See `perfection/changes/go2-p03-ranged-int.md`.
+
+## Go floats and compressed floats, revision 2
+
+Revision 2 names the template helpers' signatures and adds a rendered template call surface: the referee now builds the slot's `.go.tmpl` with the shared runtime and its own trusted driver (`scoring/go2/driver_p04_template.go`) and grades template rows in a fresh private ledger (pinned by `cases_sha256`), so a template left at the BASE stub is red. A template helper that panics is a named mismatch (`solver_exception`). It replaces the earlier revisions and voids their results. See `perfection/changes/go2-p04-floats-compressed.md`.
+
+## Go 128-bit integers and fixed point, revision 4
+
+Revision 4 names the template helpers' signatures and adds a rendered template call surface: the referee now builds the slot's `.go.tmpl` with the shared runtime and its own trusted driver (`scoring/go2/driver_p05_template.go`) and grades template rows in a fresh private ledger (pinned by `cases_sha256`), so a template left at the BASE stub is red. A template helper that panics is a named mismatch (`solver_exception`). It replaces the earlier revisions and voids their results. See `perfection/changes/go2-p05-int128-fixed.md`.
+
+## Go packet structs and unions, revision 2
+
+Revision 2 names the template helpers' signatures and adds a rendered template call surface: the referee now builds the slot's `.go.tmpl` with the shared runtime and its own trusted driver (`scoring/go2/driver_p08_template.go`) and grades template rows in a fresh private ledger (pinned by `cases_sha256`), so a template left at the BASE stub is red. A template helper that panics is a named mismatch (`solver_exception`). It replaces the earlier revisions and voids their results. See `perfection/changes/go2-p08-packet-structs-unions.md`.
+
+## Go table scalars, revision 2
+
+Revision 2 names the template helpers' signatures and adds a rendered template call surface: the referee now builds the slot's `.go.tmpl` with the shared runtime and its own trusted driver (`scoring/go2/driver_t01_template.go`) and grades template rows in a fresh private ledger (pinned by `cases_sha256`), so a template left at the BASE stub is red. A template helper that panics is a named mismatch (`solver_exception`). It replaces the earlier revisions and voids their results. See `perfection/changes/go2-t01-table-scalars.md`.
+
+## Go table strings and bytes, revision 2
+
+Revision 2 names the template helpers' signatures and adds a rendered template call surface: the referee now builds the slot's `.go.tmpl` with the shared runtime and its own trusted driver (`scoring/go2/driver_t04_template.go`) and grades template rows in a fresh private ledger (pinned by `cases_sha256`), so a template left at the BASE stub is red. A template helper that panics is a named mismatch (`solver_exception`). It replaces the earlier revisions and voids their results. See `perfection/changes/go2-t04-table-strings-bytes.md`.

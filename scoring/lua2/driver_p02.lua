@@ -4,6 +4,15 @@ local function fail()
   os.exit(1)
 end
 
+-- The solver was called and failed: it raised an error, or returned a shape the contract
+-- never allows. A completed observation, one reply the scorer reads as a named mismatch
+-- (tools/compare_cases.py SOLVER_FAULTS), never a missing reply.
+local function solver_fault(kind)
+  io.write("refuse solver_" .. kind .. "\n")
+  io.flush()
+  os.exit(0)
+end
+
 local function say(line)
   io.write(line, "\n")
   io.flush()
@@ -63,7 +72,7 @@ end
 
 local function call(fn, ...)
   local r = table.pack(pcall(fn, ...))
-  if not r[1] then fail() end
+  if not r[1] then solver_fault("exception") end
   return table.unpack(r, 2, r.n)
 end
 
@@ -85,10 +94,10 @@ local function main()
   if op == "decode" then
     local kind, values = call(env.p02_decode, widths, unhex(data))
     if kind == "past_end" or kind == "nonzero_padding" or kind == "trailing_data" then return refuse(kind) end
-    if kind ~= "ok" or type(values) ~= "table" or #values ~= #widths then fail() end
+    if kind ~= "ok" or type(values) ~= "table" or #values ~= #widths then solver_fault("wrong_shape") end
     local out = {}
     for i = 1, #widths do
-      if not isint(values[i]) then fail() end
+      if not isint(values[i]) then solver_fault("wrong_shape") end
       out[i] = u64str(values[i])
     end
     return say("ok " .. table.concat(out, " "))
@@ -102,7 +111,7 @@ local function main()
     if #values ~= #widths then fail() end
     local kind, hex, bits = call(env.p02_encode, widths, values)
     if kind == "invalid_value" then return refuse("invalid_value") end
-    if kind ~= "ok" or not hexok(hex) or not isint(bits) or bits < 0 then fail() end
+    if kind ~= "ok" or not hexok(hex) or not isint(bits) or bits < 0 then solver_fault("wrong_shape") end
     return say("ok " .. bits .. " " .. hexarg(hex))
   end
   fail()

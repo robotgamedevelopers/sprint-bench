@@ -24,10 +24,31 @@ namespace {
 
 [[noreturn]] void die() { std::exit(1); }
 
+// The solver was called and failed: it threw, or returned a status or result of a shape its
+// contract never allows. A completed observation: one reply the scorer reads as a named
+// mismatch (tools/compare_cases.py SOLVER_FAULTS), never a missing reply. (A crash inside
+// the solver, a signal, is not recoverable: it stays a hold.)
+[[noreturn]] void solver_fault(const char *kind) {
+    std::printf("refuse solver_%s\n", kind);
+    std::exit(0);
+}
+
+[[noreturn]] void solver_wrong_shape() { solver_fault("wrong_shape"); }
+
+// The solver's call, with an exception thrown inside it caught (see solver_fault).
+template <class Call>
+auto solver_call(Call call) -> decltype(call()) {
+    try {
+        return call();
+    } catch (...) {
+        solver_fault("exception");
+    }
+}
+
 void refuse(int rc) {
     static const char *const tokens[] = {nullptr, "past_end", "nonzero_padding", "trailing_data",
         "value_out_of_range", "invalid_value", "non_finite_float", "embedded_nul", "invalid_utf8"};
-    if (rc < 1 || rc > 8) die();
+    if (rc < 1 || rc > 8) solver_wrong_shape();
     std::printf("refuse %s\n", tokens[rc]);
 }
 
@@ -108,7 +129,7 @@ int main(int argc, char **argv) {
         std::vector<unsigned char> in = unhex(argv[3]);
         std::vector<uint64_t> values(widths.size(), 0);
         int bits = -1;
-        int rc = p02_decode(widths.data(), widths.size(), in.data(), in.size(), values.data(), &bits);
+        int rc = solver_call([&] { return p02_decode(widths.data(), widths.size(), in.data(), in.size(), values.data(), &bits); });
         if (native) {
             std::printf("ok %d", rc);
             if (rc != 0) { std::puts(""); return 0; }
@@ -139,7 +160,7 @@ int main(int argc, char **argv) {
         std::vector<unsigned char> out(std::max<size_t>(cap, total / 8 + 16), native ? 0xff : 0);
         size_t nout = SIZE_MAX;
         int bits = -1;
-        int rc = p02_encode(widths.data(), widths.size(), values.data(), out.data(), (size_t)cap, &nout, &bits);
+        int rc = solver_call([&] { return p02_encode(widths.data(), widths.size(), values.data(), out.data(), (size_t)cap, &nout, &bits); });
         if (native) {
             std::printf("ok %d", rc);
             if (rc == 0) {
@@ -150,7 +171,7 @@ int main(int argc, char **argv) {
             return 0;
         }
         if (rc != 0) { refuse(rc); return 0; }
-        if (nout > out.size()) die();
+        if (nout > out.size()) solver_wrong_shape();
         std::printf("ok %d ", bits);
         put_hex(out.data(), nout);
         std::fputs("\n", stdout);

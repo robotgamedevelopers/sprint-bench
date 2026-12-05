@@ -10,6 +10,8 @@ import check
 class FailKind(unittest.TestCase):
     def test_named_kinds(self):
         self.assertEqual(check.fail_kind("referee red: mismatch at case-0004"), "mismatch")
+        self.assertEqual(check.fail_kind("referee: case-0128: mismatch (solver_exception)"), "mismatch")
+        self.assertEqual(check.fail_kind("referee: case-0128: mismatch (solver_wrong_shape)"), "mismatch")
         self.assertEqual(check.fail_kind("referee red: malformed-reply at case-0002"), "malformed-reply")
         self.assertEqual(check.fail_kind("gate build error: the candidate does not compile"), "build-error")
         self.assertEqual(check.fail_kind("referee red: case exited 7"), "case-exit")

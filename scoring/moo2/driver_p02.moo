@@ -7,6 +7,14 @@ local function die()
 	error("transport", 0)
 end
 
+-- The solver was called and failed: it raised an error, or returned a shape the contract
+-- never allows. A completed observation: the one reply the scorer reads as a named
+-- mismatch (tools/compare_cases.py SOLVER_FAULTS), never a missing reply. The caller
+-- returns right after it.
+local function solver_fault(kind)
+	print("refuse solver_" .. kind)
+end
+
 local function hexv(c)
 	if c >= 48 and c <= 57 then
 		return c - 48
@@ -88,18 +96,21 @@ if op == "decode" then
 	local raw = unhex(data)
 	local ok, a, b = pcall(mod.decode, widths, raw)
 	if not ok then
-		die()
+		solver_fault("exception")
+		return
 	end
 	if (a == "past_end" or a == "trailing_data" or a == "nonzero_padding") and b == nil then
 		print("refuse " .. a)
 		return
 	end
 	if type(a) ~= "table" or #a ~= #widths then
-		die()
+		solver_fault("wrong_shape")
+		return
 	end
 	for i = 1, #a do
 		if not is_dec(a[i]) then
-			die()
+			solver_fault("wrong_shape")
+			return
 		end
 	end
 	print("ok " .. table.concat(a, " "))
@@ -113,14 +124,16 @@ if op == "encode" then
 	end
 	local ok, a, b = pcall(mod.encode, widths, values)
 	if not ok then
-		die()
+		solver_fault("exception")
+		return
 	end
 	if a == "invalid_value" and b == nil then
 		print("refuse invalid_value")
 		return
 	end
 	if type(a) ~= "string" or type(b) ~= "number" or b ~= math.floor(b) or b < 0 or #a ~= (b + 7) // 8 then
-		die()
+		solver_fault("wrong_shape")
+		return
 	end
 	print(string.format("ok %d %s", b, tohex(a)))
 	return
