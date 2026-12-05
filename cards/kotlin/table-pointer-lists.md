@@ -4,8 +4,8 @@ feature: table pointer lists
 slot: t09-table-pointer-lists
 base: 6fdf1beabd6d540e61db226adebfa034dd6805fd
 schema: https://github.com/mas-bandwidth/schema
-revision: 3
-cases_sha256: b66cdcb243141cbc128b54bef89e8e621f036773ccb9f4f4ce7e09ca219ec719
+revision: 4
+cases_sha256: 192476c33f767b456f68026c0f005e93925b323e9691ca9b9b0365cc2325cbae
 canary: sprint-cards-523c54cf-26a7-4497-a782-42a61727ca86
 proven: A card counts as proven when its public gate (DONE-WHEN) and the referee both fail on the unmodified BASE tree, and a genuine implementation written from this brief alone makes both pass. The bodies of proven cards are published unchanged.
 ---
