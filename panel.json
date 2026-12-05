@@ -1,8 +1,8 @@
 {
  "panel": "sprint-bench-panel-next-pin-ready-incoming-corpus-r2",
- "digest": "9ac595a9d5bd9ce98016f518262495d8f2ae3ffe05915fff143e77e0d0271816",
+ "digest": "1937446bf33acde37c55e8355b6148193491508089fd997bd3b58bebb612f35a",
  "version": "next-pin-ready-incoming-corpus-r2",
- "scoring_sha256": "8d755c2b18ae5ed264219cf9ae78aca9a77ba86f75a897f9612f675e4402ee6e",
+ "scoring_sha256": "df8f8ba4a395acc6fdb70526b10eadd5a7262a20f201254a38b7cc8b68696c03",
  "cards": [
   {
    "card": "c2/128-bit-integers-and-fixed-point",
