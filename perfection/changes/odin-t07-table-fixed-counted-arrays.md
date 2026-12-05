@@ -74,3 +74,28 @@ SPEC-TABLES at BASE, and the format's reference implementation at the head of th
 repository; for the emitter rows, the checker's IR of the new unit. Through the scorer:
 BASE is fail; a reference implementation is pass on every case; the earlier hand mutants are
 fail with a named case. The receipts are kept with the private referee.
+
+## odin/table-fixed-and-counted-arrays: revision 4
+
+**Root cause.** Review found two emitters that passed every case. One read only the first source
+file of a unit, which passed because the referee's second unit was one file. The other added a
+spurious element to `array_shapes`, which passed because the referee looked elements up one at a
+time.
+
+**The fix.**
+- Brief: the referee's own unit is declared across more than one source file, and the referee
+  reads every element of `array_shapes`.
+- Driver (`scoring/odin/t07/`): the second unit gains a second source file, `Annex.schema`. A
+  `describe` request with an empty input lists the whole of `array_shapes` (the element count
+  and each element by table and field).
+- Ledger: the private ledger gains rows for the new file's tables and a whole-list row for each
+  unit. The ledger is still fresh.
+
+**What it voids.** Every result for odin/table-fixed-and-counted-arrays on revision 3.
+
+**Proof.** Every new expected value was derived twice, and the two derivations agree. For the
+runtime rows they are a codec written from SPEC-TABLES at BASE and the format's reference
+implementation at the head of the schema repository; for the emitter rows they are the schema
+text and the checker's IR. Through the scorer: BASE is fail, a reference implementation is pass,
+and a mutant reproducing each finding is fail with a named case. The receipts are kept with the
+private referee.

@@ -13,9 +13,10 @@ cd "$work/slot"
 ODIN_CLANG_PATH=/usr/bin/clang odin build main -out:"$artifact/driver" \
     -extra-linker-flags:--ld-path=/usr/bin/ld
 
-# The emitter: the pilot unit of the checkout and a second unit.
+# The emitter: the pilot unit of the checkout and a second unit of two source files.
 printf '%s' "$2" > "$repo/t07emit/main.go"
 printf '%s' "$3" > "$work/depot/Depot.schema"
+printf '%s' "$6" > "$work/depot/Annex.schema"
 cd "$repo"
 go build -tags schema_leg_odin -o "$work/emit" ./t07emit
 # Each unit's emitted file is its own package, read by its own describe build.

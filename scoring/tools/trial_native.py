@@ -52,7 +52,7 @@ def recipe(lang, slot, root):
         template = (root / "odin" / "native-main.odin.in").read_text(encoding="utf-8")
         main = template.replace("run_SLOT", "run_t07")
         texts = [(adapter / name).read_text(encoding="utf-8")
-                 for name in ("emit.go.txt", "Depot.schema", "describe.odin", "launch.py")]
+                 for name in ("emit.go.txt", "Depot.schema", "describe.odin", "launch.py", "Annex.schema")]
         build = ["/bin/sh", "-c", (adapter / "build.sh").read_text(encoding="utf-8"),
                  "odin-t07-build", main, *texts]
         return build, ["/bin/sh", "-c", "exec /usr/bin/python3 -I ./.trial-native/launch.py"]

@@ -20,7 +20,7 @@ class OdinT07Recipe(unittest.TestCase):
         adapter = HERE / "odin" / "t07"
         self.assertEqual(build[2], (adapter / "build.sh").read_text(encoding="utf-8"))
         self.assertIn("rt.run_t07()", build[4])
-        for i, name in enumerate(("emit.go.txt", "Depot.schema", "describe.odin", "launch.py")):
+        for i, name in enumerate(("emit.go.txt", "Depot.schema", "describe.odin", "launch.py", "Annex.schema")):
             self.assertEqual(build[5 + i], (adapter / name).read_text(encoding="utf-8"))
         self.assertIn("launch.py", launch[-1])
 

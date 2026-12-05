@@ -1,0 +1,16 @@
+// The second source file of the emitter's second unit: more tables of the
+// same package, so the unit's tables span two files.
+package t07shape
+
+table Quay
+{
+    berths [4..7]int32
+    tide   int8
+    cranes [6]uint16
+}
+
+table Dock
+{
+    lanes [..9]uint64
+    level int16 = 2
+}

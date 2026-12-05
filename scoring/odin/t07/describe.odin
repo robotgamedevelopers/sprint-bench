@@ -1,4 +1,5 @@
-// Reads one array shape out of the emitted declarations of one unit. The
+// Reads one array shape, or lists every element of array_shapes, out of the
+// emitted declarations of one unit. The
 // build compiles it once per unit, with that unit's emitted file in ../unit.
 package main
 
@@ -26,6 +27,13 @@ look :: proc(table, field: string) -> (f: Found) {
 }
 
 main :: proc() {
+	if len(os.args) == 1 {
+		// Every element of array_shapes, one line each, in its order.
+		for s in arrays.array_shapes {
+			fmt.printf("S\t%s\t%s\t%d\t%d\t%v\n", s.table, s.field, s.min, s.max, s.fixed)
+		}
+		return
+	}
 	if len(os.args) != 3 {
 		os.exit(2)
 	}
