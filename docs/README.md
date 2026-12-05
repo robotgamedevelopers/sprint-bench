@@ -55,6 +55,22 @@ routed one, and it refuses more than 6 cards of one language in `cards/`.
 without moving, and `--move CARD FOLDER` moves one card by hand. Then run
 `python3 scoring/panel.py write <version>`.
 
+## Card identity
+
+One problem has at most one installed card per language, across `cards/`,
+`extra/` and `incoming/` together. Beside every card is
+`<card>.identity.json` (`card-identity/1`: `problem_key`, `language`,
+`revision`, `aliases`, `port_of`, `source_ids`). The card's `.md` is never
+rewritten for it, because legacy front matter is pinned by digest. The key
+comes from the card's own upstream id: `humaneval:159`,
+`codeforces:1131A` (alias `codecontests:1131-a-sea-battle`),
+`exercism:<slug>`, `fixed:atan2`, `policy:<name>`, and `schema:<slot>` for
+schema cards. `scoring/identity.py check` reports duplicates, sidecars that
+contradict the card's upstream id or `scoring/identity-crosswalk.tsv`, and
+stale revisions. `route.py` and `corpus_card.py import` refuse on any of
+these before they change anything. Revision is part of a result's identity,
+but only one revision of a problem in a language is installed at a time.
+
 ## Corpus cards
 
 A corpus card is exported by sprint-corpus's cardgen (a problem record, a

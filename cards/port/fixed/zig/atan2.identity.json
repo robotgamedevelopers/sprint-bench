@@ -1,0 +1,12 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "fixed:atan2",
+ "language": "zig",
+ "revision": 3,
+ "aliases": [],
+ "port_of": null,
+ "source_ids": [
+  "fixed/atan2",
+  "port/fixed/atan2"
+ ]
+}

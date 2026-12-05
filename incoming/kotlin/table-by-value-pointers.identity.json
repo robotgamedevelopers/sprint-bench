@@ -1,0 +1,11 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "schema:t06-table-by-value-pointers",
+ "language": "kotlin",
+ "revision": 2,
+ "aliases": [],
+ "port_of": null,
+ "source_ids": [
+  "mas-bandwidth/schema@6fdf1beabd6d540e61db226adebfa034dd6805fd"
+ ]
+}

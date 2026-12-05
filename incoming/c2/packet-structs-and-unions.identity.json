@@ -1,0 +1,11 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "schema:p08-packet-structs-unions",
+ "language": "c",
+ "revision": 1,
+ "aliases": [],
+ "port_of": null,
+ "source_ids": [
+  "mas-bandwidth/schema@c8552ba62114ae951e3d9f789f5c688995c6f3bc"
+ ]
+}

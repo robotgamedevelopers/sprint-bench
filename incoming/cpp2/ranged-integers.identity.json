@@ -1,0 +1,11 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "schema:p03-ranged-int",
+ "language": "cpp",
+ "revision": 1,
+ "aliases": [],
+ "port_of": null,
+ "source_ids": [
+  "mas-bandwidth/schema@5baf8fcae1c28b7c8f68ef4ba5a4588145741f69"
+ ]
+}

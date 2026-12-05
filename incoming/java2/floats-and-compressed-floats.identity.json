@@ -1,0 +1,11 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "schema:p04-floats-compressed",
+ "language": "java",
+ "revision": 1,
+ "aliases": [],
+ "port_of": null,
+ "source_ids": [
+  "mas-bandwidth/schema@70fdd43492804abd52db2d1023b802ead400d023"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "fixed:trig",
+ "language": "lua",
+ "revision": 1,
+ "aliases": [],
+ "port_of": null,
+ "source_ids": [
+  "port/fixed/trig"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "schema:p07-packet-arrays",
+ "language": "python",
+ "revision": 1,
+ "aliases": [],
+ "port_of": null,
+ "source_ids": [
+  "mas-bandwidth/schema@711a162d8021ad1486f554f8e95c0af52dabac31"
+ ]
+}
