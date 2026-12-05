@@ -4,8 +4,8 @@ feature: table scalars
 slot: t01-table-scalars
 base: 1b6f9ddd667ab15fa2893955b385b3b92713c33a
 schema: https://github.com/mas-bandwidth/schema
-revision: 7
-cases_sha256: 3fde0d7dd2844eccad064fbfe8b0ca71ed41ca2e9a38551a8e81f580d608b0ed
+revision: 8
+cases_sha256: 879a969b658ad4f5924061de0ff5558727e260399dee61b6835dcfe5c46406b4
 canary: sprint-cards-276b4dc3-a999-425f-af0a-bf4faebd921a
 proven: A card counts as proven when its public gate (DONE-WHEN) and the referee both fail on the unmodified BASE tree, and a genuine implementation written from this brief alone makes both pass. The bodies of proven cards are published unchanged.
 ---
@@ -60,7 +60,7 @@ Assert every field value, the bit count and the bytes in both directions; a test
 
 ## REFUSALS AND NEGATIVE CONTROL
 
-Exercise the codec in the two named Go tests, including both endpoints of a field range and a value immediately outside it. The reader resolves each entry through the id table, including fields it skips. Skip a well-framed undeclared integer field, including its payload, and continue with the following known fields. Accept known entries in any writer order. On encode, emit this schema’s non-default fields in declaration order. Undeclared fields have no argument in the encode API. Default any known field that is absent. In the negative control change the id of a present, non-default field into an undeclared id; decoding still succeeds and that field takes its default. The unchanged packet retains its original value.
+Exercise the codec in the two named Go tests, including both endpoints of a field range and a value immediately outside it. The reader resolves each entry through the id table, including fields it skips. Skip a well-framed undeclared integer field, including its payload, and continue with the following known fields. Accept known entries in any writer order, and accept a known field written explicitly at its default value, at its declared kind or a lawful narrower one: only the writer elides defaults. On encode, emit this schema’s non-default fields in declaration order. Undeclared fields have no argument in the encode API. Default any known field that is absent. In the negative control change the id of a present, non-default field into an undeclared id; decoding still succeeds and that field takes its default. The unchanged packet retains its original value.
 
 The following names form the Rust slot's observable contract. For single-fault inputs:
 
