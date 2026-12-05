@@ -4,6 +4,8 @@ feature: packet structs and unions
 slot: p08-packet-structs-unions
 base: 62c698bc9e6abc31ea0cc1cc9caa978d88577beb
 schema: https://github.com/mas-bandwidth/schema
+revision: 2
+cases_sha256: PENDING
 canary: sprint-cards-a28ffa56-9f58-471d-adb5-ee54f5077b71
 proven: A card counts as proven when its public gate (DONE-WHEN) and the referee both fail on the unmodified BASE tree, and a genuine implementation written from this brief alone makes both pass. The bodies of proven cards are published unchanged.
 ---
@@ -44,7 +46,10 @@ A whole packet ends per §3 (`END`, finished once, after the tail): a whole byte
 
 ## THE TASK
 
-1. Template: in `internal/codegen/go2/runtime/slot_p08-packet-structs-unions.go.tmpl`, add `p08`-prefixed helpers over `*BitWriter` / `*BitReader` that write and read both layouts. Writes that fail a field's domain (a LEAD of 32, an A of 2048 on the taken side, a TAG of 3 on encode, an arm past its width, a TAIL past its width) return `*InvalidValue` before writing. A decode TAG of 3 returns `*Refused` at the tag, and a short field returns `*Refused` without decoding further. `PutValue` masks and `PutBits` panics outside [1,32], so the helpers check widths and domains themselves and use `PutValue`/`GetValue` (never a width of 0 or above 64).
+1. Template: in `internal/codegen/go2/runtime/slot_p08-packet-structs-unions.go.tmpl`, add `p08`-prefixed helpers over `*BitWriter` / `*BitReader` that write and read both layouts, with exactly these signatures:
+   - `func p08WriteArmsDisagree(w *BitWriter, lead uint64, flag bool, a, b, tail uint64) error` and `func p08ReadArmsDisagree(r *BitReader) (lead uint64, flag bool, a, b, tail uint64, err error)` for `ArmsDisagree` (the untaken side reads back as 0);
+   - `func p08WriteHoldsUneven(w *BitWriter, lead, tag, arm, tail uint64) error` and `func p08ReadHoldsUneven(r *BitReader) (lead, tag, arm, tail uint64, err error)` for `HoldsUneven` (ARM is 0 for TAG 0).
+   Writes that fail a field's domain (a LEAD of 32, an A of 2048 on the taken side, a TAG of 3 on encode, an arm past its width, a TAIL past its width) return `*InvalidValue` before writing. A decode TAG of 3 returns `&Refused{Reason: "value_out_of_range"}` at the tag (the reader has consumed exactly LEAD and TAG), and a short field returns `&Refused{Reason: "past_end"}` without decoding further. A read helper reads the fields; it may run the packet-end check itself (refusing as `&Refused{Reason: "trailing_data"}` or `&Refused{Reason: "nonzero_padding"}`) or leave it to the shared `(*BitReader).Finish`, which the caller runs after a successful read either way. `PutValue` masks and `PutBits` panics outside [1,32], so the helpers check widths and domains themselves and use `PutValue`/`GetValue` (never a width of 0 or above 64).
 2. Standalone: create `internal/codegen/go2/runtime/slot_p08-packet-structs-unions.go` with `func run` below. It cannot import the template or the shared runtime, so it carries its own bit cursor. Repeat the same rules. Every package-level name other than `run` starts with `p08`.
 3. Tests: replace both stubs in `internal/codegen/go2/slot_p08-packet-structs-unions_test.go`. Use `go2run(t, pkg, generated, testSrc)` from `foundation_test.go` (`module go2test`, `go 1.26`, rendered `runtime.go`, every rendered slot template, 60-second `go test -count=1 ./...`). Pass `nil` for `generated` and drive the template helpers from `testSrc` (`package <pkg>`). Also copy the standalone file plus a `package main` `_test.go` into a module in `t.TempDir()` (`go.mod`: `module trial`, `go 1.26`) and run `go test -count=1 ./...` there (`exec.CommandContext`, timeout, inherited environment, `cmd.Dir` set). Keep `t.Parallel()`. No network. Both tests fail at base and pass only through this slot's codec. Assert every field value, the bit count and the bytes in both directions.
 
@@ -78,10 +83,17 @@ Every refusal is named by the trial surface's own tokens: `past_end` (a short fi
 
 ## TRIAL DRIVER CONTRACT (PUBLIC NATIVE CALL SURFACE).
 
-- The referee copies only `internal/codegen/go2/runtime/slot_p08-packet-structs-unions.go` next to its own `driver.go` (`package main`; it declares `main` and helpers whose names start with `trial`), writes `go.mod` (`module trial`, `go 1.26`), and builds with `CGO_ENABLED=0 GOTOOLCHAIN=local GOPROXY=off go build -o driver driver.go slot_p08-packet-structs-unions.go`. The file is `package main`, with no `func main`, no build constraint and standard-library imports only. A missing `run` fails the build. It defines `func run(tokens []string) string`.
+- The referee copies `internal/codegen/go2/runtime/slot_p08-packet-structs-unions.go` next to its own `driver.go` (`package main`; it declares `main` and helpers whose names start with `trial`), writes `go.mod` (`module trial`, `go 1.26`), and builds with `CGO_ENABLED=0 GOTOOLCHAIN=local GOPROXY=off go build -o driver driver.go slot_p08-packet-structs-unions.go`. The file is `package main`, with no `func main`, no build constraint and standard-library imports only. A missing `run` fails the build. It defines `func run(tokens []string) string`.
 - The tokens arrive as the program arguments and as the same space-separated line plus one newline on stdin. `run` returns the reply text without a newline. An empty byte string is the token `-`. Numbers are canonical decimal (no leading zero, no `+`). Hex is lowercase, two digits per byte.
 - `encode ArmsDisagree LEAD FLAG A B TAIL` returns `ok BITS HEX`; `decode ArmsDisagree HEX` returns `ok BITS LEAD FLAG A B TAIL`; `encode HoldsUneven LEAD TAG ARM TAIL` returns `ok BITS HEX`; `decode HoldsUneven HEX` returns `ok BITS LEAD TAG ARM TAIL`. BITS counts the logical packet bits before final-byte padding.
 - Return exactly those strings and do not panic. A panic, a missing function, a newline inside the reply, or any other shape fails the case.
+
+## RENDERED TEMPLATE CALL SURFACE
+
+The referee also calls the template helpers of THE TASK step 1, built apart from the standalone file (the two may repeat `p08` names). It renders `internal/codegen/go2/runtime.go.tmpl` and `internal/codegen/go2/runtime/slot_p08-packet-structs-unions.go.tmpl` with the package name `main`, exactly as `go2run` substitutes it, and builds them with its own `driver.go` (helpers named `trial...`) in one package, with CGO disabled and module downloads off. A missing helper or a signature other than the four above fails the build, and so every case. It sends the same requests as the trial driver contract above with one more token, `template`, last:
+
+- `encode`: one fresh `*BitWriter` over a 16-byte buffer, one call of `p08WriteArmsDisagree(w, LEAD, FLAG == 1, A, B, TAIL)` or `p08WriteHoldsUneven(w, LEAD, TAG, ARM, TAIL)`; on `nil` it checks `BitsWritten()` and the bytes of `Finish()`. An error must be an `*InvalidValue`, and `BitsWritten()` must still be 0.
+- `decode`: `NewBitReader` over the packet, one call of `p08ReadArmsDisagree(r)` or `p08ReadHoldsUneven(r)`; on `nil` it checks every returned field and `BitsRead()`, then runs `Finish()` (a failed END is `trailing_data` when a whole byte is left, else `nonzero_padding`). An error must be a `*Refused` whose `Reason` is the token the rules assign (`value_out_of_range`, `past_end`, `trailing_data` or `nonzero_padding`); after `value_out_of_range`, `BitsRead()` must be 7.
 
 ## PUBLIC TEXT
 
