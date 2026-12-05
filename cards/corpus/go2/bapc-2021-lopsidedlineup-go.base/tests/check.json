@@ -1,0 +1,60 @@
+{
+ "canary": "sprint-corpus-44570f7c-7934-4f15-9110-bf62b3489e3f",
+ "language": "go",
+ "toolchain": [
+  {
+   "cmd": [
+    "go",
+    "env",
+    "GOVERSION"
+   ],
+   "pattern": "go(\\d+\\.\\d+(?:\\.\\d+)?)",
+   "min": "1.26"
+  }
+ ],
+ "env": {
+  "CGO_ENABLED": "0",
+  "GOTOOLCHAIN": "local",
+  "GOPROXY": "off",
+  "GOFLAGS": "-mod=mod -buildvcs=false",
+  "GOWORK": "off",
+  "GOSUMDB": "off"
+ },
+ "build": [
+  [
+   "go",
+   "build",
+   "-o",
+   "tests/main.bin",
+   "."
+  ]
+ ],
+ "run": [
+  "tests/main.bin"
+ ],
+ "interface": {
+  "kind": "stdio",
+  "compare": "tokens_casefold",
+  "checker": null,
+  "limits": {
+   "time_ms": 2000
+  }
+ },
+ "cases": [
+  {
+   "id": "s-sample-equal",
+   "stdin": "6\n0 4 -6 2 3 -3\n4 0 2 -6 0 0\n-6 2 0 0 2 2\n2 -6 0 0 -1 5\n3 0 2 -1 0 -4\n-3 0 2 5 -4 0\n",
+   "expected": {
+    "stdout": "0\n"
+   }
+  },
+  {
+   "id": "s-sample-small",
+   "stdin": "4\n0 1 2 2\n1 0 8 -3\n2 8 0 5\n2 -3 5 0\n",
+   "expected": {
+    "stdout": "6\n"
+   }
+  }
+ ],
+ "time_factor": 1.5
+}
