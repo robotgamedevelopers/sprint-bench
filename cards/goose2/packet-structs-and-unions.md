@@ -4,8 +4,8 @@ feature: packet structs and unions
 slot: p08-packet-structs-unions
 base: e35229aaec013b5878b1445d450708ff95cf1378
 schema: https://github.com/mas-bandwidth/schema
-revision: 4
-cases_sha256: db835ad9fb9f435c9d4ea1a185ad0465fa713ae1ee1ff2130ce8e6c59e7af581
+revision: 5
+cases_sha256: 02587799d7c34e26d679643b6fbeb0dff9c81e312e33e4380408f9d03476ecc2
 canary: sprint-cards-d1fabb69-0ebb-484f-a79c-b5a9885d936c
 proven: A card counts as proven when its public gate (DONE-WHEN) and the referee both fail on the unmodified BASE tree, and a genuine implementation written from this brief alone makes both pass. The bodies of proven cards are published unchanged.
 ---
@@ -61,7 +61,7 @@ Refusals: this card's tokens are `past_end` (a short field), `value_out_of_range
 Tests, in `internal/codegen/goose2/slot_p08-packet-structs-unions_test.go`:
 
 - `TestSlot_Goose2_P08PacketStructsUnions`:
-  - Compile the slot file alone exactly as the trial driver does: pass its text as `p08.goose` beside a `main.goose` that starts with `import .p08;` and does not import `goose2`, and run it with `goose2run`. Also run `goose check` on the slot file in an empty `t.TempDir()` with the binary `goose2run` uses (`GOOSE`, else `goose` on PATH, else `$GOOSE`) and require it to succeed.
+  - Compile the slot file alone exactly as the trial driver does: pass its text as `p08.goose` beside a `main.goose` that starts with `import .p08;` and does not import `goose2`, and run it with `goose2run`. Also run `goose check` on the slot file in an empty `t.TempDir()` with the binary `gooseBinary(t)` (`foundation_test.go`) returns and require it to succeed.
   - Assert every field value, the bit count and the bytes in both directions against the public vectors: `encode ArmsDisagree 21 0 1234 5 99` is `ok 16 55c7`; `encode ArmsDisagree 21 1 1234 5 99` is `ok 24 b534c7`; `encode HoldsUneven 21 0 0 1500` is `ok 18 15ee02`; `encode HoldsUneven 21 1 5 1500` is `ok 21 b57217`; `encode HoldsUneven 21 2 123456789012 1500` is `ok 55 550a8d4c5fce5d`; each decode returns the same fields with the untaken `ArmsDisagree` side read back as zero. Then the refusals by status code (table above): a bad union tag (`value_out_of_range`, decoding stops at the tag), a short field (`past_end`), a trailing whole byte (`trailing_data`, taking precedence over nonzero final-byte padding), nonzero terminal padding (`nonzero_padding`), and out-of-domain writer arguments (`invalid_value`: a LEAD of 32, an A of 2048 on the taken side, a TAG of 3 on encode, an arm past its width, a TAIL past its width). Print every verdict, refusals included, and assert the markers on the Go side.
 - `TestSlot_Goose2_P08PacketStructsUnionsNegativeControl`: take the valid wide packet `550a8d4c5fce5d` in memory, drop its last byte, and require the read to refuse as `past_end`, while the unmodified packet read the same way succeeds. Never modify a checked-in fixture.
 

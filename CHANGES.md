@@ -550,3 +550,7 @@ The brief specifies active versus inactive argument widths and preservation of c
 ### Goose packet structs and unions revision 4
 
 The referee checks empty input and terminal padding with caller-owned output already present. The contract and native driver are unchanged. Grades on revision 3 remain associated with revision 3.
+
+### Goose packet structs and unions revision 5
+
+The referee checks the in-domain maximum of every `ArmsDisagree` field (LEAD 31, A 2047, B 7, TAIL 127) on encode and decode. The brief names the `goose check` binary as the one `gooseBinary(t)` in `foundation_test.go` returns. The contract and native driver are unchanged. Grades on revision 4 remain associated with revision 4.
