@@ -1,8 +1,8 @@
 {
  "panel": "sprint-bench-panel-next-pin-public-ledgers-development-source",
- "digest": "4c854dc6a37fe85143aeb89fbce0743e5bb92235d706724b6dc8acb3da9aa2e2",
+ "digest": "66b369879f2b3681f98f53c0638dd86e4b87eb20e0c55bc4615d7b353b9b09d6",
  "version": "next-pin-public-ledgers-development-source",
- "scoring_sha256": "8dc33ad5b42ae9ef10106adc9fc7cc45659140b1de644af06380d4c5b4247674",
+ "scoring_sha256": "4b0afff6dc5f34df2eaf8a5853f2d503fefb4de32f7f43a98a86df30cb2a3ed3",
  "cards": [
   {
    "card": "c2/128-bit-integers-and-fixed-point",
