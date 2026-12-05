@@ -1,8 +1,8 @@
 {
  "panel": "sprint-bench-panel-next-pin-odin-p03-drivers",
- "digest": "6b90df0e5387d79d0e96335e6e1d8fceb6410ef22a06e5a939ef0845edca9202",
+ "digest": "5fdfb61bba3440533417abe80bde75cff8fb572230c921d0bd6788a6b6244729",
  "version": "next-pin-odin-p03-drivers",
- "scoring_sha256": "504cbd141b4ecc20b628dc97671513e397b2d4d36610a5f3a00ab576e1793060",
+ "scoring_sha256": "3924e482e178b47b1c979b30da6b0232371ab38aec1cb850c1c3cc611c5a2a61",
  "cards": [
   {
    "card": "c2/128-bit-integers-and-fixed-point",
@@ -386,10 +386,10 @@
    "card": "go2/constants-enums-and-flags",
    "slot": "p01-const-enum-flags",
    "base": "62c698bc9e6abc31ea0cc1cc9caa978d88577beb",
-   "revision": 1,
-   "brief_sha256": "718bdcdd231e8e8d49eb96886fb3e5da33b2535023757ca09c0cf7c4ded0b67b",
-   "cases_sha256": "1e182d930748924d2fc6d7bed1c16d3df43232c1c4a277a691b53c5080aabae3",
-   "pinned_cases_sha256": ""
+   "revision": 3,
+   "brief_sha256": "7f1c73e8593027b0a6b7bb1360f8094cd0753b2a95f508823e44c4fa7bf516d3",
+   "cases_sha256": "5369e8beae9ae98963ee670a9d1b0aadfb4b3182ff3c08b61192cde86a9ac68f",
+   "pinned_cases_sha256": "5369e8beae9ae98963ee670a9d1b0aadfb4b3182ff3c08b61192cde86a9ac68f"
   },
   {
    "card": "go2/floats-and-compressed-floats",
