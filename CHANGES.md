@@ -680,3 +680,7 @@ Qualifies repeated and out-of-range directory references, short-input conformanc
 Checks declared bounds on narrow signed integers after widening, and title bounds measured in UTF-8 bytes on read and write.
 
 On this pin the card moves from revision 2 to revision 9, with the bit-aware Lobster driver (every refusal named by its own status, the decode bit count returned) and the seven public conformance checks (case-public-0 to case-public-6) that run after the ledger and hook cases on every run, counted apart from the ledger. Revisions 3 to 8 were never pinned here. The revision-9 ledger (0783c6a1, 290 cases) stays with the private referee.
+
+## Go ranged integers, revision 2
+
+Revision 2 names the template helpers' signatures and adds a rendered template call surface: the referee now builds the slot's `.go.tmpl` with the shared runtime and its own trusted driver (`scoring/go2/driver_p03_template.go`) and grades template rows in a fresh private ledger (pinned by `cases_sha256`), so a template left at the BASE stub is red. A template helper that panics is a named mismatch (`solver_exception`). It replaces the earlier revisions and voids their results. See `perfection/changes/go2-p03-ranged-int.md`.

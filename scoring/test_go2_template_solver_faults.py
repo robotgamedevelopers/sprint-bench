@@ -148,3 +148,30 @@ class P01Template(TemplateDriver, unittest.TestCase):
              {"ok": True, "value": {"bits": 13, "state": "5", "mask": "1"}}),
         ))
         self.holds_before_the_call(exe, ["decode", "Sample", "0", "template"])
+
+
+class P03Template(TemplateDriver, unittest.TestCase):
+    SLOT = "p03-ranged-int"
+    HELPERS = ("type p03BitWriter struct {\n\tbits int\n\tout  []byte\n}\n\n"
+               "type p03BitReader struct {\n\tin   []byte\n\tbits int\n}\n\n"
+               "func p03BitsRequired(lo, hi int64) int { return 3 }\n\n"
+               "func p03NewWriter() *p03BitWriter { return &p03BitWriter{} }\n\n"
+               "func p03PutRanged(w *p03BitWriter, lo, hi, value int64) error {\n" + MODE +
+               "\tw.bits, w.out = 3, []byte{byte(value - lo)}; return nil\n}\n\n"
+               "func p03BitsWritten(w *p03BitWriter) int { return w.bits }\n\n"
+               "func p03WriterFinish(w *p03BitWriter) []byte { return w.out }\n\n"
+               "func p03NewReader(in []byte) *p03BitReader { return &p03BitReader{in: in} }\n\n"
+               "func p03GetRanged(r *p03BitReader, lo, hi int64) (int64, error) {\n" + MODE +
+               "\tr.bits = 3; return lo + int64(r.in[0]), nil\n}\n\n"
+               "func p03ReaderFinish(r *p03BitReader) error { return nil }\n\n"
+               "func p03BitsRead(r *p03BitReader) int { return r.bits }\n")
+
+    def test_a_panicking_helper_is_a_named_mismatch(self):
+        exe = self.build("p03", self.HELPERS)
+        self.modes(self.SLOT, exe, (
+            (template(self.SLOT, "encode", {"min": "0", "max": "7"}, {"integer": "5"}),
+             {"ok": True, "value": {"bytes": "05", "bits": 3}}),
+            (template(self.SLOT, "decode", {"min": "0", "max": "7"}, {"bytes": "05"}),
+             {"ok": True, "value": {"integer": "5", "bits": 3}}),
+        ))
+        self.holds_before_the_call(exe, [], b'{"v":1}\n')
