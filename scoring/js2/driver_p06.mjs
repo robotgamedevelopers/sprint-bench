@@ -1,10 +1,19 @@
 // Trial driver for js2 p06-strings-bytes: speaks tools/line_bridge.py's token
 // line over the candidate's public p06 call surface (p06Encode / p06Decode).
 // Usage: node driver.mjs <slot_p06-strings-bytes.mjs> <op> <layout> <max> <hex>
+import { writeSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 
 function fail() {
   process.exit(1);
+}
+
+// The solver was called and failed: it threw, or returned a shape the contract never
+// allows. That is a completed observation, one reply the scorer reads as a named
+// mismatch (tools/compare_cases.py SOLVER_FAULTS), never a missing reply.
+function solverFault(kind) {
+  writeSync(1, "refuse solver_" + kind + "\n");
+  process.exit(0);
 }
 
 function say(line) {
@@ -22,7 +31,7 @@ function fromHex(tok) {
 function toHex(bytes) {
   let s = "";
   for (const b of bytes) {
-    if (!Number.isInteger(b) || b < 0 || b > 255) fail();
+    if (!Number.isInteger(b) || b < 0 || b > 255) solverFault("wrong_shape");
     s += b.toString(16).padStart(2, "0");
   }
   return s;
@@ -33,7 +42,7 @@ function call(fn, ...a) {
   try {
     return fn(...a);
   } catch {
-    fail();
+    solverFault("exception");
   }
 }
 
@@ -70,5 +79,5 @@ if (Array.isArray(got) && got.length === 1 && REASONS.includes(got[0])) {
            typeof got[1] === "string" && /^(?:[0-9a-f]{2})*$/.test(got[1]) && bitsOk(got[2])) {
   say("ok " + got[2] + " " + (got[1] === "" ? "-" : got[1]));
 } else {
-  fail();
+  solverFault("wrong_shape");
 }

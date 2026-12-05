@@ -9,7 +9,30 @@ package schema;
 //   encode compressed_float MIN MAX RES STEP        -> "ok BITS HEX"    | "refuse REASON"
 // It only parses tokens and formats results; every verdict comes from P04.
 public final class Driver {
-    public static void main(String[] args) {
+    // trialInSolver is set just before the driver calls the solver. An exception after that is
+    // the solver's (the driver's own checks before the call exit, never throw): a completed
+    // observation, one reply the scorer reads as a named mismatch (tools/compare_cases.py
+    // SOLVER_FAULTS), never a missing reply. One before it is rethrown: no record, a hold.
+    private static boolean trialInSolver;
+
+    public static void main(String[] args) throws Throwable {
+        try {
+            trialMain(args);
+        } catch (Throwable t) {
+            if (!trialInSolver) throw t;
+            solverFault("exception");
+        }
+    }
+
+    // The solver was called and failed: it threw, or returned a result of a shape its
+    // contract never allows.
+    private static void solverFault(String kind) {
+        System.out.print("refuse solver_" + kind + "\n");
+        System.out.flush();
+        System.exit(0);
+    }
+
+    private static void trialMain(String[] args) throws Exception {
         if (args.length < 3) die();
         String op = args[0];
         String layout = args[1];
@@ -22,11 +45,13 @@ public final class Driver {
                 if (in == null) die();
                 if (f32) {
                     int[] bits = new int[1];
+                    trialInSolver = true;
                     int rc = P04.decodeFloat32(in, bits);
                     if (rc != 0) { refuse(rc); return; }
                     say("ok " + String.format("%08x", bits[0]));
                 } else {
                     long[] bits = new long[1];
+                    trialInSolver = true;
                     int rc = P04.decodeFloat64(in, bits);
                     if (rc != 0) { refuse(rc); return; }
                     say("ok " + String.format("%016x", bits[0]));
@@ -38,10 +63,11 @@ public final class Driver {
             byte[] out = new byte[8];
             int[] nout = new int[1];
             int[] nbits = new int[1];
+            trialInSolver = true;
             int rc = f32 ? P04.encodeFloat32((int) Long.parseLong(b, 16), out, nout, nbits)
                          : P04.encodeFloat64(Long.parseUnsignedLong(b, 16), out, nout, nbits);
             if (rc != 0) { refuse(rc); return; }
-            if (nout[0] < 0 || nout[0] > out.length) die();
+            if (nout[0] < 0 || nout[0] > out.length) solverFault("wrong_shape");
             say("ok " + nbits[0] + " " + hexOut(out, nout[0]));
             return;
         }
@@ -61,6 +87,7 @@ public final class Driver {
                 if (in == null) die();
                 long[] step = new long[1];
                 int[] bits = new int[1];
+                trialInSolver = true;
                 int rc = P04.decodeCompressed(min, max, res, in, step, bits);
                 if (rc != 0) { refuse(rc); return; }
                 say("ok " + bits[0] + " " + Long.toUnsignedString(step[0]));
@@ -78,9 +105,10 @@ public final class Driver {
             byte[] out = new byte[8];
             int[] nout = new int[1];
             int[] bits = new int[1];
+            trialInSolver = true;
             int rc = P04.encodeCompressed(min, max, res, step, out, nout, bits);
             if (rc != 0) { refuse(rc); return; }
-            if (nout[0] < 0 || nout[0] > out.length) die();
+            if (nout[0] < 0 || nout[0] > out.length) solverFault("wrong_shape");
             say("ok " + bits[0] + " " + hexOut(out, nout[0]));
             return;
         }
@@ -96,7 +124,7 @@ public final class Driver {
             case 5: return "trailing_data";
             case 6: return "embedded_nul";
             case 7: return "invalid_utf8";
-            default: die(); return "";
+            default: solverFault("wrong_shape"); return "";
         }
     }
 

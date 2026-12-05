@@ -4,6 +4,8 @@ feature: floats and compressed floats
 slot: p04-floats-compressed
 base: 62c698bc9e6abc31ea0cc1cc9caa978d88577beb
 schema: https://github.com/mas-bandwidth/schema
+revision: 2
+cases_sha256: aa5bdbf71a7723ee0f5f6bd903da6da99d5a76a694622b987ea293efea263831
 canary: sprint-cards-b3c160bd-89cb-48fd-9d16-1db1f3ac77c3
 proven: A card counts as proven when its public gate (DONE-WHEN) and the referee both fail on the unmodified BASE tree, and a genuine implementation written from this brief alone makes both pass. The bodies of proven cards are published unchanged.
 ---
@@ -41,7 +43,13 @@ Work strictly from `docs/PORT-GO2.md` and the shared standard: docs/SPEC.md §4.
 
 ## THE TASK
 
-1. Runtime template: in `runtime/slot_p04-floats-compressed.go.tmpl`, add the float32, float64 and compressed-float field codec over the shared `*BitWriter`/`*BitReader` (names prefixed `p04`, standard library only): raw-bit float reads that return `*Refused` for a non-finite pattern or exhaustion, raw-bit float writes that return `*InvalidValue` for a non-finite pattern, a compressed-float parameter fold (steps and wire bits from min, max, res), a compressed-float value write (the §2.5 quantization) and a compressed-float read (the §3.4 decode). A test module streams several fields through one writer or reader with them.
+1. Runtime template: in `runtime/slot_p04-floats-compressed.go.tmpl`, add the float32, float64 and compressed-float field codec over the shared `*BitWriter`/`*BitReader` (names prefixed `p04`, standard library only): raw-bit float reads that return `*Refused` for a non-finite pattern or exhaustion, raw-bit float writes that return `*InvalidValue` for a non-finite pattern, a compressed-float parameter fold (steps and wire bits from min, max, res), a compressed-float value write (the §2.5 quantization) and a compressed-float read (the §3.4 decode). A test module streams several fields through one writer or reader with them. The helpers have exactly these signatures (you may add further `p04` helpers, but these seven must exist as written):
+   - `func p04ReadFloat32(r *BitReader) (uint32, error)` and `func p04ReadFloat64(r *BitReader) (uint64, error)` read one raw IEEE-754 pattern (32 bits; 64 bits, low 32-bit group first) at the reader's position and return it; exhaustion or a non-finite pattern is a `*Refused`.
+   - `func p04WriteFloat32(w *BitWriter, bits uint32) error` and `func p04WriteFloat64(w *BitWriter, bits uint64) error` write one raw pattern at the writer's position; a non-finite pattern is an `*InvalidValue`, and the writer is left untouched.
+   - `func p04CompressedFold(min, max, res float32) (steps uint32, wireBits int)` is the parameter fold of THE STANDARD (`steps = ceil(values)` after the [1, 4294967040] clamp, `wireBits = bits.Len32(steps)`). A declaration whose `delta` or `values` is not finite is never passed to it.
+   - `func p04WriteCompressed(w *BitWriter, min, max, res, value float32) error` quantizes `value` (§2.5) and writes the step index in `wireBits` bits; a non-finite or off-range `value` is an `*InvalidValue`, refused before anything reaches the writer.
+   - `func p04ReadCompressed(r *BitReader, min, max, res float32) (float32, error)` reads `wireBits` bits and returns the decoded value (§3.4); exhaustion, a step above `steps` and a non-finite decode are each a `*Refused`.
+   Read helpers read only their own field: the packet-end checks belong to the shared `(*BitReader).Finish`, which the caller runs after them. The `Reason` text of these errors is not graded.
 2. Standalone runtime: create `runtime/slot_p04-floats-compressed.go` with exactly the functions in the trial contract below (it may repeat the template's logic; it cannot import it or the shared runtime, so it carries its own bit handling).
 3. Test: `internal/codegen/go2/slot_p04-floats-compressed_test.go`. Use the package's `go2run(t, pkg, generated, testSrc)` from `foundation_test.go`. It writes a temporary module (`module go2test`, `go 1.26`) holding the rendered `runtime.go`, every rendered slot template, your `generated` files and `testSrc` as `oracle_test.go`, then runs `go test -count=1 ./...` with a 60-second timeout. Pass `nil` for `generated` and drive the template codec from `testSrc` (declare `package <pkg>`). Hand fixture data to the module with `fixtureBytes(t, rel)` (reads `testdata/wire/<rel>`), `fixtureText(t, rel)` (the same file, whitespace-trimmed) and `byteLiteral(b)` (a `[]byte{0x.., ...}` Go literal). `foundation_test.go` also provides `writeFile(t, path, content)` and `repoRoot(t)` (the repository root); read `third_party/` files with `os.ReadFile(filepath.Join(repoRoot(t), ...))` and parse them in the outer test (or embed their text into `testSrc`). Also exercise `runtime/slot_p04-floats-compressed.go` itself: copy it with a `package main` `_test.go` into a module in `t.TempDir()` (`go.mod`: `module trial`, `go 1.26`) and run `go test -count=1 ./...` there the same way (`exec.CommandContext` with a timeout, the inherited environment, `cmd.Dir` set). Keep `t.Parallel()` in both tests, and use no network.
 
@@ -74,6 +82,19 @@ NegativeControl: copy `compressed_probe.bin` into `t.TempDir()`, overwrite the `
 ## COMPRESSED DECODE THAT ROUNDS TO INFINITY
 
 `p04DecodeCompressed` also refuses with `non_finite_float` (its entry in the refusal table above, by code where this surface returns codes) when dequantizing the decoded step overflows float32 to an infinity. Order: read the integer, refuse `integer > steps` as `value_out_of_range`, then compute the value exactly as PACKET-WIRE-ALGORITHM §3.4 does (each step rounded to float32) and refuse it as `non_finite_float` if it is not finite; return the step only for a finite value. The pinning record is `compressed-float-refuse-decode-rounding-to-infinity` (`third_party/serialize.py/conformance/compressed_float.txt:438`: `bytes FE FF FF`, `expect refused non_finite_float`); the record after it (`compressed-float-accept-finite-decode-below-the-top`) is the accepted neighbour. This section supersedes any list above that omits `non_finite_float` from the compressed decode, and the test must cover both records.
+
+## RENDERED TEMPLATE CALL SURFACE
+
+The referee also calls the seven template helpers of THE TASK step 1, built apart from the standalone file (the two may repeat `p04` names). It renders `internal/codegen/go2/runtime.go.tmpl` and `internal/codegen/go2/runtime/slot_p04-floats-compressed.go.tmpl` with the package name `main`, exactly as `go2run` substitutes it, and builds them with its own `driver.go` (helpers named `trial...`) in one package, with CGO disabled and module downloads off. A missing helper or a signature other than those above fails the build, and so every case on this surface. Each request is one call on a fresh writer or reader:
+
+- float32 / float64 read: `NewBitReader` over the packet, one call of `p04ReadFloat32` / `p04ReadFloat64`, then `Finish()`. It expects the raw pattern, exactly 32 / 64 bits consumed (`BitsRead()`), and a true `Finish()`.
+- float32 / float64 write: one call of `p04WriteFloat32` / `p04WriteFloat64` on a fresh `*BitWriter`; it expects `BitsWritten()` 32 / 64 and the little-endian bytes of `Finish()`.
+- compressed read on the wire: `p04CompressedFold(min, max, res)`, then one call of `p04ReadCompressed` over the packet and `Finish()`. It expects exactly `wireBits` bits consumed, a true `Finish()`, a finite value, and that the step the packet carries is at most `steps`; it grades `wireBits` and that step.
+- compressed value read: the referee packs a step index in `wireBits` bits with the shared `PutBits` (the width from `p04CompressedFold`) and decodes it with one call of `p04ReadCompressed`, then `Finish()`. It grades the returned value's float32 bit pattern.
+- compressed value write: one call of `p04WriteCompressed(w, min, max, res, value)` on a fresh `*BitWriter` with a float32 value given as its bit pattern. It expects `BitsWritten()` equal to `wireBits`, zero padding above it in `Finish()`, and a written step at most `steps`; it grades that step (the §2.5 quantization, its clamp included).
+- A read error must be a `*Refused`, and a false `Finish()` is a refusal too; a write error must be an `*InvalidValue` with `BitsWritten()` still 0. Neither `Reason` is graded. Any other error type, a write that moved the writer before refusing, or a width other than the declaration's fails the case.
+
+The parameters are decimal strings folded with `strconv.ParseFloat(s, 32)`, as in the trial contract.
 
 ## PUBLIC TEXT
 

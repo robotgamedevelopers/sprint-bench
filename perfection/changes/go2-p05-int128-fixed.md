@@ -24,6 +24,8 @@
   reply format. A write error must be an `*InvalidValue` with nothing written; a read error must be
   a `*Refused` with one of the two field reasons; anything else is a reply the ledger never
   expects.
+- A template helper that panics is answered `refuse solver_exception`: a named mismatch, as the standalone go2
+  drivers answer a panicking solver; a failure before the driver's first helper call still holds.
 - The card's private ledger keeps every revision-3 row unchanged and in order, and adds rows on the
   template surface (`"surface": "template"`) with fresh inputs: `uint128`, `int128` (a span wider
   than 64 bits, a 128-bit span and equal bounds), `fixed` (a narrow and a wider-than-64-bit
@@ -42,3 +44,6 @@ the BASE stub is red on a named template row (`template_build_failed`); the refe
 template read helper that clamps an offset above the span instead of refusing is red on a named
 template row. Every expected value was derived twice: by an independent computation from the BASE
 spec (the field as one integer, LSB-first) and by the reference through the scorer.
+
+The reference with a panic planted in `p05ReadUint128` is red on the first template row that calls it,
+as `mismatch (solver_exception)`.

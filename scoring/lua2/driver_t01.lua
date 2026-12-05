@@ -11,6 +11,12 @@ else
     assert(loadfile(arg[1], "t", env))()
     call = rawget(env, "run")
 end
-local reply = assert(call)(args)
-if type(reply) ~= "string" or reply:find("[\r\n\128-\255]") then os.exit(1) end
+-- A solver that raised, or replied with something other than one ASCII line, was called:
+-- a completed observation, a named mismatch (tools/compare_cases.py SOLVER_FAULTS).
+local ok, reply = pcall(assert(call), args)
+if not ok then
+  reply = "refuse solver_exception"
+elseif type(reply) ~= "string" or reply:find("[\r\n\128-\255]") then
+  reply = "refuse solver_wrong_shape"
+end
 io.write(reply, "\n")

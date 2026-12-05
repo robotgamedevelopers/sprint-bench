@@ -30,6 +30,23 @@ import (
 
 func trialDie() { os.Exit(1) }
 
+// trialInSolver is set just before the driver first calls a template helper. A panic after
+// that is the candidate's (the driver's own checks before the call exit, never panic): one
+// reply the scorer reads as a named mismatch (solver_exception, as the standalone go2 drivers
+// reply), never a missing reply. A panic before it, or in another goroutine, is not
+// recovered: no record, a hold.
+var trialInSolver bool
+
+func trialGuard() {
+	if r := recover(); r != nil {
+		if !trialInSolver {
+			panic(r)
+		}
+		_, _ = os.Stdout.WriteString("refuse solver_exception\n")
+		os.Exit(0)
+	}
+}
+
 func trialSay(s string) {
 	_, _ = os.Stdout.WriteString(s + "\n")
 	os.Exit(0)
@@ -64,6 +81,7 @@ func trialPacket(tok string) []byte {
 
 func trialEncode(write func(*BitWriter) error) {
 	w := NewBitWriter(make([]byte, 64))
+	trialInSolver = true
 	if err := write(w); err != nil {
 		if _, ok := err.(*InvalidValue); !ok {
 			trialSay("refuse other_error")
@@ -84,6 +102,7 @@ func trialEncode(write func(*BitWriter) error) {
 
 func trialDecode(data []byte, read func(*BitReader) (*big.Int, error)) {
 	r := NewBitReader(data)
+	trialInSolver = true
 	v, err := read(r)
 	if err != nil {
 		if e, ok := err.(*Refused); ok && (e.Reason == "value_out_of_range" || e.Reason == "past_end") {
@@ -109,6 +128,7 @@ func trialDecode(data []byte, read func(*BitReader) (*big.Int, error)) {
 }
 
 func main() {
+	defer trialGuard()
 	args := os.Args[1:]
 	if len(args) < 4 || args[len(args)-1] != "template" {
 		trialDie()

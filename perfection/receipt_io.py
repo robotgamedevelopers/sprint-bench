@@ -11,7 +11,7 @@ from pathlib import Path
 
 SHA256 = re.compile(r"[0-9a-f]{64}")
 SHA1 = re.compile(r"[0-9a-f]{40}")
-CASE = re.compile(r"case-(?:[0-9]{4,}|hook-(?:0|[1-9][0-9]*))")
+CASE = re.compile(r"case-(?:[0-9]{4,}|(?:hook|public)-(?:0|[1-9][0-9]*))")
 STATUS = {"pass", "fail", "hold", "timeout"}
 REFEREE = {"green", "red", "hold", "timeout", "not-run"}
 RED_KIND = {"not-red", "build", "named-mismatch", "named-malformed", "case-exit", "red-unnamed"}

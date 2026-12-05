@@ -20,6 +20,15 @@ def fail():
     raise SystemExit(1)
 
 
+def solver_fault(kind):
+    """The solver was called and failed: it raised, or returned a shape the contract never
+    allows. A completed observation: one reply the scorer reads as a named mismatch
+    (tools/compare_cases.py SOLVER_FAULTS), never a missing reply."""
+    sys.stdout.write("refuse solver_%s\n" % kind)
+    sys.stdout.flush()
+    raise SystemExit(0)
+
+
 def is_int(v):
     return isinstance(v, int) and not isinstance(v, bool)
 
@@ -55,21 +64,21 @@ def main(argv):
     except SystemExit:
         raise
     except Exception:
-        fail()
+        solver_fault("exception")
     if isinstance(got, tuple) and len(got) == 1 and got[0] in REASONS:
         if op == "encode" and got[0] in ("past_end", "nonzero_padding", "trailing_data"):
-            fail()
+            solver_fault("wrong_shape")
         if layout == "bytes" and got[0] in ("embedded_nul", "invalid_utf8"):
-            fail()
+            solver_fault("wrong_shape")
         return "refuse " + got[0]
     if not (isinstance(got, tuple) and len(got) == 3 and got[0] == "ok" and is_int(got[2]) and got[2] >= 0):
-        fail()
+        solver_fault("wrong_shape")
     if op == "decode":
         if not isinstance(got[1], bytes):
-            fail()
+            solver_fault("wrong_shape")
         return "ok %d %s" % (got[2], got[1].hex() or "-")
     if not (isinstance(got[1], str) and re.fullmatch(r"(?:[0-9a-f]{2})*", got[1])):
-        fail()
+        solver_fault("wrong_shape")
     return "ok %d %s" % (got[2], got[1] or "-")
 
 

@@ -21,10 +21,31 @@ namespace {
 
 [[noreturn]] void die() { std::exit(1); }
 
+// The solver was called and failed: it threw, or returned a status or result of a shape its
+// contract never allows. A completed observation: one reply the scorer reads as a named
+// mismatch (tools/compare_cases.py SOLVER_FAULTS), never a missing reply. (A crash inside
+// the solver, a signal, is not recoverable: it stays a hold.)
+[[noreturn]] void solver_fault(const char *kind) {
+    std::printf("refuse solver_%s\n", kind);
+    std::exit(0);
+}
+
+[[noreturn]] void solver_wrong_shape() { solver_fault("wrong_shape"); }
+
+// The solver's call, with an exception thrown inside it caught (see solver_fault).
+template <class Call>
+auto solver_call(Call call) -> decltype(call()) {
+    try {
+        return call();
+    } catch (...) {
+        solver_fault("exception");
+    }
+}
+
 void refuse(int rc) {
     static const char *const tokens[] = {nullptr, "past_end", "nonzero_padding", "trailing_data",
         "value_out_of_range", "invalid_value", "non_finite_float", "embedded_nul", "invalid_utf8"};
-    if (rc < 1 || rc > 8) die();
+    if (rc < 1 || rc > 8) solver_wrong_shape();
     std::printf("refuse %s\n", tokens[rc]);
 }
 
@@ -78,17 +99,17 @@ int main(int argc, char **argv) {
     int bits = 0, rc;
     if (op == "decode") {
         std::vector<unsigned char> payload(in.size() + 1, 0);
-        rc = p06_decode(is_string, max, in.data(), in.size(), payload.data(), payload.size(), &len, &bits);
+        rc = solver_call([&] { return p06_decode(is_string, max, in.data(), in.size(), payload.data(), payload.size(), &len, &bits); });
         if (rc != 0) { refuse(rc); return 0; }
-        if (len > payload.size()) die();
+        if (len > payload.size()) solver_wrong_shape();
         say(payload.data(), len, bits);
         return 0;
     }
     if (op == "encode") {
         std::vector<unsigned char> out(in.size() + 16, 0);
-        rc = p06_encode(is_string, max, in.data(), in.size(), out.data(), out.size(), &len, &bits);
+        rc = solver_call([&] { return p06_encode(is_string, max, in.data(), in.size(), out.data(), out.size(), &len, &bits); });
         if (rc != 0) { refuse(rc); return 0; }
-        if (len > out.size()) die();
+        if (len > out.size()) solver_wrong_shape();
         say(out.data(), len, bits);
         return 0;
     }

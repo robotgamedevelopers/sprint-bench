@@ -7,6 +7,14 @@ local function die()
 	error("transport", 0)
 end
 
+-- The solver was called and failed: it raised an error, or returned a shape the contract
+-- never allows. A completed observation: the one reply the scorer reads as a named
+-- mismatch (tools/compare_cases.py SOLVER_FAULTS), never a missing reply. The caller
+-- returns right after it.
+local function solver_fault(kind)
+	print("refuse solver_" .. kind)
+end
+
 local function hexv(c)
 	if c >= 48 and c <= 57 then
 		return c - 48
@@ -79,10 +87,11 @@ for _, name in ipairs({ "float_decode", "float_encode", "compressed_decode", "co
 	end
 end
 
+local RAISED = {} -- call()'s first result when the solver raised
 local function call(f, ...)
 	local ok, a, b = pcall(f, ...)
 	if not ok then
-		die()
+		return RAISED
 	end
 	return a, b
 end
@@ -95,12 +104,17 @@ if layout == "float32" or layout == "float64" then
 	local data = select(3, ...)
 	if op == "decode" then
 		local a, b = call(mod.float_decode, layout, unhex(data))
+		if a == RAISED then
+			solver_fault("exception")
+			return
+		end
 		if refusal(a, b, { past_end = true, trailing_data = true, nonzero_padding = true, non_finite_float = true }) then
 			print("refuse " .. a)
 			return
 		end
 		if b ~= nil or not is_lowhex(a, width) then
-			die()
+			solver_fault("wrong_shape")
+			return
 		end
 		print("ok " .. a)
 		return
@@ -109,12 +123,17 @@ if layout == "float32" or layout == "float64" then
 		die()
 	end
 	local a, b = call(mod.float_encode, layout, data)
+	if a == RAISED then
+		solver_fault("exception")
+		return
+	end
 	if refusal(a, b, { non_finite_float = true }) then
 		print("refuse " .. a)
 		return
 	end
 	if type(a) ~= "string" or not bits_ok(b) or #a ~= (b + 7) // 8 then
-		die()
+		solver_fault("wrong_shape")
+		return
 	end
 	print(string.format("ok %d %s", b, tohex(a)))
 	return
@@ -127,12 +146,17 @@ if layout == "compressed_float" then
 	local _, _, mn, mx, res, data = ...
 	if op == "decode" then
 		local a, b = call(mod.compressed_decode, mn, mx, res, unhex(data))
+		if a == RAISED then
+			solver_fault("exception")
+			return
+		end
 		if refusal(a, b, { past_end = true, trailing_data = true, nonzero_padding = true, value_out_of_range = true }) then
 			print("refuse " .. a)
 			return
 		end
 		if not is_dec(a) or not bits_ok(b) then
-			die()
+			solver_fault("wrong_shape")
+			return
 		end
 		print(string.format("ok %d %s", b, a))
 		return
@@ -141,12 +165,17 @@ if layout == "compressed_float" then
 		die()
 	end
 	local a, b = call(mod.compressed_encode, mn, mx, res, data)
+	if a == RAISED then
+		solver_fault("exception")
+		return
+	end
 	if refusal(a, b, { invalid_value = true }) then
 		print("refuse " .. a)
 		return
 	end
 	if type(a) ~= "string" or not bits_ok(b) or #a ~= (b + 7) // 8 then
-		die()
+		solver_fault("wrong_shape")
+		return
 	end
 	print(string.format("ok %d %s", b, tohex(a)))
 	return

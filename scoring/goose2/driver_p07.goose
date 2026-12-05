@@ -7,6 +7,16 @@ import .p07;
 
 fn die() { exit(1); }
 
+// The solver was called and returned a result (or status) of a shape its contract never
+// allows: a completed observation, one reply the scorer reads as a named mismatch
+// (tools/compare_cases.py SOLVER_FAULTS), never a missing reply. (A Goose runtime abort
+// inside the solver is not catchable: it stays a hold.)
+fn solver_wrong_shape() {
+    write_stdout("refuse solver_wrong_shape\n");
+    flush_stdout();
+    exit(0);
+}
+
 fn split(s: u8[:], sep: u8, out: u8[:][>..]&) {
     var start: i64 = 0;
     for i in s.len {
@@ -64,7 +74,7 @@ fn refuse(status: i64) {
     if status == 3 { say("refuse trailing_data"); return; }
     if status == 4 { say("refuse value_out_of_range"); return; }
     if status == 5 { say("refuse invalid_value"); return; }
-    die();
+    solver_wrong_shape();
 }
 
 fn main() {
@@ -97,7 +107,7 @@ fn main() {
         var bytes: u8[>..] = [];
         let status, bits = p07_encode(counted, mn, mx, values[..], bytes);
         if status != 0 { refuse(status); return; }
-        if bits < 0 || bytes.len != (bits + 7) / 8 { die(); }
+        if bits < 0 || bytes.len != (bits + 7) / 8 { solver_wrong_shape(); }
         var out: u8[>..] = [];
         out.append("ok ");
         format(out, bits);
