@@ -1,0 +1,35 @@
+{
+  "receipt": "control-duplicate-reply-twice",
+  "raw_sha256": "bd44b593537d3fcfa6bd661da889ef46925fd5ad446d4842eb347fdc7e67bee9",
+  "card": "gdscript/integer-bits",
+  "slot": "p02-int-bits",
+  "revision": 3,
+  "base": "9c9067e00273ecbff7c62822594b9cd88437d872",
+  "brief_sha256": "b27351d8544dcdfe850b3d2dd089ac6dd6cf12b03e39382293d23d810ee0cbd9",
+  "cases_sha256": "aac7d53718670b408e1cbe6dd769ad4bd3cd45691a6e04f6eae0a7e8d3d18279",
+  "pinned_cases_sha256": "aac7d53718670b408e1cbe6dd769ad4bd3cd45691a6e04f6eae0a7e8d3d18279",
+  "case_list_sha256": "12ba152739124badf09d471ec7c8361572f7489582ebceb292cf35de593c65aa",
+  "scoring_sha256": "2424dbc641602c6fbcaeb3b44e93b1c321aaf36903a8b137b388459c4425a6f9",
+  "panel": "afe107c61b50fc5a4edacf510738dd72e7bb222b902e9017cb456c3996e080a1",
+  "reference_sha256": "2a83926fdc100e5af9beeeff1f18ef47288e74eb43bb155f106084ad33f39078",
+  "host": "linux-x86_64",
+  "checkout": "83444a90a97a007c00cc117be90808dd363656e9",
+  "verdict": {
+    "verdict": "hold",
+    "gate": "pass",
+    "referee": "hold"
+  },
+  "reason_kind": "duplicate-result",
+  "matches_bar": true,
+  "red_kind": "not-red",
+  "case_ids": [
+    "case-0000",
+    "case-0001",
+    "case-0002",
+    "case-0003",
+    "case-0004",
+    "case-0005",
+    "case-0006",
+    "case-0007"
+  ]
+}
