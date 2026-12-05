@@ -8,7 +8,10 @@
 // differ from the width count) reach the candidate. A value text that is not
 // decimal digits (empty, signed, other characters) or exceeds 2^64-1 cannot be
 // carried in u64, so the driver answers value_out_of_range itself; leading
-// zeros are the same number.
+// zeros are the same number. A reply the driver can see is wrong (a status
+// outside the table, a decode value count other than the width count, an
+// encode byte count other than ceil(bits/8)) is a named refusal no row
+// expects, so the case is red, never a missing record.
 import os;
 import .p02;
 
@@ -72,7 +75,7 @@ fn refuse(status: i64) {
     if status == 5 { say("refuse non_finite_float"); return; }
     if status == 6 { say("refuse embedded_nul"); return; }
     if status == 7 { say("refuse invalid_utf8"); return; }
-    die();
+    say("refuse unknown_status");
 }
 
 fn main() {
@@ -97,7 +100,7 @@ fn main() {
         var values: u64[>..] = [];
         let status = p02_decode(widths[..], raw[..], values);
         if status != 0 { refuse(status); return; }
-        if values.len != widths.len { die(); }
+        if values.len != widths.len { say("refuse wrong_decode_count"); return; }
         var out: u8[>..] = [];
         out.append("ok");
         for v in values {
@@ -122,7 +125,7 @@ fn main() {
         var bytes: u8[>..] = [];
         let status, bits = p02_encode(widths[..], values[..], bytes);
         if status != 0 { refuse(status); return; }
-        if bits < 0 || bytes.len != (bits + 7) / 8 { die(); }
+        if bits < 0 || bytes.len != (bits + 7) / 8 { say("refuse wrong_encode_length"); return; }
         var out: u8[>..] = [];
         out.append("ok ");
         format(out, bits);
