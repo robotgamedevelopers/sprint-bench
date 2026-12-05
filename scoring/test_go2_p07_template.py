@@ -180,7 +180,9 @@ func p07ReadFixedU16(r *BitReader, n int) ([]uint64, error) {
 }
 
 func p07ReadCountedU16(r *BitReader, min, max int) ([]uint64, error) { return nil, &Refused{Reason: "past_end"} }
+'''
 
+COUNTED_STUB = r'''
 func p07WriteCountedU16(w *BitWriter, min, max int, values []uint64) error { return &InvalidValue{} }
 '''
 
@@ -235,6 +237,31 @@ func p07WriteFixedU16(w *BitWriter, n int, values []uint64) error {
 }
 ''',
 }
+for _name in list(WRITES):
+    WRITES[_name] += COUNTED_STUB
+
+# A counted-array write helper that validates each element as it writes it and restores the
+# writer's fields on refusal (the fixed helper checks first). Its count code and the valid
+# elements ahead of the bad one reach the caller's buffer once they fill a 64-bit word.
+WRITES["counted-rewinds"] = WRITES["checks-first"].replace(COUNTED_STUB, "") + r'''
+func p07WriteCountedU16(w *BitWriter, min, max int, values []uint64) error {
+	if len(values) < min || len(values) > max {
+		return &InvalidValue{Reason: "invalid_value"}
+	}
+	saved := *w
+	if n := bits.Len64(uint64(max - min)); n > 0 {
+		w.PutValue(uint64(len(values)-min), n)
+	}
+	for _, v := range values {
+		if v > 0xffff {
+			*w = saved
+			return &InvalidValue{Reason: "invalid_value"}
+		}
+		w.PutValue(v, 16)
+	}
+	return nil
+}
+'''
 
 
 @unittest.skipUnless(shutil.which("go"), "go is not installed")
@@ -251,7 +278,8 @@ class RefusedWrites(unittest.TestCase):
             pkg.mkdir()
             (pkg / "go.mod").write_text("module trial\n\ngo 1.22\n", encoding="utf-8")
             (pkg / "foundation.go").write_text(RUNTIME, encoding="utf-8")
-            (pkg / "slot_template.go").write_text("package main\n" + READS + writes, encoding="utf-8")
+            (pkg / "slot_template.go").write_text("package main\n\nimport \"math/bits\"\n\nvar _ = bits.Len64\n"
+                                                 + READS + writes, encoding="utf-8")
             (pkg / "driver.go").write_text(TEMPLATE, encoding="utf-8")
             subprocess.run(["go", "build", "-o", "driver_template", "."], cwd=pkg, env=env, check=True,
                            capture_output=True)
@@ -281,6 +309,19 @@ class RefusedWrites(unittest.TestCase):
         # With nothing flushed, restoring every field is indistinguishable from not writing.
         self.assertEqual(self.reply("writes-then-rewinds", "encode", "fixed", "3", "3", "1,2,65536"),
                          "refuse invalid_value")
+
+    def test_a_counted_helper_that_rewinds_after_a_stored_word_is_red(self):
+        # [0..8]: a 4-bit count code and four elements (68 bits) store a word before the fifth is refused.
+        self.assertEqual(self.reply("counted-rewinds", "encode", "counted", "0", "8", "1,2,3,4,65536"),
+                         "refuse writer_modified_on_refusal")
+        # [5..5]: no count bits; four elements fill the word exactly.
+        self.assertEqual(self.reply("counted-rewinds", "encode", "counted", "5", "5", "1,2,3,4,65536"),
+                         "refuse writer_modified_on_refusal")
+        # Two elements stay in the scratch word: restoring every field is indistinguishable.
+        self.assertEqual(self.reply("counted-rewinds", "encode", "counted", "0", "8", "1,2,65536"),
+                         "refuse invalid_value")
+        self.assertEqual(self.reply("counted-rewinds", "encode", "counted", "0", "8", "1,2,3,4,65535"),
+                         "ok 84 1500200030004000f0ff0f")
 
 
 if __name__ == "__main__":
