@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-46",
- "digest": "f7dd97a9ddac68e203b1dc75302a4aa9eaa042fb115ab6db0be956560be93985",
- "version": "46",
+ "panel": "sprint-bench-panel-launch-wave11-js",
+ "digest": "e2457705b42ee6014748a73d9f583d9a32b6eca4f929b0f2be328e24990bb23e",
+ "version": "launch-wave11-js",
  "scoring_sha256": "05174faa7e4f14cbbcca75f071535404969e33ad8b28244938f5ce7d90182723",
  "cards": [
   {
@@ -529,6 +529,19 @@
    "cases_sha256": "eccca07c1a7c34e7e9626d0fb727fb8226ffb279967316cbb728ae86008b5506",
    "pinned_cases_sha256": "eccca07c1a7c34e7e9626d0fb727fb8226ffb279967316cbb728ae86008b5506",
    "base_files_sha256": "d18ffbc2ad5ba6305f06fd2cacb5674fc8fe78b5552b23f4c2c6f4fa33fc58ab",
+   "owned": "solution.js",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
+   "card": "corpus/js2/mbpp-293-js",
+   "slot": "mbpp-293-js",
+   "base": "4c6848ddf1798094658e3c12ec578e70d459a07f",
+   "revision": 1,
+   "brief_sha256": "408f56499c9846e3fd227d8ff5aef2ec6f8484cfc2c2b6092b6e475a8c840911",
+   "cases_sha256": "9bd4e9bd31f582bf9b9a85a40b39cab12e12f39c71ea28fe78831c47eb16cbf7",
+   "pinned_cases_sha256": "9bd4e9bd31f582bf9b9a85a40b39cab12e12f39c71ea28fe78831c47eb16cbf7",
+   "base_files_sha256": "fe16a08e51e3f5bca7997692cf9c6952363bee25e976c12eeaedcaaa16d3a956",
    "owned": "solution.js",
    "family": "corpus",
    "catalog": "ready"
@@ -3004,7 +3017,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-launch-wave9-and-wave10",
-  "digest": "9d3a6bc413f0071c8a3e1bd5dba3e10a681eb2dc3366f1df55e49ef68fde10be"
+  "panel": "sprint-bench-panel-46",
+  "digest": "f7dd97a9ddac68e203b1dc75302a4aa9eaa042fb115ab6db0be956560be93985"
  }
 }
