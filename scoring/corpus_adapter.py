@@ -139,11 +139,11 @@ def preflight(meta) -> str:
     return ""
 
 
-def walled(argv, tree: Path, spec_env: dict, wall_env: dict, identity, protected) -> list[str]:
+def walled(argv, tree: Path, spec_env: dict, wall_env: dict, identity, protected, *, announce_ready=True) -> list[str]:
     """argv as it runs inside the candidate wall, with the spec's environment set there."""
     inner = ["/usr/bin/env"] + [f"{k}={str(v).replace('{root}', '/work')}" for k, v in sorted(spec_env.items())]
     return candidate_wall.command(inner + list(argv), tree, wall_env, protected=protected,
-                                  identity_paths=identity)
+                                  identity_paths=identity, announce_ready=announce_ready)
 
 
 def judged_spec(spec: dict, tree: Path, wall_env: dict, identity, protected) -> dict:
@@ -151,7 +151,7 @@ def judged_spec(spec: dict, tree: Path, wall_env: dict, identity, protected) -> 
     env = spec.get("env", {})
     out["build"] = [walled(cmd, tree, env, wall_env, identity, protected) for cmd in spec.get("build", [])]
     out["run"] = walled(spec["run"], tree, env, wall_env, identity, protected)
-    out["toolchain"] = [dict(t, cmd=walled(t["cmd"], tree, env, wall_env, identity, protected))
+    out["toolchain"] = [dict(t, cmd=walled(t["cmd"], tree, env, wall_env, identity, protected, announce_ready=False))
                         for t in spec.get("toolchain", [])]
     out["env"] = {}
     if spec.get("interactor_run"):

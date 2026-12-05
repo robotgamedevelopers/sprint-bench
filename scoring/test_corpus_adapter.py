@@ -76,7 +76,7 @@ class Fixture:
         return cand
 
 
-def direct(argv, tree, spec_env, wall_env, identity, protected):
+def direct(argv, tree, spec_env, wall_env, identity, protected, *, announce_ready=True):
     """The wall replaced by the plain argv (the tests have no bubblewrap)."""
     return ["/usr/bin/env"] + [f"{k}={str(v).replace('{root}', str(tree))}" for k, v in spec_env.items()] + list(argv)
 
@@ -162,14 +162,15 @@ class SpecTest(unittest.TestCase):
     def test_every_command_is_walled_with_its_environment(self):
         seen = []
 
-        def command(argv, cwd, env, protected=(), identity_paths=None):
-            seen.append(argv)
+        def command(argv, cwd, env, protected=(), identity_paths=None, *, announce_ready=True):
+            seen.append((argv, announce_ready))
             return ["WALL"] + argv
         s = spec(PUBLIC, "gate")
         with mock.patch.object(C.candidate_wall, "command", command):
             out = C.judged_spec(s, Path("/t"), {}, None, ())
         self.assertTrue(all(cmd[0] == "WALL" for cmd in out["build"] + [out["run"]] + [t["cmd"] for t in out["toolchain"]]))
-        self.assertIn("WHERE=/work/x", seen[0])
+        self.assertIn("WHERE=/work/x", seen[0][0])
+        self.assertEqual([marked for _, marked in seen], [True, True, False])
         self.assertEqual(out["env"], {})
         self.assertEqual(out["cases"], s["cases"])
 

@@ -59,7 +59,7 @@ def identity_fds(uid=None, gid=None):
     return tuple(fds)
 
 
-def command(argv, cwd, env, request=None, protected=(), identity_files=None, identity_paths=None):
+def command(argv, cwd, env, request=None, protected=(), identity_files=None, identity_paths=None, *, announce_ready=True):
     """The bwrap argv for one submitted command.
 
     identity_files is (passwd_fd, group_fd) from identity_fds(); with it the wall
@@ -141,6 +141,9 @@ def command(argv, cwd, env, request=None, protected=(), identity_files=None, ide
         clean['SPRINT_BENCH_REQUEST'] = '/request.json'
     for key, value in clean.items():
         args.extend(['--setenv', key, value])
+    if not announce_ready:
+        # The corpus judge consumes probe stdout and stderr verbatim, including anchored version IDs.
+        return args + ['--', *argv]
     # The coordinator strips this first line. It distinguishes bwrap setup errors
     # from a nonzero status returned after the sandboxed command actually started.
     return args + ['--', '/bin/sh', '-c',
