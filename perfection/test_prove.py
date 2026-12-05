@@ -110,6 +110,9 @@ class CardTest(Base):
             v = prove.verdict_line(text)
             return prove.red_kind(v, prove.referee_lines(text))
         self.assertEqual(kind(out("fail", "pass", "red", "case-0001: exit=0 mismatch: expected a got b\n")), "named-mismatch")
+        # a solver failure the trusted driver caught (its reply is the scorer's solver_exception record)
+        self.assertEqual(kind(out("fail", "pass", "red", 'case-0128: exit=0 mismatch: expected {"ok": true} '
+                                  'got {"ok": false, "reason": "solver_exception"}\n')), "named-mismatch")
         self.assertEqual(kind(out("fail", "pass", "red", "case-0001: exit=0 expected one record: x\n")), "named-malformed")
         self.assertEqual(kind(out("fail", "pass", "red", "case-0001: exit=1 case exited nonzero\n")), "case-exit")
         self.assertEqual(kind(out("fail", "pass", "red", "build: exit=1\ncase-0000: exit=missing x\n")), "build")

@@ -28,10 +28,31 @@ namespace {
 
 [[noreturn]] void die() { std::exit(1); }
 
+// The solver was called and failed: it threw, or returned a status or result of a shape its
+// contract never allows. A completed observation: one reply the scorer reads as a named
+// mismatch (tools/compare_cases.py SOLVER_FAULTS), never a missing reply. (A crash inside
+// the solver, a signal, is not recoverable: it stays a hold.)
+[[noreturn]] void solver_fault(const char *kind) {
+    std::printf("refuse solver_%s\n", kind);
+    std::exit(0);
+}
+
+[[noreturn]] void solver_wrong_shape() { solver_fault("wrong_shape"); }
+
+// The solver's call, with an exception thrown inside it caught (see solver_fault).
+template <class Call>
+auto solver_call(Call call) -> decltype(call()) {
+    try {
+        return call();
+    } catch (...) {
+        solver_fault("exception");
+    }
+}
+
 void refuse(int rc) {
     static const char *const tokens[] = {nullptr, "past_end", "nonzero_padding", "trailing_data",
         "value_out_of_range", "invalid_value", "non_finite_float", "embedded_nul", "invalid_utf8"};
-    if (rc < 1 || rc > 8) die();
+    if (rc < 1 || rc > 8) solver_wrong_shape();
     std::printf("refuse %s\n", tokens[rc]);
 }
 
@@ -117,20 +138,20 @@ int main(int argc, char **argv) {
             std::vector<unsigned char> in = unhex(argv[3]);
             if (wide) {
                 uint64_t v = 0;
-                rc = p04_decode_float64(in.data(), in.size(), &v, &bits);
+                rc = solver_call([&] { return p04_decode_float64(in.data(), in.size(), &v, &bits); });
                 if (rc == 0) std::printf("ok %016llx\n", (unsigned long long)v);
             } else {
                 uint32_t v = 0;
-                rc = p04_decode_float32(in.data(), in.size(), &v, &bits);
+                rc = solver_call([&] { return p04_decode_float32(in.data(), in.size(), &v, &bits); });
                 if (rc == 0) std::printf("ok %08lx\n", (unsigned long)v);
             }
         } else if (wide) {
-            rc = p04_encode_float64(ieee_hex(argv[3], 16), out, sizeof out, &nout, &bits);
+            rc = solver_call([&] { return p04_encode_float64(ieee_hex(argv[3], 16), out, sizeof out, &nout, &bits); });
         } else {
-            rc = p04_encode_float32((uint32_t)ieee_hex(argv[3], 8), out, sizeof out, &nout, &bits);
+            rc = solver_call([&] { return p04_encode_float32((uint32_t)ieee_hex(argv[3], 8), out, sizeof out, &nout, &bits); });
         }
         if (rc != 0) refuse(rc);
-        else if (!decode) { if (nout > sizeof out) die(); say_bytes(out, nout, bits); }
+        else if (!decode) { if (nout > sizeof out) solver_wrong_shape(); say_bytes(out, nout, bits); }
         return 0;
     }
     if (layout == "compressed_float") {
@@ -139,7 +160,7 @@ int main(int argc, char **argv) {
         if (decode) {
             std::vector<unsigned char> in = unhex(argv[6]);
             uint64_t integer = 0;
-            rc = p04_decode_compressed(min, max, res, in.data(), in.size(), &integer, &bits);
+            rc = solver_call([&] { return p04_decode_compressed(min, max, res, in.data(), in.size(), &integer, &bits); });
             if (rc != 0) refuse(rc);
             else std::printf("ok %d %llu\n", bits, (unsigned long long)integer);
             return 0;
@@ -148,9 +169,9 @@ int main(int argc, char **argv) {
         int prc = parse_u64(argv[6], &integer);
         if (prc == 1) die();
         if (prc == 2) { std::puts("refuse invalid_value"); return 0; }
-        rc = p04_encode_compressed(min, max, res, integer, out, sizeof out, &nout, &bits);
+        rc = solver_call([&] { return p04_encode_compressed(min, max, res, integer, out, sizeof out, &nout, &bits); });
         if (rc != 0) refuse(rc);
-        else { if (nout > sizeof out) die(); say_bytes(out, nout, bits); }
+        else { if (nout > sizeof out) solver_wrong_shape(); say_bytes(out, nout, bits); }
         return 0;
     }
     die();

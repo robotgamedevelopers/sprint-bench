@@ -31,6 +31,9 @@ pub fn main() !void {
         const val = try std.fmt.parseInt(i128, req.input.integer orelse "0", 10);
         var outb: [64]u8 = undefined;
         const r = slotmod.encode(min, max, val, &outb) catch { try out("{\"ok\":false,\"reason\":\"range\"}\n"); return; };
+        // a length past the caller's buffer is a result of a shape the contract never allows: a
+        // named mismatch (tools/compare_cases.py SOLVER_FAULTS), not a bounds panic and no reply
+        if (r.len > outb.len) { try out("{\"ok\":false,\"reason\":\"solver_wrong_shape\"}\n"); return; }
         try out("{\"ok\":true,\"value\":{\"bytes\":\"");
         for (outb[0..r.len]) |b| try printOut("{x:0>2}", .{b});
         try printOut("\",\"bits\":{d}}}}}\n", .{r.bits});

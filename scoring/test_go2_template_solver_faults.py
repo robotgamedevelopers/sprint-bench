@@ -1,0 +1,177 @@
+"""go2 template drivers: a template helper that panics is a named mismatch, not a hold.
+
+Each test builds the real trusted scoring/go2/driver_<tag>_template.go the way the template
+recipe does (package main, one directory), beside a small stand-in for the shared runtime and a
+planted slot whose helpers read SOLVER_MODE per run: "panic" panics inside the helper, "good"
+answers. The reply goes through the real line bridge (or straight to the driver, for p03) and
+compare_cases. A driver that fails before it calls a helper still holds. No real time, sockets
+or network.
+"""
+import os
+from pathlib import Path
+import shutil
+import subprocess
+import tempfile
+import unittest
+
+from test_solver_faults import FAULT, ROOT, bridged, direct
+import line_bridge as lb  # noqa: E402  (test_solver_faults puts tools/ on the path)
+
+# A stand-in for the BASE shared runtime (internal/codegen/go2/runtime.go.tmpl): the same
+# names and signatures the template drivers use, with plain bit cursors.
+RUNTIME = """package main
+
+type Refused struct{ Reason string }
+
+func (e *Refused) Error() string { return "refused: " + e.Reason }
+
+type InvalidValue struct{ Reason string }
+
+func (e *InvalidValue) Error() string { return "invalid value: " + e.Reason }
+
+type BitWriter struct {
+	data        []byte
+	bitsWritten int64
+}
+
+func NewBitWriter(buf []byte) *BitWriter { return &BitWriter{data: buf} }
+
+func (w *BitWriter) BitsWritten() int64 { return w.bitsWritten }
+
+func (w *BitWriter) PutBits(value uint64, n int) {
+	for i := 0; i < n; i++ {
+		if value>>uint(i)&1 == 1 {
+			w.data[w.bitsWritten/8] |= 1 << uint(w.bitsWritten%8)
+		}
+		w.bitsWritten++
+	}
+}
+
+func (w *BitWriter) PutValue(value uint64, n int) { w.PutBits(value, n) }
+
+func (w *BitWriter) Finish() []byte { return w.data[:(w.bitsWritten+7)/8] }
+
+type BitReader struct {
+	data     []byte
+	bitsRead int64
+}
+
+func NewBitReader(buf []byte) *BitReader { return &BitReader{data: buf} }
+
+func (r *BitReader) BitsRead() int64 { return r.bitsRead }
+
+func (r *BitReader) GetValue(n int) (uint64, bool) {
+	var v uint64
+	for i := 0; i < n; i++ {
+		if r.bitsRead >= int64(len(r.data))*8 {
+			return 0, false
+		}
+		v |= uint64(r.data[r.bitsRead/8]>>uint(r.bitsRead%8)&1) << uint(i)
+		r.bitsRead++
+	}
+	return v, true
+}
+
+func (r *BitReader) GetBits(n int) (uint32, bool) {
+	v, ok := r.GetValue(n)
+	return uint32(v), ok
+}
+
+func (r *BitReader) Finish() bool { return (r.bitsRead+7)/8 == int64(len(r.data)) }
+
+func IsFiniteFloat32(bits uint32) bool { return bits&0x7f800000 != 0x7f800000 }
+"""
+
+MODE = 'mode := os.Getenv("SOLVER_MODE"); if mode == "panic" { panic("planted template helper") }; _ = mode\n'
+
+
+class TemplateDriver:
+    """Builds one trusted template driver with the stand-in runtime and a planted slot."""
+
+    def setUp(self):
+        if not shutil.which("go"):
+            self.skipTest("go is required")
+        self.dir = Path(tempfile.mkdtemp(prefix="go2-template-faults-"))
+        self.addCleanup(shutil.rmtree, self.dir, True)
+
+    def build(self, tag, slot_text, imports=("os",)):
+        work = self.dir / "template"
+        work.mkdir()
+        shutil.copyfile(ROOT / "go2" / f"driver_{tag}_template.go", work / "driver.go")
+        (work / "foundation.go").write_text(RUNTIME)
+        head = "package main\n\nimport (\n" + "".join(f'\t"{name}"\n' for name in imports) + ")\n\n"
+        (work / "slot_template.go").write_text(head + slot_text)
+        (self.dir / "go.mod").write_text("module trial\n\ngo 1.21\n")
+        env = dict(os.environ, CGO_ENABLED="0", GOTOOLCHAIN="local", GOPROXY="off", GOFLAGS="-mod=mod",
+                   GOCACHE=str(self.dir / "gocache"), GOPATH=str(self.dir / "gopath"))
+        done = subprocess.run(["go", "build", "-o", "driver_template", "./template"], capture_output=True,
+                              cwd=self.dir, env=env)
+        self.assertEqual(done.returncode, 0, done.stderr.decode(errors="replace"))
+        return str(self.dir / "driver_template")
+
+    def outcome(self, slot, exe, request, expected, mode):
+        env = dict(os.environ, SOLVER_MODE=mode)
+        if slot == "p03-ranged-int":
+            return direct([exe], request, expected, env=env)[0]
+        return bridged(slot, request, [exe], expected, env=env)[0]
+
+    def modes(self, slot, exe, cases):
+        """cases: (request, expected answer when good). Panic is FAULT; good is ok."""
+        for request, expected in cases:
+            self.assertEqual(self.outcome(slot, exe, request, expected, "panic"), FAULT, request)
+            self.assertEqual(self.outcome(slot, exe, request, expected, "good"), ("ok", ""), request)
+
+    def holds_before_the_call(self, exe, argv, stdin=b""):
+        # the driver refuses its own malformed input before any helper runs: no record, a hold
+        done = subprocess.run([exe, *argv], input=stdin, capture_output=True,
+                              env=dict(os.environ, SOLVER_MODE="panic"))
+        self.assertEqual((done.returncode, done.stdout), (1, b""))
+
+
+def template(slot, op, params, data):
+    return {"v": 1, "slot": slot, "op": op, "params": dict(params, surface="template"), "input": data}
+
+
+class P01Template(TemplateDriver, unittest.TestCase):
+    SLOT = "p01-const-enum-flags"
+    HELPERS = ("func p01EncodeSample(w *BitWriter, state, mask int) error {\n" + MODE +
+               "\tw.PutBits(uint64(state), 13); return nil\n}\n\n"
+               "func p01DecodeSample(r *BitReader) (state, mask int, err error) {\n" + MODE +
+               "\tr.GetValue(13); return 5, 1, nil\n}\n")
+
+    def test_a_panicking_helper_is_a_named_mismatch(self):
+        exe = self.build("p01", self.HELPERS)
+        self.modes(self.SLOT, exe, (
+            (template(self.SLOT, "encode", {"layout": "Sample"}, {"state": "1", "mask": "0"}),
+             {"ok": True, "value": {"bits": 13, "bytes": "0100"}}),
+            (template(self.SLOT, "decode", {"layout": "Sample"}, {"bytes": "0000"}),
+             {"ok": True, "value": {"bits": 13, "state": "5", "mask": "1"}}),
+        ))
+        self.holds_before_the_call(exe, ["decode", "Sample", "0", "template"])
+
+
+class P03Template(TemplateDriver, unittest.TestCase):
+    SLOT = "p03-ranged-int"
+    HELPERS = ("type p03BitWriter struct {\n\tbits int\n\tout  []byte\n}\n\n"
+               "type p03BitReader struct {\n\tin   []byte\n\tbits int\n}\n\n"
+               "func p03BitsRequired(lo, hi int64) int { return 3 }\n\n"
+               "func p03NewWriter() *p03BitWriter { return &p03BitWriter{} }\n\n"
+               "func p03PutRanged(w *p03BitWriter, lo, hi, value int64) error {\n" + MODE +
+               "\tw.bits, w.out = 3, []byte{byte(value - lo)}; return nil\n}\n\n"
+               "func p03BitsWritten(w *p03BitWriter) int { return w.bits }\n\n"
+               "func p03WriterFinish(w *p03BitWriter) []byte { return w.out }\n\n"
+               "func p03NewReader(in []byte) *p03BitReader { return &p03BitReader{in: in} }\n\n"
+               "func p03GetRanged(r *p03BitReader, lo, hi int64) (int64, error) {\n" + MODE +
+               "\tr.bits = 3; return lo + int64(r.in[0]), nil\n}\n\n"
+               "func p03ReaderFinish(r *p03BitReader) error { return nil }\n\n"
+               "func p03BitsRead(r *p03BitReader) int { return r.bits }\n")
+
+    def test_a_panicking_helper_is_a_named_mismatch(self):
+        exe = self.build("p03", self.HELPERS)
+        self.modes(self.SLOT, exe, (
+            (template(self.SLOT, "encode", {"min": "0", "max": "7"}, {"integer": "5"}),
+             {"ok": True, "value": {"bytes": "05", "bits": 3}}),
+            (template(self.SLOT, "decode", {"min": "0", "max": "7"}, {"bytes": "05"}),
+             {"ok": True, "value": {"integer": "5", "bits": 3}}),
+        ))
+        self.holds_before_the_call(exe, [], b'{"v":1}\n')

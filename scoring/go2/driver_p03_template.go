@@ -15,6 +15,23 @@ import (
 
 func trialDie() { os.Exit(1) }
 
+// trialInSolver is set just before the driver first calls a template helper. A panic after
+// that is the candidate's (the driver's own checks before the call exit, never panic): one
+// reply the scorer reads as a named mismatch (solver_exception, as the standalone go2 drivers
+// reply), never a missing reply. A panic before it, or in another goroutine, is not
+// recovered: no record, a hold.
+var trialInSolver bool
+
+func trialGuard() {
+	if r := recover(); r != nil {
+		if !trialInSolver {
+			panic(r)
+		}
+		_, _ = os.Stdout.WriteString(`{"ok":false,"reason":"solver_exception"}` + "\n")
+		os.Exit(0)
+	}
+}
+
 func trialParseValue(dec *json.Decoder) (any, error) {
 	tok, err := dec.Token()
 	if err != nil {
@@ -133,6 +150,7 @@ func trialReadRefusal(err error, allowed ...string) {
 }
 
 func main() {
+	defer trialGuard()
 	raw, err := io.ReadAll(io.LimitReader(os.Stdin, 1<<20+1))
 	if err != nil || len(raw) == 0 || len(raw) > 1<<20 || raw[len(raw)-1] != '\n' || bytes.Count(raw, []byte("\n")) != 1 {
 		trialDie()
@@ -194,6 +212,7 @@ func main() {
 		if !ok {
 			trialDie()
 		}
+		trialInSolver = true
 		w := p03NewWriter()
 		if err := p03PutRanged(w, lo, hi, value); err != nil {
 			if inv, ok := err.(*InvalidValue); ok && inv != nil {
@@ -219,6 +238,7 @@ func main() {
 		if err != nil {
 			trialDie()
 		}
+		trialInSolver = true
 		r := p03NewReader(in)
 		value, err := p03GetRanged(r, lo, hi)
 		if err != nil {

@@ -10,6 +10,29 @@ import (
 
 func trialDie() { os.Exit(1) }
 
+// trialInSolver is set just before the driver first calls the solver. A panic after that is
+// the solver's (the driver's own checks before the call exit, never panic): a completed
+// observation, one reply the scorer reads as a named mismatch (tools/compare_cases.py
+// SOLVER_FAULTS), never a missing reply. A panic before it, or in another goroutine, is
+// not recovered: no record, a hold.
+var trialInSolver bool
+
+func trialGuard() {
+	if r := recover(); r != nil {
+		if !trialInSolver {
+			panic(r)
+		}
+		trialFault("exception")
+	}
+}
+
+// trialFault replies for a solver that was called and failed: it panicked, or returned a
+// result of a shape its contract never allows.
+func trialFault(kind string) {
+	_, _ = os.Stdout.WriteString("refuse solver_" + kind + "\n")
+	os.Exit(0)
+}
+
 func trialSay(s string) {
 	_, _ = os.Stdout.WriteString(s + "\n")
 	os.Exit(0)
@@ -34,6 +57,7 @@ func trialHexOut(b []byte) string {
 }
 
 func main() {
+	defer trialGuard()
 	args := os.Args[1:]
 	if len(args) != 4 {
 		trialDie()
@@ -56,8 +80,10 @@ func main() {
 	var reason string
 	switch args[0] {
 	case "decode":
+		trialInSolver = true
 		out, bits, reason = p06Decode(isString, int(max), in)
 	case "encode":
+		trialInSolver = true
 		out, bits, reason = p06Encode(isString, int(max), in)
 	default:
 		trialDie()
@@ -67,10 +93,10 @@ func main() {
 	case "value_out_of_range", "past_end", "trailing_data", "nonzero_padding", "embedded_nul", "invalid_utf8":
 		trialSay("refuse " + reason)
 	default:
-		trialDie()
+		trialFault("wrong_shape")
 	}
 	if bits < 0 || (args[0] == "encode" && (bits+7)/8 != len(out)) {
-		trialDie()
+		trialFault("wrong_shape")
 	}
 	trialSay("ok " + strconv.Itoa(bits) + " " + trialHexOut(out))
 }

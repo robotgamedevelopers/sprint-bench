@@ -11,6 +11,29 @@ import (
 
 func die() { os.Exit(1) }
 
+// trialInSolver is set just before the driver first calls the solver. A panic after that is
+// the solver's (the driver's own checks before the call exit, never panic): a completed
+// observation, one reply the scorer reads as a named mismatch (tools/compare_cases.py
+// SOLVER_FAULTS), never a missing reply. A panic before it, or in another goroutine, is
+// not recovered: no record, a hold.
+var trialInSolver bool
+
+func trialGuard() {
+	if r := recover(); r != nil {
+		if !trialInSolver {
+			panic(r)
+		}
+		trialFault("exception")
+	}
+}
+
+// trialFault replies for a solver that was called and failed: it panicked, or returned a
+// result of a shape its contract never allows.
+func trialFault(kind string) {
+	_, _ = os.Stdout.WriteString("{\"ok\":false,\"reason\":\"solver_" + kind + "\"}\n")
+	os.Exit(0)
+}
+
 func parseValue(dec *json.Decoder) (any, error) {
 	tok, err := dec.Token()
 	if err != nil {
@@ -122,6 +145,7 @@ func sayBytes(b []byte, bits int) {
 }
 
 func main() {
+	defer trialGuard()
 	raw, err := io.ReadAll(io.LimitReader(os.Stdin, 1<<20+1))
 	if err != nil || len(raw) == 0 || len(raw) > 1<<20 || raw[len(raw)-1] != '\n' || bytes.Count(raw, []byte("\n")) != 1 {
 		die()
@@ -183,6 +207,7 @@ func main() {
 			sayWire()
 			return
 		}
+		trialInSolver = true
 		value, bits, refuse := p03Decode(lo, hi, rawBytes)
 		if refuse {
 			sayWire()
@@ -202,6 +227,7 @@ func main() {
 			sayRange()
 			return
 		}
+		trialInSolver = true
 		out, bits, refuse := p03Encode(lo, hi, value)
 		if refuse {
 			sayRange()

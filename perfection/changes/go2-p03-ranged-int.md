@@ -26,6 +26,8 @@
   read, and prints one JSON record of the same shape. A write error that is not an
   `*InvalidValue`, or a read error that is not a `*Refused` with the token the rules assign, is
   reported as `other_error`, which no case expects.
+- A template helper that panics is answered `{"ok":false,"reason":"solver_exception"}`: a named mismatch, as the standalone go2
+  drivers answer a panicking solver; a failure before the driver's first helper call still holds.
 - `scoring/cases/go2/p03-ranged-int.jsonl`: this card's own ledger. The shared rows are kept
   unchanged and in order; rows on the template surface are added for both directions: accepts on a
   shifted range, a zero-crossing span above 2^31, the full `int64` range, a span above 2^63, a
@@ -46,3 +48,6 @@ reverted to the BASE stub is red on the first template row (`template_build_fail
 with one template helper given wrong logic and the right signatures is red on a named template row.
 Every expected value was derived twice: an independent computation from the BASE spec and the
 reference through the scorer.
+
+The reference with a panic planted in `p03GetRanged` is red on the first template row that calls it,
+as `mismatch (solver_exception)`.

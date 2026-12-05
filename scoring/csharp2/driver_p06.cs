@@ -13,7 +13,35 @@ namespace Schema
     {
         static readonly string[] Reasons = { null, "past_end", "nonzero_padding", "trailing_data", "value_out_of_range", "invalid_value", "non_finite_float", "embedded_nul", "invalid_utf8" };
 
+        // trialInSolver is set just before the driver calls the solver. An exception after that is
+        // the solver's (the driver's own checks before the call return or exit, never throw): a
+        // completed observation, one reply the scorer reads as a named mismatch
+        // (tools/compare_cases.py SOLVER_FAULTS), never a missing reply. One before it is not
+        // caught: no record, a hold.
+        static bool trialInSolver;
+
         public static int Main(string[] args)
+        {
+            try
+            {
+                return TrialMain(args);
+            }
+            catch (Exception) when (trialInSolver)
+            {
+                return SolverFault("exception");
+            }
+        }
+
+        // The solver was called and failed: it threw, or returned a result of a shape its
+        // contract never allows.
+        static int SolverFault(string kind)
+        {
+            Console.Out.Write("refuse solver_" + kind + "\n");
+            Console.Out.Flush();
+            return 0;
+        }
+
+        static int TrialMain(string[] args)
         {
             if (args.Length != 4) return 1;
             string op = args[0], layout = args[1];
@@ -27,18 +55,20 @@ namespace Schema
             if (op == "decode")
             {
                 var payload = new byte[1][];
+                trialInSolver = true;
                 int rc = P06StringsBytes.Decode(text, max, input, payload, bits);
                 if (rc != 0) return Refuse(rc);
-                if (payload[0] == null) return 1;
+                if (payload[0] == null) return SolverFault("wrong_shape");
                 return Say("ok " + bits[0].ToString(CultureInfo.InvariantCulture) + " " + ToHex(payload[0], payload[0].Length));
             }
             if (op == "encode")
             {
                 var dst = new byte[input.Length + 16];
                 var written = new int[1];
+                trialInSolver = true;
                 int rc = P06StringsBytes.Encode(text, max, input, dst, written, bits);
                 if (rc != 0) return Refuse(rc);
-                if (written[0] < 0 || written[0] > dst.Length) return 1;
+                if (written[0] < 0 || written[0] > dst.Length) return SolverFault("wrong_shape");
                 return Say("ok " + bits[0].ToString(CultureInfo.InvariantCulture) + " " + ToHex(dst, written[0]));
             }
             return 1;
@@ -46,7 +76,7 @@ namespace Schema
 
         static int Refuse(int rc)
         {
-            if (rc < 0 || rc >= Reasons.Length || Reasons[rc] == null) return 1;
+            if (rc < 0 || rc >= Reasons.Length || Reasons[rc] == null) return SolverFault("wrong_shape");
             return Say("refuse " + Reasons[rc]);
         }
 

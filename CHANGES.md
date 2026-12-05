@@ -14,6 +14,59 @@ card.
 Results are identified by panel digest, card, revision and brief SHA-256 (the card file's bytes
 after the front matter). `VOID.tsv` is the same void list in machine-readable form.
 
+## The Odin p03 driver observes refusal status, spare output bytes and the refused writer's state
+
+Scorer change (scoring/odin/driver.odin, the odin/ranged-integers driver); no card revision, no brief
+and no ledger change. Stella showed three implementations that each break a requirement of the brief
+and passed every case through the earlier driver: a whole-packet decode or encode that refuses with
+the wrong status (the driver printed only the status it expected, so `range` from a decode or `wire`
+from an encode read as success), an encode that changes the caller's bytes past the length it returns,
+and a refused cursor write that changes the writer's pending scratch word without advancing its bit
+count. The driver now prints every refusal by its own name, prefills `out` up to its capacity with a
+position-varying sentinel and replies `changed bytes after output` when a byte past the returned length
+differs, and on a refused write compares the whole writer (bit count, scratch word, scratch bits, word
+index) and its storage with their state before the call. Each is a completed reply that differs from the
+expected one: a named mismatch, never a hold. A returned length past the buffer stays `solver_wrong_shape`;
+a bounds trap stays a hold. A result on odin/ranged-integers that passed under the earlier scorer is
+not a pass under this one until re-run; no other card uses this driver.
+
+## A caught solver fault keeps its red kind in the result
+
+Scorer change; no card revision, no brief and no ledger change, so no result is voided by it. The
+referee's red witness `case-N: mismatch (solver_exception)` (or `solver_wrong_shape`) was classified
+`unknown` in the result's `referee_red_kind`, so the counting rule and the bench summary did not name
+it a mismatch although the verdict and witness were right. It is now `mismatch`, its reason kept in the
+witness (`referee_case`); any other parenthesised reason still names nothing. Verdicts are unchanged.
+
+## A solver failure the trusted driver catches is a named mismatch
+
+Scorer change; no card revision and no ledger change. A driver that called the solver and caught it
+failing (it threw, raised or panicked where the language lets the driver recover, or it returned a
+value or status its contract never allows) used to exit with no reply, which the scorer held as
+missing output. That is a completed observation of wrong behaviour, not process loss: the driver now
+replies `{"ok": false, "reason": "solver_exception"}` or `"solver_wrong_shape"` (behind
+`tools/line_bridge.py`, `refuse solver_exception` / `refuse solver_wrong_shape`, passed on as that
+record for every slot), and `tools/compare_cases.py` scores it red, `mismatch (solver_exception)`.
+No ledger may expect either reason. A driver or harness failure before the solver is called, a
+signal, and a runtime abort the language cannot recover (Goose, Lobster, C, Zig and Odin panics,
+GDScript script errors) are unchanged holds. Covered: js2, python2, lua2, moo2, rust2, go2, java2,
+csharp2 (exceptions and wrong shapes); cpp2 (exceptions); c2, goose2, lobster2, zig, odin (wrong
+shapes; a Zig slot `run` error); the Lua and Moo hook observers. A BASE that used to hold because it
+throws (python2 and the other raising stubs) is now red at the referee. References' replies are
+unchanged byte for byte.
+
+## Next pin: a panel row names the ledger its card declares
+
+Scorer and panel change; no card revision, no brief and no ledger change, so no result is voided by it.
+When the public tree holds no ledger of a card's own language and the card declares `cases_sha256:`, the
+card is graded only on the referee route, on the ledger it declares; its panel row now names that digest
+instead of the shared public ledger the public tree falls back to (45 rows, among them odin/ranged-integers
+and lobster2/packet-arrays, which named e2e811a8 and c6954ac4 while declaring bafd2e2f and 988f6ed6).
+A language's own ledger in the tree is still hashed as it is, so a wrong installed ledger shows as its own
+digest, and a tree with the declared private ledgers installed gives the same panel as the public tree.
+Cards that declare nothing still name the shared ledger. Selection is unchanged: `ledger_path` and
+`pin_problem` decide what is run and held exactly as before.
+
 ## Next pin freeze: one line bridge, neutral receipts, public tree guard
 
 Scorer change; no card revision and no ledger change, so no result is voided by it. `tools/line_bridge.py`
@@ -563,3 +616,19 @@ The native referee now observes exact packet-end status codes, decoded bit count
 The previous six cases used one packet layout and merged three distinct end-of-packet refusal names. Revision 2 tests other layouts, exact refusal names and the rendered template helpers. It specifies the helper signatures so a fresh implementation has the same call contract as the grader. All outcomes on Go integer-bits revision 1 are superseded.
 
 Go integer bits revision 3 corrects the explanation of a negative signed value and of partial progress during a failed wide-field read. The callable interfaces and observations are identical to revision 2. Receipts continue to identify their original brief revision.
+
+## Rust table strings and bytes, revision 3
+
+Revision 3 checks the returned decode bit count, unknown-field framing and stored types in the Note codec. It replaces revision 2 and voids its results. The Rust trial reports a caught solver panic as a solver exception.
+
+## Odin ranged integers, revision 3
+
+The revision-2 case ledger (bafd2e2f) was published by mistake. Revision 3 pins a fresh ledger of 68 cases (e3dbcbf1), kept with the private referee, that covers the same classes with new values and shares no request with any ledger of this slot ever published. The brief and the driver are unchanged. It replaces revision 2 and voids its results. See `perfection/changes/odin-p03-ranged-int.md`.
+
+## Go constants, enums and flags, revision 3
+
+Revision 3 names the two template helpers' signatures and adds a rendered template call surface: the referee now builds the slot's `.go.tmpl` with the shared runtime and its own trusted driver (`scoring/go2/driver_p01_template.go`) and grades template rows in a fresh private ledger (pinned by `cases_sha256`), so a template left at the BASE stub is red. A template helper that panics is a named mismatch (`solver_exception`). It carries revision 2's ledger rows and section corrections, replaces revisions 1 and 2 and voids their results. See `perfection/changes/go2-p01-const-enum-flags.md`.
+
+## Go ranged integers, revision 2
+
+Revision 2 names the template helpers' signatures and adds a rendered template call surface: the referee now builds the slot's `.go.tmpl` with the shared runtime and its own trusted driver (`scoring/go2/driver_p03_template.go`) and grades template rows in a fresh private ledger (pinned by `cases_sha256`), so a template left at the BASE stub is red. A template helper that panics is a named mismatch (`solver_exception`). It replaces the earlier revisions and voids their results. See `perfection/changes/go2-p03-ranged-int.md`.
