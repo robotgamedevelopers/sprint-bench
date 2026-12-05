@@ -101,3 +101,26 @@ mutants below are all pass. Each mutant of the reference is red at the referee o
 - the revision 3 mutants stay red where they were: `case-0071`, `case-0027`, `case-0032`,
   `case-0037`, `case-0021`, `case-0032`.
 Receipts: `perfection/receipts/goose2/packet-arrays/`.
+
+## goose2/packet-arrays (goose2@p07-packet-arrays): revision 5
+
+**Root cause.** The revision 4 refusal rows with caller-owned output refused early. On encode
+they refused on the count or the first element, and the one late bad element was in a counted
+list. On decode the only fixed truncations cut a short packet. A codec that streams into the
+caller's `out` and refuses late passed every row: a fixed-array writer that writes each element
+as it checks it, or a counted-array reader that appends each element as it reads it and so leaves
+the earlier elements behind when a later element is cut off. Both broke the brief's "on refusal,
+leave `out` exactly as it was".
+
+**The fix.** The ledger keeps its 93 revision 4 rows and adds 24 fresh rows with caller-owned
+output. Each refusal comes late, after several good elements, and sits beside a lawful neighbour.
+- Encode: fixed `[5]` with a bad fifth element, `[4]` with a bad fourth, and `[6]` with a bad
+  fifth. Counted `[0..6]` with a bad fifth, `[2..8]` with a bad seventh, and `[5..5]` with a bad
+  fifth. Each expects the output to be exactly the prefix.
+- Decode: fixed `[5]` with the fifth element cut and with it missing, `[4]` with the fourth cut.
+  Counted `[1..6]` with the fifth cut, `[0..7]` with the fourth missing, and `[6..6]` with the
+  sixth cut. Then a trailing byte and nonzero padding after five counted elements, and a trailing
+  byte after five fixed elements.
+- The brief, the driver and the bridge are unchanged. `revision: 5`, `cases_sha256` updated.
+
+**What it voids.** Every result for goose2/packet-arrays on revisions 1 to 4.
