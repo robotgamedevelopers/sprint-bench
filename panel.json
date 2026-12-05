@@ -1,8 +1,8 @@
 {
- "panel": "sprint-bench-panel-next-pin-card-identity-r2",
- "digest": "8c9cdd671bdb654abdd697632786257272c77ac022beab34b15d879f7393fb02",
- "version": "next-pin-card-identity-r2",
- "scoring_sha256": "60c53b9aedc3a9075229562e3da4896769fa07fe2f05b78e64c147f208e148aa",
+ "panel": "sprint-bench-panel-next-pin-bapc-2024-jumbledscoreboards-kotlin",
+ "digest": "745d92fd5069ff6e6cc03339ee69de7ea1e376aaf97ecfd677dd3ade656989e7",
+ "version": "next-pin-bapc-2024-jumbledscoreboards-kotlin",
+ "scoring_sha256": "04eb41ac62bb2845df6cbf4315c2ea4005a97b82d42f6b77924fa7319f35d1db",
  "cards": [
   {
    "card": "c2/128-bit-integers-and-fixed-point",
@@ -205,6 +205,19 @@
    "pinned_cases_sha256": "852a9808d854997beada412326ad09efd796f39daf6763b7bf5ed7f67056bce5",
    "base_files_sha256": "d7982e0c3fd8d6eda18b7a5aa44ee184d91eb7b71607352b63121c02bc406705",
    "owned": "solution.js",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
+   "card": "corpus/kotlin/bapc-2024-jumbledscoreboards-kotlin",
+   "slot": "bapc-2024-jumbledscoreboards-kotlin",
+   "base": "6b87ebb4f2d47e441835435238b3a3987c086552",
+   "revision": 1,
+   "brief_sha256": "573e3ee21345819ca6783d96214cca1fb1cf3453c264ffb246c1bcbd18c23d42",
+   "cases_sha256": "ee1701abe8ba63ef14f739f1e17b0a665c81e118854340a4e15eda37cf42792f",
+   "pinned_cases_sha256": "ee1701abe8ba63ef14f739f1e17b0a665c81e118854340a4e15eda37cf42792f",
+   "base_files_sha256": "662c654a756f48543f1ca8a8231822e01744d486f8c064d1dd953bf328b4a196",
+   "owned": "main.kt",
    "family": "corpus",
    "catalog": "ready"
   },
@@ -2368,7 +2381,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-next-pin-card-identity-r1",
-  "digest": "d7b2398211b968ffb8b70bf6ea27c0f6861681c0cdf846d5dcba83480cad176b"
+  "panel": "sprint-bench-panel-next-pin-card-identity-r2",
+  "digest": "8c9cdd671bdb654abdd697632786257272c77ac022beab34b15d879f7393fb02"
  }
 }
