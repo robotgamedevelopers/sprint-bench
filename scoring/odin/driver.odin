@@ -80,7 +80,7 @@ main :: proc() {
 			return
 		}
 		v, bits, ref := rt.decode_p03(min, max, raw)
-		if ref == .Wire { fmt.println("{\"ok\":false,\"reason\":\"wire\"}"); return }
+		if ref != .None { refused(ref); return }
 		fmt.printf("{{\"ok\":true,\"value\":{{\"integer\":\"%d\",\"bits\":%d}}}}\n", v, bits)
 	} else {
 		val := parse_i128(find_str(line, "\"integer\":\""))
@@ -88,14 +88,16 @@ main :: proc() {
 		if two {
 			lead := parse_i128(find_str(line, "\"lead\":\""))
 			w := rt.write_stream_init(out[:])
-			before := 0
+			before := w
+			storage_before := out
 			ref := rt.write_ranged(&w, lead_min, lead_max, lead)
 			if ref == .None {
-				before = w.bits_written
+				before = w
+				storage_before = out
 				ref = rt.write_ranged(&w, min, max, val)
 			}
 			if ref != .None {
-				if w.bits_written != before {
+				if w.bits_written != before.bits_written || w.scratch != before.scratch || w.scratch_bits != before.scratch_bits || w.word_index != before.word_index || out != storage_before {
 					// A refused write must leave the stream as it was.
 					fmt.println("{\"ok\":false,\"reason\":\"a refused write wrote bits\"}")
 					return
@@ -111,8 +113,19 @@ main :: proc() {
 		}
 		capacity := len(out)
 		if strings.contains(line, "\"cap\":\"") do capacity = int(parse_i128(find_str(line, "\"cap\":\"")))
+		// spare caller bytes carry a sentinel that varies by position: an encode must leave
+		// every byte past the length it returns as it found it
+		for i in 0..<capacity do out[i] = u8(0xa5 ~ u8(i))
 		length, bits, ref := rt.encode_p03(min, max, val, out[:capacity])
-		if ref == .Range { fmt.println("{\"ok\":false,\"reason\":\"range\"}"); return }
+		if ref != .None { refused(ref); return }
+		// a length past the caller's buffer is a result of a shape the contract never allows: a
+		// named mismatch (tools/compare_cases.py SOLVER_FAULTS), not a bounds trap and no reply
+		if length < 0 || length > capacity { fmt.println("{\"ok\":false,\"reason\":\"solver_wrong_shape\"}"); return }
+		for i in length..<capacity {
+			if out[i] != u8(0xa5 ~ u8(i)) {
+				fmt.println("{\"ok\":false,\"reason\":\"changed bytes after output\"}"); return
+			}
+		}
 		fmt.print("{\"ok\":true,\"value\":{\"bytes\":\"")
 		for b in out[:length] { fmt.printf("%02x", b) }
 		fmt.printf("\",\"bits\":%d}}}}\n", bits)

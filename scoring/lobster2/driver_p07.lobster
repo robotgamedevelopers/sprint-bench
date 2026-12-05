@@ -6,6 +6,14 @@ def drv_fail():
     set_exit_code(1)
     return from program
 
+// The solver was called and returned a status or result of a shape its contract never
+// allows: a completed observation, one reply the scorer reads as a named mismatch
+// (tools/compare_cases.py SOLVER_FAULTS), never a missing reply. (A Lobster runtime error
+// inside the solver is not catchable: it stays a hold.)
+def drv_wrong_shape():
+    print "refuse solver_wrong_shape"
+    return from program
+
 def drv_nibble(c: int) -> int:
     if c >= '0' and c <= '9':
         return c - '0'
@@ -83,7 +91,7 @@ def drv_split(t: string) -> [string]:
 def drv_refuse(st: int):
     let tokens = ["ok", "past_end", "nonzero_padding", "trailing_data", "value_out_of_range", "invalid_value"]
     if st < 1 or st >= length(tokens):
-        drv_fail()
+        drv_wrong_shape()
     print "refuse " + tokens[st]
 
 def drv_main():

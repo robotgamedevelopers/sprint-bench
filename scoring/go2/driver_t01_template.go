@@ -24,6 +24,23 @@ import (
 
 func trialDie() { os.Exit(1) }
 
+// trialInSolver is set just before the driver first calls a template helper. A panic after
+// that is the candidate's (the driver's own checks before the call exit, never panic): one
+// reply the scorer reads as a named mismatch (solver_exception, as the standalone go2 drivers
+// reply), never a missing reply. A panic before it, or in another goroutine, is not
+// recovered: no record, a hold.
+var trialInSolver bool
+
+func trialGuard() {
+	if r := recover(); r != nil {
+		if !trialInSolver {
+			panic(r)
+		}
+		_, _ = os.Stdout.WriteString("refuse solver_exception\n")
+		os.Exit(0)
+	}
+}
+
 func trialSay(s string) {
 	_, _ = os.Stdout.WriteString(s + "\n")
 	os.Exit(0)
@@ -57,6 +74,7 @@ func trialHex(tok string) []byte {
 }
 
 func main() {
+	defer trialGuard()
 	args := os.Args[1:]
 	if len(args) < 2 || args[len(args)-1] != "template" || args[1] != "Pilot" {
 		trialDie()
@@ -70,6 +88,7 @@ func main() {
 		if delta < 0 || delta > 0xffff {
 			trialDie()
 		}
+		trialInSolver = true
 		packet, err := t01EncodePilot(t01Pilot{Alpha: int16(alpha), Beta: int32(beta), Gamma: gamma, Delta: uint16(delta)})
 		if err != nil {
 			if bad, ok := err.(*InvalidValue); ok && bad != nil && bad.Reason == "wire_damaged" {
@@ -82,7 +101,9 @@ func main() {
 		}
 		trialSay("ok " + strconv.Itoa(8*len(packet)) + " " + hex.EncodeToString(packet))
 	case args[0] == "decode" && len(args) == 4:
-		v, err := t01DecodePilot(trialHex(args[2]))
+		data := trialHex(args[2])
+		trialInSolver = true
+		v, err := t01DecodePilot(data)
 		if err != nil {
 			if bad, ok := err.(*Refused); ok && bad != nil && bad.Reason == "wire_damaged" {
 				trialSay("refuse wire_damaged")

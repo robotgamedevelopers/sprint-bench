@@ -119,13 +119,28 @@ local function scripting_report(...)
     end
     print('{"ok":true,"value":{"reply":"' .. table.concat(out) .. '"}}')
 end
+
+-- A runtime that raised once called is a completed observation: one reply the scorer reads
+-- as a named mismatch (tools/compare_cases.py SOLVER_FAULTS), never a missing reply.
+local function scripting_fault()
+    print('{"ok":false,"reason":"solver_exception"}')
+end
+
+local function scripting_call(fn, ...)
+    local r = table.pack(pcall(fn, ...))
+    if not r[1] then
+        scripting_fault()
+        return
+    end
+    scripting_report(table.unpack(r, 2, r.n))
+end
 '''
 
 LUA_TOKEN = '''
 if type(runtime) ~= "table" or type(runtime[entry]) ~= "function" then
     print('{"ok":true,"value":{"missing_export":true}}')
 else
-    scripting_report(runtime[entry](arg))
+    scripting_call(runtime[entry], arg)
 end
 '''
 LUA_RANGED = '''
@@ -133,6 +148,7 @@ if type(runtime) ~= "table" or type(runtime.putRanged) ~= "function" or type(run
     print('{"ok":true,"value":{"missing_export":true}}')
 else
     local lo, hi, v = tonumber(arg[1]), tonumber(arg[2]), tonumber(arg[3])
+    scripting_call(function()
     local w = runtime.BitWriter.new()
     runtime.putRanged(w, lo, hi, v)
     local bits = w.bits_written
@@ -143,14 +159,15 @@ else
     local decoded = runtime.getRanged(r, lo, hi)
     local read_bits = r.bits_read
     r:finish()
-    scripting_report(string.format("%s %d %d %d", (bytes:gsub(".", function(c) return string.format("%02x", string.byte(c)) end)), bits, decoded, read_bits))
+    return string.format("%s %d %d %d", (bytes:gsub(".", function(c) return string.format("%02x", string.byte(c)) end)), bits, decoded, read_bits)
+    end)
 end
 '''
 MOO_TOKEN = '''
 if type(Moo2[entry]) ~= "function" then
     print('{"ok":true,"value":{"missing_export":true}}')
 else
-    scripting_report(Moo2[entry]({...}))
+    scripting_call(Moo2[entry], {...})
 end
 '''
 
@@ -165,7 +182,12 @@ else
         local args = {...}
         local results = {}
         for i = 1, #args, 3 do
-            local pair = {standalone.compressed_steps(args[i], args[i + 1], args[i + 2])}
+            local called = table.pack(pcall(standalone.compressed_steps, args[i], args[i + 1], args[i + 2]))
+            if not called[1] then
+                scripting_fault()
+                return
+            end
+            local pair = {table.unpack(called, 2, called.n)}
             if #pair ~= 2 or type(pair[1]) ~= "number" or type(pair[2]) ~= "number" then
                 print('{"ok":true,"value":{"invalid_return":true}}')
                 return

@@ -12,6 +12,29 @@ import (
 
 func trialDie() { os.Exit(1) }
 
+// trialInSolver is set just before the driver first calls the solver. A panic after that is
+// the solver's (the driver's own checks before the call exit, never panic): a completed
+// observation, one reply the scorer reads as a named mismatch (tools/compare_cases.py
+// SOLVER_FAULTS), never a missing reply. A panic before it, or in another goroutine, is
+// not recovered: no record, a hold.
+var trialInSolver bool
+
+func trialGuard() {
+	if r := recover(); r != nil {
+		if !trialInSolver {
+			panic(r)
+		}
+		trialFault("exception")
+	}
+}
+
+// trialFault replies for a solver that was called and failed: it panicked, or returned a
+// result of a shape its contract never allows.
+func trialFault(kind string) {
+	_, _ = os.Stdout.WriteString("refuse solver_" + kind + "\n")
+	os.Exit(0)
+}
+
 func trialSay(s string) {
 	_, _ = os.Stdout.WriteString(s + "\n")
 	os.Exit(0)
@@ -44,6 +67,7 @@ func trialDec(tok string) (uint64, bool) {
 }
 
 func main() {
+	defer trialGuard()
 	args := os.Args[1:]
 	line, err := bufio.NewReader(os.Stdin).ReadString('\n')
 	if err != nil && line == "" {
@@ -59,6 +83,7 @@ func main() {
 		if !ok1 || !ok2 {
 			trialSay("refuse invalid_value")
 		}
+		trialInSolver = true
 		out, bits, reason := p01Encode(state, mask)
 		switch reason {
 		case "":
@@ -66,9 +91,10 @@ func main() {
 		case "invalid_value":
 			trialSay("refuse invalid_value")
 		default:
-			trialDie()
+			trialFault("wrong_shape")
 		}
 	case len(args) == 3 && args[0] == "decode" && args[1] == "Sample":
+		trialInSolver = true
 		state, mask, bits, reason := p01Decode(trialUnhex(args[2]))
 		switch reason {
 		case "":
@@ -76,7 +102,7 @@ func main() {
 		case "wire":
 			trialSay("refuse wire")
 		default:
-			trialDie()
+			trialFault("wrong_shape")
 		}
 	default:
 		trialDie()

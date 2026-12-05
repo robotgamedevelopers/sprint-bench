@@ -27,6 +27,8 @@
   replies the four fields. A write error that is not an `*InvalidValue` with reason
   `wire_damaged`, a read error that is not a `*Refused` with reason `wire_damaged`, or an empty
   packet from a successful write answers a refusal name no ledger row expects.
+- A template helper that panics is answered `refuse solver_exception`: a named mismatch, as the standalone go2
+  drivers answer a panicking solver; a failure before the driver's first helper call still holds.
 - The card's own ledger (`scoring/cases/go2/t01-table-scalars.jsonl`, private): the 3 shared rows
   unchanged and in order, then 33 rows on the template surface covering both helpers: writes with
   every field at a declared bound, with some fields at their defaults (elision), and with one field
@@ -52,3 +54,6 @@ reference with the template reverted to the BASE stub is red on the first templa
 template's decode is red on the template row that reads a stored `delta` above its range. Every
 expected value was derived twice: by an independent model of the BASE spec (SPEC-TABLES §3 and
 the card's rules, checked first against the shared rows), and by the reference through the scorer.
+
+The reference with a panic planted in `t01DecodePilot` is red on the first template row that calls it,
+as `mismatch (solver_exception)`.

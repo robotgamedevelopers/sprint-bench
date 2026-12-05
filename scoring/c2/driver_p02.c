@@ -19,13 +19,22 @@ int p02_encode(const int *widths, size_t count, const uint64_t *values, unsigned
 
 static void die(void) { exit(1); }
 
+/* The solver was called and returned a status or result of a shape its contract never
+   allows: a completed observation, one reply the scorer reads as a named mismatch
+   (tools/compare_cases.py SOLVER_FAULTS), never a missing reply. (A crash inside the
+   solver, a signal, is not recoverable in C: it stays a hold.) */
+static void solver_wrong_shape(void) {
+    fputs("refuse solver_wrong_shape\n", stdout);
+    exit(0);
+}
+
 static const char *const spec_token[9] = {
     0, "past_end", "nonzero_padding", "trailing_data", "value_out_of_range",
     "invalid_value", "non_finite_float", "embedded_nul", "invalid_utf8"
 };
 
 static void refuse(int rc) {
-    if (rc < 1 || rc > 8) die();
+    if (rc < 1 || rc > 8) solver_wrong_shape();
     printf("refuse %s\n", spec_token[rc]);
     exit(0);
 }
@@ -106,7 +115,7 @@ int main(int argc, char **argv) {
         if (big) refuse(5);
         rc = p02_encode(widths, nf, vals, buf, sizeof buf, &nout, &bits);
         if (rc) refuse(rc);
-        if (bits < 0 || nout != ((size_t)bits + 7) / 8 || nout > sizeof buf) die();
+        if (bits < 0 || nout != ((size_t)bits + 7) / 8 || nout > sizeof buf) solver_wrong_shape();
         printf("ok %d ", bits);
         if (nout == 0) fputs("-", stdout);
         for (i = 0; i < nout; i++) printf("%02x", buf[i]);

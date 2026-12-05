@@ -9,6 +9,16 @@ import .p02;
 
 fn die() { exit(1); }
 
+// The solver was called and returned a result (or status) of a shape its contract never
+// allows: a completed observation, one reply the scorer reads as a named mismatch
+// (tools/compare_cases.py SOLVER_FAULTS), never a missing reply. (A Goose runtime abort
+// inside the solver is not catchable: it stays a hold.)
+fn solver_wrong_shape() {
+    write_stdout("refuse solver_wrong_shape\n");
+    flush_stdout();
+    exit(0);
+}
+
 fn split(s: u8[:], sep: u8, out: u8[:][>..]&) {
     var start: i64 = 0;
     for i in s.len {
@@ -68,7 +78,7 @@ fn refuse(status: i64) {
     if status == 5 { say("refuse non_finite_float"); return; }
     if status == 6 { say("refuse embedded_nul"); return; }
     if status == 7 { say("refuse invalid_utf8"); return; }
-    die();
+    solver_wrong_shape();
 }
 
 fn main() {
@@ -93,7 +103,7 @@ fn main() {
         var values: u64[>..] = [];
         let status = p02_decode(widths[..], raw[..], values);
         if status != 0 { refuse(status); return; }
-        if values.len != widths.len { die(); }
+        if values.len != widths.len { solver_wrong_shape(); }
         var out: u8[>..] = [];
         out.append("ok");
         for v in values {
@@ -121,7 +131,7 @@ fn main() {
         var bytes: u8[>..] = [];
         let status, bits = p02_encode(widths[..], values[..], bytes);
         if status != 0 { refuse(status); return; }
-        if bits < 0 || bytes.len != (bits + 7) / 8 { die(); }
+        if bits < 0 || bytes.len != (bits + 7) / 8 { solver_wrong_shape(); }
         var out: u8[>..] = [];
         out.append("ok ");
         format(out, bits);
