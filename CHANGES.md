@@ -625,6 +625,10 @@ Revision 3 checks the returned decode bit count, unknown-field framing and store
 
 The revision-2 case ledger (bafd2e2f) was published by mistake. Revision 3 pins a fresh ledger of 68 cases (e3dbcbf1), kept with the private referee, that covers the same classes with new values and shares no request with any ledger of this slot ever published. The brief and the driver are unchanged. It replaces revision 2 and voids its results. See `perfection/changes/odin-p03-ranged-int.md`.
 
+## Go constants, enums and flags, revision 3
+
+Revision 3 names the two template helpers' signatures and adds a rendered template call surface: the referee now builds the slot's `.go.tmpl` with the shared runtime and its own trusted driver (`scoring/go2/driver_p01_template.go`) and grades template rows in a fresh private ledger (pinned by `cases_sha256`), so a template left at the BASE stub is red. A template helper that panics is a named mismatch (`solver_exception`). It carries revision 2's ledger rows and section corrections, replaces revisions 1 and 2 and voids their results. See `perfection/changes/go2-p01-const-enum-flags.md`.
+
 ## Lobster table-scalars revision 4
 
 The external grader checks every returned scalar and both native bit counts. Revision 3 outcomes are void across models. The private case digest identifies the revised expectations.
