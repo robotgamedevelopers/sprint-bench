@@ -1,8 +1,8 @@
 {
- "panel": "sprint-bench-panel-next-pin-rust-t04-r3c-guarded",
- "digest": "1eeab9584102124f637134a0f1f36f20f9c6afdc06e20fa73c97531efd06c463",
- "version": "next-pin-rust-t04-r3c-guarded",
- "scoring_sha256": "618baca260fe2027c66b1cbc9bb06e75dc680b7c464666a37f63c18e8b9c303b",
+ "panel": "sprint-bench-panel-next-pin-redkind-rust-t04",
+ "digest": "c7cc9dcda334942212777836fd42f012dd3e16f85da0e1abf995f14bd1edae85",
+ "version": "next-pin-redkind-rust-t04",
+ "scoring_sha256": "17d1d644dd6e51cf473f22b8417e8baa79dc5e70f2226f78333fb54de72f7992",
  "cards": [
   {
    "card": "c2/128-bit-integers-and-fixed-point",
@@ -1833,7 +1833,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-next-pin-solver-exception-is-mismatch",
-  "digest": "e41740c4a9fe5b700ff4d3bc771ced70a2d0fe6e1ea2f52cca3f31543e714a35"
+  "panel": "sprint-bench-panel-next-pin-rust-t04-r3c-guarded",
+  "digest": "1eeab9584102124f637134a0f1f36f20f9c6afdc06e20fa73c97531efd06c463"
  }
 }

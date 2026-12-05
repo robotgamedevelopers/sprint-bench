@@ -14,6 +14,14 @@ card.
 Results are identified by panel digest, card, revision and brief SHA-256 (the card file's bytes
 after the front matter). `VOID.tsv` is the same void list in machine-readable form.
 
+## A caught solver fault keeps its red kind in the result
+
+Scorer change; no card revision, no brief and no ledger change, so no result is voided by it. The
+referee's red witness `case-N: mismatch (solver_exception)` (or `solver_wrong_shape`) was classified
+`unknown` in the result's `referee_red_kind`, so the counting rule and the bench summary did not name
+it a mismatch although the verdict and witness were right. It is now `mismatch`, its reason kept in the
+witness (`referee_case`); any other parenthesised reason still names nothing. Verdicts are unchanged.
+
 ## A solver failure the trusted driver catches is a named mismatch
 
 Scorer change; no card revision and no ledger change. A driver that called the solver and caught it

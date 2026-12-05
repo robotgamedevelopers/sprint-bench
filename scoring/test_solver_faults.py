@@ -22,6 +22,8 @@ import unittest
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "tools"))
 import compare_cases as cc  # noqa: E402
+sys.path.insert(0, str(ROOT))
+import run_card  # noqa: E402
 
 BRIDGE = ROOT / "tools" / "line_bridge.py"
 FAULT = ("wrong", "mismatch (solver_exception)")
@@ -100,6 +102,43 @@ class ScorerTest(unittest.TestCase):
                                    str(ledger), "--", driver], capture_output=True, text=True)
             self.assertEqual(done.returncode, 1)
             self.assertIn("candidate failed (mismatch (solver_exception))", done.stdout)
+
+
+class RedKindTest(unittest.TestCase):
+    """The red witness of a caught solver fault keeps its structured kind in the result:
+    referee_red_kind mismatch (the reason stays in the witness), so it is a named mismatch for
+    the counting rule, the bench summary and the receipts, never "unknown"."""
+
+    def witness(self, reason, ids):
+        with tempfile.TemporaryDirectory() as td:
+            results = Path(td)
+            replies = (b'{"ok":true,"value":{"a":"5","b":"17"}}\n',
+                       json.dumps({"ok": False, "reason": reason}).encode() + b"\n")
+            for cid, out in zip(ids, replies):
+                (results / cid).mkdir()
+                (results / cid / "exit").write_text("0\n")
+                (results / cid / "truncated").write_text("false\n")
+                (results / cid / "stdout").write_bytes(out)
+                (results / cid / "stderr").write_bytes(b"")
+            verdict, cause, _ = cc.suite([(P02_DECODE, P02_EXPECTED)] * 2, results, False, ids)
+        self.assertEqual(verdict, "red")
+        return cause
+
+    def test_a_caught_solver_fault_is_a_named_mismatch_kind(self):
+        ids = ["case-0000", "case-0128"]
+        for reason in cc.SOLVER_FAULTS:
+            witness = self.witness(reason, ids)
+            self.assertEqual(witness, f"case-0128: mismatch ({reason})")
+            self.assertEqual(run_card.red_kind(witness, ids), "mismatch", witness)
+            self.assertEqual(run_card.red_kind(witness), "mismatch", witness)
+            result = {"verdict": "fail", "referee": "red", "referee_red_kind": run_card.red_kind(witness, ids)}
+            self.assertEqual(run_card.fail_kind(result), "mismatch")
+            self.assertTrue(run_card.proof_witness(result))
+        # only the two caught-fault reasons; any other parenthesis is not a structured kind
+        self.assertEqual(run_card.red_kind("case-0128: mismatch (past_end)", ids), "unknown")
+        self.assertEqual(run_card.red_kind("case-0128: mismatch (solver_exception) x", ids), "unknown")
+        # a case outside the schedule still names nothing
+        self.assertEqual(run_card.red_kind("case-0999: mismatch (solver_exception)", ids), "unknown")
 
 
 class BridgeTest(unittest.TestCase):
