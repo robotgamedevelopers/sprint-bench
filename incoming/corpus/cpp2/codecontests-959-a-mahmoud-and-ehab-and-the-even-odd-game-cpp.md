@@ -9,7 +9,7 @@ base_files_sha256: 0f22af928d88cff3d1e64c8a073ebb79eb23d221a7ffe154f51119fa22adf
 cases_sha256: 95791fc80d53238bc5085683da530a97fc5879b93737c92c615b6544af0080fa
 owned: main.cpp
 licence: CC-BY-4.0
-notice: cards/corpus/cpp2/codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-cpp.base/NOTICE.md
+notice: incoming/corpus/cpp2/codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-cpp.base/NOTICE.md
 ---
 tier: flash
 PATHS: main.cpp
