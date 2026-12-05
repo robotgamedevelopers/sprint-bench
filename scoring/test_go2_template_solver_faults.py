@@ -265,3 +265,21 @@ class T01Template(TemplateDriver, unittest.TestCase):
         self.modes(self.SLOT, exe, ((dec, lb.answer(self.SLOT, dec, "ok alpha=1 beta=-2 gamma=3 delta=4")),
                                     (enc, lb.answer(self.SLOT, enc, "ok 8 01"))))
         self.holds_before_the_call(exe, ["decode", "Pilot", "0", "template"])
+
+
+class T04Template(TemplateDriver, unittest.TestCase):
+    SLOT = "t04-table-strings-bytes"
+    HELPERS = ("type t04Note struct {\n\tTitle   string\n\tPayload []byte\n\tSeq     int32\n}\n\n"
+               "func t04EncodeNote(v t04Note) ([]byte, error) {\n" + MODE +
+               "\treturn []byte{byte(v.Seq)}, nil\n}\n\n"
+               "func t04DecodeNote(packet []byte) (t04Note, error) {\n" + MODE +
+               "\treturn t04Note{Title: \"hi\", Payload: []byte{1}, Seq: -3}, nil\n}\n")
+
+    def test_a_panicking_helper_is_a_named_mismatch(self):
+        exe = self.build("t04", self.HELPERS)
+        params = {"unit": "t04pilot", "root": "Note"}
+        dec = template(self.SLOT, "decode", params, {"bytes": "00"})
+        enc = template(self.SLOT, "encode", params, {"title": "hi", "payload": "AQ==", "seq": 3})
+        self.modes(self.SLOT, exe, ((dec, lb.answer(self.SLOT, dec, "ok title=s:6869 payload=b:01 seq=-3")),
+                                    (enc, lb.answer(self.SLOT, enc, "ok 8 03"))))
+        self.holds_before_the_call(exe, ["decode", "Note", "0", "template"])
