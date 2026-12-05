@@ -20,6 +20,15 @@ def fail():
     raise SystemExit(1)
 
 
+def solver_fault(kind):
+    """The solver was called and failed: it raised, or returned a shape the contract never
+    allows. A completed observation: one reply the scorer reads as a named mismatch
+    (tools/compare_cases.py SOLVER_FAULTS), never a missing reply."""
+    sys.stdout.write("refuse solver_%s\n" % kind)
+    sys.stdout.flush()
+    raise SystemExit(0)
+
+
 def is_int(v):
     return isinstance(v, int) and not isinstance(v, bool)
 
@@ -40,7 +49,7 @@ def call(fn, *args):
     except SystemExit:
         raise
     except Exception:
-        fail()
+        solver_fault("exception")
 
 
 def main(argv):
@@ -68,7 +77,7 @@ def main(argv):
         if not (isinstance(got, tuple) and len(got) == 3 and got[0] == "ok"
                 and isinstance(got[1], list) and len(got[1]) == len(widths)
                 and all(is_int(v) and v >= 0 for v in got[1]) and is_int(got[2])):
-            fail()
+            solver_fault("wrong_shape")
         return "ok " + " ".join("%d" % v for v in got[1])
     if op == "encode":
         fn = getattr(mod, "encode", None)
@@ -84,7 +93,7 @@ def main(argv):
         if not (isinstance(got, tuple) and len(got) == 3 and got[0] == "ok"
                 and isinstance(got[1], str) and re.fullmatch(r"(?:[0-9a-f]{2})*", got[1])
                 and is_int(got[2]) and got[2] >= 0):
-            fail()
+            solver_fault("wrong_shape")
         return "ok %d %s" % (got[2], got[1] or "-")
     fail()
 

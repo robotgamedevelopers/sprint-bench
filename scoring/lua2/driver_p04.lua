@@ -4,6 +4,15 @@ local function fail()
   os.exit(1)
 end
 
+-- The solver was called and failed: it raised an error, or returned a shape the contract
+-- never allows. A completed observation, one reply the scorer reads as a named mismatch
+-- (tools/compare_cases.py SOLVER_FAULTS), never a missing reply.
+local function solver_fault(kind)
+  io.write("refuse solver_" .. kind .. "\n")
+  io.flush()
+  os.exit(0)
+end
+
 local function say(line)
   io.write(line, "\n")
   io.flush()
@@ -63,7 +72,7 @@ end
 
 local function call(fn, ...)
   local r = table.pack(pcall(fn, ...))
-  if not r[1] then fail() end
+  if not r[1] then solver_fault("exception") end
   return table.unpack(r, 2, r.n)
 end
 
@@ -97,9 +106,9 @@ local function main()
       local fn = width == 32 and env.p04_decode_float32 or env.p04_decode_float64
       local kind, bits = call(fn, unhex(arg[4]))
       if reason_or_fail(kind, allowed) then return end
-      if kind ~= "ok" or not isint(bits) then fail() end
+      if kind ~= "ok" or not isint(bits) then solver_fault("wrong_shape") end
       if width == 32 then
-        if bits < 0 or bits > 0xFFFFFFFF then fail() end
+        if bits < 0 or bits > 0xFFFFFFFF then solver_fault("wrong_shape") end
         return say(string.format("ok %08x", bits))
       end
       return say(string.format("ok %016x", bits))
@@ -111,7 +120,7 @@ local function main()
       local fn = width == 32 and env.p04_encode_float32 or env.p04_encode_float64
       local kind, hex, n = call(fn, bits)
       if reason_or_fail(kind, { non_finite_float = true }) then return end
-      if kind ~= "ok" or not hexok(hex) or not isint(n) or n < 0 then fail() end
+      if kind ~= "ok" or not hexok(hex) or not isint(n) or n < 0 then solver_fault("wrong_shape") end
       return say("ok " .. n .. " " .. hexarg(hex))
     end
     fail()
@@ -122,7 +131,7 @@ local function main()
       local kind, step, n = call(env.p04_decode_compressed, lo, hi, res, unhex(arg[7]))
       if reason_or_fail(kind, { value_out_of_range = true, non_finite_float = true, past_end = true,
         trailing_data = true, nonzero_padding = true }) then return end
-      if kind ~= "ok" or not isint(step) or step < 0 or not isint(n) or n < 0 then fail() end
+      if kind ~= "ok" or not isint(step) or step < 0 or not isint(n) or n < 0 then solver_fault("wrong_shape") end
       return say("ok " .. n .. " " .. string.format("%d", step))
     elseif op == "encode" then
       local step = parse_u64(arg[7])
@@ -130,7 +139,7 @@ local function main()
       if step == nil or step < 0 then return refuse("invalid_value") end
       local kind, hex, n = call(env.p04_encode_compressed, lo, hi, res, step)
       if reason_or_fail(kind, { invalid_value = true }) then return end
-      if kind ~= "ok" or not hexok(hex) or not isint(n) or n < 0 then fail() end
+      if kind ~= "ok" or not hexok(hex) or not isint(n) or n < 0 then solver_fault("wrong_shape") end
       return say("ok " .. n .. " " .. hexarg(hex))
     end
     fail()

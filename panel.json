@@ -1,8 +1,8 @@
 {
- "panel": "sprint-bench-panel-next-pin-declared-ledgers-development-source",
- "digest": "a212aabfe48f8132abbff63e7865a2d15ad6db61b7db6c06dde2aa989879d35b",
- "version": "next-pin-declared-ledgers-development-source",
- "scoring_sha256": "be64c913e85b0c93bb2fd44ef68c2b291b487a22f9db7607480dd8384a2c98a8",
+ "panel": "sprint-bench-panel-next-pin-solver-exception-is-mismatch",
+ "digest": "e41740c4a9fe5b700ff4d3bc771ced70a2d0fe6e1ea2f52cca3f31543e714a35",
+ "version": "next-pin-solver-exception-is-mismatch",
+ "scoring_sha256": "216db5f011ea6a8073ec86e777bd004074dbc8b4a823dcf7378416c50456500e",
  "cards": [
   {
    "card": "c2/128-bit-integers-and-fixed-point",
@@ -1833,7 +1833,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-next-pin-public-ledgers-development-source",
-  "digest": "4c854dc6a37fe85143aeb89fbce0743e5bb92235d706724b6dc8acb3da9aa2e2"
+  "panel": "sprint-bench-panel-next-pin-declared-ledgers-development-source",
+  "digest": "a212aabfe48f8132abbff63e7865a2d15ad6db61b7db6c06dde2aa989879d35b"
  }
 }

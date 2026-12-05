@@ -52,7 +52,36 @@ namespace Schema
             }
         }
 
-        public static void Main()
+        // trialInSolver is set just before the driver calls the solver. An exception after that is
+        // the solver's (the driver's own checks before the call return or exit, never throw): a
+        // completed observation, one reply the scorer reads as a named mismatch
+        // (tools/compare_cases.py SOLVER_FAULTS), never a missing reply. One before it is not
+        // caught: no record, a hold.
+        static bool trialInSolver;
+
+        public static int Main()
+        {
+            try
+            {
+                TrialMain();
+                return 0;
+            }
+            catch (Exception) when (trialInSolver)
+            {
+                return SolverFault("exception");
+            }
+        }
+
+        // The solver was called and failed: it threw, or returned a result of a shape its
+        // contract never allows.
+        static int SolverFault(string kind)
+        {
+            Console.Out.Write("{\"ok\":false,\"reason\":\"solver_" + kind + "\"}\n");
+            Console.Out.Flush();
+            return 0;
+        }
+
+        static void TrialMain()
         {
             byte[] raw = ReadStdin();
             if (raw.Length == 0 || raw[raw.Length - 1] != (byte)'\n') Die();
@@ -91,6 +120,7 @@ namespace Schema
                 catch (FormatException) { SayWire(); return; }
                 var value = new long[1];
                 var bits = new int[1];
+                trialInSolver = true;
                 if (P03RangedInt.Decode(lo, hi, data, value, bits) != 0) { SayWire(); return; }
                 SayInt(value[0], bits[0]);
                 return;
@@ -104,8 +134,9 @@ namespace Schema
                 var destination = new byte[8];
                 var written = new int[1];
                 var bits = new int[1];
+                trialInSolver = true;
                 if (P03RangedInt.Encode(lo, hi, value, destination, written, bits) != 0) { SayRange(); return; }
-                if (written[0] < 0 || written[0] > destination.Length) Die();
+                if (written[0] < 0 || written[0] > destination.Length) { SolverFault("wrong_shape"); return; }
                 SayBytes(destination, written[0], bits[0]);
                 return;
             }

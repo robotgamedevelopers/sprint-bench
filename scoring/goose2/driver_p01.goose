@@ -8,6 +8,16 @@ import .p01;
 
 fn die() { exit(1); }
 
+// The solver was called and returned a result (or status) of a shape its contract never
+// allows: a completed observation, one reply the scorer reads as a named mismatch
+// (tools/compare_cases.py SOLVER_FAULTS), never a missing reply. (A Goose runtime abort
+// inside the solver is not catchable: it stays a hold.)
+fn solver_wrong_shape() {
+    write_stdout("refuse solver_wrong_shape\n");
+    flush_stdout();
+    exit(0);
+}
+
 fn split(s: u8[:], sep: u8, out: u8[:][>..]&) {
     var start: i64 = 0;
     for i in s.len {
@@ -88,7 +98,7 @@ fn main() {
             if bytes.len != 0 || prefixed.len != 2 { output_mismatch(); }
             say("refuse invalid_value"); return;
         }
-        if status != 0 { die(); }
+        if status != 0 { solver_wrong_shape(); }
         if bytes.len != 2 || prefixed.len != 4 || other_bits != bits { output_mismatch(); }
         if prefixed[2] != bytes[0] || prefixed[3] != bytes[1] { output_mismatch(); }
         var out: u8[>..] = [];
@@ -114,7 +124,7 @@ fn main() {
             if values.len != 0 || prefixed.len != 2 { output_mismatch(); }
             say("refuse wire"); return;
         }
-        if status != 0 || values.len != 2 { die(); }
+        if status != 0 || values.len != 2 { solver_wrong_shape(); }
         if prefixed.len != 4 || other_bits != bits { output_mismatch(); }
         if prefixed[2] != values[0] || prefixed[3] != values[1] { output_mismatch(); }
         var out: u8[>..] = [];

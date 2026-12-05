@@ -52,6 +52,13 @@ BRIDGE_EXITED = re.compile(rb"^line_bridge: driver exited ([0-9]{1,3}) with no r
 BRIDGE_REPLIED = re.compile(rb"^line_bridge: driver exited ([0-9]{1,3}) after a reply$", re.M)
 BRIDGE_SIGNAL = re.compile(rb"^line_bridge: driver ended on signal ([0-9]{1,3})$", re.M)
 BRIDGE_LAST = re.compile(rb"line_bridge: ([^\n]{1,200})\n?\Z")
+# A trusted driver that called the solver and caught it failing (it threw, raised, panicked
+# where the language lets the driver recover, or returned a value of a shape its contract
+# never allows) replies with one of these refusal reasons: {"ok": false, "reason": R}, a
+# completed observation of wrong behaviour, so it is a mismatch, never a hold. Behind the
+# line bridge the driver says "refuse R". No ledger may expect them (cases() refuses one).
+# A driver or harness failure before the solver is called stays an exit with no record: a hold.
+SOLVER_FAULTS = ("solver_exception", "solver_wrong_shape")
 
 
 def bridge_line(stderr):
@@ -153,11 +160,26 @@ def case_outcome(result, expected, via_bridge=False):
             return "hold", f"{MISSING} (exited {code})"
         return "wrong", f"exited {code}"
     try:
-        return ("ok", "") if same(response(stdout, 512 * 1024), expected) else ("wrong", "mismatch")
+        actual = response(stdout, 512 * 1024)
+        return ("ok", "") if same(actual, expected) else ("wrong", mismatch_detail(actual))
     except CandidateFailure as exc:
         if str(exc) == "output limit":
             return "hold", OUTPUT_LIMIT
         return ("hold", str(exc)) if str(exc) in (MISSING, DUPLICATE) else ("wrong", str(exc))
+
+
+def solver_fault(actual):
+    """The SOLVER_FAULTS reason a trusted driver replied with, or None."""
+    if (type(actual) is dict and set(actual) == {"ok", "reason"} and actual["ok"] is False
+            and actual["reason"] in SOLVER_FAULTS):
+        return actual["reason"]
+    return None
+
+
+def mismatch_detail(actual):
+    """'mismatch', naming the solver fault when the driver caught one."""
+    fault = solver_fault(actual)
+    return f"mismatch ({fault})" if fault else "mismatch"
 
 
 HOLD_TEXT = {MISSING: "printed no record", DUPLICATE: "printed more than one record",
@@ -279,7 +301,8 @@ def cases(slot, path):
             ok = expected.get("ok")
             if ok is True and set(expected) == {"ok", "value"}:
                 pass
-            elif ok is False and set(expected) == {"ok", "reason"} and isinstance(expected["reason"], str):
+            elif (ok is False and set(expected) == {"ok", "reason"} and isinstance(expected["reason"], str)
+                  and expected["reason"] not in SOLVER_FAULTS):
                 pass
             else:
                 raise InfrastructureError("invalid expectation")
@@ -360,7 +383,7 @@ def main(args):
         for index, (request, expected) in enumerate(ledger):
             actual = observe(args[3:], request)
             if not same(actual, expected):
-                raise CandidateFailure("mismatch", actual)
+                raise CandidateFailure(mismatch_detail(actual), actual)
     except CandidateFailure as exc:
         if diagnose:
             report_failure(f"case-{index:04d}", str(exc), expected, exc.actual)

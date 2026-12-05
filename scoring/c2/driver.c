@@ -21,6 +21,20 @@ typedef struct {
     int saw_v, saw_slot, saw_op, saw_params, saw_input, saw_bytes, saw_integer, bytes_overlong;
 } Req;
 static void die(void) { exit(1); }
+
+/* cpp2 builds this driver as C++, where the slot can throw: an exception inside the solver's
+   call is a completed observation, one reply the scorer reads as a named mismatch
+   (tools/compare_cases.py SOLVER_FAULTS), never a missing reply. In C a crash inside the
+   solver is a signal: it stays a hold. */
+#ifdef __cplusplus
+static void solver_exception(void) {
+    fputs("{\"ok\":false,\"reason\":\"solver_exception\"}\n", stdout);
+    exit(0);
+}
+#define SOLVER_CALL(expr) ([&]() { try { return (expr); } catch (...) { solver_exception(); return 0; } }())
+#else
+#define SOLVER_CALL(expr) (expr)
+#endif
 static int hex_nibble(unsigned char c) {
     if (c >= '0' && c <= '9') return c - '0';
     if (c >= 'a' && c <= 'f') return c - 'a' + 10;
@@ -141,7 +155,7 @@ int main(void) {
             if (a<0||b<0) { say_wire(); return 0; }
             raw[k/2]=(unsigned char)((a<<4)|b);
         }
-        rc = p03_decode(lo, hi, raw, nbytes, &value, &bits);
+        rc = SOLVER_CALL(p03_decode(lo, hi, raw, nbytes, &value, &bits));
         if (rc) { say_wire(); return 0; }
         say_int(value, bits); return 0;
     }
@@ -149,7 +163,7 @@ int main(void) {
         unsigned char out[16]; size_t nout=0; int bits=0; int64_t value; int rc;
         if (!req.saw_integer) die();
         if (parse_i64(req.integer, &value)) { say_range(); return 0; }
-        rc = p03_encode(lo, hi, value, out, sizeof out, &nout, &bits);
+        rc = SOLVER_CALL(p03_encode(lo, hi, value, out, sizeof out, &nout, &bits));
         if (rc) { say_range(); return 0; }
         say_bytes(out, nout, bits); return 0;
     }
