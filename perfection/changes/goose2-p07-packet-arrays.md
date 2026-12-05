@@ -58,3 +58,35 @@ new row:
 - the count width taken from Max: `case-0037` (gate pass);
 - a fixed array always four long: `case-0021` (gate pass);
 - an empty list refused on write: `case-0032` (gate also fails).
+
+## goose2/packet-arrays (goose2@p07-packet-arrays): revision 4
+
+**Root cause.** The brief promises that `p07_encode` and `p07_decode` append to the caller's `out`,
+and append nothing on refusal. The trusted driver always called them with an empty `out` and, on
+a refusal, printed the token and returned without looking at `out`. So neither promise was ever
+observed. A codec that overwrote the caller's first element passed every revision 3 row, and so
+did one that appended to `out` before refusing.
+
+**The fix.**
+- The goose2 p07 driver gains two requests, `encode-buffer` and `decode-buffer`, with the same
+  five-token shape. Each calls the codec with an `out` that already holds elements: bytes
+  `174, 57` for encode, values `701, 9901` for decode. It replies
+  `observed STATUS BITS|- V1 V2 ...` with the returned status, the bit count when the status is 0,
+  and every element of `out` afterwards, prefix included, whatever the status.
+- `tools/line_bridge.py` sends those requests only for ledger rows that carry
+  `"goose_append": true`, and grades the reply as `{status, output, bits}`. On success the whole
+  array must be the prefix followed by the new data. On refusal it must be exactly the prefix,
+  with the expected status. Every other row of every slot is translated exactly as before.
+  `scoring/test_goose_p07_buffer.py` checks that no public row carries the field. It also checks
+  that each public p07 row keeps its token line and its reply.
+- The card's ledger keeps its 75 revision 3 rows and adds 18 fresh rows with that field. Eight
+  are successes: fixed lengths 2 and 3, counted `[1..5]`, `[2..9]` and `[3..3]`, `[1..1]`, and an
+  empty list written and read. Ten are refusals: a short list, a long list, a late element past
+  `uint16`, a first element past `uint16` and an empty list on encode, then a spare count code,
+  a packet one element short, one byte for five elements, a trailing byte and nonzero padding on
+  decode.
+- Brief: one sentence states the caller-owned output contract. Existing elements are kept in
+  place, new data is appended on success, and `out` is unchanged on refusal. The second return
+  value is unspecified on refusal. `revision: 4`, `cases_sha256` updated.
+
+**What it voids.** Every result for goose2/packet-arrays on revisions 1 to 3.
