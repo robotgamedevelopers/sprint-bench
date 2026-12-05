@@ -1,8 +1,8 @@
 {
- "panel": "sprint-bench-panel-next-pin-public-ledgers-development-source",
- "digest": "4c854dc6a37fe85143aeb89fbce0743e5bb92235d706724b6dc8acb3da9aa2e2",
- "version": "next-pin-public-ledgers-development-source",
- "scoring_sha256": "8dc33ad5b42ae9ef10106adc9fc7cc45659140b1de644af06380d4c5b4247674",
+ "panel": "sprint-bench-panel-3",
+ "digest": "46c8a2c6f7d290f6eb6c29c0e2ee48e7107db9039999c5f99d466ee53103b142",
+ "version": "3",
+ "scoring_sha256": "15fb2f297b10a46398cec6aa1fc4aa6d872ee7707461b72e2cee92d2c8ae4075",
  "cards": [
   {
    "card": "c2/128-bit-integers-and-fixed-point",
@@ -1580,10 +1580,10 @@
    "card": "rust2/table-scalars",
    "slot": "t01-table-scalars",
    "base": "1b6f9ddd667ab15fa2893955b385b3b92713c33a",
-   "revision": 1,
-   "brief_sha256": "fe07f85d12fc1aa0f02272ccb4fd11f6287e0867be93b7244a64f6d897c31ff8",
+   "revision": 6,
+   "brief_sha256": "3fdacf98d42d7af5fe39843a41e428805f528c92e9896a3e4a7d13c623533833",
    "cases_sha256": "2487ffd7c491d240a3120be53ce5c169877a1e2a7c9ca22005a7e0d35fb730c4",
-   "pinned_cases_sha256": ""
+   "pinned_cases_sha256": "dff7edb437359ec1026d7a6c7b3f3f93dd1fb56e5264045accdf32f0f4dcb0fc"
   },
   {
    "card": "rust2/table-strings-and-bytes",
@@ -1833,7 +1833,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-next-pin-freeze-development-source",
-  "digest": "84e0dd21438d5a0f42e5928f912c29eba6dd27cfa5f0d3ab0b277173a0c7b3e6"
+  "panel": "sprint-bench-panel-next-pin-public-ledgers-development-source",
+  "digest": "4c854dc6a37fe85143aeb89fbce0743e5bb92235d706724b6dc8acb3da9aa2e2"
  }
 }
