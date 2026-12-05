@@ -293,6 +293,95 @@ with tempfile.TemporaryDirectory() as folder:
 """
 
 
+# p02 hook cases (tools/hook_jvm_gd.py): the solver's generator emits the
+# scorer's P02Hook.schema; this script loads the emitted module beside its
+# runtime and calls the generated New<T>, Encode<T> and Decode<T>. Values
+# arrive as decimal text (or true/false) and are parsed exactly, INT64_MIN
+# included; members are reported with str().
+_P02_HOOK_GD = """extends SceneTree
+
+func exact(text: String) -> Variant:
+    if text == "true" or text == "false":
+        return text == "true"
+    var negative := text.begins_with("-")
+    var value := 0
+    for ch in (text.substr(1) if negative else text):
+        var digit := ch.unicode_at(0) - 48
+        value = value * 10 - digit if negative else value * 10 + digit
+    return value
+
+func _init() -> void:
+    var request: Dictionary = JSON.parse_string(FileAccess.get_file_as_string(OS.get_environment("SPRINT_BENCH_REQUEST")))
+    var unit: Script = load("res://P02Hook.gd")
+    if unit == null or not unit.can_instantiate():
+        printerr("generated module did not compile")
+        quit(1)
+        return
+    var type_name: String = request["params"]["type"]
+    var fields: Array = request["params"]["fields"]
+    var value: Variant = unit.call("New" + type_name)
+    if value == null:
+        printerr("generated constructor answered null")
+        quit(1)
+        return
+    var reply := {}
+    if request["op"] == "generated-encode":
+        var values: Dictionary = request["input"]["values"]
+        for name in fields:
+            value.set(name, exact(values[name]))
+        var packet: PackedByteArray = unit.call("Encode" + type_name, value)
+        reply = {"encoded": packet.size() > 0, "bytes": packet.hex_encode()}
+    else:
+        var decoded: Variant = unit.call("Decode" + type_name, String(request["input"]["bytes"]).hex_decode())
+        var out := {}
+        if decoded != null:
+            for name in fields:
+                out[name] = str(decoded.get(name))
+        reply = {"decoded": decoded != null, "fields": out}
+    print(JSON.stringify({"ok": true, "value": reply}))
+    quit(0)
+"""
+
+# The p02 launch: ledger requests run the trusted surface bridge; the hook
+# ops run the solver's generator on the scorer's declaration in a fresh
+# directory, then the observer. A generator that refuses the declaration is a
+# completed reply ({"generated": false}); emitted code Godot cannot load is a
+# red exit, never a guessed answer.
+_P02_SELECT = """
+import json, os, shutil, subprocess, sys, tempfile
+from pathlib import Path
+req = json.loads(Path(os.environ["SPRINT_BENCH_REQUEST"]).read_bytes())
+godot = os.environ.get("GODOT") or shutil.which("godot") or shutil.which("Godot")
+if not godot or not os.path.isfile(godot):
+    raise SystemExit(127)
+if not os.access(godot, os.X_OK):
+    raise SystemExit(126)
+if req.get("op") not in ("generated-encode", "generated-decode"):
+    os.execv(godot, [godot, "--headless", "--no-header", "--audio-driver", "Dummy",
+                     "--path", ".", "--script", "res://main.gd"])
+with tempfile.TemporaryDirectory() as folder:
+    made = subprocess.run(["./generator", "generate", "--lang", "gdscript", "--out", folder, "p02-unit"],
+                          stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+    if made.returncode != 0 or not Path(folder, "P02Hook.gd").is_file():
+        sys.stderr.buffer.write(made.stderr[-2000:])
+        print(json.dumps({"ok": True, "value": {"generated": False}}))
+        sys.exit(0)
+    Path(folder, "project.godot").write_text("config_version=5\\n")
+    shutil.copyfile("p02_hook.gd", Path(folder, "p02_hook.gd"))
+    with tempfile.TemporaryFile() as diagnostics, tempfile.TemporaryFile() as output:
+        ran = subprocess.run([godot, "--headless", "--no-header", "--audio-driver", "Dummy", "--path", folder,
+                              "--script", "res://p02_hook.gd"], stdout=output, stderr=diagnostics)
+        diagnostics.seek(0)
+        errors = diagnostics.read()
+        if ran.returncode != 0 or b"SCRIPT ERROR:" in errors or b"Failed to load script" in errors:
+            sys.stderr.buffer.write(errors[-2000:])
+            print("Godot could not run the generated module", file=sys.stderr)
+            sys.exit(ran.returncode or 1)
+        output.seek(0)
+        shutil.copyfileobj(output, sys.stdout.buffer)
+"""
+
+
 def recipe(slot, root):
     if slot not in SLOTS:
         raise ValueError(f"unqualified GDScript trial slot: {slot}")
@@ -324,6 +413,16 @@ CGO_ENABLED=0 GOTOOLCHAIN=local GOPROXY=off go build -tags schema_leg_gdscript -
             return (["/bin/sh", "-c", build, "gd-build", main, _T07_CARRIER, _T07_OBSERVER,
                      _T07_OBSERVE_MAIN, _T07_READ, basket],
                     ["/bin/sh", "-c", launch, "gd-case", _T07_SELECT])
+        if slot == "p02-int-bits":
+            build += """printf '%s' "$2" > .trial-gd/p02_hook.gd
+/bin/mkdir .trial-gd/p02-unit
+printf '%s' "$3" > .trial-gd/p02-unit/P02Hook.schema
+CGO_ENABLED=0 GOTOOLCHAIN=local GOPROXY=off go build -tags schema_leg_gdscript -o .trial-gd/generator ./cmd/schema
+"""
+            unit = (Path(root) / "gdscript/p02/P02Hook.schema").read_text(encoding="utf-8")
+            launch = 'set -eu\ncd .trial-gd\nexec /usr/bin/python3 -I -c "$1"'
+            return (["/bin/sh", "-c", build, "gd-build", main, _P02_HOOK_GD, unit],
+                    ["/bin/sh", "-c", launch, "gd-case", _P02_SELECT])
         return (["/bin/sh", "-c", build, "gd-build", main],
                 ["/bin/sh", "-c", "set -eu\ncd .trial-gd\n" + _GODOT])
 

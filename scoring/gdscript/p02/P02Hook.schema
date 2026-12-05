@@ -1,0 +1,23 @@
+package p02hook
+
+// bare signed intN at byte and mid-byte offsets between raw bits groups
+type SignedMix
+{
+    a int8
+    b bits(5)
+    c int32
+    d int16
+    e bits(40)
+    f int64
+}
+
+// raw bits wider than 32 beside a bool, a bare uint16 and a signed int64
+type WideMix
+{
+    flag bool
+    g    bits(1)
+    h    bits(63)
+    u    uint16
+    s    int64
+    k    bits(33)
+}
