@@ -74,9 +74,9 @@ beside the first, never replacing it.
 
 <!-- results:begin -->
 
-## Results (2026-12-05 15:08Z)
+## Results (2026-12-05 15:25Z)
 
-Spend: $38.61 at registry prices of the $45 ceiling for all arms together (7457 calls; proxy refusals at the cap: 0).
+Spend: $38.81 at registry prices of the $45 ceiling for all arms together (7546 calls; proxy refusals at the cap: 0).
 
 Counts are standing attempts per card (see `tools/summarize.py`): a hold that was re-run is replaced by its
 re-run and counted under "re-run holds"; a re-score replaces the verdict of the attempt it scored again.
@@ -93,7 +93,7 @@ time limit is a **timeout**, never a fail. Per-attempt rows: `<arm>.tsv`.
 | starlark-nexus-client-window-prompt | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | **all** | 1 | **3** | **0** | **0** | **0** | **0** | **0** | **0** |
 
-### agent-dsflash, spend $15.79
+### agent-dsflash, spend $15.95
 
 | language | attempt | pass | fail | format | void | hold | timeout | re-run holds |
 |---|---|---|---|---|---|---|---|---|
@@ -119,7 +119,7 @@ time limit is a **timeout**, never a fail. Per-attempt rows: `<arm>.tsv`.
 | **all** | 1 | **134** | **9** | **0** | **0** | **2** | **21** | **1** |
 | **all** | 2 | **1** | **1** | **0** | **0** | **0** | **0** | **0** |
 
-### agent-dsv4pro, spend $12.74
+### agent-dsv4pro, spend $12.77
 
 | language | attempt | pass | fail | format | void | hold | timeout | re-run holds |
 |---|---|---|---|---|---|---|---|---|
