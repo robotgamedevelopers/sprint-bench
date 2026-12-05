@@ -4,6 +4,8 @@ feature: constants enums and flags
 slot: p01-const-enum-flags
 base: 62c698bc9e6abc31ea0cc1cc9caa978d88577beb
 schema: https://github.com/mas-bandwidth/schema
+revision: 3
+cases_sha256: add56a12a80d4cd0e7f0cb4bb9d3ddc1236ea15d353ba257a27144a8313c9cd6
 canary: sprint-cards-3f84e11e-71cd-4350-8b9c-71ccb2cf5dc6
 proven: A card counts as proven when its public gate (DONE-WHEN) and the referee both fail on the unmodified BASE tree, and a genuine implementation written from this brief alone makes both pass. The bodies of proven cards are published unchanged.
 ---
@@ -31,7 +33,7 @@ The shared runtime `internal/codegen/go2/runtime.go.tmpl` (outside PATHS, render
 
 ## THE STANDARD
 
-Work from `docs/PORT-GO2.md`, `docs/SPEC.md` §4.2–§4.3 and `docs/PACKET-WIRE-ALGORITHM.md` §1.1, §2.4, §3.3 and §3 (END). Packet-end rules are `docs/SPEC-CONFORMANCE.md` under "Packet end and the logical bit count". The trial layout is this 13-bit packet, fields in declaration order, LSB-first, no padding between fields:
+Work from `docs/PORT-GO2.md`, `docs/SPEC.md` §4.2–§4.3 and `docs/PACKET-WIRE-ALGORITHM.md` §1.1, §2.2 and §3.1 (the constant and reserved rows), §2.4 and §3.3 (the enum and flags rows) and §3 (END). Packet-end rules are `docs/SPEC-CONFORMANCE.md` under "Packet end and the logical bit count". The trial layout is this 13-bit packet, fields in declaration order, LSB-first, no padding between fields:
 
 ```text
 package flagtrial
@@ -59,7 +61,10 @@ A whole packet ends per §3: length is exactly `ceil(13 / 8)` = 2 bytes, and bit
 
 ## THE TASK
 
-1. Template: in `internal/codegen/go2/runtime/slot_p01-const-enum-flags.go.tmpl`, add `p01`-prefixed helpers over `*BitWriter` / `*BitReader` that encode and decode `Sample`. Writes that fail the domain return `*InvalidValue`. Reads that fail the packet return `*Refused` and decode nothing further.
+1. Template: in `internal/codegen/go2/runtime/slot_p01-const-enum-flags.go.tmpl`, add `p01`-prefixed helpers over `*BitWriter` / `*BitReader` that encode and decode `Sample`, with exactly these signatures:
+   - `func p01EncodeSample(w *BitWriter, state, mask int) error` writes the 13-bit body (constant, reserved, `state`, `mask`) at the writer's position;
+   - `func p01DecodeSample(r *BitReader) (state, mask int, err error)` reads the 13-bit body at the reader's position.
+   Writes that fail the domain (a `state` outside 0..4 or a `mask` outside 0..31, negative arguments included) return `*InvalidValue`. Reads that fail the packet (too short for a field, a wrong constant, a set reserved bit, a spare ordinal) return `*Refused` and decode nothing further. A read helper reads only the body; the packet-end checks belong to the shared `(*BitReader).Finish`, which the caller runs after it. You may add further `p01` helpers (for example a whole-packet wrapper), but these two must exist with these signatures.
 2. Standalone: create `internal/codegen/go2/runtime/slot_p01-const-enum-flags.go` with `func run` below. It cannot import the template or the shared runtime, so it carries its own bit cursor. Repeat the same rules. Every package-level name other than `run` starts with `p01`.
 3. Tests: replace both stubs in `internal/codegen/go2/slot_p01-const-enum-flags_test.go`. Use `go2run(t, pkg, generated, testSrc)` from `foundation_test.go` (`module go2test`, `go 1.26`, rendered `runtime.go`, every rendered slot template, 60-second `go test -count=1 ./...`). Pass `nil` for `generated` and drive the template helpers from `testSrc` (`package <pkg>`). Also copy the standalone file plus a `package main` `_test.go` into a module in `t.TempDir()` (`go.mod`: `module trial`, `go 1.26`) and run `go test -count=1 ./...` there (`exec.CommandContext`, timeout, inherited environment, `cmd.Dir` set). Keep `t.Parallel()`. No network. Both tests fail at base and pass only through this slot's codec. Assert every field, the bit count and the bytes in both directions.
 
@@ -93,6 +98,14 @@ The trial surface's tokens are `wire` for a malformed packet (wrong constant, se
 - `encode Sample STATE MASK` returns `ok 13 HEX`. `decode Sample HEX` returns `ok 13 STATE MASK`. STATE is the ordinal 0..4 and MASK is 0..31.
 - A malformed packet returns `refuse wire`. An out-of-domain writer argument returns `refuse invalid_value`.
 - Return exactly those strings and do not panic. A panic, a missing function, a newline inside the reply, or any other shape fails the case.
+
+## RENDERED TEMPLATE CALL SURFACE
+
+The referee also calls the template helpers of THE TASK step 1, built apart from the standalone file (the two may repeat `p01` names). It renders `internal/codegen/go2/runtime.go.tmpl` and `internal/codegen/go2/runtime/slot_p01-const-enum-flags.go.tmpl` with the package name `main`, exactly as `go2run` substitutes it, and builds them with its own `driver.go` (helpers named `trial...`) in one package, with CGO disabled and module downloads off. A missing helper or a signature other than the two above fails the build, and so every case on this surface. It sends the same requests with a last token `template` (`encode Sample STATE MASK template`, `decode Sample HEX template`; STATE and MASK are canonical signed decimal and may be negative or out of the domain) and expects the replies of the trial driver contract:
+
+- `encode`: one fresh `*BitWriter`, one call of `p01EncodeSample(w, STATE, MASK)`; on `nil` it answers `ok BITS HEX` from `BitsWritten()` and the bytes of `Finish()`. An error must be an `*InvalidValue` (answered `refuse invalid_value`).
+- `decode`: `NewBitReader` over the packet, one call of `p01DecodeSample(r)`; on `nil` it runs `Finish()` (a false result is `refuse wire`) and answers `ok BITS STATE MASK` from `BitsRead()` and both fields. An error must be a `*Refused` (answered `refuse wire`); its `Reason` text is not graded.
+- Any other error type is a failed case.
 
 ## PUBLIC TEXT
 
