@@ -172,7 +172,11 @@ def main():
                 folder = work / str(index)
                 src = folder / "unit"
                 src.mkdir(parents=True)
-                if unit_text:
+                if unit_text and slot == "t07-table-fixed-counted-arrays":
+                    for name in files:
+                        shutil.copyfile(repo / name, src / Path(name).name)
+                    (src / "Hamper.schema").write_text(unit_text, encoding="utf-8")
+                elif unit_text:
                     filename = Path(files[0]).name if slot == "t06-table-by-value-pointers" else "Trial.schema"
                     (src / filename).write_text(unit_text, encoding="utf-8")
                 else:
@@ -224,13 +228,16 @@ def recipe(lang, slot, root):
     if lang not in ("kotlin", "scala") or slot not in SLOTS:
         raise ValueError(f"unsupported JVM trial: {lang}/{slot}")
     units = _TABLE_UNITS.get(slot, {"": ()})
+    unit_text = ""
     if lang == "kotlin" and slot == "t07-table-fixed-counted-arrays":
         # The Kotlin card's scope is scalar fixed and counted arrays. Build
         # the Basket unit alone: the stream unit needs unions and pointers.
         units = {"t07pilot": units["t07pilot"]}
+        # Revision 4: the unit gains a second source file, Hamper.schema, with other bounds.
+        unit_text = (Path(root) / "kotlin/t07/Hamper.schema").read_text(encoding="utf-8")
     if slot == "p06-strings-bytes":
         units = {"": _PUBLIC_CAPACITIES}
-    unit_text = _PACKET_UNITS.get(slot, "")
+    unit_text = unit_text or _PACKET_UNITS.get(slot, "")
     if slot == "t06-table-by-value-pointers":
         # The approved Scene unit is the public Graph.schema prefix through
         # Scene. Its later Depot and Album declarations require unrelated

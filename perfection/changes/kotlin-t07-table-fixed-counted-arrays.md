@@ -75,3 +75,28 @@ SPEC-TABLES at BASE, and the format's reference implementation at the head of th
 repository. Through the scorer:
 BASE is fail; a reference implementation is pass on every case; the earlier hand mutants are
 fail with a named case. The receipts are kept with the private referee.
+
+## kotlin/table-fixed-and-counted-arrays: revision 4
+
+**Root cause.** Review found that an emitter that hard-codes the counted-array minimum to 2
+passed every case, because the only counted array in the trial unit has a minimum of 2. No encode
+case sent a fixed array shorter than its extent, and the brief did not say in which direction
+SPEC-TABLES §16.2 applies to such an array.
+
+**The fix.**
+- Brief and driver: the trial unit gains a second source file, `scoring/kotlin/t07/Hamper.schema`
+  (`table Hamper { parts [1..3]int32; tags [2]int16; level int32 = -1 }`), compiled through the
+  solver's generator with `tables/t07pilot/Basket.schema`. `root` may name either table. The
+  brief states the §16.2 rule as BASE gives it: on encode, a fixed array given fewer than N
+  elements is padded with zeros to N and written; more than N elements is `invalid_value`.
+- Ledger: the private ledger gains rows on `Hamper` (its minimum of 1 on both read and write,
+  every refusal) and encode rows with `slots` of lengths 0, 1 and 2. The ledger is still fresh.
+
+**What it voids.** Every result for kotlin/table-fixed-and-counted-arrays on revision 3.
+
+**Proof.** Every new expected value was derived twice, and the two derivations agree. For the
+runtime rows they are a codec written from SPEC-TABLES at BASE and the format's reference
+implementation at the head of the schema repository; for the emitter rows they are the schema
+text and the checker's IR. Through the scorer: BASE is fail, a reference implementation is pass,
+and a mutant reproducing each finding is fail with a named case. The receipts are kept with the
+private referee.

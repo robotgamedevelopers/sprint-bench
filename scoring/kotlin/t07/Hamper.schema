@@ -1,0 +1,10 @@
+// The trial unit's second source file: another table of package t07pilot,
+// beside tables/t07pilot/Basket.schema, with other array bounds.
+package t07pilot
+
+table Hamper
+{
+    parts [1..3]int32
+    tags  [2]int16
+    level int32 = -1
+}
