@@ -42,8 +42,8 @@ without it is translated exactly as before:
   op "rust-slot-marker"               t01: the registered slot marker
   runner flag --observe-bits          t04: "bits=N" closes a decode reply and an
                                       encode reply's BITS is graded as reported
-p08 encode passes the reserved union tag 3 (no arm) to the driver, whose writer
-refuses it.
+p08 encode passes a union tag past the named arms (the reserved 3, or any wider
+canonical decimal) with ARM 0 to the driver, whose writer refuses it.
 
 REASON is [a-z0-9_]+. A driver should send the refusal token the conformance
 corpus third_party/serialize.py/conformance/*.txt at BASE spells (SPEC.md
@@ -292,13 +292,14 @@ def p08_tokens(req):
         return [op, layout, item["lead"], str(int(item["flag"])), item["a"], item["b"], item["tail"]]
     union = item["u"]
     tag = union["tag"]
-    # The reserved tag has no arm. Pass it to the codec to decide the writer refusal.
-    if tag in ("0", "3"):
-        arm = "0"
-    elif tag == "1":
+    # A tag past the named arms (3, the reserved value of the two tag bits, or any wider
+    # canonical decimal) has no arm. Pass it to the codec to decide the writer refusal.
+    if tag == "1":
         arm = union["narrow"]["n"]
     elif tag == "2":
         arm = union["wide"]["w"]
+    elif DEC.match(tag):
+        arm = "0"
     else:
         raise ValueError("p08 encode tag")
     return [op, layout, item["lead"], tag, arm, item["tail"]]
