@@ -1,0 +1,31 @@
+{
+  "raw_sha256": "778f6b8a04fd6d8c1aea5875e59aba4bd388295a71fcc621d5f0048d073a9e7d",
+  "receipt": "mutant-red-unkrefuse",
+  "card": "kotlin/table-pointer-lists",
+  "slot": "t09-table-pointer-lists",
+  "revision": 3,
+  "base": "6fdf1beabd6d540e61db226adebfa034dd6805fd",
+  "brief_sha256": "17cdf17a08f440eeaa06a9e60a1f41dba4c34ed04646ab80810a9ddf5daa4db4",
+  "cases_sha256": "b66cdcb243141cbc128b54bef89e8e621f036773ccb9f4f4ce7e09ca219ec719",
+  "pinned_cases_sha256": "b66cdcb243141cbc128b54bef89e8e621f036773ccb9f4f4ce7e09ca219ec719",
+  "case_list_sha256": "876e84d4f32cbe6cf49cebef04ea993203cbbe790cc98808c3480e5db138add1",
+  "scoring_sha256": "d895c679edbea2cd15dae2836d2911a1fbb800856ae03db55ddad6b9f6972a95",
+  "panel": "12ea93f17fd17831389e7c9a37af6b337748e9aa9cfe50709c30b6dcd25016ee",
+  "reference_sha256": "d83c31cb82ee47824851766f379afefc6d99c03fc77248ad08c79ebf1886e285",
+  "checkout": "d70dcdb85387718de5359dc6d1bc7d64a788a596",
+  "host": "linux-x86_64",
+  "verdict": {
+    "verdict": "fail",
+    "gate": "pass",
+    "referee": "red"
+  },
+  "red_kind": "named-mismatch",
+  "case_ids": [
+    "case-0053",
+    "case-0054",
+    "case-0059"
+  ],
+  "meets_bar": true,
+  "found": true,
+  "gate_caught_mutant": false
+}
