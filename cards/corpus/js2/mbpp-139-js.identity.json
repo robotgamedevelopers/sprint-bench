@@ -1,0 +1,11 @@
+{
+ "aliases": [],
+ "identity": "card-identity/1",
+ "language": "js",
+ "port_of": "mbpp:139@python#1",
+ "problem_key": "mbpp:139",
+ "revision": 1,
+ "source_ids": [
+  "mbpp/139"
+ ]
+}
