@@ -14,6 +14,22 @@ card.
 Results are identified by panel digest, card, revision and brief SHA-256 (the card file's bytes
 after the front matter). `VOID.tsv` is the same void list in machine-readable form.
 
+## The Odin p03 driver observes refusal status, spare output bytes and the refused writer's state
+
+Scorer change (scoring/odin/driver.odin, the odin/ranged-integers driver); no card revision, no brief
+and no ledger change. Stella showed three implementations that each break a requirement of the brief
+and passed every case through the earlier driver: a whole-packet decode or encode that refuses with
+the wrong status (the driver printed only the status it expected, so `range` from a decode or `wire`
+from an encode read as success), an encode that changes the caller's bytes past the length it returns,
+and a refused cursor write that changes the writer's pending scratch word without advancing its bit
+count. The driver now prints every refusal by its own name, prefills `out` up to its capacity with a
+position-varying sentinel and replies `changed bytes after output` when a byte past the returned length
+differs, and on a refused write compares the whole writer (bit count, scratch word, scratch bits, word
+index) and its storage with their state before the call. Each is a completed reply that differs from the
+expected one: a named mismatch, never a hold. A returned length past the buffer stays `solver_wrong_shape`;
+a bounds trap stays a hold. A result on odin/ranged-integers that passed under the earlier scorer is
+not a pass under this one until re-run; no other card uses this driver.
+
 ## A caught solver fault keeps its red kind in the result
 
 Scorer change; no card revision, no brief and no ledger change, so no result is voided by it. The
