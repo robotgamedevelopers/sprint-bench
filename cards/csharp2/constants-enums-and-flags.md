@@ -4,7 +4,8 @@ feature: constants enums and flags
 slot: p01-const-enum-flags
 base: 96c68a4acdcec005f7b28826bc32ddd54cafb4eb
 schema: https://github.com/mas-bandwidth/schema
-revision: 2
+revision: 4
+cases_sha256: eec36b2923a5a1db3f73e4f143d2e2f3ef68515c2b9cdd7fd96d1aa57bd7c64d
 canary: sprint-cards-719ae827-806f-4f8e-a6f2-8f513beab0b7
 proven: A card counts as proven when its public gate (DONE-WHEN) and the referee both fail on the unmodified BASE tree, and a genuine implementation written from this brief alone makes both pass. The bodies of proven cards are published unchanged.
 ---
@@ -24,7 +25,7 @@ TAGS: lang=csharp2 slot=p01-const-enum-flags surface=packet wave=secondary base_
 
 ## THE STANDARD
 
-The wire for this slot is `docs/PACKET-WIRE-ALGORITHM.md` §1.1 (`PUT_BITS`/`GET_BITS`), §2.4 (`WRITE_SCALAR`: the constant, reserved, enum and flags rows), §3.3 (`READ_SCALAR`) and §3 (`END`); packet-end rules are `docs/SPEC-CONFORMANCE.md` under "Packet end and the logical bit count".
+The wire for this slot is `docs/PACKET-WIRE-ALGORITHM.md` §1.1 (`PUT_BITS`/`GET_BITS`), §2.2 and §3.1 (`WRITE_ITEM`/`READ_ITEM`: the constant and reserved rows), §2.4 and §3.3 (`WRITE_SCALAR`/`READ_SCALAR`: the enum and flags rows) and §3 (`END`); packet-end rules are `docs/SPEC-CONFORMANCE.md` under "Packet end and the logical bit count".
 
 The declaration is a single 13-bit packet, fields in declaration order, LSB-first with no padding between fields:
 

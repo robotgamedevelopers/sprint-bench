@@ -4,7 +4,8 @@ feature: constants enums and flags
 slot: p01-const-enum-flags
 base: e35229aaec013b5878b1445d450708ff95cf1378
 schema: https://github.com/mas-bandwidth/schema
-revision: 2
+revision: 4
+cases_sha256: 57b10e11e670e620e17dd026df9ba746b0fc4ca93160fcc4c97d66d9e7f21e90
 canary: sprint-cards-f57cf103-d35d-46d3-8004-4cbce5178fce
 proven: A card counts as proven when its public gate (DONE-WHEN) and the referee both fail on the unmodified BASE tree, and a genuine implementation written from this brief alone makes both pass. The bodies of proven cards are published unchanged.
 ---
@@ -33,7 +34,7 @@ What is at base, and what it means for this card:
 
 ## THE STANDARD
 
-The wire for this slot is `docs/PACKET-WIRE-ALGORITHM.md` §1.1 (`PUT_BITS`/`GET_BITS`), §2.4 (`WRITE_SCALAR`: the constant, reserved, enum and flags rows), §3.3 (`READ_SCALAR`) and §3 (`END`); packet-end rules are `docs/SPEC-CONFORMANCE.md` under "Packet end and the logical bit count".
+The wire for this slot is `docs/PACKET-WIRE-ALGORITHM.md` §1.1 (`PUT_BITS`/`GET_BITS`), §2.2 and §3.1 (`WRITE_ITEM`/`READ_ITEM`: the constant and reserved rows), §2.4 and §3.3 (`WRITE_SCALAR`/`READ_SCALAR`: the enum and flags rows) and §3 (`END`); packet-end rules are `docs/SPEC-CONFORMANCE.md` under "Packet end and the logical bit count".
 
 The declaration is a single 13-bit packet, fields in declaration order, LSB-first with no padding between fields:
 
@@ -46,7 +47,18 @@ The declaration is a single 13-bit packet, fields in declaration order, LSB-firs
 
 A whole packet ends per §3 (`END`): its length is exactly `ceil(13 / 8)` = 2 bytes, and the final byte's unused high bits (bits 13..15) must be zero. Never hardcode a fixture's bytes or bit counts in the runtime or the test.
 
-Refusals: this card's tokens are `wire` for a malformed packet (wrong constant, set reserved bit, spare enum ordinal, wrong packet length, nonzero terminal padding) and `invalid_value` for an out-of-domain writer argument. The slot functions return an `i64` status; each code is exactly one token (the driver prints `refuse <token>`):
+Refusals: this card's tokens are `wire` for a malformed packet and `invalid_value` for an out-of-domain writer argument. Each read-side fault has its own name at BASE; this surface reports every one of them as the one token `wire`:
+
+| read-side fault | example | name at BASE | token |
+|---|---|---|---|
+| a whole byte after the packet, even a zero byte | `050000` | `trailing_data` (`third_party/serialize.py/conformance/end.txt:11`; record at line 94) | `wire` |
+| a set bit among bits 13..15 | `0520` | `nonzero_padding` (`third_party/serialize.py/conformance/end.txt:13`; record at line 66) | `wire` |
+| fewer than 2 bytes | `05`, `-` | `past_end` (`third_party/serialize.py/conformance/bits.txt:154`; `docs/PACKET-WIRE-ALGORITHM.md:80`) | `wire` |
+| a wrong constant | `0400` | `REFUSE` (`docs/PACKET-WIRE-ALGORITHM.md:398`; the corpus at BASE has no const record) | `wire` |
+| a set reserved bit | `0d00` | `REFUSE` (`docs/PACKET-WIRE-ALGORITHM.md:399`; no corpus record) | `wire` |
+| an enum ordinal past 4 | `a500` | `value_out_of_range` for a ranged value past its span (`third_party/serialize.py/conformance/int.txt:89`; `docs/PACKET-WIRE-ALGORITHM.md:421` and `:450`) | `wire` |
+
+The write-side token `invalid_value` is `docs/SPEC.md:2645` (§5.1 row 10, the recommended write-side name); an enum ordinal and a flags bit off the declaration are §5.1 rows 5 and 9 (`docs/SPEC.md:2640` and `:2644`). The slot functions return an `i64` status; each code is exactly one token (the driver prints `refuse <token>`):
 
 | code | token | when |
 |---|---|---|

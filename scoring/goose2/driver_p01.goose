@@ -88,6 +88,8 @@ fn main() {
             if bytes.len != 0 || prefixed.len != 2 { output_mismatch(); }
             say("refuse invalid_value"); return;
         }
+        // The read-side status on a write is a completed wrong answer, not a missing one.
+        if status == 1 { say("refuse wire"); return; }
         if status != 0 { die(); }
         if bytes.len != 2 || prefixed.len != 4 || other_bits != bits { output_mismatch(); }
         if prefixed[2] != bytes[0] || prefixed[3] != bytes[1] { output_mismatch(); }
@@ -114,6 +116,8 @@ fn main() {
             if values.len != 0 || prefixed.len != 2 { output_mismatch(); }
             say("refuse wire"); return;
         }
+        // The write-side status on a read is a completed wrong answer, not a missing one.
+        if status == 2 { say("refuse invalid_value"); return; }
         if status != 0 || values.len != 2 { die(); }
         if prefixed.len != 4 || other_bits != bits { output_mismatch(); }
         if prefixed[2] != values[0] || prefixed[3] != values[1] { output_mismatch(); }

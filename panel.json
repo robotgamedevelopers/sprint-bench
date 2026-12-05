@@ -1,8 +1,8 @@
 {
  "panel": "sprint-bench-panel-next-pin-public-ledgers-development-source",
- "digest": "4c854dc6a37fe85143aeb89fbce0743e5bb92235d706724b6dc8acb3da9aa2e2",
+ "digest": "0a09b4f6952ba9a849e9051d2d5d8d5b77239e96e2f19088fd2c5979f0eecfee",
  "version": "next-pin-public-ledgers-development-source",
- "scoring_sha256": "8dc33ad5b42ae9ef10106adc9fc7cc45659140b1de644af06380d4c5b4247674",
+ "scoring_sha256": "982f416a805a220bf12c43f427a559532f18f1e084d27a783487048f824c08f8",
  "cards": [
   {
    "card": "c2/128-bit-integers-and-fixed-point",
@@ -197,10 +197,10 @@
    "card": "csharp2/constants-enums-and-flags",
    "slot": "p01-const-enum-flags",
    "base": "96c68a4acdcec005f7b28826bc32ddd54cafb4eb",
-   "revision": 2,
-   "brief_sha256": "2249cd467881e8563587797dbffbb66747668de4b6b38096b0e700ac8de2a658",
+   "revision": 4,
+   "brief_sha256": "b949f1bb6adb39004943e95e5fb2c85b168aaedb549d1996546557c15b1704ba",
    "cases_sha256": "1e182d930748924d2fc6d7bed1c16d3df43232c1c4a277a691b53c5080aabae3",
-   "pinned_cases_sha256": ""
+   "pinned_cases_sha256": "eec36b2923a5a1db3f73e4f143d2e2f3ef68515c2b9cdd7fd96d1aa57bd7c64d"
   },
   {
    "card": "csharp2/floats-and-compressed-floats",
@@ -476,10 +476,10 @@
    "card": "goose2/constants-enums-and-flags",
    "slot": "p01-const-enum-flags",
    "base": "e35229aaec013b5878b1445d450708ff95cf1378",
-   "revision": 2,
-   "brief_sha256": "1f04ba737e7aa7ad35c6b7cfa60baf9f3b91ac6c94a04cf6d138ae4b29985005",
+   "revision": 4,
+   "brief_sha256": "21bd9c52214da90328a80dcd947e11da561037303b6a1379c0d07bd20d37d764",
    "cases_sha256": "1e182d930748924d2fc6d7bed1c16d3df43232c1c4a277a691b53c5080aabae3",
-   "pinned_cases_sha256": ""
+   "pinned_cases_sha256": "57b10e11e670e620e17dd026df9ba746b0fc4ca93160fcc4c97d66d9e7f21e90"
   },
   {
    "card": "goose2/floats-and-compressed-floats",
@@ -566,10 +566,10 @@
    "card": "java2/constants-enums-and-flags",
    "slot": "p01-const-enum-flags",
    "base": "70fdd43492804abd52db2d1023b802ead400d023",
-   "revision": 1,
-   "brief_sha256": "a3b4fc47894ce4471ce58f6d7c2566a3bf610a7f33cfabb9aa789ec2e09f8d4e",
+   "revision": 3,
+   "brief_sha256": "3728b5a85cbf1f35cf6670ac943f966064cee0cca2b149c6d146ccab001644c4",
    "cases_sha256": "1e182d930748924d2fc6d7bed1c16d3df43232c1c4a277a691b53c5080aabae3",
-   "pinned_cases_sha256": ""
+   "pinned_cases_sha256": "89f4327b0e131b79fa754a02b1122b9e692de3e32ef652fc72c8525d25fc9f47"
   },
   {
    "card": "java2/floats-and-compressed-floats",
@@ -656,10 +656,10 @@
    "card": "js2/constants-enums-and-flags",
    "slot": "p01-const-enum-flags",
    "base": "3096874ffc05f4fdf71ba0d43c465a8165e17b71",
-   "revision": 2,
-   "brief_sha256": "009fc0223c9093e656b97f8858a29221016127ac6447f5052b619b6a9fe7de97",
+   "revision": 4,
+   "brief_sha256": "1a6b1b3cd248f9677a40bc33d66e7ffeba9c28196606dfd0ea57d7aeaa5877f7",
    "cases_sha256": "1e182d930748924d2fc6d7bed1c16d3df43232c1c4a277a691b53c5080aabae3",
-   "pinned_cases_sha256": ""
+   "pinned_cases_sha256": "817beae37c9d76a412cf1ed93288996f330e0066d58e72fd1f17a1434bfdf297"
   },
   {
    "card": "js2/floats-and-compressed-floats",
@@ -1427,10 +1427,10 @@
    "card": "python2/constants-enums-and-flags",
    "slot": "p01-const-enum-flags",
    "base": "711a162d8021ad1486f554f8e95c0af52dabac31",
-   "revision": 1,
-   "brief_sha256": "a5e98702d0fe3515768de9959c9a79250a89274e58e994b45895c92723c24122",
+   "revision": 3,
+   "brief_sha256": "66db2c5739326261c3ceb535cb7a8d66f712bec7f22d65923a721b315c3e3ca8",
    "cases_sha256": "1e182d930748924d2fc6d7bed1c16d3df43232c1c4a277a691b53c5080aabae3",
-   "pinned_cases_sha256": ""
+   "pinned_cases_sha256": "02707cb753c17210d58ca688680c292725354efd0f8a53e44a7803a591322227"
   },
   {
    "card": "python2/floats-and-compressed-floats",
