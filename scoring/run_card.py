@@ -382,7 +382,9 @@ def red_kind(witness: str, ids: list[str] | None = None) -> str:
         return "output-limit" if reason == "output limit" else "build-error"
     if (item not in ids) if ids is not None else not re.fullmatch(r"case-(?:hook-)?\d+", item):
         return "unknown"
-    if reason == "mismatch":
+    # A solver failure the trusted driver caught (tools/compare_cases.py SOLVER_FAULTS) is a
+    # completed observation: a named mismatch, its reason kept in the witness itself.
+    if reason == "mismatch" or re.fullmatch(r"mismatch \((?:solver_exception|solver_wrong_shape)\)", reason):
         return "mismatch"
     if re.fullmatch(r"exited (\d+|nonzero)", reason):
         return "case-exit"
