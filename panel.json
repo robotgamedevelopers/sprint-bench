@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "507c699dc32130d24772abf8054d8c8473a3d106ed91827305c0981e0723fd2b",
+ "digest": "8825b47544d83bff62bd7958972a273e199f3dcdcf59a33e67f0e81dd764e3ec",
  "version": "tier500",
  "scoring_sha256": "b2b0b3dc42f5ba4a409759f7c795de8b518ba309b20f521df0df95b4b1514997",
  "cards": [
@@ -2120,6 +2120,32 @@
    "catalog": "extra"
   },
   {
+   "card": "corpus/goose2/codecontests-1572-c-paint-goose",
+   "slot": "codecontests-1572-c-paint-goose",
+   "base": "964301be96cdc90df4d7d0347efe2e56483abae0",
+   "revision": 1,
+   "brief_sha256": "369c539d2d8c33e7a7a0d7830db54cdcd844312f421889f97f4d0763b33db069",
+   "cases_sha256": "053e3861fd0fe14826f6ec84c7fd63eb2bd019c740e14c91f4ed794e4607e2cf",
+   "pinned_cases_sha256": "053e3861fd0fe14826f6ec84c7fd63eb2bd019c740e14c91f4ed794e4607e2cf",
+   "base_files_sha256": "5d277a985eeaa0b0ecbccf3a4d12edc21d811511755461f003bcefbe755dd64f",
+   "owned": "main.goose",
+   "family": "corpus",
+   "catalog": "frontier"
+  },
+  {
+   "card": "corpus/goose2/codecontests-1580-d-subsequence-goose",
+   "slot": "codecontests-1580-d-subsequence-goose",
+   "base": "7804b890240bc2a3edad90e3d903202b4aa87209",
+   "revision": 1,
+   "brief_sha256": "f62ff30d377b9297bee0862d448f9a250a6e419dce791595813561c56d88c215",
+   "cases_sha256": "ecf2faa4bb6d95b6e9bd7ed2bc14e5b079ade825a91c9a90aac0d6061f943767",
+   "pinned_cases_sha256": "ecf2faa4bb6d95b6e9bd7ed2bc14e5b079ade825a91c9a90aac0d6061f943767",
+   "base_files_sha256": "4b9f41b7725eba8373c05d6a349ecb9267da7954e360a22c8278ffebc61e5a55",
+   "owned": "main.goose",
+   "family": "corpus",
+   "catalog": "frontier"
+  },
+  {
    "card": "corpus/goose2/codecontests-21-c-stripe-2-goose",
    "slot": "codecontests-21-c-stripe-2-goose",
    "base": "bbbed60bf6eb5ab72b6172b99e29b39063f4f34e",
@@ -2661,6 +2687,19 @@
    "cases_sha256": "0f7c5c96db1ae4f50b0cce760cb45ad5331d4b3971cfdb5a110770f3b8210886",
    "pinned_cases_sha256": "0f7c5c96db1ae4f50b0cce760cb45ad5331d4b3971cfdb5a110770f3b8210886",
    "base_files_sha256": "5cc7560e5a3de08b686c8deecc80324f96830a6ef68c3d7bece94dd45c404859",
+   "owned": "Solution.java",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
+   "card": "corpus/java2/sprint-math-one-lie-identification-java",
+   "slot": "sprint-math-one-lie-identification-java",
+   "base": "018ac2d4e6f53a9f7a9f53dbbd1422cd68bade06",
+   "revision": 1,
+   "brief_sha256": "6f67d5e75522d6dd32ae915665ac31e4544faae26631b2c1c3e6753de3481f6d",
+   "cases_sha256": "331a8adbfcf313cf5867d1078909b7849cca9b4bd3c76150258530eae3d3bb34",
+   "pinned_cases_sha256": "331a8adbfcf313cf5867d1078909b7849cca9b4bd3c76150258530eae3d3bb34",
+   "base_files_sha256": "370dd424fc3262e473acb92d92a07a78c4618912590096edb4e42be03aaf05e3",
    "owned": "Solution.java",
    "family": "corpus",
    "catalog": "beyond"
@@ -5058,6 +5097,19 @@
    "catalog": "beyond"
   },
   {
+   "card": "corpus/odin/sprint-math-one-lie-identification-odin",
+   "slot": "sprint-math-one-lie-identification-odin",
+   "base": "2a5424912206cf93a7403f9ce410a0fc552b96b1",
+   "revision": 1,
+   "brief_sha256": "78a1b2bfb53ba9da3a056c73cbaaa34741b77604c8f6dafb736020a3dfe3f160",
+   "cases_sha256": "b98e222c30cabc138452116e2c5526646858e7775eb76e8c6e31cfecf2d32c17",
+   "pinned_cases_sha256": "b98e222c30cabc138452116e2c5526646858e7775eb76e8c6e31cfecf2d32c17",
+   "base_files_sha256": "8b97c3c8efd678f07ca079cb3ac28da28622476f73b9a879d4362db613d6c944",
+   "owned": "solution/solution.odin",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
    "card": "corpus/odin/sprint-original-coupled-lift-odin",
    "slot": "sprint-original-coupled-lift-odin",
    "base": "82e2084c07cb9f731a97bccac134cc0eb30f8a0c",
@@ -5066,6 +5118,19 @@
    "cases_sha256": "326a011c564aeb6bbd050d9aa0cc751b3e305fa6bc2df13989d255d77f3f612b",
    "pinned_cases_sha256": "326a011c564aeb6bbd050d9aa0cc751b3e305fa6bc2df13989d255d77f3f612b",
    "base_files_sha256": "87c4a5c0c8cd593915e7f51e463dfd898beb07b3bd4b5beaf171c6b90650b7c9",
+   "owned": "main/main.odin",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
+   "card": "corpus/odin/sprint-original-orientation-prefix-odin",
+   "slot": "sprint-original-orientation-prefix-odin",
+   "base": "3b348e3ceec628b22c61c5de2f158ca656d6c697",
+   "revision": 1,
+   "brief_sha256": "f33c1ece9cc4386dd2f3e69825443b90b8b893e7b820b19383095496eaeccd35",
+   "cases_sha256": "5e5dfda591d1d63b6cf028731c1d82c97da14b5f900ca4ef8135fe2793c20bad",
+   "pinned_cases_sha256": "5e5dfda591d1d63b6cf028731c1d82c97da14b5f900ca4ef8135fe2793c20bad",
+   "base_files_sha256": "d3e826278cad9b5d8460ad19d0c2b200e66886070dcc0175eade4216d50cd2a4",
    "owned": "main/main.odin",
    "family": "corpus",
    "catalog": "beyond"
