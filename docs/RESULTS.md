@@ -11,7 +11,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 
 ## Flash
 
-| Language | Card | inky | DeepSeek | Luna | Hydrogen | Haiku |
+| Language | Card | inky-flash | DeepSeek | Luna | Hydrogen | Haiku |
 |---|---|:---:|:---:|:---:|:---:|:---:|
 | c | codecontests-1047-b-cover-points-c | ✅ |  |  |  |  |
 | c | codecontests-1107-b-digital-root-c | ✅ | ✅ |  |  |  |
@@ -1012,7 +1012,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 
 ## Pro
 
-| Language | Card | inky --flash | DeepSeek | Terra | Hydrogen | Sonnet | inky --pro | M4 |
+| Language | Card | inky-flash | DeepSeek | Terra | Hydrogen | Sonnet | inky-pro | M4 |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | c | codecontests-1010-e-store-c |  | ✅ |  |  |  |  |  |
 | c | codecontests-1019-e-raining-season-c |  | ✅ |  |  |  |  |  |
@@ -1991,7 +1991,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 
 ## Heavy
 
-| Language | Card | inky | DeepSeek | M4 | Opus 5.5 | Sol 6.2 | Neon |
+| Language | Card | inky-flash | DeepSeek | M4 | Opus 5.5 | Sol 6.2 | Neon |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | c | mbpp-432-c |  | ❌ |  |  |  |  |
 | cpp | bapc-2020-c-cpp |  | ❌ |  |  |  |  |
