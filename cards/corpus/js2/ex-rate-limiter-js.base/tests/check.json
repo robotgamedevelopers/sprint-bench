@@ -1,0 +1,404 @@
+{
+ "canary": "sprint-corpus-23cb66b2-a8f8-4d3f-9277-790dd42d007c",
+ "language": "js",
+ "toolchain": [
+  {
+   "cmd": [
+    "node",
+    "--version"
+   ],
+   "min": "26"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "node",
+   "--check",
+   "solution.js"
+  ]
+ ],
+ "run": [
+  "node",
+  "tests/gate_driver.cjs"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "allow_requests",
+    "params": [
+     {
+      "name": "limit",
+      "type": "int"
+     },
+     {
+      "name": "window",
+      "type": "int"
+     },
+     {
+      "name": "times",
+      "type": "list<int>"
+     },
+     {
+      "name": "clients",
+      "type": "list<string>"
+     }
+    ],
+    "returns": "list<bool>",
+    "errors": false,
+    "compare": "exact",
+    "ascii": true,
+    "doc": "request i is made by clients[i] at time times[i] (times are non-decreasing; times and clients have equal length); limit >= 1 requests are allowed per client per window of length window >= 1, the window anchored at the client's first request and re-anchored at the first request made at or after its end; returns, per request in order, whether it is allowed"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "fn": "allow_requests",
+   "args": [
+    3,
+    10000,
+    [
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   ],
+   "expected": {
+    "value": [
+     true,
+     true,
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "allow_requests",
+   "args": [
+    2,
+    10000,
+    [
+     0,
+     0,
+     0,
+     9999
+    ],
+    [
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   ],
+   "expected": {
+    "value": [
+     true,
+     true,
+     false,
+     false
+    ]
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "allow_requests",
+   "args": [
+    2,
+    10000,
+    [
+     0,
+     0,
+     0,
+     10000
+    ],
+    [
+     "A",
+     "A",
+     "A",
+     "A"
+    ]
+   ],
+   "expected": {
+    "value": [
+     true,
+     true,
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "allow_requests",
+   "args": [
+    2,
+    5000,
+    [
+     0,
+     1,
+     1,
+     5001,
+     5001,
+     5001
+    ],
+    [
+     "key",
+     "key",
+     "key",
+     "key",
+     "key",
+     "key"
+    ]
+   ],
+   "expected": {
+    "value": [
+     true,
+     true,
+     false,
+     true,
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "allow_requests",
+   "args": [
+    1,
+    100,
+    [
+     42,
+     43,
+     43,
+     43,
+     143,
+     143
+    ],
+    [
+     "A",
+     "A",
+     "B",
+     "B",
+     "A",
+     "B"
+    ]
+   ],
+   "expected": {
+    "value": [
+     true,
+     false,
+     true,
+     false,
+     true,
+     true
+    ]
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "allow_requests",
+   "args": [
+    2,
+    50,
+    [
+     1000,
+     1001,
+     1001,
+     2001,
+     2001,
+     2001
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ],
+   "expected": {
+    "value": [
+     true,
+     true,
+     false,
+     true,
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "allow_requests",
+   "args": [
+    1,
+    10,
+    [
+     0,
+     0,
+     10,
+     10,
+     20,
+     20,
+     30,
+     30,
+     40,
+     40,
+     50,
+     50
+    ],
+    [
+     "k",
+     "k",
+     "k",
+     "k",
+     "k",
+     "k",
+     "k",
+     "k",
+     "k",
+     "k",
+     "k",
+     "k"
+    ]
+   ],
+   "expected": {
+    "value": [
+     true,
+     false,
+     true,
+     false,
+     true,
+     false,
+     true,
+     false,
+     true,
+     false,
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "allow_requests",
+   "args": [
+    1,
+    1000000000,
+    [
+     0,
+     0,
+     1000000,
+     1000000,
+     1001000000,
+     1001000000
+    ],
+    [
+     "00000000-0000-0000-0000-000000000001",
+     "00000000-0000-0000-0000-000000000001",
+     "00000000-0000-0000-0000-000000000002",
+     "00000000-0000-0000-0000-000000000002",
+     "00000000-0000-0000-0000-000000000001",
+     "00000000-0000-0000-0000-000000000002"
+    ]
+   ],
+   "expected": {
+    "value": [
+     true,
+     false,
+     true,
+     false,
+     true,
+     true
+    ]
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "allow_requests",
+   "args": [
+    1,
+    100,
+    [
+     0,
+     0,
+     1,
+     1,
+     101,
+     101
+    ],
+    [
+     "42",
+     "42",
+     "84",
+     "84",
+     "42",
+     "84"
+    ]
+   ],
+   "expected": {
+    "value": [
+     true,
+     false,
+     true,
+     false,
+     true,
+     true
+    ]
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "allow_requests",
+   "args": [
+    2,
+    50,
+    [
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     51,
+     51
+    ],
+    [
+     "1",
+     "1",
+     "1",
+     "2",
+     "2",
+     "2",
+     "1",
+     "2"
+    ]
+   ],
+   "expected": {
+    "value": [
+     true,
+     true,
+     false,
+     true,
+     true,
+     false,
+     true,
+     true
+    ]
+   }
+  }
+ ]
+}

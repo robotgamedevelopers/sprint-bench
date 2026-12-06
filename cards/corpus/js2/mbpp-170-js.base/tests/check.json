@@ -1,0 +1,655 @@
+{
+ "canary": "sprint-corpus-1c046061-57b1-4896-9def-06c552592c0b",
+ "language": "js",
+ "toolchain": [
+  {
+   "cmd": [
+    "node",
+    "--version"
+   ],
+   "min": "26"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "node",
+   "--check",
+   "solution.js"
+  ]
+ ],
+ "run": [
+  "node",
+  "tests/gate_driver.cjs"
+ ],
+ "interface": {
+  "functions": [
+   {
+    "ascii": true,
+    "name": "sum_range_list",
+    "params": [
+     {
+      "name": "list1",
+      "type": "list<int>"
+     },
+     {
+      "name": "m",
+      "type": "int"
+     },
+     {
+      "name": "n",
+      "type": "int"
+     }
+    ],
+    "returns": "int"
+   }
+  ],
+  "kind": "function"
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "sum_range_list",
+   "args": [
+    [
+     2,
+     1,
+     5,
+     6,
+     8,
+     3,
+     4,
+     9,
+     10,
+     11,
+     8,
+     12
+    ],
+    8,
+    10
+   ],
+   "expected": {
+    "value": 29
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "sum_range_list",
+   "args": [
+    [
+     2,
+     1,
+     5,
+     6,
+     8,
+     3,
+     4,
+     9,
+     10,
+     11,
+     8,
+     12
+    ],
+    5,
+    7
+   ],
+   "expected": {
+    "value": 16
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "sum_range_list",
+   "args": [
+    [
+     2,
+     1,
+     5,
+     6,
+     8,
+     3,
+     4,
+     9,
+     10,
+     11,
+     8,
+     12
+    ],
+    7,
+    10
+   ],
+   "expected": {
+    "value": 38
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "sum_range_list",
+   "args": [
+    [
+     0,
+     1,
+     2,
+     3,
+     5,
+     8,
+     13,
+     21,
+     34
+    ],
+    3,
+    1
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "sum_range_list",
+   "args": [
+    [
+     -8,
+     -1,
+     4,
+     6,
+     9,
+     12,
+     15,
+     18
+    ],
+    2,
+    2
+   ],
+   "expected": {
+    "value": 4
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "sum_range_list",
+   "args": [
+    [
+     0,
+     1,
+     2,
+     3,
+     5,
+     8,
+     13,
+     21,
+     34
+    ],
+    3,
+    0
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "sum_range_list",
+   "args": [
+    [
+     -3,
+     -8,
+     5,
+     6,
+     12,
+     15,
+     18,
+     9
+    ],
+    2,
+    7
+   ],
+   "expected": {
+    "value": 65
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "sum_range_list",
+   "args": [
+    [
+     0,
+     -6,
+     2,
+     3,
+     5,
+     8,
+     13,
+     21,
+     34
+    ],
+    3,
+    1
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "sum_range_list",
+   "args": [
+    [
+     -3,
+     -1,
+     4,
+     6,
+     9,
+     12,
+     15,
+     18
+    ],
+    2,
+    5
+   ],
+   "expected": {
+    "value": 31
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "sum_range_list",
+   "args": [
+    [
+     0,
+     1,
+     1,
+     2,
+     3,
+     5,
+     8,
+     13,
+     21,
+     34
+    ],
+    3,
+    1
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "sum_range_list",
+   "args": [
+    [
+     -8,
+     -1,
+     4,
+     6,
+     12,
+     15,
+     19,
+     12
+    ],
+    2,
+    6
+   ],
+   "expected": {
+    "value": 56
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "sum_range_list",
+   "args": [
+    [
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8
+    ],
+    3,
+    7
+   ],
+   "expected": {
+    "value": 17
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "sum_range_list",
+   "args": [
+    [
+     -3,
+     -8,
+     -1,
+     6,
+     9,
+     12,
+     15,
+     18
+    ],
+    7,
+    7
+   ],
+   "expected": {
+    "value": 18
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "sum_range_list",
+   "args": [
+    [
+     1,
+     3,
+     5,
+     7,
+     13,
+     15,
+     17,
+     -5,
+     19
+    ],
+    4,
+    3
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "sum_range_list",
+   "args": [
+    [
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8
+    ],
+    2,
+    7
+   ],
+   "expected": {
+    "value": 17
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "sum_range_list",
+   "args": [
+    [
+     0,
+     1,
+     1,
+     2,
+     3,
+     5,
+     8,
+     13,
+     21,
+     34
+    ],
+    1,
+    9
+   ],
+   "expected": {
+    "value": 88
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "sum_range_list",
+   "args": [
+    [
+     -3,
+     -8,
+     -1,
+     4,
+     6,
+     9,
+     12,
+     15,
+     18
+    ],
+    2,
+    3
+   ],
+   "expected": {
+    "value": 3
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "sum_range_list",
+   "args": [
+    [
+     -8,
+     -1,
+     4,
+     6,
+     9,
+     -2,
+     12,
+     15,
+     18
+    ],
+    2,
+    2
+   ],
+   "expected": {
+    "value": 4
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "sum_range_list",
+   "args": [
+    [
+     -8,
+     -1,
+     4,
+     6,
+     30,
+     9,
+     12,
+     15,
+     18
+    ],
+    2,
+    2
+   ],
+   "expected": {
+    "value": 4
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "sum_range_list",
+   "args": [
+    [
+     -3,
+     -8,
+     -1,
+     4,
+     6,
+     9,
+     12,
+     15,
+     18
+    ],
+    6,
+    2
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "sum_range_list",
+   "args": [
+    [
+     -3,
+     -8,
+     5,
+     6,
+     6,
+     12,
+     15,
+     18,
+     9
+    ],
+    2,
+    7
+   ],
+   "expected": {
+    "value": 62
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "sum_range_list",
+   "args": [
+    [
+     -3,
+     20,
+     -1,
+     4,
+     6,
+     9,
+     12,
+     15,
+     18
+    ],
+    6,
+    2
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "sum_range_list",
+   "args": [
+    [
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    3,
+    7
+   ],
+   "expected": {
+    "value": 15
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "sum_range_list",
+   "args": [
+    [
+     -3,
+     -8,
+     -1,
+     4,
+     6,
+     9,
+     12,
+     15,
+     18
+    ],
+    2,
+    6
+   ],
+   "expected": {
+    "value": 30
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "sum_range_list",
+   "args": [
+    [
+     -3,
+     -8,
+     -1,
+     4,
+     6,
+     9,
+     12,
+     15,
+     18
+    ],
+    2,
+    7
+   ],
+   "expected": {
+    "value": 45
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "sum_range_list",
+   "args": [
+    [
+     -3,
+     -8,
+     -1,
+     4,
+     6,
+     9,
+     12,
+     15,
+     18
+    ],
+    2,
+    5
+   ],
+   "expected": {
+    "value": 18
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "sum_range_list",
+   "args": [
+    [
+     -3,
+     -8,
+     -1,
+     4,
+     6,
+     9,
+     12,
+     15,
+     18
+    ],
+    2,
+    2
+   ],
+   "expected": {
+    "value": -1
+   }
+  }
+ ]
+}
