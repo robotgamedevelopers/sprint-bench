@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "91149c0f040ba0600cefe78ce33db3c41f94f99a4fd224a82ac61f5f92279ede",
+ "digest": "0b1090777523cfbf3440ef9528bbf3fcae7778cf8afd5b13f3dce00dcb571cb8",
  "version": "tier500",
  "scoring_sha256": "28407590591e3ae69ba55a7aed36f1a7a6252743f37de9a5dab0173d20f34897",
  "cards": [
@@ -4052,6 +4052,19 @@
    "cases_sha256": "60ca7c71e1024f6e7df21a0e51331d04332ae823852351fa4b5cd5b09b60b60d",
    "pinned_cases_sha256": "60ca7c71e1024f6e7df21a0e51331d04332ae823852351fa4b5cd5b09b60b60d",
    "base_files_sha256": "d686521a1b6e2863c2fc808973094aa994aa24fc4f28f5c4eb50c8582e1278ed",
+   "owned": "main.kt",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
+   "card": "corpus/kotlin/sprint-original-orientation-prefix-kotlin",
+   "slot": "sprint-original-orientation-prefix-kotlin",
+   "base": "c5ada13ddcdc877e03cdd17c1ad04f650ac003f2",
+   "revision": 1,
+   "brief_sha256": "f4c873e54595dea0d913e2537279071bb0b2cc0bfbbc8f5237177f31dd14c22b",
+   "cases_sha256": "e560cc9b81dac9b7c2b4333cedc3d0de5c94d9bca17e96d97b7cd70068489ef9",
+   "pinned_cases_sha256": "e560cc9b81dac9b7c2b4333cedc3d0de5c94d9bca17e96d97b7cd70068489ef9",
+   "base_files_sha256": "f713c0e803a160f6a26ea7088b459981d456aa3922325b675c9c9e5bf256d5d7",
    "owned": "main.kt",
    "family": "corpus",
    "catalog": "beyond"
