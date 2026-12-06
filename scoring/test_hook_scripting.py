@@ -9,6 +9,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "tools"))
+import catalog
 import hook_cases
 import hook_scripting as hook
 import trial_other
@@ -18,7 +19,7 @@ class ScriptingHookTests(unittest.TestCase):
     def test_catalog_schedules(self):
         seen = set()
         for lang in hook.EXTENSIONS:
-            for card in [*(ROOT.parent / "cards" / lang).glob("*.md"), *(ROOT.parent / "incoming" / lang).glob("*.md")]:
+            for card in (p for folder in catalog.roots(ROOT.parent).values() for p in (folder / lang).glob("*.md")):
                 head = card.read_text().split("---", 2)[1]
                 slot = next(line.split(": ", 1)[1] for line in head.splitlines() if line.startswith("slot: "))
                 self.assertTrue(hook.applies(lang, slot))
