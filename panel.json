@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-flash1000",
- "digest": "8dc9e4fe7009c12683d74faf23697a6810aa8c2b1a33312619473cfacae11f42",
- "version": "flash1000",
+ "panel": "sprint-bench-panel-flash-pro-candidates",
+ "digest": "b750e2fb34caaf8946f25b0ab52f1bdccdd143ad2597df840d4d449a493aa5f6",
+ "version": "flash-pro-candidates",
  "scoring_sha256": "8c8ec58014872cb5fc9ed0ef4923b0b64a8506bbb4905050d860b345c84bce32",
  "cards": [
   {
@@ -2651,6 +2651,19 @@
    "owned": "solution.gd",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/gdscript/exercism-knapsack-gdscript",
+   "slot": "exercism-knapsack-gdscript",
+   "base": "be439093b2ae74a2ddc9e0b9658436ecb5075298",
+   "revision": 1,
+   "brief_sha256": "ad87e7a1c16f4dead1952031ab5f2a475a06355e32b3c0db10ca103195c373c5",
+   "cases_sha256": "c634a5680754b3f45ddb13dcd37c94eab3ba10f27616c4394f44db8a8b63f184",
+   "pinned_cases_sha256": "c634a5680754b3f45ddb13dcd37c94eab3ba10f27616c4394f44db8a8b63f184",
+   "base_files_sha256": "47b3c07154cd849d41c5ac2e2ed7ad6e2684a7cd758dd97cc684c2b7b845bb5e",
+   "owned": "solution.gd",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/gdscript/humaneval-108-gdscript",
@@ -18071,7 +18084,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-flash-pro-candidates",
-  "digest": "2aaaf3ad88628f27a301d8d5cb3e45406356e985079efb7e1a660b97439e8742"
+  "panel": "sprint-bench-panel-flash1000",
+  "digest": "8dc9e4fe7009c12683d74faf23697a6810aa8c2b1a33312619473cfacae11f42"
  }
 }
