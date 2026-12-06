@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "8ead71e6d84d27588a4097a473dcea2c515561d80f8bac1ed3251088d2acaa6f",
+ "digest": "9e081e9b8f9ac5ae40b0b7e1436dc21f1ebd9bdf79f504c2e22b2ea8418bce46",
  "version": "tier500",
  "scoring_sha256": "b2b0b3dc42f5ba4a409759f7c795de8b518ba309b20f521df0df95b4b1514997",
  "cards": [
@@ -664,6 +664,19 @@
    "catalog": "frontier"
   },
   {
+   "card": "corpus/csharp2/codecontests-1389-c-good-string-csharp",
+   "slot": "codecontests-1389-c-good-string-csharp",
+   "base": "1c3dcb8deea19f6d66b6a8334b00f4196e5c4053",
+   "revision": 1,
+   "brief_sha256": "7aab8d6804c1f099dbbb6d78f7158dd27b1f3ccde9b2f3e8ddb578102e3f3e26",
+   "cases_sha256": "51319ceecf07d2ab71c1138cde7f0e60a70cc2bbf639e92c7a0f3fe6e8425659",
+   "pinned_cases_sha256": "51319ceecf07d2ab71c1138cde7f0e60a70cc2bbf639e92c7a0f3fe6e8425659",
+   "base_files_sha256": "4b34a6848ad176e806bd38aa04b2790681d445fa80e061b359870d1577d71c69",
+   "owned": "Program.cs",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/csharp2/codecontests-1486-e-paired-payment-csharp",
    "slot": "codecontests-1486-e-paired-payment-csharp",
    "base": "2fda3527034b95f78a23290f0ccd2e90f0dc750b",
@@ -701,6 +714,19 @@
    "owned": "Program.cs",
    "family": "corpus",
    "catalog": "extra"
+  },
+  {
+   "card": "corpus/csharp2/codecontests-21-c-stripe-2-csharp",
+   "slot": "codecontests-21-c-stripe-2-csharp",
+   "base": "1a6089ed5ab45040c66137c3466a8a3dc90bf2b4",
+   "revision": 1,
+   "brief_sha256": "9a888716a49b44075477d2d5a2bcef4e3b935440b49c399e73dd883665aff0d7",
+   "cases_sha256": "b0b09bb23030349502d533e33a684a7a741203b022984feedf6c71ab86627e66",
+   "pinned_cases_sha256": "b0b09bb23030349502d533e33a684a7a741203b022984feedf6c71ab86627e66",
+   "base_files_sha256": "996a6f4f80e8fec04ee198475769f9fd58d49160d5a3b0dd5bef157f73533c92",
+   "owned": "Program.cs",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/csharp2/codecontests-23-b-party-csharp",
@@ -1247,6 +1273,19 @@
    "owned": "main.go",
    "family": "corpus",
    "catalog": "extra"
+  },
+  {
+   "card": "corpus/go2/codecontests-675-c-money-transfers-go",
+   "slot": "codecontests-675-c-money-transfers-go",
+   "base": "08ae759e3ffea591ccdab689ef1c1774d118e005",
+   "revision": 1,
+   "brief_sha256": "5758c1c9c14578769ce035683ce55d217c5f138af318722aeba578911cb6d74d",
+   "cases_sha256": "c9fe20d5f16c8fd341c1037ffcb5c8f7e84fda87e67e1095f7ec19e4a465ac5c",
+   "pinned_cases_sha256": "c9fe20d5f16c8fd341c1037ffcb5c8f7e84fda87e67e1095f7ec19e4a465ac5c",
+   "base_files_sha256": "ad3cd989e60a61b2ea3e265d29dfc50a926a3aefcbce446d3021ea604e6be085",
+   "owned": "main.go",
+   "family": "corpus",
+   "catalog": "heavy"
   },
   {
    "card": "corpus/go2/codecontests-799-a-carrot-cakes-go",
@@ -3082,6 +3121,19 @@
    "catalog": "frontier"
   },
   {
+   "card": "corpus/lua2/codecontests-1263-e-editor-lua",
+   "slot": "codecontests-1263-e-editor-lua",
+   "base": "87a5bdc117206b2be7b6f781b1322b518026e19d",
+   "revision": 1,
+   "brief_sha256": "3a61ad348eaf91e74586d4d51627ef7b420f6e01926d6da1064fcf7d99385160",
+   "cases_sha256": "565429a5f11a2c755fb42c4009dfff0560bd9955eafc150ae995b8bdda402926",
+   "pinned_cases_sha256": "565429a5f11a2c755fb42c4009dfff0560bd9955eafc150ae995b8bdda402926",
+   "base_files_sha256": "d6187e24133fd12b09b4d350411af1a99a966012e72b71b198664e31b69e396f",
+   "owned": "main.lua",
+   "family": "corpus",
+   "catalog": "heavy"
+  },
+  {
    "card": "corpus/lua2/codecontests-1328-a-divisibility-problem-lua",
    "slot": "codecontests-1328-a-divisibility-problem-lua",
    "base": "412e4fc6366e253f6ccf8942b7ab5d83f8438be9",
@@ -3628,6 +3680,19 @@
    "catalog": "extra"
   },
   {
+   "card": "corpus/odin/codecontests-21-c-stripe-2-odin",
+   "slot": "codecontests-21-c-stripe-2-odin",
+   "base": "621b0b21afd7ff93ad4fdf110430503e39e8f2e1",
+   "revision": 1,
+   "brief_sha256": "2af154096fefef60624f36dad989c7b410a6093196b04ead84a6565b0655f208",
+   "cases_sha256": "d8115904b9feb54499a409f6a33f710c5d34c7cbd2a096ef5cead640abd75402",
+   "pinned_cases_sha256": "d8115904b9feb54499a409f6a33f710c5d34c7cbd2a096ef5cead640abd75402",
+   "base_files_sha256": "8ac765351df67505eb3fe6d6fe74865c7b6f833d65e74a31da8140063d9c71c0",
+   "owned": "main/main.odin",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/odin/codecontests-23-b-party-odin",
    "slot": "codecontests-23-b-party-odin",
    "base": "61dca06f785362892243f983e24c3fbeb6152585",
@@ -3834,6 +3899,19 @@
    "owned": "main.py",
    "family": "corpus",
    "catalog": "frontier"
+  },
+  {
+   "card": "corpus/python2/codecontests-1370-e-binary-subsequence-rotation-python",
+   "slot": "codecontests-1370-e-binary-subsequence-rotation-python",
+   "base": "f89105811b6326002e9a557f5be3317d227cfdfe",
+   "revision": 1,
+   "brief_sha256": "9ae68f62abf91f8afe83321b38de7003f1b92f635f2e0ab36a56b77beb3d73bd",
+   "cases_sha256": "b1b45a71cf3428b0920025bb32d2aae472740e1fb8d22cf037743335fb3474ae",
+   "pinned_cases_sha256": "b1b45a71cf3428b0920025bb32d2aae472740e1fb8d22cf037743335fb3474ae",
+   "base_files_sha256": "28d4cac358aca464d4a3ddd0309e135bc58e1d77c90c656cd7cacde8f43d8497",
+   "owned": "main.py",
+   "family": "corpus",
+   "catalog": "heavy"
   },
   {
    "card": "corpus/python2/codecontests-1458-d-flip-and-reverse-python",
