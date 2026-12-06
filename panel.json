@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "f45d0dea1014e02902efb4f660545064e57b9c8bc62881919bd5b98a94481266",
+ "digest": "80fe518a4daec9eddb7eb7b4f41202f3bb71fdebb8da976f31a3cdd5ddd7716c",
  "version": "flash-pro-candidates",
  "scoring_sha256": "132ac046d3b707c73ba1c538e464632d23111587026e4ccea58c17a54e163daa",
  "cards": [
@@ -2380,6 +2380,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/cpp2/codecontests-199-b-special-olympics-cpp",
+   "slot": "codecontests-199-b-special-olympics-cpp",
+   "base": "2328275e5d7932e95898492031192ec695eaeb26",
+   "revision": 1,
+   "brief_sha256": "cf82eda1664ab487a996718c8c42db565d397222781ceb61f4042c06f6eb87fd",
+   "cases_sha256": "4ff7e61bb93c74a0d15fa9a83ec56e9b6f2f5659a5febdd095dd94d07dfe8149",
+   "pinned_cases_sha256": "4ff7e61bb93c74a0d15fa9a83ec56e9b6f2f5659a5febdd095dd94d07dfe8149",
+   "base_files_sha256": "2ceacaf4e9a34fbe3e61a07f4258a00442db754330dd50d5f04fc09a24cf8766",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/cpp2/codecontests-212-e-it-restaurants-cpp",
    "slot": "codecontests-212-e-it-restaurants-cpp",
    "base": "0805702472b8f71fb12f28d4d8a748815349d9f9",
@@ -2482,6 +2495,19 @@
    "owned": "main.cpp",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/cpp2/codecontests-371-c-hamburgers-cpp",
+   "slot": "codecontests-371-c-hamburgers-cpp",
+   "base": "15426a4df3cb940918aae8510ac42bb82fb980a0",
+   "revision": 1,
+   "brief_sha256": "a00f4525c401b5d5383eb3a0dd857029e425db9a2fdf1570cab31de2034e65e3",
+   "cases_sha256": "72c1231264404ab300aaccd295bb48c6df23c1a0cbd43a434fc015cee3d0a10e",
+   "pinned_cases_sha256": "72c1231264404ab300aaccd295bb48c6df23c1a0cbd43a434fc015cee3d0a10e",
+   "base_files_sha256": "cc047893a837949e2bf595999b2ce3dc9c87147dff5ab5ea77b012d04fb384ca",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/cpp2/codecontests-389-e-fox-and-card-game-cpp",

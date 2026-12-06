@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:199-b-special-olympics"
+ ],
+ "identity": "card-identity/1",
+ "language": "cpp",
+ "port_of": null,
+ "problem_key": "codeforces:199B",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/199-b-special-olympics"
+ ]
+}
