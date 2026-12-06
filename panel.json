@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-expand-1000-intake",
- "digest": "71dc58a9eb7404b13305af1a4980a3538c81bd47d6fd613f3711a04360a76040",
+ "digest": "913f97af3dcf745f505930a49978f0dd9a67e06e7d94acb6aed54dc3b8539be1",
  "version": "expand-1000-intake",
  "scoring_sha256": "485e4a9dab0a77cfaaf09d209eba68aac7d21cd12eb2147838488330ba0b053a",
  "cards": [
@@ -3472,6 +3472,19 @@
    "catalog": "ready"
   },
   {
+   "card": "corpus/rust2/humaneval-158-rust",
+   "slot": "humaneval-158-rust",
+   "base": "073fd16eadabd3040da52fe04c7052904b265811",
+   "revision": 1,
+   "brief_sha256": "775c8856b01a14891d76fcba80d752ed49942c04412b65526bd922b69b6d1f9b",
+   "cases_sha256": "45d7a7ec1d92ccff708620149592c867eed1b0dea6bf08112f745e5d73dc7590",
+   "pinned_cases_sha256": "45d7a7ec1d92ccff708620149592c867eed1b0dea6bf08112f745e5d73dc7590",
+   "base_files_sha256": "250bbb5b46734a895ad1deb446598829e453f71dd483d172eb340918735104f3",
+   "owned": "solution.rs",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
    "card": "corpus/rust2/humaneval-159-rust",
    "slot": "humaneval-159-rust",
    "base": "b883dec8521711c1a8d142510bd704ee3c0a55b4",
@@ -3480,6 +3493,45 @@
    "cases_sha256": "21fe8965c3285241569e1221cc1902b3bb2d242cd18c9154446927bd582e6c76",
    "pinned_cases_sha256": "21fe8965c3285241569e1221cc1902b3bb2d242cd18c9154446927bd582e6c76",
    "base_files_sha256": "9b2d74d6231e64265f431bfde82dbd6530e10a62b1a55a37b9082365d8bc7728",
+   "owned": "solution.rs",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
+   "card": "corpus/rust2/humaneval-35-rust",
+   "slot": "humaneval-35-rust",
+   "base": "2b0112497e80d3060357eeef93e128f6310c3e89",
+   "revision": 1,
+   "brief_sha256": "7bb977832e3c2040f1f4e5f24ec0530c58029cf565a0915fe4245407446c6cc8",
+   "cases_sha256": "3f3bed97b6925cab05c2f211313668eaf5a682b3f4f269c77c35beafcc39418b",
+   "pinned_cases_sha256": "3f3bed97b6925cab05c2f211313668eaf5a682b3f4f269c77c35beafcc39418b",
+   "base_files_sha256": "b98ce438e535b69f3bbca59d783b1c9077945febb2ac7d02a11e982ac87ed48f",
+   "owned": "solution.rs",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
+   "card": "corpus/rust2/mbpp-614-rust",
+   "slot": "mbpp-614-rust",
+   "base": "754049469076009d17c4949a9f5bc95b80ae9ddc",
+   "revision": 1,
+   "brief_sha256": "320ef781913bb29919dc66ed9376802254b1732521d11518fb9089110e3c2e35",
+   "cases_sha256": "7d1f720d93bbc4e68cbe95a9d92f96d4d770d2cfc9a77632384f729a4d41e70e",
+   "pinned_cases_sha256": "7d1f720d93bbc4e68cbe95a9d92f96d4d770d2cfc9a77632384f729a4d41e70e",
+   "base_files_sha256": "7609fc627931cae9d087e6b38bd48dd1255a6b40ababe1c48cffb7f36eb3a824",
+   "owned": "solution.rs",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
+   "card": "corpus/rust2/mbpp-616-rust",
+   "slot": "mbpp-616-rust",
+   "base": "2a42dc1f579884beadb5b62a584aa1bcfd007148",
+   "revision": 1,
+   "brief_sha256": "ee41290e799d04b29247040df2d18f903287e3b18149ca67393b589db2582080",
+   "cases_sha256": "752743fb1589f0871885d9707dddd8a1830b77f677a72902f87a4d1a90f73521",
+   "pinned_cases_sha256": "752743fb1589f0871885d9707dddd8a1830b77f677a72902f87a4d1a90f73521",
+   "base_files_sha256": "e1c5506a932a40298b76bf0c6e7b5b6ed1556eeb4a7113a5edd032bcef0cafb3",
    "owned": "solution.rs",
    "family": "corpus",
    "catalog": "ready"
