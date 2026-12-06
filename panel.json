@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash1000",
- "digest": "e90ec218a1a1173f7551212bdda10bdd5a2b5c8bc0a291c75b778e98303fb0b5",
+ "digest": "945333950b5ca07a8a311870f01e5a92c3ca0fa397cbd7f0a76c675cfef8646a",
  "version": "flash1000",
  "scoring_sha256": "8c8ec58014872cb5fc9ed0ef4923b0b64a8506bbb4905050d860b345c84bce32",
  "cards": [
@@ -8615,6 +8615,19 @@
    "cases_sha256": "cc3069207e25b920608ae43081d4b2ca9f0d046b320950d7577da52617eebe6f",
    "pinned_cases_sha256": "cc3069207e25b920608ae43081d4b2ca9f0d046b320950d7577da52617eebe6f",
    "base_files_sha256": "4f3fba4232fc33f249b2c1dca72be3e6157ac40541b1358f87f64aac626e172b",
+   "owned": "Solution.kt",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
+   "card": "corpus/kotlin/mbpp-644-kotlin",
+   "slot": "mbpp-644-kotlin",
+   "base": "a345edc9b07db41125c53b3cdb59978ffeea4fc8",
+   "revision": 1,
+   "brief_sha256": "fd7c87a2ddbc9cfab6c7a5fe18c53f600196549a883dba812b9da8c5ec38c6fd",
+   "cases_sha256": "014ac2c10b182f7257f674be22ad73462fc2ecb84e0425f251103c4f5e0aabf5",
+   "pinned_cases_sha256": "014ac2c10b182f7257f674be22ad73462fc2ecb84e0425f251103c4f5e0aabf5",
+   "base_files_sha256": "2b651a10d810208ec3112ad9073a555e843faa6ba4b6f22dd23aefa955308324",
    "owned": "Solution.kt",
    "family": "corpus",
    "catalog": "flash"
