@@ -1,0 +1,60 @@
+{
+ "canary": "sprint-corpus-2ead9111-29d5-47d9-9dbd-7f0f4c0e4dd1",
+ "language": "gdscript",
+ "toolchain": [
+  {
+   "cmd": [
+    "godot",
+    "--version"
+   ],
+   "pattern": "(\\d+\\.\\d+(?:\\.\\d+)?)",
+   "min": "4.7.2"
+  }
+ ],
+ "env": {},
+ "build": [],
+ "run": [
+  "godot",
+  "--headless",
+  "--no-header",
+  "--audio-driver",
+  "Dummy",
+  "--path",
+  ".",
+  "--script",
+  "res://main.gd"
+ ],
+ "interface": {
+  "kind": "stdio",
+  "compare": "tokens",
+  "checker": null,
+  "limits": {
+   "time_ms": 7000,
+   "memory_mb": 512
+  }
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "stdin": "3 3\n1 2\n1 3\n2 3\n",
+   "expected": {
+    "stdout": "YES\n"
+   }
+  },
+  {
+   "id": "p002",
+   "stdin": "3 1\n1 2\n",
+   "expected": {
+    "stdout": "NO\n"
+   }
+  },
+  {
+   "id": "p003",
+   "stdin": "4 4\n1 2\n1 3\n4 2\n4 3\n",
+   "expected": {
+    "stdout": "YES\n"
+   }
+  }
+ ],
+ "time_factor": 10.0
+}
