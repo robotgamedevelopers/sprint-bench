@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "08a3b2e7d5b5230d8f730a680caebfe686222cef72951061e55217c6e0bb8366",
+ "digest": "acd496023c75b98558c1f139786481429590787dafa23b49bcbf5156e1bae986",
  "version": "tier500",
  "scoring_sha256": "b2b0b3dc42f5ba4a409759f7c795de8b518ba309b20f521df0df95b4b1514997",
  "cards": [
@@ -2908,6 +2908,19 @@
    "cases_sha256": "fe968f12daad610445617b399037d2ea851e90a7efd8cb663a017f0903be0c6c",
    "pinned_cases_sha256": "fe968f12daad610445617b399037d2ea851e90a7efd8cb663a017f0903be0c6c",
    "base_files_sha256": "8cf2f254c9fce180b2aac4e360fa290c2d93d4b855be76de98be9327e47ff27d",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
+   "card": "corpus/java2/sprint-original-orientation-prefix-java",
+   "slot": "sprint-original-orientation-prefix-java",
+   "base": "760825f18578c35c6962c24664b4fa536f2a4b9a",
+   "revision": 1,
+   "brief_sha256": "a4cc5427e9432abf0d87d1abe3de71cf781838b8b0485b414d85062ed7a7716e",
+   "cases_sha256": "ce64089bdf76de820b0aa0425cf66e9f48af8072500b64ebbbd8a0e206068ae9",
+   "pinned_cases_sha256": "ce64089bdf76de820b0aa0425cf66e9f48af8072500b64ebbbd8a0e206068ae9",
+   "base_files_sha256": "ec7d6bc2b9814333abcb730b6b50088ace67ad2f226289d423b9b4811f67e4e5",
    "owned": "Main.java",
    "family": "corpus",
    "catalog": "beyond"
@@ -7318,6 +7331,19 @@
    "owned": "main.scala",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/scala/codecontests-555-e-case-of-computer-network-scala",
+   "slot": "codecontests-555-e-case-of-computer-network-scala",
+   "base": "7ab2b61b72a925a0dfc48c767097aa511083a6d9",
+   "revision": 1,
+   "brief_sha256": "25fa6eb7fede995858d4c6dda549b357cc50c5e4fe13e1a66d69d19a96e8dd4b",
+   "cases_sha256": "156e0d21f2a033f66d231da7ba27b80731590303ec2b1fe49dc88fad75205955",
+   "pinned_cases_sha256": "156e0d21f2a033f66d231da7ba27b80731590303ec2b1fe49dc88fad75205955",
+   "base_files_sha256": "308845f19949b7d2a4b5dce04fb8e31eaec1f74ddb4d697177d62692d6e37257",
+   "owned": "main.scala",
+   "family": "corpus",
+   "catalog": "frontier"
   },
   {
    "card": "corpus/scala/codecontests-610-a-pasha-and-stick-scala",
