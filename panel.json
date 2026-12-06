@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-flash1000",
- "digest": "6f9a51cdea8f8b659f81ae8b74b0de3d1ec51cd40cc3f20f091dd86dcc721358",
- "version": "flash1000",
+ "panel": "sprint-bench-panel-flash-pro-candidates",
+ "digest": "733b88bc9d0f55f49e69a0a8032dc5ede27ad94f5b1fb9462ed1b7594a56f22f",
+ "version": "flash-pro-candidates",
  "scoring_sha256": "2a991dd91864fd13cd410087f4c20d4bc1b98596f6afc2e6acfe95df6b7bd69b",
  "cards": [
   {
@@ -13326,6 +13326,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/python2/codecontests-1428-e-carrots-for-rabbits-python",
+   "slot": "codecontests-1428-e-carrots-for-rabbits-python",
+   "base": "e3107bb1e6e8e9643d982d22c675130bc4307eb3",
+   "revision": 1,
+   "brief_sha256": "baa0147e0bf3440e767b40923e4ae3ec47d875977c1a1848858160af9af5c6ca",
+   "cases_sha256": "e628b4bfc07ef4efa84532f0438fd1073b76f3af77fcbf9517584a875c21fcd6",
+   "pinned_cases_sha256": "e628b4bfc07ef4efa84532f0438fd1073b76f3af77fcbf9517584a875c21fcd6",
+   "base_files_sha256": "8841694cfaa11621c40098e28e9f6796cdf9beacd68f3d2be0b9d8ea11c2c7c7",
+   "owned": "main.py",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/python2/codecontests-1458-a-row-gcd-python",
    "slot": "codecontests-1458-a-row-gcd-python",
    "base": "8ad71a84d89e2918ec8eb872b40be5f8816a20d7",
@@ -13350,6 +13363,19 @@
    "owned": "main.py",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/python2/codecontests-1486-e-paired-payment-python",
+   "slot": "codecontests-1486-e-paired-payment-python",
+   "base": "b5bc83e3b6492956b59886b6295325041a95b840",
+   "revision": 1,
+   "brief_sha256": "3142d137c195c81cc305deaede6b0027b778335af7144f7a03773dd9ba246461",
+   "cases_sha256": "64ccba15ce9a21017a8f78fa77b5cdcfd658b8dd70b63d08c6a4c44c4e1a4774",
+   "pinned_cases_sha256": "64ccba15ce9a21017a8f78fa77b5cdcfd658b8dd70b63d08c6a4c44c4e1a4774",
+   "base_files_sha256": "56b3904de4720d96321f5a6a421e805d4ca3b52d715b6418e1b71b82858a1938",
+   "owned": "main.py",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/python2/codecontests-1515-g-phoenix-and-odometers-python",
@@ -13425,6 +13451,19 @@
    "cases_sha256": "bdbb0a26bd48cd0d157ec56bb15a9fee41552e4404de4fe9d115053cf497e0d0",
    "pinned_cases_sha256": "bdbb0a26bd48cd0d157ec56bb15a9fee41552e4404de4fe9d115053cf497e0d0",
    "base_files_sha256": "ed063d1889ae75e575466dd9cedd068482a0264bdec8c2688f66a819ab704b09",
+   "owned": "main.py",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/python2/codecontests-429-d-tricky-function-python",
+   "slot": "codecontests-429-d-tricky-function-python",
+   "base": "a08619dfc582050105a843c3f796a17207c312c0",
+   "revision": 1,
+   "brief_sha256": "4e91e323d10cfecf8fdee867a54f4091771e20f914dbf2c078beedad30ce9c38",
+   "cases_sha256": "92301eeac76635bb0507e021e69a0b40e72e6bbe9a86c866d41da26c0d2113de",
+   "pinned_cases_sha256": "92301eeac76635bb0507e021e69a0b40e72e6bbe9a86c866d41da26c0d2113de",
+   "base_files_sha256": "610c9fdd9d88589eebc88e955ba40f71d5b60a7dd11f2d182bad00c5c6df46a1",
    "owned": "main.py",
    "family": "corpus",
    "catalog": "pro"
@@ -13516,6 +13555,32 @@
    "cases_sha256": "a0580fd0172267a6b5fb53ce3e4ffc3a1d4ce9a19ae45bdfc8321b48b0c9acfc",
    "pinned_cases_sha256": "a0580fd0172267a6b5fb53ce3e4ffc3a1d4ce9a19ae45bdfc8321b48b0c9acfc",
    "base_files_sha256": "6f53437eae5f04e3d47308f7c8014699f75ede978afd5df72afa3105f054e971",
+   "owned": "main.py",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/python2/codecontests-868-d-huge-strings-python",
+   "slot": "codecontests-868-d-huge-strings-python",
+   "base": "e38a2ad96e01c038ad4fb0b842e32cce3ce076f3",
+   "revision": 1,
+   "brief_sha256": "f1dd7b176320cb1660039422521056e1024b615823a57458ea92e1235e33831f",
+   "cases_sha256": "bba0f297406bf8e0dcb03636ec914d12d77741b5f35b0201819e483fd8f48188",
+   "pinned_cases_sha256": "bba0f297406bf8e0dcb03636ec914d12d77741b5f35b0201819e483fd8f48188",
+   "base_files_sha256": "ca5730adc4eed21d222386b759e474049db6692ab594a8d141ebc347190001d9",
+   "owned": "main.py",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/python2/codecontests-962-e-byteland-berland-and-disputed-cities-python",
+   "slot": "codecontests-962-e-byteland-berland-and-disputed-cities-python",
+   "base": "b9c009f6e523b279ab6964fc411721d389de859f",
+   "revision": 1,
+   "brief_sha256": "52c4330bf797df6ad580177c3ee2f2d9e00251c103dd64752d504a35d5d5e4b5",
+   "cases_sha256": "6f3e0da9798804e7a1b2208c1c55411e8a4397ddf2ef9a1942e63e2131449ef8",
+   "pinned_cases_sha256": "6f3e0da9798804e7a1b2208c1c55411e8a4397ddf2ef9a1942e63e2131449ef8",
+   "base_files_sha256": "a909a79e1b309226a7c555bce68b7b1692c735bba4593c9dae03f33a2f854706",
    "owned": "main.py",
    "family": "corpus",
    "catalog": "pro"
@@ -19696,7 +19761,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-flash-pro-candidates",
-  "digest": "82ce8e5025cf621a614a2cdc0b0d2a998b53c6e79064e54dee6b5e33b89ae9ec"
+  "panel": "sprint-bench-panel-flash1000",
+  "digest": "6f9a51cdea8f8b659f81ae8b74b0de3d1ec51cd40cc3f20f091dd86dcc721358"
  }
 }
