@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "9eff1dda91463dfb742b00728c1037b49a067cab6bb3bbfa5f2a91af73292baf",
+ "digest": "deedcc622537060ff90e4d79ad54949cb45c5c4cc18d8a2137329c7dff3351df",
  "version": "flash-pro-candidates",
  "scoring_sha256": "132ac046d3b707c73ba1c538e464632d23111587026e4ccea58c17a54e163daa",
  "cards": [
@@ -989,6 +989,19 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/c2/codenet-p00740-c",
+   "slot": "codenet-p00740-c",
+   "base": "a4769edd57e7395d3cc9b2c330e9e1fb43a7a2a6",
+   "revision": 1,
+   "brief_sha256": "e1c3cdf6069a1f67191f9f94ed1f5a8553e8259bbb036a56f244c12ff68a5bb5",
+   "cases_sha256": "fe8619af1bd91eae6be8fa46b75495adf45d1d17911e8c0ecba236cbf789817d",
+   "pinned_cases_sha256": "fe8619af1bd91eae6be8fa46b75495adf45d1d17911e8c0ecba236cbf789817d",
+   "base_files_sha256": "cdfe2906d784b2f756dafcbf43ec7ceec96f4cfa294b68b178024eab98a356aa",
+   "owned": "main.c",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/c2/codenet-p00753-c",
    "slot": "codenet-p00753-c",
    "base": "5609167e38a4e6d6f0a776d172006bdf4c7360d7",
@@ -997,6 +1010,84 @@
    "cases_sha256": "6f891d8b32c2ddb6ee6b0b87cf3d5e50cec0b5aa1cbcc63017c8a33ba8d234ed",
    "pinned_cases_sha256": "6f891d8b32c2ddb6ee6b0b87cf3d5e50cec0b5aa1cbcc63017c8a33ba8d234ed",
    "base_files_sha256": "26672d9a28c23588039b50fa882557b5fd70044b1a68629e3cc2c05769af555f",
+   "owned": "main.c",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/c2/codenet-p00754-c",
+   "slot": "codenet-p00754-c",
+   "base": "4c038342608bec2bd4bc841ce5bb3abe2f0b8b2c",
+   "revision": 1,
+   "brief_sha256": "efebfc99ffb261993a05769f9ef3552e1f11584e0b3ff67ea9829e5640345c05",
+   "cases_sha256": "2383c3ad992df455b9d31fd2af4c9c5d57cc1b57d12c1aac459269601099d9d8",
+   "pinned_cases_sha256": "2383c3ad992df455b9d31fd2af4c9c5d57cc1b57d12c1aac459269601099d9d8",
+   "base_files_sha256": "c735c1564231bd5177094e22319d0552c287b5c7bd9cc95abf5bd8dff8c023c8",
+   "owned": "main.c",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/c2/codenet-p01093-c",
+   "slot": "codenet-p01093-c",
+   "base": "1bb45713b51dd43f9cc30b208523aeff88753295",
+   "revision": 1,
+   "brief_sha256": "e634aea21225087516c2efd5ae45463d6116d18b9f143c8c8c785604f144708f",
+   "cases_sha256": "58bd80e1029bd77c4e061caaaa2a6ddd98c09fff95b02766dfaf2f96690c8799",
+   "pinned_cases_sha256": "58bd80e1029bd77c4e061caaaa2a6ddd98c09fff95b02766dfaf2f96690c8799",
+   "base_files_sha256": "c4a0f80850d50726ea1da3a67740cb8b7c877b3782709be179db3ee86e11275f",
+   "owned": "main.c",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/c2/codenet-p01094-c",
+   "slot": "codenet-p01094-c",
+   "base": "2287806216efb1ba561464884a1ec202fd238db7",
+   "revision": 1,
+   "brief_sha256": "14150c21d8d45f2924c1af4dcfd2f747f33bcd684dde92301da19fa90608054d",
+   "cases_sha256": "200d00dbcb005733fe8bbd7762764e5daee01cfd8b4d16ff9b465a5c379d9ad8",
+   "pinned_cases_sha256": "200d00dbcb005733fe8bbd7762764e5daee01cfd8b4d16ff9b465a5c379d9ad8",
+   "base_files_sha256": "0b609b612df25b33a6bc956fc0c679525f0591b5bb97b617133efd339e1a9438",
+   "owned": "main.c",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/c2/codenet-p01101-c",
+   "slot": "codenet-p01101-c",
+   "base": "3f45e63cce1879d5b279fad503562045e44fd367",
+   "revision": 1,
+   "brief_sha256": "685287d5c5beab2bd01516250cb330ef5c0f333cef4c55b132931847d1948a71",
+   "cases_sha256": "dde3a1f3bc008cf21322660c5c3cdf90b3bf9d90d1ee759b19870177c5b9931a",
+   "pinned_cases_sha256": "dde3a1f3bc008cf21322660c5c3cdf90b3bf9d90d1ee759b19870177c5b9931a",
+   "base_files_sha256": "c692b9174d2c776d834bcdce1ad7f6298987ae538f7e143203a22d7824a66529",
+   "owned": "main.c",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/c2/codenet-p01109-c",
+   "slot": "codenet-p01109-c",
+   "base": "469d5bd274b344e3d943709a5a4e7ac85a0ceaf7",
+   "revision": 1,
+   "brief_sha256": "759b8bba02b0b0b7b5014c018410b8f1d225ec64a5b6576b2fbdfea47d8f91d9",
+   "cases_sha256": "609953e191915b8c96dcfa852118925bbdac65ac2e5048057c640b21461f0aa3",
+   "pinned_cases_sha256": "609953e191915b8c96dcfa852118925bbdac65ac2e5048057c640b21461f0aa3",
+   "base_files_sha256": "b507e149c3e049e3055ecb26688320d79190eadc300503d9363fa644b96e4cbd",
+   "owned": "main.c",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/c2/codenet-p01880-c",
+   "slot": "codenet-p01880-c",
+   "base": "678320b2838d10bf02bae9c77eaad19ff9511927",
+   "revision": 1,
+   "brief_sha256": "2b08275fe5e42153a9f0469fbf1647747cbbaab74f54b5c4c2ff82c797b00beb",
+   "cases_sha256": "db181f6a36ebc7a729bd8badcd57fb8c23c9fbaba4f2dba4796d39157db2ea24",
+   "pinned_cases_sha256": "db181f6a36ebc7a729bd8badcd57fb8c23c9fbaba4f2dba4796d39157db2ea24",
+   "base_files_sha256": "f0ff157a853a38674e948b2dda97b82151a3c6e48ba46713f83883875ee98b58",
    "owned": "main.c",
    "family": "corpus",
    "catalog": "pro"
@@ -8771,6 +8862,19 @@
    "cases_sha256": "695dee56f0fc0d378d32c7973b9d2f63f993208a11e452ac5aaa22c4552f223a",
    "pinned_cases_sha256": "695dee56f0fc0d378d32c7973b9d2f63f993208a11e452ac5aaa22c4552f223a",
    "base_files_sha256": "0c8dd7362904af8736e5f7a2e42da98fa7b086d81ed55432560ca343f926af52",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/java2/codecontests-320-b-ping-pong-easy-version-java",
+   "slot": "codecontests-320-b-ping-pong-easy-version-java",
+   "base": "c486323c524ae6ec455d5e18387ba7e3c920d3ad",
+   "revision": 1,
+   "brief_sha256": "c07757b73da8f74548cd325155be9bda470e234a635755f927edfebd8cbb8f39",
+   "cases_sha256": "b1da7b1e44d96eabd73655b674e299e4cce5be4f7dcda3b16c3938b593442faa",
+   "pinned_cases_sha256": "b1da7b1e44d96eabd73655b674e299e4cce5be4f7dcda3b16c3938b593442faa",
+   "base_files_sha256": "8baf581c0d96061c2f6e4d11856699f4e6d323d515ebfe2ebc0a6bdfdf9b5d87",
    "owned": "Main.java",
    "family": "corpus",
    "catalog": "pro"
@@ -20125,6 +20229,19 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/rust2/codenet-p00740-rust",
+   "slot": "codenet-p00740-rust",
+   "base": "1178d9b232d9da149e69de5346058da229864137",
+   "revision": 1,
+   "brief_sha256": "74820285ff3b20a385e807929a344cb9f2a262375b851036f5ca034d89f81f02",
+   "cases_sha256": "e2e95bfeaacd9e937d0fe02dbd01303277683f467c66e2c5f55ef2fb138a4b48",
+   "pinned_cases_sha256": "e2e95bfeaacd9e937d0fe02dbd01303277683f467c66e2c5f55ef2fb138a4b48",
+   "base_files_sha256": "24d54aeeb3782aad944386b0684d009151fc646f69f5269ef1192331a7258318",
+   "owned": "main.rs",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/rust2/codenet-p00753-rust",
    "slot": "codenet-p00753-rust",
    "base": "2394d3e11414a57598a47f946ddf87a9eebf6512",
@@ -20138,6 +20255,19 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/rust2/codenet-p00754-rust",
+   "slot": "codenet-p00754-rust",
+   "base": "2c3f35359e26bac7c5d814b33c15a79e91a697d9",
+   "revision": 1,
+   "brief_sha256": "9425f12842d8e8b9abbbbbb36fa851568f4091b52ee4681b0a0b26f3156df0c4",
+   "cases_sha256": "7e03d28e6c0949c36f884451c7efb53fc3527c799865f8b792c8c56964579a07",
+   "pinned_cases_sha256": "7e03d28e6c0949c36f884451c7efb53fc3527c799865f8b792c8c56964579a07",
+   "base_files_sha256": "c467585b4c8687ac59de3959e48f637137f524fbae5fc5aa97be1467eb1b160c",
+   "owned": "main.rs",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/rust2/codenet-p01093-rust",
    "slot": "codenet-p01093-rust",
    "base": "085e7614fab8e87a74cc4da32be8cd21cb669e92",
@@ -20146,6 +20276,58 @@
    "cases_sha256": "71fd07d486862b269edaf0f4a8d083dfeb560f53b0360f2d1ab36c7c99eb7685",
    "pinned_cases_sha256": "71fd07d486862b269edaf0f4a8d083dfeb560f53b0360f2d1ab36c7c99eb7685",
    "base_files_sha256": "b39cedd43ce7c8860bf17bca59e0f92875c573e27441fe429d0988bc4ffb4397",
+   "owned": "main.rs",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/rust2/codenet-p01094-rust",
+   "slot": "codenet-p01094-rust",
+   "base": "4bcbbf0d530adb428d351b5a8a21584df75fe53d",
+   "revision": 1,
+   "brief_sha256": "7588518f31c0230fe6e6c1e7ba5a2177a2cf6e8b14b8829650d94fcb6f94b70b",
+   "cases_sha256": "72a0d53d4e3b79e9a268a5098b07b513d82756d1c1501f8db1390fa05d66b2e3",
+   "pinned_cases_sha256": "72a0d53d4e3b79e9a268a5098b07b513d82756d1c1501f8db1390fa05d66b2e3",
+   "base_files_sha256": "6d9c455fe162e714dcfc1accb6b97deb6eac142c5588e8a893d4366c387a2e4d",
+   "owned": "main.rs",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/rust2/codenet-p01101-rust",
+   "slot": "codenet-p01101-rust",
+   "base": "432d7151ab5b215ccaf501bc6147bb8cb1f20868",
+   "revision": 1,
+   "brief_sha256": "72d7fe9404c0c953de12ddba91d10b277a10bd292225c0c7631f5d0e2ac8933e",
+   "cases_sha256": "0598a35499daee4c27da6a25121f9ba5eb22f79921810c441bd3109179c9c02a",
+   "pinned_cases_sha256": "0598a35499daee4c27da6a25121f9ba5eb22f79921810c441bd3109179c9c02a",
+   "base_files_sha256": "1dcd984121a296c14e266b296474290a1bd3495a8a3cd7650e82ff8b59e81e0f",
+   "owned": "main.rs",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/rust2/codenet-p01109-rust",
+   "slot": "codenet-p01109-rust",
+   "base": "7777f2326eda225d691f8302de7b16a3ded3b998",
+   "revision": 1,
+   "brief_sha256": "ce3c50016ba8db9cac8c860dc55973e18752a190c3a44fa2927d92a43250da06",
+   "cases_sha256": "b8d5e666df81955bda412fe3e9d5770c8cd3a95f6d9a110c9b81bec47969c97d",
+   "pinned_cases_sha256": "b8d5e666df81955bda412fe3e9d5770c8cd3a95f6d9a110c9b81bec47969c97d",
+   "base_files_sha256": "73434185025c2d8c145336f095765d981bbdde798bd1857b01d880af276b2265",
+   "owned": "main.rs",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/rust2/codenet-p02004-rust",
+   "slot": "codenet-p02004-rust",
+   "base": "416c2ab6d9e35dbf7aa576298e14d74ad998c94a",
+   "revision": 1,
+   "brief_sha256": "319219f1ed817ddc555c42ed54a416b23e30a216adc949c1dd1d7776c98ef59a",
+   "cases_sha256": "737aa8f2586873a6d1e8cfa173c1e6291cad2472e69a47096a94cc706177e146",
+   "pinned_cases_sha256": "737aa8f2586873a6d1e8cfa173c1e6291cad2472e69a47096a94cc706177e146",
+   "base_files_sha256": "828a193815feaffc43d82e2fa328b8c96cbd236a594384e3eb18edd59b0d2cf0",
    "owned": "main.rs",
    "family": "corpus",
    "catalog": "pro"
