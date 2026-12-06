@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "f46383eb9bb23299dcff6945667242a335c27894b554ae96eabb208c25bf77dd",
+ "digest": "8f4def3ba9afcedce589ec93c94852d6afeb152032cd3aa30c5efa9e36e79e3f",
  "version": "flash-pro-candidates",
  "scoring_sha256": "132ac046d3b707c73ba1c538e464632d23111587026e4ccea58c17a54e163daa",
  "cards": [
@@ -2006,10 +2006,10 @@
    "card": "corpus/cpp2/codecontests-129-c-statues-cpp",
    "slot": "codecontests-129-c-statues-cpp",
    "base": "26237f7ec46811dc5e31deca6bedcbf026859f85",
-   "revision": 1,
+   "revision": 2,
    "brief_sha256": "4b2663e04bbd0de0661a678ebb29d8832540d1f3c061cc409fe3a215dca17847",
-   "cases_sha256": "3e51cf6bd3945d8c226804bad53455ad5e4e4c6f0faca3d4e929d7dcface7bd0",
-   "pinned_cases_sha256": "3e51cf6bd3945d8c226804bad53455ad5e4e4c6f0faca3d4e929d7dcface7bd0",
+   "cases_sha256": "a0a28aa8764db3c6c20f167dfe839703aff1bce266add780b53675915c588c3a",
+   "pinned_cases_sha256": "a0a28aa8764db3c6c20f167dfe839703aff1bce266add780b53675915c588c3a",
    "base_files_sha256": "d35a67411a6dc98b0bcad640f5d0a4230402a16095b12c1b7649f7ec71eac260",
    "owned": "main.cpp",
    "family": "corpus",

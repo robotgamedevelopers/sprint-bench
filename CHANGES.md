@@ -27,6 +27,10 @@ The reserve now checks 115 hidden cases. A comparison that stops after 64 bases 
 
 The C++ card now prints the maximum input length as 10^5, matching its examples and tests.
 
+## Updated Pro candidate checks
+
+C++ CF129C and Rust CF1334G use their final independently reviewed test suites.
+
 ## Rust Hamming revision 2
 
 The public task and starter match revision 1. The hidden suite now has 115 cases, including strands up to 4,096 bases and mismatches after position 64. A solution that compares just the first 64 bases passed every original check. It fails 23 of the new cases. The original blind DeepSeek Flash submission passes both revisions. Earlier scores refer to the 48-case revision until their saved submissions are checked again. Use `--legacy-100` to reproduce that revision.

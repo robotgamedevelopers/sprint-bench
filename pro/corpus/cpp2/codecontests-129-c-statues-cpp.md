@@ -3,10 +3,10 @@ family: corpus
 slot: codecontests-129-c-statues-cpp
 language: cpp2
 corpus_language: cpp
-revision: 1
+revision: 2
 base: 26237f7ec46811dc5e31deca6bedcbf026859f85
 base_files_sha256: d35a67411a6dc98b0bcad640f5d0a4230402a16095b12c1b7649f7ec71eac260
-cases_sha256: 3e51cf6bd3945d8c226804bad53455ad5e4e4c6f0faca3d4e929d7dcface7bd0
+cases_sha256: a0a28aa8764db3c6c20f167dfe839703aff1bce266add780b53675915c588c3a
 owned: main.cpp
 licence: CC-BY-4.0
 notice: pro/corpus/cpp2/codecontests-129-c-statues-cpp.base/NOTICE.md
