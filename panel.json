@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "deedcc622537060ff90e4d79ad54949cb45c5c4cc18d8a2137329c7dff3351df",
+ "digest": "bb226b7f82084498ae49c3649f19089be47e490812753a754478c785d70e4add",
  "version": "flash-pro-candidates",
  "scoring_sha256": "132ac046d3b707c73ba1c538e464632d23111587026e4ccea58c17a54e163daa",
  "cards": [
@@ -1023,6 +1023,32 @@
    "cases_sha256": "2383c3ad992df455b9d31fd2af4c9c5d57cc1b57d12c1aac459269601099d9d8",
    "pinned_cases_sha256": "2383c3ad992df455b9d31fd2af4c9c5d57cc1b57d12c1aac459269601099d9d8",
    "base_files_sha256": "c735c1564231bd5177094e22319d0552c287b5c7bd9cc95abf5bd8dff8c023c8",
+   "owned": "main.c",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/c2/codenet-p00777-c",
+   "slot": "codenet-p00777-c",
+   "base": "8120219b97049f05d7a322e7481977f2acc8b064",
+   "revision": 1,
+   "brief_sha256": "f2756e0812c7893f676375497b1a28ae03570b1cf17b46a8e67b2b6aece17c27",
+   "cases_sha256": "b7c32c0a2541d8745ca507e939541436bcc89fcad0cbc42fa843b40c697be219",
+   "pinned_cases_sha256": "b7c32c0a2541d8745ca507e939541436bcc89fcad0cbc42fa843b40c697be219",
+   "base_files_sha256": "4ef60a864161d342194f2c86db199c0735b398c0dc1b2172ff2497679f7e2a21",
+   "owned": "main.c",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/c2/codenet-p00836-c",
+   "slot": "codenet-p00836-c",
+   "base": "778c8b69a7040d183aa0a1e9ee0e126811fbbf24",
+   "revision": 1,
+   "brief_sha256": "992232100fe7abb84c62d1ccaf35c5d8de4927711e054cbc55559179bde8456f",
+   "cases_sha256": "14865af3b094dda2715119d4e98d8921164d606e0579506a0a5129aeba2d6703",
+   "pinned_cases_sha256": "14865af3b094dda2715119d4e98d8921164d606e0579506a0a5129aeba2d6703",
+   "base_files_sha256": "6021472d6332acf1c54acca3130bf72ac71f7c10b2957e16a03f3a3705b28433",
    "owned": "main.c",
    "family": "corpus",
    "catalog": "pro"
@@ -9231,6 +9257,19 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/java2/codecontests-585-a-gennady-the-dentist-java",
+   "slot": "codecontests-585-a-gennady-the-dentist-java",
+   "base": "472c1f857d42e204413d76c69717b60a3738a95c",
+   "revision": 1,
+   "brief_sha256": "ae1da7e0018fc45c22e63630ed2f64fe6b7eab69e6d68632ca60bc75edd311da",
+   "cases_sha256": "5f13e21e0bcddeb6c3df9fd370039f834e008f321357a4688823cabbf6b1514f",
+   "pinned_cases_sha256": "5f13e21e0bcddeb6c3df9fd370039f834e008f321357a4688823cabbf6b1514f",
+   "base_files_sha256": "405134fc069f965f7a6a12fc828795896cdb8e3feb0cac728b8af8f564607785",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/java2/codecontests-599-b-spongebob-and-joke-java",
    "slot": "codecontests-599-b-spongebob-and-joke-java",
    "base": "3c8c78646b5f32f85b85c24577b5d265e260e501",
@@ -9296,6 +9335,32 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/java2/codecontests-644-b-processing-queries-java",
+   "slot": "codecontests-644-b-processing-queries-java",
+   "base": "209ea4efe4d7e21264851097fe59fa29655e4044",
+   "revision": 1,
+   "brief_sha256": "bd5bc9c07acad84812f303da14f2d8f701c525e151ef7b018081d89795eeac81",
+   "cases_sha256": "6921c5f2a2ddb1123954180329dbe6a34233bfdecee65e57872a71e6fa69f8e2",
+   "pinned_cases_sha256": "6921c5f2a2ddb1123954180329dbe6a34233bfdecee65e57872a71e6fa69f8e2",
+   "base_files_sha256": "38eafbe9bab11cf26afa00d2bd2e09a2c04383283c2c899dce776c27b0621fef",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/java2/codecontests-652-c-foe-pairs-java",
+   "slot": "codecontests-652-c-foe-pairs-java",
+   "base": "55dfb61048f7422036519e3a4985d87c8f784b18",
+   "revision": 1,
+   "brief_sha256": "f744120e57371110118fb5aeaa82f4eb1226d2ed4206de906af66c9991bccf3b",
+   "cases_sha256": "afac49c8b4867dcbfce71ba559745e4220078813ab340404cec1e3a21ecbb973",
+   "pinned_cases_sha256": "afac49c8b4867dcbfce71ba559745e4220078813ab340404cec1e3a21ecbb973",
+   "base_files_sha256": "90e1ec92fe16b44038e57de1738b5ed3831b217c281dfe854eeb5feed9d91f61",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/java2/codecontests-659-d-bicycle-race-java",
    "slot": "codecontests-659-d-bicycle-race-java",
    "base": "90e9a8cb2f48db9a0140cb4e73ffa6fc1d641d0e",
@@ -9317,6 +9382,19 @@
    "cases_sha256": "cd509bcf477f42d6410859ab904d87f74652bf46467c86565f8f4814daf0ce6a",
    "pinned_cases_sha256": "cd509bcf477f42d6410859ab904d87f74652bf46467c86565f8f4814daf0ce6a",
    "base_files_sha256": "8eb1a7955e2580bb29a47d88517b5f8115af04d2b719ba3958559b667bd0baa4",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/java2/codecontests-660-d-number-of-parallelograms-java",
+   "slot": "codecontests-660-d-number-of-parallelograms-java",
+   "base": "8fe125ebfbec7439525d4efdf819a75df2a8cb5b",
+   "revision": 1,
+   "brief_sha256": "420886282727c2ad9c9658c6e5dbefafd8d79026ab7cd3e25d8d6fb7cb8e6904",
+   "cases_sha256": "c2227b9cad455bade5ebbb0e45ef5121cc03ef1bd54e0892887442f4b14b5cb5",
+   "pinned_cases_sha256": "c2227b9cad455bade5ebbb0e45ef5121cc03ef1bd54e0892887442f4b14b5cb5",
+   "base_files_sha256": "64727f2246b25094ab5e17330699365e94af2c654bb0b0d8c3a2bd22e5272fda",
    "owned": "Main.java",
    "family": "corpus",
    "catalog": "pro"
@@ -20268,6 +20346,32 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/rust2/codenet-p00777-rust",
+   "slot": "codenet-p00777-rust",
+   "base": "4dd7f85385b0f8edf0895cb6eeb4e599b53824b2",
+   "revision": 1,
+   "brief_sha256": "70a234dc5ff96c5301c44fbdbf25d413e5209563cf93616f3ee84fd018873d34",
+   "cases_sha256": "e140447e923cf39f918bb0c219ed5860a25e346cad9a6ee996bf9d1bdc0946f4",
+   "pinned_cases_sha256": "e140447e923cf39f918bb0c219ed5860a25e346cad9a6ee996bf9d1bdc0946f4",
+   "base_files_sha256": "360e85c84f9d465523f06429870ca963d143b0690afa362cf1b0b5f6d420f15c",
+   "owned": "main.rs",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/rust2/codenet-p00836-rust",
+   "slot": "codenet-p00836-rust",
+   "base": "4d5139d9d31efa5015c7ecb63f8fba7d50827444",
+   "revision": 1,
+   "brief_sha256": "1e681f437e33852051bae9adf613735e5ab99c17a0a648330254c3a8abce1ec1",
+   "cases_sha256": "aabdf26f6ecafb8030fc08965ee26b6a8339c24a5e5d8873ba0e75502add9395",
+   "pinned_cases_sha256": "aabdf26f6ecafb8030fc08965ee26b6a8339c24a5e5d8873ba0e75502add9395",
+   "base_files_sha256": "c8af170e1014232430a82dfbada0449af52c6fca89d490b3ea5981d52deab420",
+   "owned": "main.rs",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/rust2/codenet-p01093-rust",
    "slot": "codenet-p01093-rust",
    "base": "085e7614fab8e87a74cc4da32be8cd21cb669e92",
@@ -21017,6 +21121,19 @@
    "cases_sha256": "5a0ceb54d77a2d8cdb3ce8b6cc053fc8452c798bdd2d260c66670394d43b15a4",
    "pinned_cases_sha256": "5a0ceb54d77a2d8cdb3ce8b6cc053fc8452c798bdd2d260c66670394d43b15a4",
    "base_files_sha256": "9a0ac75dbfa9bed16770ad948f96539618346daadb11c0c80ff2b50b3e4d3e03",
+   "owned": "main.scala",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/scala/codecontests-1534-g-a-new-beginning-scala",
+   "slot": "codecontests-1534-g-a-new-beginning-scala",
+   "base": "dc08edc5e2ce89f803250b9ceccc9141365525a9",
+   "revision": 1,
+   "brief_sha256": "0c44eb532f7c38917e6e52525ed54eec587d99cede7617dd64c0713c5cee7de1",
+   "cases_sha256": "1753cf05ce7f2a61bcd42071097cab35d88b0403297901c759b0fc53c919dcb0",
+   "pinned_cases_sha256": "1753cf05ce7f2a61bcd42071097cab35d88b0403297901c759b0fc53c919dcb0",
+   "base_files_sha256": "be08978a542d62708485ccd9662443579e0838f810d0c66c60ac4c2deb6983ba",
    "owned": "main.scala",
    "family": "corpus",
    "catalog": "pro"

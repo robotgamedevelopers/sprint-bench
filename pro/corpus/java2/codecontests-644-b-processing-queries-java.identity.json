@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:644B",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:644-b-processing-queries"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/644-b-processing-queries"
+ ]
+}
