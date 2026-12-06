@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "e41d2fc343ae39824f1c5d49eb799ef1c330809e331441973107f8f9a53eeef6",
+ "digest": "e797fef2353e72c9ee637929fd4c05e828e893e266fdb8f9ee4a32a4b01db148",
  "version": "tier500",
  "scoring_sha256": "28407590591e3ae69ba55a7aed36f1a7a6252743f37de9a5dab0173d20f34897",
  "cards": [
@@ -7060,6 +7060,19 @@
    "catalog": "beyond"
   },
   {
+   "card": "corpus/python2/sprint-original-coupled-lift-python",
+   "slot": "sprint-original-coupled-lift-python",
+   "base": "ef1d7595cc2c23f98ed072a427f1839edfa97141",
+   "revision": 1,
+   "brief_sha256": "1037f58375ee7266b47e0eda7491c051ddef069fb511e085718b98d188547b1d",
+   "cases_sha256": "1e6dc36f277ab6689880423afc30102f81d6cca78dbe77099f3f5b66a1b144da",
+   "pinned_cases_sha256": "1e6dc36f277ab6689880423afc30102f81d6cca78dbe77099f3f5b66a1b144da",
+   "base_files_sha256": "4d240dd3afa7de12a708fe74b09fb6f05eba4d01ab7aa8726f4faec7ab727a42",
+   "owned": "main.py",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
    "card": "corpus/python2/stella-bottleneck-shipment-python",
    "slot": "stella-bottleneck-shipment-python",
    "base": "3cd84e59799016f651aa119034e5eb319bc8544f",
@@ -7253,6 +7266,19 @@
    "owned": "main.rs",
    "family": "corpus",
    "catalog": "pro"
+  },
+  {
+   "card": "corpus/rust2/codecontests-487-e-tourists-rust",
+   "slot": "codecontests-487-e-tourists-rust",
+   "base": "cdb4aea6df70b24a8796467c6d17bfc3041979b6",
+   "revision": 1,
+   "brief_sha256": "110efb1c36e72dc9af9292102e78d3533c0fc417c300a786458a771e67fc827c",
+   "cases_sha256": "8141e1e4500a703ecaf9365dacc7b6596f2b4503965c534b8cc40f89e2f960db",
+   "pinned_cases_sha256": "8141e1e4500a703ecaf9365dacc7b6596f2b4503965c534b8cc40f89e2f960db",
+   "base_files_sha256": "cc87e94cb7c7c329d0e33598d73299eaede6ea3d0196ffb54ea9f22a6316681a",
+   "owned": "main.rs",
+   "family": "corpus",
+   "catalog": "frontier"
   },
   {
    "card": "corpus/rust2/codecontests-573-b-bear-and-blocks-rust",
