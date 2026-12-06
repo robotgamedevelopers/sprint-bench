@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:227-b-effective-approach"
+ ],
+ "identity": "card-identity/1",
+ "language": "cpp",
+ "port_of": null,
+ "problem_key": "codeforces:227B",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/227-b-effective-approach"
+ ]
+}

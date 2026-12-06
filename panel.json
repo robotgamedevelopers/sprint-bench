@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash1000",
- "digest": "2f36c15311b7fbfe915db57e8746df6db73636ce02230ee98b82400c12b9fe1a",
+ "digest": "086ffb6eb3c8ff369b19cedd024c270237712b19a8938b6e682e94208565273d",
  "version": "flash1000",
  "scoring_sha256": "759b47eb20a8553109494d4d8cd7c142b04622ac30688ede32d7fdd778f616b6",
  "cards": [
@@ -534,6 +534,45 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/cpp2/codecontests-1011-a-stages-cpp",
+   "slot": "codecontests-1011-a-stages-cpp",
+   "base": "a5bdbcf22aa4f49adad0389ca9ab316468b587b0",
+   "revision": 1,
+   "brief_sha256": "0d5e8c0ba329b63b1139641bfb86d0fc2b3b1dc1a757d47a66748fc47ad3ea02",
+   "cases_sha256": "a41cb18ec8301e35a7ca1622eb6eb4d12a52d62875c1d012320dd14ccecd1d72",
+   "pinned_cases_sha256": "a41cb18ec8301e35a7ca1622eb6eb4d12a52d62875c1d012320dd14ccecd1d72",
+   "base_files_sha256": "964ad77e430a9ca50c5ed747dd56fb0d786de58290938e1cbedd304455f4aada",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
+   "card": "corpus/cpp2/codecontests-1016-a-death-note-cpp",
+   "slot": "codecontests-1016-a-death-note-cpp",
+   "base": "4e9010753bd4d7911880d38b804a23aeee46b57b",
+   "revision": 1,
+   "brief_sha256": "b38552ceecc8d782be70d68d8654297a06f851aea58ecc17e8825f86ad5288a5",
+   "cases_sha256": "c9dfe5cfe421d5769925fa447a0683704d6a5610395879ae2a603bd75ee92c71",
+   "pinned_cases_sha256": "c9dfe5cfe421d5769925fa447a0683704d6a5610395879ae2a603bd75ee92c71",
+   "base_files_sha256": "cc2f754a7a1075b28313d121a70df58b0f0aef560a4041e9983444ef82156f1d",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
+   "card": "corpus/cpp2/codecontests-1037-b-reach-median-cpp",
+   "slot": "codecontests-1037-b-reach-median-cpp",
+   "base": "b7dc8eaea306ede2d06c3bb90e8e62adfe0737ba",
+   "revision": 1,
+   "brief_sha256": "c2e6cffea003ea080eba2def4d59562ec5ebc739fa18cef47875c33eff57fceb",
+   "cases_sha256": "e14aafce9c54f5287f33560c8a93cba6759de09c3fa40893613644a08be03161",
+   "pinned_cases_sha256": "e14aafce9c54f5287f33560c8a93cba6759de09c3fa40893613644a08be03161",
+   "base_files_sha256": "c1a7f70d66dedd3bced1d485593b13fa824e72099c7e10cbe106bcbd712d172e",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
    "card": "corpus/cpp2/codecontests-1108-f-mst-unification-cpp",
    "slot": "codecontests-1108-f-mst-unification-cpp",
    "base": "c3ebcf2da02732e77d81c8568b7a45350c74900c",
@@ -698,6 +737,19 @@
    "cases_sha256": "67c47f569001eaf55bc3f35f0356f3bd2f90beca4100a627e38b084672eeff83",
    "pinned_cases_sha256": "67c47f569001eaf55bc3f35f0356f3bd2f90beca4100a627e38b084672eeff83",
    "base_files_sha256": "4327bec0ee43aa435fd21e14873a8dd51a9ccf66ec9940b8e57ac7c0feea0c01",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
+   "card": "corpus/cpp2/codecontests-227-b-effective-approach-cpp",
+   "slot": "codecontests-227-b-effective-approach-cpp",
+   "base": "6deaecd0b5f73387846d92adde88d70b9156dcce",
+   "revision": 1,
+   "brief_sha256": "7c10f6b4ad8deb91b221d81f1c94587acb8062c44f87af15dcfe55df998cb892",
+   "cases_sha256": "c092152c662f3f79df2d86a0318d08898e8ac57fe42149f547c982dd213f4c38",
+   "pinned_cases_sha256": "c092152c662f3f79df2d86a0318d08898e8ac57fe42149f547c982dd213f4c38",
+   "base_files_sha256": "d142caa1da6d5290e85edc8aee2e878203eec8b0ec462de0f1dc8a8ca0aa0745",
    "owned": "main.cpp",
    "family": "corpus",
    "catalog": "flash"
