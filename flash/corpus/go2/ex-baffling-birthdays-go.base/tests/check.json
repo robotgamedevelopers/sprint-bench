@@ -1,0 +1,234 @@
+{
+ "canary": "sprint-corpus-d4531499-e527-47dd-9b5e-66f4b806c542",
+ "language": "go",
+ "toolchain": [
+  {
+   "cmd": [
+    "go",
+    "env",
+    "GOVERSION"
+   ],
+   "min": "1.26",
+   "pattern": "go(\\d+\\.\\d+(?:\\.\\d+)?)"
+  }
+ ],
+ "env": {
+  "CGO_ENABLED": "0",
+  "GOTOOLCHAIN": "local",
+  "GOPROXY": "off",
+  "GOFLAGS": "-mod=mod -buildvcs=false",
+  "GOWORK": "off",
+  "GONOSUMDB": "*",
+  "GOSUMDB": "off"
+ },
+ "build": [
+  [
+   "go",
+   "build",
+   "-o",
+   "tests/gate.bin",
+   "./cmd/gate"
+  ]
+ ],
+ "run": [
+  "tests/gate.bin"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "shared_birthday",
+    "params": [
+     {
+      "name": "birthdates",
+      "type": "list<string>"
+     }
+    ],
+    "returns": "bool",
+    "errors": false,
+    "compare": "exact",
+    "ascii": true,
+    "doc": "whether at least two of the birthdates (each \"YYYY-MM-DD\", a valid date, never February 29) fall on the same birthday, i.e. the same month and day in any year"
+   },
+   {
+    "name": "estimated_probability_of_shared_birthday",
+    "params": [
+     {
+      "name": "group_size",
+      "type": "int"
+     }
+    ],
+    "returns": "float",
+    "errors": false,
+    "compare": "float",
+    "tolerance": 0.001,
+    "doc": "the probability, in percent (0 to 100), that at least two of group_size people (group_size >= 1) share a birthday, with 365 equally likely birthdays and no leap days: compute it exactly, 100 * (1 - (365/365) * (364/365) * ... * ((365 - group_size + 1)/365)), not by random simulation; compared to within 0.001"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "fn": "shared_birthday",
+   "args": [
+    [
+     "2000-01-01"
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "shared_birthday",
+   "args": [
+    [
+     "2000-01-01",
+     "2000-01-01"
+    ]
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "shared_birthday",
+   "args": [
+    [
+     "2012-05-09",
+     "2012-05-17"
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "shared_birthday",
+   "args": [
+    [
+     "1999-10-23",
+     "1988-10-23"
+    ]
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "shared_birthday",
+   "args": [
+    [
+     "2007-12-19",
+     "2007-04-27"
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "shared_birthday",
+   "args": [
+    [
+     "1997-08-04",
+     "1963-11-23"
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "shared_birthday",
+   "args": [
+    [
+     "1966-07-29",
+     "1977-02-12",
+     "2001-12-25",
+     "1980-11-10"
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "shared_birthday",
+   "args": [
+    [
+     "1966-07-29",
+     "1977-02-12",
+     "2001-07-29",
+     "1980-11-10"
+    ]
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "shared_birthday",
+   "args": [
+    [
+     "1966-07-29",
+     "1977-02-12",
+     "2001-12-25",
+     "1980-07-29",
+     "2019-02-12"
+    ]
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "estimated_probability_of_shared_birthday",
+   "args": [
+    1
+   ],
+   "expected": {
+    "value": 0.0
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "estimated_probability_of_shared_birthday",
+   "args": [
+    10
+   ],
+   "expected": {
+    "value": 11.694818
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "estimated_probability_of_shared_birthday",
+   "args": [
+    23
+   ],
+   "expected": {
+    "value": 50.729723
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "estimated_probability_of_shared_birthday",
+   "args": [
+    70
+   ],
+   "expected": {
+    "value": 99.915958
+   }
+  }
+ ]
+}

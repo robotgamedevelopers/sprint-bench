@@ -1,0 +1,317 @@
+{
+ "canary": "sprint-corpus-344ec236-c655-4db9-9a02-bd0717234519",
+ "language": "c",
+ "toolchain": [
+  {
+   "cmd": [
+    "cc",
+    "--version"
+   ],
+   "pattern": "version (\\d+\\.\\d+(?:\\.\\d+)?)"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "cc",
+   "-std=c11",
+   "-O1",
+   "-o",
+   "tests/gate.bin",
+   "tests/gate_driver.c",
+   "92.c",
+   "-lm"
+  ]
+ ],
+ "run": [
+  "tests/gate.bin"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "is_undulating",
+    "params": [
+     {
+      "name": "n",
+      "type": "int"
+     }
+    ],
+    "returns": "bool",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "is_undulating",
+   "args": [
+    1212121
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "is_undulating",
+   "args": [
+    1991
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "is_undulating",
+   "args": [
+    121
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "is_undulating",
+   "args": [
+    82
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "is_undulating",
+   "args": [
+    40
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "is_undulating",
+   "args": [
+    83
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "is_undulating",
+   "args": [
+    39
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "is_undulating",
+   "args": [
+    81
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "is_undulating",
+   "args": [
+    41
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "is_undulating",
+   "args": [
+    80
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "is_undulating",
+   "args": [
+    19
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "is_undulating",
+   "args": [
+    20
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "is_undulating",
+   "args": [
+    42
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "is_undulating",
+   "args": [
+    84
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "is_undulating",
+   "args": [
+    18
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "is_undulating",
+   "args": [
+    43
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "is_undulating",
+   "args": [
+    21
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "is_undulating",
+   "args": [
+    62
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "is_undulating",
+   "args": [
+    17
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "is_undulating",
+   "args": [
+    85
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "is_undulating",
+   "args": [
+    79
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "is_undulating",
+   "args": [
+    12
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "is_undulating",
+   "args": [
+    86
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "is_undulating",
+   "args": [
+    52
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "is_undulating",
+   "args": [
+    16
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "is_undulating",
+   "args": [
+    53
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "is_undulating",
+   "args": [
+    63
+   ],
+   "expected": {
+    "value": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "canary": "sprint-corpus-3f849aed-f4e1-4c34-991d-4bbeada627c2",
+ "language": "goose",
+ "toolchain": [
+  {
+   "cmd": [
+    "goose",
+    "version"
+   ],
+   "pattern": "^goose runtime (dede1ff88606)\\s*$"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "goose",
+   "check",
+   "gate.goose"
+  ]
+ ],
+ "run": [
+  "goose",
+  "run",
+  "gate.goose"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "check_str",
+    "params": [
+     {
+      "name": "string",
+      "type": "string"
+     }
+    ],
+    "returns": "bool",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "check_str",
+   "args": [
+    "annie"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "check_str",
+   "args": [
+    "dawood"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "check_str",
+   "args": [
+    "Else"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "check_str",
+   "args": [
+    ""
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "check_str",
+   "args": [
+    "y"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "check_str",
+   "args": [
+    "_"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "check_str",
+   "args": [
+    "1Ab"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "check_str",
+   "args": [
+    "!Uy"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "check_str",
+   "args": [
+    "1Abb"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "check_str",
+   "args": [
+    "An_aB"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "check_str",
+   "args": [
+    "H3llo"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "check_str",
+   "args": [
+    "Anna18"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "check_str",
+   "args": [
+    "_Eels"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "check_str",
+   "args": [
+    "Aan_aB"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "check_str",
+   "args": [
+    "H3!yo"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "check_str",
+   "args": [
+    "_Eelse"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "check_str",
+   "args": [
+    "_aBbbb"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "check_str",
+   "args": [
+    "Anna1n8"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "check_str",
+   "args": [
+    "H3!ylo"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "check_str",
+   "args": [
+    "oH3lHlo"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "check_str",
+   "args": [
+    "!Uuiouy"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "check_str",
+   "args": [
+    "_BaBbbb"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "check_str",
+   "args": [
+    "H3!Uylo"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "check_str",
+   "args": [
+    "H3!yl!o"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "check_str",
+   "args": [
+    "Annan1n8"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "check_str",
+   "args": [
+    "H3!yylo"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "check_str",
+   "args": [
+    "fXdDfqe"
+   ],
+   "expected": {
+    "value": false
+   }
+  }
+ ]
+}

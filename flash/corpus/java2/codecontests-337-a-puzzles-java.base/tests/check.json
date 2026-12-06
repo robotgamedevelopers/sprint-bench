@@ -1,0 +1,49 @@
+{
+ "canary": "sprint-corpus-c1137a47-4d14-4dca-9eb3-4bc5806523e3",
+ "language": "java",
+ "toolchain": [
+  {
+   "cmd": [
+    "javac",
+    "-version"
+   ],
+   "pattern": "(\\d+\\.\\d+(?:\\.\\d+)?)",
+   "min": "21"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "java",
+   "--source",
+   "21",
+   "tests/BuildStdio.java"
+  ]
+ ],
+ "run": [
+  "java",
+  "-Xss64m",
+  "-cp",
+  "tests/classes",
+  "@tests/java-main.args"
+ ],
+ "interface": {
+  "kind": "stdio",
+  "compare": "tokens",
+  "checker": null,
+  "limits": {
+   "time_ms": 1000,
+   "memory_mb": 256
+  }
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "stdin": "4 6\n10 12 10 7 5 22\n",
+   "expected": {
+    "stdout": "5\n"
+   }
+  }
+ ],
+ "time_factor": 3.0
+}

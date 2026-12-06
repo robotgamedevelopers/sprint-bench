@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:743-a-vladik-and-flights"
+ ],
+ "identity": "card-identity/1",
+ "language": "moo",
+ "port_of": null,
+ "problem_key": "codeforces:743A",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/743-a-vladik-and-flights"
+ ]
+}

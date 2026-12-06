@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1620-a-equal-or-not-equal"
+ ],
+ "identity": "card-identity/1",
+ "language": "moo",
+ "port_of": null,
+ "problem_key": "codeforces:1620A",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1620-a-equal-or-not-equal"
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "canary": "sprint-corpus-da28d955-c230-4aae-9a33-0c30b429fcb7",
+ "language": "goose",
+ "toolchain": [
+  {
+   "cmd": [
+    "goose",
+    "version"
+   ],
+   "pattern": "^goose runtime (dede1ff88606)\\s*$"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "goose",
+   "check",
+   "gate.goose"
+  ]
+ ],
+ "run": [
+  "goose",
+  "run",
+  "gate.goose"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "highest_power_of_2",
+    "params": [
+     {
+      "name": "n",
+      "type": "int"
+     }
+    ],
+    "returns": "int",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "highest_power_of_2",
+   "args": [
+    10
+   ],
+   "expected": {
+    "value": 8
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "highest_power_of_2",
+   "args": [
+    19
+   ],
+   "expected": {
+    "value": 16
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "highest_power_of_2",
+   "args": [
+    32
+   ],
+   "expected": {
+    "value": 32
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "highest_power_of_2",
+   "args": [
+    1
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "highest_power_of_2",
+   "args": [
+    2
+   ],
+   "expected": {
+    "value": 2
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "highest_power_of_2",
+   "args": [
+    4
+   ],
+   "expected": {
+    "value": 4
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "highest_power_of_2",
+   "args": [
+    3
+   ],
+   "expected": {
+    "value": 2
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "highest_power_of_2",
+   "args": [
+    9
+   ],
+   "expected": {
+    "value": 8
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "highest_power_of_2",
+   "args": [
+    8
+   ],
+   "expected": {
+    "value": 8
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "highest_power_of_2",
+   "args": [
+    7
+   ],
+   "expected": {
+    "value": 4
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "highest_power_of_2",
+   "args": [
+    5
+   ],
+   "expected": {
+    "value": 4
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "highest_power_of_2",
+   "args": [
+    6
+   ],
+   "expected": {
+    "value": 4
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "highest_power_of_2",
+   "args": [
+    11
+   ],
+   "expected": {
+    "value": 8
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "highest_power_of_2",
+   "args": [
+    12
+   ],
+   "expected": {
+    "value": 8
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "highest_power_of_2",
+   "args": [
+    13
+   ],
+   "expected": {
+    "value": 8
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "highest_power_of_2",
+   "args": [
+    14
+   ],
+   "expected": {
+    "value": 8
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "highest_power_of_2",
+   "args": [
+    15
+   ],
+   "expected": {
+    "value": 8
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "highest_power_of_2",
+   "args": [
+    40
+   ],
+   "expected": {
+    "value": 32
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "highest_power_of_2",
+   "args": [
+    39
+   ],
+   "expected": {
+    "value": 32
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "highest_power_of_2",
+   "args": [
+    42
+   ],
+   "expected": {
+    "value": 32
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "highest_power_of_2",
+   "args": [
+    38
+   ],
+   "expected": {
+    "value": 32
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "highest_power_of_2",
+   "args": [
+    70
+   ],
+   "expected": {
+    "value": 64
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "highest_power_of_2",
+   "args": [
+    37
+   ],
+   "expected": {
+    "value": 32
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "highest_power_of_2",
+   "args": [
+    69
+   ],
+   "expected": {
+    "value": 64
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "highest_power_of_2",
+   "args": [
+    36
+   ],
+   "expected": {
+    "value": 32
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "highest_power_of_2",
+   "args": [
+    35
+   ],
+   "expected": {
+    "value": 32
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "highest_power_of_2",
+   "args": [
+    34
+   ],
+   "expected": {
+    "value": 32
+   }
+  }
+ ]
+}

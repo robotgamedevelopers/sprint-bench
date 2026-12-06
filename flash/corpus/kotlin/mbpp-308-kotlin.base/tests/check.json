@@ -1,0 +1,203 @@
+{
+ "canary": "sprint-corpus-bdfa0ec0-e681-46a8-93f8-3d506fe62b19",
+ "language": "kotlin",
+ "toolchain": [
+  {
+   "cmd": [
+    "kotlinc",
+    "-version"
+   ],
+   "min": "2.4",
+   "pattern": "kotlinc-jvm\\s+(\\d+\\.\\d+(?:\\.\\d+)?)"
+  },
+  {
+   "cmd": [
+    "java",
+    "-version"
+   ],
+   "min": "21",
+   "pattern": "version \"(\\d+(?:\\.\\d+){0,2})"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "kotlinc",
+   "Solution.kt",
+   "tests/gate.kt",
+   "-jvm-target",
+   "21",
+   "-include-runtime",
+   "-d",
+   "tests/gate.jar"
+  ]
+ ],
+ "run": [
+  "java",
+  "-cp",
+  "tests/gate.jar",
+  "carddriver.GateKt",
+  "tests/gate.calls"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "large_product",
+    "params": [
+     {
+      "name": "nums1",
+      "type": "list<int>"
+     },
+     {
+      "name": "nums2",
+      "type": "list<int>"
+     },
+     {
+      "name": "n",
+      "type": "int"
+     }
+    ],
+    "returns": "list<int>",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "large_product",
+   "args": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    [
+     3,
+     6,
+     8,
+     9,
+     10,
+     6
+    ],
+    3
+   ],
+   "expected": {
+    "value": [
+     60,
+     54,
+     50
+    ]
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "large_product",
+   "args": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    [
+     3,
+     6,
+     8,
+     9,
+     10,
+     6
+    ],
+    4
+   ],
+   "expected": {
+    "value": [
+     60,
+     54,
+     50,
+     48
+    ]
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "large_product",
+   "args": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    [
+     3,
+     6,
+     8,
+     9,
+     10,
+     6
+    ],
+    5
+   ],
+   "expected": {
+    "value": [
+     60,
+     54,
+     50,
+     48,
+     45
+    ]
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "large_product",
+   "args": [
+    [],
+    [],
+    0
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "large_product",
+   "args": [
+    [
+     -52
+    ],
+    [],
+    0
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "large_product",
+   "args": [
+    [
+     77,
+     -52,
+     0
+    ],
+    [],
+    0
+   ],
+   "expected": {
+    "value": []
+   }
+  }
+ ]
+}

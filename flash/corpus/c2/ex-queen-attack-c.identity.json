@@ -1,0 +1,11 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "exercism:queen-attack",
+ "language": "c",
+ "revision": 1,
+ "aliases": [],
+ "source_ids": [
+  "exercism/queen-attack"
+ ],
+ "port_of": null
+}

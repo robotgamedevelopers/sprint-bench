@@ -1,0 +1,408 @@
+{
+ "canary": "sprint-corpus-5aee66a6-348d-4396-94c8-28a7e797840a",
+ "language": "java",
+ "toolchain": [
+  {
+   "cmd": [
+    "javac",
+    "-version"
+   ],
+   "min": "21",
+   "pattern": "(\\d+)(?:\\.\\d+)?"
+  },
+  {
+   "cmd": [
+    "java",
+    "-version"
+   ],
+   "min": "21",
+   "pattern": "(\\d+)(?:\\.\\d+)?"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "javac",
+   "-J-XX:ActiveProcessorCount=1",
+   "--release",
+   "21",
+   "-encoding",
+   "UTF-8",
+   "-d",
+   "tests/gate/classes",
+   "CardTuple.java",
+   "Solution.java",
+   "tests/gate/CardDriver.java"
+  ]
+ ],
+ "run": [
+  "java",
+  "-XX:ActiveProcessorCount=1",
+  "-cp",
+  "tests/gate/classes",
+  "CardDriver",
+  "tests/gate/inputs.tsv"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "all_prefixes",
+    "params": [
+     {
+      "name": "string",
+      "type": "string"
+     }
+    ],
+    "returns": "list<string>"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "all_prefixes",
+   "args": [
+    ""
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "all_prefixes",
+   "args": [
+    "asdfgh"
+   ],
+   "expected": {
+    "value": [
+     "a",
+     "as",
+     "asd",
+     "asdf",
+     "asdfg",
+     "asdfgh"
+    ]
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "all_prefixes",
+   "args": [
+    "WWW"
+   ],
+   "expected": {
+    "value": [
+     "W",
+     "WW",
+     "WWW"
+    ]
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "all_prefixes",
+   "args": [
+    "n"
+   ],
+   "expected": {
+    "value": [
+     "n"
+    ]
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "all_prefixes",
+   "args": [
+    "r"
+   ],
+   "expected": {
+    "value": [
+     "r"
+    ]
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "all_prefixes",
+   "args": [
+    "x"
+   ],
+   "expected": {
+    "value": [
+     "x"
+    ]
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "all_prefixes",
+   "args": [
+    "s"
+   ],
+   "expected": {
+    "value": [
+     "s"
+    ]
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "all_prefixes",
+   "args": [
+    "N"
+   ],
+   "expected": {
+    "value": [
+     "N"
+    ]
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "all_prefixes",
+   "args": [
+    "a"
+   ],
+   "expected": {
+    "value": [
+     "a"
+    ]
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "all_prefixes",
+   "args": [
+    " "
+   ],
+   "expected": {
+    "value": [
+     " "
+    ]
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "all_prefixes",
+   "args": [
+    "h"
+   ],
+   "expected": {
+    "value": [
+     "h"
+    ]
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "all_prefixes",
+   "args": [
+    "Q"
+   ],
+   "expected": {
+    "value": [
+     "Q"
+    ]
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "all_prefixes",
+   "args": [
+    "m"
+   ],
+   "expected": {
+    "value": [
+     "m"
+    ]
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "all_prefixes",
+   "args": [
+    "\n"
+   ],
+   "expected": {
+    "value": [
+     "\n"
+    ]
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "all_prefixes",
+   "args": [
+    "\t"
+   ],
+   "expected": {
+    "value": [
+     "\t"
+    ]
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "all_prefixes",
+   "args": [
+    "ra"
+   ],
+   "expected": {
+    "value": [
+     "r",
+     "ra"
+    ]
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "all_prefixes",
+   "args": [
+    "12"
+   ],
+   "expected": {
+    "value": [
+     "1",
+     "12"
+    ]
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "all_prefixes",
+   "args": [
+    "90"
+   ],
+   "expected": {
+    "value": [
+     "9",
+     "90"
+    ]
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "all_prefixes",
+   "args": [
+    "RL"
+   ],
+   "expected": {
+    "value": [
+     "R",
+     "RL"
+    ]
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "all_prefixes",
+   "args": [
+    "xx"
+   ],
+   "expected": {
+    "value": [
+     "x",
+     "xx"
+    ]
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "all_prefixes",
+   "args": [
+    "Ts"
+   ],
+   "expected": {
+    "value": [
+     "T",
+     "Ts"
+    ]
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "all_prefixes",
+   "args": [
+    "y?"
+   ],
+   "expected": {
+    "value": [
+     "y",
+     "y?"
+    ]
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "all_prefixes",
+   "args": [
+    "aa"
+   ],
+   "expected": {
+    "value": [
+     "a",
+     "aa"
+    ]
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "all_prefixes",
+   "args": [
+    "uKB"
+   ],
+   "expected": {
+    "value": [
+     "u",
+     "uK",
+     "uKB"
+    ]
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "all_prefixes",
+   "args": [
+    "nbn"
+   ],
+   "expected": {
+    "value": [
+     "n",
+     "nb",
+     "nbn"
+    ]
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "all_prefixes",
+   "args": [
+    "   "
+   ],
+   "expected": {
+    "value": [
+     " ",
+     "  ",
+     "   "
+    ]
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "all_prefixes",
+   "args": [
+    "112"
+   ],
+   "expected": {
+    "value": [
+     "1",
+     "11",
+     "112"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1300-a-non-zero"
+ ],
+ "identity": "card-identity/1",
+ "language": "cpp",
+ "port_of": null,
+ "problem_key": "codeforces:1300A",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1300-a-non-zero"
+ ]
+}

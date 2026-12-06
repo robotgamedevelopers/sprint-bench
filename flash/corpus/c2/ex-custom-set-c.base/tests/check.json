@@ -1,0 +1,811 @@
+{
+ "canary": "sprint-corpus-df427ddc-a5fb-4dfa-952f-4a14c49945b3",
+ "language": "c",
+ "toolchain": [
+  {
+   "cmd": [
+    "cc",
+    "--version"
+   ],
+   "pattern": "version (\\d+\\.\\d+(?:\\.\\d+)?)"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "cc",
+   "-std=c11",
+   "-O1",
+   "-o",
+   "tests/gate.bin",
+   "tests/gate_driver.c",
+   "custom_set.c",
+   "-lm"
+  ]
+ ],
+ "run": [
+  "tests/gate.bin"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "is_empty",
+    "params": [
+     {
+      "name": "set",
+      "type": "list<int>"
+     }
+    ],
+    "returns": "bool",
+    "errors": false,
+    "compare": "exact",
+    "doc": "whether the set has no elements; a set is given as a list of integers in any order; a value repeated in the list is the same single element"
+   },
+   {
+    "name": "contains",
+    "params": [
+     {
+      "name": "set",
+      "type": "list<int>"
+     },
+     {
+      "name": "element",
+      "type": "int"
+     }
+    ],
+    "returns": "bool",
+    "errors": false,
+    "compare": "exact",
+    "doc": "whether element is in the set; a set is given as a list of integers in any order; a value repeated in the list is the same single element"
+   },
+   {
+    "name": "is_subset",
+    "params": [
+     {
+      "name": "set1",
+      "type": "list<int>"
+     },
+     {
+      "name": "set2",
+      "type": "list<int>"
+     }
+    ],
+    "returns": "bool",
+    "errors": false,
+    "compare": "exact",
+    "doc": "whether every element of set1 is in set2; a set is given as a list of integers in any order; a value repeated in the list is the same single element"
+   },
+   {
+    "name": "is_disjoint",
+    "params": [
+     {
+      "name": "set1",
+      "type": "list<int>"
+     },
+     {
+      "name": "set2",
+      "type": "list<int>"
+     }
+    ],
+    "returns": "bool",
+    "errors": false,
+    "compare": "exact",
+    "doc": "whether set1 and set2 share no element; a set is given as a list of integers in any order; a value repeated in the list is the same single element"
+   },
+   {
+    "name": "is_equal",
+    "params": [
+     {
+      "name": "set1",
+      "type": "list<int>"
+     },
+     {
+      "name": "set2",
+      "type": "list<int>"
+     }
+    ],
+    "returns": "bool",
+    "errors": false,
+    "compare": "exact",
+    "doc": "whether set1 and set2 have the same elements; a set is given as a list of integers in any order; a value repeated in the list is the same single element"
+   },
+   {
+    "name": "add_element",
+    "params": [
+     {
+      "name": "set",
+      "type": "list<int>"
+     },
+     {
+      "name": "element",
+      "type": "int"
+     }
+    ],
+    "returns": "list<int>",
+    "errors": false,
+    "compare": "set",
+    "doc": "the set with element added; a set is given as a list of integers in any order; a value repeated in the list is the same single element. The result is a list holding each element once, in any order."
+   },
+   {
+    "name": "intersection",
+    "params": [
+     {
+      "name": "set1",
+      "type": "list<int>"
+     },
+     {
+      "name": "set2",
+      "type": "list<int>"
+     }
+    ],
+    "returns": "list<int>",
+    "errors": false,
+    "compare": "set",
+    "doc": "the elements in both set1 and set2; a set is given as a list of integers in any order; a value repeated in the list is the same single element. The result is a list holding each element once, in any order."
+   },
+   {
+    "name": "difference",
+    "params": [
+     {
+      "name": "set1",
+      "type": "list<int>"
+     },
+     {
+      "name": "set2",
+      "type": "list<int>"
+     }
+    ],
+    "returns": "list<int>",
+    "errors": false,
+    "compare": "set",
+    "doc": "the elements of set1 that are not in set2; a set is given as a list of integers in any order; a value repeated in the list is the same single element. The result is a list holding each element once, in any order."
+   },
+   {
+    "name": "union_of",
+    "params": [
+     {
+      "name": "set1",
+      "type": "list<int>"
+     },
+     {
+      "name": "set2",
+      "type": "list<int>"
+     }
+    ],
+    "returns": "list<int>",
+    "errors": false,
+    "compare": "set",
+    "doc": "the elements in set1 or set2 or both; a set is given as a list of integers in any order; a value repeated in the list is the same single element. The result is a list holding each element once, in any order."
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "fn": "is_empty",
+   "args": [
+    []
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "is_empty",
+   "args": [
+    [
+     1
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "contains",
+   "args": [
+    [],
+    1
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "contains",
+   "args": [
+    [
+     1,
+     2,
+     3
+    ],
+    1
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "contains",
+   "args": [
+    [
+     1,
+     2,
+     3
+    ],
+    4
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "is_subset",
+   "args": [
+    [],
+    []
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "is_subset",
+   "args": [
+    [],
+    [
+     1
+    ]
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "is_subset",
+   "args": [
+    [
+     1
+    ],
+    []
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "is_subset",
+   "args": [
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "is_subset",
+   "args": [
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     4,
+     1,
+     2,
+     3
+    ]
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "is_subset",
+   "args": [
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     4,
+     1,
+     3
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "is_disjoint",
+   "args": [
+    [],
+    []
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "is_disjoint",
+   "args": [
+    [],
+    [
+     1
+    ]
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "is_disjoint",
+   "args": [
+    [
+     1
+    ],
+    []
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "is_disjoint",
+   "args": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "is_disjoint",
+   "args": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "is_equal",
+   "args": [
+    [],
+    []
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "is_equal",
+   "args": [
+    [],
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "is_equal",
+   "args": [
+    [
+     1,
+     2,
+     3
+    ],
+    []
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "is_equal",
+   "args": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "is_equal",
+   "args": [
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     1,
+     2,
+     4
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "is_equal",
+   "args": [
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "is_equal",
+   "args": [
+    [
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "add_element",
+   "args": [
+    [],
+    3
+   ],
+   "expected": {
+    "value": [
+     3
+    ]
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "add_element",
+   "args": [
+    [
+     1,
+     2,
+     4
+    ],
+    3
+   ],
+   "expected": {
+    "value": [
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "add_element",
+   "args": [
+    [
+     1,
+     2,
+     3
+    ],
+    3
+   ],
+   "expected": {
+    "value": [
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "p027",
+   "fn": "intersection",
+   "args": [
+    [],
+    []
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p028",
+   "fn": "intersection",
+   "args": [
+    [],
+    [
+     3,
+     2,
+     5
+    ]
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p029",
+   "fn": "intersection",
+   "args": [
+    [
+     1,
+     2,
+     3,
+     4
+    ],
+    []
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p030",
+   "fn": "intersection",
+   "args": [
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     4,
+     5,
+     6
+    ]
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p031",
+   "fn": "intersection",
+   "args": [
+    [
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     3,
+     2,
+     5
+    ]
+   ],
+   "expected": {
+    "value": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "p032",
+   "fn": "difference",
+   "args": [
+    [],
+    []
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p033",
+   "fn": "difference",
+   "args": [
+    [],
+    [
+     3,
+     2,
+     5
+    ]
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p034",
+   "fn": "difference",
+   "args": [
+    [
+     1,
+     2,
+     3,
+     4
+    ],
+    []
+   ],
+   "expected": {
+    "value": [
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "id": "p035",
+   "fn": "difference",
+   "args": [
+    [
+     3,
+     2,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "expected": {
+    "value": [
+     1,
+     3
+    ]
+   }
+  },
+  {
+   "id": "p036",
+   "fn": "difference",
+   "args": [
+    [
+     1,
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p037",
+   "fn": "union_of",
+   "args": [
+    [],
+    []
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p038",
+   "fn": "union_of",
+   "args": [
+    [],
+    [
+     2
+    ]
+   ],
+   "expected": {
+    "value": [
+     2
+    ]
+   }
+  },
+  {
+   "id": "p039",
+   "fn": "union_of",
+   "args": [
+    [
+     1,
+     3
+    ],
+    []
+   ],
+   "expected": {
+    "value": [
+     1,
+     3
+    ]
+   }
+  },
+  {
+   "id": "p040",
+   "fn": "union_of",
+   "args": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "expected": {
+    "value": [
+     3,
+     2,
+     1
+    ]
+   }
+  }
+ ]
+}

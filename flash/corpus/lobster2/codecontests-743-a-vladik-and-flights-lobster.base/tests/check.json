@@ -1,0 +1,52 @@
+{
+  "build": [
+    [
+      "lobster",
+      "--pak",
+      "main.lobster"
+    ]
+  ],
+  "canary": "sprint-corpus-38bbf5f4-d8ab-4e60-8bcd-94f1268cc878",
+  "cases": [
+    {
+      "expected": {
+        "stdout": "1\n"
+      },
+      "id": "p001",
+      "stdin": "4 1 4\n1010\n"
+    },
+    {
+      "expected": {
+        "stdout": "0\n"
+      },
+      "id": "p002",
+      "stdin": "5 5 2\n10110\n"
+    }
+  ],
+  "env": {},
+  "interface": {
+    "checker": null,
+    "compare": "tokens",
+    "kind": "stdio",
+    "limits": {
+      "memory_mb": 256,
+      "time_ms": 2000
+    }
+  },
+  "language": "lobster",
+  "run": [
+    "bash",
+    "-c",
+    "set -o pipefail; lobster main.lobster | { grep -v -E '^[^ ]+[.]lobster[(][0-9]+[)]: warning: ' || true; }"
+  ],
+  "time_factor": 10.0,
+  "toolchain": [
+    {
+      "cmd": [
+        "lobster",
+        "--help"
+      ],
+      "pattern": "(Usage)"
+    }
+  ]
+}

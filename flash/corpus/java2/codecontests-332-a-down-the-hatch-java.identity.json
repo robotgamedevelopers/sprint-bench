@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:332A",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:332-a-down-the-hatch"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/332-a-down-the-hatch"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "humaneval:155",
+ "language": "java",
+ "revision": 1,
+ "aliases": [],
+ "port_of": "humaneval:155@starlark#1",
+ "source_ids": [
+  "humaneval/155"
+ ]
+}

@@ -1,0 +1,412 @@
+{
+ "canary": "sprint-corpus-cf5b135f-85e8-4146-9433-822ee15aa867",
+ "language": "go",
+ "toolchain": [
+  {
+   "cmd": [
+    "go",
+    "env",
+    "GOVERSION"
+   ],
+   "min": "1.26",
+   "pattern": "go(\\d+\\.\\d+(?:\\.\\d+)?)"
+  }
+ ],
+ "env": {
+  "CGO_ENABLED": "0",
+  "GOTOOLCHAIN": "local",
+  "GOPROXY": "off",
+  "GOFLAGS": "-mod=mod -buildvcs=false",
+  "GOWORK": "off",
+  "GONOSUMDB": "*",
+  "GOSUMDB": "off"
+ },
+ "build": [
+  [
+   "go",
+   "build",
+   "-o",
+   "tests/gate.bin",
+   "./cmd/gate"
+  ]
+ ],
+ "run": [
+  "tests/gate.bin"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "proteins",
+    "params": [
+     {
+      "name": "strand",
+      "type": "string"
+     }
+    ],
+    "returns": "list<string>",
+    "errors": true,
+    "compare": "exact",
+    "ascii": true,
+    "doc": "the proteins of an RNA strand, read three letters (a codon) at a time from the start: AUG Methionine; UUU, UUC Phenylalanine; UUA, UUG Leucine; UCU, UCC, UCA, UCG Serine; UAU, UAC Tyrosine; UGU, UGC Cysteine; UGG Tryptophan; UAA, UAG, UGA STOP. Translation ends at the first STOP codon (which is not output) or at the end of the strand; an error when a codon read before that is not in the table, including an incomplete codon at the end"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "fn": "proteins",
+   "args": [
+    ""
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "proteins",
+   "args": [
+    "AUG"
+   ],
+   "expected": {
+    "value": [
+     "Methionine"
+    ]
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "proteins",
+   "args": [
+    "UUU"
+   ],
+   "expected": {
+    "value": [
+     "Phenylalanine"
+    ]
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "proteins",
+   "args": [
+    "UUC"
+   ],
+   "expected": {
+    "value": [
+     "Phenylalanine"
+    ]
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "proteins",
+   "args": [
+    "UUA"
+   ],
+   "expected": {
+    "value": [
+     "Leucine"
+    ]
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "proteins",
+   "args": [
+    "UUG"
+   ],
+   "expected": {
+    "value": [
+     "Leucine"
+    ]
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "proteins",
+   "args": [
+    "UCU"
+   ],
+   "expected": {
+    "value": [
+     "Serine"
+    ]
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "proteins",
+   "args": [
+    "UCC"
+   ],
+   "expected": {
+    "value": [
+     "Serine"
+    ]
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "proteins",
+   "args": [
+    "UCA"
+   ],
+   "expected": {
+    "value": [
+     "Serine"
+    ]
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "proteins",
+   "args": [
+    "UCG"
+   ],
+   "expected": {
+    "value": [
+     "Serine"
+    ]
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "proteins",
+   "args": [
+    "UAU"
+   ],
+   "expected": {
+    "value": [
+     "Tyrosine"
+    ]
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "proteins",
+   "args": [
+    "UAC"
+   ],
+   "expected": {
+    "value": [
+     "Tyrosine"
+    ]
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "proteins",
+   "args": [
+    "UGU"
+   ],
+   "expected": {
+    "value": [
+     "Cysteine"
+    ]
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "proteins",
+   "args": [
+    "UGC"
+   ],
+   "expected": {
+    "value": [
+     "Cysteine"
+    ]
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "proteins",
+   "args": [
+    "UGG"
+   ],
+   "expected": {
+    "value": [
+     "Tryptophan"
+    ]
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "proteins",
+   "args": [
+    "UAA"
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "proteins",
+   "args": [
+    "UAG"
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "proteins",
+   "args": [
+    "UGA"
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "proteins",
+   "args": [
+    "UUUUUU"
+   ],
+   "expected": {
+    "value": [
+     "Phenylalanine",
+     "Phenylalanine"
+    ]
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "proteins",
+   "args": [
+    "UUAUUG"
+   ],
+   "expected": {
+    "value": [
+     "Leucine",
+     "Leucine"
+    ]
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "proteins",
+   "args": [
+    "AUGUUUUGG"
+   ],
+   "expected": {
+    "value": [
+     "Methionine",
+     "Phenylalanine",
+     "Tryptophan"
+    ]
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "proteins",
+   "args": [
+    "UAGUGG"
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "proteins",
+   "args": [
+    "UGGUAG"
+   ],
+   "expected": {
+    "value": [
+     "Tryptophan"
+    ]
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "proteins",
+   "args": [
+    "AUGUUUUAA"
+   ],
+   "expected": {
+    "value": [
+     "Methionine",
+     "Phenylalanine"
+    ]
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "proteins",
+   "args": [
+    "UGGUAGUGG"
+   ],
+   "expected": {
+    "value": [
+     "Tryptophan"
+    ]
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "proteins",
+   "args": [
+    "UGGUGUUAUUAAUGGUUU"
+   ],
+   "expected": {
+    "value": [
+     "Tryptophan",
+     "Cysteine",
+     "Tyrosine"
+    ]
+   }
+  },
+  {
+   "id": "p027",
+   "fn": "proteins",
+   "args": [
+    "AUGAUG"
+   ],
+   "expected": {
+    "value": [
+     "Methionine",
+     "Methionine"
+    ]
+   }
+  },
+  {
+   "id": "p028",
+   "fn": "proteins",
+   "args": [
+    "XYZ"
+   ],
+   "expected": {
+    "error": "Invalid codon"
+   }
+  },
+  {
+   "id": "p029",
+   "fn": "proteins",
+   "args": [
+    "AUGU"
+   ],
+   "expected": {
+    "error": "Invalid codon"
+   }
+  },
+  {
+   "id": "p030",
+   "fn": "proteins",
+   "args": [
+    "UUCUUCUAAUGGU"
+   ],
+   "expected": {
+    "value": [
+     "Phenylalanine",
+     "Phenylalanine"
+    ]
+   }
+  }
+ ]
+}

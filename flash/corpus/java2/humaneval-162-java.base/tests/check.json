@@ -1,0 +1,344 @@
+{
+ "canary": "sprint-corpus-49253b0f-22cb-4ada-9030-fd58532cb18d",
+ "language": "java",
+ "toolchain": [
+  {
+   "cmd": [
+    "javac",
+    "-version"
+   ],
+   "min": "21",
+   "pattern": "(\\d+)(?:\\.\\d+)?"
+  },
+  {
+   "cmd": [
+    "java",
+    "-version"
+   ],
+   "min": "21",
+   "pattern": "(\\d+)(?:\\.\\d+)?"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "javac",
+   "-J-XX:ActiveProcessorCount=1",
+   "--release",
+   "21",
+   "-encoding",
+   "UTF-8",
+   "-d",
+   "tests/gate/classes",
+   "CardTuple.java",
+   "Solution.java",
+   "tests/gate/CardDriver.java"
+  ]
+ ],
+ "run": [
+  "java",
+  "-XX:ActiveProcessorCount=1",
+  "-cp",
+  "tests/gate/classes",
+  "CardDriver",
+  "tests/gate/inputs.tsv"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "string_to_md5",
+    "params": [
+     {
+      "name": "text",
+      "type": "string"
+     }
+    ],
+    "returns": "optional<string>",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "string_to_md5",
+   "args": [
+    "Hello world"
+   ],
+   "expected": {
+    "value": "3e25960a79dbc69b674cd4ec67a72c62"
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "string_to_md5",
+   "args": [
+    ""
+   ],
+   "expected": {
+    "value": null
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "string_to_md5",
+   "args": [
+    "A B C"
+   ],
+   "expected": {
+    "value": "0ef78513b0cb8cef12743f5aeb35f888"
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "string_to_md5",
+   "args": [
+    "password"
+   ],
+   "expected": {
+    "value": "5f4dcc3b5aa765d61d8327deb882cf99"
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "string_to_md5",
+   "args": [
+    "a"
+   ],
+   "expected": {
+    "value": "0cc175b9c0f1b6a831c399e269772661"
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "string_to_md5",
+   "args": [
+    " "
+   ],
+   "expected": {
+    "value": "7215ee9c7d9dc229d2921a40e899ec5f"
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "string_to_md5",
+   "args": [
+    "t"
+   ],
+   "expected": {
+    "value": "e358efa489f58062f10dd7316b65649e"
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "string_to_md5",
+   "args": [
+    "s"
+   ],
+   "expected": {
+    "value": "03c7c0ace395d80182db07ae2c30f034"
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "string_to_md5",
+   "args": [
+    "l"
+   ],
+   "expected": {
+    "value": "2db95e8e1a9267b7a1188556b2013b33"
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "string_to_md5",
+   "args": [
+    "I"
+   ],
+   "expected": {
+    "value": "dd7536794b63bf90eccfd37f9b147d7f"
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "string_to_md5",
+   "args": [
+    "e"
+   ],
+   "expected": {
+    "value": "e1671797c52e15f763380b45e841ec32"
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "string_to_md5",
+   "args": [
+    "i"
+   ],
+   "expected": {
+    "value": "865c0c0b4ab0e063e5caa3387c1a8741"
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "string_to_md5",
+   "args": [
+    "d"
+   ],
+   "expected": {
+    "value": "8277e0910d750195b448797616e091ad"
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "string_to_md5",
+   "args": [
+    "h"
+   ],
+   "expected": {
+    "value": "2510c39011c5be704182423e3a695e91"
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "string_to_md5",
+   "args": [
+    "m"
+   ],
+   "expected": {
+    "value": "6f8f57715090da2632453988d9a1501b"
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "string_to_md5",
+   "args": [
+    "o"
+   ],
+   "expected": {
+    "value": "d95679752134a2d9eb61dbd7b91c4bcc"
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "string_to_md5",
+   "args": [
+    "ab"
+   ],
+   "expected": {
+    "value": "187ef4436122d1cc2f40dc2b92f0eba0"
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "string_to_md5",
+   "args": [
+    "Ze"
+   ],
+   "expected": {
+    "value": "906055940fdb58b2c0b472c956d38e9c"
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "string_to_md5",
+   "args": [
+    "ts"
+   ],
+   "expected": {
+    "value": "4d682ec4eed27c53849758bc13b6e179"
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "string_to_md5",
+   "args": [
+    "of"
+   ],
+   "expected": {
+    "value": "8bf8854bebe108183caeb845c7676ae4"
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "string_to_md5",
+   "args": [
+    "it"
+   ],
+   "expected": {
+    "value": "0d149b90e7394297301c90191ae775f0"
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "string_to_md5",
+   "args": [
+    "eu"
+   ],
+   "expected": {
+    "value": "4829322d03d1606fb09ae9af59a271d3"
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "string_to_md5",
+   "args": [
+    "yy"
+   ],
+   "expected": {
+    "value": "2fb1c5cf58867b5bbc9a1b145a86f3a0"
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "string_to_md5",
+   "args": [
+    "on"
+   ],
+   "expected": {
+    "value": "ed2b5c0139cec8ad2873829dc1117d50"
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "string_to_md5",
+   "args": [
+    "  "
+   ],
+   "expected": {
+    "value": "23b58def11b45727d3351702515f86af"
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "string_to_md5",
+   "args": [
+    "ot"
+   ],
+   "expected": {
+    "value": "15773549ac72a773120e125f74b04393"
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "string_to_md5",
+   "args": [
+    "at"
+   ],
+   "expected": {
+    "value": "7d0db380a5b95a8ba1da0bca241abda1"
+   }
+  },
+  {
+   "id": "p027",
+   "fn": "string_to_md5",
+   "args": [
+    "Tl"
+   ],
+   "expected": {
+    "value": "0de3ba01184b62b2d8e5b01ca4842f76"
+   }
+  }
+ ]
+}
