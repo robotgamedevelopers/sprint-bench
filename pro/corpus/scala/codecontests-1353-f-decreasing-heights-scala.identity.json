@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1353F",
+ "language": "scala",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1353-f-decreasing-heights"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1353-f-decreasing-heights"
+ ]
+}

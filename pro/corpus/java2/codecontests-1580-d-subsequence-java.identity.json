@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1580D",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1580-d-subsequence"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1580-d-subsequence"
+ ]
+}

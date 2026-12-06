@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1379F2",
+ "language": "kotlin",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1379-f2-chess-strikes-back-hard-version"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1379-f2-chess-strikes-back-hard-version"
+ ]
+}

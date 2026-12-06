@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1172E",
+ "language": "kotlin",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1172-e-nauuo-and-odt"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1172-e-nauuo-and-odt"
+ ]
+}

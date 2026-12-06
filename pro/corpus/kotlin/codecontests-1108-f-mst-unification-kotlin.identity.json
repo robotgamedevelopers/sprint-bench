@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1108F",
+ "language": "kotlin",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1108-f-mst-unification"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1108-f-mst-unification"
+ ]
+}

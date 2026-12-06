@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1326F2",
+ "language": "kotlin",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1326-f2-wise-men-hard-version"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1326-f2-wise-men-hard-version"
+ ]
+}

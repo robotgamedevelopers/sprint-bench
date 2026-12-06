@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1371F",
+ "language": "kotlin",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1371-f-raging-thunder"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1371-f-raging-thunder"
+ ]
+}

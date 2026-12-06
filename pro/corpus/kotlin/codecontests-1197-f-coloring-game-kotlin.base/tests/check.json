@@ -1,0 +1,65 @@
+{
+ "canary": "sprint-corpus-c24f1c07-d013-4659-944a-b788d377f9a6",
+ "language": "kotlin",
+ "toolchain": [
+  {
+   "cmd": [
+    "kotlinc",
+    "-version"
+   ],
+   "pattern": "(\\d+\\.\\d+(?:\\.\\d+)?)",
+   "min": "2.4"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "kotlinc",
+   "main.kt",
+   "-include-runtime",
+   "-jvm-target",
+   "21",
+   "-d",
+   "tests/main.jar"
+  ]
+ ],
+ "run": [
+  "java",
+  "-Xss64m",
+  "-jar",
+  "tests/main.jar"
+ ],
+ "interface": {
+  "kind": "stdio",
+  "compare": "tokens",
+  "checker": null,
+  "limits": {
+   "time_ms": 5000,
+   "memory_mb": 512
+  }
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "stdin": "1\n1\n1\n1 1 1\n1 1 1\n1 1 1\n1 1 1\n",
+   "expected": {
+    "stdout": "1"
+   }
+  },
+  {
+   "id": "p002",
+   "stdin": "3\n1 1 1\n1\n1 1 1\n1 1 1\n1 1 1\n1 1 1\n",
+   "expected": {
+    "stdout": "9"
+   }
+  },
+  {
+   "id": "p003",
+   "stdin": "3\n3 4 5\n2\n1 1 1\n2 2 2\n1 1 1\n1 0 0\n0 1 1\n",
+   "expected": {
+    "stdout": "14346"
+   }
+  }
+ ],
+ "time_factor": 3.0
+}

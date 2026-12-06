@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1313E",
+ "language": "scala",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1313-e-concatenation-with-intersection"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1313-e-concatenation-with-intersection"
+ ]
+}

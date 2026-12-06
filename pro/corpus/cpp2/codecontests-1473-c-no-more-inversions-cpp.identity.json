@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1473-c-no-more-inversions"
+ ],
+ "identity": "card-identity/1",
+ "language": "cpp",
+ "port_of": null,
+ "problem_key": "codeforces:1473C",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1473-c-no-more-inversions"
+ ]
+}
