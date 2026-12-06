@@ -1,0 +1,80 @@
+{
+ "canary": "sprint-corpus-064e8e37-6b2f-4773-9e80-d96fa7d29ea6",
+ "language": "js",
+ "toolchain": [
+  {
+   "cmd": [
+    "node",
+    "--version"
+   ],
+   "pattern": "(\\d+\\.\\d+(?:\\.\\d+)?)",
+   "min": "26"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "node",
+   "--check",
+   "main.js"
+  ]
+ ],
+ "run": [
+  "node",
+  "main.js"
+ ],
+ "interface": {
+  "kind": "stdio",
+  "compare": "tokens",
+  "checker": null,
+  "limits": {
+   "time_ms": 2000,
+   "memory_mb": 512
+  }
+ },
+ "cases": [
+  {
+   "id": "s1",
+   "stdin": "2\n1 2\n",
+   "expected": {
+    "stdout": "2\n"
+   }
+  },
+  {
+   "id": "s2",
+   "stdin": "3\n3 22 115\n",
+   "expected": {
+    "stdout": "345\n"
+   }
+  },
+  {
+   "id": "s3",
+   "stdin": "2\n1 11\n",
+   "expected": {
+    "stdout": "-1\n"
+   }
+  },
+  {
+   "id": "s4",
+   "stdin": "2\n5 27\n",
+   "expected": {
+    "stdout": "-1\n"
+   }
+  },
+  {
+   "id": "s5",
+   "stdin": "2\n17 53\n",
+   "expected": {
+    "stdout": "-1\n"
+   }
+  },
+  {
+   "id": "s6",
+   "stdin": "10\n53 43 36 96 99 2 27 86 93 23\n",
+   "expected": {
+    "stdout": "3456\n"
+   }
+  }
+ ],
+ "time_factor": 3.0
+}

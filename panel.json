@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "ff13dbc1089b24384b7288be641646ba29fe9b0468335f80aadcd317724ad4bf",
+ "digest": "82ce8e5025cf621a614a2cdc0b0d2a998b53c6e79064e54dee6b5e33b89ae9ec",
  "version": "flash-pro-candidates",
  "scoring_sha256": "2a991dd91864fd13cd410087f4c20d4bc1b98596f6afc2e6acfe95df6b7bd69b",
  "cards": [
@@ -7320,6 +7320,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/js2/codenet-p00017-js",
+   "slot": "codenet-p00017-js",
+   "base": "a39e11c3f2ac536888d7e487464177d9e391b9af",
+   "revision": 1,
+   "brief_sha256": "346539d2724111d4578a2288fa0eb7695cdf2486012f7bf17019c4d78301fdf0",
+   "cases_sha256": "eb78b8d602c5a89006726cc056866b039352ff33be6d09411a79c2392c674547",
+   "pinned_cases_sha256": "eb78b8d602c5a89006726cc056866b039352ff33be6d09411a79c2392c674547",
+   "base_files_sha256": "3f2931bae1c84ddcdba67eaf61291a7e55adbdc1448d3f10c827b1d508c63ba3",
+   "owned": "main.js",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/js2/codenet-p00018-js",
    "slot": "codenet-p00018-js",
    "base": "5b8da1445e068f4b3ae1c5c69dd391c8b6c47d3d",
@@ -7341,6 +7354,19 @@
    "cases_sha256": "37b65dbfdea560b4229013e5e94ed080ec74fd545f93517ae8f56cb8172681d8",
    "pinned_cases_sha256": "37b65dbfdea560b4229013e5e94ed080ec74fd545f93517ae8f56cb8172681d8",
    "base_files_sha256": "74ee8f81d8e96ab132720636c85522bdefa769685de86e0223a583ac4dc6eb51",
+   "owned": "main.js",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/js2/codenet-p00378-js",
+   "slot": "codenet-p00378-js",
+   "base": "8993e3ecae2acffd89afc6021e5f9a84efed1d27",
+   "revision": 1,
+   "brief_sha256": "1b03e3fc9a57e175fceb7bf2a4555d593c41b192d1e8309227bbe01f23aced88",
+   "cases_sha256": "9faa57647a5750b9d32d07d2af78ee015fda25a72e43d870260c5bfad055e824",
+   "pinned_cases_sha256": "9faa57647a5750b9d32d07d2af78ee015fda25a72e43d870260c5bfad055e824",
+   "base_files_sha256": "fa2dcda20b1f755f3417a73be7afd184d70ae12a20fac3254f8ef55f8c01f281",
    "owned": "main.js",
    "family": "corpus",
    "catalog": "pro"
@@ -7398,6 +7424,84 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/js2/codenet-p00637-js",
+   "slot": "codenet-p00637-js",
+   "base": "998eee2db0d3da931d32cbd8270d818649c2f553",
+   "revision": 1,
+   "brief_sha256": "cc2c08eafdcae0ef7536b1f8b985126469dc00aea73f4f0e7f7aa0c35395d0b9",
+   "cases_sha256": "76ae8074f30d0bc9c999b4571c712bdeeb7182b6027e1c89d909db39294ab199",
+   "pinned_cases_sha256": "76ae8074f30d0bc9c999b4571c712bdeeb7182b6027e1c89d909db39294ab199",
+   "base_files_sha256": "fc61b68de932e407665634ebd9d6c76f503471488c0cf91fa1ef139e31db6f2b",
+   "owned": "main.js",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/js2/codenet-p00740-js",
+   "slot": "codenet-p00740-js",
+   "base": "cba7a1f00b85db9fdbddbd1705542d9df9a73f8d",
+   "revision": 1,
+   "brief_sha256": "20b169746c4753b7f35a959ef67c53092999d90d06e8df4a5c5e3481ec7adc4f",
+   "cases_sha256": "a1475f505beca9beba43ed1d4c22fb8529ff5bee2594ac0033c6a27d04670754",
+   "pinned_cases_sha256": "a1475f505beca9beba43ed1d4c22fb8529ff5bee2594ac0033c6a27d04670754",
+   "base_files_sha256": "16df250133607d3239a14653acb13563de9156d870a8eb7f8b7fa25d9ce3b0ab",
+   "owned": "main.js",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/js2/codenet-p00753-js",
+   "slot": "codenet-p00753-js",
+   "base": "2ec053dea60b95490d56a7b2e1e541c7cad34a04",
+   "revision": 1,
+   "brief_sha256": "7283b290e0f1bb1a070574dbd6abde842a09de96b0be0c50e19fb3cf26d36286",
+   "cases_sha256": "aea6058146b9f3908032374d931f3da9e85f07c059dca7798aa31f9481afcc03",
+   "pinned_cases_sha256": "aea6058146b9f3908032374d931f3da9e85f07c059dca7798aa31f9481afcc03",
+   "base_files_sha256": "5cee04c0312ba10aac050b1e29b1c55a75e5f7d3041b19c205cbf35f89ee06df",
+   "owned": "main.js",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/js2/codenet-p00754-js",
+   "slot": "codenet-p00754-js",
+   "base": "ee380888ecfe6176675a9efd03109c596639a735",
+   "revision": 1,
+   "brief_sha256": "cedfff22d332f1bc5fd0cea077739a106e1c3999b3ce3f74d98626fda75971cc",
+   "cases_sha256": "1a1377eef0fb9b284c5c0b6aa4e5953323d484c016516a4e45b313f60374a5b7",
+   "pinned_cases_sha256": "1a1377eef0fb9b284c5c0b6aa4e5953323d484c016516a4e45b313f60374a5b7",
+   "base_files_sha256": "1b34b4954ea88aa888dccba58e5fa7263d1828d425ee9d10c167554342601c22",
+   "owned": "main.js",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/js2/codenet-p00780-js",
+   "slot": "codenet-p00780-js",
+   "base": "deda57b08879978cb92948cd1d138bf16df32ad5",
+   "revision": 1,
+   "brief_sha256": "bd0dabd7408cc02431f056ce73666db418d73a5a5321a65690728a40f6ad7142",
+   "cases_sha256": "64db42e4b1f8bc3cfca1a3a941aba5986362d280ad269fa31bc2d829e257aa28",
+   "pinned_cases_sha256": "64db42e4b1f8bc3cfca1a3a941aba5986362d280ad269fa31bc2d829e257aa28",
+   "base_files_sha256": "92890eb60480e17367343dcec25ba3bd81e0c1b7218add0b4ba49059472607dd",
+   "owned": "main.js",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/js2/codenet-p00836-js",
+   "slot": "codenet-p00836-js",
+   "base": "63ab70af382612e1db68f3a9437aa1baa48031e4",
+   "revision": 1,
+   "brief_sha256": "1de4313da0a97a5143ba3b8c681150cd68566e3f20f41509706b9d0b1fa95076",
+   "cases_sha256": "d421ea92cf4a48ed338602c40dc6e2e1995f0d8bc7b2690c2fda25c2659539f4",
+   "pinned_cases_sha256": "d421ea92cf4a48ed338602c40dc6e2e1995f0d8bc7b2690c2fda25c2659539f4",
+   "base_files_sha256": "cfa9a592f342096a0ff2e0ecb380b407d8869bfb6fd054039dcad3cf92bcb559",
+   "owned": "main.js",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/js2/codenet-p01093-js",
    "slot": "codenet-p01093-js",
    "base": "2a8759723d61fcf2b1f0a80d45c371e2fefbfcdb",
@@ -7419,6 +7523,45 @@
    "cases_sha256": "a3cbda701c0d6b37b83e3b0637576756f7938f51624032f54dc8a24a873b5c0f",
    "pinned_cases_sha256": "a3cbda701c0d6b37b83e3b0637576756f7938f51624032f54dc8a24a873b5c0f",
    "base_files_sha256": "9157dea40b1167467d661c9dfa371aedcc02b769d85124432514276feff0ce31",
+   "owned": "main.js",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/js2/codenet-p01101-js",
+   "slot": "codenet-p01101-js",
+   "base": "d484ed147312bff0df2888441c43f0fee57e2d05",
+   "revision": 1,
+   "brief_sha256": "f39ccc674eb54e9f54216df6a0ce9a51db2406f20e6b7f591c4a2cfb23bac936",
+   "cases_sha256": "b4ccec7f8c012ae16af2808719d43562f77d089c16b37bd4c10b4e8b3160e178",
+   "pinned_cases_sha256": "b4ccec7f8c012ae16af2808719d43562f77d089c16b37bd4c10b4e8b3160e178",
+   "base_files_sha256": "5eb6c7c428e7cc2d2c892c433acf37b2a02cab286e657faa4124749dd6b9f7d2",
+   "owned": "main.js",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/js2/codenet-p01109-js",
+   "slot": "codenet-p01109-js",
+   "base": "d880e2d8f10e0ec49afd9d78ab0ea78fa7b3c1cc",
+   "revision": 1,
+   "brief_sha256": "4cfb0ccc547ea5a4528e3fa71ca56510f05ee12bcc76c000816ef60c1dc2b2d2",
+   "cases_sha256": "3d4ea8ae8888aea882ea299f1626343c3063aae8bc7ddc6b881ce6c81c4ff5dc",
+   "pinned_cases_sha256": "3d4ea8ae8888aea882ea299f1626343c3063aae8bc7ddc6b881ce6c81c4ff5dc",
+   "base_files_sha256": "821aaa0b89472b3823394a8caa78c53f60d40997996444334bc62365b8131903",
+   "owned": "main.js",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/js2/codenet-p01880-js",
+   "slot": "codenet-p01880-js",
+   "base": "137c913281003ace32e1452c48a13984d15da313",
+   "revision": 1,
+   "brief_sha256": "9882dfb2b3c814828ad992afaf866370778517ddffc87bc64eb06a38f1d0d9ba",
+   "cases_sha256": "2488f7617a2a05667605cfff7e11a33b98d56abd87e7873810a6dc6853f0141c",
+   "pinned_cases_sha256": "2488f7617a2a05667605cfff7e11a33b98d56abd87e7873810a6dc6853f0141c",
+   "base_files_sha256": "c2d1a85007e80dc27b512793bfb780f5697a6e60f26c480b1feaa69ca62607e8",
    "owned": "main.js",
    "family": "corpus",
    "catalog": "pro"
