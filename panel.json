@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-expand-1000-intake",
- "digest": "3f554a825445d4c9a37c917c64170e1664305e71b2a9cb73c94597e0309a003a",
+ "digest": "250da13f10011319ea81b5186ecc8aeb4ae289e3deaa760bc0231569cbb8ab9d",
  "version": "expand-1000-intake",
  "scoring_sha256": "485e4a9dab0a77cfaaf09d209eba68aac7d21cd12eb2147838488330ba0b053a",
  "cards": [
@@ -1114,6 +1114,19 @@
    "cases_sha256": "15fae2844216eb57a96ea3abbb48eb8d2bad3ad54993ac7309107dc27e86e672",
    "pinned_cases_sha256": "15fae2844216eb57a96ea3abbb48eb8d2bad3ad54993ac7309107dc27e86e672",
    "base_files_sha256": "0777fb2685dcd1c51e5b1241dd034fd9e8759d1a528eddd50cef878284c9b99a",
+   "owned": "main.moo",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
+   "card": "corpus/moo2/codecontests-23-b-party-moo",
+   "slot": "codecontests-23-b-party-moo",
+   "base": "16c0cb12acc68aa713593f7a81299f58f426b9e1",
+   "revision": 1,
+   "brief_sha256": "74d85dee713d1a59c5eaa513fc5d8f5f4826332aabe38641f55d7181fc813966",
+   "cases_sha256": "bcf4ff6cfb1f9eebf2584b2c25bb68bdbf6a500ca54cf815d31876636cb4253b",
+   "pinned_cases_sha256": "bcf4ff6cfb1f9eebf2584b2c25bb68bdbf6a500ca54cf815d31876636cb4253b",
+   "base_files_sha256": "fd5e5546d4ec1141bdb59b49325c8cb9a2f8d88e3fcaf0c6a220fabfbd9923f7",
    "owned": "main.moo",
    "family": "corpus",
    "catalog": "ready"
