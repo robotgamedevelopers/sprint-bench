@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "b4786e2e98646fca674c5c28588e15573d8731632c511c08178910cf28db243b",
+ "digest": "c401b9b31177154845c29b3d81910bde36ef2e907d9a624e2f0a147b4e22570d",
  "version": "tier500",
  "scoring_sha256": "b2b0b3dc42f5ba4a409759f7c795de8b518ba309b20f521df0df95b4b1514997",
  "cards": [
@@ -5277,6 +5277,19 @@
    "owned": "main.zig",
    "family": "corpus",
    "catalog": "heavy"
+  },
+  {
+   "card": "corpus/zig/codecontests-1202-f-you-are-given-some-letters-zig",
+   "slot": "codecontests-1202-f-you-are-given-some-letters-zig",
+   "base": "269714a07d5010411f7e9401e4e6953617ec7dc8",
+   "revision": 1,
+   "brief_sha256": "6387735932d58139f6a0f0707cebcbf687d1f473a8f124d61e3a23f30d683353",
+   "cases_sha256": "28f2316c4124097fe932619bab75d83cc49c825c3560a9c94071bdb139f284c6",
+   "pinned_cases_sha256": "28f2316c4124097fe932619bab75d83cc49c825c3560a9c94071bdb139f284c6",
+   "base_files_sha256": "f4523827c88bfb634cd8ab01d16b5acf4ff2583839f571bca614f8fd846c3c7d",
+   "owned": "main.zig",
+   "family": "corpus",
+   "catalog": "frontier"
   },
   {
    "card": "corpus/zig/codecontests-1216-f-wi-fi-zig",
