@@ -281,6 +281,7 @@ def main() -> int:
     choice = ap.add_mutually_exclusive_group()
     choice.add_argument("--tier", choices=catalog.TIERS, help="select a difficulty tier (default: flash)")
     choice.add_argument("--legacy-100", action="store_true", help="run the exact 100 v0.1.0 card revisions")
+    choice.add_argument("--legacy-500", action="store_true", help="run the 500 original five-tier card revisions")
     choice.add_argument("--incoming", action="store_true", help="run unqualified candidates")
     choice.add_argument("--extra", action="store_true", help="run verified cards outside the five difficulty panels")
     ap.add_argument("--out", default="bench-results.json",
@@ -290,9 +291,10 @@ def main() -> int:
         args.api_key_env = "OPENAI_API_KEY" if args.api == "openai" else "ANTHROPIC_API_KEY"
 
     where = catalog.INCOMING if args.incoming else catalog.EXTRA if args.extra else args.tier or catalog.READY
-    label = "legacy-v0.1.0" if args.legacy_100 else where
+    legacy = 100 if args.legacy_100 else 500 if args.legacy_500 else None
+    label = {100: "legacy-v0.1.0", 500: "legacy-five-tier-500"}.get(legacy, where)
     try:
-        cards = catalog.legacy_cards(ROOT) if args.legacy_100 else catalog.card_files(where, ROOT)
+        cards = catalog.legacy_cards(ROOT, legacy) if legacy else catalog.card_files(where, ROOT)
     except (OSError, ValueError) as exc:
         print(str(exc), file=sys.stderr)
         return 2
@@ -314,6 +316,8 @@ def main() -> int:
         return 2
     harness = args.harness_command or "bench-harness v1 (stock, one greedy completion)"
     print(f"bench: {label}, {len(cards)} cards at width {args.width}, model {args.model}, harness: {harness}")
+    if label == "flash":
+        print("bench: Flash candidate panel; full qualification requires an independent pass from all five calibration models")
     if args.incoming:
         print("bench: incoming/ — unproven candidate cards, not ready to use; this is not a headline score")
     elif args.extra:
@@ -353,8 +357,12 @@ def main() -> int:
               "fail_kinds": kinds, "mismatch_witnesses": witnesses,
               "passing_cards_per_hour": round(passed / hours, 3) if hours else 0,
               "results": results}
+    if label == "flash":
+        report["qualification_status"] = "candidate-panel"
     if args.legacy_100:
         report["source_release"] = "v0.1.0"
+    elif args.legacy_500:
+        report["source_commit"] = "155898741a49ab94192d851b5a62dc52602c29c2"
     Path(args.out).write_text(json.dumps(report, indent=1) + "\n")
     print(f"wrote {args.out}")
     return 0
