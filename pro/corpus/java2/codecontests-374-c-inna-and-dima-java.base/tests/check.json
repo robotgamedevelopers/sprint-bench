@@ -1,0 +1,63 @@
+{
+ "canary": "sprint-corpus-9285321c-ee08-434c-9910-0d9366d45463",
+ "language": "java",
+ "toolchain": [
+  {
+   "cmd": [
+    "javac",
+    "-version"
+   ],
+   "pattern": "(\\d+\\.\\d+(?:\\.\\d+)?)",
+   "min": "21"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "java",
+   "--source",
+   "21",
+   "tests/BuildStdio.java"
+  ]
+ ],
+ "run": [
+  "java",
+  "-Xss64m",
+  "-cp",
+  "tests/classes",
+  "@tests/java-main.args"
+ ],
+ "interface": {
+  "kind": "stdio",
+  "compare": "tokens",
+  "checker": null,
+  "limits": {
+   "time_ms": 1000,
+   "memory_mb": 256
+  }
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "stdin": "5 5\nDIMAD\nDIMAI\nDIMAM\nDDMAA\nAAMID\n",
+   "expected": {
+    "stdout": "4"
+   }
+  },
+  {
+   "id": "p002",
+   "stdin": "1 2\nDI\n",
+   "expected": {
+    "stdout": "Poor Dima!\n"
+   }
+  },
+  {
+   "id": "p003",
+   "stdin": "2 2\nMA\nID\n",
+   "expected": {
+    "stdout": "Poor Inna!\n"
+   }
+  }
+ ],
+ "time_factor": 3.0
+}

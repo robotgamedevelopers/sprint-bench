@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "b52fb0854dbed012431bf7f183426a8357827c90bb3008b168c9142d1a32d1dc",
+ "digest": "5ca8ba5769dee568240eb6372000170e9d106250305f842286d62a51d881b0a1",
  "version": "flash-pro-candidates",
  "scoring_sha256": "132ac046d3b707c73ba1c538e464632d23111587026e4ccea58c17a54e163daa",
  "cards": [
@@ -8384,6 +8384,19 @@
    "owned": "Main.java",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/java2/codecontests-374-c-inna-and-dima-java",
+   "slot": "codecontests-374-c-inna-and-dima-java",
+   "base": "fce34b8149ca77714eab28901e3393f83182cbf0",
+   "revision": 1,
+   "brief_sha256": "212eaf4f89e54d7684d3ce3bf962e4cef6fc8159e22bdef7e0e75c6b095ff77e",
+   "cases_sha256": "053005320180893a766dbf971e9d7c0ebd98d322c60f18ad8297420ef928db60",
+   "pinned_cases_sha256": "053005320180893a766dbf971e9d7c0ebd98d322c60f18ad8297420ef928db60",
+   "base_files_sha256": "764519f0bdf273f1c7bcdfed2dc2ed77614df3147865b82aa1438a78974ee82f",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/java2/codecontests-374-d-inna-and-sequence-java",

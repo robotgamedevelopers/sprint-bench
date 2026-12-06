@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:374C",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:374-c-inna-and-dima"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/374-c-inna-and-dima"
+ ]
+}
