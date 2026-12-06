@@ -1,0 +1,61 @@
+{
+ "canary": "sprint-corpus-4bd9c35f-b719-4ef8-98b3-669aa42656e5",
+ "language": "go",
+ "toolchain": [
+  {
+   "cmd": [
+    "go",
+    "env",
+    "GOVERSION"
+   ],
+   "pattern": "go(\\d+\\.\\d+(?:\\.\\d+)?)",
+   "min": "1.26"
+  }
+ ],
+ "env": {
+  "CGO_ENABLED": "0",
+  "GOTOOLCHAIN": "local",
+  "GOPROXY": "off",
+  "GOFLAGS": "-mod=mod -buildvcs=false",
+  "GOWORK": "off",
+  "GOSUMDB": "off"
+ },
+ "build": [
+  [
+   "go",
+   "build",
+   "-o",
+   "tests/main.bin",
+   "."
+  ]
+ ],
+ "run": [
+  "tests/main.bin"
+ ],
+ "interface": {
+  "kind": "stdio",
+  "compare": "tokens",
+  "checker": null,
+  "limits": {
+   "time_ms": 1000,
+   "memory_mb": 256
+  }
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "stdin": "1 6 2\n4 3 3\n",
+   "expected": {
+    "stdout": "YES\n"
+   }
+  },
+  {
+   "id": "p002",
+   "stdin": "5 1 1\n4 3 2\n",
+   "expected": {
+    "stdout": "NO\n"
+   }
+  }
+ ],
+ "time_factor": 1.5
+}
