@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "82ce8e5025cf621a614a2cdc0b0d2a998b53c6e79064e54dee6b5e33b89ae9ec",
- "version": "flash-pro-candidates",
+ "panel": "sprint-bench-panel-flash1000",
+ "digest": "43a96b5fad6243ba3e785f374242b5efb41ea94d25ddaf8c052daefdd3297141",
+ "version": "flash1000",
  "scoring_sha256": "2a991dd91864fd13cd410087f4c20d4bc1b98596f6afc2e6acfe95df6b7bd69b",
  "cards": [
   {
@@ -1873,6 +1873,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/csharp2/codecontests-1445-b-elimination-csharp",
+   "slot": "codecontests-1445-b-elimination-csharp",
+   "base": "63b4c0bf7bfe7dcdfcd0e2c4409571acf8ab053c",
+   "revision": 1,
+   "brief_sha256": "fe1a205d7dd3dd7201340e18f579ec5d3206e29c621d3c2f912401d76357b59a",
+   "cases_sha256": "46889cecdaf90d366931540d72fb447a302fe6aa614c54bee94297a63e7fa31a",
+   "pinned_cases_sha256": "46889cecdaf90d366931540d72fb447a302fe6aa614c54bee94297a63e7fa31a",
+   "base_files_sha256": "3e55cf5e2c19b4e6958a57f670cfb33885b3897594a1b55eb5cd241f9c9aea8b",
+   "owned": "Program.cs",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
    "card": "corpus/csharp2/codecontests-1458-d-flip-and-reverse-csharp",
    "slot": "codecontests-1458-d-flip-and-reverse-csharp",
    "base": "366d5ef0064f0b03d427b846f9b2d79f2dd41358",
@@ -1920,6 +1933,19 @@
    "cases_sha256": "5f6e9632d14b013b752939285c67c793d9114a590efe70e1137c1746ed8475d5",
    "pinned_cases_sha256": "5f6e9632d14b013b752939285c67c793d9114a590efe70e1137c1746ed8475d5",
    "base_files_sha256": "a8155b8a29ef1cbf1cfc0850037c6ee875e78fa301e0c56038613e1b4993d8a9",
+   "owned": "Program.cs",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
+   "card": "corpus/csharp2/codecontests-1525-b-permutation-sort-csharp",
+   "slot": "codecontests-1525-b-permutation-sort-csharp",
+   "base": "07658cb96284000e3e64025753073652761552ef",
+   "revision": 1,
+   "brief_sha256": "c3cb3976dba7af95d9ff5de2e2c61b0f737c8672e318de8f16c4648dad73cd0f",
+   "cases_sha256": "88e0f560a68cfbf5f618e0d8cb8a9b8ccffe382860a95242269ef5b039e24689",
+   "pinned_cases_sha256": "88e0f560a68cfbf5f618e0d8cb8a9b8ccffe382860a95242269ef5b039e24689",
+   "base_files_sha256": "c302c51b8a76f6f4382eab4c2ef2572a144d5cc2d748fe8d864c73615ef9143e",
    "owned": "Program.cs",
    "family": "corpus",
    "catalog": "flash"
@@ -12325,6 +12351,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/odin/codecontests-1114-a-got-any-grapes-odin",
+   "slot": "codecontests-1114-a-got-any-grapes-odin",
+   "base": "6f84e89ff1706a2004671b757fe8efb6f44be680",
+   "revision": 1,
+   "brief_sha256": "3c470f22546c1181586c8170e868fb240fbf3d2e993ba2bbd5fe4b47ae86b1ba",
+   "cases_sha256": "8ff994557e8938fff74e3dfb4ea08839a9404128b52f596d69f0780096c4c20b",
+   "pinned_cases_sha256": "8ff994557e8938fff74e3dfb4ea08839a9404128b52f596d69f0780096c4c20b",
+   "base_files_sha256": "c22ae1770af7a43c11b0e5f1a9ad1e799d641eb4a3ca0d5b281a4652fbb70d44",
+   "owned": "main/main.odin",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
    "card": "corpus/odin/codecontests-1129-d-isolation-odin",
    "slot": "codecontests-1129-d-isolation-odin",
    "base": "71a7309a3cc8838afecbb44aa5a5c521689948ee",
@@ -12502,6 +12541,19 @@
    "cases_sha256": "2c85f32655b40d99d35ada57218f0703848b33252be9d2d5c8f0683fa4b0030b",
    "pinned_cases_sha256": "2c85f32655b40d99d35ada57218f0703848b33252be9d2d5c8f0683fa4b0030b",
    "base_files_sha256": "fccc48f5d1fe7564f7d8b44cdff5a1c74638bdb499ca078884d57d2e8d1aa1bb",
+   "owned": "main/main.odin",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
+   "card": "corpus/odin/codecontests-1525-b-permutation-sort-odin",
+   "slot": "codecontests-1525-b-permutation-sort-odin",
+   "base": "39b754a0d69325ee15c4dcc7727b84f823bc1892",
+   "revision": 1,
+   "brief_sha256": "1f25ff4767c885f238530bb0201821341fa41636b3149ceccea6b4b545602b80",
+   "cases_sha256": "7dc4cab7bf800c2f865bb10c17e46b854d90f00511a2e0f10224aa62b169fa8a",
+   "pinned_cases_sha256": "7dc4cab7bf800c2f865bb10c17e46b854d90f00511a2e0f10224aa62b169fa8a",
+   "base_files_sha256": "eaf94fe8fb71cb004984c23d80215abb736cde36076e28e97968385b9d6cbea0",
    "owned": "main/main.odin",
    "family": "corpus",
    "catalog": "flash"
@@ -19397,7 +19449,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-flash1000",
-  "digest": "945333950b5ca07a8a311870f01e5a92c3ca0fa397cbd7f0a76c675cfef8646a"
+  "panel": "sprint-bench-panel-flash-pro-candidates",
+  "digest": "82ce8e5025cf621a614a2cdc0b0d2a998b53c6e79064e54dee6b5e33b89ae9ec"
  }
 }
