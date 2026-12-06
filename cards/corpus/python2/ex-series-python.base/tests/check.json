@@ -1,0 +1,204 @@
+{
+ "canary": "sprint-corpus-97699fe3-1f64-426b-9c57-b1f7aba06d7a",
+ "language": "python",
+ "toolchain": [
+  {
+   "cmd": [
+    "python3",
+    "--version"
+   ],
+   "min": "3.11"
+  }
+ ],
+ "env": {
+  "PYTHONDONTWRITEBYTECODE": "1"
+ },
+ "build": [
+  [
+   "python3",
+   "-I",
+   "-B",
+   "-c",
+   "import ast, sys; ast.parse(open(sys.argv[1]).read(), sys.argv[1])",
+   "series.py"
+  ]
+ ],
+ "run": [
+  "python3",
+  "-I",
+  "-B",
+  "tests/gate_driver.py"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "slices",
+    "params": [
+     {
+      "name": "series",
+      "type": "string"
+     },
+     {
+      "name": "length",
+      "type": "int"
+     }
+    ],
+    "returns": "list<string>",
+    "errors": true,
+    "compare": "exact",
+    "ascii": true,
+    "doc": "Return all contiguous substrings of the given ASCII decimal digits in starting-index order, including repeated substrings. Signal a domain error if length is less than one or greater than the number of digits, including for an empty input string."
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "fn": "slices",
+   "args": [
+    "1",
+    1
+   ],
+   "expected": {
+    "value": [
+     "1"
+    ]
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "slices",
+   "args": [
+    "12",
+    1
+   ],
+   "expected": {
+    "value": [
+     "1",
+     "2"
+    ]
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "slices",
+   "args": [
+    "35",
+    2
+   ],
+   "expected": {
+    "value": [
+     "35"
+    ]
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "slices",
+   "args": [
+    "9142",
+    2
+   ],
+   "expected": {
+    "value": [
+     "91",
+     "14",
+     "42"
+    ]
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "slices",
+   "args": [
+    "777777",
+    3
+   ],
+   "expected": {
+    "value": [
+     "777",
+     "777",
+     "777",
+     "777"
+    ]
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "slices",
+   "args": [
+    "918493904243",
+    5
+   ],
+   "expected": {
+    "value": [
+     "91849",
+     "18493",
+     "84939",
+     "49390",
+     "93904",
+     "39042",
+     "90424",
+     "04243"
+    ]
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "slices",
+   "args": [
+    "12345",
+    6
+   ],
+   "expected": {
+    "error": "slice length cannot be greater than series length"
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "slices",
+   "args": [
+    "12345",
+    42
+   ],
+   "expected": {
+    "error": "slice length cannot be greater than series length"
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "slices",
+   "args": [
+    "12345",
+    0
+   ],
+   "expected": {
+    "error": "slice length cannot be zero"
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "slices",
+   "args": [
+    "123",
+    -1
+   ],
+   "expected": {
+    "error": "slice length cannot be negative"
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "slices",
+   "args": [
+    "",
+    1
+   ],
+   "expected": {
+    "error": "series cannot be empty"
+   }
+  }
+ ],
+ "result_encoding": "python-containers-v1"
+}

@@ -1,0 +1,259 @@
+{
+ "canary": "sprint-corpus-bc4d4f25-f79e-4f0d-9170-d02f7e45fbc7",
+ "language": "python",
+ "toolchain": [
+  {
+   "cmd": [
+    "python3",
+    "--version"
+   ],
+   "min": "3.11"
+  }
+ ],
+ "env": {
+  "PYTHONDONTWRITEBYTECODE": "1"
+ },
+ "build": [
+  [
+   "python3",
+   "-I",
+   "-B",
+   "-c",
+   "import ast, sys; ast.parse(open(sys.argv[1]).read(), sys.argv[1])",
+   "rectangles.py"
+  ]
+ ],
+ "run": [
+  "python3",
+  "-I",
+  "-B",
+  "tests/gate_driver.py"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "rectangles",
+    "params": [
+     {
+      "name": "strings",
+      "type": "list<string>"
+     }
+    ],
+    "returns": "int",
+    "errors": false,
+    "compare": "exact",
+    "ascii": true,
+    "doc": "the number of rectangles in the diagram (rows of equal length, of ' ', '+', '-' and '|'): a rectangle has a '+' at each of its four corners, its top and bottom sides consist only of '+' and '-', and its left and right sides only of '+' and '|'. Height or width 1 counts"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "fn": "rectangles",
+   "args": [
+    []
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "rectangles",
+   "args": [
+    [
+     ""
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "rectangles",
+   "args": [
+    [
+     " "
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "rectangles",
+   "args": [
+    [
+     "+-+",
+     "| |",
+     "+-+"
+    ]
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "rectangles",
+   "args": [
+    [
+     "  +-+",
+     "  | |",
+     "+-+-+",
+     "| |  ",
+     "+-+  "
+    ]
+   ],
+   "expected": {
+    "value": 2
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "rectangles",
+   "args": [
+    [
+     "  +-+",
+     "  | |",
+     "+-+-+",
+     "| | |",
+     "+-+-+"
+    ]
+   ],
+   "expected": {
+    "value": 5
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "rectangles",
+   "args": [
+    [
+     "+--+",
+     "+--+"
+    ]
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "rectangles",
+   "args": [
+    [
+     "++",
+     "||",
+     "++"
+    ]
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "rectangles",
+   "args": [
+    [
+     "++",
+     "++"
+    ]
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "rectangles",
+   "args": [
+    [
+     "  +-+",
+     "    |",
+     "+-+-+",
+     "| | -",
+     "+-+-+"
+    ]
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "rectangles",
+   "args": [
+    [
+     "+------+----+",
+     "|      |    |",
+     "+---+--+    |",
+     "|   |       |",
+     "+---+-------+"
+    ]
+   ],
+   "expected": {
+    "value": 3
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "rectangles",
+   "args": [
+    [
+     "+------+----+",
+     "|      |    |",
+     "+------+    |",
+     "|   |       |",
+     "+---+-------+"
+    ]
+   ],
+   "expected": {
+    "value": 2
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "rectangles",
+   "args": [
+    [
+     "+---+--+----+",
+     "|   +--+----+",
+     "+---+--+    |",
+     "|   +--+----+",
+     "+---+--+--+-+",
+     "+---+--+--+-+",
+     "+------+  | |",
+     "          +-+"
+    ]
+   ],
+   "expected": {
+    "value": 60
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "rectangles",
+   "args": [
+    [
+     "+-+ +-+",
+     "| | | |",
+     "+-+-+-+",
+     "  | |  ",
+     "+-+-+-+",
+     "| | | |",
+     "+-+ +-+"
+    ]
+   ],
+   "expected": {
+    "value": 5
+   }
+  }
+ ],
+ "result_encoding": "python-containers-v1"
+}
