@@ -1,23 +1,3 @@
----
-family: corpus
-slot: codecontests-1458-d-flip-and-reverse-goose
-language: goose2
-corpus_language: goose
-revision: 1
-base: 1f07b835bc41efd38f82976dbb35734f61f092a7
-base_files_sha256: 2639984cabc77fd8b830440b610caa435124023e4b3bd7676cb5cb5a9af6165b
-cases_sha256: 7efad27ea5c218f863bc94bee92a32a43581685d13a8825a302d25e6f09a4241
-owned: main.goose
-licence: CC-BY-4.0
-notice: extra/flash/corpus/goose2/codecontests-1458-d-flip-and-reverse-goose.base/NOTICE.md
----
-tier: frontier
-PATHS: main.goose
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=goose2 source=codecontests/1458-d-flip-and-reverse kind=spec-impl
-
 # Flip and Reverse (Goose)
 
 ## The task
@@ -92,3 +72,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 1458_D. Flip and Reverse` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1458/D), via codeforces-or-description2code.); see `NOTICE.md`.
+
+[Full card](../extra/pro/corpus/goose2/codecontests-1458-d-flip-and-reverse-goose.md) · [Starter files](../extra/pro/corpus/goose2/codecontests-1458-d-flip-and-reverse-goose.base/)

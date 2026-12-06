@@ -9,7 +9,7 @@ base_files_sha256: 5ac2a6210ae3bc7761dbdf6e8cc677b30c38b1c88c7e604baeb2003b2fc78
 cases_sha256: 1680c0c0445e6ef0f94a3091d0f3fbe402c909da8cf6a38c8f250c5c2f9a630e
 owned: main.py
 licence: CC-BY-4.0
-notice: extra/flash/corpus/python2/codecontests-578-d-lcs-again-python.base/NOTICE.md
+notice: extra/pro/corpus/python2/codecontests-578-d-lcs-again-python.base/NOTICE.md
 ---
 tier: frontier
 PATHS: main.py

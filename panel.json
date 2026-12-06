@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-inky-first-flash-deadlines",
- "digest": "ed829e3fde1d62beb492fa3ffb990ab085e9cd768af4cdd34c4122d6cdaac3d0",
+ "digest": "b9ff3d841684f28668d44a9bcde74bad4028c0622c9b81fa9a91008985999321",
  "version": "inky-first-flash-deadlines",
  "scoring_sha256": "db227b4ed603a0948ba5c4f0c0955045dd2f1b54607f1d298379cae126c81bd8",
  "cards": [
@@ -7954,7 +7954,7 @@
    "base_files_sha256": "2639984cabc77fd8b830440b610caa435124023e4b3bd7676cb5cb5a9af6165b",
    "owned": "main.goose",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/goose2/codecontests-1459-b-move-and-turn-goose",
@@ -8838,7 +8838,7 @@
    "base_files_sha256": "1d78846079700b69fc742179b7e44b2712302a348be8cebe86ab55e15bcb42d6",
    "owned": "solution.goose",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/goose2/mbpp-90-goose",
@@ -10827,7 +10827,7 @@
    "base_files_sha256": "434942cb152c03a15d061919727db9570f43c4050ff060654162e653be5bd930",
    "owned": "main.js",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/js2/codecontests-865-d-buy-low-sell-high-js",
@@ -11724,7 +11724,7 @@
    "base_files_sha256": "066f5d96f074b7e4510c690fa86eab54bc75a7d8cca2ff08ea961d093e54cf07",
    "owned": "solution.js",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/js2/mbpp-586-js",
@@ -19992,7 +19992,7 @@
    "base_files_sha256": "5ac2a6210ae3bc7761dbdf6e8cc677b30c38b1c88c7e604baeb2003b2fc781f4",
    "owned": "main.py",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/python2/codecontests-610-a-pasha-and-stick-python",
@@ -20720,7 +20720,7 @@
    "base_files_sha256": "c24e69ed2c26cf0879ed412998dc3b671fb0214dd5c158df1f590ded2e93e97a",
    "owned": "264.py",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/python2/mbpp-283-python",

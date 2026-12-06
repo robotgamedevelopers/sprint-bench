@@ -1,23 +1,3 @@
----
-family: corpus
-slot: codecontests-714-e-sonya-and-problem-wihtout-a-legend-js
-language: js2
-corpus_language: js
-revision: 1
-base: 04b3ee506b5caf84dff5165daabc6bbd571efdd9
-base_files_sha256: 434942cb152c03a15d061919727db9570f43c4050ff060654162e653be5bd930
-cases_sha256: 14ea5e1729c0a862ba0151b50a9386927928c093cd04b6a963bb8407043cd634
-owned: main.js
-licence: CC-BY-4.0
-notice: extra/flash/corpus/js2/codecontests-714-e-sonya-and-problem-wihtout-a-legend-js.base/NOTICE.md
----
-tier: heavy
-PATHS: main.js
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=js2 source=codecontests/714-e-sonya-and-problem-wihtout-a-legend kind=spec-impl
-
 # Sonya and Problem Wihtout a Legend (JavaScript)
 
 ## The task
@@ -89,3 +69,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 714_E. Sonya and Problem Wihtout a Legend` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/714/E), via codeforces-or-description2code.); see `NOTICE.md`.
+
+[Full card](../extra/pro/corpus/js2/codecontests-714-e-sonya-and-problem-wihtout-a-legend-js.md) · [Starter files](../extra/pro/corpus/js2/codecontests-714-e-sonya-and-problem-wihtout-a-legend-js.base/)

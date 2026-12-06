@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: mbpp-572-js
+language: js2
+corpus_language: js
+revision: 1
+base: bb3a8248bce476a8583a1b0bed7e5042fe121177
+base_files_sha256: 066f5d96f074b7e4510c690fa86eab54bc75a7d8cca2ff08ea961d093e54cf07
+cases_sha256: 1d7625a453e90ecb601ea0c9a1b8783382457959bcae18516424a4963ba1ac7f
+owned: solution.js
+licence: Apache-2.0 AND CC-BY-4.0
+notice: extra/reserve/corpus/js2/mbpp-572-js.base/NOTICE.md
+---
+tier: flash
+PATHS: solution.js
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=js2 source=mbpp/572 kind=spec-impl
+
 # two unique nums (JavaScript)
 
 ## The task
@@ -22,5 +42,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from evalplus/mbppplus `Mbpp/572` at `MBPP+ v0.2.0` (Apache-2.0 AND CC-BY-4.0, MBPP+ (EvalPlus), Copyright the EvalPlus Team (Jiawei Liu, Chunqiu Steven Xia, Yuyao Wang, Lingming Zhang), Apache-2.0; built on MBPP (Austin et al. 2021), Copyright Google LLC, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changed by EvalPlus and by sprint-corpus: recast as a language-neutral record with fresh referee cases.); see `NOTICE.md`.
-
-[Full card](../extra/pro/corpus/js2/mbpp-572-js.md) · [Starter files](../extra/pro/corpus/js2/mbpp-572-js.base/)
