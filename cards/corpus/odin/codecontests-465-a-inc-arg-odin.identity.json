@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:465-a-inc-arg"
+ ],
+ "identity": "card-identity/1",
+ "language": "odin",
+ "port_of": "codeforces:465A@c#1",
+ "problem_key": "codeforces:465A",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/465-a-inc-arg"
+ ]
+}

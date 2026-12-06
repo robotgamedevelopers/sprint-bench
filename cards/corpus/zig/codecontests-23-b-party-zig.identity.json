@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:23-b-party"
+ ],
+ "identity": "card-identity/1",
+ "language": "zig",
+ "port_of": "codeforces:23B@lobster#1",
+ "problem_key": "codeforces:23B",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/23-b-party"
+ ]
+}
