@@ -1,0 +1,531 @@
+{
+ "canary": "sprint-corpus-36e05c6a-edba-4f27-9b25-71a8db9ff2fa",
+ "language": "starlark",
+ "toolchain": [
+  {
+   "cmd": [
+    "go",
+    "env",
+    "GOVERSION"
+   ],
+   "min": "1.26",
+   "pattern": "go(\\d+\\.\\d+(?:\\.\\d+)?)"
+  }
+ ],
+ "env": {
+  "CGO_ENABLED": "0",
+  "GOTOOLCHAIN": "local",
+  "GOPROXY": "off",
+  "GOFLAGS": "-mod=vendor -buildvcs=false",
+  "GOWORK": "off",
+  "GOSUMDB": "off"
+ },
+ "build": [
+  [
+   "go",
+   "build",
+   "-C",
+   "tests/gate",
+   "-o",
+   "../gate.bin",
+   "."
+  ]
+ ],
+ "run": [
+  "tests/gate.bin",
+  "solution.star",
+  "tests/gate.calls"
+ ],
+ "interface": {
+  "functions": [
+   {
+    "ascii": true,
+    "name": "incr_list",
+    "params": [
+     {
+      "name": "l",
+      "type": "list<int>"
+     }
+    ],
+    "returns": "list<int>"
+   }
+  ],
+  "kind": "function"
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "incr_list",
+   "args": [
+    []
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "incr_list",
+   "args": [
+    [
+     3,
+     2,
+     1
+    ]
+   ],
+   "expected": {
+    "value": [
+     4,
+     3,
+     2
+    ]
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "incr_list",
+   "args": [
+    [
+     5,
+     2,
+     5,
+     2,
+     3,
+     3,
+     9,
+     0,
+     123
+    ]
+   ],
+   "expected": {
+    "value": [
+     6,
+     3,
+     6,
+     3,
+     4,
+     4,
+     10,
+     1,
+     124
+    ]
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "incr_list",
+   "args": [
+    [
+     7
+    ]
+   ],
+   "expected": {
+    "value": [
+     8
+    ]
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "incr_list",
+   "args": [
+    [
+     0
+    ]
+   ],
+   "expected": {
+    "value": [
+     1
+    ]
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "incr_list",
+   "args": [
+    [
+     -5
+    ]
+   ],
+   "expected": {
+    "value": [
+     -4
+    ]
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "incr_list",
+   "args": [
+    [
+     7,
+     7
+    ]
+   ],
+   "expected": {
+    "value": [
+     8,
+     8
+    ]
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "incr_list",
+   "args": [
+    [
+     7,
+     6
+    ]
+   ],
+   "expected": {
+    "value": [
+     8,
+     7
+    ]
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "incr_list",
+   "args": [
+    [
+     8,
+     7
+    ]
+   ],
+   "expected": {
+    "value": [
+     9,
+     8
+    ]
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "incr_list",
+   "args": [
+    [
+     3,
+     7
+    ]
+   ],
+   "expected": {
+    "value": [
+     4,
+     8
+    ]
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "incr_list",
+   "args": [
+    [
+     6,
+     6
+    ]
+   ],
+   "expected": {
+    "value": [
+     7,
+     7
+    ]
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "incr_list",
+   "args": [
+    [
+     0,
+     6
+    ]
+   ],
+   "expected": {
+    "value": [
+     1,
+     7
+    ]
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "incr_list",
+   "args": [
+    [
+     -2,
+     -1
+    ]
+   ],
+   "expected": {
+    "value": [
+     -1,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "incr_list",
+   "args": [
+    [
+     7,
+     6,
+     6
+    ]
+   ],
+   "expected": {
+    "value": [
+     8,
+     7,
+     7
+    ]
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "incr_list",
+   "args": [
+    [
+     7,
+     8,
+     7
+    ]
+   ],
+   "expected": {
+    "value": [
+     8,
+     9,
+     8
+    ]
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "incr_list",
+   "args": [
+    [
+     9999,
+     7
+    ]
+   ],
+   "expected": {
+    "value": [
+     10000,
+     8
+    ]
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "incr_list",
+   "args": [
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "expected": {
+    "value": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "incr_list",
+   "args": [
+    [
+     2,
+     2,
+     2,
+     2
+    ]
+   ],
+   "expected": {
+    "value": [
+     3,
+     3,
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "incr_list",
+   "args": [
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "expected": {
+    "value": [
+     2,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "incr_list",
+   "args": [
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "expected": {
+    "value": [
+     2,
+     2,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "incr_list",
+   "args": [
+    [
+     7,
+     6,
+     6,
+     7
+    ]
+   ],
+   "expected": {
+    "value": [
+     8,
+     7,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "incr_list",
+   "args": [
+    [
+     6,
+     6,
+     7,
+     7
+    ]
+   ],
+   "expected": {
+    "value": [
+     7,
+     7,
+     8,
+     8
+    ]
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "incr_list",
+   "args": [
+    [
+     80000,
+     7
+    ]
+   ],
+   "expected": {
+    "value": [
+     80001,
+     8
+    ]
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "incr_list",
+   "args": [
+    [
+     7,
+     7,
+     7,
+     7
+    ]
+   ],
+   "expected": {
+    "value": [
+     8,
+     8,
+     8,
+     8
+    ]
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "incr_list",
+   "args": [
+    [
+     -10,
+     0,
+     10
+    ]
+   ],
+   "expected": {
+    "value": [
+     -9,
+     1,
+     11
+    ]
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "incr_list",
+   "args": [
+    [
+     2,
+     -1,
+     500
+    ]
+   ],
+   "expected": {
+    "value": [
+     3,
+     0,
+     501
+    ]
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "incr_list",
+   "args": [
+    [
+     -1,
+     -5,
+     -5
+    ]
+   ],
+   "expected": {
+    "value": [
+     0,
+     -4,
+     -4
+    ]
+   }
+  }
+ ]
+}

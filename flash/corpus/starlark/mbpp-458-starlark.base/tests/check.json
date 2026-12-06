@@ -1,0 +1,94 @@
+{
+ "canary": "sprint-corpus-75785c8a-78fa-4a24-9e54-4c9e982db6fc",
+ "language": "starlark",
+ "toolchain": [
+  {
+   "cmd": [
+    "go",
+    "env",
+    "GOVERSION"
+   ],
+   "min": "1.26",
+   "pattern": "go(\\d+\\.\\d+(?:\\.\\d+)?)"
+  }
+ ],
+ "env": {
+  "CGO_ENABLED": "0",
+  "GOTOOLCHAIN": "local",
+  "GOPROXY": "off",
+  "GOFLAGS": "-mod=vendor -buildvcs=false",
+  "GOWORK": "off",
+  "GOSUMDB": "off"
+ },
+ "build": [
+  [
+   "go",
+   "build",
+   "-C",
+   "tests/gate",
+   "-o",
+   "../gate.bin",
+   "."
+  ]
+ ],
+ "run": [
+  "tests/gate.bin",
+  "solution.star",
+  "tests/gate.calls"
+ ],
+ "interface": {
+  "functions": [
+   {
+    "ascii": true,
+    "name": "rectangle_area",
+    "params": [
+     {
+      "name": "l",
+      "type": "int"
+     },
+     {
+      "name": "b",
+      "type": "int"
+     }
+    ],
+    "returns": "int"
+   }
+  ],
+  "kind": "function"
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "rectangle_area",
+   "args": [
+    10,
+    20
+   ],
+   "expected": {
+    "value": 200
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "rectangle_area",
+   "args": [
+    10,
+    5
+   ],
+   "expected": {
+    "value": 50
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "rectangle_area",
+   "args": [
+    4,
+    2
+   ],
+   "expected": {
+    "value": 8
+   }
+  }
+ ]
+}

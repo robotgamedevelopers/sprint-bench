@@ -1,0 +1,5 @@
+# canary: sprint-corpus-75785c8a-78fa-4a24-9e54-4c9e982db6fc
+f	rectangle_area	0	int	int	int
+c	p000	0	[10,20]
+c	p001	0	[10,5]
+c	p002	0	[4,2]
