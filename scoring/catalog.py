@@ -46,6 +46,10 @@ def of(path: Path, root: Path = ROOT) -> tuple[str, Path]:
     for name, base in roots(root).items():
         if resolved.is_relative_to(base.resolve()):
             return name, base
+    for filename in ("v0.1.0", "five-tier-500"):
+        archive = root / "panels" / (filename + "-inputs")
+        if resolved.is_relative_to(archive.resolve()):
+            return filename, archive
     raise ValueError(f"{path}: outside the card catalogs")
 
 
@@ -96,11 +100,22 @@ def legacy_cards(root: Path = ROOT, size: int = 100) -> list[Path]:
         raise ValueError(f"expected {size} historical cards in {filename}")
     current = {row["card"]: row for row in json.loads((root / "panel.json").read_bytes())["cards"]}
     paths = []
+    archive = root / "panels" / (Path(filename).stem + "-inputs")
+    archived_rows = None
     for row in saved:
         now = current.get(row["card"])
-        if now is None or dict(now, catalog=row["catalog"]) != row:
-            raise ValueError("historical input changed: " + row["card"])
-        path = find(row["card"], root)
+        if now is not None and dict(now, catalog=row["catalog"]) == row:
+            path = find(row["card"], root)
+        else:
+            # A revised card can retain its name while changing its held-back checks.
+            # The immutable historical manifest must still match the archived revision.
+            if archived_rows is None:
+                from panel import catalog_rows
+                archived_rows = {r["card"]: r for r in catalog_rows(archive)}
+            old = archived_rows.get(row["card"])
+            if old is None or dict(old, catalog=row["catalog"]) != row:
+                raise ValueError("historical input changed: " + row["card"])
+            path = archive / (row["card"] + ".md")
         if path is None:
             raise ValueError("missing historical card: " + row["card"])
         paths.append(path)

@@ -1,8 +1,8 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "7b76a2971ffa558ef00768290b1d159c53880d07d6ff61b33f1ae229786ea9ac",
+ "digest": "1a75f65132dbf023114fb06dcb70da84aa0214bd8e6e7e706d0944f7c9cc18e0",
  "version": "flash-pro-candidates",
- "scoring_sha256": "2a991dd91864fd13cd410087f4c20d4bc1b98596f6afc2e6acfe95df6b7bd69b",
+ "scoring_sha256": "132ac046d3b707c73ba1c538e464632d23111587026e4ccea58c17a54e163daa",
  "cards": [
   {
    "card": "c2/128-bit-integers-and-fixed-point",
@@ -18737,14 +18737,14 @@
    "card": "corpus/rust2/ex-hamming-rust",
    "slot": "ex-hamming-rust",
    "base": "06c24ff8019df469f7a652c1cfbd5b59c929d695",
-   "revision": 1,
+   "revision": 2,
    "brief_sha256": "722f25a46aab74344b8603f4f91e5ba1703be0f3b6d238664dd326a6435fe1e1",
-   "cases_sha256": "9629bfca0b5fbe57f5bd90364a46e04850d9617b0ef7d032dc0faea61d69a5e3",
-   "pinned_cases_sha256": "9629bfca0b5fbe57f5bd90364a46e04850d9617b0ef7d032dc0faea61d69a5e3",
+   "cases_sha256": "f68d54f64ac73ae8c170d134c3357cab9cf124a495fef25fafaa92149500a459",
+   "pinned_cases_sha256": "f68d54f64ac73ae8c170d134c3357cab9cf124a495fef25fafaa92149500a459",
    "base_files_sha256": "1ab373210bc57f1bee744bbab08dab7e96380ec5f77a80e02f6e5992a8bc8ad6",
    "owned": "solution.rs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/rust2/ex-majority-element-rust",

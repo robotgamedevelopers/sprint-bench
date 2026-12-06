@@ -9,7 +9,7 @@ base_files_sha256: 1ab373210bc57f1bee744bbab08dab7e96380ec5f77a80e02f6e5992a8bc8
 cases_sha256: 9629bfca0b5fbe57f5bd90364a46e04850d9617b0ef7d032dc0faea61d69a5e3
 owned: solution.rs
 licence: MIT
-notice: extra/corpus/rust2/ex-hamming-rust.base/NOTICE.md
+notice: panels/v0.1.0-inputs/corpus/rust2/ex-hamming-rust.base/NOTICE.md
 ---
 tier: flash
 PATHS: solution.rs

@@ -142,7 +142,10 @@ def store() -> Path:
 
 
 def referee_bytes(meta) -> bytes:
-    data = (store() / meta["slot"] / "referee.json").read_bytes()
+    root = store()
+    versioned = root / "revisions" / meta["cases_sha256"] / meta["slot"] / "referee.json"
+    path = versioned if versioned.is_file() else root / meta["slot"] / "referee.json"
+    data = path.read_bytes()
     if sha(data) != meta["cases_sha256"]:
         raise ValueError("corpus referee digest mismatch")
     return data
