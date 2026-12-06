@@ -19,11 +19,11 @@ class CalibrationTest(unittest.TestCase):
                 revised = dict(rows, luna=dict(rows['luna'], **change))
                 self.assertIsNone(classify(revised, promptness_review='prompt-first-solves'))
 
-    def test_pro_requires_a_genuine_inky_miss_and_at_least_four_distinct_peer_passes(self):
-        rows = {model: dict(status='pass') for model in PRO_PEERS[:4]}
+    def test_pro_requires_a_genuine_inky_miss_and_at_least_three_distinct_peer_passes(self):
+        rows = {model: dict(status='pass') for model in PRO_PEERS[:3]}
         rows['inky'] = dict(status='model_miss')
         self.assertEqual(classify(rows), 'pro')
-        self.assertIsNone(classify(dict(rows, luna=dict(status='unknown'))))
+        self.assertIsNone(classify(dict(rows, terra=dict(status='unknown'), haiku=dict(status='pass'), luna=dict(status='pass'))))
         for unresolved in ('unknown', 'infra', 'timeout'):
             self.assertIsNone(classify(dict(rows, inky=dict(status=unresolved))))
         self.assertEqual(classify(dict(rows, sonnet=dict(status='model_miss'))), 'pro')
