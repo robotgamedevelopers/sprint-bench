@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:381A",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:381-a-sereja-and-dima"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/381-a-sereja-and-dima"
+ ]
+}

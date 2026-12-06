@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:365A",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:365-a-good-number"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/365-a-good-number"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:266A",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:266-a-stones-on-the-table"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/266-a-stones-on-the-table"
+ ]
+}
