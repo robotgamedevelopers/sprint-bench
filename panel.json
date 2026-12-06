@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-expand-1000-intake",
- "digest": "bff053d5e0969a58578075c7a55fa1505e0483fc2a854a6415c8474928f312b9",
+ "digest": "356b79580a1cc027ff4c7578cee9a77601ded5eb1fe70852f14fb6f691baefef",
  "version": "expand-1000-intake",
  "scoring_sha256": "485e4a9dab0a77cfaaf09d209eba68aac7d21cd12eb2147838488330ba0b053a",
  "cards": [
@@ -157,6 +157,45 @@
    "catalog": "ready"
   },
   {
+   "card": "corpus/c2/ex-binary-search-c",
+   "slot": "ex-binary-search-c",
+   "base": "236dcde475f8a1097240a90ba75d4a27a9036852",
+   "revision": 1,
+   "brief_sha256": "0bafdd91848f7c9a387daaa9cdeee3bf38b0fb4690a8d98038ffd007f2ab1e4a",
+   "cases_sha256": "5839584b9aa3b125a050b111e5ebf80ca789bb7903d525948dd69267f7238a02",
+   "pinned_cases_sha256": "5839584b9aa3b125a050b111e5ebf80ca789bb7903d525948dd69267f7238a02",
+   "base_files_sha256": "4c931e3ed2d5e68c09bbcebe2cd198e5d1d82657b8da97af3224c3a0505d88dd",
+   "owned": "binary_search.c",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
+   "card": "corpus/c2/ex-knapsack-c",
+   "slot": "ex-knapsack-c",
+   "base": "54fc8c88ca1fa51b3c748cd6350156e473fee583",
+   "revision": 1,
+   "brief_sha256": "6958561a537673c16d37ce4b857c1f6f881f3cfc0950e6f79544aecee1e5ba31",
+   "cases_sha256": "c6ce290a8026cd1333b556109b16d68f6705c71f74ae1ae13973e0c9b4eaa2e7",
+   "pinned_cases_sha256": "c6ce290a8026cd1333b556109b16d68f6705c71f74ae1ae13973e0c9b4eaa2e7",
+   "base_files_sha256": "4e4818072ca6a33253072dc46809d1152661f8e44369faf01b1e2ca91c86b0d6",
+   "owned": "knapsack.c",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
+   "card": "corpus/c2/mbpp-292-c",
+   "slot": "mbpp-292-c",
+   "base": "1332e721adbda588b862a3f2d21486f4a0025261",
+   "revision": 1,
+   "brief_sha256": "16169703f8a02a844fa808a55bf0c5195b7eeb188456e04fbe75577977e4a84f",
+   "cases_sha256": "bfcf78de65b949df7c5047a8d48dff33f27d6e3bc6e04e88769e8da65bcc10fb",
+   "pinned_cases_sha256": "bfcf78de65b949df7c5047a8d48dff33f27d6e3bc6e04e88769e8da65bcc10fb",
+   "base_files_sha256": "c4cb81f13ff41dcc9a2998f0ca3133636b35beeed484028625518240a7332a13",
+   "owned": "292.c",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
    "card": "corpus/c2/mbpp-293-c",
    "slot": "mbpp-293-c",
    "base": "f6f4df288ab9d33ef1d8299e5c4515a535c0b7fd",
@@ -166,6 +205,19 @@
    "pinned_cases_sha256": "291bb478142caa688cbf5fe878e80355605d751692a0b12bb6e6d8465d2a6ee5",
    "base_files_sha256": "50c0c2d24b3e80a4d6c61039a7093d5d92e0260a7591aadc700f553a8fd2f175",
    "owned": "293.c",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
+   "card": "corpus/c2/mbpp-432-c",
+   "slot": "mbpp-432-c",
+   "base": "5d0d272a68ba42d4fac2d37f5a0da717edaa3b2b",
+   "revision": 1,
+   "brief_sha256": "22c48ec8260c32ed984145d2c996c39ae62810c2ff394c597740249f6d0c10a6",
+   "cases_sha256": "3610f78a86c8e19b89cbc6d86390d1e900a8012da1a15e8e6d7577df2fb5519b",
+   "pinned_cases_sha256": "3610f78a86c8e19b89cbc6d86390d1e900a8012da1a15e8e6d7577df2fb5519b",
+   "base_files_sha256": "0d1dd673fe164944ce3a07e240b02c74278269d10886db4f934551b49a845343",
+   "owned": "432.c",
    "family": "corpus",
    "catalog": "ready"
   },
