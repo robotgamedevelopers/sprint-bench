@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash1000",
- "digest": "1abe26d591b208eee5bb6796a2df870e313638663810cb812cb5c21f95a74dfd",
+ "digest": "9218c03b72f293b8789275eff1802ad2220b6c7deb0b5623951b340769e23769",
  "version": "flash1000",
  "scoring_sha256": "8c8ec58014872cb5fc9ed0ef4923b0b64a8506bbb4905050d860b345c84bce32",
  "cards": [
@@ -13027,6 +13027,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/rust2/codecontests-1054-a-elevator-or-stairs-rust",
+   "slot": "codecontests-1054-a-elevator-or-stairs-rust",
+   "base": "191117411e6ab9748f23efeb3c887da3cb523324",
+   "revision": 1,
+   "brief_sha256": "e467220b216cadf2d2e5a7ef32993cc7aa68cd434569baaa12f0a4242055028d",
+   "cases_sha256": "bd07e2da379c6d56ac98e838cdeac5b491965a34ec4151516273db848ce8c7ef",
+   "pinned_cases_sha256": "bd07e2da379c6d56ac98e838cdeac5b491965a34ec4151516273db848ce8c7ef",
+   "base_files_sha256": "6dde83dd5039ae60a68f042d71d884ad40d8d6bdd25c3473588c0c5d8b9971f6",
+   "owned": "main.rs",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
    "card": "corpus/rust2/codecontests-1107-b-digital-root-rust",
    "slot": "codecontests-1107-b-digital-root-rust",
    "base": "72a33dd84d39b75044fa11f9f27488a9919b313e",
@@ -14041,6 +14054,32 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/scala/humaneval-128-scala",
+   "slot": "humaneval-128-scala",
+   "base": "37204c287555fffebf3cd26d9a64e896734d367d",
+   "revision": 1,
+   "brief_sha256": "cbd063a3405776f65bf98a471a948fe0a8d063135376d1dc2b8ef880ddad0fe3",
+   "cases_sha256": "6792be6400724562542835caa690d06b381591832138f2f1b158927387173595",
+   "pinned_cases_sha256": "6792be6400724562542835caa690d06b381591832138f2f1b158927387173595",
+   "base_files_sha256": "793d86b16140ede048cba61233f2f5055f34bb915a9bce5f3886bdae2701f52f",
+   "owned": "Solution.scala",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
+   "card": "corpus/scala/humaneval-131-scala",
+   "slot": "humaneval-131-scala",
+   "base": "d41faf640b10d0a4d5c2d5465d47ac80b11d5bbd",
+   "revision": 1,
+   "brief_sha256": "2b889356647e717ad177d32bd2d5b0c4e01fe3918bc39b9f1034ecdf1228d886",
+   "cases_sha256": "0e6f234bb74b1dcf0835eb27c1bd503f36a03ebe53b6bbbf79f75959df2390c5",
+   "pinned_cases_sha256": "0e6f234bb74b1dcf0835eb27c1bd503f36a03ebe53b6bbbf79f75959df2390c5",
+   "base_files_sha256": "e871cf122ee4e925ddbe9055e14fb186532dc4b03518e3f8bf4a7872fe3b3c88",
+   "owned": "Solution.scala",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
    "card": "corpus/scala/humaneval-134-scala",
    "slot": "humaneval-134-scala",
    "base": "342a441c0f689a69f274d0739297bfd62ff27c19",
@@ -14132,6 +14171,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/scala/humaneval-162-scala",
+   "slot": "humaneval-162-scala",
+   "base": "d2dcc3f17dc65c3f3a42857299c976600003e52a",
+   "revision": 1,
+   "brief_sha256": "f469e8e6385c7895f772c7f52d4f14c20a5ca55031bbbbc93bf281eb42d7d8a5",
+   "cases_sha256": "a7ee0dfac95dbae32b61819f069da35392d71a85b368139ab82c274f22f56df8",
+   "pinned_cases_sha256": "a7ee0dfac95dbae32b61819f069da35392d71a85b368139ab82c274f22f56df8",
+   "base_files_sha256": "95c08f672cb0c4556362b3daa45c833110883faa337c295d033b544cf9717114",
+   "owned": "Solution.scala",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
    "card": "corpus/scala/humaneval-26-scala",
    "slot": "humaneval-26-scala",
    "base": "81202e7d1896889035f36c00aa1396f85a27679b",
@@ -14156,6 +14208,32 @@
    "owned": "Solution.scala",
    "family": "corpus",
    "catalog": "pro"
+  },
+  {
+   "card": "corpus/scala/humaneval-43-scala",
+   "slot": "humaneval-43-scala",
+   "base": "f20c4f4dc1c8dcd939dc21cec1a9dac2ebdd2dc3",
+   "revision": 1,
+   "brief_sha256": "d7157804ae838297d3ab347aa15da03ca2c931a47b3a6f40fa6b99a55c629bcd",
+   "cases_sha256": "c3815abe3e8a48be510edde14c06ee464dc6f89606acbfb0d296fd69a5df0794",
+   "pinned_cases_sha256": "c3815abe3e8a48be510edde14c06ee464dc6f89606acbfb0d296fd69a5df0794",
+   "base_files_sha256": "9569ccef5de4890c75ada2a916206f7e959a5bb183841f93f7559c93da75deee",
+   "owned": "Solution.scala",
+   "family": "corpus",
+   "catalog": "extra"
+  },
+  {
+   "card": "corpus/scala/humaneval-52-scala",
+   "slot": "humaneval-52-scala",
+   "base": "70368e1035e54dd3b0ccfdccdc3babe3b848d613",
+   "revision": 1,
+   "brief_sha256": "f4c06a3e3fc4fabe2bb016d7d00eb92a813ba151ca38853ba8e6a68947cf1d49",
+   "cases_sha256": "d7b250a7189ebc382acfb9a333263a355805fd9af240417c3a6da1028d9f1dda",
+   "pinned_cases_sha256": "d7b250a7189ebc382acfb9a333263a355805fd9af240417c3a6da1028d9f1dda",
+   "base_files_sha256": "9420d52da17aa3e94a064bea4816d40ce6b07e2a569a43fcdcc6edd91943807c",
+   "owned": "Solution.scala",
+   "family": "corpus",
+   "catalog": "flash"
   },
   {
    "card": "corpus/scala/humaneval-82-scala",
@@ -14184,6 +14262,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/scala/mbpp-118-scala",
+   "slot": "mbpp-118-scala",
+   "base": "9a4eef74662114d2a56c8c442fba376179b70247",
+   "revision": 1,
+   "brief_sha256": "566dcb4b1ab228829f13a2dfd1f5d493df72fec1be7658cfe46f1e09966e4e69",
+   "cases_sha256": "73926c0d34f0af3e8046317aada6fd6c22272c5c9ae0e98b5636ac9d0f1a796a",
+   "pinned_cases_sha256": "73926c0d34f0af3e8046317aada6fd6c22272c5c9ae0e98b5636ac9d0f1a796a",
+   "base_files_sha256": "2a48f8eb05c7630b47a460e36b49440e14675c919747655f03ea01767464c0b9",
+   "owned": "Solution.scala",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
    "card": "corpus/scala/mbpp-139-scala",
    "slot": "mbpp-139-scala",
    "base": "6925001d9a385e4077f54bae71fe9522ba4c149a",
@@ -14197,6 +14288,71 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/scala/mbpp-251-scala",
+   "slot": "mbpp-251-scala",
+   "base": "a48b7fb27aa2c1fcbd5f4ba4f9a7e268be88cced",
+   "revision": 1,
+   "brief_sha256": "0e16a6dc2791335c7a37e19af971f4d363d816cdaeb541d15dbb8c175f1498a9",
+   "cases_sha256": "f63199d58f4b30bc6a2a2c247377670efa1cfdb3f5266c9d769e709c555b55e6",
+   "pinned_cases_sha256": "f63199d58f4b30bc6a2a2c247377670efa1cfdb3f5266c9d769e709c555b55e6",
+   "base_files_sha256": "674f1921490ed9171d6b4744b68faaa7c43519a9f3ca158eb3f4a9017527fe7f",
+   "owned": "Solution.scala",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
+   "card": "corpus/scala/mbpp-259-scala",
+   "slot": "mbpp-259-scala",
+   "base": "ada8ea7596f1c44f3d52150072ccb9daef564f05",
+   "revision": 1,
+   "brief_sha256": "d3a76ee7b01a0ea776a2eae93f1a1b70fe3909d1d0e038012a9d4c3dd7176635",
+   "cases_sha256": "5f85d899713ef69b5855167ac8de6fd387f5a0385922c3e7fc6c97e028e8ae60",
+   "pinned_cases_sha256": "5f85d899713ef69b5855167ac8de6fd387f5a0385922c3e7fc6c97e028e8ae60",
+   "base_files_sha256": "55ac4bd07d4baa829260049b6c9a56b41bea0619c476ad4b5546e07b22927136",
+   "owned": "Solution.scala",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
+   "card": "corpus/scala/mbpp-292-scala",
+   "slot": "mbpp-292-scala",
+   "base": "ae0c3524e41e7881688b34cbb1b7cd885c65b0d3",
+   "revision": 1,
+   "brief_sha256": "d6c86b7c673d642e705afbf0a4a197621d445672eddfe31756882c0b67683287",
+   "cases_sha256": "7821ac51a7ca08e3983aeb98cb157c441330fa35d47ddd4dc8409dfbd3eafd3f",
+   "pinned_cases_sha256": "7821ac51a7ca08e3983aeb98cb157c441330fa35d47ddd4dc8409dfbd3eafd3f",
+   "base_files_sha256": "869c0ac6f122fe1341044603557634efdd0df70fa333c6a15fd8cd528bedbead",
+   "owned": "Solution.scala",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
+   "card": "corpus/scala/mbpp-293-scala",
+   "slot": "mbpp-293-scala",
+   "base": "0e6eb248f71661f0fa4986ca9110b8168289a76b",
+   "revision": 1,
+   "brief_sha256": "b6589a47d84ee20b3cc7fd793f611ea744183d37530356b1b6e7aa9dfce2ea5e",
+   "cases_sha256": "7ef79afa2641fb278ae2845020bc07937ba824461eb588e90bad509d45d41453",
+   "pinned_cases_sha256": "7ef79afa2641fb278ae2845020bc07937ba824461eb588e90bad509d45d41453",
+   "base_files_sha256": "57aa50b6ef49d300497ee08d11b7784bdb0274053635be8cf7b6c59a305687a6",
+   "owned": "Solution.scala",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
+   "card": "corpus/scala/mbpp-308-scala",
+   "slot": "mbpp-308-scala",
+   "base": "a2609be55ea3664adf6fc7ceeb0dc56b137a9a0b",
+   "revision": 1,
+   "brief_sha256": "a6796345cfc43ab0ded89a60ca4918f68214799b7ca112428f91948571fbb34d",
+   "cases_sha256": "0d9bdd584cee58e20bf49a501a290ed64eeace5a9e919c4bba95c9134e4251d5",
+   "pinned_cases_sha256": "0d9bdd584cee58e20bf49a501a290ed64eeace5a9e919c4bba95c9134e4251d5",
+   "base_files_sha256": "05ef2298b520dd5658d07cc93a749d5dd371deb45a62f16a392b7e75da98397f",
+   "owned": "Solution.scala",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
    "card": "corpus/scala/mbpp-310-scala",
    "slot": "mbpp-310-scala",
    "base": "3d6489a9310f435ae9febcbb56e87a2dab6fc8b0",
@@ -14205,6 +14361,19 @@
    "cases_sha256": "db0b9c3c54d62adc0ba46db232c6dbafadabd83f65ec08b98d6a5dc0102f80b1",
    "pinned_cases_sha256": "db0b9c3c54d62adc0ba46db232c6dbafadabd83f65ec08b98d6a5dc0102f80b1",
    "base_files_sha256": "b52b1182007ed8d8cdc0d0e21ae867aa2f6b9ceca4c161069a83941b1ab0ce61",
+   "owned": "Solution.scala",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
+   "card": "corpus/scala/mbpp-388-scala",
+   "slot": "mbpp-388-scala",
+   "base": "1d64403779d4124979e49e5a3a0295afb0b2efda",
+   "revision": 1,
+   "brief_sha256": "44c4c096fbf7de8c1dfae71e1a755e2225de90da2852ea7603e444897544c7f0",
+   "cases_sha256": "9c9edba62182398f9a290e1f3ec0ea5768f899044ccecfd50abc2779a0eac79a",
+   "pinned_cases_sha256": "9c9edba62182398f9a290e1f3ec0ea5768f899044ccecfd50abc2779a0eac79a",
+   "base_files_sha256": "9befed9c021356b3bdadc0cb3e62cc3d2953e290bab363fec8facddf92ab87c2",
    "owned": "Solution.scala",
    "family": "corpus",
    "catalog": "flash"
@@ -14946,6 +15115,19 @@
    "cases_sha256": "ca14c402f582cbccce614919de53ee1fa528745e55c66537c1f4d7b158e50839",
    "pinned_cases_sha256": "ca14c402f582cbccce614919de53ee1fa528745e55c66537c1f4d7b158e50839",
    "base_files_sha256": "481c37bb877e44f65073d4677d6c7fd3fa87cd19a1820b9dde88ef68390bc7a6",
+   "owned": "solution.star",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
+   "card": "corpus/starlark/humaneval-18-starlark",
+   "slot": "humaneval-18-starlark",
+   "base": "d19de9ffe305ed57e9dfde9262b09d3dae7ae461",
+   "revision": 1,
+   "brief_sha256": "48b6fdb6a11d954a2596f672884716edb8b2e0e5da230f9c39c0f266f4a4b430",
+   "cases_sha256": "07707d07db845a5d0878b8bbbc65a8e4ed65f9092a8bb46252ef2caed7a2db8d",
+   "pinned_cases_sha256": "07707d07db845a5d0878b8bbbc65a8e4ed65f9092a8bb46252ef2caed7a2db8d",
+   "base_files_sha256": "763ef05959dfa2b559a5e3e04025f835ab3f726971ea124fcdeb8f83c9cc56d6",
    "owned": "solution.star",
    "family": "corpus",
    "catalog": "flash"

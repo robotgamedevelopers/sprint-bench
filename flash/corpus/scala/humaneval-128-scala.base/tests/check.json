@@ -1,0 +1,513 @@
+{
+ "canary": "sprint-corpus-e6448d7d-d646-4477-98f3-718748d18480",
+ "language": "scala",
+ "toolchain": [
+  {
+   "cmd": [
+    "scala-cli",
+    "version"
+   ],
+   "pattern": "(\\d+\\.\\d+(?:\\.\\d+)?)",
+   "min": "1.19"
+  }
+ ],
+ "env": {
+  "COURSIER_MODE": "offline"
+ },
+ "build": [
+  [
+   "scala-cli",
+   "--power",
+   "package",
+   "--server=false",
+   "--offline",
+   "-S",
+   "3.10.1",
+   "--assembly",
+   "-f",
+   "-o",
+   "tests/function.jar",
+   "--main-class",
+   "FunctionDriver",
+   "Solution.scala",
+   "tests/gate.scala"
+  ]
+ ],
+ "run": [
+  "java",
+  "-jar",
+  "tests/function.jar",
+  "tests/gate.cases"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "prod_signs",
+    "params": [
+     {
+      "name": "arr",
+      "type": "list<int>"
+     }
+    ],
+    "returns": "optional<int>",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "prod_signs",
+   "args": [
+    [
+     1,
+     2,
+     2,
+     -4
+    ]
+   ],
+   "expected": {
+    "value": -9
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "prod_signs",
+   "args": [
+    [
+     0,
+     1
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "prod_signs",
+   "args": [
+    [
+     1,
+     1,
+     1,
+     2,
+     3,
+     -1,
+     1
+    ]
+   ],
+   "expected": {
+    "value": -10
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "prod_signs",
+   "args": [
+    []
+   ],
+   "expected": {
+    "value": null
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "prod_signs",
+   "args": [
+    [
+     2,
+     4,
+     1,
+     2,
+     -1,
+     -1,
+     9
+    ]
+   ],
+   "expected": {
+    "value": 20
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "prod_signs",
+   "args": [
+    [
+     -1,
+     1,
+     -1,
+     1
+    ]
+   ],
+   "expected": {
+    "value": 4
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "prod_signs",
+   "args": [
+    [
+     -1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "expected": {
+    "value": -4
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "prod_signs",
+   "args": [
+    [
+     -1,
+     1,
+     1,
+     0
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "prod_signs",
+   "args": [
+    [
+     1
+    ]
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "prod_signs",
+   "args": [
+    [
+     0
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "prod_signs",
+   "args": [
+    [
+     7
+    ]
+   ],
+   "expected": {
+    "value": 7
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "prod_signs",
+   "args": [
+    [
+     0,
+     0
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "prod_signs",
+   "args": [
+    [
+     -1
+    ]
+   ],
+   "expected": {
+    "value": -1
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "prod_signs",
+   "args": [
+    [
+     0,
+     1,
+     0
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "prod_signs",
+   "args": [
+    [
+     1,
+     1,
+     0
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "prod_signs",
+   "args": [
+    [
+     0,
+     1,
+     1
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "prod_signs",
+   "args": [
+    [
+     -3,
+     1
+    ]
+   ],
+   "expected": {
+    "value": -4
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "prod_signs",
+   "args": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "prod_signs",
+   "args": [
+    [
+     -1,
+     0,
+     1
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "prod_signs",
+   "args": [
+    [
+     2,
+     2,
+     6
+    ]
+   ],
+   "expected": {
+    "value": 10
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "prod_signs",
+   "args": [
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "prod_signs",
+   "args": [
+    [
+     1,
+     1,
+     1,
+     0
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "prod_signs",
+   "args": [
+    [
+     0,
+     1,
+     4,
+     0
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "prod_signs",
+   "args": [
+    [
+     0,
+     1,
+     1,
+     1
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "prod_signs",
+   "args": [
+    [
+     2,
+     5,
+     10
+    ]
+   ],
+   "expected": {
+    "value": 17
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "prod_signs",
+   "args": [
+    [
+     -1,
+     0,
+     1,
+     2
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "prod_signs",
+   "args": [
+    [
+     5,
+     -3,
+     0,
+     4
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p027",
+   "fn": "prod_signs",
+   "args": [
+    [
+     -3,
+     5,
+     -7
+    ]
+   ],
+   "expected": {
+    "value": 15
+   }
+  },
+  {
+   "id": "p028",
+   "fn": "prod_signs",
+   "args": [
+    [
+     0,
+     0,
+     0,
+     -1
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p029",
+   "fn": "prod_signs",
+   "args": [
+    [
+     4,
+     -7,
+     -7
+    ]
+   ],
+   "expected": {
+    "value": 18
+   }
+  },
+  {
+   "id": "p030",
+   "fn": "prod_signs",
+   "args": [
+    [
+     0,
+     0,
+     13,
+     0
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p031",
+   "fn": "prod_signs",
+   "args": [
+    [
+     1,
+     -4,
+     -5
+    ]
+   ],
+   "expected": {
+    "value": 10
+   }
+  }
+ ]
+}
