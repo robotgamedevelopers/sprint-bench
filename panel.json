@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "b3a3b4620e19b43dfaacab384871ae3aa14301b18bcd146396b4dc952d01c45b",
+ "digest": "14537b7050d9955b79474cc0a72ff719f5adb518551bec14062dbba8d16226a7",
  "version": "tier500",
  "scoring_sha256": "28407590591e3ae69ba55a7aed36f1a7a6252743f37de9a5dab0173d20f34897",
  "cards": [
@@ -3821,6 +3821,19 @@
    "owned": "solution.js",
    "family": "corpus",
    "catalog": "incoming"
+  },
+  {
+   "card": "corpus/js2/sprint-math-matching-barrier-js",
+   "slot": "sprint-math-matching-barrier-js",
+   "base": "3c37a5a987c848a9674e4f5d980165736e8a46ba",
+   "revision": 1,
+   "brief_sha256": "f2298ebad5d63da73de9be9c6d9f9890e33f2bcea7201f83f1b5d45ed937fb33",
+   "cases_sha256": "1d4c2bb48e403acd33b9f9927d57d668a4ace90f55100dcfc7d690980b4877bf",
+   "pinned_cases_sha256": "1d4c2bb48e403acd33b9f9927d57d668a4ace90f55100dcfc7d690980b4877bf",
+   "base_files_sha256": "2d17b3acf550170e08693a66801adb1f10ea6f1e057c2c3341c96a328d05893e",
+   "owned": "solution.js",
+   "family": "corpus",
+   "catalog": "beyond"
   },
   {
    "card": "corpus/js2/sprint-math-one-lie-identification-js",
