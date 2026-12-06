@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "8825b47544d83bff62bd7958972a273e199f3dcdcf59a33e67f0e81dd764e3ec",
+ "digest": "3aaca6534ce2e5942345184e67351b2b04b5eb05fd3e37f0bbb3ef11fedb3e82",
  "version": "tier500",
  "scoring_sha256": "b2b0b3dc42f5ba4a409759f7c795de8b518ba309b20f521df0df95b4b1514997",
  "cards": [
@@ -4512,6 +4512,19 @@
    "catalog": "incoming"
   },
   {
+   "card": "corpus/lua2/sprint-original-coupled-lift-lua",
+   "slot": "sprint-original-coupled-lift-lua",
+   "base": "2c5bd02ae6b5c5177184028eaab4b8249b5d5e07",
+   "revision": 1,
+   "brief_sha256": "f802335f38185609e2c565b58e3904c5adc835a570497df3d8b2560431071894",
+   "cases_sha256": "282ce900da6873865d3d824804670435170601c97ccb71cb0d841f351d9f31c3",
+   "pinned_cases_sha256": "282ce900da6873865d3d824804670435170601c97ccb71cb0d841f351d9f31c3",
+   "base_files_sha256": "7f6049fa041958ce30c7da10e4e38ca02d989da93940d9c60cac5668c764a765",
+   "owned": "main.lua",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
    "card": "corpus/lua2/stella-bottleneck-shipment-lua",
    "slot": "stella-bottleneck-shipment-lua",
    "base": "3de5a24d04a6007f051ff996a5b9162ab5c6f1db",
@@ -4757,6 +4770,32 @@
    "owned": "solution.moo",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/moo2/sprint-original-coupled-lift-moo",
+   "slot": "sprint-original-coupled-lift-moo",
+   "base": "3074372d65528cd60b8ee8070e59253474b1f24e",
+   "revision": 1,
+   "brief_sha256": "361d437abb04326d799ad210310764feb708b7e9158232ff6dbc52f7e2854575",
+   "cases_sha256": "36fbb6cc35b4214a3de6a392cbc7ec5fc243d6411e24136bf54b2a9e90457891",
+   "pinned_cases_sha256": "36fbb6cc35b4214a3de6a392cbc7ec5fc243d6411e24136bf54b2a9e90457891",
+   "base_files_sha256": "945a63267c73a5877723bfd14f6e6109286b880c9ccb3f64d643e3b50a76789c",
+   "owned": "main.moo",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
+   "card": "corpus/moo2/sprint-original-orientation-prefix-moo",
+   "slot": "sprint-original-orientation-prefix-moo",
+   "base": "02de2b1ef2db572618551f24e227637283487c3f",
+   "revision": 1,
+   "brief_sha256": "6c387be419bd369847b410b3c1330ef2318376249ab419fb86f9ad8c11713607",
+   "cases_sha256": "223c36a302392f1104c7f0d8045229385679d1915cfb1ca008c9aa9498ab7f62",
+   "pinned_cases_sha256": "223c36a302392f1104c7f0d8045229385679d1915cfb1ca008c9aa9498ab7f62",
+   "base_files_sha256": "255966f50726b4d2e5fe712ac99e2a54dbb0fa3597af6362ab9e317aee7d791e",
+   "owned": "main.moo",
+   "family": "corpus",
+   "catalog": "beyond"
   },
   {
    "card": "corpus/moo2/stella-bottleneck-shipment-moo",
@@ -6756,6 +6795,19 @@
    "cases_sha256": "a339502d2e77b5e10b0d578a763ae8dbafc2019397df58f8a19099c49cb669d1",
    "pinned_cases_sha256": "a339502d2e77b5e10b0d578a763ae8dbafc2019397df58f8a19099c49cb669d1",
    "base_files_sha256": "c1ae6ced80f33cc6c1b86660a9c1d74004e50c3a11fabc4f4e8f4cb2d10d4ac8",
+   "owned": "Solution.scala",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
+   "card": "corpus/scala/sprint-math-one-lie-identification-scala",
+   "slot": "sprint-math-one-lie-identification-scala",
+   "base": "e9bf5bb38b794dc494dd330e108385728e168d94",
+   "revision": 1,
+   "brief_sha256": "59fac51e2ba29dcf92786aa587402105bb927a6a66557959a41e014d8c543d5f",
+   "cases_sha256": "ec5df11ef9df0ffdda0085c7609318f1ba303ca4de9a27fa6d944696e12421f7",
+   "pinned_cases_sha256": "ec5df11ef9df0ffdda0085c7609318f1ba303ca4de9a27fa6d944696e12421f7",
+   "base_files_sha256": "ab3403f8056f4808bff909b0c3f8108decff2ede08ce7ea5b71b9f3be12517cb",
    "owned": "Solution.scala",
    "family": "corpus",
    "catalog": "beyond"
