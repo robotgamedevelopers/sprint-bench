@@ -1,0 +1,71 @@
+{
+ "canary": "sprint-corpus-2f263f48-b683-4cae-9c65-5d9cd3f700b5",
+ "language": "starlark",
+ "toolchain": [
+  {
+   "cmd": [
+    "go",
+    "env",
+    "GOVERSION"
+   ],
+   "pattern": "go(\\d+\\.\\d+(?:\\.\\d+)?)",
+   "min": "1.26"
+  }
+ ],
+ "env": {
+  "CGO_ENABLED": "0",
+  "GOTOOLCHAIN": "local",
+  "GOPROXY": "off",
+  "GOFLAGS": "-mod=vendor -buildvcs=false",
+  "GOWORK": "off",
+  "GOSUMDB": "off"
+ },
+ "build": [
+  [
+   "go",
+   "build",
+   "-C",
+   "tests/star",
+   "-o",
+   "../star.bin",
+   "."
+  ]
+ ],
+ "run": [
+  "tests/star.bin",
+  "main.star"
+ ],
+ "interface": {
+  "checker": null,
+  "compare": "tokens",
+  "kind": "stdio",
+  "limits": {
+   "memory_mb": 256,
+   "time_ms": 4000
+  }
+ },
+ "cases": [
+  {
+   "id": "p0",
+   "stdin": "4 3 3\n1 2\n2 3\n3 1\n1 3\n3 2\n1 4\n",
+   "expected": {
+    "stdout": "2 0 -1\n"
+   }
+  },
+  {
+   "id": "p1",
+   "stdin": "3 2 2\n1 2\n2 3\n1 3\n3 2\n",
+   "expected": {
+    "stdout": "1 2 2\n"
+   }
+  },
+  {
+   "id": "p2",
+   "stdin": "3 3 3\n1 2\n2 3\n1 3\n1 3\n2 1\n3 2\n",
+   "expected": {
+    "stdout": "3 0 0\n"
+   }
+  }
+ ],
+ "time_factor": 10.0
+}

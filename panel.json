@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "b10c61abc9b7108e625d84dc9232a90cc33862efa0a5425f0f9ea9b104ae88c1",
+ "digest": "c5d92b6511198ec9b61f98baf71d3354a1eda26ffc7a70fd71c103a97517afe4",
  "version": "tier500",
  "scoring_sha256": "28407590591e3ae69ba55a7aed36f1a7a6252743f37de9a5dab0173d20f34897",
  "cards": [
@@ -3832,6 +3832,19 @@
    "pinned_cases_sha256": "3a5d8e4315ebf3c4af3bcc3caa53004b06ffab4e6e330cc5b1c0c3144b0ba22b",
    "base_files_sha256": "39904c36e45c8f5eafdcbf191eff020c73c1e5538ad43b0356c3abbf3073c763",
    "owned": "solution.js",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
+   "card": "corpus/js2/sprint-original-coupled-lift-js",
+   "slot": "sprint-original-coupled-lift-js",
+   "base": "95b840928819c307916acc029cb558b39f74d846",
+   "revision": 1,
+   "brief_sha256": "7c8e4cf0702090f8ac0a9e16228e09e7ac6ecc70b1ff9e65edfef02d35ee6b0b",
+   "cases_sha256": "52f24954c92e25e562f80ec81a1588d3fd0f47d7cffbe146202b7e3623fa3389",
+   "pinned_cases_sha256": "52f24954c92e25e562f80ec81a1588d3fd0f47d7cffbe146202b7e3623fa3389",
+   "base_files_sha256": "99b26b792e599d07b8ebb97773584f4e21ac81a217c16649dcbc7e3fdaf90d91",
+   "owned": "main.js",
    "family": "corpus",
    "catalog": "beyond"
   },
@@ -8264,6 +8277,19 @@
    "cases_sha256": "a0dcad0c7304a96bfec67b4e311d9a62fdb5b94c32a90587b7a329fcfc8ce199",
    "pinned_cases_sha256": "a0dcad0c7304a96bfec67b4e311d9a62fdb5b94c32a90587b7a329fcfc8ce199",
    "base_files_sha256": "f1973b7a55b80d63e35cad0e05d8d3706f0ebb295e62f7821426a41e885c8721",
+   "owned": "main.star",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
+   "card": "corpus/starlark/sprint-original-orientation-prefix-starlark",
+   "slot": "sprint-original-orientation-prefix-starlark",
+   "base": "81c0c1b544f21c9b4baf02ebdc9f8bdac24d99cf",
+   "revision": 1,
+   "brief_sha256": "f91cf0c26cf73b44b7aaa984edcac7dbd551c8f19e4e84f1836c7cc2724a9264",
+   "cases_sha256": "b68426006885e87cd43b201115378dc4c39cacda338460f69094cf2836f9fdae",
+   "pinned_cases_sha256": "b68426006885e87cd43b201115378dc4c39cacda338460f69094cf2836f9fdae",
+   "base_files_sha256": "918e89ecb5c6cbdcd8578590fb8698f9686054940c616e9ed7cf70ebe2a6abe5",
    "owned": "main.star",
    "family": "corpus",
    "catalog": "beyond"
