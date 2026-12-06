@@ -1,0 +1,55 @@
+{
+ "canary": "sprint-corpus-bda4b92c-a325-4421-95f6-ae4b88210bd0",
+ "language": "csharp",
+ "toolchain": [
+  {
+   "cmd": [
+    "dotnet",
+    "--version"
+   ],
+   "pattern": "(\\d+\\.\\d+(?:\\.\\d+)?)",
+   "min": "10.0"
+  }
+ ],
+ "env": {
+  "DOTNET_CLI_TELEMETRY_OPTOUT": "1",
+  "DOTNET_NOLOGO": "1",
+  "DOTNET_SKIP_FIRST_TIME_EXPERIENCE": "1",
+  "NUGET_PACKAGES": "{root}/tests/nuget"
+ },
+ "build": [
+  [
+   "dotnet",
+   "build",
+   "Main.csproj",
+   "-c",
+   "Release",
+   "--nologo",
+   "-o",
+   "tests/out"
+  ]
+ ],
+ "run": [
+  "dotnet",
+  "tests/out/Main.dll"
+ ],
+ "interface": {
+  "kind": "stdio",
+  "compare": "tokens",
+  "checker": null,
+  "limits": {
+   "time_ms": 1500,
+   "memory_mb": 256
+  }
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "stdin": "3 2\n1 3\n2 3\n4 4\n",
+   "expected": {
+    "stdout": "6\n5\n5\n"
+   }
+  }
+ ],
+ "time_factor": 3.0
+}

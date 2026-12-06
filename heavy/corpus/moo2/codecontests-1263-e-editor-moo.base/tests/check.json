@@ -1,0 +1,48 @@
+{
+  "build": [],
+  "canary": "sprint-corpus-05220c35-9894-4af6-97eb-83934d4b2847",
+  "cases": [
+    {
+      "expected": {
+        "stdout": "-1 -1 1 1 -1 -1 1 1 1 -1 1 "
+      },
+      "id": "p001",
+      "stdin": "11\n(R)R(R)Ra)c\n"
+    },
+    {
+      "expected": {
+        "stdout": "-1 -1 -1 -1 -1 -1 1 1 -1 -1 2 "
+      },
+      "id": "p002",
+      "stdin": "11\n(RaRbR)L)L(\n"
+    }
+  ],
+  "env": {},
+  "interface": {
+    "checker": null,
+    "compare": "tokens",
+    "kind": "stdio",
+    "limits": {
+      "memory_mb": 256,
+      "time_ms": 1000
+    }
+  },
+  "language": "moo",
+  "run": [
+    "moo",
+    "main.moo",
+    "-a"
+  ],
+  "stdin_via": "moo-vararg",
+  "time_factor": 10.0,
+  "toolchain": [
+    {
+      "cmd": [
+        "moo",
+        "--version"
+      ],
+      "min": "1.3",
+      "pattern": "(\\d+\\.\\d+(?:\\.\\d+)?)"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1515G",
+ "language": "scala",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1515-g-phoenix-and-odometers"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1515-g-phoenix-and-odometers"
+ ]
+}
