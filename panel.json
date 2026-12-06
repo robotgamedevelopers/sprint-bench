@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "aa3948aeed3a99dd16827ff12f4e3a9493a48576f2c3c951c880146ac0d2c0d2",
+ "digest": "8bf02f4365dac308a5d975832767462a4303d2606cd64ee59b6071cfdd74b738",
  "version": "tier500",
  "scoring_sha256": "28407590591e3ae69ba55a7aed36f1a7a6252743f37de9a5dab0173d20f34897",
  "cards": [
@@ -5435,6 +5435,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/moo2/sprint-math-cyclic-spectrum-identifiability-moo",
+   "slot": "sprint-math-cyclic-spectrum-identifiability-moo",
+   "base": "a490eb2a4d9aeb39915c1e8d889377cefa36f394",
+   "revision": 1,
+   "brief_sha256": "a038cf0d6d2e2bc6b8f6fef89b40bb0e472ad1a039cc485652219b2b5d57dd7b",
+   "cases_sha256": "48baac9756fafe8a26506f1dea8cd6aea9bfbe6622208fdf6754d69cae2929fd",
+   "pinned_cases_sha256": "48baac9756fafe8a26506f1dea8cd6aea9bfbe6622208fdf6754d69cae2929fd",
+   "base_files_sha256": "e85b5deb14af59bf6acf73c1e82dfb877821b2dfeb6f6c8e30cd55759d420941",
+   "owned": "solution.moo",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
    "card": "corpus/moo2/sprint-math-matching-barrier-moo",
    "slot": "sprint-math-matching-barrier-moo",
    "base": "03281b143474a32130cdd5ca17f47a40d979e46c",
@@ -7705,6 +7718,19 @@
    "cases_sha256": "32bd55d129069f06d73d5411af31e4cb8646c721244e8e0795ac82cc2bad3421",
    "pinned_cases_sha256": "32bd55d129069f06d73d5411af31e4cb8646c721244e8e0795ac82cc2bad3421",
    "base_files_sha256": "da3a165fb72b7559f122617aa3142d50f5494b2b312ff8cf0acf23e8bb6ea693",
+   "owned": "main.scala",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
+   "card": "corpus/scala/sprint-original-orientation-prefix-scala",
+   "slot": "sprint-original-orientation-prefix-scala",
+   "base": "ca07ae73ac62ddb7062e24e59e061ff3e4cb31b2",
+   "revision": 1,
+   "brief_sha256": "17c9e63b51483713eaaf7db47bf0d9325bf8c76bdd94dc996288a9300ccdccee",
+   "cases_sha256": "5bd953e8e6f967a8eb361d63eac075f7adbb2321f8e5ac97569c445f543b9ea4",
+   "pinned_cases_sha256": "5bd953e8e6f967a8eb361d63eac075f7adbb2321f8e5ac97569c445f543b9ea4",
+   "base_files_sha256": "697ef0f48dd0d870dd0c846f1d4919669b981e7c4bf3b9acce43870abf133434",
    "owned": "main.scala",
    "family": "corpus",
    "catalog": "beyond"
