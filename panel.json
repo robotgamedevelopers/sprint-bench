@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "c5d92b6511198ec9b61f98baf71d3354a1eda26ffc7a70fd71c103a97517afe4",
+ "digest": "ad9122f8ab97be51c2e84d5eebfc8fdc70ec089aef16092750f5332a8da3e2df",
  "version": "tier500",
  "scoring_sha256": "28407590591e3ae69ba55a7aed36f1a7a6252743f37de9a5dab0173d20f34897",
  "cards": [
@@ -3844,6 +3844,19 @@
    "cases_sha256": "52f24954c92e25e562f80ec81a1588d3fd0f47d7cffbe146202b7e3623fa3389",
    "pinned_cases_sha256": "52f24954c92e25e562f80ec81a1588d3fd0f47d7cffbe146202b7e3623fa3389",
    "base_files_sha256": "99b26b792e599d07b8ebb97773584f4e21ac81a217c16649dcbc7e3fdaf90d91",
+   "owned": "main.js",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
+   "card": "corpus/js2/sprint-original-orientation-prefix-js",
+   "slot": "sprint-original-orientation-prefix-js",
+   "base": "f0ad6edace0fbcb3ef49deea7c295af6d8404ec5",
+   "revision": 1,
+   "brief_sha256": "b4a3eadb38fb2342a7fc854ffe067bd330e04d84fcfe89ec0244cadbeb8a5b85",
+   "cases_sha256": "4cc37722280f406f6bbd1521a3b5fdbacae2ebc279d188b8d17fff8fdf12f759",
+   "pinned_cases_sha256": "4cc37722280f406f6bbd1521a3b5fdbacae2ebc279d188b8d17fff8fdf12f759",
+   "base_files_sha256": "1558189379254341866da1b551ad85acea404fb243bd3a3bc4027c71374d63ec",
    "owned": "main.js",
    "family": "corpus",
    "catalog": "beyond"
@@ -8707,6 +8720,19 @@
    "pinned_cases_sha256": "18b94d5eddde233412dcd25c5a4971c59ff551720a4c8bbc05204095457c6ba6",
    "base_files_sha256": "a27d5063320e28c35717fd93c64aa20ed2f06c6e45364a382806cd6467366c74",
    "owned": "main.zig",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
+   "card": "corpus/zig/stella-bottleneck-shipment-zig",
+   "slot": "stella-bottleneck-shipment-zig",
+   "base": "61867bce053ae843a06284733efa0f06b2261558",
+   "revision": 1,
+   "brief_sha256": "f673b791e78df920aa56d75c7e860ea48f05fc75e5dcc4ebeef72a4b821c32c2",
+   "cases_sha256": "0834a7ed87001eecb7e5d5ff57a9b7670dd1b62dec83791687a474f297e86f46",
+   "pinned_cases_sha256": "0834a7ed87001eecb7e5d5ff57a9b7670dd1b62dec83791687a474f297e86f46",
+   "base_files_sha256": "852d210eebdf4a388ada439e7141156f3ab8f66218c456a313840ae994ea71bd",
+   "owned": "solution.zig",
    "family": "corpus",
    "catalog": "beyond"
   },
