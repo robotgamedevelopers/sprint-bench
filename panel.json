@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "acd496023c75b98558c1f139786481429590787dafa23b49bcbf5156e1bae986",
+ "digest": "7b9e8bd07a8441d8144ea9198d5a0636af7ffffca47b7c9fed5ecc0c12563b66",
  "version": "tier500",
  "scoring_sha256": "b2b0b3dc42f5ba4a409759f7c795de8b518ba309b20f521df0df95b4b1514997",
  "cards": [
@@ -2495,6 +2495,19 @@
    "owned": "solution.goose",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/goose2/sprint-math-cyclic-spectrum-identifiability-goose",
+   "slot": "sprint-math-cyclic-spectrum-identifiability-goose",
+   "base": "18a89b452370dc1890caecf31fa6877cb339f910",
+   "revision": 1,
+   "brief_sha256": "2aca1eb19b29f24fba04a134b6902a0d109dffd7e9d4122e095def8ac37226fd",
+   "cases_sha256": "21cb2843614e3fa826c028c7c55fe93340f898dec3a56d5934a5689d2a1b14d0",
+   "pinned_cases_sha256": "21cb2843614e3fa826c028c7c55fe93340f898dec3a56d5934a5689d2a1b14d0",
+   "base_files_sha256": "fd8a68d24b0abc885742197fe187deeea699555094a4692f6d8034b0cb056f77",
+   "owned": "solution.goose",
+   "family": "corpus",
+   "catalog": "beyond"
   },
   {
    "card": "corpus/goose2/sprint-math-matching-barrier-goose",
@@ -7459,6 +7472,19 @@
    "pinned_cases_sha256": "ec5df11ef9df0ffdda0085c7609318f1ba303ca4de9a27fa6d944696e12421f7",
    "base_files_sha256": "ab3403f8056f4808bff909b0c3f8108decff2ede08ce7ea5b71b9f3be12517cb",
    "owned": "Solution.scala",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
+   "card": "corpus/scala/sprint-original-coupled-lift-scala",
+   "slot": "sprint-original-coupled-lift-scala",
+   "base": "0eef75835b7dcf8d19881eaa79882392cce19e7d",
+   "revision": 1,
+   "brief_sha256": "fc76e9809428795abd8116d1e2b574828e13c4164a680db7afe87c8c62f84e88",
+   "cases_sha256": "32bd55d129069f06d73d5411af31e4cb8646c721244e8e0795ac82cc2bad3421",
+   "pinned_cases_sha256": "32bd55d129069f06d73d5411af31e4cb8646c721244e8e0795ac82cc2bad3421",
+   "base_files_sha256": "da3a165fb72b7559f122617aa3142d50f5494b2b312ff8cf0acf23e8bb6ea693",
+   "owned": "main.scala",
    "family": "corpus",
    "catalog": "beyond"
   },
