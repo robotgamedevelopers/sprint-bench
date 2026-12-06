@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:990-a-commentary-boxes"
+ ],
+ "identity": "card-identity/1",
+ "language": "csharp",
+ "port_of": "codeforces:990A@python#1",
+ "problem_key": "codeforces:990A",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/990-a-commentary-boxes"
+ ]
+}
