@@ -1,0 +1,416 @@
+{
+ "canary": "sprint-corpus-cd0b610d-3d04-435c-9636-7b6246930f43",
+ "language": "starlark",
+ "toolchain": [
+  {
+   "cmd": [
+    "go",
+    "env",
+    "GOVERSION"
+   ],
+   "min": "1.26",
+   "pattern": "go(\\d+\\.\\d+(?:\\.\\d+)?)"
+  }
+ ],
+ "env": {
+  "CGO_ENABLED": "0",
+  "GOTOOLCHAIN": "local",
+  "GOPROXY": "off",
+  "GOFLAGS": "-mod=vendor -buildvcs=false",
+  "GOWORK": "off",
+  "GOSUMDB": "off"
+ },
+ "build": [
+  [
+   "go",
+   "build",
+   "-C",
+   "tests/gate",
+   "-o",
+   "../gate.bin",
+   "."
+  ]
+ ],
+ "run": [
+  "tests/gate.bin",
+  "solution.star",
+  "tests/gate.calls"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "select_words",
+    "params": [
+     {
+      "name": "s",
+      "type": "string"
+     },
+     {
+      "name": "n",
+      "type": "int"
+     }
+    ],
+    "returns": "list<string>",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "select_words",
+   "args": [
+    "Mary had a little lamb",
+    4
+   ],
+   "expected": {
+    "value": [
+     "little"
+    ]
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "select_words",
+   "args": [
+    "Mary had a little lamb",
+    3
+   ],
+   "expected": {
+    "value": [
+     "Mary",
+     "lamb"
+    ]
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "select_words",
+   "args": [
+    "simple white space",
+    2
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "select_words",
+   "args": [
+    "Hello world",
+    4
+   ],
+   "expected": {
+    "value": [
+     "world"
+    ]
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "select_words",
+   "args": [
+    "Uncle sam",
+    3
+   ],
+   "expected": {
+    "value": [
+     "Uncle"
+    ]
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "select_words",
+   "args": [
+    "",
+    4
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "select_words",
+   "args": [
+    "a b c d e f",
+    1
+   ],
+   "expected": {
+    "value": [
+     "b",
+     "c",
+     "d",
+     "f"
+    ]
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "select_words",
+   "args": [
+    "",
+    1
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "select_words",
+   "args": [
+    "",
+    2
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "select_words",
+   "args": [
+    "",
+    5
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "select_words",
+   "args": [
+    "",
+    3
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "select_words",
+   "args": [
+    "",
+    9
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "select_words",
+   "args": [
+    "",
+    0
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "select_words",
+   "args": [
+    "",
+    6
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "select_words",
+   "args": [
+    "u",
+    3
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "select_words",
+   "args": [
+    "u",
+    2
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "select_words",
+   "args": [
+    "g",
+    2
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "select_words",
+   "args": [
+    "c",
+    9
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "select_words",
+   "args": [
+    "",
+    11
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "select_words",
+   "args": [
+    "r",
+    8
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "select_words",
+   "args": [
+    "gh",
+    0
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "select_words",
+   "args": [
+    "ab",
+    4
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "select_words",
+   "args": [
+    "ij",
+    9
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "select_words",
+   "args": [
+    "ef",
+    9
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "select_words",
+   "args": [
+    "cd",
+    7
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "select_words",
+   "args": [
+    "uu",
+    3
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "select_words",
+   "args": [
+    "dh",
+    6
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p027",
+   "fn": "select_words",
+   "args": [
+    "uu",
+    5
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p028",
+   "fn": "select_words",
+   "args": [
+    "ga",
+    7
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p029",
+   "fn": "select_words",
+   "args": [
+    "uu",
+    7
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p030",
+   "fn": "select_words",
+   "args": [
+    "e",
+    12
+   ],
+   "expected": {
+    "value": []
+   }
+  }
+ ]
+}

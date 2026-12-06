@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-expand-1000-intake",
- "digest": "06f84f766750284e0a84db93b6aa9691bf4380078d78b78573dbbb440ccd54a4",
+ "digest": "346f7641c15a61b664e8614896ed9a38b7f5c806280aeac5cd1472d965cb2f32",
  "version": "expand-1000-intake",
  "scoring_sha256": "485e4a9dab0a77cfaaf09d209eba68aac7d21cd12eb2147838488330ba0b053a",
  "cards": [
@@ -3563,6 +3563,19 @@
    "catalog": "ready"
   },
   {
+   "card": "corpus/starlark/humaneval-117-starlark",
+   "slot": "humaneval-117-starlark",
+   "base": "0525b55cce32892ed455e91108b1bb98e3b41d0e",
+   "revision": 1,
+   "brief_sha256": "ac3e53d8c30737a64aac4889d237606e1ba3c0b82f3831722e93a65cf743d2b6",
+   "cases_sha256": "f15e5e0fdd388379f9e5bea15b6ea13525d43026ee60c516c7e3bbe26ec44606",
+   "pinned_cases_sha256": "f15e5e0fdd388379f9e5bea15b6ea13525d43026ee60c516c7e3bbe26ec44606",
+   "base_files_sha256": "43a904129bf8f0e5cec33ab70621aca36ab56bfdd60a536fc0b40f5e5eae2f29",
+   "owned": "solution.star",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
    "card": "corpus/starlark/humaneval-155-starlark",
    "slot": "humaneval-155-starlark",
    "base": "819a271a8e39a69025f8520fbe6083f6bf4497e7",
@@ -3571,6 +3584,45 @@
    "cases_sha256": "5a3ab8460108b3a8b712fd6019c0351c63f432795ad23c7f2798fb2e6b6d202e",
    "pinned_cases_sha256": "5a3ab8460108b3a8b712fd6019c0351c63f432795ad23c7f2798fb2e6b6d202e",
    "base_files_sha256": "f2473b3dcba505ba32e561117112251252d4ccf50ccacf1ee11a5b64a7bf1356",
+   "owned": "solution.star",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
+   "card": "corpus/starlark/humaneval-159-starlark",
+   "slot": "humaneval-159-starlark",
+   "base": "95c6146b15074aadfdcdfe70347452d0307637a0",
+   "revision": 1,
+   "brief_sha256": "00979d5e64348695d9f12f20ff90889744a1fb2e8d649919006c3552a03192eb",
+   "cases_sha256": "ca14c402f582cbccce614919de53ee1fa528745e55c66537c1f4d7b158e50839",
+   "pinned_cases_sha256": "ca14c402f582cbccce614919de53ee1fa528745e55c66537c1f4d7b158e50839",
+   "base_files_sha256": "481c37bb877e44f65073d4677d6c7fd3fa87cd19a1820b9dde88ef68390bc7a6",
+   "owned": "solution.star",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
+   "card": "corpus/starlark/mbpp-308-starlark",
+   "slot": "mbpp-308-starlark",
+   "base": "d93376e5b7c6147b8f3fd6b26c257b3c2518e2ff",
+   "revision": 1,
+   "brief_sha256": "51e248a20cf7faf4c3817a4a805281a20fdf8e9029a16633ab33769b6e6c4a60",
+   "cases_sha256": "992ce9323c7c755dab27132ad8b14b4193084f07780fc2f5fffdadc716c26d26",
+   "pinned_cases_sha256": "992ce9323c7c755dab27132ad8b14b4193084f07780fc2f5fffdadc716c26d26",
+   "base_files_sha256": "4e15ff94b3c37fead13163b00e4368fd04a84ad3211acd68c51abb5687f502d8",
+   "owned": "solution.star",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
+   "card": "corpus/starlark/mbpp-56-starlark",
+   "slot": "mbpp-56-starlark",
+   "base": "cbd37ca1b9b7c6d6bb151f59567bdfb8af0137b1",
+   "revision": 1,
+   "brief_sha256": "73c98cfd6053f9c1a26c9b2ff1cbd3a2fc24dbb3cd6a81dcf353a7b22ea9d403",
+   "cases_sha256": "a30f52f04a4d1634fde84a7bec8c15f562fd7040527ddf9ec85ac4aeacaa5b16",
+   "pinned_cases_sha256": "a30f52f04a4d1634fde84a7bec8c15f562fd7040527ddf9ec85ac4aeacaa5b16",
+   "base_files_sha256": "cde2d4fc8d0e336fda6b5822f6bb4854e8c5995729b25910086b47bbc9cc47e5",
    "owned": "solution.star",
    "family": "corpus",
    "catalog": "ready"
