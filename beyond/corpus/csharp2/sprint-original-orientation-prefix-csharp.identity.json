@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "sprint-original:orientation-prefix"
+ ],
+ "identity": "card-identity/1",
+ "language": "csharp",
+ "port_of": null,
+ "problem_key": "content-v1:20ec31813e4967c6ee0fa54e63debad3ebf70d02034f5f30915fbc1383702be3",
+ "revision": 1,
+ "source_ids": [
+  "sprint-original/orientation-prefix"
+ ]
+}

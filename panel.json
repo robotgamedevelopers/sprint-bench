@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "3273700836424b2a36e1b22d01e71575210cef0f1cec7553e502de04bb445e22",
+ "digest": "e1fda9bb9d42ff2ca05a0e2636b0cb25b703c7b3a2afa11ae3a366966dd16ee8",
  "version": "tier500",
  "scoring_sha256": "b2b0b3dc42f5ba4a409759f7c795de8b518ba309b20f521df0df95b4b1514997",
  "cards": [
@@ -1153,6 +1153,19 @@
    "cases_sha256": "eda242139b36f104ca40c71cc845ddd2c303e71647dcffb9c2be989e2c2b2294",
    "pinned_cases_sha256": "eda242139b36f104ca40c71cc845ddd2c303e71647dcffb9c2be989e2c2b2294",
    "base_files_sha256": "cc0d5f4da488e039c8b57e83de0174e79019b765e6d599006122ee5bb9f26fa3",
+   "owned": "Program.cs",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
+   "card": "corpus/csharp2/sprint-original-orientation-prefix-csharp",
+   "slot": "sprint-original-orientation-prefix-csharp",
+   "base": "4176feace87aed850d726c6acdbbfb81b0c83e9b",
+   "revision": 1,
+   "brief_sha256": "c4cc9921881ed030d09714f8fb3f5cd7abbf8e9d947abfcba3550a7c7c45fb59",
+   "cases_sha256": "27b938e093f2719a2cbe70f22f888626018c7ed44e5f98a5fd20001858391889",
+   "pinned_cases_sha256": "27b938e093f2719a2cbe70f22f888626018c7ed44e5f98a5fd20001858391889",
+   "base_files_sha256": "80c34c4086ee967e39943498f041350f97a813a84f03eb36da7e2f732007d6a7",
    "owned": "Program.cs",
    "family": "corpus",
    "catalog": "beyond"
@@ -4122,6 +4135,19 @@
    "catalog": "beyond"
   },
   {
+   "card": "corpus/lobster2/sprint-original-orientation-prefix-lobster",
+   "slot": "sprint-original-orientation-prefix-lobster",
+   "base": "a6a36f83e200a258fcff7a1ce4b9ae031ea17b17",
+   "revision": 1,
+   "brief_sha256": "0dd812722fa8f97aa3077e44e2eeb115c1dcc4b82e51d15e20749be903df5166",
+   "cases_sha256": "db407447c1857200ea799cbd5e274c35fbecd737d0e0b65399607055b743016d",
+   "pinned_cases_sha256": "db407447c1857200ea799cbd5e274c35fbecd737d0e0b65399607055b743016d",
+   "base_files_sha256": "19685c631c4a24c379df752f1375a5de53f87dd55b865e219a5e9535e1c61532",
+   "owned": "main.lobster",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
    "card": "corpus/lobster2/stella-bottleneck-shipment-lobster",
    "slot": "stella-bottleneck-shipment-lobster",
    "base": "8056e8088c6ba9bb7e72c3e74a5f58659405d0ec",
@@ -4572,6 +4598,19 @@
    "cases_sha256": "282ce900da6873865d3d824804670435170601c97ccb71cb0d841f351d9f31c3",
    "pinned_cases_sha256": "282ce900da6873865d3d824804670435170601c97ccb71cb0d841f351d9f31c3",
    "base_files_sha256": "7f6049fa041958ce30c7da10e4e38ca02d989da93940d9c60cac5668c764a765",
+   "owned": "main.lua",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
+   "card": "corpus/lua2/sprint-original-orientation-prefix-lua",
+   "slot": "sprint-original-orientation-prefix-lua",
+   "base": "2d8a764c47ee0700553a2a4014b220a17c506443",
+   "revision": 1,
+   "brief_sha256": "e8d88a3eb0d5248743d6327d939f7795b55b23c08887015643f9fc9cae7b245d",
+   "cases_sha256": "347830e7f88a9f5e4b09b006e16de14731e68855bcf1afd47dea2d6e580c1303",
+   "pinned_cases_sha256": "347830e7f88a9f5e4b09b006e16de14731e68855bcf1afd47dea2d6e580c1303",
+   "base_files_sha256": "d8ba460eb90f9c1e0020ac15db1ab72bd233ca4deb5ab3b2ea704ad23f22d131",
    "owned": "main.lua",
    "family": "corpus",
    "catalog": "beyond"
@@ -6902,6 +6941,19 @@
    "owned": "main.star",
    "family": "corpus",
    "catalog": "frontier"
+  },
+  {
+   "card": "corpus/starlark/codecontests-1353-f-decreasing-heights-starlark",
+   "slot": "codecontests-1353-f-decreasing-heights-starlark",
+   "base": "3be8b2770ec31e72c754cd56fb2d801de5bb97df",
+   "revision": 1,
+   "brief_sha256": "90e1f2f2aa063e6f604aa80f16581617f88f9269ce39ba89374cb39006dabc7b",
+   "cases_sha256": "79fa59a86651b8dbcaf8885a8062f52682c97d84d88134777f6adc06e6b70e22",
+   "pinned_cases_sha256": "79fa59a86651b8dbcaf8885a8062f52682c97d84d88134777f6adc06e6b70e22",
+   "base_files_sha256": "43d27597433756076a2e4d3ec0d922d65eb82a100ba9482b5c1cd1548b7366ca",
+   "owned": "main.star",
+   "family": "corpus",
+   "catalog": "heavy"
   },
   {
    "card": "corpus/starlark/codecontests-1370-e-binary-subsequence-rotation-starlark",
