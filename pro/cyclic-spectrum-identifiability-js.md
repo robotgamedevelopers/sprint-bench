@@ -1,23 +1,3 @@
----
-family: corpus
-slot: cyclic-spectrum-identifiability-js
-language: js2
-corpus_language: js
-revision: 1
-base: 63e6730ed66e30e259f17a88cff3fb90f3a04c26
-base_files_sha256: a76d6363a9690fc8c198e719e16212216338452158a849f3541e80c296117273
-cases_sha256: bb8f21170165d3d0d6a3f0ae9ec2a91aaf3a0630eeec272b928f83fe447dd211
-owned: solution.js
-licence: AGPL-3.0-or-later
-notice: extra/flash/corpus/js2/cyclic-spectrum-identifiability-js.base/NOTICE.md
----
-tier: beyond
-PATHS: solution.js
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=js2 source=sprint-math/cyclic-spectrum-identifiability kind=spec-impl
-
 # Identifiability from cyclic local measurements (JavaScript)
 
 ## The task
@@ -42,3 +22,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Original evaluation-only task, authored by Stella for the Sprint Bench contributors, 2026-12-06. Original wording, examples, oracle and references.
+
+[Full card](../extra/pro/corpus/js2/cyclic-spectrum-identifiability-js.md) · [Starter files](../extra/pro/corpus/js2/cyclic-spectrum-identifiability-js.base/)

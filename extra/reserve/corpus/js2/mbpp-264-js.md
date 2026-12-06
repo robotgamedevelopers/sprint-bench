@@ -9,7 +9,7 @@ base_files_sha256: 18004d28fa48f5602e0946438689f5ee81716441975ac5ccac0bb1750f27f
 cases_sha256: 6530b3e23bda329d9a0aa28f71f1caa51dc2640fe3df9a1b1b5163ac6d7c74bf
 owned: solution.js
 licence: Apache-2.0 AND CC-BY-4.0
-notice: extra/pro/corpus/js2/mbpp-264-js.base/NOTICE.md
+notice: extra/reserve/corpus/js2/mbpp-264-js.base/NOTICE.md
 ---
 tier: flash
 PATHS: solution.js

@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-inky-first-flash-deadlines",
- "digest": "b9ff3d841684f28668d44a9bcde74bad4028c0622c9b81fa9a91008985999321",
+ "digest": "4ab9ccb338b1ec0400ecf9e40b91200d374ae9d9223f8fc5db3a9c63dc263c12",
  "version": "inky-first-flash-deadlines",
  "scoring_sha256": "db227b4ed603a0948ba5c4f0c0955045dd2f1b54607f1d298379cae126c81bd8",
  "cards": [
@@ -10853,7 +10853,7 @@
    "base_files_sha256": "8e88e222a8c0eb1432759b6fb791858cfa752026b482a71e0b9c849a23dbd71b",
    "owned": "main.js",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/js2/codenet-p00017-js",
@@ -11139,7 +11139,7 @@
    "base_files_sha256": "a76d6363a9690fc8c198e719e16212216338452158a849f3541e80c296117273",
    "owned": "solution.js",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/js2/ex-basics-monitor-rush-js",
@@ -11542,7 +11542,7 @@
    "base_files_sha256": "18004d28fa48f5602e0946438689f5ee81716441975ac5ccac0bb1750f27f738",
    "owned": "solution.js",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/js2/mbpp-283-js",
@@ -11672,7 +11672,7 @@
    "base_files_sha256": "293ac8a478b47b3525ab18c6766623490cf256ba83e7d1ad77f8d635563844e7",
    "owned": "solution.js",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/js2/mbpp-458-js",

@@ -1,23 +1,3 @@
----
-family: corpus
-slot: codecontests-988-f-rain-and-umbrellas-js
-language: js2
-corpus_language: js
-revision: 1
-base: 1ded82348d9ea0b08ff3d75e5e6b24e007663c73
-base_files_sha256: 8e88e222a8c0eb1432759b6fb791858cfa752026b482a71e0b9c849a23dbd71b
-cases_sha256: 11e82b581c71dcd364791ed772328a33c95ce8ec1d5e1269ba98c5adf7332d20
-owned: main.js
-licence: CC-BY-4.0
-notice: extra/flash/corpus/js2/codecontests-988-f-rain-and-umbrellas-js.base/NOTICE.md
----
-tier: heavy
-PATHS: main.js
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=js2 source=codecontests/988-f-rain-and-umbrellas kind=spec-impl
-
 # Rain and Umbrellas (JavaScript)
 
 ## The task
@@ -111,3 +91,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 988_F. Rain and Umbrellas` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/988/F), via codeforces-or-description2code.); see `NOTICE.md`.
+
+[Full card](../extra/pro/corpus/js2/codecontests-988-f-rain-and-umbrellas-js.md) · [Starter files](../extra/pro/corpus/js2/codecontests-988-f-rain-and-umbrellas-js.base/)
