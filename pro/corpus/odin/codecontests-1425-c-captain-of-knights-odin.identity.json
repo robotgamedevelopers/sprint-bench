@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1425-c-captain-of-knights"
+ ],
+ "identity": "card-identity/1",
+ "language": "odin",
+ "port_of": null,
+ "problem_key": "codeforces:1425C",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1425-c-captain-of-knights"
+ ]
+}

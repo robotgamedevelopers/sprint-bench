@@ -1,0 +1,65 @@
+{
+ "canary": "sprint-corpus-36ab4cde-bd1f-43ad-938a-f3a3dc9f46f0",
+ "language": "zig",
+ "toolchain": [
+  {
+   "cmd": [
+    "zig",
+    "version"
+   ],
+   "pattern": "(\\d+\\.\\d+(?:\\.\\d+)?)",
+   "min": "0.17.1"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "zig",
+   "build-exe",
+   "main.zig",
+   "-O",
+   "ReleaseSafe",
+   "--cache-dir",
+   "tests/zig-cache",
+   "--global-cache-dir",
+   "tests/zig-global",
+   "-femit-bin=tests/main.bin"
+  ]
+ ],
+ "run": [
+  "tests/main.bin"
+ ],
+ "interface": {
+  "kind": "stdio",
+  "compare": "tokens",
+  "checker": null,
+  "limits": {
+   "time_ms": 4000,
+   "memory_mb": 512
+  }
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "stdin": "a.ba.b.\nabb\n",
+   "expected": {
+    "stdout": "2"
+   }
+  },
+  {
+   "id": "p002",
+   "stdin": ".bbac..a.c.cd\nbacd\n",
+   "expected": {
+    "stdout": "3"
+   }
+  },
+  {
+   "id": "p003",
+   "stdin": "c..code..c...o.d.de\ncode\n",
+   "expected": {
+    "stdout": "3"
+   }
+  }
+ ],
+ "time_factor": 1.0
+}

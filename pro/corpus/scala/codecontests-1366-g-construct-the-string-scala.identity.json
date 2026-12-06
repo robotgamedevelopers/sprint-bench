@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1366G",
+ "language": "scala",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1366-g-construct-the-string"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1366-g-construct-the-string"
+ ]
+}

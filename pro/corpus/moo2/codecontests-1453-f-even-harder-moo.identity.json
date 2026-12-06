@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1453-f-even-harder"
+ ],
+ "identity": "card-identity/1",
+ "language": "moo",
+ "port_of": null,
+ "problem_key": "codeforces:1453F",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1453-f-even-harder"
+ ]
+}

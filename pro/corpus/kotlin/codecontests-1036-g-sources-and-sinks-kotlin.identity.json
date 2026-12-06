@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1036G",
+ "language": "kotlin",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1036-g-sources-and-sinks"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1036-g-sources-and-sinks"
+ ]
+}
