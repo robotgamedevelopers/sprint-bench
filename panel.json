@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "13502bf5010a0fbf669513df18e754977bbb9f636f29ef9c7b3d5e9292c1de05",
+ "digest": "4862ad5975851390574e7403db33aaaccbb11ba552c15bd63957a5fc8a104ef9",
  "version": "flash-pro-candidates",
  "scoring_sha256": "2a991dd91864fd13cd410087f4c20d4bc1b98596f6afc2e6acfe95df6b7bd69b",
  "cards": [
@@ -10749,7 +10749,7 @@
    "base_files_sha256": "fbaa72020d4c91dd6a8bf22b993ac9390a0bcc8ffad428bffe9836b9426ae83a",
    "owned": "Solution.kt",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/kotlin/mbpp-90-kotlin",
@@ -18900,7 +18900,7 @@
    "base_files_sha256": "f9baaa9811621b76b3f17f1726db25edf1cd60f9fafbc676f04d14a9c7bde1aa",
    "owned": "Solution.scala",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/scala/mbpp-622-scala",

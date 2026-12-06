@@ -9,7 +9,7 @@ base_files_sha256: fbaa72020d4c91dd6a8bf22b993ac9390a0bcc8ffad428bffe9836b9426ae
 cases_sha256: 2b7b97a46d486217b5b295b7bf34b8c6f8088b011bd984993657dc1cbc3b83c9
 owned: Solution.kt
 licence: Apache-2.0 AND CC-BY-4.0
-notice: pro/corpus/kotlin/mbpp-794-kotlin.base/NOTICE.md
+notice: extra/corpus/kotlin/mbpp-794-kotlin.base/NOTICE.md
 ---
 tier: flash
 PATHS: Solution.kt
