@@ -1,0 +1,97 @@
+{
+ "canary": "sprint-corpus-2b39a535-828a-4a89-9323-86e626450d32",
+ "language": "gdscript",
+ "toolchain": [
+  {
+   "cmd": [
+    "godot",
+    "--version"
+   ],
+   "min": "4.7.2"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "python3",
+   "-I",
+   "-B",
+   "tests/run_godot.py",
+   "--check-only",
+   "res://solution.gd"
+  ]
+ ],
+ "run": [
+  "python3",
+  "-I",
+  "-B",
+  "tests/run_godot.py",
+  "res://tests/gate_driver.gd"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "road_network",
+    "params": [
+     {
+      "name": "communities",
+      "type": "list<string>"
+     }
+    ],
+    "returns": "list<int>",
+    "checker": {
+     "language": "python",
+     "path": "private/checkers/codecontests/1054-g-new-road-network.py",
+     "export_safe": true
+    },
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "pub-0",
+   "fn": "road_network",
+   "args": [
+    [
+     "0011",
+     "1110",
+     "0111"
+    ]
+   ],
+   "expected": {
+    "value": [
+     0,
+     1,
+     1,
+     2,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "pub-1",
+   "fn": "road_network",
+   "args": [
+    [
+     "011",
+     "101",
+     "110"
+    ]
+   ],
+   "expected": {
+    "value": [
+     -1
+    ]
+   }
+  }
+ ],
+ "function_checkers": {
+  "road_network": {
+   "sha256": "20828707e4fccee01d9949e6ba1d35a83345c2d0e17848f3b4d06cb43ccf901b",
+   "source": "\"\"\"Check any returned tree by counting the tree edges internal to each community.\"\"\"\nimport json,sys\ndef check(args,expected,actual):\n    actual=actual.get(\"value\") if isinstance(actual,dict) else None\n    rows=args[0];n=len(rows[0])\n    if isinstance(actual,list) and len(actual)==1 and type(actual[0]) is int and actual[0]==-1:return expected['value']==[-1]\n    if not isinstance(actual,list) or len(actual)!=2*(n-1) or any(type(x)!=int or x<0 or x>=n for x in actual):return False\n    roots=list(range(n))\n    def root(v):\n        while roots[v]!=v:roots[v]=roots[roots[v]];v=roots[v]\n        return v\n    ed=list(zip(actual[::2],actual[1::2]))\n    for u,v in ed:\n        a,b=root(u),root(v)\n        if a==b:return False\n        roots[a]=b\n    # With n−1 acyclic edges this is a tree. An induced forest on s vertices is\n    # connected precisely when it has s−1 edges.\n    return all(sum(row[u]=='1' and row[v]=='1' for u,v in ed)==row.count('1')-1 for row in rows)\nif __name__=='__main__':\n    args,expected,actual=[json.load(open(p)) for p in sys.argv[1:4]]\n    sys.exit(0 if check(args,expected,actual) else 1)\n\n"
+  }
+ }
+}

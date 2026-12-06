@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:712-d-memory-and-scores"
+ ],
+ "identity": "card-identity/1",
+ "language": "python",
+ "port_of": null,
+ "problem_key": "codeforces:712D",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/712-d-memory-and-scores"
+ ]
+}

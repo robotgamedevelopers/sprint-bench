@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:774-e-big-number-and-remainder"
+ ],
+ "identity": "card-identity/1",
+ "language": "starlark",
+ "port_of": null,
+ "problem_key": "codeforces:774E",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/774-e-big-number-and-remainder"
+ ]
+}

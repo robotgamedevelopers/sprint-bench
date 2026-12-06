@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "f4dd7ba576030de49f7a9097ba486175edf5e4915b4d046daf7e4bc46da22a18",
+ "digest": "d43b5ea53199ef9cb690811bb8fba37dcdfa29dcb3a42c0802892642c0ada3ed",
  "version": "flash-pro-candidates",
  "scoring_sha256": "2a991dd91864fd13cd410087f4c20d4bc1b98596f6afc2e6acfe95df6b7bd69b",
  "cards": [
@@ -3082,6 +3082,19 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/gdscript/codecontests-1054-g-new-road-network-gdscript",
+   "slot": "codecontests-1054-g-new-road-network-gdscript",
+   "base": "086966e8453bc4cb14dd42820ff561fb88291482",
+   "revision": 1,
+   "brief_sha256": "d11fb8eaea3ceb9890d45b35844417677271e276a8cc93bf2b5ad23d4dcabd81",
+   "cases_sha256": "b24d3bd92203e37bce256900f7e41f027caf862cf945cd71405030a60583b8c6",
+   "pinned_cases_sha256": "b24d3bd92203e37bce256900f7e41f027caf862cf945cd71405030a60583b8c6",
+   "base_files_sha256": "5ec11b0108ef204c5773bb7b4da67b9dd323f1aeb0186ea082711ea4b7059a06",
+   "owned": "solution.gd",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/gdscript/codecontests-1054-h-epic-convolution-gdscript",
    "slot": "codecontests-1054-h-epic-convolution-gdscript",
    "base": "2779e35587fd9c1beed37603da9aae82ae8912cc",
@@ -5873,6 +5886,19 @@
    "pinned_cases_sha256": "6d781d7e67d31dd2a2965015847998963df65ddcd90a7155f8acb9ab86a9223a",
    "base_files_sha256": "2a6113eed66ecd509b9082b8a20992826e3dbec124b643baa20bc3253503fd81",
    "owned": "main.goose",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/goose2/codecontests-1054-g-new-road-network-goose",
+   "slot": "codecontests-1054-g-new-road-network-goose",
+   "base": "e24f24a1a5b06280ce53ca2375c6a04ddbcf3187",
+   "revision": 1,
+   "brief_sha256": "763dcf5cb772962ee4a548e88c4f48c84dba01ee11040470c70c35d5c35b194d",
+   "cases_sha256": "97320fe6783759471b3f59a2e560a099008e35cc3bbbf8218b83619fa7862539",
+   "pinned_cases_sha256": "97320fe6783759471b3f59a2e560a099008e35cc3bbbf8218b83619fa7862539",
+   "base_files_sha256": "24fb2de120ad601f9fcec89211a661211e9642f141ef43f594f8f5227e5252b4",
+   "owned": "solution.goose",
    "family": "corpus",
    "catalog": "pro"
   },
@@ -15861,6 +15887,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/python2/codecontests-712-d-memory-and-scores-python",
+   "slot": "codecontests-712-d-memory-and-scores-python",
+   "base": "5e68a9f3aa951526eb6f38266ae173d2383921ee",
+   "revision": 1,
+   "brief_sha256": "4670d2cc51ebb007581d5987fdec2acb3ef3239616b27f5055ff27f6b91f3a43",
+   "cases_sha256": "fff852f46641712a06332bdaa3265bd5b44498234f9767e169926f5bac9e30b6",
+   "pinned_cases_sha256": "fff852f46641712a06332bdaa3265bd5b44498234f9767e169926f5bac9e30b6",
+   "base_files_sha256": "6242e95d766e34908210cd6f76dc33aeace80d9b12509824f957ddcd9d08e538",
+   "owned": "main.py",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/python2/codecontests-714-e-sonya-and-problem-wihtout-a-legend-python",
    "slot": "codecontests-714-e-sonya-and-problem-wihtout-a-legend-python",
    "base": "c758af154df97c1dfb02af6042af25d73c601f97",
@@ -15869,6 +15908,19 @@
    "cases_sha256": "c6a899f9d9713606d4f982996da81214b35cface139187c4bbf996c93e107975",
    "pinned_cases_sha256": "c6a899f9d9713606d4f982996da81214b35cface139187c4bbf996c93e107975",
    "base_files_sha256": "9c7989896b980a26610369904f843aad8e79554774db9246c9cb71cf162ffa44",
+   "owned": "main.py",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/python2/codecontests-774-e-big-number-and-remainder-python",
+   "slot": "codecontests-774-e-big-number-and-remainder-python",
+   "base": "195b055754ab6b739ac361686d28857946bd9842",
+   "revision": 1,
+   "brief_sha256": "6ea3cda426ba5b2b2f97f9c71a309c680a83764a536fb02bb0ca467d0ee7deb4",
+   "cases_sha256": "73e38f402f636afb84546530f012a9ec5f5f6dc90b3f811555ef6d0a01ec2867",
+   "pinned_cases_sha256": "73e38f402f636afb84546530f012a9ec5f5f6dc90b3f811555ef6d0a01ec2867",
+   "base_files_sha256": "d7c423ce0ff3fb4a442090d7e23e5d5da414623f03c362ff4d932508832f6ef9",
    "owned": "main.py",
    "family": "corpus",
    "catalog": "pro"
@@ -15934,6 +15986,19 @@
    "cases_sha256": "bba0f297406bf8e0dcb03636ec914d12d77741b5f35b0201819e483fd8f48188",
    "pinned_cases_sha256": "bba0f297406bf8e0dcb03636ec914d12d77741b5f35b0201819e483fd8f48188",
    "base_files_sha256": "ca5730adc4eed21d222386b759e474049db6692ab594a8d141ebc347190001d9",
+   "owned": "main.py",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/python2/codecontests-883-a-automatic-door-python",
+   "slot": "codecontests-883-a-automatic-door-python",
+   "base": "28fceed981ba801617cd98f9237179b0551baed4",
+   "revision": 1,
+   "brief_sha256": "9d51a33aa770bf9ab4a59bac44ef6519c0606f9cc0da7c63891f6911563b260c",
+   "cases_sha256": "29f6eeda9d36a894df96184ce4ab41e6c14e7fbee9848b6ef99dcef3229d2b05",
+   "pinned_cases_sha256": "29f6eeda9d36a894df96184ce4ab41e6c14e7fbee9848b6ef99dcef3229d2b05",
+   "base_files_sha256": "f750bbdd7233f773f47936aee3b43b182705e0baee963a005d4dea587ed20c2e",
    "owned": "main.py",
    "family": "corpus",
    "catalog": "pro"
@@ -19371,6 +19436,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/starlark/codecontests-306-c-white-black-and-white-again-starlark",
+   "slot": "codecontests-306-c-white-black-and-white-again-starlark",
+   "base": "40fdc939719ea74414264efee01c484c3a7bf4e6",
+   "revision": 1,
+   "brief_sha256": "64c02f4ee3ae030323168bbf132eb4be7aa26864895fb6a82479818e1df2b266",
+   "cases_sha256": "6aa97525bf05a310654ac528e86a26d600bacf42dc40bde822ce2898f88add78",
+   "pinned_cases_sha256": "6aa97525bf05a310654ac528e86a26d600bacf42dc40bde822ce2898f88add78",
+   "base_files_sha256": "a066804b25161db83500d1f48fa83a718903d7869ffa2a5c76ae34d7b591878a",
+   "owned": "main.star",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/starlark/codecontests-429-d-tricky-function-starlark",
    "slot": "codecontests-429-d-tricky-function-starlark",
    "base": "63903b695896f8b211dfd258633770dbabfb7a01",
@@ -19462,6 +19540,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/starlark/codecontests-774-e-big-number-and-remainder-starlark",
+   "slot": "codecontests-774-e-big-number-and-remainder-starlark",
+   "base": "7549239ceaefacc2743192329ed16185ac8794b1",
+   "revision": 1,
+   "brief_sha256": "1124bac1063a17d546210f9e722d3d47650dc58cb518ffd5094de7685a370121",
+   "cases_sha256": "84980d340feab5953b657d1afdc2ed7f9d8c3fcbe195bcaa74aad00e098242bc",
+   "pinned_cases_sha256": "84980d340feab5953b657d1afdc2ed7f9d8c3fcbe195bcaa74aad00e098242bc",
+   "base_files_sha256": "ba10a2822672865318b50024c5de6fbb15f8744dcdb15e75d6a6cd8a00d3fb3e",
+   "owned": "main.star",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/starlark/codecontests-794-e-choosing-carrot-starlark",
    "slot": "codecontests-794-e-choosing-carrot-starlark",
    "base": "52c7488ff4a42f024716461c66fcdcebf1eb3525",
@@ -19509,6 +19600,19 @@
    "cases_sha256": "e6af92ef9aa46cb29fa6f7cadffefe95afb5bc2e9b38ef60d1f5efd3a36ca58c",
    "pinned_cases_sha256": "e6af92ef9aa46cb29fa6f7cadffefe95afb5bc2e9b38ef60d1f5efd3a36ca58c",
    "base_files_sha256": "24dd3f44876fffe97423cb42e38a0743cc4d03aa786c19ea8d2b77687227ed8a",
+   "owned": "main.star",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/starlark/codecontests-883-a-automatic-door-starlark",
+   "slot": "codecontests-883-a-automatic-door-starlark",
+   "base": "f57f211d70218050c7c932ebb6912edb7a5a3dd0",
+   "revision": 1,
+   "brief_sha256": "06046c12654f3d33574ceaf665e81d973f49d86fad8368573f05a225a54e8fe4",
+   "cases_sha256": "74008c82dc56b1719a6c6332f2962226610f0d69874db880485fdf224de00370",
+   "pinned_cases_sha256": "74008c82dc56b1719a6c6332f2962226610f0d69874db880485fdf224de00370",
+   "base_files_sha256": "57a65151012761da8a1849375cbab8effe6dabd8e24fe493538f0803a2476f85",
    "owned": "main.star",
    "family": "corpus",
    "catalog": "pro"
