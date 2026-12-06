@@ -1,0 +1,6 @@
+# canary: sprint-corpus-e68159ed-d368-4cc2-9173-afb2c6313e5b
+f	certify_matching	0	list<int>	int	list<int>
+c	p000	0	[4,[0,1,1,2,2,3]]
+c	p001	0	[4,[0,1,0,2,0,3]]
+c	p002	0	[6,[0,1,1,2,0,2,0,3,0,4,0,5]]
+c	p003	0	[1,[]]
