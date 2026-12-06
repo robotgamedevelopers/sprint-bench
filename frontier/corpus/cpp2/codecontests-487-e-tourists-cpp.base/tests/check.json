@@ -1,0 +1,53 @@
+{
+ "canary": "sprint-corpus-acdb38ee-ce28-47ba-94c1-6ffacb944951",
+ "language": "cpp",
+ "toolchain": [
+  {
+   "cmd": [
+    "c++",
+    "--version"
+   ],
+   "pattern": "version (\\d+\\.\\d+(?:\\.\\d+)?)"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "c++",
+   "-std=c++20",
+   "-O2",
+   "-o",
+   "tests/main.bin",
+   "main.cpp"
+  ]
+ ],
+ "run": [
+  "tests/main.bin"
+ ],
+ "interface": {
+  "kind": "stdio",
+  "compare": "tokens",
+  "checker": null,
+  "limits": {
+   "time_ms": 2000,
+   "memory_mb": 256
+  }
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "stdin": "3 3 3\n1\n2\n3\n1 2\n2 3\n1 3\nA 2 3\nC 1 5\nA 2 3\n",
+   "expected": {
+    "stdout": "1\n2\n"
+   }
+  },
+  {
+   "id": "p002",
+   "stdin": "7 9 4\n1\n2\n3\n4\n5\n6\n7\n1 2\n2 5\n1 5\n2 3\n3 4\n2 4\n5 6\n6 7\n5 7\nA 2 3\nA 6 4\nA 6 7\nA 3 3\n",
+   "expected": {
+    "stdout": "2\n1\n5\n3\n"
+   }
+  }
+ ],
+ "time_factor": 1.0
+}
