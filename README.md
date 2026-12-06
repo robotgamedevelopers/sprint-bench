@@ -1,6 +1,8 @@
 # ![sprint bench](docs/sprint-bench.png)
 
-**How many coding tasks can your AI solve per hour?** Give it a batch of cards to work on in parallel. Each card is a self-contained task with tests that check the solution.
+**How many coding tasks can your AI solve per hour?** Give it a batch of cards to work on in parallel. Each card is a self-contained task with tests that check the solution. 
+
+Originally built to help optimize [inky](https://github.com/robotgamedevelopers/inky) and [nova-sprint](https://github.com/mas-bandwidth/nova-sprint).
 
 | Browse cards | Difficulty target |
 | --- | --- |
