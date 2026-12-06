@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "12c1c54d2aa399d47f6d78059e82925066af8a43d3e04f55a65fe254b76cd46c",
+ "digest": "29042117300dff0936515ea5f6e4c7ca30c4f78db1699030f478b38aec144144",
  "version": "flash-pro-candidates",
  "scoring_sha256": "2a991dd91864fd13cd410087f4c20d4bc1b98596f6afc2e6acfe95df6b7bd69b",
  "cards": [
@@ -14325,6 +14325,19 @@
    "owned": "main.py",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/python2/codecontests-1517-g-starry-night-camping-python",
+   "slot": "codecontests-1517-g-starry-night-camping-python",
+   "base": "94d63482fae25b30f8192bf0ed207166961a075e",
+   "revision": 1,
+   "brief_sha256": "83a0346ffcf36727d64473a2a5cd917351c479bf2d15bcd06b0a11bbeeebc668",
+   "cases_sha256": "6105c0649a472155ef9d2f8f68e943ae81ccce47f0b275216c044045de905229",
+   "pinned_cases_sha256": "6105c0649a472155ef9d2f8f68e943ae81ccce47f0b275216c044045de905229",
+   "base_files_sha256": "33a39da00c5e0b52d03c4c128b06397e4508c0efd997a4e90b708f696afdc156",
+   "owned": "main.py",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/python2/codecontests-1527-c-sequence-pair-weight-python",
