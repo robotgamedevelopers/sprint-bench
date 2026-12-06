@@ -16,7 +16,7 @@ Use `--tier pro` for Pro. Omit `--limit` to run the whole tier and set `--width`
 
 The tier folders hold candidates while we measure their difficulty. For Flash, Inky, DeepSeek v4.1, Haiku, Luna and Hydrogen must each solve every card promptly on an independent attempt. Pro requires a genuine Inky miss and passes from at least four of DeepSeek v4.1, Haiku, Luna, Hydrogen, Terra and Sonnet under comparable conditions. A broken grader or an interrupted run leaves the result open.
 
-Heavy, Frontier and Beyond are judged across a set of independently solvable cards. DeepSeek should miss some Heavy cards, Opus 5.5 or Sol should miss some Frontier cards, and Fable 5.2 or Astra 6.2 should miss some Beyond cards.
+Version 1.0.0 will ship when 1,000 Flash cards and 1,000 Pro cards meet these criteria.
 
 
 A public benchmark of small, self-contained implementation tasks ("cards")
@@ -42,7 +42,7 @@ width, keeping the work in the cards rather than in any model's
 context, and reviews every result before it merges.
 
 sprint-bench is that same unit of work, published with its scoring:
-each tier directory contains the briefs and starter files for that panel.
+the Flash and Pro directories contain the briefs and starter files for those panels.
 
 ## Difficulty tiers and routing
 
