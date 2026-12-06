@@ -27,15 +27,18 @@ source of candidate cards: a large pool with mechanical checks that is
 not itself vetted. A corpus card joins sprint-bench only after it has
 been re-proved, run against real models, and had any defects fixed.
 
-**Three folders.** `cards/` is the launch set: **READY** cards only (machine
-proof, every gauntlet mutant red, three independent blind reads, a
-first-attempt blind Flash pass and a native replay), at most 6 per language;
-25 today. **Headline counts and scores use `cards/`
-only.** `extra/` holds READY cards beyond their language's cap of 6.
-`incoming/` holds **unproven candidates, not ready to use**. `./bench` runs
-`cards/`; `--extra` runs `extra/` alone and `--incoming` runs `incoming/`
-alone, never mixed. Stella's routing file decides which card is in which
-folder (`python3 scoring/route.py ROUTING.tsv`).
+**The launch target is 256 READY cards.** Each of the 18 languages has 14 places. Four
+languages can take one additional place each. Each admission requires machine proof,
+held-back mutation checks, three independent blind reads, a first-attempt blind Flash pass
+and native replay. An upstream source may supply at most 40% of distinct READY problems.
+Count a problem once across languages when measuring that share.
+
+`cards/` contains the headline benchmark. Qualified overflow goes into `extra/`.
+Candidates awaiting proof or correction go into `incoming/`. Run `./bench` for the headline
+score, `./bench --extra` for overflow, or `./bench --incoming` for candidates.
+The owner's routing file selects each placement. Apply it with
+`python3 scoring/route.py ROUTING.tsv`. The previous launch panel is reproducible at
+[the PR 47 merge](https://github.com/mas-bandwidth/sprint-bench/commit/2eea71a57c19a1aaba9d8885ee966af18b4bb10f).
 
 ## Run the whole benchmark
 

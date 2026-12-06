@@ -19,5 +19,10 @@ jobs:
           fetch-depth: 0  # test_public_ledgers reads each allowlisted ledger's origin commit
       - name: guard
         run: python3 -I perfection/public_tree_guard.py .
+      - name: check READY capacity and card identity
+        run: |
+          python3 -m unittest discover scoring -p 'test_capacity.py'
+          python3 scoring/identity.py check
+          python3 scoring/panel.py check
       - name: guard tests
         run: cd perfection && python3 -m unittest test_public_tree_guard test_public_ledgers test_receipt_io test_check_card_names -v
