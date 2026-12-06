@@ -19,12 +19,13 @@ class CalibrationTest(unittest.TestCase):
                 revised = dict(rows, luna=dict(rows['luna'], **change))
                 self.assertIsNone(classify(revised, promptness_review='prompt-first-solves'))
 
-    def test_pro_requires_a_genuine_inky_miss_and_at_least_four_distinct_peer_passes(self):
-        rows = {model: dict(status='pass') for model in PRO_PEERS[:4]}
-        rows['inky'] = dict(status='model_miss')
+    def test_pro_requires_a_genuine_inky_miss_and_all_required_peers(self):
+        rows = {model: dict(status='pass', attempts=1) for model in PRO_PEERS}
+        rows['inky'] = dict(status='model_miss', attempts=1)
         self.assertEqual(classify(rows), 'pro')
         self.assertIsNone(classify(dict(rows, terra=dict(status='unknown'), haiku=dict(status='pass'), luna=dict(status='pass'))))
         for unresolved in ('unknown', 'infra', 'timeout'):
             self.assertIsNone(classify(dict(rows, inky=dict(status=unresolved))))
         self.assertIsNone(classify(dict(rows, sonnet=dict(status='model_miss'))))
-        self.assertEqual(classify(dict(rows, sonnet=dict(status='model_miss'), **{'inky-pro': dict(status='pass')})), 'pro')
+        self.assertIsNone(classify(dict(rows, sonnet=dict(status='model_miss', attempts=1), **{'inky-pro': dict(status='pass', attempts=1)})))
+        self.assertIsNone(classify(dict(rows, terra=dict(status='pass', attempts=2))))
