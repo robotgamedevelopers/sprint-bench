@@ -28,31 +28,17 @@ public examples and the held-back tests.
 
 ## Difficulty panels
 
-Sprint Bench contains **500 verified language-specific cards** across 18 languages.
-They cover 114 distinct problems. Each tier has five or six cards per language,
-giving every language 27 or 28 cards overall.
+The `flash/` directory contains candidates for a 1,000-card Flash benchmark across 18 languages. Each candidate needs a verified blind DeepSeek v4.1 Flash solve to enter this pool. The first 500 candidates came from the earlier five-tier benchmark. The target roster assigns 55 or 56 cards per language. The other four directories currently contain no selected cards.
 
-| Tier | Cards | Distinct problems |
-|---|---:|---:|
-| Flash | 100 | 52 |
-| Pro | 100 | 29 |
-| Heavy | 100 | 13 |
-| Frontier | 100 | 14 |
-| Beyond | 100 | 6 |
+**Flash** requires Inky, DeepSeek v4.1, Haiku, Luna and Hydrogen each to solve every card independently. A DeepSeek pass establishes one of those five results. **Pro** requires passes from DeepSeek v4.1, Haiku, Luna, Hydrogen, Terra and Sonnet plus a genuine Inky miss under comparable fixed conditions. An untested model, flaky grader or infrastructure failure leaves the result unknown.
 
-A saved blind DeepSeek Flash solution passed the public examples and held-back tests
-for every selected card. We replayed all 500 saved solutions through both the
-single-card and batch scoring commands. The tiers are reviewers’ difficulty estimates.
-DeepSeek Flash solved all 100 Beyond cards on its first attempts across six distinct problems.
+For **Heavy**, DeepSeek must struggle and miss some cards on a blind run. **Frontier** uses Opus 5.5 or Sol for that test. **Beyond** uses Fable 5.2 or Astra 6.2. Check solvability independently of the calibration model and count genuine model misses across a fixed panel.
 
-Select a panel with the `--tier` option, for example `--tier frontier`.
-The default is Flash. Reviewers assign difficulty based on the reasoning
-the problem requires. Beyond tasks need a result the grader can check,
-such as a construction with a certificate or an explicit counterexample.
-`extra/` holds verified cards outside the headline panels and `incoming/`
-holds unqualified candidates.
+Select a panel with `--tier`. Flash is the default. The previous five-tier roster covered 114 distinct problems. DeepSeek Flash solved all 100 formerly labeled Beyond on its first attempts across six distinct problems.
 
-**Reproduce the original 100.** `./bench --legacy-100` selects the exact 100 task revisions in [the v0.1.0 manifest](panels/v0.1.0.json) using the current scorer. The `v0.1.0` Git tag preserves the original scorer and panel digest for historical comparisons. All 100 original tasks passed a blind DeepSeek Flash attempt.
+**Reproduce a historical run.** `./bench --legacy-100` selects the original v0.1.0 card revisions. `./bench --legacy-500` selects the exact 500 revisions in the [five-tier manifest](panels/five-tier-500.json). Both selectors use the current scorer. The v0.1.0 tag and [frozen five-tier commit](https://github.com/mas-bandwidth/sprint-bench/tree/155898741a49ab94192d851b5a62dc52602c29c2) preserve the original scoring implementations and tier assignments.
+
+Qualified surplus lives in `extra/`. Candidates await qualification in `incoming/`.
 
 ## Run a difficulty panel
 
