@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "f005c3ef6731b1fc5b3548ed4d5f7c339c6ea9e65d0410e1cdb60598cdf99bbc",
+ "digest": "eaf4bdefd7a90c35119e270f6e3b8c2670e582477540e14ac0953ad7470ecb11",
  "version": "tier500",
  "scoring_sha256": "b2b0b3dc42f5ba4a409759f7c795de8b518ba309b20f521df0df95b4b1514997",
  "cards": [
@@ -2562,6 +2562,19 @@
    "catalog": "heavy"
   },
   {
+   "card": "corpus/java2/codecontests-13-e-holes-java",
+   "slot": "codecontests-13-e-holes-java",
+   "base": "90a8a2e93dda5693ce561448fd230dd281ee1db8",
+   "revision": 1,
+   "brief_sha256": "4477eda096c3fa1775dc3393e3609767b27e41a510351c1f46611f304708ab5b",
+   "cases_sha256": "c24bea0954a9583660b095175ecb726b5afb33863de20b39c281914ed0a7b6bb",
+   "pinned_cases_sha256": "c24bea0954a9583660b095175ecb726b5afb33863de20b39c281914ed0a7b6bb",
+   "base_files_sha256": "05b89ad5bd978c95147ce4ee149cf1decd986c044be7f60999379998aa7bace2",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "frontier"
+  },
+  {
    "card": "corpus/java2/codecontests-1389-c-good-string-java",
    "slot": "codecontests-1389-c-good-string-java",
    "base": "35ff60fcddb1851452de017e2d914fa2cd244b68",
@@ -3576,6 +3589,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/kotlin/codecontests-1129-d-isolation-kotlin",
+   "slot": "codecontests-1129-d-isolation-kotlin",
+   "base": "64f943d2223de194425bf270c58393e23beeab85",
+   "revision": 1,
+   "brief_sha256": "09a3801bc26bb167504a783c766841dc6f8a8aa5e2b9aea43523d6b41496ac18",
+   "cases_sha256": "33fdf3628c68a5db72f39822a13f65338f493edab01dbd6c17bf991280566f89",
+   "pinned_cases_sha256": "33fdf3628c68a5db72f39822a13f65338f493edab01dbd6c17bf991280566f89",
+   "base_files_sha256": "b2450b379290917d5f4542c424dfd35191fe89f8d9d17e337cfd7ebd0988841a",
+   "owned": "main.kt",
+   "family": "corpus",
+   "catalog": "frontier"
+  },
+  {
    "card": "corpus/kotlin/codecontests-1131-a-sea-battle-kotlin",
    "slot": "codecontests-1131-a-sea-battle-kotlin",
    "base": "8677bdff1a71271467f5f7d3559d57a64822b2ba",
@@ -3639,6 +3665,19 @@
    "owned": "main.kt",
    "family": "corpus",
    "catalog": "heavy"
+  },
+  {
+   "card": "corpus/kotlin/codecontests-1389-c-good-string-kotlin",
+   "slot": "codecontests-1389-c-good-string-kotlin",
+   "base": "0bed8e5dc6e569c3df233f9db53cea85546e5471",
+   "revision": 1,
+   "brief_sha256": "08fb235a8569689a4031b76de117f6cf5d20945d0381268ca1d3342837113301",
+   "cases_sha256": "0b07e17e9bf22667b1cb2fa624d12470cb048c273b1a37cfbc83f6ee5134a38f",
+   "pinned_cases_sha256": "0b07e17e9bf22667b1cb2fa624d12470cb048c273b1a37cfbc83f6ee5134a38f",
+   "base_files_sha256": "c8eb05195135c06ebc02d8b2bd62bd464780e6326019efc03a195faebf5ebb15",
+   "owned": "main.kt",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/kotlin/codecontests-1486-e-paired-payment-kotlin",
@@ -5513,6 +5552,19 @@
    "catalog": "frontier"
   },
   {
+   "card": "corpus/python2/codecontests-1515-g-phoenix-and-odometers-python",
+   "slot": "codecontests-1515-g-phoenix-and-odometers-python",
+   "base": "7c34864c8e6f6a0d41c8e1083483fc24791c8027",
+   "revision": 1,
+   "brief_sha256": "a80054b7bd3a619d78ffd612e5bdf7e33dfd9637f00e143d4c46a1a18087c52a",
+   "cases_sha256": "9a5fc34346ca43eab9444e8c2e49ccaa94dd4dcaef4204df4e88f18723d1d1e0",
+   "pinned_cases_sha256": "9a5fc34346ca43eab9444e8c2e49ccaa94dd4dcaef4204df4e88f18723d1d1e0",
+   "base_files_sha256": "61dc9813b54ef197e967cfc2c55458d50fa1381b964fea97c9a548479aea026b",
+   "owned": "main.py",
+   "family": "corpus",
+   "catalog": "frontier"
+  },
+  {
    "card": "corpus/python2/codecontests-1619-b-squares-and-cubes-python",
    "slot": "codecontests-1619-b-squares-and-cubes-python",
    "base": "53c15e1123ade04d6105f4fb215dcc2c2b47c750",
@@ -7055,6 +7107,19 @@
    "cases_sha256": "564c86c3b7e5680fcb840cfcc9e989cc4e50d72401a6eee67fd246797a66bc90",
    "pinned_cases_sha256": "564c86c3b7e5680fcb840cfcc9e989cc4e50d72401a6eee67fd246797a66bc90",
    "base_files_sha256": "1b8cbf6e13a90f42e2ae5c43d19b9cbad818b1dabfc94c5ee8f42c2a61b00e85",
+   "owned": "main.star",
+   "family": "corpus",
+   "catalog": "frontier"
+  },
+  {
+   "card": "corpus/starlark/codecontests-1221-g-graph-and-numbers-starlark",
+   "slot": "codecontests-1221-g-graph-and-numbers-starlark",
+   "base": "9f90a66e40380cc809eb509bec16e7aa1d2f796d",
+   "revision": 1,
+   "brief_sha256": "37b4b20f88a4c99d05f8f8fd01610864a0d5c85ee650fc62de573e2c8a818ee9",
+   "cases_sha256": "f92214c17a440807c025fe2b51147418cabfffb510cbbc37d6bb4c3ba5a21110",
+   "pinned_cases_sha256": "f92214c17a440807c025fe2b51147418cabfffb510cbbc37d6bb4c3ba5a21110",
+   "base_files_sha256": "de0f5161c1a3cb47e58cf81034fc5b40593c24f7753d6b654c90d78608b33ecf",
    "owned": "main.star",
    "family": "corpus",
    "catalog": "frontier"

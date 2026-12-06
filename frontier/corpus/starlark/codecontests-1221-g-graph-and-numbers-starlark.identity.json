@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1221-g-graph-and-numbers"
+ ],
+ "identity": "card-identity/1",
+ "language": "starlark",
+ "port_of": null,
+ "problem_key": "codeforces:1221G",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1221-g-graph-and-numbers"
+ ]
+}
