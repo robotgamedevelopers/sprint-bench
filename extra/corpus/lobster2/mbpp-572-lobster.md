@@ -9,7 +9,7 @@ base_files_sha256: f401371119bd0967d137170d6c9808b02029221aabc4c4672acdc99c90bc7
 cases_sha256: 95f03089e5517d57daddaf3435fbb97b853ae4f79d870789d303de0f8d76f3e1
 owned: solution.lobster
 licence: Apache-2.0 AND CC-BY-4.0
-notice: pro/corpus/lobster2/mbpp-572-lobster.base/NOTICE.md
+notice: extra/corpus/lobster2/mbpp-572-lobster.base/NOTICE.md
 ---
 tier: flash
 PATHS: solution.lobster

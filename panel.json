@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "a9cf28fa2107be9e8c92d5894a2ef6ce86ac66d1929ae46a30ddeed3fb61b0ac",
+ "digest": "54045a3e0ea5df1df351ce4b5554dbce4e401ddae5fbf3c7cdb4c775381548af",
  "version": "flash-pro-candidates",
  "scoring_sha256": "132ac046d3b707c73ba1c538e464632d23111587026e4ccea58c17a54e163daa",
  "cards": [
@@ -1636,7 +1636,7 @@
    "base_files_sha256": "b86dd868296fc5d4c9a55316fa5ceee29c3ae9964b09c0ec5ba095d8e03b8418",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/cpp2/codecontests-1003-d-coins-and-queries-cpp",
@@ -2871,7 +2871,7 @@
    "base_files_sha256": "897182dcdd204184f7b731b4d4d85c732752e5c50d2a1e95fb86ab5a294ee5a6",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/cpp2/codecontests-576-e-painting-edges-cpp",
@@ -8955,7 +8955,7 @@
    "base_files_sha256": "53f1f8fd5d977811c1a2670ceb44c673b49710918284cf48f518c044515d077c",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/java2/codecontests-1097-a-gennady-and-a-card-game-java",
@@ -10034,7 +10034,7 @@
    "base_files_sha256": "64727f2246b25094ab5e17330699365e94af2c654bb0b0d8c3a2bd22e5272fda",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/java2/codecontests-714-e-sonya-and-problem-wihtout-a-legend-java",
@@ -14415,7 +14415,7 @@
    "base_files_sha256": "78d4b1a00dfa8b2decda0c604163848ae41c57206c6cdeb758f00d3d9c250bcd",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/codecontests-230-c-shifts-lobster",
@@ -14857,7 +14857,7 @@
    "base_files_sha256": "f401371119bd0967d137170d6c9808b02029221aabc4c4672acdc99c90bc7da5",
    "owned": "solution.lobster",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lobster2/sprint-math-clock-ledger-gaps-lobster",
@@ -24490,7 +24490,7 @@
    "base_files_sha256": "9bb21db6fd32d1a39c243cc4f079e7a36e3801f6a7c0dff1204a189f8dbe9ac1",
    "owned": "main.star",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/starlark/codecontests-264-b-good-sequences-starlark",
@@ -25218,7 +25218,7 @@
    "base_files_sha256": "e586b3152e563a889a8e6ec1d05c5f9dd2ab0239ae3132d8a43f47f318cbb914",
    "owned": "solution.star",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/starlark/mbpp-420-starlark",

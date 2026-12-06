@@ -9,7 +9,7 @@ base_files_sha256: 897182dcdd204184f7b731b4d4d85c732752e5c50d2a1e95fb86ab5a294ee
 cases_sha256: b67cbd3debcef33b072726addb8c06a03e97cd9cc55bb62e2504afcbb84b22de
 owned: main.cpp
 licence: CC-BY-4.0
-notice: pro/corpus/cpp2/codecontests-508-c-anya-and-ghosts-cpp.base/NOTICE.md
+notice: extra/corpus/cpp2/codecontests-508-c-anya-and-ghosts-cpp.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.cpp

@@ -1,24 +1,24 @@
 ---
 family: corpus
-slot: codecontests-23-b-party-lobster
-language: lobster2
-corpus_language: lobster
-revision: 1
-base: 489ae6da88c651031779aa25bf0018fd03e18626
-base_files_sha256: 78d4b1a00dfa8b2decda0c604163848ae41c57206c6cdeb758f00d3d9c250bcd
-cases_sha256: 8355edea071c454b1b2148d0194e462a3b90eeda1a3005cdcc78331d7891bfa2
-owned: main.lobster
+slot: codecontests-23-b-party-starlark
+language: starlark
+corpus_language: starlark
+revision: 3
+base: c68a6f135cafafad0cd6536f494ab9a8ba1b2ca2
+base_files_sha256: 9bb21db6fd32d1a39c243cc4f079e7a36e3801f6a7c0dff1204a189f8dbe9ac1
+cases_sha256: 27edc0f9be4e36d3dce27184892cdd2550b12091532eed4da227af0c6e2a17bb
+owned: main.star
 licence: CC-BY-4.0
-notice: flash/corpus/lobster2/codecontests-23-b-party-lobster.base/NOTICE.md
+notice: pro/corpus/starlark/codecontests-23-b-party-starlark.base/NOTICE.md
 ---
 tier: pro
-PATHS: main.lobster
+PATHS: main.star
 NEEDS: none
 TEST: python3 tests/check.py
 DONE-WHEN: python3 tests/check.py
-TAGS: lang=lobster2 source=codecontests/23-b-party kind=spec-impl
+TAGS: lang=starlark source=codecontests/23-b-party kind=spec-impl
 
-# Party (Lobster)
+# Party (Starlark)
 
 ## The task
 
@@ -48,14 +48,14 @@ Output
 
 ## Interface
 
-Write the whole program in `main.lobster` (Lobster v2026.8, standard library only). It reads the input from standard input and writes the answer to standard output.
+Write the whole program in `main.star` (Starlark (go.starlark.net, pinned), standard library only). It reads the input from standard input and writes the answer to standard output.
 The output is compared as whitespace-separated tokens.
 The source's time limit is 2000 ms per test (C speed); the check allows more and reports an overrun as a timeout. Use an algorithm that fits the limits in the statement.
 Exit with status 0. Print nothing but the answer.
 
 ## Checking
 
-`python3 tests/check.py` (Python 3.11 or newer) builds and runs the public driver () on every case in `tests/check.json` and prints `RESULT pass <n>/<n>` when every case is right. A referee with further cases of the same functions, not in this tree, also scores the work, so implement everything the description promises, not only what the public cases pin down.
+`python3 tests/check.py` (Python 3.11 or newer) runs your program on every case in `tests/check.json` and prints `RESULT pass <n>/<n>` when every case is right. A referee with further cases of the same functions, not in this tree, also scores the work, so implement everything the description promises, not only what the public cases pin down.
 
 Edit only the files in PATHS. Do not edit `tests/`, the other files, or the toolchain. Use the standard library only; nothing may use the network, the clock, or files outside the tree.
 

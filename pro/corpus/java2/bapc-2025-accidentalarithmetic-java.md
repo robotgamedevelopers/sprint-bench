@@ -1,24 +1,24 @@
 ---
 family: corpus
-slot: bapc-2025-accidentalarithmetic-cpp
-language: cpp2
-corpus_language: cpp
+slot: bapc-2025-accidentalarithmetic-java
+language: java2
+corpus_language: java
 revision: 1
-base: 2066d81da947fe130451b5bc969052ddba17ec5f
-base_files_sha256: b86dd868296fc5d4c9a55316fa5ceee29c3ae9964b09c0ec5ba095d8e03b8418
-cases_sha256: fe0d04da2cb1b7c6098cb7eba00f809bf864137dd01314c47c4425b909951163
-owned: main.cpp
+base: 865a001f9977dce7fc3e5b541163d8b3f8fecdb5
+base_files_sha256: 53f1f8fd5d977811c1a2670ceb44c673b49710918284cf48f518c044515d077c
+cases_sha256: b03830f52ee27239adab28fd1b73470f4f5c842a68098dbee4a78c65f604aae7
+owned: Main.java
 licence: CC-BY-SA-4.0
-notice: flash/corpus/cpp2/bapc-2025-accidentalarithmetic-cpp.base/NOTICE.md
+notice: pro/corpus/java2/bapc-2025-accidentalarithmetic-java.base/NOTICE.md
 ---
 tier: pro
-PATHS: main.cpp
+PATHS: Main.java
 NEEDS: none
 TEST: python3 tests/check.py
 DONE-WHEN: python3 tests/check.py
-TAGS: lang=cpp2 source=bapc/2025-accidentalarithmetic kind=spec-impl
+TAGS: lang=java2 source=bapc/2025-accidentalarithmetic kind=spec-impl
 
-# Accidental Arithmetic (C++)
+# Accidental Arithmetic (Java)
 
 ## The task
 
@@ -88,7 +88,7 @@ Your answer should have an absolute or relative error of at most $10^{-6}$.
 
 ## Interface
 
-Write the whole program in `main.cpp` (C++20 (c++ -std=c++20), standard library only). It reads the input from standard input and writes the answer to standard output.
+Write the whole program in `Main.java` (Java 21 (javac --release 21), standard library only). It reads the input from standard input and writes the answer to standard output.
 The output is compared as whitespace-separated tokens; numbers within 1e-06 (absolute or relative) are equal.
 The source's time limit is 1000 ms per test (C speed); the check allows more and reports an overrun as a timeout. Use an algorithm that fits the limits in the statement.
 Exit with status 0. Print nothing but the answer.

@@ -9,7 +9,7 @@ base_files_sha256: 64727f2246b25094ab5e17330699365e94af2c654bb0b0d8c3a2bd22e5272
 cases_sha256: c2227b9cad455bade5ebbb0e45ef5121cc03ef1bd54e0892887442f4b14b5cb5
 owned: Main.java
 licence: CC-BY-4.0
-notice: pro/corpus/java2/codecontests-660-d-number-of-parallelograms-java.base/NOTICE.md
+notice: extra/corpus/java2/codecontests-660-d-number-of-parallelograms-java.base/NOTICE.md
 ---
 tier: pro
 PATHS: Main.java
