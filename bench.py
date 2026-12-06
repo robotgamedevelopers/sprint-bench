@@ -292,6 +292,12 @@ def main() -> int:
 
     where = catalog.INCOMING if args.incoming else catalog.EXTRA if args.extra else args.tier or catalog.READY
     legacy = 100 if args.legacy_100 else 500 if args.legacy_500 else None
+    if args.cards and not (args.tier or args.incoming or args.extra or legacy):
+        prefixes = {name.strip().split("/", 1)[0] for name in args.cards.split(",")} & set(catalog.BROWSE_TIERS)
+        if len(prefixes) > 1:
+            ap.error("--cards selects one difficulty tier at a time")
+        if prefixes:
+            where = prefixes.pop()
     label = {100: "legacy-v0.1.0", 500: "legacy-five-tier-500"}.get(legacy, where)
     try:
         cards = catalog.legacy_cards(ROOT, legacy) if legacy else catalog.card_files(where, ROOT)
