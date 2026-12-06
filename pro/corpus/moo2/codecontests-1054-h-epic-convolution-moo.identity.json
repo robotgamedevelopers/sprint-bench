@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1054-h-epic-convolution"
+ ],
+ "identity": "card-identity/1",
+ "language": "moo",
+ "port_of": null,
+ "problem_key": "codeforces:1054H",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1054-h-epic-convolution"
+ ]
+}

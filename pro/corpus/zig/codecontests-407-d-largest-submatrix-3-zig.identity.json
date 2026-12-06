@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:407-d-largest-submatrix-3"
+ ],
+ "identity": "card-identity/1",
+ "language": "zig",
+ "port_of": null,
+ "problem_key": "codeforces:407D",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/407-d-largest-submatrix-3"
+ ]
+}

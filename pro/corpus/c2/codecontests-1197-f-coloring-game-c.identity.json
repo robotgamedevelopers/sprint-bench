@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1197-f-coloring-game"
+ ],
+ "identity": "card-identity/1",
+ "language": "c",
+ "port_of": null,
+ "problem_key": "codeforces:1197F",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1197-f-coloring-game"
+ ]
+}

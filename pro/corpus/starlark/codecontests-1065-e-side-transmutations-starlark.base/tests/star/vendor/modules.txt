@@ -1,0 +1,11 @@
+# canary: sprint-corpus-da111749-9dc7-43aa-994c-b23505c47917
+# go.starlark.net v0.0.0-20261021141710-4f4267fb140d
+## explicit; go 1.25.0
+go.starlark.net/internal/compile
+go.starlark.net/internal/spell
+go.starlark.net/resolve
+go.starlark.net/starlark
+go.starlark.net/syntax
+# golang.org/x/sys v0.42.0
+## explicit; go 1.25.0
+golang.org/x/sys/unix
