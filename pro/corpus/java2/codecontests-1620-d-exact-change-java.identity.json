@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1620D",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1620-d-exact-change"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1620-d-exact-change"
+ ]
+}

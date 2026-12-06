@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:525C",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:525-c-ilya-and-sticks"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/525-c-ilya-and-sticks"
+ ]
+}

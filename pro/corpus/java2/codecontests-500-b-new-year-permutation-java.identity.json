@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:500B",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:500-b-new-year-permutation"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/500-b-new-year-permutation"
+ ]
+}

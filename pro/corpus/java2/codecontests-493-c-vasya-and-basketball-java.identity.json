@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:493C",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:493-c-vasya-and-basketball"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/493-c-vasya-and-basketball"
+ ]
+}

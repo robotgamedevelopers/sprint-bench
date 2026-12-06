@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1512F",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1512-f-education"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1512-f-education"
+ ]
+}

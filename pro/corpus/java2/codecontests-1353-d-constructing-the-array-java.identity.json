@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1353D",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1353-d-constructing-the-array"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1353-d-constructing-the-array"
+ ]
+}

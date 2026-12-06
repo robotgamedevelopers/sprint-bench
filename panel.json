@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "aaaa072f8470c83d5c664e58141535352b14d3da986f8d7654ae684ac8cac4f1",
+ "digest": "b52fb0854dbed012431bf7f183426a8357827c90bb3008b168c9142d1a32d1dc",
  "version": "flash-pro-candidates",
  "scoring_sha256": "132ac046d3b707c73ba1c538e464632d23111587026e4ccea58c17a54e163daa",
  "cards": [
@@ -1951,6 +1951,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/cpp2/codecontests-158-e-phone-talks-cpp",
+   "slot": "codecontests-158-e-phone-talks-cpp",
+   "base": "5736f76d34e715efbd0c8c487e2e4ae5e1572cdf",
+   "revision": 1,
+   "brief_sha256": "5e411316580f4f28ff0281121aa716a4957027c923be005386882575f93eec02",
+   "cases_sha256": "34a98deef0544b1f1a0be452281fd4777284c66df448603615d54b38554b76ce",
+   "pinned_cases_sha256": "34a98deef0544b1f1a0be452281fd4777284c66df448603615d54b38554b76ce",
+   "base_files_sha256": "8bfcd49595cce6e86bef96660c42781507853ad1f7613dd32b51faa8f090e7a2",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/cpp2/codecontests-1580-d-subsequence-cpp",
    "slot": "codecontests-1580-d-subsequence-cpp",
    "base": "57319a280db0fac14b6d412d58bb3173346b9534",
@@ -1962,6 +1975,32 @@
    "owned": "main.cpp",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/cpp2/codecontests-161-d-distance-in-tree-cpp",
+   "slot": "codecontests-161-d-distance-in-tree-cpp",
+   "base": "500ca2a13db46d5c2416bbea58f8e83d796f32e7",
+   "revision": 1,
+   "brief_sha256": "bfdd105317a388acfe484385e78d9cb7849554def900812b9d483fc02f64cfbd",
+   "cases_sha256": "20e360ef9fed069c3d743146dd3a2131c7fadb9f6e4fead0c975a459db9bd0b5",
+   "pinned_cases_sha256": "20e360ef9fed069c3d743146dd3a2131c7fadb9f6e4fead0c975a459db9bd0b5",
+   "base_files_sha256": "71d282ecabb65b3cd0f9489b6438b3b58ef451e5a61cd7d479e026bf5e4548af",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/cpp2/codecontests-1613-e-crazy-robot-cpp",
+   "slot": "codecontests-1613-e-crazy-robot-cpp",
+   "base": "7b113a7ccb3bb2682380ceea37b966b58b28cabc",
+   "revision": 1,
+   "brief_sha256": "6435828bc7a34742e745e3b63c204d510d3b6040870523a66d8f68b4a23d4ffd",
+   "cases_sha256": "781f4ef8f872e0e29319a0558297f58010979d85c09acfe7c0024677f41fb57f",
+   "pinned_cases_sha256": "781f4ef8f872e0e29319a0558297f58010979d85c09acfe7c0024677f41fb57f",
+   "base_files_sha256": "af6eabb376f31e99b9fe2d0a4eeb2cb65230e9b58a209208fea528372956c1ad",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/cpp2/codecontests-1619-b-squares-and-cubes-cpp",
@@ -1977,6 +2016,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/cpp2/codecontests-212-e-it-restaurants-cpp",
+   "slot": "codecontests-212-e-it-restaurants-cpp",
+   "base": "0805702472b8f71fb12f28d4d8a748815349d9f9",
+   "revision": 1,
+   "brief_sha256": "a3ea744841f59f6c124c998872a67189f89058116ac0633722b1abd4c2da8f5a",
+   "cases_sha256": "450db3aaec196cceef23608bfcabf37575bed0baa9b019d664af0329a92234b7",
+   "pinned_cases_sha256": "450db3aaec196cceef23608bfcabf37575bed0baa9b019d664af0329a92234b7",
+   "base_files_sha256": "87903c0149733ef948b6f85608679ae15caadc79415e08b63766c62a10120978",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/cpp2/codecontests-214-b-hometask-cpp",
    "slot": "codecontests-214-b-hometask-cpp",
    "base": "8138b50e4804e9f77615b5f83beaa6513a284daa",
@@ -1988,6 +2040,19 @@
    "owned": "main.cpp",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/cpp2/codecontests-216-e-martian-luck-cpp",
+   "slot": "codecontests-216-e-martian-luck-cpp",
+   "base": "ccc529ec52f07f1b2cdca8f0a22d6d8d694b9d75",
+   "revision": 1,
+   "brief_sha256": "e4a5d170b0ea5ca8c2eb9648ae2788611dde750812948ccf775b8f294b5d6bef",
+   "cases_sha256": "f2c877e540944f61b3c3f14babec6e9352603c69a76c58b5256b78c9388250ba",
+   "pinned_cases_sha256": "f2c877e540944f61b3c3f14babec6e9352603c69a76c58b5256b78c9388250ba",
+   "base_files_sha256": "3c616ed0ca3593dd2609fefcaa8aac8f44d9d1039559d794362d4f38f3c4e9c3",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/cpp2/codecontests-227-b-effective-approach-cpp",
@@ -2016,6 +2081,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/cpp2/codecontests-296-b-yaroslav-and-two-strings-cpp",
+   "slot": "codecontests-296-b-yaroslav-and-two-strings-cpp",
+   "base": "1eb5d64a22b38329ad705b354fd87a07bad1d196",
+   "revision": 1,
+   "brief_sha256": "54100c0062db324b34eaa4036f403d40fff77610bf5aa073d77056156403a591",
+   "cases_sha256": "d4cf180498d34ce2c5a055169fec926978ddbce539d8f151251c94a5b3a0ffb0",
+   "pinned_cases_sha256": "d4cf180498d34ce2c5a055169fec926978ddbce539d8f151251c94a5b3a0ffb0",
+   "base_files_sha256": "ce81860de5b813dc60ac6f70f24167154d935578e976948d23a77b57668b8f0b",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/cpp2/codecontests-337-a-puzzles-cpp",
    "slot": "codecontests-337-a-puzzles-cpp",
    "base": "465576fee7f2207bc30f42e065a66c7e06fff42a",
@@ -2027,6 +2105,45 @@
    "owned": "main.cpp",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/cpp2/codecontests-39-e-what-has-dirichlet-got-to-do-with-that-cpp",
+   "slot": "codecontests-39-e-what-has-dirichlet-got-to-do-with-that-cpp",
+   "base": "858dafb89d977c1c8e5ef0b36d8a30fc9898ac92",
+   "revision": 1,
+   "brief_sha256": "3b4f7dfcb5accf4214e29faea2fe3b75892ab8a06c9ea273d5a838dccdf5e1b2",
+   "cases_sha256": "76937a7b15699fbf4bc5407c1785896b9fef39e62e4fcb0cb2f89d09f79a8d50",
+   "pinned_cases_sha256": "76937a7b15699fbf4bc5407c1785896b9fef39e62e4fcb0cb2f89d09f79a8d50",
+   "base_files_sha256": "8d63b006d0ce1ce717df5ef8e70fec2d99e89a06850afd9513deff3ed4fa9a02",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/cpp2/codecontests-396-d-on-sum-of-number-of-inversions-in-permutations-cpp",
+   "slot": "codecontests-396-d-on-sum-of-number-of-inversions-in-permutations-cpp",
+   "base": "e91a70f5e3c26efa5d5f054282bd84cd9db50b8d",
+   "revision": 1,
+   "brief_sha256": "e398be6bdb878b480078aea9163620c757fde9083e3eb2215d89ebbfcc6ad7dd",
+   "cases_sha256": "dd5edc3c08749fd36438ce321e25f61f0dbadd488cac7a97ce934b27fbb3246c",
+   "pinned_cases_sha256": "dd5edc3c08749fd36438ce321e25f61f0dbadd488cac7a97ce934b27fbb3246c",
+   "base_files_sha256": "f46d465970434b9257f110d058965243ad2bdd6c5e402e5c18e80ca657fddd8f",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/cpp2/codecontests-398-d-instant-messanger-cpp",
+   "slot": "codecontests-398-d-instant-messanger-cpp",
+   "base": "2bea289f5d99560b251fc1af43f80332815d629b",
+   "revision": 1,
+   "brief_sha256": "1f54492a2825a12e4c425ba8705af8f7e70c25f901b19e964139c294d62a7bcb",
+   "cases_sha256": "a65c42bd5c4eed107de36b1062f0501bb891eb45f9a7115a9271bd9865f5a80c",
+   "pinned_cases_sha256": "a65c42bd5c4eed107de36b1062f0501bb891eb45f9a7115a9271bd9865f5a80c",
+   "base_files_sha256": "5f23fe21abd5a47148da2ceecdba86ffc95cc607e819559220f18d00fa121249",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/cpp2/codecontests-4-a-watermelon-cpp",
@@ -2079,6 +2196,19 @@
    "owned": "main.cpp",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/cpp2/codecontests-455-b-a-lot-of-games-cpp",
+   "slot": "codecontests-455-b-a-lot-of-games-cpp",
+   "base": "a61de10abea7e6e0fcd9b4baea421b9af94e29be",
+   "revision": 1,
+   "brief_sha256": "a6800af933b51d46e3e0f7e1aa8cc4df31870ad55fa6d54429387faeda0c0788",
+   "cases_sha256": "eff2d36b3f90d954c7366a1b28910aea55b84b4c1ef704f352aeb40cafd5a150",
+   "pinned_cases_sha256": "eff2d36b3f90d954c7366a1b28910aea55b84b4c1ef704f352aeb40cafd5a150",
+   "base_files_sha256": "cb511a1e522993f26d6f887eeead334dca4111d0baa970cd34cf9f12c9c3a34d",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/cpp2/codecontests-476-a-dreamoon-and-stairs-cpp",
@@ -7697,6 +7827,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/java2/codecontests-1165-e-two-arrays-and-sum-of-functions-java",
+   "slot": "codecontests-1165-e-two-arrays-and-sum-of-functions-java",
+   "base": "20d4533714ed8074b9681f2b9b64dbdd144dd2db",
+   "revision": 1,
+   "brief_sha256": "72dec06276d4b10f4b5c66f3dec55771cef2dfd106d0ed0d3220e731444f48e2",
+   "cases_sha256": "ba22c97691fcb6b1861b4c25336aa6007634d9f58614e3881bad9364206220b3",
+   "pinned_cases_sha256": "ba22c97691fcb6b1861b4c25336aa6007634d9f58614e3881bad9364206220b3",
+   "base_files_sha256": "ff1e39e58a80d958743298f437bd51eaf59a86542b4d85ce1e8e7844b4ebbd63",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/java2/codecontests-1216-f-wi-fi-java",
    "slot": "codecontests-1216-f-wi-fi-java",
    "base": "a3a85fe7def3ec20bfdfdeec22daf364d1bb95b7",
@@ -7721,6 +7864,19 @@
    "owned": "Main.java",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/java2/codecontests-1234-e-special-permutations-java",
+   "slot": "codecontests-1234-e-special-permutations-java",
+   "base": "0f4ddd706b9865d4259a47796f495c3c6b536ba7",
+   "revision": 1,
+   "brief_sha256": "395746b9c7846fafed2f19a2ab56f792e977ae2268a2333791841c58a6734e72",
+   "cases_sha256": "5f7d62d4c8f60f12fe3b4426280f6bfa4ad92f7263532b3a487af8fd85160fd7",
+   "pinned_cases_sha256": "5f7d62d4c8f60f12fe3b4426280f6bfa4ad92f7263532b3a487af8fd85160fd7",
+   "base_files_sha256": "f971d07c12104d9beb0df48858dd430775c181296e43e7ad68553f32dfc38fa4",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/java2/codecontests-1263-e-editor-java",
@@ -7762,6 +7918,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/java2/codecontests-1353-d-constructing-the-array-java",
+   "slot": "codecontests-1353-d-constructing-the-array-java",
+   "base": "ab44432f171a391a9e2c260b0dc32733e6f878bf",
+   "revision": 1,
+   "brief_sha256": "da49a48fa53817db0d020d97bb0ff91967d384bb0203242c3c208eb9232db5c1",
+   "cases_sha256": "3c725a554488800ede644b59ae6d5ffda798545c5f0a91ed0a0ec8ee40732a23",
+   "pinned_cases_sha256": "3c725a554488800ede644b59ae6d5ffda798545c5f0a91ed0a0ec8ee40732a23",
+   "base_files_sha256": "e15919dd37430f7836896f06e6f84a271d0d4af97514798d53a0cd3885535bf0",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/java2/codecontests-1389-c-good-string-java",
    "slot": "codecontests-1389-c-good-string-java",
    "base": "35ff60fcddb1851452de017e2d914fa2cd244b68",
@@ -7801,6 +7970,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/java2/codecontests-1512-f-education-java",
+   "slot": "codecontests-1512-f-education-java",
+   "base": "6e9df8460c145642e97873bce4b1b90083afd577",
+   "revision": 1,
+   "brief_sha256": "2fc4bb26cfd18652feee863107d3725072b112b98d8307d898351e6c2203f2a1",
+   "cases_sha256": "cfce046236f108b070d0acf968bf6e0a887afb577d3619ce1afe247a7260222f",
+   "pinned_cases_sha256": "cfce046236f108b070d0acf968bf6e0a887afb577d3619ce1afe247a7260222f",
+   "base_files_sha256": "2b81f47208853a6512744f590574c330a0d59a0ae9db471f6b773e336b9ac9a6",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/java2/codecontests-1515-g-phoenix-and-odometers-java",
    "slot": "codecontests-1515-g-phoenix-and-odometers-java",
    "base": "03a44793a723b201ce14aa33b5b13b9f317d3bac",
@@ -7825,6 +8007,32 @@
    "owned": "Main.java",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/java2/codecontests-1527-c-sequence-pair-weight-java",
+   "slot": "codecontests-1527-c-sequence-pair-weight-java",
+   "base": "ea75a2ce72405b5c820bce97f0cc2665a7ae3861",
+   "revision": 1,
+   "brief_sha256": "77989af7f29f5003d8bbd374d6dd4da20d9c29e66f8b7b855fcb90f808483698",
+   "cases_sha256": "3fddb97393d860700353b902f486e0e00d93d125d8604e7517093db5d07d7ff5",
+   "pinned_cases_sha256": "3fddb97393d860700353b902f486e0e00d93d125d8604e7517093db5d07d7ff5",
+   "base_files_sha256": "b9eb573ac1df0d643a30393b2320400507e89cbd6be63ad47f59277906a54d07",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/java2/codecontests-1550-c-manhattan-subarrays-java",
+   "slot": "codecontests-1550-c-manhattan-subarrays-java",
+   "base": "b2690c3852c74e9114dae87e57b72dfff519e4c3",
+   "revision": 1,
+   "brief_sha256": "2fd15eddaca7fe41365e5d5fc19d7c1722e579ed78313d8467750b660356e4a8",
+   "cases_sha256": "dc4c0d46679cd67ddfbcd5510c6e38d6a46bbd82b90667a17b19b8adfdf85c87",
+   "pinned_cases_sha256": "dc4c0d46679cd67ddfbcd5510c6e38d6a46bbd82b90667a17b19b8adfdf85c87",
+   "base_files_sha256": "7cea730325fafa2da6369db19d003728ec4d4344df205c5428385c7a36e98d9b",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/java2/codecontests-1572-c-paint-java",
@@ -7853,6 +8061,19 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/java2/codecontests-1613-e-crazy-robot-java",
+   "slot": "codecontests-1613-e-crazy-robot-java",
+   "base": "e2c90a2c6d82d0ea00bc6e1b5e3a157ca4835a3d",
+   "revision": 1,
+   "brief_sha256": "f12146741d3cd64d4907c6d2c6d260585434d3847a250287d88d048a1669f49a",
+   "cases_sha256": "52eb0fcc51389bc390d58f450be65f24bd28b72c0155954547e35db33c6fd5de",
+   "pinned_cases_sha256": "52eb0fcc51389bc390d58f450be65f24bd28b72c0155954547e35db33c6fd5de",
+   "base_files_sha256": "21922dbf92995a7ace2dab71922339776bf67b35388751b77ee9d3fb6c31889d",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/java2/codecontests-1619-b-squares-and-cubes-java",
    "slot": "codecontests-1619-b-squares-and-cubes-java",
    "base": "b3de05a99548a404ddceac9b842f9577e3d1bc2a",
@@ -7864,6 +8085,32 @@
    "owned": "Main.java",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/java2/codecontests-1619-d-new-year-s-problem-java",
+   "slot": "codecontests-1619-d-new-year-s-problem-java",
+   "base": "55d9b045abb8bc2fb4ee477acfd32514b7c0e97d",
+   "revision": 1,
+   "brief_sha256": "4bd31a24673d5c84ed8a24501c6b4d02407358d53d3ce238f9f114257f41f60b",
+   "cases_sha256": "74dc5111d9183b6f55bb874735765c155e439bde33ddbcde5ab82dc069049d59",
+   "pinned_cases_sha256": "74dc5111d9183b6f55bb874735765c155e439bde33ddbcde5ab82dc069049d59",
+   "base_files_sha256": "2d9d87c4988f59b9cfad8495ae7128c1811de833a0960e1694a00c21b00bc68e",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/java2/codecontests-1620-d-exact-change-java",
+   "slot": "codecontests-1620-d-exact-change-java",
+   "base": "62ea9d02ebb6b2e3d1409b70ab84a129c9e31e8c",
+   "revision": 1,
+   "brief_sha256": "442652ccf7f8d6de4dcffa6aeebcf769d11a6642dad34a4a7d9ad0995d7e39de",
+   "cases_sha256": "c584a676d34037f724483b8fdab883a33a177635b5d0c92f283254db3681ff68",
+   "pinned_cases_sha256": "c584a676d34037f724483b8fdab883a33a177635b5d0c92f283254db3681ff68",
+   "base_files_sha256": "fe049c382b14a6a907493aafdb951eb98284e3a59fab78a709e036bbc2567a10",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/java2/codecontests-17-b-hierarchy-java",
@@ -8230,6 +8477,32 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/java2/codecontests-451-d-count-good-substrings-java",
+   "slot": "codecontests-451-d-count-good-substrings-java",
+   "base": "bc109dcc9678449ec497fe9829edecf83ae4621e",
+   "revision": 1,
+   "brief_sha256": "df9b6ed5e3597560be332418e45111721f9fb50718b098d345d8e19eb83a2869",
+   "cases_sha256": "83b75a41e8c0668decfdfc43913904c7b233ac91048663ccd18d1182abd04240",
+   "pinned_cases_sha256": "83b75a41e8c0668decfdfc43913904c7b233ac91048663ccd18d1182abd04240",
+   "base_files_sha256": "797313bffaa133d6ba644c433ec027933cc92f2314a7f2aaa2c8e04c167833ad",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/java2/codecontests-455-b-a-lot-of-games-java",
+   "slot": "codecontests-455-b-a-lot-of-games-java",
+   "base": "4b38a27e5bdd5f1d9eb797c256bbaa26227972bf",
+   "revision": 1,
+   "brief_sha256": "5f088d0314299cc0957c4bdbd749c999b54f2eda972ce6ffc43766e9fb3772e9",
+   "cases_sha256": "46085f7cf59c0baf4f56fb2daad4f0361d7c217fde30d400aac1e7b3894f963e",
+   "pinned_cases_sha256": "46085f7cf59c0baf4f56fb2daad4f0361d7c217fde30d400aac1e7b3894f963e",
+   "base_files_sha256": "88ed6e4ec6f64a48853849c79deb73108fd038677731fb3c9e05e7c1e22b9a35",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/java2/codecontests-465-a-inc-arg-java",
    "slot": "codecontests-465-a-inc-arg-java",
    "base": "ce88c3fa73f37499a4b9571c664c10238ddd05df",
@@ -8241,6 +8514,71 @@
    "owned": "Main.java",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/java2/codecontests-474-c-captain-marmot-java",
+   "slot": "codecontests-474-c-captain-marmot-java",
+   "base": "d1e1464ab89943c8b565fd31064aa49b27eb0733",
+   "revision": 1,
+   "brief_sha256": "3b0820f929320cd5058e989cae33eb494d6c34274641701af5451422f202c7a3",
+   "cases_sha256": "884e68bb27d1436ea467982d240168d2e0baff60bb439c68edad02fa43b1d61c",
+   "pinned_cases_sha256": "884e68bb27d1436ea467982d240168d2e0baff60bb439c68edad02fa43b1d61c",
+   "base_files_sha256": "8f189897cfecb0b9864fd728bd3d5b38a4248b253e636904ba1e2b946ca01583",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/java2/codecontests-478-c-table-decorations-java",
+   "slot": "codecontests-478-c-table-decorations-java",
+   "base": "f54aa92aab5233253bf9080ee3c7b7948eabd1a1",
+   "revision": 1,
+   "brief_sha256": "f0683c3223128bf9506d22adba21a7e87667cfe7e3081c1400aaf65dfaff1d52",
+   "cases_sha256": "e40fdf71d10bf0a8aad3c42f82cf13be520ab03701861233d53c43c40ea511b1",
+   "pinned_cases_sha256": "e40fdf71d10bf0a8aad3c42f82cf13be520ab03701861233d53c43c40ea511b1",
+   "base_files_sha256": "67cb99f05be19b3194daa2a570f444d25318574730e739884c0d57fb9f5a8ca0",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/java2/codecontests-48-c-the-race-java",
+   "slot": "codecontests-48-c-the-race-java",
+   "base": "9a45aba927ae452ac6b445a5f47b459d428f8cf2",
+   "revision": 1,
+   "brief_sha256": "1743318239185f1c2fd9be14dd239b564f8d73897afbc7ec5c64830bb882315a",
+   "cases_sha256": "9702b1d421ec994f97ded7ef619dd302ba519d99e64ddbc08852900681598654",
+   "pinned_cases_sha256": "9702b1d421ec994f97ded7ef619dd302ba519d99e64ddbc08852900681598654",
+   "base_files_sha256": "9983cf5db44b6928109c253f13e2f180787bda9f65dfad9b0ec557169a0304b6",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/java2/codecontests-492-d-vanya-and-computer-game-java",
+   "slot": "codecontests-492-d-vanya-and-computer-game-java",
+   "base": "c9382514c9a10c7412e9dee66da216b3384e25d6",
+   "revision": 1,
+   "brief_sha256": "df637dcc25d7d28203ae363113efba725369403d8debc299dda37035fdf92f69",
+   "cases_sha256": "44b1467ad78f4887e88175ca4f1fa651cd917a683938cfc36fce756b4384d82a",
+   "pinned_cases_sha256": "44b1467ad78f4887e88175ca4f1fa651cd917a683938cfc36fce756b4384d82a",
+   "base_files_sha256": "fb8bb2a8f0e622d6be0df4c5784ada7d38c7404e956f027013e812ec2064f310",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/java2/codecontests-493-c-vasya-and-basketball-java",
+   "slot": "codecontests-493-c-vasya-and-basketball-java",
+   "base": "205f3781e98c94c3273e0c6f7ce78a6ec78f1e9f",
+   "revision": 1,
+   "brief_sha256": "3019c1c915a68a1baa636d858167718e2b9d9831d765d8806dac76a012a18485",
+   "cases_sha256": "b0e3e533bc355feeefd89b3e111a2e0b536b4382e021b7e057c7db8aaa685a3d",
+   "pinned_cases_sha256": "b0e3e533bc355feeefd89b3e111a2e0b536b4382e021b7e057c7db8aaa685a3d",
+   "base_files_sha256": "2bff02a6ca79e8d9e5b1ad622a8b2e8379406e4ecc656a17fe9f480744000655",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/java2/codecontests-50-a-domino-piling-java",
@@ -8256,6 +8594,45 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/java2/codecontests-50-b-choosing-symbol-pairs-java",
+   "slot": "codecontests-50-b-choosing-symbol-pairs-java",
+   "base": "b803cfcbb7a3eb4de26abec4d28dab07575891dd",
+   "revision": 1,
+   "brief_sha256": "2416064a808312469b3c789fad5f15845a9cb27a33f5100e0135aa3de7a8b97f",
+   "cases_sha256": "6a0bb0c6290682b4fc5872054a34845f739c81700145c46fe6ce83e992837ea2",
+   "pinned_cases_sha256": "6a0bb0c6290682b4fc5872054a34845f739c81700145c46fe6ce83e992837ea2",
+   "base_files_sha256": "bea2b6afaaa9dbfe0614c62662014c358eddce44b9a2d9dd9244ad39034499c2",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/java2/codecontests-500-b-new-year-permutation-java",
+   "slot": "codecontests-500-b-new-year-permutation-java",
+   "base": "0cfecfd46034e3b5038f1c920744e52e141c75a6",
+   "revision": 1,
+   "brief_sha256": "167007b8e40a2ab16aad55926f6346fd045b92275610283f88e5c20295f30424",
+   "cases_sha256": "ba7972396cfe12bcda8fd73a5ffd2d56b4632c60d49fa266d9d9dece5696f614",
+   "pinned_cases_sha256": "ba7972396cfe12bcda8fd73a5ffd2d56b4632c60d49fa266d9d9dece5696f614",
+   "base_files_sha256": "dcf418646c8107479449cf68e78dcc71aa6c95050b7790f292eaf3481ecc6f93",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/java2/codecontests-525-c-ilya-and-sticks-java",
+   "slot": "codecontests-525-c-ilya-and-sticks-java",
+   "base": "5fc7c8ffdeb5f7ea3a7c592978e5d2d2920b7ccc",
+   "revision": 1,
+   "brief_sha256": "3ab19f4781c8af7911d0d864df957705f3e3bd35b0e6c17e2f60d4c5375aba6b",
+   "cases_sha256": "dc510f5cdb9b8b99062a3d327e2aec6008d6bb5fe7a00ef1cb3e8c70a66b8690",
+   "pinned_cases_sha256": "dc510f5cdb9b8b99062a3d327e2aec6008d6bb5fe7a00ef1cb3e8c70a66b8690",
+   "base_files_sha256": "3cff705c92269efcb8c3683f1ee7230b97de7fa76b80eee6196b8759d5e0705a",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/java2/codecontests-555-e-case-of-computer-network-java",
    "slot": "codecontests-555-e-case-of-computer-network-java",
    "base": "099b601dd708e56cd58af2eb5d971963e3985125",
@@ -8267,6 +8644,32 @@
    "owned": "Main.java",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/java2/codecontests-557-c-arthur-and-table-java",
+   "slot": "codecontests-557-c-arthur-and-table-java",
+   "base": "128afac3ad4a14c191e22c084b198eca7e7efe11",
+   "revision": 1,
+   "brief_sha256": "868f19a66b480fb9f78f540152fd5c5c36d8e5a2242a7dfc8db1b0bd90928274",
+   "cases_sha256": "68c80adfa032853ab778d3036f5c8a76f8cf02ea4946def2d74f99e737c65de3",
+   "pinned_cases_sha256": "68c80adfa032853ab778d3036f5c8a76f8cf02ea4946def2d74f99e737c65de3",
+   "base_files_sha256": "0ea60f86b81f70585fe7ad4efe31f33f84d374fc516b270c449994d3effea1c9",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/java2/codecontests-584-b-kolya-and-tanya-java",
+   "slot": "codecontests-584-b-kolya-and-tanya-java",
+   "base": "89bc205d00a2794be1738b909ac0f3852c9dc93c",
+   "revision": 1,
+   "brief_sha256": "e7c0c84a17819df6aa76818774aa24a8be379c0ad0eb74a37def68c233b36197",
+   "cases_sha256": "b2725c73110a26a9fcf73c6eff49e46cf2f7b8aa4dfd9ca64dbe9d6602c013b6",
+   "pinned_cases_sha256": "b2725c73110a26a9fcf73c6eff49e46cf2f7b8aa4dfd9ca64dbe9d6602c013b6",
+   "base_files_sha256": "308bcab51216b584b2c3c5e3f6a0d1af42412993a339a12535a6f581464caaf1",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/java2/codecontests-610-a-pasha-and-stick-java",

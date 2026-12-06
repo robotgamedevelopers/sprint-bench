@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:158-e-phone-talks"
+ ],
+ "identity": "card-identity/1",
+ "language": "cpp",
+ "port_of": null,
+ "problem_key": "codeforces:158E",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/158-e-phone-talks"
+ ]
+}

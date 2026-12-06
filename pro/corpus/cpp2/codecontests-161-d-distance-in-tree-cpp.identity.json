@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:161-d-distance-in-tree"
+ ],
+ "identity": "card-identity/1",
+ "language": "cpp",
+ "port_of": null,
+ "problem_key": "codeforces:161D",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/161-d-distance-in-tree"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:584B",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:584-b-kolya-and-tanya"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/584-b-kolya-and-tanya"
+ ]
+}

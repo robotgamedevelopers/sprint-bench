@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:396-d-on-sum-of-number-of-inversions-in-permutations"
+ ],
+ "identity": "card-identity/1",
+ "language": "cpp",
+ "port_of": null,
+ "problem_key": "codeforces:396D",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/396-d-on-sum-of-number-of-inversions-in-permutations"
+ ]
+}

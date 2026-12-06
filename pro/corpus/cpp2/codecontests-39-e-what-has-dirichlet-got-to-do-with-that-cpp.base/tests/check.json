@@ -1,0 +1,67 @@
+{
+ "canary": "sprint-corpus-0cd2de7d-9a8b-4deb-9459-eb47a376da43",
+ "language": "cpp",
+ "toolchain": [
+  {
+   "cmd": [
+    "c++",
+    "--version"
+   ],
+   "pattern": "version (\\d+\\.\\d+(?:\\.\\d+)?)"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "c++",
+   "-std=c++20",
+   "-O2",
+   "-o",
+   "tests/main.bin",
+   "main.cpp"
+  ]
+ ],
+ "run": [
+  "tests/main.bin"
+ ],
+ "interface": {
+  "kind": "stdio",
+  "compare": "tokens",
+  "checker": null,
+  "limits": {
+   "time_ms": 2000,
+   "memory_mb": 64
+  }
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "stdin": "3 1 4\n",
+   "expected": {
+    "stdout": "Stas\n\n"
+   }
+  },
+  {
+   "id": "p002",
+   "stdin": "2 2 10\n",
+   "expected": {
+    "stdout": "Masha\n\n"
+   }
+  },
+  {
+   "id": "p003",
+   "stdin": "5 5 16808\n",
+   "expected": {
+    "stdout": "Masha\n\n"
+   }
+  },
+  {
+   "id": "p004",
+   "stdin": "1 4 10\n",
+   "expected": {
+    "stdout": "Missing\n\n"
+   }
+  }
+ ],
+ "time_factor": 1.0
+}
