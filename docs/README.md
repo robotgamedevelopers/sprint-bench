@@ -4,6 +4,30 @@ Proven trial cards and scoring for testing coding work. This is the full
 guide; the top-level [README](../README.md) is the short version.
 
 
+## Get the cards
+
+The tiered cards and runner are on the [tier branch](https://github.com/robotgamedevelopers/sprint-bench/tree/stella/flash-pro-1000). To get them in a fresh checkout:
+
+```sh
+git clone --branch stella/flash-pro-1000 https://github.com/robotgamedevelopers/sprint-bench.git
+cd sprint-bench
+```
+
+Open a task's Markdown file in its tier folder to read the brief. To try one Flash card against your model, set your endpoint and model name and run:
+
+```sh
+./bench --tier flash --limit 1 --api openai --base-url "$MODEL_ENDPOINT" --model "$MODEL_NAME"
+```
+
+Use `--tier pro` for Pro. Omit `--limit` to run the whole tier and set `--width` to the number of cards to run in parallel. Full scoring requires Linux, the language toolchain and, for corpus cards, the matching private held-back tests.
+
+The tier folders hold candidates while we measure their difficulty. For Flash, Inky, DeepSeek v4.1, Haiku, Luna and Hydrogen must each solve every card promptly on an independent attempt. Pro requires a genuine Inky miss and passes from at least four of DeepSeek v4.1, Haiku, Luna, Hydrogen, Terra and Sonnet under comparable conditions. A broken grader or an interrupted run leaves the result open.
+
+Version 1.0.0 will ship when 1,000 Flash cards and 1,000 Pro cards meet these criteria.
+
+The rest of this guide covers the original schema benchmark on `main`. The [tier branch guide](https://github.com/robotgamedevelopers/sprint-bench/blob/stella/flash-pro-1000/docs/README.md) covers the newer cards and their scoring requirements.
+
+
 A public benchmark of small, self-contained implementation tasks ("cards")
 for coding agents and models. Each card is one feature of one language
 backend of [mas-bandwidth/schema](https://github.com/mas-bandwidth/schema)
