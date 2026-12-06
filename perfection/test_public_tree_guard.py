@@ -43,6 +43,21 @@ class PublicTreeGuardTest(unittest.TestCase):
     def test_a_clean_tree_passes(self):
         self.assertEqual(guard.problems(self.root), [])
 
+    def test_go_selectors_are_code_and_hostnames_in_text_stay_visible(self):
+        names = ["compile" + ".LOCAL", "resolve" + ".Local", "thread" + ".Local"]
+        code = f"case {names[0]}:\ncase {names[1]}:\nif {names[2]}(key) != nil {{}}\n"
+        self.put("public/driver.go", code)
+        self.assertEqual(guard.problems(self.root), [])
+        self.assertTrue(guard.problems(self.root, hosts=[names[0].lower()]))
+        for suffix in ("// " + code, "/*\n" + code + "*/", chr(96) + code + chr(96),
+                       '"' + names[2] + '(key)"', "ordinary" + ".local:", names[2] + ".local"):
+            with self.subTest(suffix=suffix):
+                self.put("public/driver.go", code + suffix)
+                self.assertTrue(guard.problems(self.root))
+        self.put("public/driver.go", code)
+        self.put("docs/names.txt", code)
+        self.assertTrue(guard.problems(self.root))
+
     def test_a_planted_private_ledger_is_refused(self):
         self.put("scoring/cases/zig/t07-table-fixed-counted-arrays.jsonl", json.dumps(ROW) + "\n")
         found = guard.problems(self.root)

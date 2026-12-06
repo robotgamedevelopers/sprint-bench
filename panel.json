@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-launch-256-bitwriter",
- "digest": "866a5281d99569d1036be648e334d062a04999ae701de1ca06f24ee868eaa93e",
- "version": "launch-256-bitwriter",
+ "panel": "sprint-bench-panel-launch-256-starlark-five",
+ "digest": "e5a4146f4881fee67abbadd420b1012835651cc36620c8eea5634e641bcf2066",
+ "version": "launch-256-starlark-five",
  "scoring_sha256": "87e37b50576aa4d78b5b66c06ba875206ea61e3f6c1f7d2df9e62cd38d052148",
  "cards": [
   {
@@ -1063,6 +1063,71 @@
    "pinned_cases_sha256": "0a30bacf89f9a2630c79cdc0ffbadd272ff11472cddc2c497dcd2c9ef33dd700",
    "base_files_sha256": "3ad3e5b9d7edb451f3650ae63353cd1321874235d394b9646bd7597452f68ca8",
    "owned": "Solution.scala",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
+   "card": "corpus/starlark/codecontests-23-b-party-starlark",
+   "slot": "codecontests-23-b-party-starlark",
+   "base": "c68a6f135cafafad0cd6536f494ab9a8ba1b2ca2",
+   "revision": 3,
+   "brief_sha256": "95400e5f5162ed56e5cb9516ee17f3b9bbcabebfac3568193381b1f496169ca7",
+   "cases_sha256": "27edc0f9be4e36d3dce27184892cdd2550b12091532eed4da227af0c6e2a17bb",
+   "pinned_cases_sha256": "27edc0f9be4e36d3dce27184892cdd2550b12091532eed4da227af0c6e2a17bb",
+   "base_files_sha256": "9bb21db6fd32d1a39c243cc4f079e7a36e3801f6a7c0dff1204a189f8dbe9ac1",
+   "owned": "main.star",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
+   "card": "corpus/starlark/codecontests-465-a-inc-arg-starlark",
+   "slot": "codecontests-465-a-inc-arg-starlark",
+   "base": "55f7fd735417bd1ff6a912b1605bf94cffe9d9ee",
+   "revision": 2,
+   "brief_sha256": "86916c57f23773419c55bb5198b34c38a492667a3af76b44e6f2accbc4dec2b3",
+   "cases_sha256": "5c37c048da68f4df56b6a22dac0089109f536bae325c514c2cc86c69fb5450f9",
+   "pinned_cases_sha256": "5c37c048da68f4df56b6a22dac0089109f536bae325c514c2cc86c69fb5450f9",
+   "base_files_sha256": "0e4d175923e4cb22cc749171d4f6e4c30b39d2146683d0769da4bc3b22b288f7",
+   "owned": "main.star",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
+   "card": "corpus/starlark/codecontests-610-a-pasha-and-stick-starlark",
+   "slot": "codecontests-610-a-pasha-and-stick-starlark",
+   "base": "b2436fa7e6839fd580b8b0b18b08a912ea98e478",
+   "revision": 3,
+   "brief_sha256": "aaa9858e46fd900439adea391c751ab867dc4e730dd1becde46ea3fd7dd0469b",
+   "cases_sha256": "aaf40eab23a176e11f671792add156084a55992f01d88026693eea417a2cddd3",
+   "pinned_cases_sha256": "aaf40eab23a176e11f671792add156084a55992f01d88026693eea417a2cddd3",
+   "base_files_sha256": "f3542153943e26d911868447533c82c6837313db6a455ef6d2c5b78361cae2ed",
+   "owned": "main.star",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
+   "card": "corpus/starlark/codecontests-931-a-friends-meeting-starlark",
+   "slot": "codecontests-931-a-friends-meeting-starlark",
+   "base": "34bab74507b00b273349da88cdfca6efa11382b3",
+   "revision": 2,
+   "brief_sha256": "30d16b5b429718d425e155e6bec4395339814d521654966c380bee1df5d1f201",
+   "cases_sha256": "6b76cd324182bf6fbab15988461f77a36c8e427668df609e4e5b14f4575ffede",
+   "pinned_cases_sha256": "6b76cd324182bf6fbab15988461f77a36c8e427668df609e4e5b14f4575ffede",
+   "base_files_sha256": "173f678699a72789585526d686062325c6df1732dfe1903c03c75b044d526ece",
+   "owned": "main.star",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
+   "card": "corpus/starlark/ex-hamming-starlark",
+   "slot": "ex-hamming-starlark",
+   "base": "026386fcc2668266f37ee697c5126782f6431e8c",
+   "revision": 2,
+   "brief_sha256": "40ea2574f760b985a64b4e98dc87251ffa1f45aa179039079c4b0ad017833f31",
+   "cases_sha256": "385246d8230c104fbf3e97508929c5012389c33089ef1df4d567e1c846d66e00",
+   "pinned_cases_sha256": "385246d8230c104fbf3e97508929c5012389c33089ef1df4d567e1c846d66e00",
+   "base_files_sha256": "eb6fe93723eaea2349d768aa8cc135c9c266cea87f7f0c3a8a8c6da5a3e9e222",
+   "owned": "solution.star",
    "family": "corpus",
    "catalog": "ready"
   },
@@ -3030,7 +3095,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-launch-256",
-  "digest": "903a898f0e894fbf911d55c88d606cb588dd1fdbc9ddd553783a074aaa7a7a6a"
+  "panel": "sprint-bench-panel-launch-256-bitwriter",
+  "digest": "866a5281d99569d1036be648e334d062a04999ae701de1ca06f24ee868eaa93e"
  }
 }

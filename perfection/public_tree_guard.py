@@ -78,6 +78,25 @@ def tracked(root: Path) -> list[str]:
                   if p.is_file() and not p.is_symlink() and ".git" not in p.relative_to(root).parts)
 
 
+# Scan quoted text and comments verbatim. Only these Starlark Go selectors in
+# executable source overlap the generic hostname syntax.
+GO_SELECTORS = re.compile(
+    r'//[^\n]*|/\*[\s\S]*?(?:\*/|\Z)|\x60[^\x60]*(?:\x60|\Z)'
+    r'|"(?:\\.|[^"\\\n])*(?:"|(?=\n)|\Z)'
+    r"|'(?:\\.|[^'\\\n])*(?:'|(?=\n)|\Z)"
+    r"|(?<![\w.])(?P<selector>(?:resolve\.Local|compile\.LOCAL)(?=:)|thread\.Local(?=\())")
+
+
+def go_host_text(text: str, explicit_hosts: set[str]) -> str:
+    def replace(match):
+        selector = match.group("selector")
+        if selector is None or selector.lower() in explicit_hosts:
+            return match.group()
+        return selector.replace(".", " ")
+
+    return GO_SELECTORS.sub(replace, text)
+
+
 def allowlist(root: Path) -> dict[str, str]:
     allowed = {}
     path = root / ALLOWLIST
@@ -125,7 +144,9 @@ def problems(root: Path, hosts: list[str] | None = None) -> list[str]:
     """Every problem in the tree; hosts is the private host list (read from this machine when None)."""
     root = Path(root)
     allowed = allowlist(root)
-    pattern = host_pattern(private_hosts() if hosts is None else hosts)
+    names = private_hosts() if hosts is None else hosts
+    pattern = host_pattern(names)
+    explicit_hosts = {host.lower() for host in names}
     found = []
     for name in tracked(root):
         path = root / name
@@ -137,7 +158,10 @@ def problems(root: Path, hosts: list[str] | None = None) -> list[str]:
             continue
         if b"\0" not in data[:8192]:  # text: no machine names or home directories
             # sprint-corpus cardgen's fixed Go module prefix (module exercism.local/<pkg>) names no machine
-            hit = pattern.search(data.decode("utf-8", "replace").replace("exercism.local/", "exercism-module/"))
+            text = data.decode("utf-8", "replace").replace("exercism.local/", "exercism-module/")
+            if name.endswith(".go"):
+                text = go_host_text(text, explicit_hosts)
+            hit = pattern.search(text)
             if hit:
                 line = data[:hit.start()].count(b"\n") + 1
                 found.append(f"{name}:{line}: a machine name or home directory ({len(hit.group(0))} characters); "
