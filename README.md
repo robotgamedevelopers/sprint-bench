@@ -6,7 +6,7 @@
 | --- | --- |
 | [Flash](flash/) | Fast, easy tasks that Inky, DeepSeek v4.1, Haiku, Luna and Hydrogen all solve. |
 | [Pro](pro/) | Tasks that Sonnet, Terra, Hydrogen and MiniMax M4 all solve on their first attempt. |
-| [Heavy](heavy/) | Tasks DeepSeek Flash missed on its first attempt. |
+| [Heavy](heavy/) | Tasks that MiniMax M4, Opus, Sol and Neon all solve. |
 
 The linked folders contain candidates you can try while we verify each card’s difficulty.
 
