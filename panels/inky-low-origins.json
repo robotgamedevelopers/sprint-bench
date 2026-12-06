@@ -1,0 +1,60 @@
+{
+  "cohorts": [
+    {
+      "cards": 1000,
+      "catalog": "flash",
+      "commit": "1d752f64cdf293dacc8398c0f17f19359120ddf3",
+      "panel_digest": "1a75f65132dbf023114fb06dcb70da84aa0214bd8e6e7e706d0944f7c9cc18e0",
+      "per_language": {
+        "c": 55,
+        "cpp": 56,
+        "csharp": 55,
+        "gdscript": 56,
+        "go": 56,
+        "goose": 55,
+        "java": 56,
+        "js": 56,
+        "kotlin": 55,
+        "lobster": 55,
+        "lua": 56,
+        "moo": 56,
+        "odin": 56,
+        "python": 55,
+        "rust": 56,
+        "scala": 55,
+        "starlark": 56,
+        "zig": 55
+      },
+      "selection_sha256": "4f55cbe83a8b40e5eecd4e100deea724c27750adde7a5cc36daa8c28f1c81806"
+    },
+    {
+      "cards": 1000,
+      "catalog": "pro",
+      "commit": "1094a354c551fa5d92d4ed189a96d06bf2d55e34",
+      "panel_digest": "a9cf28fa2107be9e8c92d5894a2ef6ce86ac66d1929ae46a30ddeed3fb61b0ac",
+      "per_language": {
+        "c": 56,
+        "cpp": 56,
+        "csharp": 56,
+        "gdscript": 56,
+        "go": 55,
+        "goose": 56,
+        "java": 55,
+        "js": 55,
+        "kotlin": 56,
+        "lobster": 56,
+        "lua": 55,
+        "moo": 55,
+        "odin": 55,
+        "python": 56,
+        "rust": 55,
+        "scala": 56,
+        "starlark": 55,
+        "zig": 56
+      },
+      "selection_sha256": "b4ee0505326dca3cf4426647043e79a0592056885c5cbe4b918c38c99cce2878"
+    }
+  ],
+  "description": "Read panel.json at each commit, select rows whose catalog matches, sort by card, and hash UTF-8 lines of tab-separated card, base, brief_sha256 and cases_sha256 with a final newline.",
+  "schema": "sprint-bench-acquisition-origins/1"
+}
