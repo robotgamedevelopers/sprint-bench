@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1519-f-chests-and-keys"
+ ],
+ "identity": "card-identity/1",
+ "language": "lua",
+ "port_of": null,
+ "problem_key": "codeforces:1519F",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1519-f-chests-and-keys"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1279F",
+ "language": "kotlin",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1279-f-new-year-and-handle-change"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1279-f-new-year-and-handle-change"
+ ]
+}

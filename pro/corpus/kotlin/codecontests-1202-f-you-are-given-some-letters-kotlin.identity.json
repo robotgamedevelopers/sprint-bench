@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1202F",
+ "language": "kotlin",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1202-f-you-are-given-some-letters"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1202-f-you-are-given-some-letters"
+ ]
+}

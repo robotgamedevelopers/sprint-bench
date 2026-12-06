@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1182F",
+ "language": "scala",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1182-f-maximum-sine"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1182-f-maximum-sine"
+ ]
+}
