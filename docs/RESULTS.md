@@ -8,11 +8,11 @@ Each table tracks candidates for its current tier. See the [tier definitions and
 
 Inky has verified **100/100** cards for the language-balanced Easy 100. Each has a correct vanilla v3.0.3 low-effort submission in under ten minutes. Referee time is outside the solve clock. The Fast 24 is the fixed subset for quick comparisons.
 
-DeepSeek v4.1 Flash has run on **1,923/1,923** current Flash and Pro card revisions. The tables show the first attempt on each exact revision. Four Heavy cards passed their first DeepSeek attempt and failed a later run.
+DeepSeek v4.1 Flash has run on **1,921/1,921** current Flash and Pro card revisions. The tables show the first attempt on each exact revision. Four Heavy cards passed their first DeepSeek attempt and failed a later run.
 
-Hydrogen has submitted **682/1,000** cards from the frozen Pro panel. The referee has confirmed **252 passes and 1 miss**. 429 submissions await a definitive grade. The submitting runner reported that the first 660 passed the public checks. It used the Antigravity harness with the Flash model setting.
+Hydrogen has submitted **682/1,000** cards from the frozen Pro panel. The referee has confirmed **475 passes and 1 miss**. 206 submissions await a definitive grade. The submitting runner reported that the first 660 passed the public checks. It used the Antigravity harness with the Flash model setting.
 
-Tables follow the [card catalog at 6c8a8981](https://github.com/robotgamedevelopers/sprint-bench/tree/6c8a8981c8c4b565be728ea0e88531d7b81692c1).
+Tables follow the [card catalog at b7bcc047](https://github.com/robotgamedevelopers/sprint-bench/tree/b7bcc047616effd55bc636520d3fd6a4189c84b1).
 
 <!-- live-results:end -->
 
@@ -391,8 +391,6 @@ Tables follow the [card catalog at 6c8a8981](https://github.com/robotgamedevelop
 | js | codecontests-216-b-forming-teams-js |  | ✅ |  |  |  |
 | js | codecontests-578-d-lcs-again-js |  | ✅ |  |  |  |
 | js | codecontests-675-c-money-transfers-js | ✅ | ✅ |  |  |  |
-| js | codecontests-988-f-rain-and-umbrellas-js |  | ✅ |  |  |  |
-| js | cyclic-spectrum-identifiability-js |  | ✅ |  |  |  |
 | js | ex-majority-element-js | ✅ | ✅ |  |  |  |
 | js | ex-rate-limiter-js | ✅ | ✅ |  |  |  |
 | js | humaneval-120-js | ✅ | ✅ |  |  |  |
@@ -1145,7 +1143,7 @@ Tables follow the [card catalog at 6c8a8981](https://github.com/robotgamedevelop
 | gdscript | codecontests-1131-a-sea-battle-gdscript |  |  | ✅ |  |  |  |  |
 | gdscript | codecontests-1137-e-train-car-selection-gdscript |  |  |  |  | ✅ |  |  |
 | gdscript | codecontests-1142-d-foreigner-gdscript |  |  | ✅ |  | ✅ |  |  |
-| gdscript | codecontests-1149-d-abandoning-roads-gdscript |  |  |  |  |  |  |  |
+| gdscript | codecontests-1149-d-abandoning-roads-gdscript |  |  |  |  | ✅ |  |  |
 | gdscript | codecontests-1172-e-nauuo-and-odt-gdscript |  |  |  |  | ✅ |  |  |
 | gdscript | codecontests-1182-f-maximum-sine-gdscript |  |  | ✅ |  | ✅ |  |  |
 | gdscript | codecontests-1197-f-coloring-game-gdscript |  |  |  |  | ✅ |  |  |
@@ -1218,232 +1216,232 @@ Tables follow the [card catalog at 6c8a8981](https://github.com/robotgamedevelop
 | go | humaneval-159-go |  |  | ✅ |  | ✅ |  |  |
 | go | humaneval-18-go |  |  | ✅ |  | ✅ |  |  |
 | go | humaneval-26-go |  |  | ✅ |  | ✅ |  |  |
-| go | humaneval-35-go |  |  | ✅ |  |  |  |  |
-| go | humaneval-42-go |  |  | ✅ |  |  |  |  |
-| go | humaneval-43-go |  |  | ✅ |  |  |  |  |
-| go | humaneval-52-go |  |  | ✅ |  |  |  |  |
-| go | humaneval-73-go |  |  | ✅ |  |  |  |  |
-| go | humaneval-89-go |  |  | ✅ |  |  |  |  |
-| go | mbpp-139-go |  |  | ✅ |  |  |  |  |
-| go | mbpp-292-go |  |  | ✅ |  |  |  |  |
-| go | mbpp-293-go |  |  | ✅ |  |  |  |  |
-| go | mbpp-311-go |  |  | ✅ |  |  |  |  |
-| go | mbpp-388-go |  |  | ✅ |  |  |  |  |
-| go | mbpp-414-go |  |  | ✅ |  |  |  |  |
-| go | mbpp-420-go |  |  | ✅ |  |  |  |  |
-| go | mbpp-432-go |  |  | ✅ |  |  |  |  |
-| go | mbpp-458-go |  |  | ✅ |  |  |  |  |
-| go | mbpp-477-go |  |  | ✅ |  |  |  |  |
-| go | mbpp-557-go |  |  | ✅ |  |  |  |  |
-| go | mbpp-56-go |  |  | ✅ |  |  |  |  |
-| go | mbpp-586-go |  |  | ✅ |  |  |  |  |
-| go | mbpp-606-go |  |  | ✅ |  |  |  |  |
-| go | mbpp-614-go |  |  | ✅ |  |  |  |  |
-| goose | codecontests-1010-e-store-goose |  |  | ✅ |  |  |  |  |
-| goose | codecontests-1023-g-pisces-goose |  |  |  |  |  |  |  |
-| goose | codecontests-1036-g-sources-and-sinks-goose |  |  | ✅ |  |  |  |  |
-| goose | codecontests-1037-g-a-game-on-strings-goose |  |  | ✅ |  |  |  |  |
-| goose | codecontests-1054-g-new-road-network-goose |  |  | ✅ |  |  |  |  |
-| goose | codecontests-1054-h-epic-convolution-goose |  |  | ✅ |  |  |  |  |
-| goose | codecontests-1056-h-detect-robots-goose |  |  | ✅ |  |  |  |  |
-| goose | codecontests-1103-d-professional-layer-goose |  |  |  |  |  |  |  |
-| goose | codecontests-1119-f-niyaz-and-small-degrees-goose |  |  |  |  |  |  |  |
-| goose | codecontests-1129-d-isolation-goose |  |  | ✅ |  |  |  |  |
+| go | humaneval-35-go |  |  | ✅ |  | ✅ |  |  |
+| go | humaneval-42-go |  |  | ✅ |  | ✅ |  |  |
+| go | humaneval-43-go |  |  | ✅ |  | ✅ |  |  |
+| go | humaneval-52-go |  |  | ✅ |  | ✅ |  |  |
+| go | humaneval-73-go |  |  | ✅ |  | ✅ |  |  |
+| go | humaneval-89-go |  |  | ✅ |  | ✅ |  |  |
+| go | mbpp-139-go |  |  | ✅ |  | ✅ |  |  |
+| go | mbpp-292-go |  |  | ✅ |  | ✅ |  |  |
+| go | mbpp-293-go |  |  | ✅ |  | ✅ |  |  |
+| go | mbpp-311-go |  |  | ✅ |  | ✅ |  |  |
+| go | mbpp-388-go |  |  | ✅ |  | ✅ |  |  |
+| go | mbpp-414-go |  |  | ✅ |  | ✅ |  |  |
+| go | mbpp-420-go |  |  | ✅ |  | ✅ |  |  |
+| go | mbpp-432-go |  |  | ✅ |  | ✅ |  |  |
+| go | mbpp-458-go |  |  | ✅ |  | ✅ |  |  |
+| go | mbpp-477-go |  |  | ✅ |  | ✅ |  |  |
+| go | mbpp-557-go |  |  | ✅ |  | ✅ |  |  |
+| go | mbpp-56-go |  |  | ✅ |  | ✅ |  |  |
+| go | mbpp-586-go |  |  | ✅ |  | ✅ |  |  |
+| go | mbpp-606-go |  |  | ✅ |  | ✅ |  |  |
+| go | mbpp-614-go |  |  | ✅ |  | ✅ |  |  |
+| goose | codecontests-1010-e-store-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | codecontests-1023-g-pisces-goose |  |  |  |  | ✅ |  |  |
+| goose | codecontests-1036-g-sources-and-sinks-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | codecontests-1037-g-a-game-on-strings-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | codecontests-1054-g-new-road-network-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | codecontests-1054-h-epic-convolution-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | codecontests-1056-h-detect-robots-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | codecontests-1103-d-professional-layer-goose |  |  |  |  | ✅ |  |  |
+| goose | codecontests-1119-f-niyaz-and-small-degrees-goose |  |  |  |  | ✅ |  |  |
+| goose | codecontests-1129-d-isolation-goose |  |  | ✅ |  | ✅ |  |  |
 | goose | codecontests-1131-a-sea-battle-goose |  |  | ✅ |  |  |  |  |
-| goose | codecontests-1137-e-train-car-selection-goose |  |  | ✅ |  |  |  |  |
-| goose | codecontests-1142-d-foreigner-goose |  |  | ✅ |  |  |  |  |
-| goose | codecontests-1149-d-abandoning-roads-goose |  |  |  |  |  |  |  |
-| goose | codecontests-1172-e-nauuo-and-odt-goose |  |  |  |  |  |  |  |
-| goose | codecontests-1182-f-maximum-sine-goose |  |  | ✅ |  |  |  |  |
-| goose | codecontests-1197-f-coloring-game-goose |  |  |  |  |  |  |  |
+| goose | codecontests-1137-e-train-car-selection-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | codecontests-1142-d-foreigner-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | codecontests-1149-d-abandoning-roads-goose |  |  |  |  | ✅ |  |  |
+| goose | codecontests-1172-e-nauuo-and-odt-goose |  |  |  |  | ✅ |  |  |
+| goose | codecontests-1182-f-maximum-sine-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | codecontests-1197-f-coloring-game-goose |  |  |  |  | ✅ |  |  |
 | goose | codecontests-1202-f-you-are-given-some-letters-goose |  |  | ✅ |  |  |  |  |
-| goose | codecontests-1208-h-red-blue-tree-goose |  |  |  |  |  |  |  |
-| goose | codecontests-1210-g-mateusz-and-escape-room-goose |  |  | ✅ |  |  |  |  |
-| goose | codecontests-1221-g-graph-and-numbers-goose |  |  | ✅ |  |  |  |  |
-| goose | codecontests-1238-g-adilbek-and-the-watering-system-goose |  |  | ✅ |  |  |  |  |
-| goose | codecontests-1279-f-new-year-and-handle-change-goose |  |  | ✅ |  |  |  |  |
+| goose | codecontests-1208-h-red-blue-tree-goose |  |  |  |  | ✅ |  |  |
+| goose | codecontests-1210-g-mateusz-and-escape-room-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | codecontests-1221-g-graph-and-numbers-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | codecontests-1238-g-adilbek-and-the-watering-system-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | codecontests-1279-f-new-year-and-handle-change-goose |  |  | ✅ |  | ✅ |  |  |
 | goose | codecontests-13-e-holes-goose |  |  | ✅ |  |  |  |  |
-| goose | codecontests-1307-f-cow-and-vacation-goose |  |  |  |  |  |  |  |
-| goose | codecontests-1313-e-concatenation-with-intersection-goose |  |  | ✅ |  |  |  |  |
-| goose | codecontests-1371-f-raging-thunder-goose |  |  | ✅ |  |  |  |  |
-| goose | codecontests-1425-c-captain-of-knights-goose |  |  |  |  |  |  |  |
+| goose | codecontests-1307-f-cow-and-vacation-goose |  |  |  |  | ✅ |  |  |
+| goose | codecontests-1313-e-concatenation-with-intersection-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | codecontests-1371-f-raging-thunder-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | codecontests-1425-c-captain-of-knights-goose |  |  |  |  | ✅ |  |  |
 | goose | codecontests-1458-d-flip-and-reverse-goose | ❌ |  | ✅ |  |  |  |  |
-| goose | codecontests-1508-f-optimal-encoding-goose |  |  |  |  |  |  |  |
-| goose | codecontests-1515-g-phoenix-and-odometers-goose |  |  | ✅ |  |  |  |  |
-| goose | codecontests-1562-a-the-miracle-and-the-sleeper-goose |  |  | ✅ |  |  |  |  |
-| goose | codecontests-50-a-domino-piling-goose |  |  | ✅ |  |  |  |  |
-| goose | codecontests-610-a-pasha-and-stick-goose |  |  | ✅ |  |  |  |  |
-| goose | codecontests-988-f-rain-and-umbrellas-goose |  |  | ✅ |  |  |  |  |
-| goose | humaneval-115-goose |  |  | ✅ |  |  |  |  |
-| goose | humaneval-159-goose |  |  | ✅ |  |  |  |  |
-| goose | humaneval-26-goose |  |  | ✅ |  |  |  |  |
-| goose | humaneval-35-goose |  |  | ✅ |  |  |  |  |
-| goose | mbpp-458-goose |  |  | ✅ |  |  |  |  |
-| goose | mbpp-477-goose |  |  | ✅ |  |  |  |  |
-| goose | mbpp-557-goose |  |  | ✅ |  |  |  |  |
-| goose | mbpp-56-goose |  |  | ✅ |  |  |  |  |
-| goose | mbpp-572-goose |  |  | ✅ |  |  |  |  |
-| goose | mbpp-586-goose |  |  | ✅ |  |  |  |  |
-| goose | mbpp-606-goose |  |  | ✅ |  |  |  |  |
-| goose | mbpp-614-goose |  |  | ✅ |  |  |  |  |
-| goose | mbpp-623-goose |  |  | ✅ |  |  |  |  |
-| goose | mbpp-644-goose |  |  | ✅ |  |  |  |  |
-| goose | mbpp-71-goose |  |  | ✅ |  |  |  |  |
-| goose | mbpp-732-goose |  |  | ✅ |  |  |  |  |
-| goose | mbpp-754-goose |  |  | ✅ |  |  |  |  |
-| goose | mbpp-770-goose |  |  | ✅ |  |  |  |  |
-| goose | mbpp-782-goose |  |  | ✅ |  |  |  |  |
-| goose | mbpp-787-goose |  |  | ✅ |  |  |  |  |
-| goose | mbpp-803-goose |  |  | ✅ |  |  |  |  |
-| java | bapc-2025-accidentalarithmetic-java |  |  | ✅ |  |  |  |  |
+| goose | codecontests-1508-f-optimal-encoding-goose |  |  |  |  | ✅ |  |  |
+| goose | codecontests-1515-g-phoenix-and-odometers-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | codecontests-1562-a-the-miracle-and-the-sleeper-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | codecontests-50-a-domino-piling-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | codecontests-610-a-pasha-and-stick-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | codecontests-988-f-rain-and-umbrellas-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | humaneval-115-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | humaneval-159-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | humaneval-26-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | humaneval-35-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | mbpp-458-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | mbpp-477-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | mbpp-557-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | mbpp-56-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | mbpp-572-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | mbpp-586-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | mbpp-606-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | mbpp-614-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | mbpp-623-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | mbpp-644-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | mbpp-71-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | mbpp-732-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | mbpp-754-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | mbpp-770-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | mbpp-782-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | mbpp-787-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | mbpp-803-goose |  |  | ✅ |  | ✅ |  |  |
+| java | bapc-2025-accidentalarithmetic-java |  |  | ✅ |  | ✅ |  |  |
 | java | codecontests-1129-d-isolation-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-1131-a-sea-battle-java |  |  | ✅ |  |  |  |  |
+| java | codecontests-1131-a-sea-battle-java |  |  | ✅ |  | ✅ |  |  |
 | java | codecontests-1149-b-three-religions-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-1165-e-two-arrays-and-sum-of-functions-java |  |  | ✅ |  |  |  |  |
+| java | codecontests-1165-e-two-arrays-and-sum-of-functions-java |  |  | ✅ |  | ✅ |  |  |
 | java | codecontests-1216-f-wi-fi-java |  |  | ✅ |  |  |  |  |
 | java | codecontests-1221-g-graph-and-numbers-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-1234-e-special-permutations-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-1353-d-constructing-the-array-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-1462-e1-close-tuples-easy-version-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-1512-f-education-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-1513-e-cost-equilibrium-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-1527-c-sequence-pair-weight-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-1550-c-manhattan-subarrays-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-1572-c-paint-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-1580-d-subsequence-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-1613-e-crazy-robot-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-1619-d-new-year-s-problem-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-1620-d-exact-change-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-17-b-hierarchy-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-172-d-calendar-reform-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-175-c-geometry-horse-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-199-b-special-olympics-java |  |  |  |  |  |  |  |
-| java | codecontests-216-b-forming-teams-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-219-d-choosing-capital-for-treeland-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-244-b-undoubtedly-lucky-numbers-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-251-c-number-transformation-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-282-c-xor-and-or-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-296-b-yaroslav-and-two-strings-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-305-c-ivan-and-powers-of-two-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-320-b-ping-pong-easy-version-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-358-d-dima-and-hares-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-374-c-inna-and-dima-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-374-d-inna-and-sequence-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-382-b-number-busters-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-39-e-what-has-dirichlet-got-to-do-with-that-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-396-d-on-sum-of-number-of-inversions-in-permutations-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-398-d-instant-messanger-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-45-e-director-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-451-d-count-good-substrings-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-455-b-a-lot-of-games-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-474-c-captain-marmot-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-478-c-table-decorations-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-48-c-the-race-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-492-d-vanya-and-computer-game-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-493-c-vasya-and-basketball-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-50-b-choosing-symbol-pairs-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-500-b-new-year-permutation-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-525-c-ilya-and-sticks-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-557-c-arthur-and-table-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-584-b-kolya-and-tanya-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-585-a-gennady-the-dentist-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-599-b-spongebob-and-joke-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-61-d-eternal-victory-java |  |  | ✅ |  |  |  |  |
-| java | codecontests-630-g-challenge-pennants-java |  |  | ✅ |  |  |  |  |
+| java | codecontests-1234-e-special-permutations-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-1353-d-constructing-the-array-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-1462-e1-close-tuples-easy-version-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-1512-f-education-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-1513-e-cost-equilibrium-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-1527-c-sequence-pair-weight-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-1550-c-manhattan-subarrays-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-1572-c-paint-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-1580-d-subsequence-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-1613-e-crazy-robot-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-1619-d-new-year-s-problem-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-1620-d-exact-change-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-17-b-hierarchy-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-172-d-calendar-reform-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-175-c-geometry-horse-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-199-b-special-olympics-java |  |  |  |  | ✅ |  |  |
+| java | codecontests-216-b-forming-teams-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-219-d-choosing-capital-for-treeland-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-244-b-undoubtedly-lucky-numbers-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-251-c-number-transformation-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-282-c-xor-and-or-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-296-b-yaroslav-and-two-strings-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-305-c-ivan-and-powers-of-two-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-320-b-ping-pong-easy-version-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-358-d-dima-and-hares-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-374-c-inna-and-dima-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-374-d-inna-and-sequence-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-382-b-number-busters-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-39-e-what-has-dirichlet-got-to-do-with-that-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-396-d-on-sum-of-number-of-inversions-in-permutations-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-398-d-instant-messanger-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-45-e-director-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-451-d-count-good-substrings-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-455-b-a-lot-of-games-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-474-c-captain-marmot-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-478-c-table-decorations-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-48-c-the-race-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-492-d-vanya-and-computer-game-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-493-c-vasya-and-basketball-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-50-b-choosing-symbol-pairs-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-500-b-new-year-permutation-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-525-c-ilya-and-sticks-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-557-c-arthur-and-table-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-584-b-kolya-and-tanya-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-585-a-gennady-the-dentist-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-599-b-spongebob-and-joke-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-61-d-eternal-victory-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-630-g-challenge-pennants-java |  |  | ✅ |  | ✅ |  |  |
 | js | cf-1154f-js |  |  | ✅ |  |  |  |  |
 | js | cf-1371f-js |  |  | ✅ |  |  |  |  |
-| js | codecontests-1065-e-side-transmutations-js |  |  | ✅ |  |  |  |  |
-| js | codecontests-1108-f-mst-unification-js |  |  | ✅ |  |  |  |  |
-| js | codecontests-1149-b-three-religions-js |  |  | ✅ |  |  |  |  |
-| js | codecontests-1181-d-irrigation-js |  |  | ✅ |  |  |  |  |
-| js | codecontests-1187-f-expected-square-beauty-js |  |  | ✅ |  |  |  |  |
+| js | codecontests-1065-e-side-transmutations-js |  |  | ✅ |  | ✅ |  |  |
+| js | codecontests-1108-f-mst-unification-js |  |  | ✅ |  | ✅ |  |  |
+| js | codecontests-1149-b-three-religions-js |  |  | ✅ |  | ✅ |  |  |
+| js | codecontests-1181-d-irrigation-js |  |  | ✅ |  | ✅ |  |  |
+| js | codecontests-1187-f-expected-square-beauty-js |  |  | ✅ |  | ✅ |  |  |
 | js | codecontests-1202-f-you-are-given-some-letters-js |  |  | ✅ |  |  |  |  |
-| js | codecontests-1216-f-wi-fi-js |  |  | ✅ |  |  |  |  |
+| js | codecontests-1216-f-wi-fi-js |  |  | ✅ |  | ✅ |  |  |
 | js | codecontests-1221-g-graph-and-numbers-js |  |  | ✅ |  |  |  |  |
-| js | codecontests-1237-e-balanced-binary-search-trees-js |  |  | ✅ |  |  |  |  |
-| js | codecontests-1263-e-editor-js |  |  | ✅ |  |  |  |  |
+| js | codecontests-1237-e-balanced-binary-search-trees-js |  |  | ✅ |  | ✅ |  |  |
+| js | codecontests-1263-e-editor-js |  |  | ✅ |  | ✅ |  |  |
 | js | codecontests-13-e-holes-js |  |  | ✅ |  |  |  |  |
 | js | codecontests-1353-f-decreasing-heights-js |  |  | ✅ |  |  |  |  |
-| js | codecontests-1486-e-paired-payment-js |  |  |  |  |  |  |  |
-| js | codecontests-1513-e-cost-equilibrium-js |  |  | ✅ |  |  |  |  |
-| js | codecontests-1515-g-phoenix-and-odometers-js |  |  | ✅ |  |  |  |  |
-| js | codecontests-1525-e-assimilation-iv-js |  |  | ✅ |  |  |  |  |
+| js | codecontests-1486-e-paired-payment-js |  |  |  |  | ✅ |  |  |
+| js | codecontests-1513-e-cost-equilibrium-js |  |  | ✅ |  | ✅ |  |  |
+| js | codecontests-1515-g-phoenix-and-odometers-js |  |  | ✅ |  | ✅ |  |  |
+| js | codecontests-1525-e-assimilation-iv-js |  |  | ✅ |  | ✅ |  |  |
 | js | codecontests-1527-c-sequence-pair-weight-js | ❌ |  | ✅ |  |  |  |  |
-| js | codecontests-1538-f-interesting-function-js |  |  | ✅ |  |  |  |  |
-| js | codecontests-1572-c-paint-js |  |  | ✅ |  |  |  |  |
-| js | codecontests-21-c-stripe-2-js |  |  | ✅ |  |  |  |  |
-| js | codecontests-264-b-good-sequences-js |  |  | ✅ |  |  |  |  |
-| js | codecontests-573-b-bear-and-blocks-js |  |  | ✅ |  |  |  |  |
+| js | codecontests-1538-f-interesting-function-js |  |  | ✅ |  | ✅ |  |  |
+| js | codecontests-1572-c-paint-js |  |  | ✅ |  | ✅ |  |  |
+| js | codecontests-21-c-stripe-2-js |  |  | ✅ |  | ✅ |  |  |
+| js | codecontests-264-b-good-sequences-js |  |  | ✅ |  | ✅ |  |  |
+| js | codecontests-573-b-bear-and-blocks-js |  |  | ✅ |  | ✅ |  |  |
 | js | codecontests-714-e-sonya-and-problem-wihtout-a-legend-js | ❌ |  | ✅ |  |  |  |  |
-| js | codecontests-865-d-buy-low-sell-high-js |  |  | ✅ |  |  |  |  |
-| js | codenet-p00017-js |  |  | ✅ |  |  |  |  |
-| js | codenet-p00018-js |  |  | ✅ |  |  |  |  |
-| js | codenet-p00357-js |  |  | ✅ |  |  |  |  |
-| js | codenet-p00378-js |  |  | ✅ |  |  |  |  |
-| js | codenet-p00387-js |  |  | ✅ |  |  |  |  |
-| js | codenet-p00590-js |  |  | ✅ |  |  |  |  |
-| js | codenet-p00591-js |  |  | ✅ |  |  |  |  |
-| js | codenet-p00603-js |  |  | ✅ |  |  |  |  |
-| js | codenet-p00637-js |  |  | ✅ |  |  |  |  |
-| js | codenet-p00740-js |  |  | ✅ |  |  |  |  |
-| js | codenet-p00753-js |  |  | ✅ |  |  |  |  |
-| js | codenet-p00754-js |  |  | ✅ |  |  |  |  |
-| js | codenet-p00780-js |  |  | ✅ |  |  |  |  |
-| js | codenet-p00836-js |  |  | ✅ |  |  |  |  |
-| js | codenet-p01093-js |  |  | ✅ |  |  |  |  |
-| js | codenet-p01094-js |  |  | ✅ |  |  |  |  |
-| js | codenet-p01101-js |  |  | ✅ |  |  |  |  |
-| js | codenet-p01109-js |  |  | ✅ |  |  |  |  |
-| js | codenet-p01880-js |  |  | ✅ |  |  |  |  |
-| js | codenet-p02004-js |  |  | ✅ |  |  |  |  |
-| js | codenet-p02260-js |  |  | ✅ |  |  |  |  |
-| js | humaneval-126-js |  |  | ✅ |  |  |  |  |
-| js | humaneval-14-js |  |  | ✅ |  |  |  |  |
-| js | humaneval-157-js |  |  | ✅ |  |  |  |  |
-| js | humaneval-43-js |  |  | ✅ |  |  |  |  |
-| js | humaneval-52-js |  |  | ✅ |  |  |  |  |
-| js | humaneval-82-js |  |  | ✅ |  |  |  |  |
-| js | mbpp-264-js |  |  | ✅ |  |  |  |  |
-| js | mbpp-454-js |  |  | ✅ |  |  |  |  |
+| js | codecontests-865-d-buy-low-sell-high-js |  |  | ✅ |  | ✅ |  |  |
+| js | codecontests-988-f-rain-and-umbrellas-js | ❌ |  | ✅ |  |  |  |  |
+| js | codenet-p00017-js |  |  | ✅ |  | ✅ |  |  |
+| js | codenet-p00018-js |  |  | ✅ |  | ✅ |  |  |
+| js | codenet-p00357-js |  |  | ✅ |  | ✅ |  |  |
+| js | codenet-p00378-js |  |  | ✅ |  | ✅ |  |  |
+| js | codenet-p00387-js |  |  | ✅ |  | ✅ |  |  |
+| js | codenet-p00590-js |  |  | ✅ |  | ✅ |  |  |
+| js | codenet-p00591-js |  |  | ✅ |  | ✅ |  |  |
+| js | codenet-p00603-js |  |  | ✅ |  | ✅ |  |  |
+| js | codenet-p00637-js |  |  | ✅ |  | ✅ |  |  |
+| js | codenet-p00740-js |  |  | ✅ |  | ✅ |  |  |
+| js | codenet-p00753-js |  |  | ✅ |  | ✅ |  |  |
+| js | codenet-p00754-js |  |  | ✅ |  | ✅ |  |  |
+| js | codenet-p00780-js |  |  | ✅ |  | ✅ |  |  |
+| js | codenet-p00836-js |  |  | ✅ |  | ✅ |  |  |
+| js | codenet-p01093-js |  |  | ✅ |  | ✅ |  |  |
+| js | codenet-p01094-js |  |  | ✅ |  | ✅ |  |  |
+| js | codenet-p01101-js |  |  | ✅ |  | ✅ |  |  |
+| js | codenet-p01109-js |  |  | ✅ |  | ✅ |  |  |
+| js | codenet-p01880-js |  |  | ✅ |  | ✅ |  |  |
+| js | codenet-p02004-js |  |  | ✅ |  | ✅ |  |  |
+| js | codenet-p02260-js |  |  | ✅ |  | ✅ |  |  |
+| js | cyclic-spectrum-identifiability-js | ❌ |  | ✅ |  |  |  |  |
+| js | humaneval-126-js |  |  | ✅ |  | ✅ |  |  |
+| js | humaneval-14-js |  |  | ✅ |  | ✅ |  |  |
+| js | humaneval-157-js |  |  | ✅ |  | ✅ |  |  |
+| js | humaneval-43-js |  |  | ✅ |  | ✅ |  |  |
+| js | humaneval-52-js |  |  | ✅ |  | ✅ |  |  |
+| js | humaneval-82-js |  |  | ✅ |  | ✅ |  |  |
 | kotlin | bapc-2024-jumbledscoreboards-kotlin | ✅ |  | ✅ |  |  |  |  |
-| kotlin | codecontests-1010-e-store-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | codecontests-1036-g-sources-and-sinks-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | codecontests-1037-g-a-game-on-strings-kotlin |  |  |  |  |  |  |  |
-| kotlin | codecontests-1054-h-epic-convolution-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | codecontests-1056-h-detect-robots-kotlin |  |  | ✅ |  |  |  |  |
+| kotlin | codecontests-1010-e-store-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | codecontests-1036-g-sources-and-sinks-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | codecontests-1037-g-a-game-on-strings-kotlin |  |  |  |  | ✅ |  |  |
+| kotlin | codecontests-1054-h-epic-convolution-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | codecontests-1056-h-detect-robots-kotlin |  |  | ✅ |  | ✅ |  |  |
 | kotlin | codecontests-1081-h-palindromic-magic-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | codecontests-1103-d-professional-layer-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | codecontests-1108-f-mst-unification-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | codecontests-1119-f-niyaz-and-small-degrees-kotlin |  |  | ✅ |  |  |  |  |
+| kotlin | codecontests-1103-d-professional-layer-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | codecontests-1108-f-mst-unification-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | codecontests-1119-f-niyaz-and-small-degrees-kotlin |  |  | ✅ |  | ✅ |  |  |
 | kotlin | codecontests-1129-d-isolation-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | codecontests-1137-e-train-car-selection-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | codecontests-1142-d-foreigner-kotlin |  |  | ✅ |  |  |  |  |
+| kotlin | codecontests-1137-e-train-car-selection-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | codecontests-1142-d-foreigner-kotlin |  |  | ✅ |  | ✅ |  |  |
 | kotlin | codecontests-1149-b-three-religions-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | codecontests-1149-d-abandoning-roads-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | codecontests-1172-e-nauuo-and-odt-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | codecontests-1182-f-maximum-sine-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | codecontests-1197-f-coloring-game-kotlin |  |  |  |  |  |  |  |
-| kotlin | codecontests-1202-f-you-are-given-some-letters-kotlin |  |  |  |  |  |  |  |
-| kotlin | codecontests-1208-h-red-blue-tree-kotlin |  |  |  |  |  |  |  |
-| kotlin | codecontests-1210-g-mateusz-and-escape-room-kotlin |  |  | ✅ |  |  |  |  |
+| kotlin | codecontests-1149-d-abandoning-roads-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | codecontests-1172-e-nauuo-and-odt-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | codecontests-1182-f-maximum-sine-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | codecontests-1197-f-coloring-game-kotlin |  |  |  |  | ✅ |  |  |
+| kotlin | codecontests-1202-f-you-are-given-some-letters-kotlin |  |  |  |  | ✅ |  |  |
+| kotlin | codecontests-1208-h-red-blue-tree-kotlin |  |  |  |  | ✅ |  |  |
+| kotlin | codecontests-1210-g-mateusz-and-escape-room-kotlin |  |  | ✅ |  | ✅ |  |  |
 | kotlin | codecontests-1216-f-wi-fi-kotlin |  |  | ✅ |  |  |  |  |
 | kotlin | codecontests-1221-g-graph-and-numbers-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | codecontests-1238-g-adilbek-and-the-watering-system-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | codecontests-1279-f-new-year-and-handle-change-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | codecontests-1307-f-cow-and-vacation-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | codecontests-1313-e-concatenation-with-intersection-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | codecontests-1326-f2-wise-men-hard-version-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | codecontests-1334-g-substring-search-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | codecontests-1353-f-decreasing-heights-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | codecontests-1361-e-james-and-the-chase-kotlin |  |  |  |  |  |  |  |
-| kotlin | codecontests-1366-f-jog-around-the-graph-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | codecontests-1366-g-construct-the-string-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | codecontests-1370-e-binary-subsequence-rotation-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | codecontests-1371-f-raging-thunder-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | codecontests-1379-f2-chess-strikes-back-hard-version-kotlin |  |  | ✅ |  |  |  |  |
+| kotlin | codecontests-1238-g-adilbek-and-the-watering-system-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | codecontests-1279-f-new-year-and-handle-change-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | codecontests-1307-f-cow-and-vacation-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | codecontests-1313-e-concatenation-with-intersection-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | codecontests-1326-f2-wise-men-hard-version-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | codecontests-1334-g-substring-search-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | codecontests-1353-f-decreasing-heights-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | codecontests-1361-e-james-and-the-chase-kotlin |  |  |  |  | ✅ |  |  |
+| kotlin | codecontests-1366-f-jog-around-the-graph-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | codecontests-1366-g-construct-the-string-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | codecontests-1370-e-binary-subsequence-rotation-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | codecontests-1371-f-raging-thunder-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | codecontests-1379-f2-chess-strikes-back-hard-version-kotlin |  |  | ✅ |  | ✅ |  |  |
 | kotlin | codecontests-1392-i-kevin-and-grid-kotlin |  |  | ✅ |  |  |  |  |
 | kotlin | codecontests-578-d-lcs-again-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | humaneval-108-kotlin |  |  | ✅ |  |  |  |  |
+| kotlin | humaneval-108-kotlin |  |  | ✅ |  | ✅ |  |  |
 | kotlin | humaneval-115-kotlin |  |  | ✅ |  |  |  |  |
 | kotlin | humaneval-117-kotlin |  |  | ✅ |  |  |  |  |
 | kotlin | humaneval-126-kotlin |  |  | ✅ |  |  |  |  |
@@ -1958,8 +1956,8 @@ Tables follow the [card catalog at 6c8a8981](https://github.com/robotgamedevelop
 | cpp | codecontests-1260-d-a-game-with-traps-cpp |  | ❌ |  |  |  |  | ✅ |
 | csharp | codecontests-1056-h-detect-robots-csharp |  | ❌ |  |  |  |  | ✅ |
 | csharp | codecontests-230-c-shifts-csharp |  | ✅ |  |  |  |  |  |
-| goose | codecontests-1019-e-raining-season-goose |  | ❌ |  |  |  |  |  |
-| goose | codecontests-1081-h-palindromic-magic-goose |  | ❌ |  |  |  |  |  |
+| goose | codecontests-1019-e-raining-season-goose |  | ❌ |  |  |  |  | ✅ |
+| goose | codecontests-1081-h-palindromic-magic-goose |  | ❌ |  |  |  |  | ✅ |
 | java | codecontests-23-b-party-java |  | ✅ |  |  |  |  |  |
 | lobster | codecontests-1054-h-epic-convolution-lobster |  | ❌ |  |  |  |  |  |
 | lobster | codecontests-1129-d-isolation-lobster |  | ❌ |  |  |  |  |  |
