@@ -3,7 +3,7 @@
 Each table tracks candidates for its tier. Models get the brief, starter files and public tests. We check each solution against both public and held-back tests.
 
 - **Flash** — fast, easy cards that inky at low effort, DeepSeek v4.1 Flash, Haiku, Luna and Hydrogen all solve.
-- **Pro** — inky misses at low effort and at least four of six peers solve the card (DeepSeek v4.1 Flash, Haiku, Luna, Hydrogen, Terra and Sonnet).
+- **Pro** — inky misses at low effort and at least four of six peers solve the card (DeepSeek v4.1 Flash, Hydrogen, Terra and Sonnet).
 - **Heavy** — DeepSeek v4.1 Flash misses. MiniMax M4, Opus 5.5, Sol 6.2 and Neon all solve the same card at medium effort.
 - **Frontier** — after a DeepSeek v4.1 Flash miss, any one of those four models has a checked failure at medium effort.
 
