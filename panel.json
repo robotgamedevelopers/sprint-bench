@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-expand-1000-intake",
- "digest": "8d3927d3a10479d63962d53ff3013a303412080a2b593a5c5b328f212040b08d",
+ "digest": "9e03e277a077c3a4cb0e01be4858f3fd4d46bae17cf7c7ada07a5286f5372703",
  "version": "expand-1000-intake",
  "scoring_sha256": "0922e343276d01a8499062728f4b36f5e1ad43144b37e883323a1a1b3bc83663",
  "cards": [
@@ -1738,6 +1738,19 @@
    "cases_sha256": "af8d36ef6604764780ea32368ba4e29157ac02cb6333c43a28e8fd3e360488de",
    "pinned_cases_sha256": "af8d36ef6604764780ea32368ba4e29157ac02cb6333c43a28e8fd3e360488de",
    "base_files_sha256": "b9758b5e12767f3ab59a543faa12948c09298fc6e59771728cee403a623932e5",
+   "owned": "main.zig",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
+   "card": "corpus/zig/codecontests-1619-b-squares-and-cubes-zig",
+   "slot": "codecontests-1619-b-squares-and-cubes-zig",
+   "base": "4a60e5c0bd0346cbb117a12f2bdcf22f04184720",
+   "revision": 1,
+   "brief_sha256": "5d79e5a6b5f6b1a94892bfd07506dba13b4ce343a9ad8fbc7c85422c3e839636",
+   "cases_sha256": "b811cd7bd56511dc56c6bde80e1b89246def20d99c5c15b7bd132b5d216b9d67",
+   "pinned_cases_sha256": "b811cd7bd56511dc56c6bde80e1b89246def20d99c5c15b7bd132b5d216b9d67",
+   "base_files_sha256": "c4c9be603354cd2a279ae029ca9499b4a04dddcc348e57164fe7d44003b3a2a9",
    "owned": "main.zig",
    "family": "corpus",
    "catalog": "ready"
