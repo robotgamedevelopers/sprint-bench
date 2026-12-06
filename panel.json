@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "aea995341de03a90ec1f059c7c0fb27669c2cfa52d3a5a522c09c7200ef8def9",
+ "digest": "c0edd94ae460a9739288abdc14b2c5c87d812be8bb4b090488c1ac9214165894",
  "version": "tier500",
  "scoring_sha256": "28407590591e3ae69ba55a7aed36f1a7a6252743f37de9a5dab0173d20f34897",
  "cards": [
@@ -4031,6 +4031,19 @@
    "catalog": "frontier"
   },
   {
+   "card": "corpus/kotlin/codecontests-448-d-multiplication-table-kotlin",
+   "slot": "codecontests-448-d-multiplication-table-kotlin",
+   "base": "cf87242525ad496a72cdec6634315f76e1e405fd",
+   "revision": 1,
+   "brief_sha256": "3c4dae7642a9f3b98b0e3955d110284682ed528b206caf6541de117dd31be761",
+   "cases_sha256": "c792ad9ec9b74033c54279efb40a7a8050abc2742bc55e650467a1b8b550808e",
+   "pinned_cases_sha256": "c792ad9ec9b74033c54279efb40a7a8050abc2742bc55e650467a1b8b550808e",
+   "base_files_sha256": "6c39384c934fbe62326f5c5a11dc56bb90f3681e86c83bb57ccdc770ecd70f84",
+   "owned": "main.kt",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/kotlin/codecontests-465-a-inc-arg-kotlin",
    "slot": "codecontests-465-a-inc-arg-kotlin",
    "base": "24e481fa4ec2cffb868fb8ffd14c1c1223f4e502",
@@ -7604,6 +7617,19 @@
    "owned": "main.scala",
    "family": "corpus",
    "catalog": "frontier"
+  },
+  {
+   "card": "corpus/scala/codecontests-448-d-multiplication-table-scala",
+   "slot": "codecontests-448-d-multiplication-table-scala",
+   "base": "06f5b7e520126ecf97a9253b52f031826e881ad0",
+   "revision": 1,
+   "brief_sha256": "3aa01387f2598aabc7a33b8c7891c928bae55d1bfbbbbd5382b153e49674c2f5",
+   "cases_sha256": "cb05b84272bef70b2b2df34a6d47020aa435bc19be9913fde361f0a3958a8f49",
+   "pinned_cases_sha256": "cb05b84272bef70b2b2df34a6d47020aa435bc19be9913fde361f0a3958a8f49",
+   "base_files_sha256": "5863440ffda916c910a4966d02052fc4b768e0322c6f98d85157d77d594d8f0b",
+   "owned": "main.scala",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/scala/codecontests-465-a-inc-arg-scala",

@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:448D",
+ "language": "kotlin",
+ "revision": 1,
+ "aliases": [
+  "codecontests:448-d-multiplication-table"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/448-d-multiplication-table"
+ ]
+}
