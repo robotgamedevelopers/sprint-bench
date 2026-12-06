@@ -1,0 +1,56 @@
+{
+ "canary": "sprint-corpus-977f9213-130f-4afc-94c6-2ca89ad1893b",
+ "language": "java",
+ "toolchain": [
+  {
+   "cmd": [
+    "javac",
+    "-version"
+   ],
+   "pattern": "(\\d+\\.\\d+(?:\\.\\d+)?)",
+   "min": "21"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "java",
+   "--source",
+   "21",
+   "tests/BuildStdio.java"
+  ]
+ ],
+ "run": [
+  "java",
+  "-Xss64m",
+  "-cp",
+  "tests/classes",
+  "@tests/java-main.args"
+ ],
+ "interface": {
+  "kind": "stdio",
+  "compare": "tokens_casefold",
+  "checker": null,
+  "limits": {
+   "time_ms": 3000,
+   "memory_mb": 256
+  }
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "stdin": "6 8\nabdabc\n+ 1 a\n+ 1 d\n+ 2 b\n+ 2 c\n+ 3 a\n+ 3 b\n+ 1 c\n- 2\n",
+   "expected": {
+    "stdout": "YES\nYES\nYES\nYES\nYES\nYES\nNO\nYES\n"
+   }
+  },
+  {
+   "id": "p002",
+   "stdin": "6 8\nabbaab\n+ 1 a\n+ 2 a\n+ 3 a\n+ 1 b\n+ 2 b\n+ 3 b\n- 1\n+ 2 z\n",
+   "expected": {
+    "stdout": "YES\nYES\nYES\nYES\nYES\nNO\nYES\nNO\n"
+   }
+  }
+ ],
+ "time_factor": 3.0
+}

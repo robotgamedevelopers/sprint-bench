@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:578-d-lcs-again"
+ ],
+ "identity": "card-identity/1",
+ "language": "js",
+ "port_of": null,
+ "problem_key": "codeforces:578D",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/578-d-lcs-again"
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "canary": "sprint-corpus-40c96f7b-3991-4511-9218-6a2c4f324d62",
+ "language": "js",
+ "toolchain": [
+  {
+   "cmd": [
+    "node",
+    "--version"
+   ],
+   "pattern": "(\\d+\\.\\d+(?:\\.\\d+)?)",
+   "min": "26"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "node",
+   "--check",
+   "main.js"
+  ]
+ ],
+ "run": [
+  "node",
+  "main.js"
+ ],
+ "interface": {
+  "kind": "stdio",
+  "compare": "tokens",
+  "checker": null,
+  "limits": {
+   "time_ms": 2000,
+   "memory_mb": 512
+  }
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "stdin": "3\n100101\n1100011\n10101010\n",
+   "expected": {
+    "stdout": "\n010110\n0110110\n10101010\n"
+   }
+  }
+ ],
+ "time_factor": 3.0
+}

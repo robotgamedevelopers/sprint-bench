@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1149B",
+ "language": "kotlin",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1149-b-three-religions"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1149-b-three-religions"
+ ]
+}

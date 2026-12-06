@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1216F",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1216-f-wi-fi"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1216-f-wi-fi"
+ ]
+}
