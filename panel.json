@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-expand-1000-intake",
- "digest": "250da13f10011319ea81b5186ecc8aeb4ae289e3deaa760bc0231569cbb8ab9d",
+ "digest": "c8b9e020d2deed44c9347816e568944a0b12ef3cc21b69f0662d11c45e981b48",
  "version": "expand-1000-intake",
  "scoring_sha256": "485e4a9dab0a77cfaaf09d209eba68aac7d21cd12eb2147838488330ba0b053a",
  "cards": [
@@ -950,6 +950,19 @@
    "catalog": "ready"
   },
   {
+   "card": "corpus/lobster2/codecontests-610-a-pasha-and-stick-lobster",
+   "slot": "codecontests-610-a-pasha-and-stick-lobster",
+   "base": "79c5d9b9fcf3843243d09e057b54a47f9058d824",
+   "revision": 1,
+   "brief_sha256": "5de7d1e9a472a7ef1f206a2ce0ccafd7300cb595992f9d1cf18c1ca8cc63b866",
+   "cases_sha256": "19338ac57b9d5259a5de903603ebb124a5543518df2f60e9b742b24fd605b046",
+   "pinned_cases_sha256": "19338ac57b9d5259a5de903603ebb124a5543518df2f60e9b742b24fd605b046",
+   "base_files_sha256": "f7acf266e4038689eab4b961f67d740fef519a4605bcd12a16d4361df878f589",
+   "owned": "main.lobster",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
    "card": "corpus/lobster2/ex-hamming-lobster",
    "slot": "ex-hamming-lobster",
    "base": "f92d4c53d484b9ab9c3100019c95b98b72794e6d",
@@ -1010,6 +1023,19 @@
    "cases_sha256": "bc90e6eada95741d4f099775f0b8132c2556110b09aa0a6487fb5697bcb04e87",
    "pinned_cases_sha256": "bc90e6eada95741d4f099775f0b8132c2556110b09aa0a6487fb5697bcb04e87",
    "base_files_sha256": "7096eaf75d25ab30232ee5510b3005675e9310e652fc0cd80ee2d29fca4738c8",
+   "owned": "main.lua",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
+   "card": "corpus/lua2/codecontests-610-a-pasha-and-stick-lua",
+   "slot": "codecontests-610-a-pasha-and-stick-lua",
+   "base": "13b0fdee935cf244e4b7be0d51ebaead1c3727b4",
+   "revision": 1,
+   "brief_sha256": "4ff0d789e108c2ab8259595301ca255ab29e0677e717dbee58536c6a104350e1",
+   "cases_sha256": "9ea787d74d3dd425627d1827afe1a9a00be066e7a9babc86312c573a48b64626",
+   "pinned_cases_sha256": "9ea787d74d3dd425627d1827afe1a9a00be066e7a9babc86312c573a48b64626",
+   "base_files_sha256": "c6f324494dc1a5f903475ea2efaad8daee625a545563cd92a685f60c987d8a4b",
    "owned": "main.lua",
    "family": "corpus",
    "catalog": "ready"
@@ -1127,6 +1153,19 @@
    "cases_sha256": "bcf4ff6cfb1f9eebf2584b2c25bb68bdbf6a500ca54cf815d31876636cb4253b",
    "pinned_cases_sha256": "bcf4ff6cfb1f9eebf2584b2c25bb68bdbf6a500ca54cf815d31876636cb4253b",
    "base_files_sha256": "fd5e5546d4ec1141bdb59b49325c8cb9a2f8d88e3fcaf0c6a220fabfbd9923f7",
+   "owned": "main.moo",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
+   "card": "corpus/moo2/codecontests-610-a-pasha-and-stick-moo",
+   "slot": "codecontests-610-a-pasha-and-stick-moo",
+   "base": "0550a7a0f8d0209c83ad90c388ee9739b3b45727",
+   "revision": 1,
+   "brief_sha256": "9c961fb340d09fc032c072b9f87ead302751d456cae67288d6535e983bf0f7d3",
+   "cases_sha256": "320bec1c9a72d9b3532b9d733fb28b785c420dab4253f03bcb4334e0b9f4a0b7",
+   "pinned_cases_sha256": "320bec1c9a72d9b3532b9d733fb28b785c420dab4253f03bcb4334e0b9f4a0b7",
+   "base_files_sha256": "0e73bc85cf2ac2b936d8f1d45b3c6cc233a5174c26ab50a04d44fa3fc3aa1b2e",
    "owned": "main.moo",
    "family": "corpus",
    "catalog": "ready"
