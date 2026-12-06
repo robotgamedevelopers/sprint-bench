@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:675-c-money-transfers"
+ ],
+ "identity": "card-identity/1",
+ "language": "python",
+ "port_of": null,
+ "problem_key": "codeforces:675C",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/675-c-money-transfers"
+ ]
+}

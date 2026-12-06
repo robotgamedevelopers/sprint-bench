@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:714E",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:714-e-sonya-and-problem-wihtout-a-legend"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/714-e-sonya-and-problem-wihtout-a-legend"
+ ]
+}
