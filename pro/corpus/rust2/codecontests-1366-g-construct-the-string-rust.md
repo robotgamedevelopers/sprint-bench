@@ -1,0 +1,100 @@
+---
+family: corpus
+slot: codecontests-1366-g-construct-the-string-rust
+language: rust2
+corpus_language: rust
+revision: 1
+base: 249e8bf9c7898bfe2d13601602fb5648f7d559cd
+base_files_sha256: 5f5f95c44aff8d4e94fc25bff48f8c89d320e539eb6df198970a8f2ba044f544
+cases_sha256: 9174e79ede6f1bd9cbe6cab471645882dad57de320d17b018be4c5e3d910f4d5
+owned: main.rs
+licence: CC-BY-4.0
+notice: pro/corpus/rust2/codecontests-1366-g-construct-the-string-rust.base/NOTICE.md
+---
+tier: pro
+PATHS: main.rs
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=rust2 source=codecontests/1366-g-construct-the-string kind=spec-impl
+
+# Construct the String (Rust)
+
+## The task
+
+Let's denote the function f(s) that takes a string s consisting of lowercase Latin letters and dots, and returns a string consisting of lowercase Latin letters as follows:
+
+  1. let r be an empty string; 
+  2. process the characters of s from left to right. For each character c, do the following: if c is a lowercase Latin letter, append c at the end of the string r; otherwise, delete the last character from r (if r is empty before deleting the last character — the function crashes); 
+  3. return r as the result of the function. 
+
+
+
+You are given two strings s and t. You have to delete the minimum possible number of characters from s so that f(s) = t (and the function does not crash). Note that you aren't allowed to insert new characters into s or reorder the existing ones.
+
+Input
+
+The input consists of two lines: the first one contains s — a string consisting of lowercase Latin letters and dots, the second one contains t — a string consisting of lowercase Latin letters (1 ≤ |t| ≤ |s| ≤ 10000).
+
+Additional constraint on the input: it is possible to remove some number of characters from s so that f(s) = t.
+
+Output
+
+Print one integer — the minimum possible number of characters you have to delete from s so f(s) does not crash and returns t as the result of the function.
+
+Examples
+
+Input
+
+
+a.ba.b.
+abb
+
+
+Output
+
+
+2
+
+
+Input
+
+
+.bbac..a.c.cd
+bacd
+
+
+Output
+
+
+3
+
+
+Input
+
+
+c..code..c...o.d.de
+code
+
+
+Output
+
+
+3
+
+## Interface
+
+Write the whole program in `main.rs` (Rust 1.98, edition 2021 (rustc, no crates), standard library only). It reads the input from standard input and writes the answer to standard output.
+The output is compared as whitespace-separated tokens.
+The source's time limit is 4000 ms per test (C speed); the check allows more and reports an overrun as a timeout. Use an algorithm that fits the limits in the statement.
+Exit with status 0. Print nothing but the answer.
+
+## Checking
+
+`python3 tests/check.py` (Python 3.11 or newer) builds and runs the public driver () on every case in `tests/check.json` and prints `RESULT pass <n>/<n>` when every case is right. A referee with further cases of the same functions, not in this tree, also scores the work, so implement everything the description promises, not only what the public cases pin down.
+
+Edit only the files in PATHS. Do not edit `tests/`, the other files, or the toolchain. Use the standard library only; nothing may use the network, the clock, or files outside the tree.
+
+## Source
+
+Adapted from deepmind/code_contests `train split, problem 1366_G. Construct the String` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1366/G), via codeforces-or-description2code.); see `NOTICE.md`.
