@@ -1,0 +1,5 @@
+# canary: sprint-corpus-c219e348-37a7-49c9-952d-89efb3915611
+f	certify_identification	0	list<int>	int	int	list<int>	list<int>
+c	p-majority	0	[2,3,[2],[1]]
+c	p-two-reports	0	[2,2,[2],[1]]
+c	p-disabled	0	[3,0,[2,4],[0,3]]

@@ -1,0 +1,11 @@
+{
+ "aliases": [],
+ "identity": "card-identity/1",
+ "language": "starlark",
+ "port_of": null,
+ "problem_key": "sprint-math:one-lie-identification",
+ "revision": 1,
+ "source_ids": [
+  "sprint-math/one-lie-identification"
+ ]
+}
