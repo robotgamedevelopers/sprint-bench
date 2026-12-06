@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1238G",
+ "language": "scala",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1238-g-adilbek-and-the-watering-system"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1238-g-adilbek-and-the-watering-system"
+ ]
+}

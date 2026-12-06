@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1142-d-foreigner"
+ ],
+ "identity": "card-identity/1",
+ "language": "rust",
+ "port_of": null,
+ "problem_key": "codeforces:1142D",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1142-d-foreigner"
+ ]
+}

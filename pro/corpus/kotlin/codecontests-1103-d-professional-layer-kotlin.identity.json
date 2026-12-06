@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1103D",
+ "language": "kotlin",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1103-d-professional-layer"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1103-d-professional-layer"
+ ]
+}
