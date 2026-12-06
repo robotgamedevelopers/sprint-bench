@@ -9,7 +9,7 @@ base_files_sha256: f294f434182beac3f01a8034595a165fa86cfc7ff66c6208ffa3ee6dedba9
 cases_sha256: 8082d93cb88738b6b486c7eb57da586efafcd1ab2633314fac175af94976c324
 owned: Solution.cs
 licence: BSD-3-Clause
-notice: extra/corpus/csharp2/serialize-bit-writer-csharp.base/NOTICE.md
+notice: flash/corpus/csharp2/serialize-bit-writer-csharp.base/NOTICE.md
 ---
 tier: flash
 PATHS: Solution.cs

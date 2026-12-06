@@ -1,24 +1,24 @@
 ---
 family: corpus
-slot: codecontests-1131-a-sea-battle-scala
-language: scala
-corpus_language: scala
+slot: codecontests-1131-a-sea-battle-zig
+language: zig
+corpus_language: zig
 revision: 1
-base: 9daf465d7d414a95346b692e74aa2ce6da7da873
-base_files_sha256: 7905297469c58231eb7afea71d9ea4c93c67456c2d6fc5f053adf7b3ac1a3184
-cases_sha256: dce0b616ef3063b0bf6b3ea4f51d03679b78d5342ec4321e6a8f27d3084f1a03
-owned: main.scala
+base: b1c3268c280660ee9b7620d0ad1309f4c225b9f7
+base_files_sha256: b9758b5e12767f3ab59a543faa12948c09298fc6e59771728cee403a623932e5
+cases_sha256: af8d36ef6604764780ea32368ba4e29157ac02cb6333c43a28e8fd3e360488de
+owned: main.zig
 licence: CC-BY-4.0
-notice: extra/corpus/scala/codecontests-1131-a-sea-battle-scala.base/NOTICE.md
+notice: flash/corpus/zig/codecontests-1131-a-sea-battle-zig.base/NOTICE.md
 ---
 tier: flash
-PATHS: main.scala
+PATHS: main.zig
 NEEDS: none
 TEST: python3 tests/check.py
 DONE-WHEN: python3 tests/check.py
-TAGS: lang=scala source=codecontests/1131-a-sea-battle kind=spec-impl
+TAGS: lang=zig source=codecontests/1131-a-sea-battle kind=spec-impl
 
-# Sea Battle (Scala)
+# Sea Battle (Zig)
 
 ## The task
 
@@ -91,7 +91,7 @@ In the second example the field looks as:
 
 ## Interface
 
-Write the whole program in `main.scala` (Scala 3.10 (scala-cli 1.19, offline), standard library only). It reads the input from standard input and writes the answer to standard output.
+Write the whole program in `main.zig` (Zig 0.17.1, standard library only). It reads the input from standard input and writes the answer to standard output.
 The output is compared as whitespace-separated tokens.
 The source's time limit is 1000 ms per test (C speed); the check allows more and reports an overrun as a timeout. Use an algorithm that fits the limits in the statement.
 Exit with status 0. Print nothing but the answer.

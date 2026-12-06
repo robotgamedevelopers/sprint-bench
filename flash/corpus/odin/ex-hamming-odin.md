@@ -1,24 +1,24 @@
 ---
 family: corpus
-slot: ex-hamming-gdscript
-language: gdscript
-corpus_language: gdscript
+slot: ex-hamming-odin
+language: odin
+corpus_language: odin
 revision: 1
-base: 90727e13699760fc3688ff549e4b4e27211913c1
-base_files_sha256: eb198c7550111ff234501c75d8b95c69ec0a11e6dfadcb6cd8d44c58f15d5577
-cases_sha256: 3f32525f5fe5b78bb25cb931fa9abfa79838a2974bea957d5bd666f260170623
-owned: solution.gd
+base: debc61ee269307b9aa4ee782de26aaffe907c254
+base_files_sha256: 6d656d40ae99ee3d24f8108221da0d36c4efe55c736ff396bc41962046424b9d
+cases_sha256: cf3ee8dae6c65af425210dbac9a743a224f4f77310fae7a7068588a3609900be
+owned: solution/solution.odin
 licence: MIT
-notice: extra/corpus/gdscript/ex-hamming-gdscript.base/NOTICE.md
+notice: flash/corpus/odin/ex-hamming-odin.base/NOTICE.md
 ---
 tier: flash
-PATHS: solution.gd
+PATHS: solution/solution.odin
 NEEDS: none
 TEST: python3 tests/check.py
 DONE-WHEN: python3 tests/check.py
-TAGS: lang=gdscript source=exercism/hamming kind=spec-impl
+TAGS: lang=odin source=exercism/hamming kind=spec-impl
 
-# Hamming (GDScript)
+# Hamming (Odin)
 
 ## The task
 
@@ -54,20 +54,22 @@ The Hamming distance is only defined for sequences of equal length, so an attemp
 
 ## Interface
 
-Implement the static methods in `solution.gd` using Godot 4.7.2 and its standard library.
+Implement these procedures in `solution/solution.odin`, package `solution`,
+using Odin dev-2026-11 or newer and its standard library.
 
-```gdscript
-static func solve_distance(arg_strand1: String, arg_strand2: String) -> Variant:
+```odin
+// the Hamming distance between two DNA strands; an error when their lengths differ
+distance :: proc(strand1: string, strand2: string) -> (i64, bool)
+// Input strings for this procedure are ASCII.
 ```
 
-- `solve_distance` returns `int`. the Hamming distance between two DNA strands; an error when their lengths differ
-
-Use signed 64-bit `int`, double-precision `float`, Unicode `String`, and `bool`. Lists, tuples and sets use Array, maps use Dictionary with String keys, and optional values use null for absence. Functions that can signal an error return a Variant holding the normal result or the StringName `&"card_error"`.
-
+Integers are signed 64-bit. Lists and sets use slices. Set members must be unique. optional values use the built-in Maybe(T) union (nil means absent).
+For a procedure with a second bool result, return true for a value and false for a declared error. The first result is ignored on error.
+Do not print to standard output.
 
 ## Checking
 
-`python3 tests/check.py` (Python 3.11 or newer) builds and runs the public driver (tests/gate_driver.gd) on every case in `tests/check.json` and prints `RESULT pass <n>/<n>` when every case is right. A referee with further cases of the same functions, not in this tree, also scores the work, so implement everything the description promises, not only what the public cases pin down.
+`python3 tests/check.py` (Python 3.11 or newer) builds and runs the public driver (driver_gate/main.odin) on every case in `tests/check.json` and prints `RESULT pass <n>/<n>` when every case is right. A referee with further cases of the same functions, not in this tree, also scores the work, so implement everything the description promises, not only what the public cases pin down.
 
 Edit only the files in PATHS. Do not edit `tests/`, the other files, or the toolchain. Use the standard library only; nothing may use the network, the clock, or files outside the tree.
 

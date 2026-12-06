@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash1000",
- "digest": "21e595517b9027f63fdd89d383bbbd42346317006cdb17fe43930f88fe77615c",
+ "digest": "9cd57d27a8ef19bdbddc4e659f849f2125cd1c640dabe3bffbbb17291d0e92e8",
  "version": "flash1000",
  "scoring_sha256": "8c8ec58014872cb5fc9ed0ef4923b0b64a8506bbb4905050d860b345c84bce32",
  "cards": [
@@ -2078,7 +2078,7 @@
    "base_files_sha256": "f294f434182beac3f01a8034595a165fa86cfc7ff66c6208ffa3ee6dedba95c3",
    "owned": "Solution.cs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/csharp2/sprint-math-matching-barrier-csharp",
@@ -2585,7 +2585,7 @@
    "base_files_sha256": "eb198c7550111ff234501c75d8b95c69ec0a11e6dfadcb6cd8d44c58f15d5577",
    "owned": "solution.gd",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/gdscript/ex-majority-element-gdscript",
@@ -5809,7 +5809,7 @@
    "base_files_sha256": "aee863c885c46e7aee2abd4f79f46c2b5fe16a6e07eb02c27da308cb5c21aa82",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/java2/codecontests-1149-b-three-religions-java",
@@ -5952,7 +5952,7 @@
    "base_files_sha256": "defd8081060d6b8a2799ebe4c6da3fbc94895c990b400371381aa8581186e822",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/java2/codecontests-21-c-stripe-2-java",
@@ -11113,7 +11113,7 @@
    "base_files_sha256": "bd7bd07ad3e4926954395ea71e48cf5945d5bbb20caa2df246cfa5f5f2c70699",
    "owned": "main/main.odin",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/odin/codecontests-1149-b-three-religions-odin",
@@ -11451,7 +11451,7 @@
    "base_files_sha256": "c422e0ae1e0a26ff3a729707f4885383e7fb55c51af7266358e6e5295d2ee9da",
    "owned": "solution/solution.odin",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/odin/ex-hamming-odin",
@@ -11464,7 +11464,7 @@
    "base_files_sha256": "6d656d40ae99ee3d24f8108221da0d36c4efe55c736ff396bc41962046424b9d",
    "owned": "solution/solution.odin",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/odin/ex-majority-element-odin",
@@ -12842,7 +12842,7 @@
    "base_files_sha256": "e865fb15b6ea539e8677836d8edd5611efcf65846206871d90eeab9e95d91447",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/rust2/codecontests-1300-a-non-zero-rust",
@@ -13037,7 +13037,7 @@
    "base_files_sha256": "b739569a1fe9482fb46f63fd39663e576f41ea7c0135dd17232abe41d6e69cea",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/rust2/codecontests-23-b-party-rust",
@@ -13167,7 +13167,7 @@
    "base_files_sha256": "887b563eebbe76c730cbfd3da5533dfc9d1752644c11594a799aba9fddc8d732",
    "owned": "solution.rs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/rust2/humaneval-158-rust",
@@ -13362,7 +13362,7 @@
    "base_files_sha256": "7905297469c58231eb7afea71d9ea4c93c67456c2d6fc5f053adf7b3ac1a3184",
    "owned": "main.scala",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/scala/codecontests-1149-b-three-religions-scala",
@@ -13492,7 +13492,7 @@
    "base_files_sha256": "2469092a5fb44b7215a0e0a46ca6f028e5fd45105f62de7c36e63c89a3c411fc",
    "owned": "main.scala",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/scala/codecontests-21-c-stripe-2-scala",
@@ -14870,7 +14870,7 @@
    "base_files_sha256": "b9758b5e12767f3ab59a543faa12948c09298fc6e59771728cee403a623932e5",
    "owned": "main.zig",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/zig/codecontests-1149-b-three-religions-zig",
@@ -15195,7 +15195,7 @@
    "base_files_sha256": "0373d59f0f79832ada7985ccda2a4520cb6f0a68ea436b15fbe2406a8e9535e0",
    "owned": "solution.zig",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/zig/humaneval-159-zig",
@@ -15208,7 +15208,7 @@
    "base_files_sha256": "07891d1a588b51e07e708e7956e007993670365c7559c45da418afb5ee8fb884",
    "owned": "solution.zig",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/zig/mbpp-606-zig",
@@ -17096,7 +17096,7 @@
    "bundle_sha256": "f2b6000cb44e5ee4e4c6be334df158b7007cb851b97f059599890631dbb3adab",
    "owned": "rules/server/wall.star",
    "family": "policy",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "starlark-nova-sprint-policy",

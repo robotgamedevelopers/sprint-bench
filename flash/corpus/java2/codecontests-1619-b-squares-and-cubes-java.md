@@ -9,7 +9,7 @@ base_files_sha256: defd8081060d6b8a2799ebe4c6da3fbc94895c990b400371381aa8581186e
 cases_sha256: 0c0e63d37d2ceb90a04ace27fbbe9e85e04d8362c63b3447ba48baac91941ac4
 owned: Main.java
 licence: CC-BY-4.0
-notice: extra/corpus/java2/codecontests-1619-b-squares-and-cubes-java.base/NOTICE.md
+notice: flash/corpus/java2/codecontests-1619-b-squares-and-cubes-java.base/NOTICE.md
 ---
 tier: flash
 PATHS: Main.java

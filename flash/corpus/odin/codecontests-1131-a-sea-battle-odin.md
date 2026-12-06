@@ -9,7 +9,7 @@ base_files_sha256: bd7bd07ad3e4926954395ea71e48cf5945d5bbb20caa2df246cfa5f5f2c70
 cases_sha256: a5e468c64794942353bcdd1d84b34d73ded7bbe233c676699c74368e8f7327dc
 owned: main/main.odin
 licence: CC-BY-4.0
-notice: extra/corpus/odin/codecontests-1131-a-sea-battle-odin.base/NOTICE.md
+notice: flash/corpus/odin/codecontests-1131-a-sea-battle-odin.base/NOTICE.md
 ---
 tier: flash
 PATHS: main/main.odin

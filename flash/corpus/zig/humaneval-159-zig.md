@@ -9,7 +9,7 @@ base_files_sha256: 07891d1a588b51e07e708e7956e007993670365c7559c45da418afb5ee8fb
 cases_sha256: 515ee778f0ac7fd606e52eb8853c7af582b12ec2ba073b109f86596d8bb21f2f
 owned: solution.zig
 licence: Apache-2.0 AND MIT
-notice: extra/corpus/zig/humaneval-159-zig.base/NOTICE.md
+notice: flash/corpus/zig/humaneval-159-zig.base/NOTICE.md
 ---
 tier: flash
 PATHS: solution.zig

@@ -1,24 +1,24 @@
 ---
 family: corpus
-slot: ex-hamming-odin
-language: odin
-corpus_language: odin
+slot: ex-hamming-zig
+language: zig
+corpus_language: zig
 revision: 1
-base: debc61ee269307b9aa4ee782de26aaffe907c254
-base_files_sha256: 6d656d40ae99ee3d24f8108221da0d36c4efe55c736ff396bc41962046424b9d
-cases_sha256: cf3ee8dae6c65af425210dbac9a743a224f4f77310fae7a7068588a3609900be
-owned: solution/solution.odin
+base: 27e62bcc845cc6069305c6d08caa887299a85ed5
+base_files_sha256: 0373d59f0f79832ada7985ccda2a4520cb6f0a68ea436b15fbe2406a8e9535e0
+cases_sha256: 4d1ddf20a8b552f649fd3c80af8201f5702a8dcb3a0bb74e8146a789fdbbd771
+owned: solution.zig
 licence: MIT
-notice: extra/corpus/odin/ex-hamming-odin.base/NOTICE.md
+notice: flash/corpus/zig/ex-hamming-zig.base/NOTICE.md
 ---
 tier: flash
-PATHS: solution/solution.odin
+PATHS: solution.zig
 NEEDS: none
 TEST: python3 tests/check.py
 DONE-WHEN: python3 tests/check.py
-TAGS: lang=odin source=exercism/hamming kind=spec-impl
+TAGS: lang=zig source=exercism/hamming kind=spec-impl
 
-# Hamming (Odin)
+# Hamming (Zig)
 
 ## The task
 
@@ -54,22 +54,18 @@ The Hamming distance is only defined for sequences of equal length, so an attemp
 
 ## Interface
 
-Implement these procedures in `solution/solution.odin`, package `solution`,
-using Odin dev-2026-11 or newer and its standard library.
+Implement the following public functions in `solution.zig` using Zig 0.17.1.
 
-```odin
+```zig
 // the Hamming distance between two DNA strands; an error when their lengths differ
-distance :: proc(strand1: string, strand2: string) -> (i64, bool)
-// Input strings for this procedure are ASCII.
+pub fn @"distance"(@"strand1": []const u8, @"strand2": []const u8) anyerror!i64
 ```
 
-Integers are signed 64-bit. Lists and sets use slices. Set members must be unique. optional values use the built-in Maybe(T) union (nil means absent).
-For a procedure with a second bool result, return true for a value and false for a declared error. The first result is ignored on error.
-Do not print to standard output.
+Strings are UTF-8 byte slices. Lists and sets are slices. Set elements must be unique. Maps use UTF-8 string keys. Return an error from an error-union function when requested. Keep returned slices and map storage valid after the call. Do not print to standard output.
 
 ## Checking
 
-`python3 tests/check.py` (Python 3.11 or newer) builds and runs the public driver (driver_gate/main.odin) on every case in `tests/check.json` and prints `RESULT pass <n>/<n>` when every case is right. A referee with further cases of the same functions, not in this tree, also scores the work, so implement everything the description promises, not only what the public cases pin down.
+`python3 tests/check.py` (Python 3.11 or newer) builds and runs the public driver (gate_driver.zig) on every case in `tests/check.json` and prints `RESULT pass <n>/<n>` when every case is right. A referee with further cases of the same functions, not in this tree, also scores the work, so implement everything the description promises, not only what the public cases pin down.
 
 Edit only the files in PATHS. Do not edit `tests/`, the other files, or the toolchain. Use the standard library only; nothing may use the network, the clock, or files outside the tree.
 

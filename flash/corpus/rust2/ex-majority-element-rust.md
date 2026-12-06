@@ -9,7 +9,7 @@ base_files_sha256: 887b563eebbe76c730cbfd3da5533dfc9d1752644c11594a799aba9fddc8d
 cases_sha256: 54e29bc195360070e1e273d4a146b6242e7b3056ac19e11f2dd7a19d0b41eae5
 owned: solution.rs
 licence: MIT
-notice: extra/corpus/rust2/ex-majority-element-rust.base/NOTICE.md
+notice: flash/corpus/rust2/ex-majority-element-rust.base/NOTICE.md
 ---
 tier: flash
 PATHS: solution.rs

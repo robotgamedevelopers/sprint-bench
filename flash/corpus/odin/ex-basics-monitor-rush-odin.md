@@ -9,7 +9,7 @@ base_files_sha256: c422e0ae1e0a26ff3a729707f4885383e7fb55c51af7266358e6e5295d2ee
 cases_sha256: bdc8b2807327ac19721dac20b5fb7c59dd70c5915e17a4ef852752f57f37c62f
 owned: solution/solution.odin
 licence: MIT
-notice: extra/corpus/odin/ex-basics-monitor-rush-odin.base/NOTICE.md
+notice: flash/corpus/odin/ex-basics-monitor-rush-odin.base/NOTICE.md
 ---
 tier: flash
 PATHS: solution/solution.odin

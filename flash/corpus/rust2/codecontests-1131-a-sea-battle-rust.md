@@ -1,24 +1,24 @@
 ---
 family: corpus
-slot: codecontests-1131-a-sea-battle-zig
-language: zig
-corpus_language: zig
+slot: codecontests-1131-a-sea-battle-rust
+language: rust2
+corpus_language: rust
 revision: 1
-base: b1c3268c280660ee9b7620d0ad1309f4c225b9f7
-base_files_sha256: b9758b5e12767f3ab59a543faa12948c09298fc6e59771728cee403a623932e5
-cases_sha256: af8d36ef6604764780ea32368ba4e29157ac02cb6333c43a28e8fd3e360488de
-owned: main.zig
+base: f1eca4e0c627a3e17a90fa7d4c22fedd94e2fbad
+base_files_sha256: e865fb15b6ea539e8677836d8edd5611efcf65846206871d90eeab9e95d91447
+cases_sha256: f36dd9b10135bcba87262fe1f9bd0e1dededfb3fbcb63e121d2a60acb8923eff
+owned: main.rs
 licence: CC-BY-4.0
-notice: extra/corpus/zig/codecontests-1131-a-sea-battle-zig.base/NOTICE.md
+notice: flash/corpus/rust2/codecontests-1131-a-sea-battle-rust.base/NOTICE.md
 ---
 tier: flash
-PATHS: main.zig
+PATHS: main.rs
 NEEDS: none
 TEST: python3 tests/check.py
 DONE-WHEN: python3 tests/check.py
-TAGS: lang=zig source=codecontests/1131-a-sea-battle kind=spec-impl
+TAGS: lang=rust2 source=codecontests/1131-a-sea-battle kind=spec-impl
 
-# Sea Battle (Zig)
+# Sea Battle (Rust)
 
 ## The task
 
@@ -91,7 +91,7 @@ In the second example the field looks as:
 
 ## Interface
 
-Write the whole program in `main.zig` (Zig 0.17.1, standard library only). It reads the input from standard input and writes the answer to standard output.
+Write the whole program in `main.rs` (Rust 1.98, edition 2021 (rustc, no crates), standard library only). It reads the input from standard input and writes the answer to standard output.
 The output is compared as whitespace-separated tokens.
 The source's time limit is 1000 ms per test (C speed); the check allows more and reports an overrun as a timeout. Use an algorithm that fits the limits in the statement.
 Exit with status 0. Print nothing but the answer.
