@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "8bf02f4365dac308a5d975832767462a4303d2606cd64ee59b6071cfdd74b738",
+ "digest": "e31bca320295eeff90ddbbd4c365a5cac7181ad130ea9b2502a69d17380a0c83",
  "version": "tier500",
  "scoring_sha256": "28407590591e3ae69ba55a7aed36f1a7a6252743f37de9a5dab0173d20f34897",
  "cards": [
@@ -1416,6 +1416,19 @@
    "owned": "main.gd",
    "family": "corpus",
    "catalog": "pro"
+  },
+  {
+   "card": "corpus/gdscript/codecontests-1572-c-paint-gdscript",
+   "slot": "codecontests-1572-c-paint-gdscript",
+   "base": "fb442d8d56849593b9d38c23986497ae285a423b",
+   "revision": 1,
+   "brief_sha256": "6b53fb5d9102705a25825829555186417ec7f1fe603b8151eae87b7f5e8fc4a6",
+   "cases_sha256": "f496de6ddf201f953568b1929a8effb9bb4f9510377a8e32bd285645e8245adf",
+   "pinned_cases_sha256": "f496de6ddf201f953568b1929a8effb9bb4f9510377a8e32bd285645e8245adf",
+   "base_files_sha256": "d757b37e31da845a0529ba308cc588210fced08cfcdc2d263b44f3a5272d010c",
+   "owned": "main.gd",
+   "family": "corpus",
+   "catalog": "frontier"
   },
   {
    "card": "corpus/gdscript/codecontests-1580-d-subsequence-gdscript",
