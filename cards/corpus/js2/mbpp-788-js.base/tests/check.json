@@ -1,0 +1,114 @@
+{
+ "canary": "sprint-corpus-5c4c313a-0240-45a7-951f-9b97ee80c428",
+ "language": "js",
+ "toolchain": [
+  {
+   "cmd": [
+    "node",
+    "--version"
+   ],
+   "min": "26"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "node",
+   "--check",
+   "solution.js"
+  ]
+ ],
+ "run": [
+  "node",
+  "tests/gate_driver.cjs"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "new_tuple",
+    "params": [
+     {
+      "name": "test_list",
+      "type": "list<string>"
+     },
+     {
+      "name": "test_str",
+      "type": "string"
+     }
+    ],
+    "returns": "list<string>",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "new_tuple",
+   "args": [
+    [
+     "WEB",
+     "is"
+    ],
+    "best"
+   ],
+   "expected": {
+    "value": [
+     "WEB",
+     "is",
+     "best"
+    ]
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "new_tuple",
+   "args": [
+    [
+     "We",
+     "are"
+    ],
+    "Developers"
+   ],
+   "expected": {
+    "value": [
+     "We",
+     "are",
+     "Developers"
+    ]
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "new_tuple",
+   "args": [
+    [
+     "Part",
+     "is"
+    ],
+    "Wrong"
+   ],
+   "expected": {
+    "value": [
+     "Part",
+     "is",
+     "Wrong"
+    ]
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "new_tuple",
+   "args": [
+    [],
+    ""
+   ],
+   "expected": {
+    "value": [
+     ""
+    ]
+   }
+  }
+ ]
+}

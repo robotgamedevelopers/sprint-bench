@@ -1,0 +1,80 @@
+{
+ "canary": "sprint-corpus-0d295367-e36f-4344-970b-d46c7131ed19",
+ "language": "js",
+ "toolchain": [
+  {
+   "cmd": [
+    "node",
+    "--version"
+   ],
+   "min": "26"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "node",
+   "--check",
+   "solution.js"
+  ]
+ ],
+ "run": [
+  "node",
+  "tests/gate_driver.cjs"
+ ],
+ "interface": {
+  "functions": [
+   {
+    "ascii": true,
+    "name": "rectangle_area",
+    "params": [
+     {
+      "name": "l",
+      "type": "int"
+     },
+     {
+      "name": "b",
+      "type": "int"
+     }
+    ],
+    "returns": "int"
+   }
+  ],
+  "kind": "function"
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "rectangle_area",
+   "args": [
+    10,
+    20
+   ],
+   "expected": {
+    "value": 200
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "rectangle_area",
+   "args": [
+    10,
+    5
+   ],
+   "expected": {
+    "value": 50
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "rectangle_area",
+   "args": [
+    4,
+    2
+   ],
+   "expected": {
+    "value": 8
+   }
+  }
+ ]
+}
