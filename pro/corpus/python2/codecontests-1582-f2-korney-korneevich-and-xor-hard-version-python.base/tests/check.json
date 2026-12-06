@@ -1,0 +1,57 @@
+{
+ "canary": "sprint-corpus-4750b03e-235d-4fb3-94e9-4c678e41392a",
+ "language": "python",
+ "toolchain": [
+  {
+   "cmd": [
+    "python3",
+    "--version"
+   ],
+   "pattern": "(\\d+\\.\\d+(?:\\.\\d+)?)",
+   "min": "3.11"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "python3",
+   "-I",
+   "-B",
+   "-c",
+   "import ast, sys; ast.parse(open(sys.argv[1]).read(), sys.argv[1])",
+   "main.py"
+  ]
+ ],
+ "run": [
+  "python3",
+  "-I",
+  "-B",
+  "main.py"
+ ],
+ "interface": {
+  "kind": "stdio",
+  "compare": "tokens",
+  "checker": null,
+  "limits": {
+   "time_ms": 1500,
+   "memory_mb": 512
+  }
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "stdin": "4\n4 2 2 4\n",
+   "expected": {
+    "stdout": "4\n0 2 4 6 \n"
+   }
+  },
+  {
+   "id": "p002",
+   "stdin": "8\n1 0 1 7 12 5 3 2\n",
+   "expected": {
+    "stdout": "12\n0 1 2 3 4 5 6 7 10 11 12 13 \n"
+   }
+  }
+ ],
+ "time_factor": 5.0
+}
