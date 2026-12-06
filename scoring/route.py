@@ -149,11 +149,10 @@ def move(path: Path, target: str, root: Path = ROOT) -> Path:
     for a, b in pairs:
         b.parent.mkdir(parents=True, exist_ok=True)
         subprocess.run(["git", "-C", str(root), "mv", str(a), str(b)], check=True)
-    text = dest.read_text(encoding="utf-8")
-    front, body = text[4:].split("\n---\n", 1)
+    front, body = dest.read_bytes().split(b"\n---\n", 1)
     for d in FOLDERS:  # a corpus card's notice: line names its folder
-        front = front.replace(f"notice: {d}/", f"notice: {catalog.DIRS[target]}/")
-    dest.write_text("---\n" + front + "\n---\n" + body, encoding="utf-8")
+        front = front.replace(f"\nnotice: {d}/".encode(), f"\nnotice: {catalog.DIRS[target]}/".encode())
+    dest.write_bytes(front + b"\n---\n" + body)
     return dest
 
 

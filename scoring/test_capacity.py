@@ -1,6 +1,7 @@
 """Boundary cases for the five 100-card difficulty tiers and qualified overflow."""
 from collections import Counter
 import json
+import subprocess
 import tempfile
 import unittest
 from pathlib import Path
@@ -11,6 +12,20 @@ import route
 
 
 class CapacityTest(unittest.TestCase):
+    def test_route_preserves_solver_brief_bytes(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            path = root / "extra/go2/newlines.md"
+            path.parent.mkdir(parents=True)
+            body = b"first\r\nnotice: extra/recorded\r\nlast"
+            path.write_bytes(b"---\nnotice: extra/go2/newlines.md\n---\n" + body)
+            subprocess.run(["git", "init", "-q", str(root)], check=True)
+            subprocess.run(["git", "-C", str(root), "add", "-f", str(path)], check=True)
+            pin = route.brief_sha256(path)
+            dest = route.move(path, "heavy", root)
+            self.assertEqual(route.brief_sha256(dest), pin)
+            self.assertEqual(dest.read_bytes(), b"---\nnotice: heavy/go2/newlines.md\n---\n" + body)
+
     def test_full_and_partial_panels(self):
         self.assertEqual((len(catalog.LANGUAGES), catalog.TARGET), (18, 100))
         combined = Counter()
