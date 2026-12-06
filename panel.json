@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "7f89909781c473148d562f33ec70e5584d211179ba10a3eef8b0165f5953b4d4",
+ "digest": "8a2a0dfb6203780bfc11b58377de8aad55be300a5dc3c635749cccd8bdb5477d",
  "version": "flash-pro-candidates",
  "scoring_sha256": "2a991dd91864fd13cd410087f4c20d4bc1b98596f6afc2e6acfe95df6b7bd69b",
  "cards": [
@@ -14093,6 +14093,19 @@
    "catalog": "extra"
   },
   {
+   "card": "corpus/python2/codecontests-1181-d-irrigation-python",
+   "slot": "codecontests-1181-d-irrigation-python",
+   "base": "081857c0f21837ea87067b2fb3bf4a3f3fc41332",
+   "revision": 1,
+   "brief_sha256": "b44aabe0d0e58db01a1e17d4421a3bb0cbc9f4007f3492a68036fd86661a0119",
+   "cases_sha256": "ceff213b9aa58b78f5620efaf143d300e0d2045ff1de550141e74436667a6c15",
+   "pinned_cases_sha256": "ceff213b9aa58b78f5620efaf143d300e0d2045ff1de550141e74436667a6c15",
+   "base_files_sha256": "e105af032a2d486e4bfa16a03dd0f766f04d772661775766195832139dcacf04",
+   "owned": "main.py",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/python2/codecontests-1187-f-expected-square-beauty-python",
    "slot": "codecontests-1187-f-expected-square-beauty-python",
    "base": "e0fa0ab730d47c515718db82da444d31ec304255",
@@ -14210,6 +14223,19 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/python2/codecontests-1453-f-even-harder-python",
+   "slot": "codecontests-1453-f-even-harder-python",
+   "base": "6490afa719043e72816e0061a91ee638cc1a1a17",
+   "revision": 1,
+   "brief_sha256": "e303c11c78b3bdd014012d64fc2385e959c91d7264d8e0c2009355d27e585e64",
+   "cases_sha256": "1f8337069795c7c29ebb49dc843fafd2ef824e4bdb9e2cf48d1f22912aecb823",
+   "pinned_cases_sha256": "1f8337069795c7c29ebb49dc843fafd2ef824e4bdb9e2cf48d1f22912aecb823",
+   "base_files_sha256": "7c451c6e2d8f16a01c3d9f0167a71342911c5898366e277f68d151f558627f0e",
+   "owned": "main.py",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/python2/codecontests-1458-a-row-gcd-python",
    "slot": "codecontests-1458-a-row-gcd-python",
    "base": "8ad71a84d89e2918ec8eb872b40be5f8816a20d7",
@@ -14283,6 +14309,19 @@
    "cases_sha256": "95cd8076fc02a30c25d2396e1b898ae90cdd3e57fc0520825d427635c3610a2f",
    "pinned_cases_sha256": "95cd8076fc02a30c25d2396e1b898ae90cdd3e57fc0520825d427635c3610a2f",
    "base_files_sha256": "8472826299967d7f6f8a02b6b27f59d8ea305ea382a9d4641a1905c28be506e5",
+   "owned": "main.py",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/python2/codecontests-1552-f-telepanting-python",
+   "slot": "codecontests-1552-f-telepanting-python",
+   "base": "09a0b3512d354bc217c6f3b1da48cca9f3c180a8",
+   "revision": 1,
+   "brief_sha256": "34b239661737d766fe5d0116d5bd54c2aec14de454be91b2a44318836c0020d8",
+   "cases_sha256": "4c89a9cf0b0219cfb6f28e01ace8f90add1458e7497f875d866a4c3641841318",
+   "pinned_cases_sha256": "4c89a9cf0b0219cfb6f28e01ace8f90add1458e7497f875d866a4c3641841318",
+   "base_files_sha256": "cfbf4334556c5c8201934b76c410d6b7687babe549360d4622e859af4ef0127d",
    "owned": "main.py",
    "family": "corpus",
    "catalog": "pro"
