@@ -1,0 +1,46 @@
+{
+ "canary": "sprint-corpus-e5775d84-fd3a-4797-997e-01d565059b30",
+ "language": "odin",
+ "toolchain": [
+  {
+   "cmd": [
+    "odin",
+    "version"
+   ],
+   "pattern": "(dev-\\d+-\\d+\\w*)",
+   "min": "dev-2026-11"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "odin",
+   "build",
+   "main",
+   "-out:tests/main.bin",
+   "-o:speed"
+  ]
+ ],
+ "run": [
+  "tests/main.bin"
+ ],
+ "interface": {
+  "kind": "stdio",
+  "compare": "tokens",
+  "checker": null,
+  "limits": {
+   "time_ms": 1000,
+   "memory_mb": 256
+  }
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "stdin": "4\n1 1\n999999999 1000000000\n8 26\n1 999999999\n",
+   "expected": {
+    "stdout": "0\n1\n12\n499999999\n"
+   }
+  }
+ ],
+ "time_factor": 1.0
+}

@@ -1,0 +1,11 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "mbpp:90",
+ "language": "scala",
+ "revision": 1,
+ "aliases": [],
+ "port_of": null,
+ "source_ids": [
+  "mbpp/90"
+ ]
+}
