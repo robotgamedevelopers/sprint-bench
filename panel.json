@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "6afc1be6469fc645216717a76b95b5950cdd0ca9ebb50e43a308ffacdd3b1d50",
+ "digest": "f4dd7ba576030de49f7a9097ba486175edf5e4915b4d046daf7e4bc46da22a18",
  "version": "flash-pro-candidates",
  "scoring_sha256": "2a991dd91864fd13cd410087f4c20d4bc1b98596f6afc2e6acfe95df6b7bd69b",
  "cards": [
@@ -15458,6 +15458,19 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/python2/codecontests-1433-g-reducing-delivery-cost-python",
+   "slot": "codecontests-1433-g-reducing-delivery-cost-python",
+   "base": "c6f4fe10d746e1714b7d4187f508ceb2f5d74799",
+   "revision": 1,
+   "brief_sha256": "aa5caa8db1ca0c999976fc13c14c24255b8c368e90bb9fbfaef21a22c33bd3c8",
+   "cases_sha256": "514a58f7ae8b5305bd9365941dc6183a80416a21c9785a5995c2007e61ad96d0",
+   "pinned_cases_sha256": "514a58f7ae8b5305bd9365941dc6183a80416a21c9785a5995c2007e61ad96d0",
+   "base_files_sha256": "08ab2fc46e83382b8a984351fd6777f009e3fc24040b621ee5627abb979edccc",
+   "owned": "main.py",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/python2/codecontests-1453-f-even-harder-python",
    "slot": "codecontests-1453-f-even-harder-python",
    "base": "6490afa719043e72816e0061a91ee638cc1a1a17",
@@ -15466,6 +15479,19 @@
    "cases_sha256": "1f8337069795c7c29ebb49dc843fafd2ef824e4bdb9e2cf48d1f22912aecb823",
    "pinned_cases_sha256": "1f8337069795c7c29ebb49dc843fafd2ef824e4bdb9e2cf48d1f22912aecb823",
    "base_files_sha256": "7c451c6e2d8f16a01c3d9f0167a71342911c5898366e277f68d151f558627f0e",
+   "owned": "main.py",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/python2/codecontests-1455-e-four-points-python",
+   "slot": "codecontests-1455-e-four-points-python",
+   "base": "f89d24851f34ddc78a0800514028495c04cad7f4",
+   "revision": 1,
+   "brief_sha256": "0ab3080658ccd5e3dedda82fedbf25db6c76839bfdc5ef32c2cc72306d8a9104",
+   "cases_sha256": "0abefef24b2ae63d21eb99b430704a7789a37fa5a1d64c7507f3c4716f66e8c8",
+   "pinned_cases_sha256": "0abefef24b2ae63d21eb99b430704a7789a37fa5a1d64c7507f3c4716f66e8c8",
+   "base_files_sha256": "55f01db3354cf3184bb0031f4f3c579ac2d5060061a6a7b2866cb88e5a6a091a",
    "owned": "main.py",
    "family": "corpus",
    "catalog": "pro"
