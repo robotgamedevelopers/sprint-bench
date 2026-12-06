@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1486E",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1486-e-paired-payment"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1486-e-paired-payment"
+ ]
+}
