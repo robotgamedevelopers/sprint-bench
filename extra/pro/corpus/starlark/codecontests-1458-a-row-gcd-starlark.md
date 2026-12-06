@@ -9,7 +9,7 @@ base_files_sha256: d3e12d58225718b4e4b027855f89af6d65b5481ab0a986e4626380e390951
 cases_sha256: f4864eadbbddc51f2f0dd73f7652f3ae94db7c96cc6a8f4e22e56f3ef3715720
 owned: main.star
 licence: CC-BY-4.0
-notice: extra/flash/corpus/starlark/codecontests-1458-a-row-gcd-starlark.base/NOTICE.md
+notice: extra/pro/corpus/starlark/codecontests-1458-a-row-gcd-starlark.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.star

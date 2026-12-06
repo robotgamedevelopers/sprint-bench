@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-inky-first-flash-deadlines",
- "digest": "4ab9ccb338b1ec0400ecf9e40b91200d374ae9d9223f8fc5db3a9c63dc263c12",
+ "digest": "93d09f3c546ac81620220982ab976a0de6f04a31c9d236398ea8ddf4f139c03a",
  "version": "inky-first-flash-deadlines",
  "scoring_sha256": "db227b4ed603a0948ba5c4f0c0955045dd2f1b54607f1d298379cae126c81bd8",
  "cards": [
@@ -24269,7 +24269,7 @@
    "base_files_sha256": "d3e12d58225718b4e4b027855f89af6d65b5481ab0a986e4626380e390951dd5",
    "owned": "main.star",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/starlark/codecontests-1458-d-flip-and-reverse-starlark",
@@ -25075,7 +25075,7 @@
    "base_files_sha256": "4f269b48789671c7c67af72ea67148ce7c1ef73ddee4ea61d8b22920a67d7b67",
    "owned": "solution.star",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/starlark/mbpp-132-starlark",

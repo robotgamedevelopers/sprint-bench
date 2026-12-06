@@ -9,7 +9,7 @@ base_files_sha256: 4f269b48789671c7c67af72ea67148ce7c1ef73ddee4ea61d8b22920a67d7
 cases_sha256: dc81366a56d678cdc6ddb5545d70952faffcddf3178696a0740b144abaf25313
 owned: solution.star
 licence: Apache-2.0 AND CC-BY-4.0
-notice: extra/pro/corpus/starlark/mbpp-118-starlark.base/NOTICE.md
+notice: extra/reserve/corpus/starlark/mbpp-118-starlark.base/NOTICE.md
 ---
 tier: flash
 PATHS: solution.star
