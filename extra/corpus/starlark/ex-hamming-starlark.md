@@ -3,10 +3,10 @@ family: corpus
 slot: ex-hamming-starlark
 language: starlark
 corpus_language: starlark
-revision: 2
+revision: 3
 base: 026386fcc2668266f37ee697c5126782f6431e8c
 base_files_sha256: eb6fe93723eaea2349d768aa8cc135c9c266cea87f7f0c3a8a8c6da5a3e9e222
-cases_sha256: 385246d8230c104fbf3e97508929c5012389c33089ef1df4d567e1c846d66e00
+cases_sha256: 2123a686f87dca282255fd7441f1a3f24d82aca72a0ff43cc566cadba1215fc0
 owned: solution.star
 licence: MIT
 notice: extra/corpus/starlark/ex-hamming-starlark.base/NOTICE.md

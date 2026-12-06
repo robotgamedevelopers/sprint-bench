@@ -4,7 +4,7 @@
  "language": "starlark",
  "port_of": null,
  "problem_key": "exercism:hamming",
- "revision": 2,
+ "revision": 3,
  "source_ids": [
   "exercism/hamming"
  ]
