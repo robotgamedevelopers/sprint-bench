@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "667eb5076b3b5788f50387576460a1c7b8c0cc2fd3d9833c5ae1525ba369fda5",
+ "digest": "06e1e1281c2a4198479ff0a4d05610e00c2c6d26e68a89935488aea1f6d9b64e",
  "version": "tier500",
  "scoring_sha256": "28407590591e3ae69ba55a7aed36f1a7a6252743f37de9a5dab0173d20f34897",
  "cards": [
@@ -4419,6 +4419,19 @@
    "owned": "main.lobster",
    "family": "corpus",
    "catalog": "pro"
+  },
+  {
+   "card": "corpus/lobster2/codecontests-1433-g-reducing-delivery-cost-lobster",
+   "slot": "codecontests-1433-g-reducing-delivery-cost-lobster",
+   "base": "7bff4d6dc60be06612e93d57439ba832b4448e4b",
+   "revision": 1,
+   "brief_sha256": "2c4c802acf75380390066f78af153824278885ba781528552cf63c657d2c7075",
+   "cases_sha256": "24bb6e30ac3b7c857b4fa39bda6b1cddadb322202bd5f076d13743d2568d9fc7",
+   "pinned_cases_sha256": "24bb6e30ac3b7c857b4fa39bda6b1cddadb322202bd5f076d13743d2568d9fc7",
+   "base_files_sha256": "3c459cacf4e248118e3ce5c07cf94b8dbfae11b2c866bd1c194e85b98205e8de",
+   "owned": "main.lobster",
+   "family": "corpus",
+   "catalog": "heavy"
   },
   {
    "card": "corpus/lobster2/codecontests-1451-a-subtract-or-divide-lobster",
