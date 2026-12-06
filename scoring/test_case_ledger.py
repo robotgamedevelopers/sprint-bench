@@ -19,8 +19,10 @@ class LedgerTest(unittest.TestCase):
             root = Path(tmp)
             d = root / "scoring"
             shutil.copytree(panel.ROOT / "scoring", d)
-            shutil.copytree(panel.ROOT / "cards", root / "cards")
-            shutil.copytree(panel.ROOT / "incoming", root / "incoming")
+            for directory in panel.catalog.DIRS.values():
+                source = panel.ROOT / directory
+                if source.is_dir():
+                    shutil.copytree(source, root / directory)
             slot = "p04-floats-compressed"
             shared = d / "cases" / (slot + ".jsonl")
             separate = shared.parent / "goose2" / shared.name

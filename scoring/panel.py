@@ -37,14 +37,15 @@ def sha(data: bytes) -> str:
 
 
 def card_rows() -> list[dict]:
-    catalog.check_capacity(identity.derive(p, ROOT)["language"] for p in catalog.card_files(catalog.READY, ROOT))
+    for tier in catalog.TIERS:
+        catalog.check_capacity((identity.derive(p, ROOT)["language"] for p in catalog.card_files(tier, ROOT)), tier)
     rows = []
     for where, base in catalog.roots(ROOT).items():
         rows += [dict(row, catalog=where) for row in catalog_rows(base)]
     names = [row["card"] for row in rows]
     duplicate = sorted({n for n in names if names.count(n) > 1})
     if duplicate:
-        raise ValueError("a card is in both cards/ and incoming/: " + ", ".join(duplicate))
+        raise ValueError("a card name appears in multiple catalogs: " + ", ".join(duplicate))
     return sorted(rows, key=lambda row: row["card"])
 
 

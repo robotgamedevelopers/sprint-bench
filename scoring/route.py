@@ -1,25 +1,14 @@
 #!/usr/bin/env python3
-"""Put every card in the folder the routing file names: cards/, extra/ or incoming/.
+"""Route cards and their identity sidecars between difficulty tiers, extra/ and incoming/.
 
-  python3 scoring/route.py ROUTING.tsv [--check]     then: python3 scoring/panel.py write <version>
-  python3 scoring/route.py --move CARD FOLDER        one card, by hand (cards, extra or incoming)
+    python3 scoring/route.py approved.tsv --balance-qualified [--check]
+    python3 scoring/route.py --move CARD FOLDER
 
-The routing file is Stella's (the launch routing): a TSV with a header and the columns card,
-language, directory and brief_sha256 (others ignored). It is the single source of truth for READY:
-every row's card goes to its directory (cards or extra), and every card in cards/ or extra/ that
-the file does not name goes back to incoming/. A row's card is a catalog name
-(port/fixed/moo2/sqrt, lobster2/table-scalars, a policy card's name) or a corpus card's bare id
-(humaneval-108), found under corpus/<language>/ in any folder.
-
-Refused before anything moves: any card identity problem (scoring/identity.py: two installed cards
-of one problem in one language, in any folders, or a sidecar that contradicts the card's upstream
-id). Each card's <card>.identity.json moves with it.
-
-Refused, with nothing moved (unless --skip-missing, which reports those rows and routes the rest): a row whose card is in no folder, or whose brief there is not the
-routed brief_sha256 (another revision); a repeated card or wrong routing language; or a READY
-placement beyond the capacity declared in scoring/catalog.py.
-Moves are `git mv`, so history follows; a corpus card's <card>.base/ moves with it. --check
-reports what would move and exits 1 if anything would.
+The TSV names each approved card, language, directory and brief_sha256. The complete
+table determines the destination of every qualified card. Unlisted cards move to
+incoming/. With --balance-qualified the table must include every installed qualified
+card; new assignments over their tier's language limit move to extra/. Existing tier
+assignments retain priority. A legacy directory named cards maps to flash.
 """
 from __future__ import annotations
 
@@ -36,7 +25,7 @@ import catalog  # noqa: E402
 import identity  # noqa: E402
 
 ROOT = catalog.ROOT
-FOLDERS = {"cards": catalog.READY, "extra": catalog.EXTRA, "incoming": catalog.INCOMING}
+FOLDERS = {**catalog.DIRS, "cards": catalog.READY}
 
 
 def brief_sha256(path: Path) -> str:
@@ -61,11 +50,12 @@ def balance_qualified(rows: list[dict], root: Path = ROOT) -> list[dict]:
     Every proof and identity field remains attached to its input row. An explicit extra row
     stays extra. An omitted installed card indicates a stale or incomplete approval table.
     """
-    installed = {p: where for where in (catalog.READY, catalog.EXTRA)
+    installed = {p: where for where in (*catalog.TIERS, catalog.EXTRA)
                  for p in catalog.card_files(where, root)}
-    counts = Counter(identity.derive(p, root)["language"] for p, where in installed.items()
-                     if where == catalog.READY)
-    catalog.check_capacity(counts.elements())
+    counts = {tier: Counter(identity.derive(p, root)["language"] for p, where in installed.items()
+                            if where == tier) for tier in catalog.TIERS}
+    for tier in catalog.TIERS:
+        catalog.check_capacity(counts[tier].elements(), tier)
     seen = set()
     routed = []
     renamed = {}
@@ -85,17 +75,18 @@ def balance_qualified(rows: list[dict], root: Path = ROOT) -> list[dict]:
             raise ValueError(f"{row['card']}: missing or repeated qualified card")
         seen.add(path)
         language = identity.derive(path, root)["language"]
-        directory = row["directory"]
-        if directory not in ("cards", "extra"):
-            raise ValueError(f"{row['card']}: expected a qualified cards or extra placement")
-        if installed.get(path) == catalog.READY:
-            if directory != "cards":
-                raise ValueError(f"{row['card']}: balance would demote an installed READY card")
-        elif directory == "cards":
-            if counts[language] < catalog.READY_LIMITS[language]:
-                counts[language] += 1
+        directory = FOLDERS.get(row["directory"])
+        if directory not in (*catalog.TIERS, catalog.EXTRA):
+            raise ValueError(f"{row['card']}: expected a difficulty tier or extra")
+        original = installed.get(path)
+        if original in catalog.TIERS:
+            if directory != original:
+                raise ValueError(f"{row['card']}: balance would demote or change its installed tier")
+        elif directory in catalog.TIERS:
+            if counts[directory][language] < catalog.TIER_LIMITS[directory][language]:
+                counts[directory][language] += 1
             else:
-                directory = "extra"
+                directory = catalog.EXTRA
         routed.append(dict(row, directory=directory))
     if installed.keys() - seen:
         raise ValueError("qualified routing table omits installed READY or extra cards")
@@ -106,11 +97,11 @@ def plan(rows: list[dict], root: Path = ROOT, skipped: list | None = None) -> li
     """(card file, target catalog) for every card that must move; ValueError when the file is refused.
     With a skipped list, a row whose card is absent or at another brief is noted there instead."""
     wanted: dict[Path, str] = {}
-    ready_languages = []
+    tier_languages = {tier: [] for tier in catalog.TIERS}
     for row in rows:
         target = FOLDERS.get(row["directory"])
-        if target not in (catalog.READY, catalog.EXTRA):
-            raise ValueError(f"{row['card']}: directory {row['directory']!r} is not cards or extra")
+        if target not in (*catalog.TIERS, catalog.EXTRA):
+            raise ValueError(f"{row['card']}: directory {row['directory']!r} is not a difficulty tier or extra")
         path = locate(row["card"], root)
         problem = ("in no folder of this tree" if path is None else
                    "the brief here is not the routed one (another revision)"
@@ -126,11 +117,12 @@ def plan(rows: list[dict], root: Path = ROOT, skipped: list | None = None) -> li
         if identity.language_key(row["language"]) != language:
             raise ValueError(f"{row['card']}: routed language differs from installed {language}")
         wanted[path.resolve()] = target
-        if target == catalog.READY:
-            ready_languages.append(language)
-    catalog.check_capacity(ready_languages)
+        if target in catalog.TIERS:
+            tier_languages[target].append(language)
+    for tier, languages in tier_languages.items():
+        catalog.check_capacity(languages, tier)
     moves = []
-    for where in (catalog.READY, catalog.EXTRA, catalog.INCOMING):
+    for where in catalog.DIRS:
         for path in catalog.card_files(where, root):
             target = wanted.get(path.resolve(), catalog.INCOMING)
             if target != where:
@@ -159,7 +151,7 @@ def move(path: Path, target: str, root: Path = ROOT) -> Path:
         subprocess.run(["git", "-C", str(root), "mv", str(a), str(b)], check=True)
     text = dest.read_text(encoding="utf-8")
     front, body = text[4:].split("\n---\n", 1)
-    for d in catalog.DIRS.values():  # a corpus card's notice: line names its folder
+    for d in FOLDERS:  # a corpus card's notice: line names its folder
         front = front.replace(f"notice: {d}/", f"notice: {catalog.DIRS[target]}/")
     dest.write_text("---\n" + front + "\n---\n" + body, encoding="utf-8")
     return dest
@@ -190,9 +182,10 @@ def main(argv, root: Path = ROOT) -> int:
             if path is None or a.move[1] not in FOLDERS:
                 raise ValueError("no such card or folder")
             print(f"{catalog.card_name(path, root)}\t{catalog.DIRS[catalog.of(path, root)[0]]} -> {a.move[1]}")
-            if a.move[1] == "cards":
-                ready = set(catalog.card_files(catalog.READY, root)) | {path}
-                catalog.check_capacity(identity.derive(p, root)["language"] for p in ready)
+            tier = FOLDERS[a.move[1]]
+            if tier in catalog.TIERS:
+                ready = set(catalog.card_files(tier, root)) | {path}
+                catalog.check_capacity((identity.derive(p, root)["language"] for p in ready), tier)
             move(path, FOLDERS[a.move[1]], root)
             return 0
         with a.routing.open(newline="", encoding="utf-8") as f:
@@ -213,7 +206,7 @@ def main(argv, root: Path = ROOT) -> int:
     if a.check:
         return 1 if moves else 0
     counts = Counter(catalog.of(p, root)[0] for w in catalog.DIRS for p in catalog.card_files(w, root))
-    print(f"cards/ {counts[catalog.READY]}, extra/ {counts[catalog.EXTRA]}, incoming/ {counts[catalog.INCOMING]}")
+    print(", ".join(f"{name}/ {counts[name]}" for name in catalog.DIRS))
     return 0
 
 

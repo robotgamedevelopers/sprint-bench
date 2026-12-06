@@ -27,24 +27,15 @@ source of candidate cards: a large pool with mechanical checks that is
 not itself vetted. A corpus card joins sprint-bench only after it has
 been re-proved, run against real models, and had any defects fixed.
 
-**v0.1.0 contains 100 READY cards across 18 languages.** C++, GDScript, Go,
-Java, JavaScript, Lua, Moo, Odin, Rust and Starlark have six cards each.
-C, C#, Goose, Kotlin, Lobster, Python, Scala and Zig have five each.
+## Difficulty panels
 
-The release retains 68 previously installed cards and adds 32 language ports
-of existing problems. Each port names its parent card and revision in its
-identity file. The 32 ports passed native reference and mutation checks.
-A fresh blind DeepSeek Flash attempt passed both the public gate and the
-held-back referee on each of the 100 release cards.
+The four headline panels are `flash/`, `pro/`, `heavy/` and `frontier/`. Each has a target of 100 distinct cards across 18 languages. A full tier contains five or six cards per language. The six-card allocations rotate so the complete 400-card benchmark contains 22 or 23 per language.
 
-`cards/` contains the headline benchmark. `extra/` holds qualified overflow
-and `incoming/` holds candidates. Use `./bench`, `./bench --extra`, or
-`./bench --incoming` to select the corresponding catalog. To place new
-qualified cards in the remaining language slots and send qualified overflow
-to `extra/`, use `python3 scoring/route.py ROUTING.tsv --balance-qualified`
-with the complete approved routing table.
+Run `./bench --tier flash|pro|heavy|frontier` with the endpoint arguments below. The default is Flash. The directory records the difficulty of the task. Each admission also needs a checked solution. `extra/` holds verified cards outside the headline panels and `incoming/` holds unqualified candidates.
 
-## Run the whole benchmark
+**Reproduce the original 100.** `./bench --legacy-100` selects the exact 100 task revisions in [the v0.1.0 manifest](panels/v0.1.0.json) using the current scorer. The `v0.1.0` Git tag preserves the original scorer and panel digest for historical comparisons. All 100 original tasks passed a blind DeepSeek Flash attempt.
+
+## Run a difficulty panel
 
 Scoring requires Linux with bubblewrap and the card’s toolchain. See the
 [scoring setup](docs/README.md) for offline dependencies and tool locations.
@@ -53,7 +44,7 @@ Scoring requires Linux with bubblewrap and the card’s toolchain. See the
 ./bench --width 8 --api openai --base-url https://your-endpoint --model your-model
 ```
 
-This fans every READY card out at the chosen width against any OpenAI-style
+This runs every card in the selected tier at the chosen width against any OpenAI-style
 (`/v1/chat/completions`) or Anthropic-style (`/v1/messages`) endpoint,
 one agent attempt per card, scores each attempt with the card's gate and
 referee, and prints the per-language table and passing cards per hour.

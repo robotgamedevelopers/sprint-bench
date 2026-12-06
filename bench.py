@@ -278,36 +278,33 @@ def main() -> int:
     ap.add_argument("--keep-candidates", metavar="DIR", default="",
                     help="copy each attempt's candidate tree to DIR/<language>_<slot> after scoring "
                          "(for ./run.sh --diagnose and referee debugging)")
-    ap.add_argument("--incoming", action="store_true",
-                    help="run the unproven candidate cards in incoming/ instead of the READY cards in "
-                         "cards/ (never both; an incoming score is not a headline score)")
-    ap.add_argument("--extra", action="store_true",
-                    help="run the READY cards in extra/ (beyond each language's cap in cards/) instead "
-                         "of cards/; not a headline score")
+    choice = ap.add_mutually_exclusive_group()
+    choice.add_argument("--tier", choices=catalog.TIERS, help="select a difficulty tier (default: flash)")
+    choice.add_argument("--legacy-100", action="store_true", help="run the exact 100 v0.1.0 card revisions")
+    choice.add_argument("--incoming", action="store_true", help="run unqualified candidates")
+    choice.add_argument("--extra", action="store_true", help="run verified cards outside the four difficulty panels")
     ap.add_argument("--out", default="bench-results.json",
                     help="results file (default bench-results.json)")
     args = ap.parse_args()
     if not args.api_key_env:
         args.api_key_env = "OPENAI_API_KEY" if args.api == "openai" else "ANTHROPIC_API_KEY"
 
-    # cards/ (READY) by default; incoming/ (unproven candidates) only with --incoming, and then
-    # alone: the two are never mixed into one score
-    if args.incoming and args.extra:
-        print("--incoming and --extra are separate runs: give one", file=sys.stderr)
+    where = catalog.INCOMING if args.incoming else catalog.EXTRA if args.extra else args.tier or catalog.READY
+    label = "legacy-v0.1.0" if args.legacy_100 else where
+    try:
+        cards = catalog.legacy_cards(ROOT) if args.legacy_100 else catalog.card_files(where, ROOT)
+    except (OSError, ValueError) as exc:
+        print(str(exc), file=sys.stderr)
         return 2
-    where = catalog.INCOMING if args.incoming else catalog.EXTRA if args.extra else catalog.READY
-    base = catalog.roots(ROOT)[where]
-    cards = catalog.card_files(where, ROOT)
     if args.lang:
         cards = [c for c in cards if run_card.parse_card(c)["language"] == args.lang]
     if args.cards:
         wanted = set(args.cards.split(","))
-        cards = [c for c in cards if c.relative_to(base).with_suffix("").as_posix() in wanted]
+        cards = [c for c in cards if catalog.card_name(c, ROOT) in wanted]
     elif args.limit:
         cards = cards[: args.limit]
     if not cards:
-        print(f"no cards selected in {base.name}/" + ("" if args.incoming else
-              " (unproven candidates are in incoming/: pass --incoming to run them)"), file=sys.stderr)
+        print(f"no cards selected in {label}", file=sys.stderr)
         return 2
 
     try:
@@ -316,7 +313,7 @@ def main() -> int:
         print(str(exc), file=sys.stderr)
         return 2
     harness = args.harness_command or "bench-harness v1 (stock, one greedy completion)"
-    print(f"bench: {len(cards)} cards at width {args.width}, model {args.model}, harness: {harness}")
+    print(f"bench: {label}, {len(cards)} cards at width {args.width}, model {args.model}, harness: {harness}")
     if args.incoming:
         print("bench: incoming/ — unproven candidate cards, not ready to use; this is not a headline score")
     elif args.extra:
@@ -349,13 +346,15 @@ def main() -> int:
     print(f"\npassed {passed}/{len(results)} cards in {wall:.0f}s at width {args.width}: "
           f"{passed / hours:.2f} passing cards per hour")
     print(summary_line(counts, kinds, witnesses))
-    report = {"catalog": where, "model": args.model, "api": args.api, "width": args.width, "harness": harness,
+    report = {"catalog": label, "model": args.model, "api": args.api, "width": args.width, "harness": harness,
               "panel": panel,
               "wall_seconds": round(wall, 1), "passed": passed, "cards": len(results),
               "failed": counts["fail"], "held": counts["hold"], "timed_out": counts["timeout"],
               "fail_kinds": kinds, "mismatch_witnesses": witnesses,
               "passing_cards_per_hour": round(passed / hours, 3) if hours else 0,
               "results": results}
+    if args.legacy_100:
+        report["source_release"] = "v0.1.0"
     Path(args.out).write_text(json.dumps(report, indent=1) + "\n")
     print(f"wrote {args.out}")
     return 0

@@ -27,38 +27,18 @@ width, keeping the work in the cards rather than in any model's
 context, and reviews every result before it merges.
 
 sprint-bench is that same unit of work, published with its scoring:
-the cards under `cards/` are the READY ones, at the top bar below; the
-cards under `incoming/` are unproven candidates in the same layout, not
-ready to use and never part of a headline score, and anyone can re-run and re-score them
-locally with the runner in this repository.
+the cards in the four difficulty directories carry reviewed assignments. Use `--tier` to run a panel and `--legacy-100` for the original version 0.1.0 roster.
 
-## cards/, extra/ and incoming/
+## Difficulty tiers and routing
 
-`cards/` holds the 100 READY cards in v0.1.0. Each passed a fresh blind Flash
-attempt on its public gate and private referee. The 32 new language ports also
-passed native reference and mutation checks. `extra/` holds qualified cards
-above their language's quota. `incoming/` holds unproven
-candidates, not ready to use. All three use the same layout. `./bench`
-scores `cards/`, `--extra` scores `extra/` alone and `--incoming` scores
-`incoming/` alone; they are never mixed, and only `cards/` is a headline
-score. The folder is part of each card's row in `panel.json` and of every
-result.
+Flash, Pro, Heavy and Frontier are separate 100-place panels. The default is Flash. `--extra` selects verified surplus and `--incoming` selects candidates. Each report names its selected catalog. Version 0.1.0 comparisons use the release tag or its pinned task roster as described in the main README.
 
-Stella's routing file (TSV: card, language, directory, brief_sha256) is the
-single source of truth. `python3 scoring/route.py ROUTING.tsv` moves every
-card it names into `cards/` or `extra/` with `git mv`, and moves every other
-card back to `incoming/`. It refuses a card whose brief here is not the
-routed one, and it enforces the five- or six-card quota for each language.
-`--balance-qualified` preserves installed READY cards and puts newly qualified
-overflow in `extra/`.
-`--skip-missing` reports such rows and routes the rest, `--check` reports
-without moving, and `--move CARD FOLDER` moves one card by hand. Then run
-`python3 scoring/panel.py write <version>`.
+`python3 scoring/route.py ROUTING.tsv --balance-qualified` applies a complete approved table, with columns `card`, `language`, `directory` and `brief_sha256`. The four difficulty names and `extra` are valid destinations. New approved cards that exceed their tier's language quota go into `extra/`. Add `--check` to inspect the planned moves. After applying a table, run `python3 scoring/panel.py write VERSION` and `python3 scoring/panel.py check`.
+
 
 ## Card identity
 
-One problem has at most one installed card per language, across `cards/`,
-`extra/` and `incoming/` together. Beside every card is
+One problem has at most one installed card per language, across all difficulty tiers, `extra/` and `incoming/` together. Beside every card is
 `<card>.identity.json` (`card-identity/1`: `problem_key`, `language`,
 `revision`, `aliases`, `port_of`, `source_ids`). The card's `.md` is never
 rewritten for it, because legacy front matter is pinned by digest. The key
@@ -107,7 +87,7 @@ Euler answers are refused unless hashed.
 
 ## The proven rule
 
-Every card in `cards/` is **proven**: a genuine reference implementation,
+Every card in a difficulty tier is **proven**: a genuine reference implementation,
 written from the brief and the pinned BASE tree alone, turns both the
 card's public gate (`DONE-WHEN`) and the referee green, while the
 unmodified BASE tree fails both. Card bodies are published as they were
@@ -125,7 +105,7 @@ rule caught while the cards were made).
 
 ## Layout
 
-- `cards/` — the READY launch set; `extra/` — READY beyond the cap; `incoming/` — candidates; one layout.
+- `flash/`, `pro/`, `heavy/`, `frontier/` — difficulty panels. `extra/` holds verified surplus and `incoming/` holds candidates.
 - `<catalog>/<language>/<feature>.md` — schema cards. Front matter
   names the language, feature, slot, the pinned schema commit (`base`),
   and a canary GUID (below). The body is the brief a solver receives.
@@ -305,7 +285,7 @@ failure that stopped it, and a stderr tail) before the final JSON
 verdict line, which stays last.
 
 **Coverage.** The shipped drivers score all 174 (language, slot) pairs:
-every card in `cards/` can be gated and refereed with what is in
+every card in a difficulty panel can be gated and refereed with what is in
 `scoring/`.
 
 ## Revisions and the panel

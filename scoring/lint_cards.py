@@ -16,13 +16,14 @@ import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import catalog
 import run_card  # noqa: E402
 import toolchains  # noqa: E402
 
 
 def main(argv: list[str]) -> int:
     findings = 0
-    for card in sorted((run_card.ROOT / "cards").glob("*/*.md")) + sorted((run_card.ROOT / "extra").glob("*/*.md")) + sorted((run_card.ROOT / "incoming").glob("*/*.md")):
+    for card in (p for base in catalog.roots(run_card.ROOT).values() for p in sorted(base.glob("*/*.md"))):
         if card.parent.name in ("corpus", "port") or (argv and card.parent.name not in argv):
             continue
         meta = run_card.parse_card(card)
