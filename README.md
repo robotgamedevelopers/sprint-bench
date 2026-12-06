@@ -28,9 +28,11 @@ public examples and the held-back tests.
 
 ## Difficulty panels
 
-The `flash/` directory contains candidates for a 1,000-card Flash benchmark across 18 languages. Each candidate needs a verified blind DeepSeek v4.1 Flash solve to enter this pool. The first 500 candidates came from the earlier five-tier benchmark. The target roster assigns 55 or 56 cards per language. The other four directories currently contain no selected cards.
+Sprint Bench is assembling two candidate panels across 18 languages. The target is 1,000 each in `flash/` and `pro/`, with 55 or 56 per language in each. The original 500 cards are in the Flash candidate pool. The other three tiers have no selected cards. A card’s directory identifies the pool where it will be calibrated.
 
-**Flash** requires Inky, DeepSeek v4.1, Haiku, Luna and Hydrogen each to solve every card independently. A DeepSeek pass establishes one of those five results. **Pro** requires passes from DeepSeek v4.1, Haiku, Luna, Hydrogen, Terra and Sonnet plus a genuine Inky miss under comparable fixed conditions. An untested model, flaky grader or infrastructure failure leaves the result unknown.
+**Flash** means fast and easy. Inky, DeepSeek v4.1, Haiku, Luna and Hydrogen must each independently solve every card promptly. Record elapsed time and attempt count for each solve. Review promptness under the fixed run conditions. A DeepSeek pass alone establishes one of the five results.
+
+**Pro** requires a genuine Inky miss and independent passes from at least four of six peers under comparable fixed conditions. The peers are DeepSeek v4.1, Haiku, Luna, Hydrogen, Terra and Sonnet. An untested model, flaky grader or infrastructure failure leaves that model’s result unknown.
 
 For **Heavy**, DeepSeek must struggle and miss some cards on a blind run. **Frontier** uses Opus 5.5 or Sol for that test. **Beyond** uses Fable 5.2 or Astra 6.2. Check solvability independently of the calibration model and count genuine model misses across a fixed panel.
 

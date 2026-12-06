@@ -14,7 +14,10 @@ SIX_PLACES = frozenset("js starlark cpp gdscript java lua go rust moo odin".spli
 RELEASE_100_LIMITS = {lang: 6 if lang in SIX_PLACES else 5 for lang in LANGUAGES}
 TARGET = 1000
 READY_LIMITS = {lang: count + 50 for lang, count in RELEASE_100_LIMITS.items()}
-TIER_LIMITS = {tier: (READY_LIMITS if tier == READY else dict.fromkeys(LANGUAGES, 0)) for tier in TIERS}
+PRO_56 = frozenset("c cpp csharp gdscript goose kotlin lobster python scala zig".split())
+PRO_LIMITS = {lang: 56 if lang in PRO_56 else 55 for lang in LANGUAGES}
+TIER_LIMITS = {tier: dict.fromkeys(LANGUAGES, 0) for tier in TIERS}
+TIER_LIMITS.update(flash=READY_LIMITS, pro=PRO_LIMITS)
 
 
 def check_capacity(languages, tier=READY) -> None:

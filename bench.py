@@ -318,6 +318,8 @@ def main() -> int:
     print(f"bench: {label}, {len(cards)} cards at width {args.width}, model {args.model}, harness: {harness}")
     if label == "flash":
         print("bench: Flash candidate panel; full qualification requires an independent pass from all five calibration models")
+    if label == "pro":
+        print("bench: Pro candidate panel; qualification requires a genuine Inky miss and at least four peer passes")
     if args.incoming:
         print("bench: incoming/ — unproven candidate cards, not ready to use; this is not a headline score")
     elif args.extra:
@@ -357,7 +359,7 @@ def main() -> int:
               "fail_kinds": kinds, "mismatch_witnesses": witnesses,
               "passing_cards_per_hour": round(passed / hours, 3) if hours else 0,
               "results": results}
-    if label == "flash":
+    if label in ("flash", "pro"):
         report["qualification_status"] = "candidate-panel"
     if args.legacy_100:
         report["source_release"] = "v0.1.0"

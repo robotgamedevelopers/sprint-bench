@@ -33,12 +33,12 @@ class CapacityTest(unittest.TestCase):
         for tier in catalog.TIERS:
             limits = catalog.TIER_LIMITS[tier]
             full = [lang for lang, limit in limits.items() for _ in range(limit)]
-            capacity = 1000 if tier == "flash" else 0
+            capacity = 1000 if tier in ("flash", "pro") else 0
             self.assertEqual(len(full), capacity)
             catalog.check_capacity(full, tier)
             with self.assertRaisesRegex(ValueError, f"more than {capacity}"):
                 catalog.check_capacity(full + ["go"], tier)
-            if tier == "flash":
+            if tier in ("flash", "pro"):
                 for lang, limit in limits.items():
                     with self.assertRaisesRegex(ValueError, f"maximum {limit}"):
                         catalog.check_capacity([lang] * (limit + 1), tier)
@@ -79,8 +79,8 @@ class CapacityTest(unittest.TestCase):
                 route.balance_qualified(ordered + [ordered[0]], root)
             pro = [dict(r, directory="pro") if r["card"] == "go2/p57" else r for r in ordered]
             routed = route.balance_qualified(pro, root)
-            self.assertEqual(routed[2]["directory"], "extra")
-            self.assertIn(("p57", "extra"), {(p.stem, target) for p, target in route.plan(routed, root)})
+            self.assertEqual(routed[2]["directory"], "pro")
+            self.assertIn(("p57", "pro"), {(p.stem, target) for p, target in route.plan(routed, root)})
             for field, value, error in [("brief_sha256", "wrong", "brief"), ("language", "cpp", "differs")]:
                 stale = [dict(ordered[0], **{field:value})] + ordered[1:]
                 with self.assertRaisesRegex(ValueError, error):
