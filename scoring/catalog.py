@@ -6,6 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 TIERS = ("flash", "pro", "heavy", "frontier", "beyond")
+BROWSE_TIERS = ("flash", "pro")
 READY = TIERS[0]  # the default benchmark
 EXTRA, INCOMING = "extra", "incoming"
 DIRS = {name: name for name in (*TIERS, EXTRA, INCOMING)}
@@ -36,6 +37,10 @@ def check_capacity(languages, tier=READY) -> None:
 
 def roots(root: Path = ROOT) -> dict[str, Path]:
     result = {name: root / folder for name, folder in DIRS.items()}
+    if (root / EXTRA / READY).is_dir():
+        for tier in BROWSE_TIERS:
+            result[tier] = root / EXTRA / tier
+        result[EXTRA] = root / EXTRA / "reserve"
     if not result[READY].exists() and (root / "cards").is_dir():
         result[READY] = root / "cards"
     return result
@@ -53,6 +58,11 @@ def of(path: Path, root: Path = ROOT) -> tuple[str, Path]:
     raise ValueError(f"{path}: outside the card catalogs")
 
 
+def schema_cards(root: Path, language: str):
+    for base in roots(root).values():
+        yield from sorted((base / language).glob("*.md"))
+
+
 def card_files(name: str, root: Path = ROOT) -> list[Path]:
     base = roots(root)[name]
     if not base.is_dir():
@@ -61,17 +71,50 @@ def card_files(name: str, root: Path = ROOT) -> list[Path]:
                   if not any(part.endswith(".base") for part in p.relative_to(base).parts))
 
 
+def canonical_path(path: Path, root: Path = ROOT) -> Path:
+    """Resolve a flat browse document to its runnable package without trusting its content."""
+    if path.parent.name not in BROWSE_TIERS or path.parent.resolve().parent != root.resolve():
+        return path
+    tier = path.parent.name
+    base = roots(root)[tier]
+    if base.resolve() == path.parent.resolve():
+        return path
+    if path.suffix != ".md" or not path.is_file() or path.is_symlink():
+        raise ValueError(f"{path}: expected a regular browse card")
+    from browse_cards import public_relative
+    # Corpus packages use the same filename as the view. The remaining families
+    # are small and only searched for an explicitly requested browse document.
+    candidates = list((base / "corpus").glob("*/" + path.name))
+    candidates += list((base / "port").glob("*/*/*.md"))
+    candidates += list(base.glob("*/*.md"))
+    if (base / path.name).is_file():
+        candidates.append(base / path.name)
+    hits = [p for p in candidates if public_relative(p, base) == Path(path.name)]
+    if len(hits) != 1:
+        raise ValueError(f"{path}: expected one matching runnable package, found {len(hits)}")
+    return hits[0]
+
+
 def card_name(path: Path, root: Path = ROOT) -> str:
+    path = canonical_path(path, root)
     return path.relative_to(of(path, root)[1]).with_suffix("").as_posix()
 
 
 def find(name: str, root: Path = ROOT) -> Path | None:
-    name = name.removesuffix(".md")
-    # A version 0.1.0 card may now live in any difficulty tier.
-    name = name.removeprefix("cards/")
+    """Accept a canonical ID, a tier-qualified ID, or a public browse document."""
+    name = name.removesuffix(".md").removeprefix("cards/")
+    rel = Path(name)
+    if rel.is_absolute() or ".." in rel.parts or not rel.parts:
+        return None
     locations = roots(root)
     first, sep, suffix = name.partition("/")
     if first in DIRS and sep:
+        if first == EXTRA and suffix.split("/", 1)[0] in (*BROWSE_TIERS, "reserve") and locations[EXTRA] != root / EXTRA:
+            physical = root / (name + ".md")
+            return physical if physical.is_file() else None
+        browse = root / (name + ".md")
+        if first in BROWSE_TIERS and "/" not in suffix and browse.is_file():
+            return canonical_path(browse, root)
         path = locations[first] / (suffix + ".md")
         return path if path.is_file() else None
     for base in locations.values():

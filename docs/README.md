@@ -6,7 +6,7 @@ guide; the top-level [README](../README.md) is the short version.
 
 ## Get the cards
 
-Open a task's Markdown file in its tier folder to read the brief. To try one Flash card against your model, set your endpoint and model name and run:
+Open any Markdown file in [Flash](../flash/) or [Pro](../pro/) to read a task. Each links to its full card and any bundled starter files. To try one Flash card against your model, set your endpoint and model name and run:
 
 ```sh
 ./bench --tier flash --limit 1 --api openai --base-url "$MODEL_ENDPOINT" --model "$MODEL_NAME"
@@ -48,7 +48,7 @@ the Flash and Pro directories contain the briefs and starter files for those pan
 
 Flash is the default. `--extra` selects qualified surplus and `--incoming` selects cards awaiting qualification. To repeat a historical run, `--legacy-100` selects the [v0.1.0 roster](../panels/v0.1.0.json) and `--legacy-500` selects the [original five-tier roster](../panels/five-tier-500.json), both with the current scorer.
 
-`python3 scoring/route.py ROUTING.tsv --balance-qualified` applies a complete approved table, with columns `card`, `language`, `directory` and `brief_sha256`. Route current candidates to `flash/` or `pro/`. Approved cards above their tier's language quota go into `extra/`. Add `--check` to inspect the planned moves. After applying a table, run `python3 scoring/panel.py write VERSION` and `python3 scoring/panel.py check`.
+`python3 scoring/route.py ROUTING.tsv --balance-qualified` applies a complete approved table, with columns `card`, `language`, `directory` and `brief_sha256`. Route current candidates to `flash/` or `pro/`. Approved cards above their tier's language quota go into `extra/reserve/`. Add `--check` to inspect the planned moves. After applying a table, run `python3 scoring/panel.py write VERSION` and `python3 scoring/panel.py check`.
 
 
 ## Card identity
@@ -108,7 +108,7 @@ Some older schema briefs carry a `tier:` label from their original trial. Use th
 
 ## Layout
 
-- `flash/`, `pro/` — candidates for the two available tiers. `extra/` holds verified surplus and `incoming/` holds candidates.
+- `flash/`, `pro/` — candidates for the two available tiers. `extra/flash/` and `extra/pro/` hold the benchmark packages, `extra/reserve/` holds surplus cards, and `incoming/` holds candidates.
 - `<catalog>/<language>/<feature>.md` — schema cards. Front matter
   names the language, feature, slot, the pinned schema commit (`base`),
   and a canary GUID (below). The body is the brief a solver receives.

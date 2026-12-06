@@ -1,0 +1,105 @@
+---
+family: corpus
+slot: codecontests-1326-f2-wise-men-hard-version-cpp
+language: cpp2
+corpus_language: cpp
+revision: 1
+base: 9a0238f5829c44d31d54ac2439c59650f69c74b3
+base_files_sha256: 2b4abd63e435aa24d2a9a6daa895529fd84ade4104260490fbe3b615c7363e7e
+cases_sha256: eeef7a8bbc0a333e07ae7642691830933d4757696e5857ba5d57727fec5c4169
+owned: main.cpp
+licence: CC-BY-4.0
+notice: extra/pro/corpus/cpp2/codecontests-1326-f2-wise-men-hard-version-cpp.base/NOTICE.md
+---
+tier: pro
+PATHS: main.cpp
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=cpp2 source=codecontests/1326-f2-wise-men-hard-version kind=spec-impl
+
+# Wise Men (Hard Version) (C++)
+
+## The task
+
+This is the hard version of the problem. The difference is constraints on the number of wise men and the time limit. You can make hacks only if all versions of this task are solved.
+
+n wise men live in a beautiful city. Some of them know each other.
+
+For each of the n! possible permutations p_1, p_2, …, p_n of the wise men, let's generate a binary string of length n-1: for each 1 ≤ i < n set s_i=1 if p_i and p_{i+1} know each other, and s_i=0 otherwise. 
+
+For all possible 2^{n-1} binary strings, find the number of permutations that produce this binary string.
+
+Input
+
+The first line of input contains one integer n (2 ≤ n ≤ 18) — the number of wise men in the city.
+
+The next n lines contain a binary string of length n each, such that the j-th character of the i-th string is equal to '1' if wise man i knows wise man j, and equals '0' otherwise.
+
+It is guaranteed that if the i-th man knows the j-th man, then the j-th man knows i-th man and no man knows himself.
+
+Output
+
+Print 2^{n-1} space-separated integers. For each 0 ≤ x < 2^{n-1}:
+
+  * Let's consider a string s of length n-1, such that s_i = ⌊ \frac{x}{2^{i-1}} ⌋ mod 2 for all 1 ≤ i ≤ n - 1. 
+  * The (x+1)-th number should be equal to the required answer for s. 
+
+Examples
+
+Input
+
+
+3
+011
+101
+110
+
+
+Output
+
+
+0 0 0 6 
+
+
+Input
+
+
+4
+0101
+1000
+0001
+1010
+
+
+Output
+
+
+2 2 6 2 2 6 2 2 
+
+Note
+
+In the first test, each wise man knows each other, so every permutation will produce the string 11.
+
+In the second test:
+
+  * If p = \{1, 2, 3, 4\}, the produced string is 101, because wise men 1 and 2 know each other, 2 and 3 don't know each other, and 3 and 4 know each other; 
+  * If p = \{4, 1, 2, 3\}, the produced string is 110, because wise men 1 and 4 know each other, 1 and 2 know each other and 2, and 3 don't know each other; 
+  * If p = \{1, 3, 2, 4\}, the produced string is 000, because wise men 1 and 3 don't know each other, 3 and 2 don't know each other, and 2 and 4 don't know each other.
+
+## Interface
+
+Write the whole program in `main.cpp` (C++20 (c++ -std=c++20), standard library only). It reads the input from standard input and writes the answer to standard output.
+The output is compared as whitespace-separated tokens.
+The source's time limit is 4000 ms per test (C speed); the check allows more and reports an overrun as a timeout. Use an algorithm that fits the limits in the statement.
+Exit with status 0. Print nothing but the answer.
+
+## Checking
+
+`python3 tests/check.py` (Python 3.11 or newer) builds and runs the public driver () on every case in `tests/check.json` and prints `RESULT pass <n>/<n>` when every case is right. A referee with further cases of the same functions, not in this tree, also scores the work, so implement everything the description promises, not only what the public cases pin down.
+
+Edit only the files in PATHS. Do not edit `tests/`, the other files, or the toolchain. Use the standard library only; nothing may use the network, the clock, or files outside the tree.
+
+## Source
+
+Adapted from deepmind/code_contests `train split, problem 1326_F2. Wise Men (Hard Version)` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1326/F2), via codeforces-or-description2code.); see `NOTICE.md`.

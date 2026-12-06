@@ -28,6 +28,7 @@ PANEL = ROOT / "panel.json"
 sys.path.insert(0, str(ROOT / "scoring" / "tools"))
 from case_ledger import selected_sha256
 sys.path.insert(0, str(ROOT / "scoring"))
+import browse_cards  # noqa: E402
 import catalog  # noqa: E402
 import identity  # noqa: E402
 
@@ -167,6 +168,7 @@ def main(argv: list[str]) -> int:
     if len(argv) == 2 and argv[0] == "write":
         try:
             panel = build(argv[1])
+            browse_cards.sync(ROOT, write=True)
         except ValueError as exc:
             print(f"panel refused: {exc}", file=sys.stderr)
             return 1
@@ -180,6 +182,11 @@ def main(argv: list[str]) -> int:
         print(panel["panel"], panel["digest"])
         return 0
     if argv == ["check"]:
+        try:
+            browse_cards.sync(ROOT)
+        except (ValueError, OSError) as exc:
+            print(exc, file=sys.stderr)
+            return 1
         problem = verify()
         if problem:
             print(problem)

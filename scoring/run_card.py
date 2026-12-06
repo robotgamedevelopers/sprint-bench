@@ -52,12 +52,13 @@ def panel_id() -> dict:
 
 
 def parse_card(path: Path) -> dict:
+    import catalog
+    path = catalog.canonical_path(path, ROOT)
     text = path.read_text(encoding="utf-8")
     if not text.startswith("---\n"):
         raise ValueError(f"{path}: missing front matter")
     front, body = text[4:].split("\n---\n", 1)
     meta = {}
-    import catalog
     meta_catalog, croot = catalog.of(path, ROOT)
     for line in front.splitlines():
         if ": " in line:
@@ -571,12 +572,15 @@ def main() -> int:
     import catalog
     card_path = Path(card_arg)
     if not card_path.is_file():
-        card_path = catalog.find(card_arg, ROOT) or ROOT / "cards" / (card_arg if card_arg.endswith(".md") else card_arg + ".md")
+        card_path = catalog.find(card_arg, ROOT) or card_path
     if not card_path.is_file() or not solution_arg.is_dir():
         print(f"card {card_path} or solution {solution_arg} not found", file=sys.stderr)
         return 2
     try:
         panel = panel_id()
+        if card_path.is_symlink():
+            raise ValueError("card must be a regular file")
+        card_path = catalog.canonical_path(card_path.absolute(), ROOT)
         resolved = card_path.resolve(strict=True)
         where, croot = catalog.of(resolved, ROOT)
         if (resolved.suffix != ".md" or card_path.is_symlink()

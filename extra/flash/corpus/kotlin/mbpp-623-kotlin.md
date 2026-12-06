@@ -1,0 +1,45 @@
+---
+family: corpus
+slot: mbpp-623-kotlin
+language: kotlin
+corpus_language: kotlin
+revision: 1
+base: b066f1f5a5d9cedcbbfd701922b84e740d247990
+base_files_sha256: 4f3fba4232fc33f249b2c1dca72be3e6157ac40541b1358f87f64aac626e172b
+cases_sha256: cc3069207e25b920608ae43081d4b2ca9f0d046b320950d7577da52617eebe6f
+owned: Solution.kt
+licence: Apache-2.0 AND CC-BY-4.0
+notice: extra/flash/corpus/kotlin/mbpp-623-kotlin.base/NOTICE.md
+---
+tier: flash
+PATHS: Solution.kt
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=kotlin source=mbpp/623 kind=spec-impl
+
+# nth nums (Kotlin)
+
+## The task
+
+Write a function to compute the n-th power of each number in a list.
+
+## Interface
+
+Implement the top-level functions in `Solution.kt`, package `solution`, using the Kotlin standard library (Kotlin 2.4+, JVM 21).
+
+```kotlin
+fun `nthNums`(`nums`: List<Long>, `n`: Long): List<Long>
+```
+
+Integers are signed 64-bit `Long`. Return the result directly.
+
+## Checking
+
+`python3 tests/check.py` (Python 3.11 or newer) builds and runs the public driver (tests/gate.calls, tests/gate.kt) on every case in `tests/check.json` and prints `RESULT pass <n>/<n>` when every case is right. A referee with further cases of the same functions, not in this tree, also scores the work, so implement everything the description promises, not only what the public cases pin down.
+
+Edit only the files in PATHS. Do not edit `tests/`, the other files, or the toolchain. Use the standard library only; nothing may use the network, the clock, or files outside the tree.
+
+## Source
+
+Adapted from evalplus/mbppplus `Mbpp/623` at `MBPP+ v0.2.0` (Apache-2.0 AND CC-BY-4.0, MBPP+ (EvalPlus), Copyright the EvalPlus Team (Jiawei Liu, Chunqiu Steven Xia, Yuyao Wang, Lingming Zhang), Apache-2.0; built on MBPP (Austin et al. 2021), Copyright Google LLC, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changed by EvalPlus and by sprint-corpus: recast as a language-neutral record with fresh referee cases.); see `NOTICE.md`.

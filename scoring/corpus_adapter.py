@@ -35,6 +35,7 @@ import tempfile
 from pathlib import Path
 
 import candidate_wall
+import catalog
 
 ROOT = Path(__file__).resolve().parents[1]
 JUDGE = ROOT / "scoring" / "corpus" / "check.py"
@@ -100,7 +101,7 @@ def validate(meta) -> None:
 
 
 def base_dir(meta) -> Path:
-    return Path(meta.get("catalog_root") or ROOT / "cards") / "corpus" / meta["language"] / (meta["slot"] + ".base")
+    return Path(meta.get("catalog_root") or catalog.roots(ROOT)[meta.get("catalog", catalog.READY)]) / "corpus" / meta["language"] / (meta["slot"] + ".base")
 
 
 def tree_files(tree: Path) -> dict[str, bytes]:

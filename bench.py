@@ -270,7 +270,7 @@ def main() -> int:
     ap.add_argument("--limit", type=int, default=0,
                     help="only the first N cards in alphabetical order (default: all)")
     ap.add_argument("--cards", default="",
-                    help="comma-separated cards to run, as language/feature (overrides --limit)")
+                    help="comma-separated card IDs or browse filenames from the selected tier (overrides --limit)")
     ap.add_argument("--card-timeout", type=int, default=900,
                     help="seconds bounding one attempt's call and gate (default 900; 0 for no "
                          "limit). An attempt that runs out of time is reported as a timeout, "
@@ -301,7 +301,16 @@ def main() -> int:
     if args.lang:
         cards = [c for c in cards if run_card.parse_card(c)["language"] == args.lang]
     if args.cards:
-        wanted = set(args.cards.split(","))
+        names = {name.strip() for name in args.cards.split(",")}
+        wanted = {name.removesuffix(".md") for name in names}
+        for name in names:
+            # Bare browse filenames are relative to the selected tier.
+            lookup = name if "/" in name else where + "/" + name
+            path = catalog.find(lookup, ROOT)
+            if path is not None:
+                tier, _ = catalog.of(path, ROOT)
+                if tier == where or legacy:
+                    wanted.add(catalog.card_name(path, ROOT))
         cards = [c for c in cards if catalog.card_name(c, ROOT) in wanted]
     elif args.limit:
         cards = cards[: args.limit]

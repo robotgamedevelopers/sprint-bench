@@ -35,8 +35,8 @@ def selected_sha256(scoring: Path, language: str, slot: str, declared: str = "")
 
 def card_meta(cards: Path, language: str, slot: str) -> dict:
     """Front matter of the one card of this language and slot ({} when there is none)."""
-    # the card may be in cards/, or beside it in extra/ or incoming/
-    for path in [p for d in (cards, cards.parent / "extra", cards.parent / "incoming") for p in sorted((d / language).glob("*.md"))]:
+    from catalog import schema_cards
+    for path in schema_cards(cards.parent, language):
         front = path.read_bytes()[4:].split(b"\n---\n", 1)[0].decode("utf-8")
         meta = dict(line.split(": ", 1) for line in front.splitlines() if ": " in line)
         if meta.get("slot") == slot:

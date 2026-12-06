@@ -137,7 +137,18 @@ def plan(rows: list[dict], root: Path = ROOT, skipped: list | None = None) -> li
 
 def move(path: Path, target: str, root: Path = ROOT) -> Path:
     name = catalog.card_name(path, root)
-    dest = catalog.roots(root)[target] / (name + ".md")
+    locations = catalog.roots(root)
+    current, source_root = catalog.of(path, root)
+    dest = locations[target] / (name + ".md")
+    from browse_cards import public_relative, render
+    old_view = (root / current / public_relative(path, source_root)
+                if current in catalog.BROWSE_TIERS and source_root != root / current else None)
+    new_view = (root / target / public_relative(dest, locations[target])
+                if target in catalog.BROWSE_TIERS and locations[target] != root / target else None)
+    if new_view is not None and (new_view.exists() or new_view.is_symlink()):
+        raise ValueError(f"{name}: duplicate browse name {new_view.name}")
+    if old_view is not None and (old_view.is_symlink() or old_view.read_bytes() != render(path, old_view)):
+        raise ValueError(f"{name}: browse card has local changes")
     if dest.exists():
         raise ValueError(f"{name}: already in {catalog.DIRS[target]}/")
     pairs = [(path, dest)]
@@ -150,9 +161,15 @@ def move(path: Path, target: str, root: Path = ROOT) -> Path:
         b.parent.mkdir(parents=True, exist_ok=True)
         subprocess.run(["git", "-C", str(root), "mv", str(a), str(b)], check=True)
     front, body = dest.read_bytes().split(b"\n---\n", 1)
-    for d in FOLDERS:  # a corpus card's notice: line names its folder
-        front = front.replace(f"\nnotice: {d}/".encode(), f"\nnotice: {catalog.DIRS[target]}/".encode())
+    old_prefix = source_root.relative_to(root).as_posix()
+    new_prefix = locations[target].relative_to(root).as_posix()
+    front = front.replace(f"\nnotice: {old_prefix}/".encode(), f"\nnotice: {new_prefix}/".encode())
     dest.write_bytes(front + b"\n---\n" + body)
+    if new_view is not None:
+        new_view.parent.mkdir(parents=True, exist_ok=True)
+        new_view.write_bytes(render(dest, new_view))
+    if old_view is not None:
+        old_view.unlink()
     return dest
 
 

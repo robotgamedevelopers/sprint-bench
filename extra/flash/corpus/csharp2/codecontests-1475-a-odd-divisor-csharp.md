@@ -1,0 +1,87 @@
+---
+family: corpus
+slot: codecontests-1475-a-odd-divisor-csharp
+language: csharp2
+corpus_language: csharp
+revision: 1
+base: d9cf143aa77ac96f4177956e394addf7bf4b7f0e
+base_files_sha256: 61b52a0e9d39efdb5920dac4ab15dfc93694c4292154c80ee125a2ca01027e0b
+cases_sha256: 1f634c1065de4e895847348dee8fc3304a33a3f98d5e5658e492b246bb5e41f4
+owned: Program.cs
+licence: CC-BY-4.0
+notice: extra/flash/corpus/csharp2/codecontests-1475-a-odd-divisor-csharp.base/NOTICE.md
+---
+tier: flash
+PATHS: Program.cs
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=csharp2 source=codecontests/1475-a-odd-divisor kind=spec-impl
+
+# Odd Divisor (C#)
+
+## The task
+
+You are given an integer n. Check if n has an odd divisor, greater than one (does there exist such a number x (x > 1) that n is divisible by x and x is odd).
+
+For example, if n=6, then there is x=3. If n=4, then such a number does not exist.
+
+Input
+
+The first line contains one integer t (1 ≤ t ≤ 10^4) — the number of test cases. Then t test cases follow.
+
+Each test case contains one integer n (2 ≤ n ≤ 10^{14}).
+
+Please note, that the input for some test cases won't fit into 32-bit integer type, so you should use at least 64-bit integer type in your programming language.
+
+Output
+
+For each test case, output on a separate line: 
+
+  * "YES" if n has an odd divisor, greater than one; 
+  * "NO" otherwise. 
+
+
+
+You can output "YES" and "NO" in any case (for example, the strings yEs, yes, Yes and YES will be recognized as positive).
+
+Example
+
+Input
+
+
+6
+2
+3
+4
+5
+998244353
+1099511627776
+
+
+Output
+
+
+NO
+YES
+NO
+YES
+YES
+NO
+
+## Interface
+
+Write the whole program in `Program.cs` (C# (.NET SDK 10, console app, no packages), standard library only). It reads the input from standard input and writes the answer to standard output.
+The output is compared as whitespace-separated tokens, ignoring letter case.
+The source's time limit is 2000 ms per test (C speed); the check allows more and reports an overrun as a timeout. Use an algorithm that fits the limits in the statement.
+Exit with status 0. Print nothing but the answer.
+
+## Checking
+
+`python3 tests/check.py` (Python 3.11 or newer) builds and runs the public driver () on every case in `tests/check.json` and prints `RESULT pass <n>/<n>` when every case is right. A referee with further cases of the same functions, not in this tree, also scores the work, so implement everything the description promises, not only what the public cases pin down.
+
+Edit only the files in PATHS. Do not edit `tests/`, the other files, or the toolchain. Use the standard library only; nothing may use the network, the clock, or files outside the tree.
+
+## Source
+
+Adapted from deepmind/code_contests `train split, problem 1475_A. Odd Divisor` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1475/A), via codeforces-or-description2code.); see `NOTICE.md`.

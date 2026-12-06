@@ -39,6 +39,7 @@ import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import catalog as catalogs  # noqa: E402
 import corpus_adapter as C  # noqa: E402
 import identity  # noqa: E402
 
@@ -106,12 +107,13 @@ def build(row: dict, exports: Path, private: Path, revision: int, catalog: str =
     if "projecteuler" in notice.lower() and any("stdout" in c.get("expected", {}) or "value" in c.get("expected", {})
                                                  for c in ref["cases"] + spec["cases"]):
         raise ValueError("a Project Euler answer in plain text: only hashed answers may be published")
+    catalog_root = catalogs.roots(root)[catalog]
+    md = catalog_root / "corpus" / lang / (card + ".md")
     meta = {"family": "corpus", "slot": card, "language": lang, "corpus_language": corpus_lang,
             "revision": str(revision), "base": row["base"], "base_files_sha256": C.files_sha256(files),
             "cases_sha256": C.sha(referee), "owned": owned, "licence": licence.group(1).strip(),
-            "notice": f"{catalog}/corpus/{lang}/{card}.base/NOTICE.md"}
+            "notice": (md.with_suffix(".base") / "NOTICE.md").relative_to(root).as_posix()}
     C.validate(meta)
-    md = root / catalog / "corpus" / lang / (card + ".md")
     name = f"corpus/{lang}/{card}"
     implied = identity.derive_from(meta, text, name)
     # the export's own identity when it supplies one (identity.json beside BRIEF.md, or the row's
