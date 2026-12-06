@@ -9,7 +9,7 @@ base_files_sha256: 8eb1a7955e2580bb29a47d88517b5f8115af04d2b719ba3958559b667bd0b
 cases_sha256: cd509bcf477f42d6410859ab904d87f74652bf46467c86565f8f4814daf0ce6a
 owned: Main.java
 licence: CC-BY-4.0
-notice: pro/corpus/java2/codecontests-659-e-new-reform-java.base/NOTICE.md
+notice: extra/corpus/java2/codecontests-659-e-new-reform-java.base/NOTICE.md
 ---
 tier: pro
 PATHS: Main.java

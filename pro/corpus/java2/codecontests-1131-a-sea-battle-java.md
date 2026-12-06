@@ -9,7 +9,7 @@ base_files_sha256: aee863c885c46e7aee2abd4f79f46c2b5fe16a6e07eb02c27da308cb5c21a
 cases_sha256: 54c945d27e5b05b6758eba34ca5774006e9d3c4a578e078458e0d9c7a8da33d1
 owned: Main.java
 licence: CC-BY-4.0
-notice: flash/corpus/java2/codecontests-1131-a-sea-battle-java.base/NOTICE.md
+notice: pro/corpus/java2/codecontests-1131-a-sea-battle-java.base/NOTICE.md
 ---
 tier: flash
 PATHS: Main.java

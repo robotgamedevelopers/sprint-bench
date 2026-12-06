@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "1ed6ca226854a3dca9bf6ee099386c5496bd95cad8af21408d59e4aee7213d66",
+ "digest": "f2992297c765a137c50e6e33700cb786f49975791b3462cb515bc165d4d58281",
  "version": "flash-pro-candidates",
  "scoring_sha256": "132ac046d3b707c73ba1c538e464632d23111587026e4ccea58c17a54e163daa",
  "cards": [
@@ -8994,7 +8994,7 @@
    "base_files_sha256": "aee863c885c46e7aee2abd4f79f46c2b5fe16a6e07eb02c27da308cb5c21aa82",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/java2/codecontests-1149-b-three-religions-java",
@@ -10021,7 +10021,7 @@
    "base_files_sha256": "8eb1a7955e2580bb29a47d88517b5f8115af04d2b719ba3958559b667bd0baa4",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/java2/codecontests-660-d-number-of-parallelograms-java",
