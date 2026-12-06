@@ -1,8 +1,7 @@
 """The card catalogs: cards/ (READY, the launch set), extra/ and incoming/.
 
-cards/ holds the READY release panel. All 100 cards passed a fresh blind Flash attempt on
-their public and private checks. The 100-card panel has five places in
-eight languages and six in the other ten. READY_LIMITS records the split.
+cards/ holds the READY release panel. The v0.1.0 release fixed 100 places across 18
+languages. The expansion adds 50 places in each language to those original quotas.
 extra/ holds top-bar cards beyond their language's cap. incoming/ holds every other card: unproven
 candidates, not ready to use. All three share one layout, and the routing file (scoring/route.py)
 decides which card is where. A card's name is its path inside its catalog (go2/ranged-integers,
@@ -22,7 +21,8 @@ LANGUAGES = frozenset("""
     c cpp csharp gdscript go goose java js kotlin lobster lua moo odin python rust scala starlark zig
 """.split())
 SIX_PLACES = frozenset("js starlark cpp gdscript java lua go rust moo odin".split())
-READY_LIMITS = {lang: 6 if lang in SIX_PLACES else 5 for lang in LANGUAGES}
+RELEASE_100_LIMITS = {lang: 6 if lang in SIX_PLACES else 5 for lang in LANGUAGES}
+READY_LIMITS = {lang: initial + 50 for lang, initial in RELEASE_100_LIMITS.items()}
 TARGET = sum(READY_LIMITS.values())
 
 

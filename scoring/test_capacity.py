@@ -1,4 +1,4 @@
-"""Boundary cases for the 100-place READY catalog and qualified overflow."""
+"""Boundary cases for the 1,000-place READY catalog and qualified overflow."""
 import contextlib
 import io
 import json
@@ -13,11 +13,11 @@ import route
 
 class CapacityTest(unittest.TestCase):
     def test_full_and_partial_panels(self):
-        self.assertEqual((len(catalog.LANGUAGES), catalog.TARGET), (18, 100))
-        self.assertEqual(sum(n == 6 for n in catalog.READY_LIMITS.values()), 10)
+        self.assertEqual((len(catalog.LANGUAGES), catalog.TARGET), (18, 1000))
+        self.assertEqual(sum(n == 56 for n in catalog.READY_LIMITS.values()), 10)
         full = [lang for lang, limit in catalog.READY_LIMITS.items() for _ in range(limit)]
         catalog.check_capacity(full)
-        with self.assertRaisesRegex(ValueError, "more than 100"):
+        with self.assertRaisesRegex(ValueError, "more than 1000"):
             catalog.check_capacity(full + ["go"])
         for lang, limit in catalog.READY_LIMITS.items():
             with self.subTest(lang=lang):
@@ -31,22 +31,22 @@ class CapacityTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as t:
             root = Path(t)
             rows = []
-            for i in range(8):
-                folder = "cards" if i < 5 else "incoming"
+            for i in range(58):
+                folder = "cards" if i < 55 else "incoming"
                 p = root / folder / "go2" / f"p{i}.md"
                 p.parent.mkdir(parents=True, exist_ok=True)
                 p.write_text(f"---\nlanguage: go2\nslot: p{i}\n---\nBody {i}\n")
                 identity.sidecar(p).write_text(json.dumps(identity.derive(p, root)))
                 rows.append(dict(card="go2/" + p.stem, language="go", directory="cards",
                                  brief_sha256=route.brief_sha256(p), proof=f"packet-{i}"))
-            with self.assertRaisesRegex(ValueError, "maximum 6"):
+            with self.assertRaisesRegex(ValueError, "maximum 56"):
                 route.plan(rows, root)
-            ordered = rows[5:] + rows[:5]
+            ordered = rows[55:] + rows[:55]
             balanced = route.balance_qualified(ordered, root)
-            self.assertEqual([r["directory"] for r in balanced], ["cards", "extra", "extra"] + ["cards"] * 5)
+            self.assertEqual([r["directory"] for r in balanced], ["cards", "extra", "extra"] + ["cards"] * 55)
             self.assertEqual([r["proof"] for r in balanced], [r["proof"] for r in ordered])
             self.assertEqual({(p.stem, w) for p, w in route.plan(balanced, root)},
-                             {("p5", catalog.READY), ("p6", catalog.EXTRA), ("p7", catalog.EXTRA)})
+                             {("p55", catalog.READY), ("p56", catalog.EXTRA), ("p57", catalog.EXTRA)})
             with self.assertRaisesRegex(ValueError, "omits installed"):
                 route.balance_qualified(ordered[:-1], root)
             with self.assertRaisesRegex(ValueError, "demote"):
