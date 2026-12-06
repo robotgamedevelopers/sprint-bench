@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "71a2297bec47342f4c56d4e448db7455ffaa4c7100624a42a7360f950030246b",
+ "digest": "b3a3b4620e19b43dfaacab384871ae3aa14301b18bcd146396b4dc952d01c45b",
  "version": "tier500",
  "scoring_sha256": "28407590591e3ae69ba55a7aed36f1a7a6252743f37de9a5dab0173d20f34897",
  "cards": [
@@ -4484,6 +4484,19 @@
    "owned": "main.lobster",
    "family": "corpus",
    "catalog": "extra"
+  },
+  {
+   "card": "corpus/lobster2/codecontests-216-b-forming-teams-lobster",
+   "slot": "codecontests-216-b-forming-teams-lobster",
+   "base": "05a81e5df63e7aa56e93d5d0129951f0d031aba1",
+   "revision": 1,
+   "brief_sha256": "155de95af4cc5239bdfd59f963d4362995f646d61b798220b6ccc43d94af07f0",
+   "cases_sha256": "0b45eec62f667c7b0177350cc0ec93d9e1fa5ba8f9d36955b2e0dc74c26cc5e7",
+   "pinned_cases_sha256": "0b45eec62f667c7b0177350cc0ec93d9e1fa5ba8f9d36955b2e0dc74c26cc5e7",
+   "base_files_sha256": "53986181807e842157ceec28d5e78bc77c37486eb18249f51a298de49fb6cb00",
+   "owned": "main.lobster",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/codecontests-23-b-party-lobster",

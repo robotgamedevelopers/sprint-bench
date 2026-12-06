@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:216-b-forming-teams"
+ ],
+ "identity": "card-identity/1",
+ "language": "lobster",
+ "port_of": null,
+ "problem_key": "codeforces:216B",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/216-b-forming-teams"
+ ]
+}
