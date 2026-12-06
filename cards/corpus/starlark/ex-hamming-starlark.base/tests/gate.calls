@@ -1,0 +1,11 @@
+# canary: sprint-corpus-1c554110-db5f-4667-957d-13ea01a55bbb
+f	distance	1	int	string	string
+c	p001	0	["",""]
+c	p002	0	["A","A"]
+c	p003	0	["G","T"]
+c	p004	0	["GGACTGAAATCTG","GGACTGAAATCTG"]
+c	p005	0	["GGACGGATTCTG","AGGACGGATTCT"]
+c	p006	0	["AATG","AAA"]
+c	p007	0	["ATA","AGTG"]
+c	p008	0	["","G"]
+c	p009	0	["G",""]
