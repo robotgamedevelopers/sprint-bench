@@ -9,7 +9,7 @@ base_files_sha256: e1c5506a932a40298b76bf0c6e7b5b6ed1556eeb4a7113a5edd032bcef0ca
 cases_sha256: 752743fb1589f0871885d9707dddd8a1830b77f677a72902f87a4d1a90f73521
 owned: solution.rs
 licence: Apache-2.0 AND CC-BY-4.0
-notice: flash/corpus/rust2/mbpp-616-rust.base/NOTICE.md
+notice: extra/corpus/rust2/mbpp-616-rust.base/NOTICE.md
 ---
 tier: flash
 PATHS: solution.rs

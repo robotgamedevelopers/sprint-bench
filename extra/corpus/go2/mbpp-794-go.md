@@ -9,7 +9,7 @@ base_files_sha256: 3699380d5eaad6b9b83c86c839df1348f7525b2902c92c57c027dd303bf94
 cases_sha256: dac84f467603407c6ef955bad7d50d7b30489b4e50a7cc3425cb24ffdcf89d22
 owned: task794.go
 licence: Apache-2.0 AND CC-BY-4.0
-notice: pro/corpus/go2/mbpp-794-go.base/NOTICE.md
+notice: extra/corpus/go2/mbpp-794-go.base/NOTICE.md
 ---
 tier: flash
 PATHS: task794.go

@@ -9,7 +9,7 @@ base_files_sha256: cb20d9292b67fa7224096c5b97cce9a34418d33625206a31f6f875f1af7a9
 cases_sha256: 7c0c2373a10b08783f535b725aee45ab3f3b0bf42e7deb9edca15502c91a561b
 owned: solution.gd
 licence: Apache-2.0 AND CC-BY-4.0
-notice: pro/corpus/gdscript/mbpp-616-gdscript.base/NOTICE.md
+notice: extra/corpus/gdscript/mbpp-616-gdscript.base/NOTICE.md
 ---
 tier: flash
 PATHS: solution.gd

@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "8020aa29b4b80062d89e8b39193ada7938b8588bf9c4215f630f92b63f97445e",
+ "digest": "7ab2eee01dd84ed05524ec97fe896eb7e010e999eb61f1938e355ff8d8234ecd",
  "version": "flash-pro-candidates",
  "scoring_sha256": "2a991dd91864fd13cd410087f4c20d4bc1b98596f6afc2e6acfe95df6b7bd69b",
  "cards": [
@@ -4522,7 +4522,7 @@
    "base_files_sha256": "cb20d9292b67fa7224096c5b97cce9a34418d33625206a31f6f875f1af7a97e7",
    "owned": "solution.gd",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/gdscript/mbpp-623-gdscript",
@@ -6030,7 +6030,7 @@
    "base_files_sha256": "74ca23bb2af41cf026e0e8b40c79af6e58b8859ba9bcd3102a9673a48ba81b4d",
    "owned": "task616.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/go2/mbpp-623-go",
@@ -6147,7 +6147,7 @@
    "base_files_sha256": "3699380d5eaad6b9b83c86c839df1348f7525b2902c92c57c027dd303bf94f8a",
    "owned": "task794.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/go2/mbpp-803-go",
@@ -7369,7 +7369,7 @@
    "base_files_sha256": "d94c7292b0aeb1bfe8ab5b1a7aa387b72e6106dced652ee65bcf0ae93dd1f13e",
    "owned": "solution.goose",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/goose2/mbpp-623-goose",
@@ -7499,7 +7499,7 @@
    "base_files_sha256": "7edeb85155b704813e88ffb2fde89119fc8906fe2b89c364f7310f9dfb7248b3",
    "owned": "solution.goose",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/goose2/mbpp-803-goose",
@@ -10008,7 +10008,7 @@
    "base_files_sha256": "53f244212df46d189bc32e77bcf3480e0f40567b156c639336d8c623399354d7",
    "owned": "solution.js",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "extra"
   },
   {
    "card": "corpus/js2/reliable-packet-header-js",
@@ -18848,7 +18848,7 @@
    "base_files_sha256": "e1c5506a932a40298b76bf0c6e7b5b6ed1556eeb4a7113a5edd032bcef0cafb3",
    "owned": "solution.rs",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "extra"
   },
   {
    "card": "corpus/rust2/mbpp-770-rust",

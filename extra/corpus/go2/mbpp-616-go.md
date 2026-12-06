@@ -9,7 +9,7 @@ base_files_sha256: 74ca23bb2af41cf026e0e8b40c79af6e58b8859ba9bcd3102a9673a48ba81
 cases_sha256: 73edb6fca1cf24cc55f1fac2a98410637717442516344d2c59c6a63514f290d0
 owned: task616.go
 licence: Apache-2.0 AND CC-BY-4.0
-notice: pro/corpus/go2/mbpp-616-go.base/NOTICE.md
+notice: extra/corpus/go2/mbpp-616-go.base/NOTICE.md
 ---
 tier: flash
 PATHS: task616.go
