@@ -5,11 +5,9 @@ guide; the top-level [README](../README.md) is the short version.
 
 
 A public benchmark of small, self-contained implementation tasks ("cards")
-for coding agents and models. Each card is one feature of one language
-backend of [mas-bandwidth/schema](https://github.com/mas-bandwidth/schema)
-(a schema compiler with seventeen code generators): a brief, a pinned
-upstream commit, a public test gate, and a referee that scores a solution
-against a fixed set of request/response cases.
+for coding agents and models. Each card has a task brief, a pinned starter tree, a public gate, and a referee
+that scores a solution against fixed cases. Tasks include corpus problems,
+library ports, a policy module, and a schema compiler feature.
 
 The cards measure the sort of work a coding agent does in a real
 repository: read the spec, find the pre-wired slot, implement one construct
@@ -36,10 +34,10 @@ locally with the runner in this repository.
 
 ## cards/, extra/ and incoming/
 
-`cards/` is the launch set: READY cards only (machine proof, gauntlet
-all-red, three independent blind reads, a first-attempt blind Flash pass and
-a native replay), at most 6 per language. `extra/` holds READY cards beyond
-their language's cap. `incoming/` holds every other card: unproven
+`cards/` holds the 100 READY cards in v0.1.0. Each passed a fresh blind Flash
+attempt on its public gate and private referee. The 32 new language ports also
+passed native reference and mutation checks. `extra/` holds qualified cards
+above their language's quota. `incoming/` holds unproven
 candidates, not ready to use. All three use the same layout. `./bench`
 scores `cards/`, `--extra` scores `extra/` alone and `--incoming` scores
 `incoming/` alone; they are never mixed, and only `cards/` is a headline
@@ -50,7 +48,9 @@ Stella's routing file (TSV: card, language, directory, brief_sha256) is the
 single source of truth. `python3 scoring/route.py ROUTING.tsv` moves every
 card it names into `cards/` or `extra/` with `git mv`, and moves every other
 card back to `incoming/`. It refuses a card whose brief here is not the
-routed one, and it refuses more than 6 cards of one language in `cards/`.
+routed one, and it enforces the five- or six-card quota for each language.
+`--balance-qualified` preserves installed READY cards and puts newly qualified
+overflow in `extra/`.
 `--skip-missing` reports such rows and routes the rest, `--check` reports
 without moving, and `--move CARD FOLDER` moves one card by hand. Then run
 `python3 scoring/panel.py write <version>`.

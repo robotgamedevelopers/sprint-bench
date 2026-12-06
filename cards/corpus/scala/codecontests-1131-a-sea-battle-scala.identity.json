@@ -1,0 +1,14 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1131A",
+ "language": "scala",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1131-a-sea-battle"
+ ],
+ "port_of": "codeforces:1131A@cpp#1",
+ "source_ids": [
+  "codecontests/1131-a-sea-battle",
+  "https://codeforces.com/problemset/problem/1131/A"
+ ]
+}

@@ -54,6 +54,54 @@ def locate(card: str, root: Path = ROOT) -> Path | None:
     return hits[0] if hits else None
 
 
+def balance_qualified(rows: list[dict], root: Path = ROOT) -> list[dict]:
+    """Keep current assignments. Fit newly approved READY requests into their language quotas.
+
+    The caller supplies the complete approved routing table, in admission priority order.
+    Every proof and identity field remains attached to its input row. An explicit extra row
+    stays extra. An omitted installed card indicates a stale or incomplete approval table.
+    """
+    installed = {p: where for where in (catalog.READY, catalog.EXTRA)
+                 for p in catalog.card_files(where, root)}
+    counts = Counter(identity.derive(p, root)["language"] for p, where in installed.items()
+                     if where == catalog.READY)
+    catalog.check_capacity(counts.elements())
+    seen = set()
+    routed = []
+    renamed = {}
+    for path in installed:
+        pin = (identity.derive(path, root)["language"], brief_sha256(path))
+        renamed.setdefault(pin, []).append(path)
+    for row in rows:
+        path = locate(row["card"], root)
+        if path is None:
+            # Historical owner rows sometimes carry the original factory id. Only an exact,
+            # unambiguous pin on an already installed card can reconcile that older name.
+            matches = renamed.get((identity.language_key(row["language"]), row["brief_sha256"]), [])
+            if len(matches) == 1:
+                path = matches[0]
+                row = dict(row, card=catalog.card_name(path, root))
+        if path is None or path in seen:
+            raise ValueError(f"{row['card']}: missing or repeated qualified card")
+        seen.add(path)
+        language = identity.derive(path, root)["language"]
+        directory = row["directory"]
+        if directory not in ("cards", "extra"):
+            raise ValueError(f"{row['card']}: expected a qualified cards or extra placement")
+        if installed.get(path) == catalog.READY:
+            if directory != "cards":
+                raise ValueError(f"{row['card']}: balance would demote an installed READY card")
+        elif directory == "cards":
+            if counts[language] < catalog.READY_LIMITS[language]:
+                counts[language] += 1
+            else:
+                directory = "extra"
+        routed.append(dict(row, directory=directory))
+    if installed.keys() - seen:
+        raise ValueError("qualified routing table omits installed READY or extra cards")
+    return routed
+
+
 def plan(rows: list[dict], root: Path = ROOT, skipped: list | None = None) -> list[tuple[Path, str]]:
     """(card file, target catalog) for every card that must move; ValueError when the file is refused.
     With a skipped list, a row whose card is absent or at another brief is noted there instead."""
@@ -121,10 +169,14 @@ def main(argv, root: Path = ROOT) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("routing", nargs="?", type=Path)
     ap.add_argument("--check", action="store_true")
+    ap.add_argument("--balance-qualified", action="store_true",
+                    help="keep existing READY and route new approved rows over their language quota to extra")
     ap.add_argument("--move", nargs=2, metavar=("CARD", "FOLDER"))
     ap.add_argument("--skip-missing", action="store_true",
                     help="route the rest when a row's card is absent or at another revision (reported)")
     a = ap.parse_args(argv)
+    if a.balance_qualified and (not a.routing or a.move or a.skip_missing):
+        ap.error("--balance-qualified requires a complete routing table")
     # one problem, one card per language: refuse before anything moves (scoring/identity.py)
     clash = identity.problems(root)
     if clash:
@@ -145,6 +197,8 @@ def main(argv, root: Path = ROOT) -> int:
             return 0
         with a.routing.open(newline="", encoding="utf-8") as f:
             rows = list(csv.DictReader(f, delimiter="\t"))
+        if a.balance_qualified:
+            rows = balance_qualified(rows, root)
         skipped = [] if a.skip_missing else None
         moves = plan(rows, root, skipped=skipped)
         for line in skipped or []:

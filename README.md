@@ -4,7 +4,7 @@ Proven trial cards and scoring for testing coding work.
 
 sprint-bench measures a model or a serving stack on **wide work**:
 many coding agents at once, each implementing one feature of a spec in
-one of 17 languages from a stand-alone card, with every result checked
+one of 18 languages from a stand-alone card, with every result checked
 before it counts. The score is cards passed, and passing cards per hour
 at full width — not single-request speed. It is the benchmark for the
 kind of work [nova-sprint](https://github.com/mas-bandwidth/nova-sprint)
@@ -27,18 +27,22 @@ source of candidate cards: a large pool with mechanical checks that is
 not itself vetted. A corpus card joins sprint-bench only after it has
 been re-proved, run against real models, and had any defects fixed.
 
-**The launch target is 256 READY cards.** Each of the 18 languages has 14 places. Four
-languages can take one additional place each. Each admission requires machine proof,
-held-back mutation checks, three independent blind reads, a first-attempt blind Flash pass
-and native replay. An upstream source may supply at most 40% of distinct READY problems.
-Count a problem once across languages when measuring that share.
+**v0.1.0 contains 100 READY cards across 18 languages.** C++, GDScript, Go,
+Java, JavaScript, Lua, Moo, Odin, Rust and Starlark have six cards each.
+C, C#, Goose, Kotlin, Lobster, Python, Scala and Zig have five each.
 
-`cards/` contains the headline benchmark. Qualified overflow goes into `extra/`.
-Candidates awaiting proof or correction go into `incoming/`. Run `./bench` for the headline
-score, `./bench --extra` for overflow, or `./bench --incoming` for candidates.
-The owner's routing file selects each placement. Apply it with
-`python3 scoring/route.py ROUTING.tsv`. The previous launch panel is reproducible at
-[the PR 47 merge](https://github.com/mas-bandwidth/sprint-bench/commit/2eea71a57c19a1aaba9d8885ee966af18b4bb10f).
+The release retains 68 previously installed cards and adds 32 language ports
+of existing problems. Each port names its parent card and revision in its
+identity file. The 32 ports passed native reference and mutation checks.
+A fresh blind DeepSeek Flash attempt passed both the public gate and the
+held-back referee on each of the 100 release cards.
+
+`cards/` contains the headline benchmark. `extra/` holds qualified overflow
+and `incoming/` holds candidates. Use `./bench`, `./bench --extra`, or
+`./bench --incoming` to select the corresponding catalog. To place new
+qualified cards in the remaining language slots and send qualified overflow
+to `extra/`, use `python3 scoring/route.py ROUTING.tsv --balance-qualified`
+with the complete approved routing table.
 
 ## Run the whole benchmark
 
@@ -60,7 +64,7 @@ loop in minutes.
 ## Score one card
 
 ```sh
-./run.sh corpus/python2/humaneval-108 /path/to/solution
+./run.sh corpus/python2/humaneval-126 /path/to/solution
 ./run.sh incoming/python2/ranged-integers /path/to/solution   # a candidate
 ```
 
