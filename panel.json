@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "8a2a0dfb6203780bfc11b58377de8aad55be300a5dc3c635749cccd8bdb5477d",
+ "digest": "12c1c54d2aa399d47f6d78059e82925066af8a43d3e04f55a65fe254b76cd46c",
  "version": "flash-pro-candidates",
  "scoring_sha256": "2a991dd91864fd13cd410087f4c20d4bc1b98596f6afc2e6acfe95df6b7bd69b",
  "cards": [
@@ -14093,6 +14093,19 @@
    "catalog": "extra"
   },
   {
+   "card": "corpus/python2/codecontests-1149-d-abandoning-roads-python",
+   "slot": "codecontests-1149-d-abandoning-roads-python",
+   "base": "20e88b73adb5946dcb659b5075b67aef7bc37b9b",
+   "revision": 1,
+   "brief_sha256": "e99793dfd98a1a8d4bac1e3693c9d0a0d49ef7346a8aa5b0e0bb91ea87235981",
+   "cases_sha256": "083f121dca3e50e888dc8f23cdf27c5238e27cc02ec33f51d05addf599bbc12d",
+   "pinned_cases_sha256": "083f121dca3e50e888dc8f23cdf27c5238e27cc02ec33f51d05addf599bbc12d",
+   "base_files_sha256": "6da7dbf78ac128ba4c01331f73832187cf2de07620429c0ffcc4903ffeedb49f",
+   "owned": "main.py",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/python2/codecontests-1181-d-irrigation-python",
    "slot": "codecontests-1181-d-irrigation-python",
    "base": "081857c0f21837ea87067b2fb3bf4a3f3fc41332",
@@ -14156,6 +14169,19 @@
    "owned": "main.py",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/python2/codecontests-1313-e-concatenation-with-intersection-python",
+   "slot": "codecontests-1313-e-concatenation-with-intersection-python",
+   "base": "70f7b106d7cc2fea3194d503b4e85d0709b8da2f",
+   "revision": 1,
+   "brief_sha256": "2326365e00ae5f046ab537613c032c6b3225e94428747576af8fabf9a2203736",
+   "cases_sha256": "8f036558e87fca426619500d11006269d0c536940cd9fc34fc869260b08111ce",
+   "pinned_cases_sha256": "8f036558e87fca426619500d11006269d0c536940cd9fc34fc869260b08111ce",
+   "base_files_sha256": "4eb81b6c8ebcc25689a45bdea0af6f341c302a58546baa2d535264a4a0a4c44a",
+   "owned": "main.py",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/python2/codecontests-1327-f-and-segments-python",
@@ -14366,6 +14392,19 @@
    "catalog": "extra"
   },
   {
+   "card": "corpus/python2/codecontests-204-d-little-elephant-and-retro-strings-python",
+   "slot": "codecontests-204-d-little-elephant-and-retro-strings-python",
+   "base": "5144d3e1601332a172d29a26ad9e94d9149d086e",
+   "revision": 1,
+   "brief_sha256": "ab07f2e4fcfabb6921ba3ad3b4b685e324c3a9d9c32a470d7b6dc06faeeb7b5a",
+   "cases_sha256": "0c18264c4482fddd36bb76b93af31763f71b014472b751bb8d8ceba9e070eec0",
+   "pinned_cases_sha256": "0c18264c4482fddd36bb76b93af31763f71b014472b751bb8d8ceba9e070eec0",
+   "base_files_sha256": "8752fb3e17ce8144f6ed0316f1cf3720a2b8dd7a178ce7107882dd0cfdd475cb",
+   "owned": "main.py",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/python2/codecontests-216-b-forming-teams-python",
    "slot": "codecontests-216-b-forming-teams-python",
    "base": "1bc5c61bf1b135901c1280f88e9b486872f62563",
@@ -14392,6 +14431,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/python2/codecontests-238-d-tape-programming-python",
+   "slot": "codecontests-238-d-tape-programming-python",
+   "base": "4c5536e3f7b011b7bef35009cefe50df60879a84",
+   "revision": 1,
+   "brief_sha256": "337322294a197d48a9e949ae7de6bf302b100f2471526daa0edf232f286c9e0d",
+   "cases_sha256": "6d630ed27cfe7997705fde80e4960b662c80f7c783bb8453b15e9702ad96af3d",
+   "pinned_cases_sha256": "6d630ed27cfe7997705fde80e4960b662c80f7c783bb8453b15e9702ad96af3d",
+   "base_files_sha256": "dd60d09b2c9114baee98c8c5bcd3d5b56606aad751031301ffd6afc01801f5ba",
+   "owned": "main.py",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/python2/codecontests-264-b-good-sequences-python",
    "slot": "codecontests-264-b-good-sequences-python",
    "base": "43fc47796ec665e31746e1846ca707f7faa3cefe",
@@ -14400,6 +14452,19 @@
    "cases_sha256": "bdbb0a26bd48cd0d157ec56bb15a9fee41552e4404de4fe9d115053cf497e0d0",
    "pinned_cases_sha256": "bdbb0a26bd48cd0d157ec56bb15a9fee41552e4404de4fe9d115053cf497e0d0",
    "base_files_sha256": "ed063d1889ae75e575466dd9cedd068482a0264bdec8c2688f66a819ab704b09",
+   "owned": "main.py",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/python2/codecontests-306-c-white-black-and-white-again-python",
+   "slot": "codecontests-306-c-white-black-and-white-again-python",
+   "base": "843d25485e5e62e63ca05367145f0f0aeefc62d0",
+   "revision": 1,
+   "brief_sha256": "89dc05a9279b05769cc4b84d95c9ced2a9d252ebc4e9a88c802444e2639a0573",
+   "cases_sha256": "b9979f925a770762bae7ad948686388d00c95b13f29bd505161d60c24967efc4",
+   "pinned_cases_sha256": "b9979f925a770762bae7ad948686388d00c95b13f29bd505161d60c24967efc4",
+   "base_files_sha256": "cf190915fe57f8f60c9f25dd458b108a790e9a25767b669163d0dcda22f41041",
    "owned": "main.py",
    "family": "corpus",
    "catalog": "pro"

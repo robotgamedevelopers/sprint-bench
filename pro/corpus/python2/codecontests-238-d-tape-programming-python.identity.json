@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:238-d-tape-programming"
+ ],
+ "identity": "card-identity/1",
+ "language": "python",
+ "port_of": null,
+ "problem_key": "codeforces:238D",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/238-d-tape-programming"
+ ]
+}
