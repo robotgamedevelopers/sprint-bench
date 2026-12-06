@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "c425336a8a9e4588e32a7983b879c8ae6c93e5dffd5eb96a408bbec07c28d8a0",
+ "digest": "92d53ed8329f1f86983df3e5ceb3d8701c3a54fafdca3d6a2ad1a8e3db6fe215",
  "version": "tier500",
  "scoring_sha256": "b2b0b3dc42f5ba4a409759f7c795de8b518ba309b20f521df0df95b4b1514997",
  "cards": [
@@ -2458,6 +2458,19 @@
    "catalog": "extra"
   },
   {
+   "card": "corpus/lobster2/codecontests-911-c-three-garlands-lobster",
+   "slot": "codecontests-911-c-three-garlands-lobster",
+   "base": "5fb2bae67760104de8be21f4fbb57c32def726c0",
+   "revision": 1,
+   "brief_sha256": "2240154f81cf9fb2386479e15e71ef162aaf0e166a47e353a42eaaeb26effb07",
+   "cases_sha256": "bd1ae3e547588ca43db40a8d0dd98e60dd36ea37796e434958808849864a95c0",
+   "pinned_cases_sha256": "bd1ae3e547588ca43db40a8d0dd98e60dd36ea37796e434958808849864a95c0",
+   "base_files_sha256": "d7701eb9a7cf0cd4caeab993cf0f2f3a8fde083a818ba48afb9c9a571b9a84b0",
+   "owned": "main.lobster",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/lobster2/codecontests-990-a-commentary-boxes-lobster",
    "slot": "codecontests-990-a-commentary-boxes-lobster",
    "base": "3a7c448f21d3a23cc5a1e0d997a3cf6a7d6a78e6",
@@ -2692,6 +2705,19 @@
    "catalog": "extra"
   },
   {
+   "card": "corpus/lua2/codecontests-911-c-three-garlands-lua",
+   "slot": "codecontests-911-c-three-garlands-lua",
+   "base": "57fdadc366ebcef298c736f0cccfdb6a26b08162",
+   "revision": 1,
+   "brief_sha256": "556defca3646613f7cfcf7588b9edf323ddd3b0a5ec0850a4a8d855370ee3c1a",
+   "cases_sha256": "37529608338c1559ed31f240c8b4ffde61d19c1143789ea91e54c3ade0da62cc",
+   "pinned_cases_sha256": "37529608338c1559ed31f240c8b4ffde61d19c1143789ea91e54c3ade0da62cc",
+   "base_files_sha256": "1f5978e342953e2a6805e39da1e893a6434db198d5adef9e0aee414fce72dc5f",
+   "owned": "main.lua",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/lua2/codecontests-990-a-commentary-boxes-lua",
    "slot": "codecontests-990-a-commentary-boxes-lua",
    "base": "99e26046e1f55e1df45568f04b7ef827ed1f0d3a",
@@ -2859,6 +2885,19 @@
    "owned": "main.moo",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/moo2/codecontests-911-c-three-garlands-moo",
+   "slot": "codecontests-911-c-three-garlands-moo",
+   "base": "923976b22f8f574e6cf9c795c7055d29d06d7f48",
+   "revision": 1,
+   "brief_sha256": "9f8723b1e1fd0122928bba8fac2fe50a6ef33cd0fcc352e526c17ff8b8b9663a",
+   "cases_sha256": "f56a0f30812ef55ece5ddb727ecd44b14608d33b3cd1452973a3565b1a55d801",
+   "pinned_cases_sha256": "f56a0f30812ef55ece5ddb727ecd44b14608d33b3cd1452973a3565b1a55d801",
+   "base_files_sha256": "4c0a904d737ea6fe2ac09cab14b265b7f8fa02c2180a59169745cb403d044fdc",
+   "owned": "main.moo",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/ex-basics-monitor-rush-moo",
