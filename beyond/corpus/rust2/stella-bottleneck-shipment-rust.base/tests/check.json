@@ -1,0 +1,164 @@
+{
+ "canary": "sprint-corpus-d166bc29-928e-4d85-9fe6-90da87efea40",
+ "language": "rust",
+ "toolchain": [
+  {
+   "cmd": [
+    "rustc",
+    "--version"
+   ],
+   "pattern": "rustc (\\d+\\.\\d+(?:\\.\\d+)?)",
+   "min": "1.98"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "rustc",
+   "--edition=2021",
+   "-C",
+   "debuginfo=0",
+   "-o",
+   "tests/gate.bin",
+   "tests/gate_driver.rs"
+  ]
+ ],
+ "run": [
+  "tests/gate.bin"
+ ],
+ "interface": {
+  "functions": [
+   {
+    "checker": {
+     "export_safe": true,
+     "language": "python",
+     "path": "private/checkers/stella/bottleneck-shipment.py"
+    },
+    "doc": "Return an integral shipment and a strict cut certificate as specified.",
+    "name": "dispatch",
+    "params": [
+     {
+      "name": "data",
+      "type": "list<int>"
+     }
+    ],
+    "returns": "list<int>"
+   }
+  ],
+  "kind": "function"
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "dispatch",
+   "args": [
+    [
+     1,
+     1,
+     2,
+     2,
+     0,
+     2,
+     0,
+     2,
+     0,
+     0,
+     2,
+     7,
+     0,
+     0,
+     2,
+     7
+    ]
+   ],
+   "expected": {
+    "value": [
+     7,
+     0,
+     2,
+     1,
+     1,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "dispatch",
+   "args": [
+    [
+     1,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1
+    ]
+   ],
+   "expected": {
+    "value": [
+     -1,
+     1,
+     1,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "dispatch",
+   "args": [
+    [
+     2,
+     2,
+     3,
+     2,
+     1,
+     2,
+     1,
+     2,
+     1,
+     2,
+     1,
+     2,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1,
+     2,
+     0,
+     1,
+     1,
+     5
+    ]
+   ],
+   "expected": {
+    "value": [
+     5,
+     0,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1
+    ]
+   }
+  }
+ ],
+ "function_checkers": {
+  "dispatch": {
+   "sha256": "c8ef3752e154c50cbcf43076b31d341bb5f24c753b85bfbc12265b6ea4c01ddd",
+   "source": "\"\"\"Validate a candidate's primal shipment and strict lower/upper cut certificate.\"\"\"\nimport json\nimport sys\n\ndef verify(instance, witness):\n    if type(witness) is not list or not witness or any(type(x) is not int for x in witness):return False\n    left,right,count,demand=instance[:4]\n    vertices=2+left+right\n    end=vertices-1\n    offset=4+2*(left+right)\n    bridges=[tuple(instance[i:i+4]) for i in range(offset,len(instance),4)]\n    limit=max((cost for _,_,_,cost in bridges),default=0)\n    threshold=witness[0]\n    if threshold==-1:\n        if len(witness)!=1+vertices:return False\n        bits=witness[1:]\n        previous=limit\n    else:\n        if not 1<=threshold<=limit or len(witness)!=1+count+vertices:return False\n        shipped=witness[1:1+count]\n        bits=witness[1+count:]\n        if sum(shipped)!=demand:return False\n        totals=[0]*(left+right)\n        for (u,v,capacity,cost),flow in zip(bridges,shipped):\n            if not 0<=flow<=(capacity if cost<=threshold else 0):return False\n            totals[u]+=flow\n            totals[left+v]+=flow\n        if any(not instance[4+2*i]<=t<=instance[5+2*i] for i,t in enumerate(totals)):return False\n        previous=threshold-1\n    if any(x not in (0,1) for x in bits):return False\n    arcs=[(end,0,demand,demand)]\n    for i in range(left):arcs.append((0,1+i,*instance[4+2*i:6+2*i]))\n    for j in range(right):\n        k=4+2*(left+j)\n        arcs.append((1+left+j,end,*instance[k:k+2]))\n    for u,v,capacity,cost in bridges:arcs.append((1+u,1+left+v,0,capacity if cost<=previous else 0))\n    entering=sum(low for u,v,low,high in arcs if not bits[u] and bits[v])\n    leaving=sum(high for u,v,low,high in arcs if bits[u] and not bits[v])\n    return entering>leaving\n\nif __name__=='__main__':\n    args=json.load(open(sys.argv[1]));actual=json.load(open(sys.argv[3]))\n    sys.exit(0 if verify(args[0],actual.get('value')) else 1)\n"
+  }
+ }
+}

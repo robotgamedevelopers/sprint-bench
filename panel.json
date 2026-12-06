@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "704002afcbe8806e693f3aecc605532cef8db07366f71d4d0818edad3fc934bb",
+ "digest": "cd29be849046f2ef075a9be6b2234a413c1348c5647b5abafc7fda6a44b366c0",
  "version": "tier500",
  "scoring_sha256": "28407590591e3ae69ba55a7aed36f1a7a6252743f37de9a5dab0173d20f34897",
  "cards": [
@@ -7654,6 +7654,19 @@
    "pinned_cases_sha256": "0d9a1ad3f5eb6f122f0d2d6ea0209ab025f5821b088e633a2d2460080709f1e2",
    "base_files_sha256": "01825b5ac4ec8596f8eae62b07a616ac919f6e621dbcdc0fe15c0943a445c2b4",
    "owned": "main.rs",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
+   "card": "corpus/rust2/stella-bottleneck-shipment-rust",
+   "slot": "stella-bottleneck-shipment-rust",
+   "base": "56fd7e509867d8083131196be62d32ec2f86e4d9",
+   "revision": 1,
+   "brief_sha256": "6447a4089cf3a79c2b68348889bc6159be7530a3ec74d7795a7741ecdacf8e8e",
+   "cases_sha256": "2e8dabce639c71554a254cf79a85e8ec45f7f7f788300342055f48dd8e999adc",
+   "pinned_cases_sha256": "2e8dabce639c71554a254cf79a85e8ec45f7f7f788300342055f48dd8e999adc",
+   "base_files_sha256": "ff53fdc20d19ece08f0c24c807b046d3bba44eb1e722d33a23dc08795e71e9c5",
+   "owned": "solution.rs",
    "family": "corpus",
    "catalog": "beyond"
   },
