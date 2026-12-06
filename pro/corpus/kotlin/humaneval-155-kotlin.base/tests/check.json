@@ -1,0 +1,476 @@
+{
+ "canary": "sprint-corpus-cc189ea8-84eb-41e2-956e-bfbcd094cf03",
+ "language": "kotlin",
+ "toolchain": [
+  {
+   "cmd": [
+    "kotlinc",
+    "-version"
+   ],
+   "min": "2.4",
+   "pattern": "kotlinc-jvm\\s+(\\d+\\.\\d+(?:\\.\\d+)?)"
+  },
+  {
+   "cmd": [
+    "java",
+    "-version"
+   ],
+   "min": "21",
+   "pattern": "version \"(\\d+(?:\\.\\d+){0,2})"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "kotlinc",
+   "Solution.kt",
+   "tests/gate.kt",
+   "-jvm-target",
+   "21",
+   "-include-runtime",
+   "-d",
+   "tests/gate.jar"
+  ]
+ ],
+ "run": [
+  "java",
+  "-cp",
+  "tests/gate.jar",
+  "carddriver.GateKt",
+  "tests/gate.calls"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "even_odd_count",
+    "params": [
+     {
+      "name": "num",
+      "type": "int"
+     }
+    ],
+    "returns": "tuple<int,int>",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "even_odd_count",
+   "args": [
+    7
+   ],
+   "expected": {
+    "value": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "even_odd_count",
+   "args": [
+    -78
+   ],
+   "expected": {
+    "value": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "even_odd_count",
+   "args": [
+    3452
+   ],
+   "expected": {
+    "value": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "even_odd_count",
+   "args": [
+    346211
+   ],
+   "expected": {
+    "value": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "even_odd_count",
+   "args": [
+    -345821
+   ],
+   "expected": {
+    "value": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "even_odd_count",
+   "args": [
+    -2
+   ],
+   "expected": {
+    "value": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "even_odd_count",
+   "args": [
+    -45347
+   ],
+   "expected": {
+    "value": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "even_odd_count",
+   "args": [
+    0
+   ],
+   "expected": {
+    "value": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "even_odd_count",
+   "args": [
+    3
+   ],
+   "expected": {
+    "value": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "even_odd_count",
+   "args": [
+    4
+   ],
+   "expected": {
+    "value": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "even_odd_count",
+   "args": [
+    5
+   ],
+   "expected": {
+    "value": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "even_odd_count",
+   "args": [
+    2
+   ],
+   "expected": {
+    "value": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "even_odd_count",
+   "args": [
+    1
+   ],
+   "expected": {
+    "value": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "even_odd_count",
+   "args": [
+    6
+   ],
+   "expected": {
+    "value": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "even_odd_count",
+   "args": [
+    -7
+   ],
+   "expected": {
+    "value": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "even_odd_count",
+   "args": [
+    -9
+   ],
+   "expected": {
+    "value": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "even_odd_count",
+   "args": [
+    11
+   ],
+   "expected": {
+    "value": [
+     0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "even_odd_count",
+   "args": [
+    -6
+   ],
+   "expected": {
+    "value": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "even_odd_count",
+   "args": [
+    12
+   ],
+   "expected": {
+    "value": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "even_odd_count",
+   "args": [
+    13
+   ],
+   "expected": {
+    "value": [
+     0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "even_odd_count",
+   "args": [
+    37
+   ],
+   "expected": {
+    "value": [
+     0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "even_odd_count",
+   "args": [
+    -1
+   ],
+   "expected": {
+    "value": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "even_odd_count",
+   "args": [
+    36
+   ],
+   "expected": {
+    "value": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "even_odd_count",
+   "args": [
+    14
+   ],
+   "expected": {
+    "value": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "even_odd_count",
+   "args": [
+    15
+   ],
+   "expected": {
+    "value": [
+     0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "even_odd_count",
+   "args": [
+    34
+   ],
+   "expected": {
+    "value": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "even_odd_count",
+   "args": [
+    35
+   ],
+   "expected": {
+    "value": [
+     0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "p027",
+   "fn": "even_odd_count",
+   "args": [
+    10
+   ],
+   "expected": {
+    "value": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "p028",
+   "fn": "even_odd_count",
+   "args": [
+    33
+   ],
+   "expected": {
+    "value": [
+     0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "p029",
+   "fn": "even_odd_count",
+   "args": [
+    -5
+   ],
+   "expected": {
+    "value": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "p030",
+   "fn": "even_odd_count",
+   "args": [
+    -8
+   ],
+   "expected": {
+    "value": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p031",
+   "fn": "even_odd_count",
+   "args": [
+    46
+   ],
+   "expected": {
+    "value": [
+     2,
+     0
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,460 @@
+{
+ "canary": "sprint-corpus-5c7e4bca-f407-4c85-9918-7bac04a5fd56",
+ "language": "kotlin",
+ "toolchain": [
+  {
+   "cmd": [
+    "kotlinc",
+    "-version"
+   ],
+   "min": "2.4",
+   "pattern": "kotlinc-jvm\\s+(\\d+\\.\\d+(?:\\.\\d+)?)"
+  },
+  {
+   "cmd": [
+    "java",
+    "-version"
+   ],
+   "min": "21",
+   "pattern": "version \"(\\d+(?:\\.\\d+){0,2})"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "kotlinc",
+   "Solution.kt",
+   "tests/gate.kt",
+   "-jvm-target",
+   "21",
+   "-include-runtime",
+   "-d",
+   "tests/gate.jar"
+  ]
+ ],
+ "run": [
+  "java",
+  "-cp",
+  "tests/gate.jar",
+  "carddriver.GateKt",
+  "tests/gate.calls"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "prime_length",
+    "params": [
+     {
+      "name": "string",
+      "type": "string"
+     }
+    ],
+    "returns": "bool",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "prime_length",
+   "args": [
+    "Hello"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "prime_length",
+   "args": [
+    "abcdcba"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "prime_length",
+   "args": [
+    "kittens"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "prime_length",
+   "args": [
+    "orange"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "prime_length",
+   "args": [
+    "wow"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "prime_length",
+   "args": [
+    "world"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "prime_length",
+   "args": [
+    "MadaM"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "prime_length",
+   "args": [
+    "Wow"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "prime_length",
+   "args": [
+    ""
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "prime_length",
+   "args": [
+    "HI"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "prime_length",
+   "args": [
+    "go"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "prime_length",
+   "args": [
+    "gogo"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "prime_length",
+   "args": [
+    "aaaaaaaaaaaaaaa"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "prime_length",
+   "args": [
+    "Madam"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "prime_length",
+   "args": [
+    "M"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "prime_length",
+   "args": [
+    "0"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "prime_length",
+   "args": [
+    "a"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "prime_length",
+   "args": [
+    "ab"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "prime_length",
+   "args": [
+    "Z"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "prime_length",
+   "args": [
+    "pZ"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "prime_length",
+   "args": [
+    "aa"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "prime_length",
+   "args": [
+    "p"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "prime_length",
+   "args": [
+    "x"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "prime_length",
+   "args": [
+    "dD"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "prime_length",
+   "args": [
+    "ss"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "prime_length",
+   "args": [
+    "he"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "prime_length",
+   "args": [
+    "C"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p027",
+   "fn": "prime_length",
+   "args": [
+    "W"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p028",
+   "fn": "prime_length",
+   "args": [
+    "is"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p029",
+   "fn": "prime_length",
+   "args": [
+    "qu"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p030",
+   "fn": "prime_length",
+   "args": [
+    "cO"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p031",
+   "fn": "prime_length",
+   "args": [
+    "b"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p032",
+   "fn": "prime_length",
+   "args": [
+    "eD"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p033",
+   "fn": "prime_length",
+   "args": [
+    " "
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p034",
+   "fn": "prime_length",
+   "args": [
+    "A"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p035",
+   "fn": "prime_length",
+   "args": [
+    "g"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p036",
+   "fn": "prime_length",
+   "args": [
+    "y"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p037",
+   "fn": "prime_length",
+   "args": [
+    "ma"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p038",
+   "fn": "prime_length",
+   "args": [
+    "i"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p039",
+   "fn": "prime_length",
+   "args": [
+    "ii"
+   ],
+   "expected": {
+    "value": true
+   }
+  }
+ ]
+}

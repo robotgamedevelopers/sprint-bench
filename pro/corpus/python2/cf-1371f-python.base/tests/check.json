@@ -1,0 +1,118 @@
+{
+ "canary": "sprint-corpus-c69ce0fc-1950-4598-93e1-7fefcd792b02",
+ "language": "python",
+ "toolchain": [
+  {
+   "cmd": [
+    "python3",
+    "--version"
+   ],
+   "min": "3.11"
+  }
+ ],
+ "env": {
+  "PYTHONDONTWRITEBYTECODE": "1"
+ },
+ "build": [
+  [
+   "python3",
+   "-I",
+   "-B",
+   "-c",
+   "import ast, sys; ast.parse(open(sys.argv[1]).read(), sys.argv[1])",
+   "1371f.py"
+  ]
+ ],
+ "run": [
+  "python3",
+  "-I",
+  "-B",
+  "tests/gate_driver.py"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "peak_holes",
+    "params": [
+     {
+      "name": "initial",
+      "type": "string"
+     },
+     {
+      "name": "queries",
+      "type": "list<tuple<int,int>>"
+     }
+    ],
+    "returns": "list<int>"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p0",
+   "fn": "peak_holes",
+   "args": [
+    "><>",
+    [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      3
+     ]
+    ]
+   ],
+   "expected": {
+    "value": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "id": "p1",
+   "fn": "peak_holes",
+   "args": [
+    "<><>",
+    [
+     [
+      1,
+      4
+     ]
+    ]
+   ],
+   "expected": {
+    "value": [
+     2
+    ]
+   }
+  },
+  {
+   "id": "p2",
+   "fn": "peak_holes",
+   "args": [
+    "<<<",
+    [
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "expected": {
+    "value": [
+     1,
+     1
+    ]
+   }
+  }
+ ],
+ "result_encoding": "python-containers-v1"
+}

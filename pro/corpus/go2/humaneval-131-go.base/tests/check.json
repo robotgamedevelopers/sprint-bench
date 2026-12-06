@@ -1,0 +1,364 @@
+{
+ "canary": "sprint-corpus-4faf69c6-7a51-47fb-9949-e813f6d98924",
+ "language": "go",
+ "toolchain": [
+  {
+   "cmd": [
+    "go",
+    "env",
+    "GOVERSION"
+   ],
+   "min": "1.26",
+   "pattern": "go(\\d+\\.\\d+(?:\\.\\d+)?)"
+  }
+ ],
+ "env": {
+  "CGO_ENABLED": "0",
+  "GOTOOLCHAIN": "local",
+  "GOPROXY": "off",
+  "GOFLAGS": "-mod=mod -buildvcs=false",
+  "GOWORK": "off",
+  "GONOSUMDB": "*",
+  "GOSUMDB": "off"
+ },
+ "build": [
+  [
+   "go",
+   "build",
+   "-o",
+   "tests/gate.bin",
+   "./cmd/gate"
+  ]
+ ],
+ "run": [
+  "tests/gate.bin"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "digits",
+    "params": [
+     {
+      "name": "n",
+      "type": "int"
+     }
+    ],
+    "returns": "int",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "digits",
+   "args": [
+    5
+   ],
+   "expected": {
+    "value": 5
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "digits",
+   "args": [
+    54
+   ],
+   "expected": {
+    "value": 5
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "digits",
+   "args": [
+    120
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "digits",
+   "args": [
+    5014
+   ],
+   "expected": {
+    "value": 5
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "digits",
+   "args": [
+    98765
+   ],
+   "expected": {
+    "value": 315
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "digits",
+   "args": [
+    5576543
+   ],
+   "expected": {
+    "value": 2625
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "digits",
+   "args": [
+    2468
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "digits",
+   "args": [
+    3
+   ],
+   "expected": {
+    "value": 3
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "digits",
+   "args": [
+    2
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "digits",
+   "args": [
+    4
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "digits",
+   "args": [
+    6
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "digits",
+   "args": [
+    7
+   ],
+   "expected": {
+    "value": 7
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "digits",
+   "args": [
+    8
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "digits",
+   "args": [
+    9
+   ],
+   "expected": {
+    "value": 9
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "digits",
+   "args": [
+    1
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "digits",
+   "args": [
+    25
+   ],
+   "expected": {
+    "value": 5
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "digits",
+   "args": [
+    24
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "digits",
+   "args": [
+    23
+   ],
+   "expected": {
+    "value": 3
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "digits",
+   "args": [
+    26
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "digits",
+   "args": [
+    22
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "digits",
+   "args": [
+    47
+   ],
+   "expected": {
+    "value": 7
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "digits",
+   "args": [
+    27
+   ],
+   "expected": {
+    "value": 7
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "digits",
+   "args": [
+    46
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "digits",
+   "args": [
+    45
+   ],
+   "expected": {
+    "value": 5
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "digits",
+   "args": [
+    88
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "digits",
+   "args": [
+    11
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "digits",
+   "args": [
+    43
+   ],
+   "expected": {
+    "value": 3
+   }
+  },
+  {
+   "id": "p027",
+   "fn": "digits",
+   "args": [
+    71
+   ],
+   "expected": {
+    "value": 7
+   }
+  },
+  {
+   "id": "p028",
+   "fn": "digits",
+   "args": [
+    28
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p029",
+   "fn": "digits",
+   "args": [
+    10
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p030",
+   "fn": "digits",
+   "args": [
+    89
+   ],
+   "expected": {
+    "value": 9
+   }
+  }
+ ]
+}

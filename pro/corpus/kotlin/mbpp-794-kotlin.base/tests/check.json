@@ -1,0 +1,330 @@
+{
+ "canary": "sprint-corpus-7a975210-d41c-47c6-952a-332e8ba9dd9f",
+ "language": "kotlin",
+ "toolchain": [
+  {
+   "cmd": [
+    "kotlinc",
+    "-version"
+   ],
+   "min": "2.4",
+   "pattern": "kotlinc-jvm\\s+(\\d+\\.\\d+(?:\\.\\d+)?)"
+  },
+  {
+   "cmd": [
+    "java",
+    "-version"
+   ],
+   "min": "21",
+   "pattern": "version \"(\\d+(?:\\.\\d+){0,2})"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "kotlinc",
+   "Solution.kt",
+   "tests/gate.kt",
+   "-jvm-target",
+   "21",
+   "-include-runtime",
+   "-d",
+   "tests/gate.jar"
+  ]
+ ],
+ "run": [
+  "java",
+  "-cp",
+  "tests/gate.jar",
+  "carddriver.GateKt",
+  "tests/gate.calls"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "text_starta_endb",
+    "params": [
+     {
+      "name": "text",
+      "type": "string"
+     }
+    ],
+    "returns": "bool",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "text_starta_endb",
+   "args": [
+    "aabbbb"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "text_starta_endb",
+   "args": [
+    "aabAbbbc"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "text_starta_endb",
+   "args": [
+    "accddbbjjj"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "text_starta_endb",
+   "args": [
+    ""
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "text_starta_endb",
+   "args": [
+    "ab"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "text_starta_endb",
+   "args": [
+    "a"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "text_starta_endb",
+   "args": [
+    "b"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "text_starta_endb",
+   "args": [
+    "aab"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "text_starta_endb",
+   "args": [
+    "aabb"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "text_starta_endb",
+   "args": [
+    "aaab"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "text_starta_endb",
+   "args": [
+    "aSLQ"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "text_starta_endb",
+   "args": [
+    "LaSL"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "text_starta_endb",
+   "args": [
+    "aaaaab"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "text_starta_endb",
+   "args": [
+    "xyz123"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "text_starta_endb",
+   "args": [
+    "aBXbdk"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "text_starta_endb",
+   "args": [
+    "aabbabb"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "text_starta_endb",
+   "args": [
+    "aabaabbb"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "text_starta_endb",
+   "args": [
+    "aBXbdUk"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "text_starta_endb",
+   "args": [
+    "zAxZKNA"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "text_starta_endb",
+   "args": [
+    "axyz123bb"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "text_starta_endb",
+   "args": [
+    "aBXGdUCk"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "text_starta_endb",
+   "args": [
+    "ababaabbb"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "text_starta_endb",
+   "args": [
+    "aabaaabbb"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "text_starta_endb",
+   "args": [
+    "axyxz123bb"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "text_starta_endb",
+   "args": [
+    "xaabbyz123"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "text_starta_endb",
+   "args": [
+    "xaabbyz1323"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "text_starta_endb",
+   "args": [
+    "xaabbyz1z23"
+   ],
+   "expected": {
+    "value": false
+   }
+  }
+ ]
+}

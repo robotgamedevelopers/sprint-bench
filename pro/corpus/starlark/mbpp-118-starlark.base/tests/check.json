@@ -1,0 +1,386 @@
+{
+ "canary": "sprint-corpus-c51e2d43-17f7-44a3-9b17-4990aef931fc",
+ "language": "starlark",
+ "toolchain": [
+  {
+   "cmd": [
+    "go",
+    "env",
+    "GOVERSION"
+   ],
+   "min": "1.26",
+   "pattern": "go(\\d+\\.\\d+(?:\\.\\d+)?)"
+  }
+ ],
+ "env": {
+  "CGO_ENABLED": "0",
+  "GOTOOLCHAIN": "local",
+  "GOPROXY": "off",
+  "GOFLAGS": "-mod=vendor -buildvcs=false",
+  "GOWORK": "off",
+  "GOSUMDB": "off"
+ },
+ "build": [
+  [
+   "go",
+   "build",
+   "-C",
+   "tests/gate",
+   "-o",
+   "../gate.bin",
+   "."
+  ]
+ ],
+ "run": [
+  "tests/gate.bin",
+  "solution.star",
+  "tests/gate.calls"
+ ],
+ "interface": {
+  "functions": [
+   {
+    "ascii": true,
+    "name": "string_to_list",
+    "params": [
+     {
+      "name": "string",
+      "type": "string"
+     }
+    ],
+    "returns": "list<string>"
+   }
+  ],
+  "kind": "function"
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "string_to_list",
+   "args": [
+    "python programming"
+   ],
+   "expected": {
+    "value": [
+     "python",
+     "programming"
+    ]
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "string_to_list",
+   "args": [
+    "lists tuples strings"
+   ],
+   "expected": {
+    "value": [
+     "lists",
+     "tuples",
+     "strings"
+    ]
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "string_to_list",
+   "args": [
+    "write a program"
+   ],
+   "expected": {
+    "value": [
+     "write",
+     "a",
+     "program"
+    ]
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "string_to_list",
+   "args": [
+    ""
+   ],
+   "expected": {
+    "value": [
+     ""
+    ]
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "string_to_list",
+   "args": [
+    "l"
+   ],
+   "expected": {
+    "value": [
+     "l"
+    ]
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "string_to_list",
+   "args": [
+    "My"
+   ],
+   "expected": {
+    "value": [
+     "My"
+    ]
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "string_to_list",
+   "args": [
+    "56"
+   ],
+   "expected": {
+    "value": [
+     "56"
+    ]
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "string_to_list",
+   "args": [
+    "is"
+   ],
+   "expected": {
+    "value": [
+     "is"
+    ]
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "string_to_list",
+   "args": [
+    "te"
+   ],
+   "expected": {
+    "value": [
+     "te"
+    ]
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "string_to_list",
+   "args": [
+    "st"
+   ],
+   "expected": {
+    "value": [
+     "st"
+    ]
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "string_to_list",
+   "args": [
+    "tt"
+   ],
+   "expected": {
+    "value": [
+     "tt"
+    ]
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "string_to_list",
+   "args": [
+    "1234"
+   ],
+   "expected": {
+    "value": [
+     "1234"
+    ]
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "string_to_list",
+   "args": [
+    "5678"
+   ],
+   "expected": {
+    "value": [
+     "5678"
+    ]
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "string_to_list",
+   "args": [
+    "prog"
+   ],
+   "expected": {
+    "value": [
+     "prog"
+    ]
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "string_to_list",
+   "args": [
+    "gvZn"
+   ],
+   "expected": {
+    "value": [
+     "gvZn"
+    ]
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "string_to_list",
+   "args": [
+    "prol"
+   ],
+   "expected": {
+    "value": [
+     "prol"
+    ]
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "string_to_list",
+   "args": [
+    "12314"
+   ],
+   "expected": {
+    "value": [
+     "12314"
+    ]
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "string_to_list",
+   "args": [
+    "56678"
+   ],
+   "expected": {
+    "value": [
+     "56678"
+    ]
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "string_to_list",
+   "args": [
+    "porog"
+   ],
+   "expected": {
+    "value": [
+     "porog"
+    ]
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "string_to_list",
+   "args": [
+    "propg"
+   ],
+   "expected": {
+    "value": [
+     "propg"
+    ]
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "string_to_list",
+   "args": [
+    "python"
+   ],
+   "expected": {
+    "value": [
+     "python"
+    ]
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "string_to_list",
+   "args": [
+    "Python"
+   ],
+   "expected": {
+    "value": [
+     "Python"
+    ]
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "string_to_list",
+   "args": [
+    "peMsMC"
+   ],
+   "expected": {
+    "value": [
+     "peMsMC"
+    ]
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "string_to_list",
+   "args": [
+    "192314"
+   ],
+   "expected": {
+    "value": [
+     "192314"
+    ]
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "string_to_list",
+   "args": [
+    "lanage"
+   ],
+   "expected": {
+    "value": [
+     "lanage"
+    ]
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "string_to_list",
+   "args": [
+    "favorit"
+   ],
+   "expected": {
+    "value": [
+     "favorit"
+    ]
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "string_to_list",
+   "args": [
+    "556is78"
+   ],
+   "expected": {
+    "value": [
+     "556is78"
+    ]
+   }
+  }
+ ]
+}

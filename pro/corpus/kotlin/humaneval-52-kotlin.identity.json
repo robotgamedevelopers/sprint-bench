@@ -1,0 +1,11 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "humaneval:52",
+ "language": "kotlin",
+ "revision": 1,
+ "aliases": [],
+ "port_of": "humaneval:52@goose#1",
+ "source_ids": [
+  "humaneval/52"
+ ]
+}

@@ -1,0 +1,430 @@
+{
+ "canary": "sprint-corpus-9875d01c-42ed-47da-9bc2-73a3f178aa6a",
+ "language": "python",
+ "toolchain": [
+  {
+   "cmd": [
+    "python3",
+    "--version"
+   ],
+   "min": "3.11"
+  }
+ ],
+ "env": {
+  "PYTHONDONTWRITEBYTECODE": "1"
+ },
+ "build": [
+  [
+   "python3",
+   "-I",
+   "-B",
+   "-c",
+   "import ast, sys; ast.parse(open(sys.argv[1]).read(), sys.argv[1])",
+   "132.py"
+  ]
+ ],
+ "run": [
+  "python3",
+  "-I",
+  "-B",
+  "tests/gate_driver.py"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "is_nested",
+    "params": [
+     {
+      "name": "string",
+      "type": "string"
+     }
+    ],
+    "returns": "bool",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "is_nested",
+   "args": [
+    "[[]]"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "is_nested",
+   "args": [
+    "[]]]]]]][[[[[]"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "is_nested",
+   "args": [
+    "[][]"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "is_nested",
+   "args": [
+    "[]"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "is_nested",
+   "args": [
+    "[[[[]]]]"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "is_nested",
+   "args": [
+    "[]]]]]]]]]]"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "is_nested",
+   "args": [
+    "[][][[]]"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "is_nested",
+   "args": [
+    "[[]"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "is_nested",
+   "args": [
+    "[]]"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "is_nested",
+   "args": [
+    "[[]][["
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "is_nested",
+   "args": [
+    "[[][]]"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "is_nested",
+   "args": [
+    ""
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "is_nested",
+   "args": [
+    "[[[[[[[["
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "is_nested",
+   "args": [
+    "]]]]]]]]"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "is_nested",
+   "args": [
+    "]"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "is_nested",
+   "args": [
+    "["
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "is_nested",
+   "args": [
+    "]]"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "is_nested",
+   "args": [
+    "]["
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "is_nested",
+   "args": [
+    "[["
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "is_nested",
+   "args": [
+    "]]]"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "is_nested",
+   "args": [
+    "][["
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "is_nested",
+   "args": [
+    "]]["
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "is_nested",
+   "args": [
+    "[]["
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "is_nested",
+   "args": [
+    "[[]]]"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "is_nested",
+   "args": [
+    "][[["
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "is_nested",
+   "args": [
+    "[[[["
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "is_nested",
+   "args": [
+    "][]["
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p027",
+   "fn": "is_nested",
+   "args": [
+    "]]]["
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p028",
+   "fn": "is_nested",
+   "args": [
+    "[[[]"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p029",
+   "fn": "is_nested",
+   "args": [
+    "[[[]]"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p030",
+   "fn": "is_nested",
+   "args": [
+    "]][["
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p031",
+   "fn": "is_nested",
+   "args": [
+    "]][]"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p032",
+   "fn": "is_nested",
+   "args": [
+    "[]]["
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p033",
+   "fn": "is_nested",
+   "args": [
+    "[[]][]"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p034",
+   "fn": "is_nested",
+   "args": [
+    "[[[]]]"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p035",
+   "fn": "is_nested",
+   "args": [
+    "][[]["
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p036",
+   "fn": "is_nested",
+   "args": [
+    "]][[["
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p037",
+   "fn": "is_nested",
+   "args": [
+    "[[[[]"
+   ],
+   "expected": {
+    "value": false
+   }
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "canary": "sprint-corpus-b34dca86-508e-41fb-9615-290aaed040bb",
+ "language": "go",
+ "toolchain": [
+  {
+   "cmd": [
+    "go",
+    "env",
+    "GOVERSION"
+   ],
+   "min": "1.26",
+   "pattern": "go(\\d+\\.\\d+(?:\\.\\d+)?)"
+  }
+ ],
+ "env": {
+  "CGO_ENABLED": "0",
+  "GOTOOLCHAIN": "local",
+  "GOPROXY": "off",
+  "GOFLAGS": "-mod=mod -buildvcs=false",
+  "GOWORK": "off",
+  "GONOSUMDB": "*",
+  "GOSUMDB": "off"
+ },
+ "build": [
+  [
+   "go",
+   "build",
+   "-o",
+   "tests/gate.bin",
+   "./cmd/gate"
+  ]
+ ],
+ "run": [
+  "tests/gate.bin"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "otherside_rightangle",
+    "params": [
+     {
+      "name": "w",
+      "type": "int"
+     },
+     {
+      "name": "h",
+      "type": "int"
+     }
+    ],
+    "returns": "float",
+    "compare": "float",
+    "tolerance": 0.0001,
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "otherside_rightangle",
+   "args": [
+    7,
+    8
+   ],
+   "expected": {
+    "value": 10.63014581273465
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "otherside_rightangle",
+   "args": [
+    3,
+    4
+   ],
+   "expected": {
+    "value": 5.0
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "otherside_rightangle",
+   "args": [
+    7,
+    15
+   ],
+   "expected": {
+    "value": 16.55294535724685
+   }
+  }
+ ]
+}
