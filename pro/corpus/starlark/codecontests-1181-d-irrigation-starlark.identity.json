@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1181-d-irrigation"
+ ],
+ "identity": "card-identity/1",
+ "language": "starlark",
+ "port_of": null,
+ "problem_key": "codeforces:1181D",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1181-d-irrigation"
+ ]
+}
