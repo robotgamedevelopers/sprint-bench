@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "54045a3e0ea5df1df351ce4b5554dbce4e401ddae5fbf3c7cdb4c775381548af",
+ "digest": "1ed6ca226854a3dca9bf6ee099386c5496bd95cad8af21408d59e4aee7213d66",
  "version": "flash-pro-candidates",
  "scoring_sha256": "132ac046d3b707c73ba1c538e464632d23111587026e4ccea58c17a54e163daa",
  "cards": [
@@ -10203,7 +10203,7 @@
    "base_files_sha256": "7ffbf7850f5ceb1d1da49696c4a4613a0b39b22d110bc38389a09dad007cda12",
    "owned": "Solution.java",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/java2/humaneval-128-java",
@@ -14363,7 +14363,7 @@
    "base_files_sha256": "3d5c44b26d930b4bfbc12eb153677b0ab4fd5c1c8ee893599b27aab694df3b7e",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/lobster2/codecontests-1620-a-equal-or-not-equal-lobster",
@@ -24776,7 +24776,7 @@
    "base_files_sha256": "eb6fe93723eaea2349d768aa8cc135c9c266cea87f7f0c3a8a8c6da5a3e9e222",
    "owned": "solution.star",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/starlark/humaneval-101-starlark",

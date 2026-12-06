@@ -9,7 +9,7 @@ base_files_sha256: 3d5c44b26d930b4bfbc12eb153677b0ab4fd5c1c8ee893599b27aab694df3
 cases_sha256: 5a1d6e1a5ecab4a7c0e1760e647e897612d8352c112d34063b4da5ddd0caba11
 owned: main.lobster
 licence: CC-BY-4.0
-notice: extra/corpus/lobster2/codecontests-1619-b-squares-and-cubes-lobster.base/NOTICE.md
+notice: flash/corpus/lobster2/codecontests-1619-b-squares-and-cubes-lobster.base/NOTICE.md
 ---
 tier: flash
 PATHS: main.lobster
