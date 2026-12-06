@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "e5a683ff438c4af9dc1bb58cb0f09e946f54d77aa4c597d9338070fb54775170",
+ "digest": "d9f955495ada75c7c80f62da9f600452feb2c9042b7f210a1ed2bc310b2fb76b",
  "version": "flash-pro-candidates",
  "scoring_sha256": "8c8ec58014872cb5fc9ed0ef4923b0b64a8506bbb4905050d860b345c84bce32",
  "cards": [
@@ -9062,6 +9062,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/lobster2/codecontests-1129-d-isolation-lobster",
+   "slot": "codecontests-1129-d-isolation-lobster",
+   "base": "b33696a0e4a40cf16aa94947ffede5eaf13818c0",
+   "revision": 1,
+   "brief_sha256": "3b3c5889ec45d5ff6d8446b062b5aee7e7c1a5613d094c149b3ce37df8c45b3f",
+   "cases_sha256": "36dd8fa64294d55ae97f17e63cd619c6f9bbd6c4c26940c94d9f25d372e0de03",
+   "pinned_cases_sha256": "36dd8fa64294d55ae97f17e63cd619c6f9bbd6c4c26940c94d9f25d372e0de03",
+   "base_files_sha256": "28fbbeb454075c23262e8d90146a0a0bcfe2ed8a921d072d03b564df3f83af6a",
+   "owned": "main.lobster",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/lobster2/codecontests-1131-a-sea-battle-lobster",
    "slot": "codecontests-1131-a-sea-battle-lobster",
    "base": "fe20c4b3224ace99688154433d4d70c0e6c9dfc7",
@@ -9174,6 +9187,19 @@
    "cases_sha256": "d0a4d4b9512989dafcdffdca68ce39d1c0e5ba7cd8a7ffac2a8af3a77e319cc3",
    "pinned_cases_sha256": "d0a4d4b9512989dafcdffdca68ce39d1c0e5ba7cd8a7ffac2a8af3a77e319cc3",
    "base_files_sha256": "a2a9a1cb12b0648b0a63922cfb8238a84bce075e23b5c00cb80c2eade81246bb",
+   "owned": "main.lobster",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/lobster2/codecontests-1371-f-raging-thunder-lobster",
+   "slot": "codecontests-1371-f-raging-thunder-lobster",
+   "base": "3a3efc33c2369348f4849812a41c7d32a9ba1518",
+   "revision": 1,
+   "brief_sha256": "52f968407cd50362285d5731e469167ea8bf8ef2a2e176a7d3f9e822ce892b79",
+   "cases_sha256": "77155b7cb125ac347dfa9be3402389014da9455d072eefbf1ed7a51e16c016d8",
+   "pinned_cases_sha256": "77155b7cb125ac347dfa9be3402389014da9455d072eefbf1ed7a51e16c016d8",
+   "base_files_sha256": "1e519fd78e0256c2579082b1b33ef45e4206c9fe0ba12c91eed33781bf2ae40e",
    "owned": "main.lobster",
    "family": "corpus",
    "catalog": "pro"
@@ -10024,6 +10050,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/lua2/codecontests-1129-d-isolation-lua",
+   "slot": "codecontests-1129-d-isolation-lua",
+   "base": "683e90f9829a6daa2b253ff286c1ed5bff65239d",
+   "revision": 1,
+   "brief_sha256": "da38ee6b2c631c32062c9af1ecca07dc245e7e35f6aa95e0fc816e5ca1d9dce0",
+   "cases_sha256": "17ae04669b12d0e0ab90bde4acf4b1b7bf006fc6634fd704dcbc0326bf4b36b8",
+   "pinned_cases_sha256": "17ae04669b12d0e0ab90bde4acf4b1b7bf006fc6634fd704dcbc0326bf4b36b8",
+   "base_files_sha256": "1d2a97ece0423b26b5adf9f0cf581cb8a9955267a3ae25df1da50b2fde68b2c6",
+   "owned": "main.lua",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/lua2/codecontests-1131-a-sea-battle-lua",
    "slot": "codecontests-1131-a-sea-battle-lua",
    "base": "daf016d946148a6109a74921244148a615a43db8",
@@ -10139,6 +10178,19 @@
    "owned": "main.lua",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/lua2/codecontests-1371-f-raging-thunder-lua",
+   "slot": "codecontests-1371-f-raging-thunder-lua",
+   "base": "20b6b886c1bbbe0cf5255885d9dcb0cc0281e34a",
+   "revision": 1,
+   "brief_sha256": "8bd1c9885cf9661ea8fb3244472ecd65793c01894bae8fdda590d44cd80ccef7",
+   "cases_sha256": "563f865b0976d314ed5d2047992a9035af14e422ab87e1ffa614a5d59649fad8",
+   "pinned_cases_sha256": "563f865b0976d314ed5d2047992a9035af14e422ab87e1ffa614a5d59649fad8",
+   "base_files_sha256": "5edfde932e5cbdfe6bd1b50c429de6e9b6f7dc057a536874d06a717b78c8f16d",
+   "owned": "main.lua",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/lua2/codecontests-1389-c-good-string-lua",
@@ -10895,6 +10947,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/moo2/codecontests-1129-d-isolation-moo",
+   "slot": "codecontests-1129-d-isolation-moo",
+   "base": "00fd80dfd0ba38e636eeebeeb7e6d062657624fe",
+   "revision": 1,
+   "brief_sha256": "d37ec2f95aa82ed464396513ed59a868767286c4e407a4b10418bae99fa8a4db",
+   "cases_sha256": "c93697cee71afdfddc3e82a41f2418cdee9e3e376bd8c5c7c1939063f02e31d2",
+   "pinned_cases_sha256": "c93697cee71afdfddc3e82a41f2418cdee9e3e376bd8c5c7c1939063f02e31d2",
+   "base_files_sha256": "284afee31f8dc5db2f01590960a09c4e574f92cd62b178d97337b6a90ac3389f",
+   "owned": "main.moo",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/moo2/codecontests-1131-a-sea-battle-moo",
    "slot": "codecontests-1131-a-sea-battle-moo",
    "base": "97d2f02fc6c5d81e102c406e74290bad7fc99781",
@@ -11010,6 +11075,19 @@
    "owned": "main.moo",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/moo2/codecontests-1371-f-raging-thunder-moo",
+   "slot": "codecontests-1371-f-raging-thunder-moo",
+   "base": "56c93db0391c13c61835bbc2b40c86aa1198b544",
+   "revision": 1,
+   "brief_sha256": "1b6a389cf551911d7a59d278b6b6de53c15a1cb95c7d90fefa93488c7109cd84",
+   "cases_sha256": "5d830aab9a5789f5a99fcd07db609a368cbcc1ca1b66ba663ca0dc1f3d532508",
+   "pinned_cases_sha256": "5d830aab9a5789f5a99fcd07db609a368cbcc1ca1b66ba663ca0dc1f3d532508",
+   "base_files_sha256": "eac6fbf759b8b220caaae0e165860ce64ee4522bd5627e80726089226abceda0",
+   "owned": "main.moo",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/codecontests-1389-c-good-string-moo",
