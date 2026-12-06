@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:172D",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:172-d-calendar-reform"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/172-d-calendar-reform"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:398D",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:398-d-instant-messanger"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/398-d-instant-messanger"
+ ]
+}

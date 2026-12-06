@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:251C",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:251-c-number-transformation"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/251-c-number-transformation"
+ ]
+}

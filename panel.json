@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "1a75f65132dbf023114fb06dcb70da84aa0214bd8e6e7e706d0944f7c9cc18e0",
+ "digest": "aaaa072f8470c83d5c664e58141535352b14d3da986f8d7654ae684ac8cac4f1",
  "version": "flash-pro-candidates",
  "scoring_sha256": "132ac046d3b707c73ba1c538e464632d23111587026e4ccea58c17a54e163daa",
  "cards": [
@@ -7879,6 +7879,19 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/java2/codecontests-172-d-calendar-reform-java",
+   "slot": "codecontests-172-d-calendar-reform-java",
+   "base": "347b74f11a986cfb19d6019d8d7df682c4d6ec7e",
+   "revision": 1,
+   "brief_sha256": "d8a60a7b4ef8724d282703f66d50772d05b3f549c094ae0bea7f0532b46c5e1b",
+   "cases_sha256": "0802252045c5144effcab7cce4e9a70e23f7965bc714add62212a064721b7d96",
+   "pinned_cases_sha256": "0802252045c5144effcab7cce4e9a70e23f7965bc714add62212a064721b7d96",
+   "base_files_sha256": "a4ac50cac5b2a8a1f15092c3141972d62eed62aeef6b35210d841388f064b20d",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/java2/codecontests-175-c-geometry-horse-java",
    "slot": "codecontests-175-c-geometry-horse-java",
    "base": "ab45df84e1396b2c883a6a1f7b9d6eaf88b68541",
@@ -7887,6 +7900,19 @@
    "cases_sha256": "0c444959b87a420373b8b661a932c8ffede97516c9c2c5f5189cc66c83e12ffc",
    "pinned_cases_sha256": "0c444959b87a420373b8b661a932c8ffede97516c9c2c5f5189cc66c83e12ffc",
    "base_files_sha256": "d8316dec76603045a3f513623c5045980062419ce8de424ad951a4ca811f40af",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/java2/codecontests-199-b-special-olympics-java",
+   "slot": "codecontests-199-b-special-olympics-java",
+   "base": "3b7dfc17884144b7119195a81c006315bdae1eb7",
+   "revision": 1,
+   "brief_sha256": "5df1073130d09843c8b9053b7537410d18d83f8ef28a8bb9dc5c1af7ec6de91b",
+   "cases_sha256": "ce9c7ea9060439871b30203967ed6c769fac7f258376f88e537c25dfb03638a0",
+   "pinned_cases_sha256": "ce9c7ea9060439871b30203967ed6c769fac7f258376f88e537c25dfb03638a0",
+   "base_files_sha256": "69cb08ef5cc893ee25e4065eab8f37f0ac3f32aeb770a3bc320915295f481280",
    "owned": "Main.java",
    "family": "corpus",
    "catalog": "pro"
@@ -7903,6 +7929,32 @@
    "owned": "Main.java",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/java2/codecontests-216-b-forming-teams-java",
+   "slot": "codecontests-216-b-forming-teams-java",
+   "base": "5b6340c4764930c93075b1c96cbf5a1f00d23f9b",
+   "revision": 1,
+   "brief_sha256": "06dc23d6b48a461bddf0ce855b5c1bc69d0b2677c5fb23ccd6d030ae33a0416b",
+   "cases_sha256": "96acfa51f3a5384553bc816e7ead718884e42797496df453a1f25d8e5f9969d8",
+   "pinned_cases_sha256": "96acfa51f3a5384553bc816e7ead718884e42797496df453a1f25d8e5f9969d8",
+   "base_files_sha256": "f73e07f3acd6e7d38bfd5d09a8c5310141b484fc56dd1c8231ae52a97b579dfc",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/java2/codecontests-219-d-choosing-capital-for-treeland-java",
+   "slot": "codecontests-219-d-choosing-capital-for-treeland-java",
+   "base": "5b49501d2a616c0821f8ca9a9b822c7c571b5b76",
+   "revision": 1,
+   "brief_sha256": "101148ce6e5abae0e187082a96e86487021cc06f629befb612200046b1cb9c42",
+   "cases_sha256": "111911c05027a9124568b7f0e435919d79147a14ee8c6b2be3396dc207e91a27",
+   "pinned_cases_sha256": "111911c05027a9124568b7f0e435919d79147a14ee8c6b2be3396dc207e91a27",
+   "base_files_sha256": "aa63263259ee920e22d34c19165faaf1dc80faed4a98e8e7991e80b0ed5d8b80",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/java2/codecontests-22-b-bargaining-table-java",
@@ -7952,6 +8004,19 @@
    "cases_sha256": "0aef354381c27702bc2999d9f985002e1cceea244da2a93a8fa4391e0e5f64da",
    "pinned_cases_sha256": "0aef354381c27702bc2999d9f985002e1cceea244da2a93a8fa4391e0e5f64da",
    "base_files_sha256": "dc9b1a8833ae3de5834b9af27724803b74b0c89ca614fdfa834c82a344af6c3f",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/java2/codecontests-251-c-number-transformation-java",
+   "slot": "codecontests-251-c-number-transformation-java",
+   "base": "4247cd7d098001d7c009e233b052c53502b09f41",
+   "revision": 1,
+   "brief_sha256": "1b5c1a75063fe7604d95f310d34c0510eb1c6cb71bbefb6cc2615043dd1f7d2f",
+   "cases_sha256": "45e5dc6bd07bbbc0bb0589cd7563b789632cac809f4cc5a4d2ba875785b1a842",
+   "pinned_cases_sha256": "45e5dc6bd07bbbc0bb0589cd7563b789632cac809f4cc5a4d2ba875785b1a842",
+   "base_files_sha256": "447ef6117f1c7f832f580176b5cef0d5a18149e3f6ee495e99e1f731aef7ade2",
    "owned": "Main.java",
    "family": "corpus",
    "catalog": "pro"
@@ -8074,6 +8139,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/java2/codecontests-374-d-inna-and-sequence-java",
+   "slot": "codecontests-374-d-inna-and-sequence-java",
+   "base": "f51e534666afc83e34281c6ccb176fefc41f18e2",
+   "revision": 1,
+   "brief_sha256": "5ede057a8cbe50d963b2bc114b6a6e09cae9ff7000cda241bfbc799f9d84258b",
+   "cases_sha256": "2fa392d8d6387fb08791fb8544bdfa537799e8c6eda6cfdfcd052bb8b154c4a9",
+   "pinned_cases_sha256": "2fa392d8d6387fb08791fb8544bdfa537799e8c6eda6cfdfcd052bb8b154c4a9",
+   "base_files_sha256": "6fdf367120fa86588507cb99a13c1779ecaa19f756ab12c6bc8d86e1714a744a",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/java2/codecontests-381-a-sereja-and-dima-java",
    "slot": "codecontests-381-a-sereja-and-dima-java",
    "base": "3bb5819acadc654a5a8326d459f6c83faf10c4cb",
@@ -8087,6 +8165,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/java2/codecontests-382-b-number-busters-java",
+   "slot": "codecontests-382-b-number-busters-java",
+   "base": "27e919717d63614d51db68a05154ffb8be1eb482",
+   "revision": 1,
+   "brief_sha256": "879b6e37d3b2c35b78bbf718f59e35a53cafa0b452071b17728070e1e7ca8e80",
+   "cases_sha256": "3190ffa779019e10d6d8e247222f34e414ec8ec845f2066be75adb0af52ac7b1",
+   "pinned_cases_sha256": "3190ffa779019e10d6d8e247222f34e414ec8ec845f2066be75adb0af52ac7b1",
+   "base_files_sha256": "97588d52d94db3d2dc4a738be240b9f23ce12c517238cfae93aa958a8ec6b7b5",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/java2/codecontests-39-e-what-has-dirichlet-got-to-do-with-that-java",
    "slot": "codecontests-39-e-what-has-dirichlet-got-to-do-with-that-java",
    "base": "a063e3fb5afeffe933011c82fb181b9dfbfe16ed",
@@ -8095,6 +8186,45 @@
    "cases_sha256": "bc932a2d5df60928b6f818e49c2f08a1262827e0b514e4884e0d09675c1c3414",
    "pinned_cases_sha256": "bc932a2d5df60928b6f818e49c2f08a1262827e0b514e4884e0d09675c1c3414",
    "base_files_sha256": "a0d77eab15e0fe9bf32d5349d084512e9519df90067316bd20a685134e51c710",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/java2/codecontests-396-d-on-sum-of-number-of-inversions-in-permutations-java",
+   "slot": "codecontests-396-d-on-sum-of-number-of-inversions-in-permutations-java",
+   "base": "49a1081cd46325e319d91cb2ed7c457cc0019e8b",
+   "revision": 1,
+   "brief_sha256": "48981915f00e83e982b50e135356f684759faa05ccab53a85bfd2e9dec439f30",
+   "cases_sha256": "ec27fa4baf3e37a30cfa1f2acb2b15cba17fdf84ff552191dceb25f20f969672",
+   "pinned_cases_sha256": "ec27fa4baf3e37a30cfa1f2acb2b15cba17fdf84ff552191dceb25f20f969672",
+   "base_files_sha256": "4dece715455608d3c9c01f89e4fa703a107225b4b8146bc9f817160999012b64",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/java2/codecontests-398-d-instant-messanger-java",
+   "slot": "codecontests-398-d-instant-messanger-java",
+   "base": "1b78fc050ccb913ca4584d36d4bc4ad5d1f62edf",
+   "revision": 1,
+   "brief_sha256": "d923f330d564811eaea0854643370e8e741086728d3596fef20f36d76e56ddf0",
+   "cases_sha256": "f0761b8844559950f8b82851ed7e36b95443cab26a0600d7c36b85bf13a5c934",
+   "pinned_cases_sha256": "f0761b8844559950f8b82851ed7e36b95443cab26a0600d7c36b85bf13a5c934",
+   "base_files_sha256": "a12b9a9d8db790e6c2aeb0badd77a2f87815dde25a8eae3cb9c7953bca82ecd3",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/java2/codecontests-45-e-director-java",
+   "slot": "codecontests-45-e-director-java",
+   "base": "443d92bb45c1817a974fd9edc25eac414359352a",
+   "revision": 1,
+   "brief_sha256": "0c227e3fa4f1f9e2ca18aba644da22772dbf1ad7d2f3383e559c4a05a6cf56ac",
+   "cases_sha256": "e18f38fc209d1f35b99ef1058b748bc2b2e0201bb4e1765a900b9047c95895b5",
+   "pinned_cases_sha256": "e18f38fc209d1f35b99ef1058b748bc2b2e0201bb4e1765a900b9047c95895b5",
+   "base_files_sha256": "844c51165b9956acdb8fa61b8dd2a2547c8ac299b98ec1f69890705623c11a43",
    "owned": "Main.java",
    "family": "corpus",
    "catalog": "pro"

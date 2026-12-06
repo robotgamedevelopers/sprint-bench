@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:396D",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:396-d-on-sum-of-number-of-inversions-in-permutations"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/396-d-on-sum-of-number-of-inversions-in-permutations"
+ ]
+}

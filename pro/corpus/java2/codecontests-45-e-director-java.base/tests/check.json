@@ -1,0 +1,56 @@
+{
+ "canary": "sprint-corpus-a5e4dc00-d0d1-4204-980e-c3241a60f01a",
+ "language": "java",
+ "toolchain": [
+  {
+   "cmd": [
+    "javac",
+    "-version"
+   ],
+   "pattern": "(\\d+\\.\\d+(?:\\.\\d+)?)",
+   "min": "21"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "java",
+   "--source",
+   "21",
+   "tests/BuildStdio.java"
+  ]
+ ],
+ "run": [
+  "java",
+  "-Xss64m",
+  "-cp",
+  "tests/classes",
+  "@tests/java-main.args"
+ ],
+ "interface": {
+  "kind": "stdio",
+  "compare": "tokens",
+  "checker": null,
+  "limits": {
+   "time_ms": 2000,
+   "memory_mb": 256
+  }
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "stdin": "4\nAnn\nAnna\nSabrina\nJohn\nPetrov\nIvanova\nStoltz\nAbacaba\n",
+   "expected": {
+    "stdout": "Ann Abacaba, Anna Ivanova, John Petrov, Sabrina Stoltz\n"
+   }
+  },
+  {
+   "id": "p002",
+   "stdin": "4\nAa\nAb\nAc\nBa\nAd\nAe\nBb\nBc\n",
+   "expected": {
+    "stdout": "Aa Ad, Ab Ae, Ac Bb, Ba Bc\n"
+   }
+  }
+ ],
+ "time_factor": 3.0
+}
