@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "23362842fd292388bc8f7aa638111f05eb593ddefbdaa6c46d5436551bb66ba4",
+ "digest": "13502bf5010a0fbf669513df18e754977bbb9f636f29ef9c7b3d5e9292c1de05",
  "version": "flash-pro-candidates",
  "scoring_sha256": "2a991dd91864fd13cd410087f4c20d4bc1b98596f6afc2e6acfe95df6b7bd69b",
  "cards": [
@@ -19600,6 +19600,19 @@
    "cases_sha256": "6aa97525bf05a310654ac528e86a26d600bacf42dc40bde822ce2898f88add78",
    "pinned_cases_sha256": "6aa97525bf05a310654ac528e86a26d600bacf42dc40bde822ce2898f88add78",
    "base_files_sha256": "a066804b25161db83500d1f48fa83a718903d7869ffa2a5c76ae34d7b591878a",
+   "owned": "main.star",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/starlark/codecontests-317-d-game-with-powers-starlark",
+   "slot": "codecontests-317-d-game-with-powers-starlark",
+   "base": "93c1c8bf578096ea90f7d128c51d34e878128532",
+   "revision": 1,
+   "brief_sha256": "809e5b8a5793fd3dc7055051056d5c7cedc0a1571bf6abbc3ab73b3c273364e3",
+   "cases_sha256": "e30d42a4b56681799c0da2004aa4df78bb2357689b088635c25d815dd178dace",
+   "pinned_cases_sha256": "e30d42a4b56681799c0da2004aa4df78bb2357689b088635c25d815dd178dace",
+   "base_files_sha256": "6b94961b3f50064908a9ffd665f3ce02ae7ad174c901c0ec6962c6c0013752c1",
    "owned": "main.star",
    "family": "corpus",
    "catalog": "pro"

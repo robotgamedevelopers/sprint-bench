@@ -1,0 +1,71 @@
+{
+ "canary": "sprint-corpus-89e38061-25db-4229-92df-7d6985daa89e",
+ "language": "starlark",
+ "toolchain": [
+  {
+   "cmd": [
+    "go",
+    "env",
+    "GOVERSION"
+   ],
+   "pattern": "go(\\d+\\.\\d+(?:\\.\\d+)?)",
+   "min": "1.26"
+  }
+ ],
+ "env": {
+  "CGO_ENABLED": "0",
+  "GOTOOLCHAIN": "local",
+  "GOPROXY": "off",
+  "GOFLAGS": "-mod=vendor -buildvcs=false",
+  "GOWORK": "off",
+  "GOSUMDB": "off"
+ },
+ "build": [
+  [
+   "go",
+   "build",
+   "-C",
+   "tests/star",
+   "-o",
+   "../star.bin",
+   "."
+  ]
+ ],
+ "run": [
+  "tests/star.bin",
+  "main.star"
+ ],
+ "interface": {
+  "kind": "stdio",
+  "compare": "tokens",
+  "checker": null,
+  "limits": {
+   "time_ms": 1000,
+   "memory_mb": 256
+  }
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "stdin": "8\n",
+   "expected": {
+    "stdout": "Petya\n"
+   }
+  },
+  {
+   "id": "p002",
+   "stdin": "1\n",
+   "expected": {
+    "stdout": "Vasya\n"
+   }
+  },
+  {
+   "id": "p003",
+   "stdin": "2\n",
+   "expected": {
+    "stdout": "Petya\n"
+   }
+  }
+ ],
+ "time_factor": 10.0
+}
