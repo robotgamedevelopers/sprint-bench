@@ -8,3 +8,4 @@
 | [Pro](https://github.com/robotgamedevelopers/sprint-bench/tree/stella/flash-pro-1000/pro/) | Tasks that inky --flash fails, but Sonnet, Terra, Hydrogen and MiniMax M4 all solve. |
 | [Heavy](https://github.com/robotgamedevelopers/sprint-bench/tree/stella/flash-pro-1000/heavy/) | Tasks that MiniMax M4, Opus, Sol and Neon all solve. |
 
+We are working hard to verify all cards. Here are [results so far](docs/RESULTS.md).
