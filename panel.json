@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "e31bca320295eeff90ddbbd4c365a5cac7181ad130ea9b2502a69d17380a0c83",
+ "digest": "c2bac26186b57c25e9ff5d6311ddb784866e20d48dab6457737359052d15010d",
  "version": "tier500",
  "scoring_sha256": "28407590591e3ae69ba55a7aed36f1a7a6252743f37de9a5dab0173d20f34897",
  "cards": [
@@ -2224,6 +2224,19 @@
    "catalog": "extra"
   },
   {
+   "card": "corpus/goose2/codecontests-1353-f-decreasing-heights-goose",
+   "slot": "codecontests-1353-f-decreasing-heights-goose",
+   "base": "ebdaa0e3d0d1c4650dae55afc029b5b847616b0e",
+   "revision": 1,
+   "brief_sha256": "7c726edfd0ecd2a42f3c4e03881d43ecd70c4622abea7f8749fc836dada807b8",
+   "cases_sha256": "48f686f17798bdfdc4e336b8d980cf15478815f3045bf25f0485c8574ebd162c",
+   "pinned_cases_sha256": "48f686f17798bdfdc4e336b8d980cf15478815f3045bf25f0485c8574ebd162c",
+   "base_files_sha256": "15296784c0a65a7f9c156ceac8cb082b9d138fb572b327611056a4cf9d63c1fe",
+   "owned": "main.goose",
+   "family": "corpus",
+   "catalog": "heavy"
+  },
+  {
    "card": "corpus/goose2/codecontests-1370-e-binary-subsequence-rotation-goose",
    "slot": "codecontests-1370-e-binary-subsequence-rotation-goose",
    "base": "20db05c3949756f30159b28d8395412856e0dfb6",
@@ -4211,6 +4224,19 @@
    "owned": "main.lobster",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/lobster2/codecontests-1108-f-mst-unification-lobster",
+   "slot": "codecontests-1108-f-mst-unification-lobster",
+   "base": "6ba41315cf01748590691ea20428f0533d420cbf",
+   "revision": 1,
+   "brief_sha256": "625fc81d536200c1446f8dc9f2e30e01b941b252428a733de7809bac00662c2c",
+   "cases_sha256": "8a4366f4ab4adc2ccdcc61d9c8abd28cf3cee641c47da1e4fdced74f0991c216",
+   "pinned_cases_sha256": "8a4366f4ab4adc2ccdcc61d9c8abd28cf3cee641c47da1e4fdced74f0991c216",
+   "base_files_sha256": "69b9e60a9e4e2be568796c95f008736409046869f9ec9fc4c439e9289c21a4af",
+   "owned": "main.lobster",
+   "family": "corpus",
+   "catalog": "heavy"
   },
   {
    "card": "corpus/lobster2/codecontests-1114-a-got-any-grapes-lobster",
@@ -7952,6 +7978,19 @@
    "cases_sha256": "e2a811cf9a2bb1c3b523cac06bf2f3ab4b19fd37079c6144986311a7c6f435c1",
    "pinned_cases_sha256": "e2a811cf9a2bb1c3b523cac06bf2f3ab4b19fd37079c6144986311a7c6f435c1",
    "base_files_sha256": "19ef8e384396e0e1fa447be1e50d799f3d9feaa96e556d946e9ac919ce3d777a",
+   "owned": "main.star",
+   "family": "corpus",
+   "catalog": "heavy"
+  },
+  {
+   "card": "corpus/starlark/codecontests-714-e-sonya-and-problem-wihtout-a-legend-starlark",
+   "slot": "codecontests-714-e-sonya-and-problem-wihtout-a-legend-starlark",
+   "base": "52dae263d43da2fdebee85eaf2c0f102b69163dd",
+   "revision": 1,
+   "brief_sha256": "2b22f9a2aa858d5eda62605c0aa8d523d2c7580e4d6f9f199f7d6a9f8c53b9a2",
+   "cases_sha256": "334670311448a7bc23302b6116ba790b8139131327b019afa2d2d1b58c7fc8f8",
+   "pinned_cases_sha256": "334670311448a7bc23302b6116ba790b8139131327b019afa2d2d1b58c7fc8f8",
+   "base_files_sha256": "b14518b05667ff2238423ce2f3c106ad2be807271179362f9166628fb51dcf1d",
    "owned": "main.star",
    "family": "corpus",
    "catalog": "heavy"

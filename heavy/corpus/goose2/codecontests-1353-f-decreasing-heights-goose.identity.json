@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1353-f-decreasing-heights"
+ ],
+ "identity": "card-identity/1",
+ "language": "goose",
+ "port_of": null,
+ "problem_key": "codeforces:1353F",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1353-f-decreasing-heights"
+ ]
+}
