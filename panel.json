@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-flash1000",
- "digest": "15d4f0592a3795b36e3f767d3f282c66759ddb83cd3a1393efab24090f8149cd",
- "version": "flash1000",
+ "panel": "sprint-bench-panel-flash-pro-candidates",
+ "digest": "664bd565370412f17c300ff606d701ec2aebaa855790593120d22ec46ba74f65",
+ "version": "flash-pro-candidates",
  "scoring_sha256": "2a991dd91864fd13cd410087f4c20d4bc1b98596f6afc2e6acfe95df6b7bd69b",
  "cards": [
   {
@@ -610,6 +610,19 @@
    "owned": "main.c",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/c2/codecontests-931-a-friends-meeting-c",
+   "slot": "codecontests-931-a-friends-meeting-c",
+   "base": "cfa883201a3c7d7a58fffb7fdb2d6947b34db8a4",
+   "revision": 1,
+   "brief_sha256": "51f0e7cff8874889bb15deaa6284ff86bf90ce57339458c76d0b05d8554091a0",
+   "cases_sha256": "206bbe51db65e9c749d9906dcf58587b4bdda664e29f0bf725e49555215b0609",
+   "pinned_cases_sha256": "206bbe51db65e9c749d9906dcf58587b4bdda664e29f0bf725e49555215b0609",
+   "base_files_sha256": "1cec4ced9c0a15f92709ce6c6bb45a2d751c7a6253c486327966801aad94d07d",
+   "owned": "main.c",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/c2/codecontests-990-a-commentary-boxes-c",
@@ -19917,7 +19930,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-flash-pro-candidates",
-  "digest": "733b88bc9d0f55f49e69a0a8032dc5ede27ad94f5b1fb9462ed1b7594a56f22f"
+  "panel": "sprint-bench-panel-flash1000",
+  "digest": "15d4f0592a3795b36e3f767d3f282c66759ddb83cd3a1393efab24090f8149cd"
  }
 }
