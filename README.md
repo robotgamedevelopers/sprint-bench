@@ -9,6 +9,6 @@
 | [Heavy](https://github.com/robotgamedevelopers/sprint-bench/tree/stella/flash-pro-1000/heavy/) | Tasks that MiniMax M4, Opus, Sol and Neon all solve. |
 | [Frontier](https://github.com/robotgamedevelopers/sprint-bench/tree/stella/flash-pro-1000/frontier/) | Tasks that Fable, Astra and Carbon all solve. |
 
-Rules: First attempt only. Medium effort if not otherwise specified.
+Rules: First attempt only. Medium effort unless otherwise specified.
 
 We are working hard to verify all cards. Here are [results so far](docs/RESULTS.md).
