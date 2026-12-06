@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "b750e2fb34caaf8946f25b0ab52f1bdccdd143ad2597df840d4d449a493aa5f6",
- "version": "flash-pro-candidates",
+ "panel": "sprint-bench-panel-flash1000",
+ "digest": "7346082bd6f69cdc87aec51542d55e4f349682e371c930ec7dfb335b6f8cc2db",
+ "version": "flash1000",
  "scoring_sha256": "8c8ec58014872cb5fc9ed0ef4923b0b64a8506bbb4905050d860b345c84bce32",
  "cards": [
   {
@@ -1665,6 +1665,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/csharp2/codecontests-1091-a-new-year-and-the-christmas-ornament-csharp",
+   "slot": "codecontests-1091-a-new-year-and-the-christmas-ornament-csharp",
+   "base": "1397e90efaced337ff2e791a2c7dcc35131707a4",
+   "revision": 1,
+   "brief_sha256": "d368b9caf3711bd4a43a0a90de3830f80862513df3033d1b402ee67f2edf7ebd",
+   "cases_sha256": "c912c042381eb7db6db291e15d088af8d7c82e45874f075969fdd4900d21ad96",
+   "pinned_cases_sha256": "c912c042381eb7db6db291e15d088af8d7c82e45874f075969fdd4900d21ad96",
+   "base_files_sha256": "c67e124ecf81ab2678da039fe44ec63c457e0c87619834aa64b8df8a5bbec2fa",
+   "owned": "Program.cs",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
    "card": "corpus/csharp2/codecontests-1131-a-sea-battle-csharp",
    "slot": "codecontests-1131-a-sea-battle-csharp",
    "base": "3ec9d57d3cf8e24eae697f0700dd7967093d93ab",
@@ -1938,6 +1951,32 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/csharp2/codecontests-476-a-dreamoon-and-stairs-csharp",
+   "slot": "codecontests-476-a-dreamoon-and-stairs-csharp",
+   "base": "359e3e0e35e824404f3286d0ef1c1ebc1f3377b4",
+   "revision": 1,
+   "brief_sha256": "d97f0dc80445c99c407d0addea1775fcc3ccd0c3fa551670eebb3f2cc835210b",
+   "cases_sha256": "f87989761da576db2260c4560595d0fe95a5dd40bd363b8bc98e8f8d06c0a299",
+   "pinned_cases_sha256": "f87989761da576db2260c4560595d0fe95a5dd40bd363b8bc98e8f8d06c0a299",
+   "base_files_sha256": "f3c2aab4d63dc77e5a62be31d2503ac89bbedb90168ca057ecfd29598bc57ca8",
+   "owned": "Program.cs",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
+   "card": "corpus/csharp2/codecontests-479-a-expression-csharp",
+   "slot": "codecontests-479-a-expression-csharp",
+   "base": "3e3bbd6afdffd87e3e874810ac1b552587b28f1e",
+   "revision": 1,
+   "brief_sha256": "4deb553694572cff179e607bff875e057b935feea280f69f1cccb4fa4def133f",
+   "cases_sha256": "aa41db34778479bea23c27f78a0d57047ccfaf97ff00eab97c45d4b32171db36",
+   "pinned_cases_sha256": "aa41db34778479bea23c27f78a0d57047ccfaf97ff00eab97c45d4b32171db36",
+   "base_files_sha256": "b537b5754d111ed9b753b36b92fa0e3561ad5e1a38b9bda5606cd44e33abf83f",
+   "owned": "Program.cs",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
    "card": "corpus/csharp2/codecontests-50-a-domino-piling-csharp",
    "slot": "codecontests-50-a-domino-piling-csharp",
    "base": "0600de8778b7b65e9ef618a728a5c3db7128917b",
@@ -1972,6 +2011,19 @@
    "cases_sha256": "475bee1dd928afbe677a65b17ee0f90cb41ea921f9e4702330fbf8efeb57ac43",
    "pinned_cases_sha256": "475bee1dd928afbe677a65b17ee0f90cb41ea921f9e4702330fbf8efeb57ac43",
    "base_files_sha256": "deddeda0b9f1015c2869dd69313776a8eaad3d371721a062aa8d547defcde370",
+   "owned": "Program.cs",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
+   "card": "corpus/csharp2/codecontests-617-a-elephant-csharp",
+   "slot": "codecontests-617-a-elephant-csharp",
+   "base": "848717534f96c7e2e606a77758345329aa63b8d8",
+   "revision": 1,
+   "brief_sha256": "d62b33553e7c6c3c4fe5a9806708a1b853bc0d7c2a743891e636b3a72e314f7f",
+   "cases_sha256": "4aa57e97072107569301af47fd94a8874d2278e651ffe65d0f1f830b17c22923",
+   "pinned_cases_sha256": "4aa57e97072107569301af47fd94a8874d2278e651ffe65d0f1f830b17c22923",
+   "base_files_sha256": "3f040e1cc0f5b07c1d334abe2c5b5597d7e0a2c00b34c592ab0461a8caaa76a9",
    "owned": "Program.cs",
    "family": "corpus",
    "catalog": "flash"
@@ -11623,6 +11675,32 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/odin/codecontests-476-a-dreamoon-and-stairs-odin",
+   "slot": "codecontests-476-a-dreamoon-and-stairs-odin",
+   "base": "04205652475e116131da28549c84f9370405979e",
+   "revision": 1,
+   "brief_sha256": "03edcb2ce4960da8f1c076a6c9ebbaf78db5526d790f6d982b4714d4eea22a09",
+   "cases_sha256": "f931e09c32c7aba0c1238f6a42d37915333a3caf631eb55c529b6298da27f359",
+   "pinned_cases_sha256": "f931e09c32c7aba0c1238f6a42d37915333a3caf631eb55c529b6298da27f359",
+   "base_files_sha256": "35c81dfe3052056fd9c9543c3afcad0b0eeef5770ff107eef5871a2eb4015723",
+   "owned": "main/main.odin",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
+   "card": "corpus/odin/codecontests-479-a-expression-odin",
+   "slot": "codecontests-479-a-expression-odin",
+   "base": "96612ff65cfbcbcdd39042bce357d814a3ce9a3f",
+   "revision": 1,
+   "brief_sha256": "9f524a392f72bb83a196e3808220f864501f440d96c801e5c95e6477cb4e6b3f",
+   "cases_sha256": "ae9a6e7579df28ec64d9a145648ce2dd192647f2f215ae642f6d5c58aa790864",
+   "pinned_cases_sha256": "ae9a6e7579df28ec64d9a145648ce2dd192647f2f215ae642f6d5c58aa790864",
+   "base_files_sha256": "278c31c8da6946422bda1bc00b44c583323998404ad943251826c16794122a28",
+   "owned": "main/main.odin",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
    "card": "corpus/odin/codecontests-50-a-domino-piling-odin",
    "slot": "codecontests-50-a-domino-piling-odin",
    "base": "0f8f21173e715c63686b8bc1e49f2373537bbeaf",
@@ -11657,6 +11735,19 @@
    "cases_sha256": "fc7f19059d5010639d20169737b30f47e2ffea9325f8b2a8cb7c5ef95cd9d9d9",
    "pinned_cases_sha256": "fc7f19059d5010639d20169737b30f47e2ffea9325f8b2a8cb7c5ef95cd9d9d9",
    "base_files_sha256": "28909e287f8ff9792baef089cabafb604f3da19f6e5d1b2fd1cc23e81119b676",
+   "owned": "main/main.odin",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
+   "card": "corpus/odin/codecontests-617-a-elephant-odin",
+   "slot": "codecontests-617-a-elephant-odin",
+   "base": "487a3cbb836b359367a6adb29e4f72a8352d67d1",
+   "revision": 1,
+   "brief_sha256": "4393cfaab2e41b9cd1fcfd5ddece5904d1edc41aea0027611c71ea417d958ada",
+   "cases_sha256": "a9e2adad83e22ad2b5612c772b2eafb7c2c115691fc0773999fdab3eb0dede36",
+   "pinned_cases_sha256": "a9e2adad83e22ad2b5612c772b2eafb7c2c115691fc0773999fdab3eb0dede36",
+   "base_files_sha256": "75f8a9ac5404f035848b8d998de451ec1854f0c0fdfa16d6e3cf2e3ff35da40e",
    "owned": "main/main.odin",
    "family": "corpus",
    "catalog": "flash"
@@ -13157,6 +13248,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/rust2/codecontests-1328-a-divisibility-problem-rust",
+   "slot": "codecontests-1328-a-divisibility-problem-rust",
+   "base": "13d0e607746cadc6b28bf486dd3450c45b18c245",
+   "revision": 1,
+   "brief_sha256": "2848b4b16c332ad7eb5212106c060546c64b99850db78297661a1ebe5ffb0e8b",
+   "cases_sha256": "f44a028e84aa60637297922b940bf4bc828c1bb350188eaa41455a301959f029",
+   "pinned_cases_sha256": "f44a028e84aa60637297922b940bf4bc828c1bb350188eaa41455a301959f029",
+   "base_files_sha256": "1c1b8f3fb49fb679fc28db5d42d8b7618dd6dd40a4b7f98880014b4fd471ef1d",
+   "owned": "main.rs",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
    "card": "corpus/rust2/codecontests-1335-a-candies-and-two-sisters-rust",
    "slot": "codecontests-1335-a-candies-and-two-sisters-rust",
    "base": "254e7d2b59eb2fb630ed59bd64b9dbeee9e9e8c1",
@@ -13477,6 +13581,19 @@
    "cases_sha256": "b5c1a3fa8184302150f6616b9bd41e175924a5efc239eb0230dc2fa38ca1db19",
    "pinned_cases_sha256": "b5c1a3fa8184302150f6616b9bd41e175924a5efc239eb0230dc2fa38ca1db19",
    "base_files_sha256": "449dc322135e29955c8a98d9dc5167d1b9ecc09fbd44d696867c44c6f7bcd3c0",
+   "owned": "main.rs",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
+   "card": "corpus/rust2/codecontests-476-a-dreamoon-and-stairs-rust",
+   "slot": "codecontests-476-a-dreamoon-and-stairs-rust",
+   "base": "ca73bfe5f1365768299da4ee73ac27c81ded54af",
+   "revision": 1,
+   "brief_sha256": "1ebd94f192c34fd1b6a50497d39dd864b9377020c49a788813034bd36c3fe62a",
+   "cases_sha256": "d349b7897f7fbf43ee7826b0f1e8ba14a5ead9209003a3afb89cd8912795460a",
+   "pinned_cases_sha256": "d349b7897f7fbf43ee7826b0f1e8ba14a5ead9209003a3afb89cd8912795460a",
+   "base_files_sha256": "ea1e273a6c64c81fe1ecfa78d2e72b3eca06dd55315d8e99f0878156d47ae64d",
    "owned": "main.rs",
    "family": "corpus",
    "catalog": "flash"
@@ -15640,6 +15757,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/starlark/mbpp-557-starlark",
+   "slot": "mbpp-557-starlark",
+   "base": "dd68f1cb66d5161cdf6983cf78d136a69bdb0774",
+   "revision": 1,
+   "brief_sha256": "f96e1ce8cc0aaa17ceaf946d72edf523cfcb2aace06dace49f99375f0d528d32",
+   "cases_sha256": "236bba224b013e4369ba5b3e5f598218918581da66409ddbb634b55c05eeaf57",
+   "pinned_cases_sha256": "236bba224b013e4369ba5b3e5f598218918581da66409ddbb634b55c05eeaf57",
+   "base_files_sha256": "08c7c344c1e0f7871c48e56b0b7baf22856723363cc4e11fdfce1d2ee7e0d18c",
+   "owned": "solution.star",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
    "card": "corpus/starlark/mbpp-56-starlark",
    "slot": "mbpp-56-starlark",
    "base": "cbd37ca1b9b7c6d6bb151f59567bdfb8af0137b1",
@@ -15661,6 +15791,45 @@
    "cases_sha256": "48ad53fcf4d0aa119302bb0f8a630b03d14d2a02517205b23d2ef7f93dbac1e1",
    "pinned_cases_sha256": "48ad53fcf4d0aa119302bb0f8a630b03d14d2a02517205b23d2ef7f93dbac1e1",
    "base_files_sha256": "93f9ad68e78eaa55b712b615a678926f25072bb328b3a6b1097a072d39ae7c45",
+   "owned": "solution.star",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
+   "card": "corpus/starlark/mbpp-586-starlark",
+   "slot": "mbpp-586-starlark",
+   "base": "17b8d153969245ba215ab85dbb7f34e37b9836c4",
+   "revision": 1,
+   "brief_sha256": "4c952713e71d958e7eaeda593c1e16a20f7f63ae14c423a7fa89cc33e8203e03",
+   "cases_sha256": "371bef9f694486fa539ac225cdad23b0d0d3371c9a31f8670863a35f3d59147e",
+   "pinned_cases_sha256": "371bef9f694486fa539ac225cdad23b0d0d3371c9a31f8670863a35f3d59147e",
+   "base_files_sha256": "bb915b5f1c7e4ebfa378381be5490478d8777c7f927efd0be27f27e06ea1c6dc",
+   "owned": "solution.star",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
+   "card": "corpus/starlark/mbpp-606-starlark",
+   "slot": "mbpp-606-starlark",
+   "base": "3933dd722f725f2e16909352055cda9bd50929f5",
+   "revision": 1,
+   "brief_sha256": "02f0d186b4fa56da2c4cf82ecf80dd7b59d26056f8280aed61e9940d514d98e6",
+   "cases_sha256": "25c9587c6fcc8a847993936c344088f4b3a42181455f34c2592fec80f9d870c4",
+   "pinned_cases_sha256": "25c9587c6fcc8a847993936c344088f4b3a42181455f34c2592fec80f9d870c4",
+   "base_files_sha256": "20049d9031eeda1dbc2d402dfb1964334ad2f2ecbd9357dbc9c00214a63d158e",
+   "owned": "solution.star",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
+   "card": "corpus/starlark/mbpp-614-starlark",
+   "slot": "mbpp-614-starlark",
+   "base": "8ef028f0dda5019083ddf45af5c7deb08be2d565",
+   "revision": 1,
+   "brief_sha256": "90bda2561c9e80467bc6a7260bd8d461a416515bf8d8897f2f13392321927779",
+   "cases_sha256": "aa1c8c2fc4b5a461e00d4fac2378dbb7877d900b038bacb3b61f4dc3752c3d80",
+   "pinned_cases_sha256": "aa1c8c2fc4b5a461e00d4fac2378dbb7877d900b038bacb3b61f4dc3752c3d80",
+   "base_files_sha256": "6158c12b866bc5ad61d1a95605f7b89faa4bb698acecef5d9c2af688b3b0b8ef",
    "owned": "solution.star",
    "family": "corpus",
    "catalog": "flash"
@@ -15727,6 +15896,19 @@
    "pinned_cases_sha256": "686f6e266aed7923049521179f036919790147d1ced9aa911a91ee21256f609e",
    "base_files_sha256": "da4c148b6c959664d61301bd40dd80029a1823bb320225959b4bc9aac078bb8a",
    "owned": "solution.star",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
+   "card": "corpus/zig/codecontests-1054-a-elevator-or-stairs-zig",
+   "slot": "codecontests-1054-a-elevator-or-stairs-zig",
+   "base": "b215763ad355caf4474c7d6a2e25914ea5bed224",
+   "revision": 1,
+   "brief_sha256": "ade32862b153b2d53f3708b835a7c392d72f224e560272919af9cbff1f103538",
+   "cases_sha256": "6b138586dd9965279de36e7e5c9e459ea9e2ef7ac440fec669866210ec458a79",
+   "pinned_cases_sha256": "6b138586dd9965279de36e7e5c9e459ea9e2ef7ac440fec669866210ec458a79",
+   "base_files_sha256": "24a56cebde504ef7906e0b97c0a88050312c23b33504184a3f3c764190be72b8",
+   "owned": "main.zig",
    "family": "corpus",
    "catalog": "flash"
   },
@@ -18084,7 +18266,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-flash1000",
-  "digest": "8dc9e4fe7009c12683d74faf23697a6810aa8c2b1a33312619473cfacae11f42"
+  "panel": "sprint-bench-panel-flash-pro-candidates",
+  "digest": "b750e2fb34caaf8946f25b0ab52f1bdccdd143ad2597df840d4d449a493aa5f6"
  }
 }
