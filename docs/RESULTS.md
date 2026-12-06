@@ -1,10 +1,16 @@
 # Card results
 
-A blank cell has no checked verdict for that run.
+Each table tracks candidates for its tier. Models get the brief, starter files and public tests. We check each solution against both public and held-back tests.
+
+- **Flash** — fast, easy cards that inky at low effort, DeepSeek v4.1 Flash, Haiku, Luna and Hydrogen all solve.
+- **Pro** — inky misses at low effort and at least four of six peers solve the card (DeepSeek v4.1 Flash, Haiku, Luna, Hydrogen, Terra and Sonnet).
+- **Heavy** — move a card here when DeepSeek v4.1 Flash fails and MiniMax M4 solves the same revision.
+
+✅ Pass · ❌ Fail · Blank means no checked result.
 
 ## Flash
 
-| Language | Card | inky | DeepSeek v4.1 Flash | Luna | Hydrogen | Haiku |
+| Language | Card | inky | DeepSeek | Luna | Hydrogen | Haiku |
 |---|---|:---:|:---:|:---:|:---:|:---:|
 | c | codecontests-1047-b-cover-points-c | ✅ |  |  |  |  |
 | c | codecontests-1107-b-digital-root-c | ✅ | ✅ |  |  |  |
@@ -1009,7 +1015,7 @@ A blank cell has no checked verdict for that run.
 
 ## Pro
 
-| Language | Card | inky | DeepSeek v4.1 Flash | Terra | Hydrogen | Sonnet | MiniMax M4 |
+| Language | Card | inky | DeepSeek | Terra | Hydrogen | Sonnet | M4 |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | c | codecontests-1010-e-store-c |  | ✅ |  |  |  |  |
 | c | codecontests-1019-e-raining-season-c |  | ✅ |  |  |  |  |
