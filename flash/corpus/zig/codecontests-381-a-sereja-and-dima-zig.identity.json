@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:381-a-sereja-and-dima"
+ ],
+ "identity": "card-identity/1",
+ "language": "zig",
+ "port_of": null,
+ "problem_key": "codeforces:381A",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/381-a-sereja-and-dima"
+ ]
+}

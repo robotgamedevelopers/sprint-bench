@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "733b88bc9d0f55f49e69a0a8032dc5ede27ad94f5b1fb9462ed1b7594a56f22f",
- "version": "flash-pro-candidates",
+ "panel": "sprint-bench-panel-flash1000",
+ "digest": "8087ca61cb50969a09ea5f188f403c92d86aaa74f7563483f9573770c360530e",
+ "version": "flash1000",
  "scoring_sha256": "2a991dd91864fd13cd410087f4c20d4bc1b98596f6afc2e6acfe95df6b7bd69b",
  "cards": [
   {
@@ -17265,6 +17265,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/zig/codecontests-112-a-petya-and-strings-zig",
+   "slot": "codecontests-112-a-petya-and-strings-zig",
+   "base": "4e95b094542141618f2932629a6bb7f12c60202a",
+   "revision": 1,
+   "brief_sha256": "adbba3048ce70ae7a7fb9470d273490bcd1b5f41560b0f76aae0a05cec51ad88",
+   "cases_sha256": "9a661d3ee2d745177983b407a871e086ac147cec5a3746f1f0aec307e3e99f6e",
+   "pinned_cases_sha256": "9a661d3ee2d745177983b407a871e086ac147cec5a3746f1f0aec307e3e99f6e",
+   "base_files_sha256": "dcd7937f119487604775e142461870014fbb4272752d36eb2c49e6ab98cc7273",
+   "owned": "main.zig",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
    "card": "corpus/zig/codecontests-1131-a-sea-battle-zig",
    "slot": "codecontests-1131-a-sea-battle-zig",
    "base": "b1c3268c280660ee9b7620d0ad1309f4c225b9f7",
@@ -17286,6 +17299,19 @@
    "cases_sha256": "29e1a90a933bd96e50a17996eabb6eb6b5b4b91db56eb1dc58ad31113537ecfb",
    "pinned_cases_sha256": "29e1a90a933bd96e50a17996eabb6eb6b5b4b91db56eb1dc58ad31113537ecfb",
    "base_files_sha256": "153ea4021beccbf73ece8f686e2d882676c4b2fb7dea82e9d51e39dcf98a3884",
+   "owned": "main.zig",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
+   "card": "corpus/zig/codecontests-1167-a-telephone-number-zig",
+   "slot": "codecontests-1167-a-telephone-number-zig",
+   "base": "06ce28758012abf45469842d0f8104e025062756",
+   "revision": 1,
+   "brief_sha256": "08c609d50d7e5ba98177e9135aa5aec78d7b2706c5ab80184ba48af731d17877",
+   "cases_sha256": "3238480f1948cef308bfa07aaeeda4a4c2e660d6072c19b609c2891bc20c0da6",
+   "pinned_cases_sha256": "3238480f1948cef308bfa07aaeeda4a4c2e660d6072c19b609c2891bc20c0da6",
+   "base_files_sha256": "505e0d0515221b431f952305617317db62214d089ab9736fd0494e46a162cc2c",
    "owned": "main.zig",
    "family": "corpus",
    "catalog": "flash"
@@ -17343,6 +17369,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/zig/codecontests-1271-a-suits-zig",
+   "slot": "codecontests-1271-a-suits-zig",
+   "base": "1212d9449b854da6eb91f676956739713e0bc914",
+   "revision": 1,
+   "brief_sha256": "3f2c1e3cd60429bcf2e9671bc2a516eb6d6fd46949366a7c9bca474b3d98e6d5",
+   "cases_sha256": "55ae291f94db0637b66e24e07e5d8edaa079676e44cf4d16d9fa31d8cdfcfd5b",
+   "pinned_cases_sha256": "55ae291f94db0637b66e24e07e5d8edaa079676e44cf4d16d9fa31d8cdfcfd5b",
+   "base_files_sha256": "bcad476eba2c1912f9dec592d863980a84858988a44dcfe95dd476edd7dc48b6",
+   "owned": "main.zig",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
    "card": "corpus/zig/codecontests-13-e-holes-zig",
    "slot": "codecontests-13-e-holes-zig",
    "base": "475e39a2397eb41b3a9c04cac7b68a12a8c76f92",
@@ -17377,6 +17416,19 @@
    "cases_sha256": "1ffa8d5fb38ee27256c2f0257dc54d71db431ad07530d13af16c4c08c5f75e3b",
    "pinned_cases_sha256": "1ffa8d5fb38ee27256c2f0257dc54d71db431ad07530d13af16c4c08c5f75e3b",
    "base_files_sha256": "35a60e65baf98a1bb1b2a8ee3f50d7ac74f5e85d8821e12c31d4f97fd53d1211",
+   "owned": "main.zig",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
+   "card": "corpus/zig/codecontests-1445-b-elimination-zig",
+   "slot": "codecontests-1445-b-elimination-zig",
+   "base": "4ce951d3cb82874ec0173bec51f83611af74dc0a",
+   "revision": 1,
+   "brief_sha256": "6e38ae068ff888e896ddc42e473097da791068490f5b8bc7810dd1548034fe67",
+   "cases_sha256": "10d897fde100e662004bddff631886be5b4526fdffaf1e6cc9bd0c3f4292713a",
+   "pinned_cases_sha256": "10d897fde100e662004bddff631886be5b4526fdffaf1e6cc9bd0c3f4292713a",
+   "base_files_sha256": "caf3631fc51f2064bf7a76fcb195b0610e3d3883395d26f4dbdab5dba22e87df",
    "owned": "main.zig",
    "family": "corpus",
    "catalog": "flash"
@@ -17429,6 +17481,19 @@
    "cases_sha256": "c20e4341e5a488cd21da97101bc41f4f9c356891aa557d29b2c7f0abdb320c34",
    "pinned_cases_sha256": "c20e4341e5a488cd21da97101bc41f4f9c356891aa557d29b2c7f0abdb320c34",
    "base_files_sha256": "b5cac246b9ebb10c27d641ae38de87d89d4953f617745c3af9dfdbf557bbe616",
+   "owned": "main.zig",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
+   "card": "corpus/zig/codecontests-1525-b-permutation-sort-zig",
+   "slot": "codecontests-1525-b-permutation-sort-zig",
+   "base": "4d53b0dc3f067319f865eb739cd25d5755c1faf7",
+   "revision": 1,
+   "brief_sha256": "f217c76ad01132efb608462c564822e08a9a77fb9c011224dee2184eba80127b",
+   "cases_sha256": "d8460a8b8276662bc206d35216877c96d4f3e12b6e3372291e3a4b11255650f6",
+   "pinned_cases_sha256": "d8460a8b8276662bc206d35216877c96d4f3e12b6e3372291e3a4b11255650f6",
+   "base_files_sha256": "75f82a5f56e7e6a4fc85d162436759a002f1b44c8ebd32aff00e7901028f6c49",
    "owned": "main.zig",
    "family": "corpus",
    "catalog": "flash"
@@ -17525,6 +17590,32 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/zig/codecontests-381-a-sereja-and-dima-zig",
+   "slot": "codecontests-381-a-sereja-and-dima-zig",
+   "base": "2843dbdfe5a79cc96f1d8d8a7934b7d9522b453b",
+   "revision": 1,
+   "brief_sha256": "ab9ba4bd13d40bda9196aa85e093c213f327617ed2cf6c08ae69bbf3f0c42ece",
+   "cases_sha256": "0b0ff5b794aa765137e49a90bbe4a3ec5fcbdde7bfde61cbda0917da2b2f6ff0",
+   "pinned_cases_sha256": "0b0ff5b794aa765137e49a90bbe4a3ec5fcbdde7bfde61cbda0917da2b2f6ff0",
+   "base_files_sha256": "060e59f11961537cd1805bbabaf0f7693bd2677a93d61a192588f5def31f4f34",
+   "owned": "main.zig",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
+   "card": "corpus/zig/codecontests-386-a-second-price-auction-zig",
+   "slot": "codecontests-386-a-second-price-auction-zig",
+   "base": "591a49d5733b7dfb8de599af7e8a0f7ef8171b06",
+   "revision": 1,
+   "brief_sha256": "2c75c25badfc3cd21c6a9d991b5db04de9e9a324feaa175b73eba18f03aaf2b9",
+   "cases_sha256": "09c1ab3fe581d080f98d7e7f55d3d59a189191662a89d3287659e81e2b0d86a2",
+   "pinned_cases_sha256": "09c1ab3fe581d080f98d7e7f55d3d59a189191662a89d3287659e81e2b0d86a2",
+   "base_files_sha256": "5c0671c7973c7e83ef853d3ab7cb386aba9c86ab9e5efd97235b0ce4e0f511c6",
+   "owned": "main.zig",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
    "card": "corpus/zig/codecontests-4-a-watermelon-zig",
    "slot": "codecontests-4-a-watermelon-zig",
    "base": "2a82189ae6cfd8ea7f2ddbbee16d3875c129c3da",
@@ -17546,6 +17637,19 @@
    "cases_sha256": "3bb713b91d3e30c5f6a5681a44d8661c4ad90e22e5127019676b31e4558453ff",
    "pinned_cases_sha256": "3bb713b91d3e30c5f6a5681a44d8661c4ad90e22e5127019676b31e4558453ff",
    "base_files_sha256": "01c89d4877771ac592315624df72826c6b05e9dbbc2747b30d9e10afb3f8073f",
+   "owned": "main.zig",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
+   "card": "corpus/zig/codecontests-463-b-caisa-and-pylons-zig",
+   "slot": "codecontests-463-b-caisa-and-pylons-zig",
+   "base": "4b4edd267cf4898db706b804ba12434b1e5bab5b",
+   "revision": 1,
+   "brief_sha256": "647e1e090b24f18c37b274c950611700f52d035b4ee12af0e7ac3557f5217317",
+   "cases_sha256": "3ddf4c2e7600155040dc6dabdd8301b20dad2f0ea7a5f2f2a973bc5f2249c180",
+   "pinned_cases_sha256": "3ddf4c2e7600155040dc6dabdd8301b20dad2f0ea7a5f2f2a973bc5f2249c180",
+   "base_files_sha256": "1c7c1d2f72b739a8ee41f57adbbf7ef2305d8a777618986c53933f7f7e65a9df",
    "owned": "main.zig",
    "family": "corpus",
    "catalog": "flash"
@@ -17663,6 +17767,32 @@
    "cases_sha256": "b037846e35dd2e200d1861ff21ab231291376e354a4b1503404c59852c463316",
    "pinned_cases_sha256": "b037846e35dd2e200d1861ff21ab231291376e354a4b1503404c59852c463316",
    "base_files_sha256": "a0dba37e0976e48cfa0841485ee39059cf326057f8252f48cc05c8ba51a9c361",
+   "owned": "main.zig",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
+   "card": "corpus/zig/codecontests-743-a-vladik-and-flights-zig",
+   "slot": "codecontests-743-a-vladik-and-flights-zig",
+   "base": "6aabfb1e994ddb98977eedb4828e627167ab5ad9",
+   "revision": 1,
+   "brief_sha256": "fe524d5c36586cf1d3a49e2e7c9767eea212188890f4308c6e7e147e5c56d586",
+   "cases_sha256": "e1e859b2869a64cc2c4e650f372af6e1f2e698cb10ff656418e273af53e44c6b",
+   "pinned_cases_sha256": "e1e859b2869a64cc2c4e650f372af6e1f2e698cb10ff656418e273af53e44c6b",
+   "base_files_sha256": "1da91d402a4a4e324c34665b38cb3ff695a8df6e8059b25bd8e44d123dde8bb3",
+   "owned": "main.zig",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
+   "card": "corpus/zig/codecontests-799-a-carrot-cakes-zig",
+   "slot": "codecontests-799-a-carrot-cakes-zig",
+   "base": "bb71fa55d323c89a98c1c271bcd5fb29c062ebfe",
+   "revision": 1,
+   "brief_sha256": "c564546a6f4d121240616c600f0e7a25113d45baab671268dcb547a0407b29e7",
+   "cases_sha256": "dff36434a1be578f5523712509d12b8055cbddc80f6115bd650586ad2f652c4e",
+   "pinned_cases_sha256": "dff36434a1be578f5523712509d12b8055cbddc80f6115bd650586ad2f652c4e",
+   "base_files_sha256": "f37752a7d4e4bb4c3b7aa246b116630a455fa9bb29234a0742815628353c114b",
    "owned": "main.zig",
    "family": "corpus",
    "catalog": "flash"
@@ -19761,7 +19891,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-flash1000",
-  "digest": "6f9a51cdea8f8b659f81ae8b74b0de3d1ec51cd40cc3f20f091dd86dcc721358"
+  "panel": "sprint-bench-panel-flash-pro-candidates",
+  "digest": "733b88bc9d0f55f49e69a0a8032dc5ede27ad94f5b1fb9462ed1b7594a56f22f"
  }
 }
