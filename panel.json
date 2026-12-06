@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "6019f50f0533b01a9b5d0061c608caaca4898c83e4291a05d696326eb07769c2",
+ "digest": "bdeedef368971c564067dba4fab6e69a4ffcea95dbedd81b986b9da226324698",
  "version": "flash-pro-candidates",
  "scoring_sha256": "132ac046d3b707c73ba1c538e464632d23111587026e4ccea58c17a54e163daa",
  "cards": [
@@ -10294,7 +10294,7 @@
    "base_files_sha256": "e4fd029b2c2fae3cb1a3dd1233cfe0b431244f3f1809d98f110791943cb4a4cb",
    "owned": "Solution.java",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/java2/humaneval-159-java",

@@ -9,7 +9,7 @@ base_files_sha256: e4fd029b2c2fae3cb1a3dd1233cfe0b431244f3f1809d98f110791943cb4a
 cases_sha256: f4ddfa49047f7b24100003482d41a5eed623166caa8b8b26f61a4748c3bb2cf4
 owned: Solution.java
 licence: Apache-2.0 AND MIT
-notice: extra/corpus/java2/humaneval-157-java.base/NOTICE.md
+notice: flash/corpus/java2/humaneval-157-java.base/NOTICE.md
 ---
 tier: flash
 PATHS: Solution.java
