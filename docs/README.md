@@ -4,6 +4,8 @@ Proven trial cards and scoring for testing coding work. This is the full
 guide; the top-level [README](../README.md) is the short version.
 
 
+[Per-card model results](RESULTS.md)
+
 ## Get the cards
 
 The tiered cards and runner are on the [tier branch](https://github.com/robotgamedevelopers/sprint-bench/tree/stella/flash-pro-1000). To get them in a fresh checkout:
