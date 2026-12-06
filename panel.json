@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "c401b9b31177154845c29b3d81910bde36ef2e907d9a624e2f0a147b4e22570d",
+ "digest": "f7ff4de313ef8428e73b5a16b590fad7655c83eb5077992b6b49f48706cf4173",
  "version": "tier500",
  "scoring_sha256": "b2b0b3dc42f5ba4a409759f7c795de8b518ba309b20f521df0df95b4b1514997",
  "cards": [
@@ -3782,6 +3782,19 @@
    "owned": "main.py",
    "family": "corpus",
    "catalog": "extra"
+  },
+  {
+   "card": "corpus/python2/cf-1154f-python",
+   "slot": "cf-1154f-python",
+   "base": "346ac65a0b221510e8a8d572b057f12cc2da1d7b",
+   "revision": 1,
+   "brief_sha256": "6520e4d411ce4799838bb132348313e110bdb4795f3906de9e92f8aa59b02d9f",
+   "cases_sha256": "c9f02cdd244cff9dbbab7e67667126df90199c072451dd58579330113d5ede94",
+   "pinned_cases_sha256": "c9f02cdd244cff9dbbab7e67667126df90199c072451dd58579330113d5ede94",
+   "base_files_sha256": "bac6c93e00b7a8eeaabec60a609471ed7d79cefdde4176cdceb2a85f9d080915",
+   "owned": "1154f.py",
+   "family": "corpus",
+   "catalog": "heavy"
   },
   {
    "card": "corpus/python2/codecontests-1131-a-sea-battle-python",
