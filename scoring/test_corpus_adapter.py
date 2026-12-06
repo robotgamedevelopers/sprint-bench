@@ -6,6 +6,8 @@ Run: python3 -m unittest discover scoring -p 'test_corpus*'
 """
 import json
 import os
+import select
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -17,6 +19,35 @@ sys.path.insert(0, str(Path(__file__).parents[1]))
 import corpus_adapter as C  # noqa: E402
 import run_card  # noqa: E402
 import bench  # noqa: E402
+
+
+class LobsterOutputTest(unittest.TestCase):
+    def test_waits_for_output_converter_and_preserves_native_exit(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            driver = root / "tests/lobster_results.py"
+            driver.parent.mkdir()
+            driver.write_text(
+                "import os, sys\n"
+                "parent = os.getpid()\n"
+                "if os.fork(): os._exit(7)\n"
+                "while os.getppid() == parent: os.sched_yield()\n"
+                "print('ready', file=sys.stderr, flush=True)\n"
+                "sys.stdin.readline()\n"
+                "print('@@case final 42')\n"
+            )
+            with mock.patch.object(C, "walled", side_effect=lambda argv, *args, **kwargs: argv):
+                spec = C.judged_spec({"language": "lobster", "run": ["python3", "-IB", "tests/lobster_results.py"]},
+                                     root, {}, None, None)
+            with subprocess.Popen(spec["run"], cwd=root, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
+                                  stderr=subprocess.PIPE) as process:
+                try:
+                    self.assertTrue(select.select([process.stderr], [], [], 5)[0], "converter did not start")
+                    self.assertEqual(process.stderr.readline(), b"ready\n")
+                    self.assertIsNone(process.poll(), "the wall would exit while its output converter is alive")
+                finally:
+                    output, _ = process.communicate(input=b"continue\n", timeout=5)
+                self.assertEqual((output, process.returncode), (b"@@case final 42\n", 7))
 
 DRIVER = """import json, os, sys
 sys.path.insert(0, os.getcwd())

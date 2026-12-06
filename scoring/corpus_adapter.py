@@ -64,6 +64,20 @@ with tempfile.NamedTemporaryFile(suffix=".moo", delete=False) as script:
 os.execlp("moo", "moo", script.name)
 """
 
+# The pinned Lobster adapter forks an output converter, then its parent becomes
+# the native process. Keep the wall's main process alive until the converter
+# closes stdout, including when the native process has already exited.
+LOBSTER_OUTPUT_DRIVER = """
+import shutil
+import subprocess
+import sys
+
+with subprocess.Popen(sys.argv[1:], stdout=subprocess.PIPE) as program:
+    shutil.copyfileobj(program.stdout, sys.stdout.buffer)
+    sys.stdout.buffer.flush()
+raise SystemExit(program.returncode)
+"""
+
 
 def sha(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
@@ -173,6 +187,8 @@ def judged_spec(spec: dict, tree: Path, wall_env: dict, identity, protected) -> 
             raise ValueError("unexpected command for Moo vararg transport")
         out.pop("stdin_via")
         command = ["/usr/bin/python3", "-I", "-B", "-c", MOO_VARARG_DRIVER]
+    elif spec.get("language") == "lobster" and command == ["python3", "-IB", "tests/lobster_results.py"]:
+        command = ["/usr/bin/python3", "-I", "-B", "-c", LOBSTER_OUTPUT_DRIVER, *command]
     out["run"] = walled(command, tree, env, wall_env, identity, protected)
     out["toolchain"] = [dict(t, cmd=walled(t["cmd"], tree, env, wall_env, identity, protected, announce_ready=False))
                         for t in spec.get("toolchain", [])]
