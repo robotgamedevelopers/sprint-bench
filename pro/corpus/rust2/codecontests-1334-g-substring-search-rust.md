@@ -3,10 +3,10 @@ family: corpus
 slot: codecontests-1334-g-substring-search-rust
 language: rust2
 corpus_language: rust
-revision: 1
+revision: 2
 base: 0f23e066a8a87014b515d095cfa2e7220ba37e79
 base_files_sha256: a96e72825130e573567d07f7dcc9b557172d4c4db2cfda38e7ef1296bf0e2f59
-cases_sha256: cf4ee2b55661f1693876c1b99cbd4d78458ae1205832c515e99a4b6bfec429b0
+cases_sha256: d707be6d2b228887110903ec58077f0aa3401a46a1ccd6d11d1ef1c6ebb7c1dd
 owned: main.rs
 licence: CC-BY-4.0
 notice: pro/corpus/rust2/codecontests-1334-g-substring-search-rust.base/NOTICE.md

@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "8f4def3ba9afcedce589ec93c94852d6afeb152032cd3aa30c5efa9e36e79e3f",
+ "digest": "a9cf28fa2107be9e8c92d5894a2ef6ce86ac66d1929ae46a30ddeed3fb61b0ac",
  "version": "flash-pro-candidates",
  "scoring_sha256": "132ac046d3b707c73ba1c538e464632d23111587026e4ccea58c17a54e163daa",
  "cards": [
@@ -21506,10 +21506,10 @@
    "card": "corpus/rust2/codecontests-1334-g-substring-search-rust",
    "slot": "codecontests-1334-g-substring-search-rust",
    "base": "0f23e066a8a87014b515d095cfa2e7220ba37e79",
-   "revision": 1,
+   "revision": 2,
    "brief_sha256": "d19d46dd168fd5038b312bccdb5b0d849d29ab902488c8f29cbbd43849b1df6a",
-   "cases_sha256": "cf4ee2b55661f1693876c1b99cbd4d78458ae1205832c515e99a4b6bfec429b0",
-   "pinned_cases_sha256": "cf4ee2b55661f1693876c1b99cbd4d78458ae1205832c515e99a4b6bfec429b0",
+   "cases_sha256": "d707be6d2b228887110903ec58077f0aa3401a46a1ccd6d11d1ef1c6ebb7c1dd",
+   "pinned_cases_sha256": "d707be6d2b228887110903ec58077f0aa3401a46a1ccd6d11d1ef1c6ebb7c1dd",
    "base_files_sha256": "a96e72825130e573567d07f7dcc9b557172d4c4db2cfda38e7ef1296bf0e2f59",
    "owned": "main.rs",
    "family": "corpus",

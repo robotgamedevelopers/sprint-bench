@@ -6,7 +6,7 @@
  "language": "rust",
  "port_of": null,
  "problem_key": "codeforces:1334G",
- "revision": 1,
+ "revision": 2,
  "source_ids": [
   "codecontests/1334-g-substring-search"
  ]
