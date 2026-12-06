@@ -279,7 +279,7 @@ def main() -> int:
                     help="copy each attempt's candidate tree to DIR/<language>_<slot> after scoring "
                          "(for ./run.sh --diagnose and referee debugging)")
     choice = ap.add_mutually_exclusive_group()
-    choice.add_argument("--tier", choices=catalog.TIERS, help="select a difficulty tier (default: flash)")
+    choice.add_argument("--tier", choices=("flash", "pro"), help="select a difficulty tier (default: flash)")
     choice.add_argument("--legacy-100", action="store_true", help="run the exact 100 v0.1.0 card revisions")
     choice.add_argument("--legacy-500", action="store_true", help="run the 500 original five-tier card revisions")
     choice.add_argument("--incoming", action="store_true", help="run unqualified candidates")
