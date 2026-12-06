@@ -48,6 +48,23 @@ GO_MODULE_MISSING = ("module lookup disabled by GOPROXY=off", "cannot find modul
 RESULT = re.compile(r"^RESULT (pass|fail|hold|timeout)\b(.*)$")
 
 
+# Moo consumes one hex-encoded program argument. Some valid inputs exceed the OS
+# exec argument limit. Materialize the same one-argument call inside the wall, as
+# the pinned public judge does, while streaming each case into the wall on stdin.
+MOO_VARARG_DRIVER = r"""
+import os
+from pathlib import Path
+import sys
+import tempfile
+
+source = Path("main.moo").read_bytes()
+hex_input = sys.stdin.buffer.read().hex().encode("ascii")
+with tempfile.NamedTemporaryFile(suffix=".moo", delete=False) as script:
+    script.write(b"local function run(...)\n" + source + b'\nend\nrun("' + hex_input + b'")\n')
+os.execlp("moo", "moo", script.name)
+"""
+
+
 def sha(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
 
@@ -150,7 +167,13 @@ def judged_spec(spec: dict, tree: Path, wall_env: dict, identity, protected) -> 
     out = dict(spec)
     env = spec.get("env", {})
     out["build"] = [walled(cmd, tree, env, wall_env, identity, protected) for cmd in spec.get("build", [])]
-    out["run"] = walled(spec["run"], tree, env, wall_env, identity, protected)
+    command = spec["run"]
+    if spec.get("stdin_via") == "moo-vararg":
+        if spec.get("language") != "moo" or command != ["moo", "main.moo", "-a"]:
+            raise ValueError("unexpected command for Moo vararg transport")
+        out.pop("stdin_via")
+        command = ["/usr/bin/python3", "-I", "-B", "-c", MOO_VARARG_DRIVER]
+    out["run"] = walled(command, tree, env, wall_env, identity, protected)
     out["toolchain"] = [dict(t, cmd=walled(t["cmd"], tree, env, wall_env, identity, protected, announce_ready=False))
                         for t in spec.get("toolchain", [])]
     out["env"] = {}

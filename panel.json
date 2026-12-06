@@ -1,8 +1,8 @@
 {
  "panel": "sprint-bench-panel-expand-1000-intake",
- "digest": "9e03e277a077c3a4cb0e01be4858f3fd4d46bae17cf7c7ada07a5286f5372703",
+ "digest": "3f554a825445d4c9a37c917c64170e1664305e71b2a9cb73c94597e0309a003a",
  "version": "expand-1000-intake",
- "scoring_sha256": "0922e343276d01a8499062728f4b36f5e1ad43144b37e883323a1a1b3bc83663",
+ "scoring_sha256": "485e4a9dab0a77cfaaf09d209eba68aac7d21cd12eb2147838488330ba0b053a",
  "cards": [
   {
    "card": "c2/128-bit-integers-and-fixed-point",

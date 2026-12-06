@@ -81,6 +81,27 @@ def direct(argv, tree, spec_env, wall_env, identity, protected, *, announce_read
     return ["/usr/bin/env"] + [f"{k}={str(v).replace('{root}', str(tree))}" for k, v in spec_env.items()] + list(argv)
 
 
+
+class MooTransportTest(unittest.TestCase):
+    def test_vararg_reaches_the_interpreter_without_an_exec_size_limit(self):
+        import subprocess
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            (root / "main.moo").write_text("print(...)\n")
+            moo = root / "moo"
+            moo.write_text("#!/usr/bin/python3\nimport sys\nfrom pathlib import Path\nsys.stdout.buffer.write(Path(sys.argv[1]).read_bytes())\n")
+            moo.chmod(0o700)
+            data = bytes(range(256)) * 1024
+            spec = dict(language="moo", stdin_via="moo-vararg", run=["moo", "main.moo", "-a"])
+            with mock.patch.object(C, "walled", direct):
+                rewritten = C.judged_spec(spec, root, {}, (), ())
+            self.assertNotIn("stdin_via", rewritten)
+            env = dict(os.environ, PATH=str(root) + os.pathsep + os.environ["PATH"], TMPDIR=td)
+            result = subprocess.run(rewritten["run"], cwd=root, input=data, env=env,
+                                    check=True, capture_output=True)
+            self.assertEqual(result.stdout, b'local function run(...)\nprint(...)\n\nend\nrun("' + data.hex().encode() + b'")\n')
+
+
 class CorpusScoreTest(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
