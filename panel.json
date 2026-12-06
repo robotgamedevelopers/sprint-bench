@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "f27d369ee0f9d86b9c1a16244a03ae918ed0dd11b4072c334b573abea7f6ce66",
+ "digest": "ef649ab8b2f9d613fcd6c6650e1b4cf1e0730a4c893989d1cc60e839c2c1d507",
  "version": "tier500",
  "scoring_sha256": "b2b0b3dc42f5ba4a409759f7c795de8b518ba309b20f521df0df95b4b1514997",
  "cards": [
@@ -1522,6 +1522,19 @@
    "catalog": "incoming"
   },
   {
+   "card": "corpus/go2/stella-bottleneck-shipment-go",
+   "slot": "stella-bottleneck-shipment-go",
+   "base": "6d7ac3b74848df4c84b61d91d8c74d57c2891e03",
+   "revision": 1,
+   "brief_sha256": "74823d2527d2bae6fa11e4e09874ccbef16f8670f36a8ff3a4fa3c830c36e657",
+   "cases_sha256": "e76e648d57ba86899428178411afce09f761186cc85baa932193507e47e82fc1",
+   "pinned_cases_sha256": "e76e648d57ba86899428178411afce09f761186cc85baa932193507e47e82fc1",
+   "base_files_sha256": "5452c591bb7f04f779aded2596b56f2d62366f8309c73dbb25844f78b845681b",
+   "owned": "bottleneckshipment.go",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
    "card": "corpus/goose2/codecontests-1081-a-definite-game-goose",
    "slot": "codecontests-1081-a-definite-game-goose",
    "base": "73596845b1cca450e12ec6f57213081c34eced5b",
@@ -1832,6 +1845,19 @@
    "owned": "solution.goose",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/goose2/stella-bottleneck-shipment-goose",
+   "slot": "stella-bottleneck-shipment-goose",
+   "base": "8d6e744b4630f7154c58b6e3cf9fd1a52e0ef86e",
+   "revision": 1,
+   "brief_sha256": "a47112a78ea406ea0f7665b958d07f3829f3117bc2f2e1c6961461af36840d1d",
+   "cases_sha256": "dde3751b4d0beea63cb93673d51de23959b0ef4cf45ab86a2f5576d4732d652b",
+   "pinned_cases_sha256": "dde3751b4d0beea63cb93673d51de23959b0ef4cf45ab86a2f5576d4732d652b",
+   "base_files_sha256": "82546587931698cd843073ed106375ed9d5fd4da678488c2410ece99ce9bb750",
+   "owned": "solution.goose",
+   "family": "corpus",
+   "catalog": "beyond"
   },
   {
    "card": "corpus/java2/bapc-2025-accidentalarithmetic-java",
@@ -3940,6 +3966,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/moo2/stella-bottleneck-shipment-moo",
+   "slot": "stella-bottleneck-shipment-moo",
+   "base": "7a9d6c35f5cad4307b0243aa3d840a3c28ded1f4",
+   "revision": 1,
+   "brief_sha256": "470c04bc24843e348af1ab5b9f2475c66b3e1dfa6e345cb1f80b435b2b7072bb",
+   "cases_sha256": "d144f13a21aa30fa3c1f00414d09092f72e783a5dff818da02f1995000486d2c",
+   "pinned_cases_sha256": "d144f13a21aa30fa3c1f00414d09092f72e783a5dff818da02f1995000486d2c",
+   "base_files_sha256": "b0106624ffbfeb02487b60b68501f0461d4147da81915294e6ce26eecf18bb49",
+   "owned": "solution.moo",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
    "card": "corpus/odin/codecontests-1131-a-sea-battle-odin",
    "slot": "codecontests-1131-a-sea-battle-odin",
    "base": "86e36e66abdd23a1d57ab874b19c2946f4e2cfdd",
@@ -4248,6 +4287,19 @@
    "pinned_cases_sha256": "326a011c564aeb6bbd050d9aa0cc751b3e305fa6bc2df13989d255d77f3f612b",
    "base_files_sha256": "87c4a5c0c8cd593915e7f51e463dfd898beb07b3bd4b5beaf171c6b90650b7c9",
    "owned": "main/main.odin",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
+   "card": "corpus/odin/stella-bottleneck-shipment-odin",
+   "slot": "stella-bottleneck-shipment-odin",
+   "base": "019e7f03f41c7a8654a0ca54ef6cbefc2daf19dd",
+   "revision": 1,
+   "brief_sha256": "b3f27b440dc384ad031f0789b7b256879d05b7fd25b00fb5c56a558dc310443c",
+   "cases_sha256": "97f8c53127bb1156a03dc97409dbc202d6d59806e1a00985364ef9389f8c6746",
+   "pinned_cases_sha256": "97f8c53127bb1156a03dc97409dbc202d6d59806e1a00985364ef9389f8c6746",
+   "base_files_sha256": "1a801e32e0357ff8a814eb941df89c8dbf88d74f87d969a279de3f9ee26f0fbe",
+   "owned": "solution/solution.odin",
    "family": "corpus",
    "catalog": "beyond"
   },
