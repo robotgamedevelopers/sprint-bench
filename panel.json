@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-expand-1000-intake",
- "digest": "0bd796a6596c85c600c06f712ececaa3abcbcf10553ad28205481788bee04618",
+ "digest": "2193798597e9a9ea79a782e44dc0702bfb6edd746a11ee7c4f469fb827531f81",
  "version": "expand-1000-intake",
  "scoring_sha256": "485e4a9dab0a77cfaaf09d209eba68aac7d21cd12eb2147838488330ba0b053a",
  "cards": [
@@ -1171,6 +1171,19 @@
    "catalog": "ready"
   },
   {
+   "card": "corpus/js2/mbpp-259-js",
+   "slot": "mbpp-259-js",
+   "base": "4a9cd7b2cfe2ef784cc9f17eabeec9e23e859052",
+   "revision": 1,
+   "brief_sha256": "8c8b5339e6ba8e23f52e75358ccb6314f5030ce7996207c3bf8d9c479c47cc31",
+   "cases_sha256": "cf956a649856d927e4a8663a6830627b0f35626589ef09f0819c65532b8c74d0",
+   "pinned_cases_sha256": "cf956a649856d927e4a8663a6830627b0f35626589ef09f0819c65532b8c74d0",
+   "base_files_sha256": "a5cbcd09f688dd3c755726ec823fd1b730685a140b2a84cfcf1ce645fd56461c",
+   "owned": "solution.js",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
    "card": "corpus/js2/mbpp-293-js",
    "slot": "mbpp-293-js",
    "base": "4c6848ddf1798094658e3c12ec578e70d459a07f",
@@ -2094,6 +2107,19 @@
    "catalog": "ready"
   },
   {
+   "card": "corpus/python2/ex-hamming-python",
+   "slot": "ex-hamming-python",
+   "base": "87436198a184d9d4dd1926ee1d37e4e368d2eaad",
+   "revision": 1,
+   "brief_sha256": "62f82677191de464e5f27f727bd1d22c45cc17826f958a2dc178dbe8e0aac01b",
+   "cases_sha256": "d01651fa38a474fef6f90264d8919cdf5fc5e29705d6fe6d04ba4a2209be6cd1",
+   "pinned_cases_sha256": "d01651fa38a474fef6f90264d8919cdf5fc5e29705d6fe6d04ba4a2209be6cd1",
+   "base_files_sha256": "4034377d67c0378eeb0e925cdee0c6e8598ff8efddebc9c209f0880ac5430669",
+   "owned": "hamming.py",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
    "card": "corpus/python2/humaneval-108",
    "slot": "humaneval-108",
    "base": "3755b6b14844e2c947c95070b93f642df11cfcac",
@@ -2248,6 +2274,19 @@
    "owned": "139.py",
    "family": "corpus",
    "catalog": "incoming"
+  },
+  {
+   "card": "corpus/python2/mbpp-259-python",
+   "slot": "mbpp-259-python",
+   "base": "8a902df283e6d873ac8daf78e666ad7ef7a69e5f",
+   "revision": 1,
+   "brief_sha256": "4cc2887b3ab5e902fd6ee677ce1054c3e16d53a45494c61a89f189fe303219c7",
+   "cases_sha256": "c6a129ec7781c4c4c2574ff774d6ead10d1559729bdd18bc4c2021627b03447e",
+   "pinned_cases_sha256": "c6a129ec7781c4c4c2574ff774d6ead10d1559729bdd18bc4c2021627b03447e",
+   "base_files_sha256": "5f2a1b5a739723bf22e082fb3173314549b5bcca820ae661c62e92d787be63f8",
+   "owned": "259.py",
+   "family": "corpus",
+   "catalog": "ready"
   },
   {
    "card": "corpus/python2/mbpp-293",
