@@ -1,0 +1,92 @@
+{
+ "canary": "sprint-corpus-92e8c1de-ab8d-4e21-93ab-6cc798b1cb27",
+ "language": "js",
+ "toolchain": [
+  {
+   "cmd": [
+    "node",
+    "--version"
+   ],
+   "min": "26"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "node",
+   "--check",
+   "solution.js"
+  ]
+ ],
+ "run": [
+  "node",
+  "tests/gate_driver.cjs"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "cyclic_fibers",
+    "params": [
+     {
+      "name": "k",
+      "type": "int"
+     },
+     {
+      "name": "counts",
+      "type": "list<int>"
+     }
+    ],
+    "returns": "string"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "one",
+   "fn": "cyclic_fibers",
+   "args": [
+    2,
+    [
+     1,
+     1,
+     1,
+     0
+    ]
+   ],
+   "expected": {
+    "value": "1"
+   }
+  },
+  {
+   "id": "several",
+   "fn": "cyclic_fibers",
+   "args": [
+    1,
+    [
+     3,
+     2
+    ]
+   ],
+   "expected": {
+    "value": "2"
+   }
+  },
+  {
+   "id": "inconsistent",
+   "fn": "cyclic_fibers",
+   "args": [
+    2,
+    [
+     1,
+     1,
+     0,
+     2
+    ]
+   ],
+   "expected": {
+    "value": "0"
+   }
+  }
+ ]
+}

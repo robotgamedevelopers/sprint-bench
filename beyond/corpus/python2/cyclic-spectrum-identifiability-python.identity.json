@@ -1,0 +1,11 @@
+{
+ "aliases": [],
+ "identity": "card-identity/1",
+ "language": "python",
+ "port_of": null,
+ "problem_key": "sprint-math:cyclic-spectrum-identifiability",
+ "revision": 1,
+ "source_ids": [
+  "sprint-math/cyclic-spectrum-identifiability"
+ ]
+}

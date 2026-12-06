@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "add405bd11c904a88aa528c1c7a240333bc5f95f4fff40d480dc40ecb5a5d0c2",
+ "digest": "2c2a879740723a81023838bb9ab4709a2ffbdbe9d8cbe3669c82686991553f47",
  "version": "tier500",
  "scoring_sha256": "b2b0b3dc42f5ba4a409759f7c795de8b518ba309b20f521df0df95b4b1514997",
  "cards": [
@@ -1002,6 +1002,19 @@
    "catalog": "frontier"
   },
   {
+   "card": "corpus/gdscript/codecontests-675-c-money-transfers-gdscript",
+   "slot": "codecontests-675-c-money-transfers-gdscript",
+   "base": "fcd3417335e6b9dffda18687cfb5d2da1366c0b4",
+   "revision": 1,
+   "brief_sha256": "d773d4956d3cc1a5a33f349f6e2a0c75ac399f485211e00be62d8cb30e37fd80",
+   "cases_sha256": "b019fa5d49dbed056b2dc296f3ce20750965b891981f67fa591de8e338069684",
+   "pinned_cases_sha256": "b019fa5d49dbed056b2dc296f3ce20750965b891981f67fa591de8e338069684",
+   "base_files_sha256": "c10d0d262608948695b7f678933dd738e449e2bfb57501eaf10a63240b7f119f",
+   "owned": "main.gd",
+   "family": "corpus",
+   "catalog": "heavy"
+  },
+  {
    "card": "corpus/gdscript/ex-hamming-gdscript",
    "slot": "ex-hamming-gdscript",
    "base": "90727e13699760fc3688ff549e4b4e27211913c1",
@@ -1340,6 +1353,19 @@
    "catalog": "heavy"
   },
   {
+   "card": "corpus/go2/codecontests-714-e-sonya-and-problem-wihtout-a-legend-go",
+   "slot": "codecontests-714-e-sonya-and-problem-wihtout-a-legend-go",
+   "base": "97e4b9070d0d0db2efc74c9d02bac7f5da238f04",
+   "revision": 1,
+   "brief_sha256": "9e4b9ee91561bd0a61998bcb1d72ccc18b2d556429533e6e1778e1b9227ab3c4",
+   "cases_sha256": "b11f0d16551ccd15b64ddc5f6d5c31fe8d25c6b6ca9e730b352400218e0f2bc6",
+   "pinned_cases_sha256": "b11f0d16551ccd15b64ddc5f6d5c31fe8d25c6b6ca9e730b352400218e0f2bc6",
+   "base_files_sha256": "b7737d4f08213158f52136e7cf4ed7009c1b21ee686b95136e29b82a3a379e3c",
+   "owned": "main.go",
+   "family": "corpus",
+   "catalog": "heavy"
+  },
+  {
    "card": "corpus/go2/codecontests-799-a-carrot-cakes-go",
    "slot": "codecontests-799-a-carrot-cakes-go",
    "base": "9c80890f1fff5ffb0937d59c9195c6447e7bb284",
@@ -1351,6 +1377,19 @@
    "owned": "main.go",
    "family": "corpus",
    "catalog": "extra"
+  },
+  {
+   "card": "corpus/go2/codecontests-865-d-buy-low-sell-high-go",
+   "slot": "codecontests-865-d-buy-low-sell-high-go",
+   "base": "ae6c17a53d878b509e24e825ac9739fa81ac4185",
+   "revision": 1,
+   "brief_sha256": "0887fd38290fa1cc68a0654fa786a6ba27113c8d63dc17f0e71d21e4ce224720",
+   "cases_sha256": "d9288f1f58f1d9dd20bf8193a185bb49639618bf8d1c22d4cd544fcbed57c6de",
+   "pinned_cases_sha256": "d9288f1f58f1d9dd20bf8193a185bb49639618bf8d1c22d4cd544fcbed57c6de",
+   "base_files_sha256": "9778ae7c521ad564c2b68fab14279c1c898c691dcd163d7a852647344daa163a",
+   "owned": "main.go",
+   "family": "corpus",
+   "catalog": "heavy"
   },
   {
    "card": "corpus/go2/codecontests-990-a-commentary-boxes-go",
@@ -1652,6 +1691,19 @@
    "catalog": "heavy"
   },
   {
+   "card": "corpus/goose2/codecontests-714-e-sonya-and-problem-wihtout-a-legend-goose",
+   "slot": "codecontests-714-e-sonya-and-problem-wihtout-a-legend-goose",
+   "base": "8dfaa591143279ef2203881f491f8be9f86bd508",
+   "revision": 1,
+   "brief_sha256": "a23e69ef7031e1fad86a0ee934ffb2c3b08974424e420732a79a31874991228f",
+   "cases_sha256": "7849196e3de801af0e4443926eec024f5909942d13b14ec963de04f2fec79ea5",
+   "pinned_cases_sha256": "7849196e3de801af0e4443926eec024f5909942d13b14ec963de04f2fec79ea5",
+   "base_files_sha256": "a7ec278a84448ad5e1fe0a63e7826b6d6818d198a15ef9c7fb89cec9c2e494de",
+   "owned": "main.goose",
+   "family": "corpus",
+   "catalog": "heavy"
+  },
+  {
    "card": "corpus/goose2/codecontests-799-a-carrot-cakes-goose",
    "slot": "codecontests-799-a-carrot-cakes-goose",
    "base": "58cc7aa67e850e97db1ebe40ca708c18c33e00fe",
@@ -1663,6 +1715,19 @@
    "owned": "main.goose",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/goose2/codecontests-865-d-buy-low-sell-high-goose",
+   "slot": "codecontests-865-d-buy-low-sell-high-goose",
+   "base": "b3e25c9f0b004623967b09654635fcb13d0ee69b",
+   "revision": 1,
+   "brief_sha256": "03724e602c8cedfd3d85e3cb1ea3bf8884c1b6be8080b5442f882c18b0ca86f0",
+   "cases_sha256": "33b1f14c030ce0cd35179b3c3e277ccf0f0abd37daa99e62ef719506d53d1210",
+   "pinned_cases_sha256": "33b1f14c030ce0cd35179b3c3e277ccf0f0abd37daa99e62ef719506d53d1210",
+   "base_files_sha256": "db53efcf7e59d0d976972af61abe91b1ea8dcfc07893e7436a2dd9978b091847",
+   "owned": "main.goose",
+   "family": "corpus",
+   "catalog": "heavy"
   },
   {
    "card": "corpus/goose2/codecontests-990-a-commentary-boxes-goose",
@@ -2053,6 +2118,19 @@
    "owned": "main.js",
    "family": "corpus",
    "catalog": "frontier"
+  },
+  {
+   "card": "corpus/js2/cyclic-spectrum-identifiability-js",
+   "slot": "cyclic-spectrum-identifiability-js",
+   "base": "63e6730ed66e30e259f17a88cff3fb90f3a04c26",
+   "revision": 1,
+   "brief_sha256": "1f9d3eb97a9cbb9323b39f0b4f73caa6f755c40083a922193e1b5c6b3c8312a6",
+   "cases_sha256": "bb8f21170165d3d0d6a3f0ae9ec2a91aaf3a0630eeec272b928f83fe447dd211",
+   "pinned_cases_sha256": "bb8f21170165d3d0d6a3f0ae9ec2a91aaf3a0630eeec272b928f83fe447dd211",
+   "base_files_sha256": "a76d6363a9690fc8c198e719e16212216338452158a849f3541e80c296117273",
+   "owned": "solution.js",
+   "family": "corpus",
+   "catalog": "beyond"
   },
   {
    "card": "corpus/js2/ex-basics-monitor-rush-js",
@@ -2716,6 +2794,19 @@
    "owned": "main.kt",
    "family": "corpus",
    "catalog": "heavy"
+  },
+  {
+   "card": "corpus/kotlin/codecontests-1515-g-phoenix-and-odometers-kotlin",
+   "slot": "codecontests-1515-g-phoenix-and-odometers-kotlin",
+   "base": "542c0cbe149fb77eb774f1d31cff71dfef3846fa",
+   "revision": 1,
+   "brief_sha256": "564686b8b4639a1d7f3acefd8d53892f881ded134b655a093b87b31cb82f5f7c",
+   "cases_sha256": "764a11b39cf0089cb73e54b0f05415229118c254f4090e31ac01853b3634beb9",
+   "pinned_cases_sha256": "764a11b39cf0089cb73e54b0f05415229118c254f4090e31ac01853b3634beb9",
+   "base_files_sha256": "48ac4373acc31dc3a9b9afcb833e06678eba09cd87e0cb117b71a5feb585dd90",
+   "owned": "main.kt",
+   "family": "corpus",
+   "catalog": "frontier"
   },
   {
    "card": "corpus/kotlin/codecontests-1619-b-squares-and-cubes-kotlin",
@@ -4237,6 +4328,19 @@
    "owned": "main.py",
    "family": "corpus",
    "catalog": "extra"
+  },
+  {
+   "card": "corpus/python2/cyclic-spectrum-identifiability-python",
+   "slot": "cyclic-spectrum-identifiability-python",
+   "base": "6ef8fa7bbe6e2c08bc45c97a7ee0f16df096203b",
+   "revision": 1,
+   "brief_sha256": "a5d6f1cd9bd32a0c3b9472a115b7cdd36ba14051ef6598fde217508dfb970d12",
+   "cases_sha256": "4d2aa451db83b09655c147dde4b20f7d0b5a4b5a911e092ca4f87a52639e3a2c",
+   "pinned_cases_sha256": "4d2aa451db83b09655c147dde4b20f7d0b5a4b5a911e092ca4f87a52639e3a2c",
+   "base_files_sha256": "c374b0d4ead10f2615f0898da61f5612aa0b49a2e113f1142a7c99ebb01c8601",
+   "owned": "cyclic_spectrum_identifiability.py",
+   "family": "corpus",
+   "catalog": "beyond"
   },
   {
    "card": "corpus/python2/ex-binary-search-python",
@@ -5784,6 +5888,19 @@
    "owned": "main.zig",
    "family": "corpus",
    "catalog": "extra"
+  },
+  {
+   "card": "corpus/zig/codecontests-21-c-stripe-2-zig",
+   "slot": "codecontests-21-c-stripe-2-zig",
+   "base": "3707ed176ca3ce810663c3aefd42be7eca2e1e2d",
+   "revision": 1,
+   "brief_sha256": "08b6ff0180d6bdda68871fa1177cc4df5f1b42514e3bcd8511722ccf8d5d424c",
+   "cases_sha256": "080f1f26403d234af76c3b3602ad6bf2e6ecb217ea587317c85aa80535ec789a",
+   "pinned_cases_sha256": "080f1f26403d234af76c3b3602ad6bf2e6ecb217ea587317c85aa80535ec789a",
+   "base_files_sha256": "7626bb7119079f5ece004e09b068f05f64db022ec20196474722b5281cd1cf63",
+   "owned": "main.zig",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/zig/codecontests-23-b-party-zig",
