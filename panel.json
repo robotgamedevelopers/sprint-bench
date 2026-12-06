@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "2b8dc9a302cd49ad3f1cf60632fd99db776d86e721acc0d4eeb8c782ed008f64",
+ "digest": "9eff1dda91463dfb742b00728c1037b49a067cab6bb3bbfa5f2a91af73292baf",
  "version": "flash-pro-candidates",
  "scoring_sha256": "132ac046d3b707c73ba1c538e464632d23111587026e4ccea58c17a54e163daa",
  "cards": [
@@ -1340,6 +1340,45 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/cpp2/bapc-2018-hamster-cpp",
+   "slot": "bapc-2018-hamster-cpp",
+   "base": "328fec053c805a6f2ceb5e50a07e424685d1f68b",
+   "revision": 1,
+   "brief_sha256": "1aab237eb41ecaea6880b64e0a68f394cbd899fb38ce00922efa3de914d147a1",
+   "cases_sha256": "e059cda376d40af4a90c3001339d604466b26f200419a847e8324216cc2c242c",
+   "pinned_cases_sha256": "e059cda376d40af4a90c3001339d604466b26f200419a847e8324216cc2c242c",
+   "base_files_sha256": "c189a7a06b1f2574364d3de6739b6dc79034c0ba335f9215fe350c3b8a9d3193",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/cpp2/bapc-2019-g-cpp",
+   "slot": "bapc-2019-g-cpp",
+   "base": "349c2ba1f9aa42734fc320a772943b30e71855a6",
+   "revision": 1,
+   "brief_sha256": "5b38d179b4c03e569a76d53a34fdfffbf71601cdd954a886df4e5a100a11e2d7",
+   "cases_sha256": "bdc62400d40730b08fc97c36bbc5dd58d5135939987e1a05d31b640db649dbdd",
+   "pinned_cases_sha256": "bdc62400d40730b08fc97c36bbc5dd58d5135939987e1a05d31b640db649dbdd",
+   "base_files_sha256": "d8033197aca8e47a8d429cc996647265a51461ea49e3f86f2dbfd007c75334ac",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/cpp2/bapc-2020-c-cpp",
+   "slot": "bapc-2020-c-cpp",
+   "base": "52e25ca8c74f4c18ca96ba2da60bedabcf83f924",
+   "revision": 1,
+   "brief_sha256": "c9e5f502c33ff358efc7479d811ae1dd6a3b456c030a58546ca257b04f6c81a8",
+   "cases_sha256": "a2d30150d97ca99ec639517d7ddd1843e455f639d10a2a4c00875cf6d723b95d",
+   "pinned_cases_sha256": "a2d30150d97ca99ec639517d7ddd1843e455f639d10a2a4c00875cf6d723b95d",
+   "base_files_sha256": "b48770c2d9c75ed7bbfcf8b0d2d6d5442b20e5ac7ea1d6a61ef61e08231b31b7",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/cpp2/bapc-2021-lopsidedlineup-cpp",
    "slot": "bapc-2021-lopsidedlineup-cpp",
    "base": "ddfe81ce84147f445c471130c11e3a2de07f978e",
@@ -1351,6 +1390,32 @@
    "owned": "main.cpp",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/cpp2/bapc-2023-examstudyplanning-cpp",
+   "slot": "bapc-2023-examstudyplanning-cpp",
+   "base": "d30f67043d924a5c8a4395485684e586c22dbc8d",
+   "revision": 1,
+   "brief_sha256": "fbd7646f559f6e229ec8b2b318bbe93af7984bb4a5abc372adcbd68db65571bb",
+   "cases_sha256": "c85789b4dc580590802bee04085a3ae9f81ef3cbb83d8a2f4605739641d50c93",
+   "pinned_cases_sha256": "c85789b4dc580590802bee04085a3ae9f81ef3cbb83d8a2f4605739641d50c93",
+   "base_files_sha256": "cba0d3cf0c4cf95668fc7de21e288af2bdb7a7cc31c47a7e22c153dab252869a",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/cpp2/bapc-2023-lockingdoors-cpp",
+   "slot": "bapc-2023-lockingdoors-cpp",
+   "base": "4fe85faefc3d9e6888340c7e67f0c3be50c35fef",
+   "revision": 1,
+   "brief_sha256": "04e5ad5a3cad853146a8a05d121a6d79716f0d8771dd2608b85ec2a02aa6d491",
+   "cases_sha256": "c2b7724227077f04cc2bb2959fd372a3d0cef68496d14187034c03835e0ec873",
+   "pinned_cases_sha256": "c2b7724227077f04cc2bb2959fd372a3d0cef68496d14187034c03835e0ec873",
+   "base_files_sha256": "2ab97db169f5841e41421f9d3762766542de1389a255f2890064696211a261ed",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/cpp2/bapc-2025-accidentalarithmetic-cpp",
