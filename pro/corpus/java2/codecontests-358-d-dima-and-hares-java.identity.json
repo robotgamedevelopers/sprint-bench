@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:358D",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:358-d-dima-and-hares"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/358-d-dima-and-hares"
+ ]
+}

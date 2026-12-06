@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1185-g1-playlist-for-polycarp-easy-version"
+ ],
+ "identity": "card-identity/1",
+ "language": "python",
+ "port_of": null,
+ "problem_key": "codeforces:1185G1",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1185-g1-playlist-for-polycarp-easy-version"
+ ]
+}

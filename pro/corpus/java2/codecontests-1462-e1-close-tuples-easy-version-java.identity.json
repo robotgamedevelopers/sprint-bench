@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1462E1",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1462-e1-close-tuples-easy-version"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1462-e1-close-tuples-easy-version"
+ ]
+}

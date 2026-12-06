@@ -1,0 +1,70 @@
+{
+ "canary": "sprint-corpus-db4d623e-1a9e-47a6-9df5-19e26db9937a",
+ "language": "java",
+ "toolchain": [
+  {
+   "cmd": [
+    "javac",
+    "-version"
+   ],
+   "pattern": "(\\d+\\.\\d+(?:\\.\\d+)?)",
+   "min": "21"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "java",
+   "--source",
+   "21",
+   "tests/BuildStdio.java"
+  ]
+ ],
+ "run": [
+  "java",
+  "-Xss64m",
+  "-cp",
+  "tests/classes",
+  "@tests/java-main.args"
+ ],
+ "interface": {
+  "kind": "stdio",
+  "compare": "tokens",
+  "checker": null,
+  "limits": {
+   "time_ms": 2000,
+   "memory_mb": 64
+  }
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "stdin": "3 1 4\n",
+   "expected": {
+    "stdout": "Stas\n\n"
+   }
+  },
+  {
+   "id": "p002",
+   "stdin": "2 2 10\n",
+   "expected": {
+    "stdout": "Masha\n\n"
+   }
+  },
+  {
+   "id": "p003",
+   "stdin": "5 5 16808\n",
+   "expected": {
+    "stdout": "Masha\n\n"
+   }
+  },
+  {
+   "id": "p004",
+   "stdin": "1 4 10\n",
+   "expected": {
+    "stdout": "Missing\n\n"
+   }
+  }
+ ],
+ "time_factor": 3.0
+}

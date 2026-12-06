@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:282C",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:282-c-xor-and-or"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/282-c-xor-and-or"
+ ]
+}

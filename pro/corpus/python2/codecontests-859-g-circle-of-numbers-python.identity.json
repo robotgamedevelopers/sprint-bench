@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:859-g-circle-of-numbers"
+ ],
+ "identity": "card-identity/1",
+ "language": "python",
+ "port_of": null,
+ "problem_key": "codeforces:859G",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/859-g-circle-of-numbers"
+ ]
+}

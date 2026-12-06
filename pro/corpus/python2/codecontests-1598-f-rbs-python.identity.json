@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1598-f-rbs"
+ ],
+ "identity": "card-identity/1",
+ "language": "python",
+ "port_of": null,
+ "problem_key": "codeforces:1598F",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1598-f-rbs"
+ ]
+}
