@@ -1,0 +1,59 @@
+{
+  "build": [
+    [
+      "lobster",
+      "--pak",
+      "main.lobster"
+    ]
+  ],
+  "canary": "sprint-corpus-5781235a-2866-4245-9a7b-04d413e6345b",
+  "cases": [
+    {
+      "expected": {
+        "stdout": "\nYes\n"
+      },
+      "id": "p001",
+      "stdin": "1 4\n1 1 1\n1 1 1\n2 1 1\n3 0\n"
+    },
+    {
+      "expected": {
+        "stdout": "\nNo\nYes\nYes\n"
+      },
+      "id": "p002",
+      "stdin": "10 6\n1 2\n2 3\n3 4\n4 7\n7 10\n2 5\n5 6\n6 8\n8 9\n1 9 9\n1 9 8\n1 8 5\n3 0\n3 1\n3 2\n"
+    },
+    {
+      "expected": {
+        "stdout": "\nNo\n"
+      },
+      "id": "p003",
+      "stdin": "5 3\n1 2\n1 3\n3 4\n4 5\n1 1 2\n1 5 5\n3 1\n"
+    }
+  ],
+  "env": {},
+  "interface": {
+    "checker": null,
+    "compare": "tokens",
+    "kind": "stdio",
+    "limits": {
+      "memory_mb": 512,
+      "time_ms": 2000
+    }
+  },
+  "language": "lobster",
+  "run": [
+    "bash",
+    "-c",
+    "set -o pipefail; lobster main.lobster | { grep -v -E '^[^ ]+[.]lobster[(][0-9]+[)]: warning: ' || true; }"
+  ],
+  "time_factor": 10.0,
+  "toolchain": [
+    {
+      "cmd": [
+        "lobster",
+        "--help"
+      ],
+      "pattern": "(Usage)"
+    }
+  ]
+}

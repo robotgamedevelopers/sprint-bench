@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1392I",
+ "language": "kotlin",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1392-i-kevin-and-grid"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1392-i-kevin-and-grid"
+ ]
+}

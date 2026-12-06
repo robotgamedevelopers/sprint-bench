@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "bb226b7f82084498ae49c3649f19089be47e490812753a754478c785d70e4add",
+ "digest": "0d1ef4f838226ff8e373d3dac8ea7e658079dcfb6be6127a1e3a9586656f0b02",
  "version": "flash-pro-candidates",
  "scoring_sha256": "132ac046d3b707c73ba1c538e464632d23111587026e4ccea58c17a54e163daa",
  "cards": [
@@ -2003,6 +2003,19 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/cpp2/codecontests-1379-f2-chess-strikes-back-hard-version-cpp",
+   "slot": "codecontests-1379-f2-chess-strikes-back-hard-version-cpp",
+   "base": "a7fecbb6054e7c6724024e76757a9a5549825bb7",
+   "revision": 1,
+   "brief_sha256": "02b0465d1f073633aec23a9c5cfa2f297b0bb4418452c11f32c7eedd154fb0f6",
+   "cases_sha256": "1fcc9ea1451e860165adcd5d036621d693cd0ee1bb573a897ec88cb9a03a49a8",
+   "pinned_cases_sha256": "1fcc9ea1451e860165adcd5d036621d693cd0ee1bb573a897ec88cb9a03a49a8",
+   "base_files_sha256": "0492432210093ff09fc2080b9d14968d60ac50e0cbe4e142643c9585e48ee9cf",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/cpp2/codecontests-1392-a-omkar-and-password-cpp",
    "slot": "codecontests-1392-a-omkar-and-password-cpp",
    "base": "0e6cfaa43e77d80058a8f767e9c69d05a68bc775",
@@ -2198,6 +2211,19 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/cpp2/codecontests-1527-c-sequence-pair-weight-cpp",
+   "slot": "codecontests-1527-c-sequence-pair-weight-cpp",
+   "base": "03b27ab06a088a8985a25656d68d3f4438d8b678",
+   "revision": 1,
+   "brief_sha256": "6373f11f75035ac86bb47eaf71b7ed0db1f9e4801ef1d38dcc1db81665cb3efa",
+   "cases_sha256": "84d82a8cec2b6b24fbc5dd51a4391693ecf7fb6cf4f620ebe0547237050be791",
+   "pinned_cases_sha256": "84d82a8cec2b6b24fbc5dd51a4391693ecf7fb6cf4f620ebe0547237050be791",
+   "base_files_sha256": "8136c50430271bffb6d75d2bc523a2b92d78beee79ec9c51a4854e57ec15e75d",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/cpp2/codecontests-1562-a-the-miracle-and-the-sleeper-cpp",
    "slot": "codecontests-1562-a-the-miracle-and-the-sleeper-cpp",
    "base": "600690708a0a3db383de42fa8c38dea9bbc1daa4",
@@ -2365,6 +2391,19 @@
    "owned": "main.cpp",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/cpp2/codecontests-244-b-undoubtedly-lucky-numbers-cpp",
+   "slot": "codecontests-244-b-undoubtedly-lucky-numbers-cpp",
+   "base": "599700d0b5756e4c88418676e0f1f130561a1e36",
+   "revision": 1,
+   "brief_sha256": "0439f74f8850dbaa44b5f08d7c31f2da0c44c445ff69f11e5d812a877dc71c1c",
+   "cases_sha256": "be4438572987c1cb541cd5fcbc0690b4567b64bf840254daac60f3270c84168d",
+   "pinned_cases_sha256": "be4438572987c1cb541cd5fcbc0690b4567b64bf840254daac60f3270c84168d",
+   "base_files_sha256": "deed17a37b2cc088e3be9f42f4298cd704e10a0a2bc66237ce8d89623564442c",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/cpp2/codecontests-296-b-yaroslav-and-two-strings-cpp",
@@ -3095,6 +3134,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/csharp2/codecontests-1366-f-jog-around-the-graph-csharp",
+   "slot": "codecontests-1366-f-jog-around-the-graph-csharp",
+   "base": "084d32d49480f8450b5176bee239899b00941077",
+   "revision": 1,
+   "brief_sha256": "8d64ceceef237c6d9b78ad508051722341cbb56e0e9e97ea514190d165e82cb1",
+   "cases_sha256": "9a40530ef295577fc07a67d6248165119835a393db34bbe26ff5c43a0bc757de",
+   "pinned_cases_sha256": "9a40530ef295577fc07a67d6248165119835a393db34bbe26ff5c43a0bc757de",
+   "base_files_sha256": "e6f8d01f15e5672ba3dbbf979ace1bd471b3fc48e0813b8fced58ad9c0496cf4",
+   "owned": "Program.cs",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/csharp2/codecontests-1366-g-construct-the-string-csharp",
    "slot": "codecontests-1366-g-construct-the-string-csharp",
    "base": "afdf5eb015310f9eec5295da3b186344c21fca3e",
@@ -3160,6 +3212,19 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/csharp2/codecontests-1439-e-cheat-and-win-csharp",
+   "slot": "codecontests-1439-e-cheat-and-win-csharp",
+   "base": "5d247c52662bbfab1836a71306b19bad69c1aec4",
+   "revision": 1,
+   "brief_sha256": "e26d0cd00f20b870f40225306d8654a85ccc5e772d68747a41e92b2c00ceaf91",
+   "cases_sha256": "602c2396ece50fbbcc0eec9268171ebaae4c1f82560753eedf7a49c63f5201ac",
+   "pinned_cases_sha256": "602c2396ece50fbbcc0eec9268171ebaae4c1f82560753eedf7a49c63f5201ac",
+   "base_files_sha256": "ea5a995a01fe9498e8ab82d59f76577d34d463201f7c68f2a3e0791ddbb7b378",
+   "owned": "Program.cs",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/csharp2/codecontests-1445-b-elimination-csharp",
    "slot": "codecontests-1445-b-elimination-csharp",
    "base": "63b4c0bf7bfe7dcdfcd0e2c4409571acf8ab053c",
@@ -3194,6 +3259,32 @@
    "cases_sha256": "8e60c764345ae26593940fdb4143ca496fcd5f16b2e1d37e955031928a56fd0a",
    "pinned_cases_sha256": "8e60c764345ae26593940fdb4143ca496fcd5f16b2e1d37e955031928a56fd0a",
    "base_files_sha256": "aad5ccf59b3b50f8f8282e7ca15ee2b6af9860666cecaac4ce766b4f27b5c884",
+   "owned": "Program.cs",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/csharp2/codecontests-1464-f-my-beautiful-madness-csharp",
+   "slot": "codecontests-1464-f-my-beautiful-madness-csharp",
+   "base": "cad4e38366fb3a2303f72a0625127b07f661b440",
+   "revision": 1,
+   "brief_sha256": "896e5f6aeead3837b833926e1754e23f6854d99ee8d9736267511e942ad5ec35",
+   "cases_sha256": "a2875b4fdb51d39f390d5e5be439020cd6e0b6e2e30a5341d8e8d3217a4416b5",
+   "pinned_cases_sha256": "a2875b4fdb51d39f390d5e5be439020cd6e0b6e2e30a5341d8e8d3217a4416b5",
+   "base_files_sha256": "effa16fe3fcb93abc10728b8c3ad722ed24034673a24dbb54b644940a19ec390",
+   "owned": "Program.cs",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/csharp2/codecontests-1470-e-strange-permutation-csharp",
+   "slot": "codecontests-1470-e-strange-permutation-csharp",
+   "base": "773e08df54c36e6694dd2a90b46e1c77c18c8f14",
+   "revision": 1,
+   "brief_sha256": "d37ade7db756c26d4e8ab19a8c0d3d3c8b2af7ddba136c2c11ad90906265a7b3",
+   "cases_sha256": "a531ef397f10890e1f0efe249f2e3e55118497e0868100ba1cfa19ca94192618",
+   "pinned_cases_sha256": "a531ef397f10890e1f0efe249f2e3e55118497e0868100ba1cfa19ca94192618",
+   "base_files_sha256": "a396e5115941e42a286b1417b029ab4378b348f80a6cdb1c897dbf2d9e4f2240",
    "owned": "Program.cs",
    "family": "corpus",
    "catalog": "pro"
@@ -3935,6 +4026,19 @@
    "cases_sha256": "a60dcef6046201ae4c0eda11a7738aeec1982682c76499f80befee33cf1b53e4",
    "pinned_cases_sha256": "a60dcef6046201ae4c0eda11a7738aeec1982682c76499f80befee33cf1b53e4",
    "base_files_sha256": "60d100d7cefed0993faf8ee0664718d7d8acbe58d5db23282d48859e2ec365d7",
+   "owned": "main.gd",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/gdscript/codecontests-1019-e-raining-season-gdscript",
+   "slot": "codecontests-1019-e-raining-season-gdscript",
+   "base": "cba91944dc2b620c4a14a478ce0b2db7664ca579",
+   "revision": 1,
+   "brief_sha256": "e4ab73321a9ffcb8457fa3b24394694cd8f41322f8ee11616c6069177e9346f6",
+   "cases_sha256": "20ca4a36d537580e22d7ae66da93deeec17b8eebe27eccb71a2a804cd3d5ee88",
+   "pinned_cases_sha256": "20ca4a36d537580e22d7ae66da93deeec17b8eebe27eccb71a2a804cd3d5ee88",
+   "base_files_sha256": "70d59f60fea8e1538fb37f0292379ef35468fdb0d4ada54274ce0c19e2bedf0c",
    "owned": "main.gd",
    "family": "corpus",
    "catalog": "pro"
@@ -6904,6 +7008,19 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/goose2/codecontests-1019-e-raining-season-goose",
+   "slot": "codecontests-1019-e-raining-season-goose",
+   "base": "33057cb2ef07afaf4dc628f5813b5b7cec2525d1",
+   "revision": 1,
+   "brief_sha256": "81fe573daab60913552d0034310bc74ba86ae124e94a5509410213a3d5f917ab",
+   "cases_sha256": "97fd01e4896486e7bad63d9c26750b58d3509203fb884de2211adca2e493f18e",
+   "pinned_cases_sha256": "97fd01e4896486e7bad63d9c26750b58d3509203fb884de2211adca2e493f18e",
+   "base_files_sha256": "fc587daf6f6b5f80fe803b359dc0995b4a1909b7b4334ff62088920c5490d609",
+   "owned": "main.goose",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/goose2/codecontests-1023-g-pisces-goose",
    "slot": "codecontests-1023-g-pisces-goose",
    "base": "8d74a630f5a9947ff946a40299fac7f7d31802e3",
@@ -8537,6 +8654,19 @@
    "cases_sha256": "cfce046236f108b070d0acf968bf6e0a887afb577d3619ce1afe247a7260222f",
    "pinned_cases_sha256": "cfce046236f108b070d0acf968bf6e0a887afb577d3619ce1afe247a7260222f",
    "base_files_sha256": "2b81f47208853a6512744f590574c330a0d59a0ae9db471f6b773e336b9ac9a6",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/java2/codecontests-1513-e-cost-equilibrium-java",
+   "slot": "codecontests-1513-e-cost-equilibrium-java",
+   "base": "cece1e4844a75fcf9738b26f5d0d4dedbe20530c",
+   "revision": 1,
+   "brief_sha256": "f10a8ec6e9de1a67065ee45a26a56a9928607c5a71c34dc66ae742a633e3459a",
+   "cases_sha256": "625551e98484a51477071ce4a0528790a649a79a317e8b142dc6b1f8275d958f",
+   "pinned_cases_sha256": "625551e98484a51477071ce4a0528790a649a79a317e8b142dc6b1f8275d958f",
+   "base_files_sha256": "01d18de6e9f0c6a9fb3f7d4701c592dacf7f9f96690e40a3a7c893151c36bd57",
    "owned": "Main.java",
    "family": "corpus",
    "catalog": "pro"
@@ -11376,6 +11506,32 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/kotlin/codecontests-1037-g-a-game-on-strings-kotlin",
+   "slot": "codecontests-1037-g-a-game-on-strings-kotlin",
+   "base": "7e4c0c3d3de49a5bd5530db424bd0223229b893a",
+   "revision": 1,
+   "brief_sha256": "daaac50907e8154aba932fe66f8bb3c5b839712139aa6ec76368bb4aa9ce67c3",
+   "cases_sha256": "ae04a3f8a8a4e895ae2683e19d86f089258aa7917ad86c36b8d689bcd31b08fd",
+   "pinned_cases_sha256": "ae04a3f8a8a4e895ae2683e19d86f089258aa7917ad86c36b8d689bcd31b08fd",
+   "base_files_sha256": "92418ae4ee16ae418301f853700fd1d626b3765a6ecb43cd2c1b959280e21926",
+   "owned": "main.kt",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/kotlin/codecontests-1054-h-epic-convolution-kotlin",
+   "slot": "codecontests-1054-h-epic-convolution-kotlin",
+   "base": "7b7ce74c57deab2d5be7fbfe4474eca5089eb6b3",
+   "revision": 1,
+   "brief_sha256": "07e6126f9fc9f5ed9fa7a80ec507f60c711fa506d68f6d711ea60601edf8539f",
+   "cases_sha256": "f8d730fef58fe4d2fc60df8500e20abec92e37945003a0c15936abb3221878d8",
+   "pinned_cases_sha256": "f8d730fef58fe4d2fc60df8500e20abec92e37945003a0c15936abb3221878d8",
+   "base_files_sha256": "f954a4d27e9a15469ff54b5e35c2889d7464620942d801a97a2bf21c79594f3a",
+   "owned": "main.kt",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/kotlin/codecontests-1081-h-palindromic-magic-kotlin",
    "slot": "codecontests-1081-h-palindromic-magic-kotlin",
    "base": "7ca6943af5435e63c5bec18f604fb3aa89d8f1ac",
@@ -11397,6 +11553,19 @@
    "cases_sha256": "e95c218265674237165ded8c42e7c8200ded6bab9cce0b1d39d095ba00b2ff97",
    "pinned_cases_sha256": "e95c218265674237165ded8c42e7c8200ded6bab9cce0b1d39d095ba00b2ff97",
    "base_files_sha256": "a00b465777641a0da0aeea32c53da1a83ffce657e92adf5eb5ca70fa440c1468",
+   "owned": "main.kt",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/kotlin/codecontests-1119-f-niyaz-and-small-degrees-kotlin",
+   "slot": "codecontests-1119-f-niyaz-and-small-degrees-kotlin",
+   "base": "d695f8e76ad0ee76f5be1887ae7e22eaeb2111d5",
+   "revision": 1,
+   "brief_sha256": "1e825f604dd104cc495987927b5c3ac4f8c398e23563d8813fb1b5a11ad0e8f5",
+   "cases_sha256": "28ddba85d7def388ee1cb2e265eb5dfcdea7e14a2d1ae05bf5f594d4453561ea",
+   "pinned_cases_sha256": "28ddba85d7def388ee1cb2e265eb5dfcdea7e14a2d1ae05bf5f594d4453561ea",
+   "base_files_sha256": "4aca4a07f513a2528fdefa63f0bcbcdd2cb3d6b0f01c34c1acd7a13b5886ba65",
    "owned": "main.kt",
    "family": "corpus",
    "catalog": "pro"
@@ -11649,6 +11818,19 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/kotlin/codecontests-1334-g-substring-search-kotlin",
+   "slot": "codecontests-1334-g-substring-search-kotlin",
+   "base": "6b8b68f350b0a09bb0c9dc6af9951ed1d4f31ffe",
+   "revision": 1,
+   "brief_sha256": "03bc44f00d8757e41519feb71e63506fe06e378fa3e58564fe33c4dffd834cd0",
+   "cases_sha256": "c84aecb3b4f7e2c08436113f7842fe157da7f05f35ca8b385b99b87d7d637726",
+   "pinned_cases_sha256": "c84aecb3b4f7e2c08436113f7842fe157da7f05f35ca8b385b99b87d7d637726",
+   "base_files_sha256": "fab491d35b108ac765d00e4c89c6dafb2ffbe9ec2978bcb2643982a0bea85653",
+   "owned": "main.kt",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/kotlin/codecontests-1353-f-decreasing-heights-kotlin",
    "slot": "codecontests-1353-f-decreasing-heights-kotlin",
    "base": "5f3db11dff953709137a43cb59b3a6ff642226ab",
@@ -11657,6 +11839,32 @@
    "cases_sha256": "992bb0604869bbd1a11806158538515d76bfd1b4989f09e4c69c6ff0473b6e68",
    "pinned_cases_sha256": "992bb0604869bbd1a11806158538515d76bfd1b4989f09e4c69c6ff0473b6e68",
    "base_files_sha256": "9c8239c002b618257ddd09bf9eec6d50d60eaa87ecca41323197c7d0bcb3c7c4",
+   "owned": "main.kt",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/kotlin/codecontests-1361-e-james-and-the-chase-kotlin",
+   "slot": "codecontests-1361-e-james-and-the-chase-kotlin",
+   "base": "6c3ec014b1655e4a8b8cc27d4b28f5a3e14b7af2",
+   "revision": 1,
+   "brief_sha256": "1f6fd9aa1dcb1571b26da06239a5c8a49bc2a281f82ce3ef1f522f44dbd1a160",
+   "cases_sha256": "ade2d43816da7291713137f0287c9ffacbde0423d84b7de4ad001922c9fe323a",
+   "pinned_cases_sha256": "ade2d43816da7291713137f0287c9ffacbde0423d84b7de4ad001922c9fe323a",
+   "base_files_sha256": "3175c254f629be418e9dcc103ddcda8eccc1ef7c76134fc77f970fd480a6522b",
+   "owned": "main.kt",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/kotlin/codecontests-1366-f-jog-around-the-graph-kotlin",
+   "slot": "codecontests-1366-f-jog-around-the-graph-kotlin",
+   "base": "7fae06ae8a2c99686780c7d14a8ae4f7c48e448a",
+   "revision": 1,
+   "brief_sha256": "3b1861b345a6c7941112e26559b57cd02c09c04677192df1a99467803f6135ea",
+   "cases_sha256": "2b998dc3af1c21f18dc2e094e6d69585206dc764179f9ad858da1e292712f78e",
+   "pinned_cases_sha256": "2b998dc3af1c21f18dc2e094e6d69585206dc764179f9ad858da1e292712f78e",
+   "base_files_sha256": "6208e9792af798ed6a6c1d3b54c523ba437a25a9b6e35e6fbd571bd9a98b0f08",
    "owned": "main.kt",
    "family": "corpus",
    "catalog": "pro"
@@ -11725,6 +11933,19 @@
    "owned": "main.kt",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/kotlin/codecontests-1392-i-kevin-and-grid-kotlin",
+   "slot": "codecontests-1392-i-kevin-and-grid-kotlin",
+   "base": "411dd139fe90b6778a06e9df532ddb6a379e84f0",
+   "revision": 1,
+   "brief_sha256": "74609daa994d4702627442667bf794d8d981bfd48d04f9c1bb7024a2bed6cc71",
+   "cases_sha256": "be8e62a020819d5c72367bb8b2e3d7279c33ad8111f03445e476e752e071d15c",
+   "pinned_cases_sha256": "be8e62a020819d5c72367bb8b2e3d7279c33ad8111f03445e476e752e071d15c",
+   "base_files_sha256": "4e209e0ce898028ca0befbdaa53c53607913131403bb632bacd9959baa765c3e",
+   "owned": "main.kt",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/kotlin/codecontests-1486-e-paired-payment-kotlin",
@@ -12663,6 +12884,19 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/lobster2/codecontests-1019-e-raining-season-lobster",
+   "slot": "codecontests-1019-e-raining-season-lobster",
+   "base": "71880eaa820e06c3e9ef857586ec13a175dbdf51",
+   "revision": 1,
+   "brief_sha256": "27f06a00465153cbb64884ec3db5bc4371924c8a1f5a66a6d4f4286e67c36fe9",
+   "cases_sha256": "516d28fbcfae93db2c7650c9b5bad16fb22591e3f0115c73172aa06adff26e2f",
+   "pinned_cases_sha256": "516d28fbcfae93db2c7650c9b5bad16fb22591e3f0115c73172aa06adff26e2f",
+   "base_files_sha256": "7cd945492a04660e5cf3d943114f3affb6cb92d23452226bb6b352888082f2f9",
+   "owned": "main.lobster",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/lobster2/codecontests-1023-g-pisces-lobster",
    "slot": "codecontests-1023-g-pisces-lobster",
    "base": "9b705ef6aaff12e218ccaae519fd01ab944bd0e2",
@@ -13040,6 +13274,19 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/lobster2/codecontests-1366-f-jog-around-the-graph-lobster",
+   "slot": "codecontests-1366-f-jog-around-the-graph-lobster",
+   "base": "679aba6311702f9be05a1d77905c06c6efb3e1be",
+   "revision": 1,
+   "brief_sha256": "1c635862ee10e168f0987efe6f341f126da423d35a815c43369181d97e84f578",
+   "cases_sha256": "17e49693961755759055d84ea3499f98cbe504b5b64bbdab6c9ffb33d6355d64",
+   "pinned_cases_sha256": "17e49693961755759055d84ea3499f98cbe504b5b64bbdab6c9ffb33d6355d64",
+   "base_files_sha256": "61590d15ab3a9b878ba5cfe1a2fb6263c33e413034c4b1823023c40862fc3a6b",
+   "owned": "main.lobster",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/lobster2/codecontests-1366-g-construct-the-string-lobster",
    "slot": "codecontests-1366-g-construct-the-string-lobster",
    "base": "78c20999c636f87922202daeab01562092801911",
@@ -13142,6 +13389,19 @@
    "owned": "main.lobster",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/lobster2/codecontests-1439-e-cheat-and-win-lobster",
+   "slot": "codecontests-1439-e-cheat-and-win-lobster",
+   "base": "95dd2ab9770b7b74814cae28c546dc0ebfd0ce82",
+   "revision": 1,
+   "brief_sha256": "b3f2c4883fb5944d3e1a9e2b00322d5bf886ab74517f6bfd15328ff9a10e0c08",
+   "cases_sha256": "d297b9b841a1b1b9494bc9d0d7087ffa8d0db094daab8b444b7db3972f9013da",
+   "pinned_cases_sha256": "d297b9b841a1b1b9494bc9d0d7087ffa8d0db094daab8b444b7db3972f9013da",
+   "base_files_sha256": "45a56a3e00129be69200855bce19b333ffcc5894eed36b4af8d8415de042fe6b",
+   "owned": "main.lobster",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/codecontests-1445-b-elimination-lobster",
@@ -13248,6 +13508,32 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/lobster2/codecontests-1464-f-my-beautiful-madness-lobster",
+   "slot": "codecontests-1464-f-my-beautiful-madness-lobster",
+   "base": "0c515cfeb666685791476ff324a7d5a5094b4903",
+   "revision": 1,
+   "brief_sha256": "bae6bcdcb657bd80f9fc38c0976840a4d954cad0300b3a2c26c2ef8f1c388713",
+   "cases_sha256": "93ceec45a016d7c77116349c766a2352a4b0a2ed341a35b985325f5ceb3e8dcf",
+   "pinned_cases_sha256": "93ceec45a016d7c77116349c766a2352a4b0a2ed341a35b985325f5ceb3e8dcf",
+   "base_files_sha256": "4903cbc87222d5276c14a2a8f033563bb552218cd6b7bd015c8ab1c209fe27b6",
+   "owned": "main.lobster",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/lobster2/codecontests-1470-e-strange-permutation-lobster",
+   "slot": "codecontests-1470-e-strange-permutation-lobster",
+   "base": "0458ef4065beb0d7902ee2ddf759a15228332e22",
+   "revision": 1,
+   "brief_sha256": "484dc67a3165f98c8b70178e013bc5f077f8b172a068e1a26d76e1b092591c4e",
+   "cases_sha256": "87039bc0eceeac084ad31e4fee59f31e54da17a39ca5013673cdaf652e4a86b7",
+   "pinned_cases_sha256": "87039bc0eceeac084ad31e4fee59f31e54da17a39ca5013673cdaf652e4a86b7",
+   "base_files_sha256": "319893b8574c7915584ae04cdaaf3818d2931c1864d31c8cccd3f5a61e58ffd2",
+   "owned": "main.lobster",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/lobster2/codecontests-1486-e-paired-payment-lobster",
    "slot": "codecontests-1486-e-paired-payment-lobster",
    "base": "33af66655a0cd68c6828a57b928a512ac4b139c4",
@@ -13298,6 +13584,19 @@
    "owned": "main.lobster",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/lobster2/codecontests-1517-g-starry-night-camping-lobster",
+   "slot": "codecontests-1517-g-starry-night-camping-lobster",
+   "base": "8de4907ee581f7b7858e060f4648d01fea49fcfc",
+   "revision": 1,
+   "brief_sha256": "4d735bda81903b97ee7781241141420690ae5a7c22a10cdaafb0a81094638da6",
+   "cases_sha256": "131c842e237537d7f65549da9fbbbec6d74cd6de6c60f0f99e4b80e4262c1826",
+   "pinned_cases_sha256": "131c842e237537d7f65549da9fbbbec6d74cd6de6c60f0f99e4b80e4262c1826",
+   "base_files_sha256": "c3a5ea8757a0a7b6757e1c954addd9d1ce2b54e31247f7b2e3394d78034cae4f",
+   "owned": "main.lobster",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/codecontests-1519-f-chests-and-keys-lobster",
@@ -13989,6 +14288,19 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/lua2/codecontests-1019-e-raining-season-lua",
+   "slot": "codecontests-1019-e-raining-season-lua",
+   "base": "5f8934b0d9c7ffed41b2fd91bc6ded76918e16e9",
+   "revision": 1,
+   "brief_sha256": "5bd555f1f08c7b777bee2d893c8d61d67a9cb81b9a0736894b2db23deececbf0",
+   "cases_sha256": "646c64f52fd7d0a204ff586e1053802ff098850b057e254ddbeeb5c3c6e90bd2",
+   "pinned_cases_sha256": "646c64f52fd7d0a204ff586e1053802ff098850b057e254ddbeeb5c3c6e90bd2",
+   "base_files_sha256": "cf0ce96198c2209169d65c24aff9c7ad0aad60acc207769eb8450f21983647d0",
+   "owned": "main.lua",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/lua2/codecontests-1023-g-pisces-lua",
    "slot": "codecontests-1023-g-pisces-lua",
    "base": "e78c9e4c0beec1e7f0e719c71c81e9bde2bfdaff",
@@ -14366,6 +14678,19 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/lua2/codecontests-1366-f-jog-around-the-graph-lua",
+   "slot": "codecontests-1366-f-jog-around-the-graph-lua",
+   "base": "2f683929cfcf9d7cb46f9922f1327e92b1edfee8",
+   "revision": 1,
+   "brief_sha256": "24c2f48ce6148fa0a052025af96864406efa8235366e2da3b17248b1be24d392",
+   "cases_sha256": "113acaedde0b59e53d884ddcd20c0131792f2c8513b13f4728eaa8e0c441905c",
+   "pinned_cases_sha256": "113acaedde0b59e53d884ddcd20c0131792f2c8513b13f4728eaa8e0c441905c",
+   "base_files_sha256": "822d4b1b7f48a6cbf856344e759b1091a043a44de9541559ba82586a081871db",
+   "owned": "main.lua",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/lua2/codecontests-1366-g-construct-the-string-lua",
    "slot": "codecontests-1366-g-construct-the-string-lua",
    "base": "6478ba64c05c0bb7f812a07c966d04f0dbb64df9",
@@ -14465,6 +14790,19 @@
    "cases_sha256": "d1ec39eb032ae5a08e0c7ff447c15e8c848f8da9dd4e3a81b59703982bce8739",
    "pinned_cases_sha256": "d1ec39eb032ae5a08e0c7ff447c15e8c848f8da9dd4e3a81b59703982bce8739",
    "base_files_sha256": "a408ed8fe9786d5696f5be5fb84a36f1d888ede0dc1f4e1fa9cfca5989a6e520",
+   "owned": "main.lua",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/lua2/codecontests-1439-e-cheat-and-win-lua",
+   "slot": "codecontests-1439-e-cheat-and-win-lua",
+   "base": "aacd33428864c4b6c9cf779f02bc3b7d28d2f316",
+   "revision": 1,
+   "brief_sha256": "290f342edab323a01a9ac8eafcbcec41e263314a64cac2907e66498e781ae27d",
+   "cases_sha256": "a5cc5834959db148bd74a5d2bd465c5c8dc5420dee69e07948b42f335764b361",
+   "pinned_cases_sha256": "a5cc5834959db148bd74a5d2bd465c5c8dc5420dee69e07948b42f335764b361",
+   "base_files_sha256": "cfe9190263ca4d79b4900c67bc1413cb19446c79eccbf3a20135ac4bbf086fee",
    "owned": "main.lua",
    "family": "corpus",
    "catalog": "pro"
@@ -14574,6 +14912,32 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/lua2/codecontests-1464-f-my-beautiful-madness-lua",
+   "slot": "codecontests-1464-f-my-beautiful-madness-lua",
+   "base": "1b3427435ad65ff3bb153c673daac9d0b9c8e3f6",
+   "revision": 1,
+   "brief_sha256": "2d8af988180e7af8ee94d0d899c39473d1d93072cac6d4cec66e34bc0097dfa2",
+   "cases_sha256": "ba877bcad3ffcd5ef7b0de099ae20f38970ea29053bbab601f2b5915d600bcb7",
+   "pinned_cases_sha256": "ba877bcad3ffcd5ef7b0de099ae20f38970ea29053bbab601f2b5915d600bcb7",
+   "base_files_sha256": "152378055f71646c9e3745da3e01c1742bef167096f10238de3d7afc6ccd0c9d",
+   "owned": "main.lua",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/lua2/codecontests-1470-e-strange-permutation-lua",
+   "slot": "codecontests-1470-e-strange-permutation-lua",
+   "base": "320721ad7c84df338fb2683ae01331db0510b156",
+   "revision": 1,
+   "brief_sha256": "3c57b2ed363bf3b29c4595563edfcf1d7cc8269458d668c306614bd53504ca67",
+   "cases_sha256": "2b8c2417515a3789839f51c2a51eea36d4682c48ea78d8f5336e5011447aa306",
+   "pinned_cases_sha256": "2b8c2417515a3789839f51c2a51eea36d4682c48ea78d8f5336e5011447aa306",
+   "base_files_sha256": "d485c1bd6ab46966a692c0e358c8714e7fcc622c066812a44f4a077b669d50a0",
+   "owned": "main.lua",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/lua2/codecontests-1491-h-yuezheng-ling-and-dynamic-tree-lua",
    "slot": "codecontests-1491-h-yuezheng-ling-and-dynamic-tree-lua",
    "base": "563472ed7a3d92be58c0727d9687a02bc5c8c719",
@@ -14611,6 +14975,19 @@
    "owned": "main.lua",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/lua2/codecontests-1517-g-starry-night-camping-lua",
+   "slot": "codecontests-1517-g-starry-night-camping-lua",
+   "base": "7c1f3ae6a1247c91294d55e8e471f05f670f8e23",
+   "revision": 1,
+   "brief_sha256": "3884ffb1c992742b719cc0fadfb6ba545c9d2bb55c97908450c8d6ac46b499a8",
+   "cases_sha256": "f5b0cd3e879581dbb593cb92080d7cde93c077581277674da468cc3c4332ef3f",
+   "pinned_cases_sha256": "f5b0cd3e879581dbb593cb92080d7cde93c077581277674da468cc3c4332ef3f",
+   "base_files_sha256": "36613246fb48a81d4d1a89e2a5d25c967dd665792426db0b9a350f2e7525a39d",
+   "owned": "main.lua",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/lua2/codecontests-1519-f-chests-and-keys-lua",
@@ -14652,6 +15029,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/lua2/codecontests-1534-g-a-new-beginning-lua",
+   "slot": "codecontests-1534-g-a-new-beginning-lua",
+   "base": "6107e0f50dcd5d144e8f097b12cbcc002eb3642a",
+   "revision": 1,
+   "brief_sha256": "d40992d476b8154756ea9d96cdae1528808cf87135a59b3050f3ebd86ea2420c",
+   "cases_sha256": "5d26584ca4c1259bde3fc0ae07b0688e8dfa700f9b8cd2faecf2d0cbfdebdeda",
+   "pinned_cases_sha256": "5d26584ca4c1259bde3fc0ae07b0688e8dfa700f9b8cd2faecf2d0cbfdebdeda",
+   "base_files_sha256": "eb6f05bb6cb71323ad80b4a20c2268e6edfdd9c87e921003c1edc2d02c774bbe",
+   "owned": "main.lua",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/lua2/codecontests-1535-a-fair-playoff-lua",
    "slot": "codecontests-1535-a-fair-playoff-lua",
    "base": "078009a02002a2b7cc1898bfdd5082647ca6b926",
@@ -14663,6 +15053,19 @@
    "owned": "main.lua",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/lua2/codecontests-1553-g-common-divisor-graph-lua",
+   "slot": "codecontests-1553-g-common-divisor-graph-lua",
+   "base": "0573878223977cf8e77ee18fcc2845dd168c3f56",
+   "revision": 1,
+   "brief_sha256": "79b0eb17b86b24b20cdc1cfdef9ba5c005e7a7665d76ca047edc582e24c87ff0",
+   "cases_sha256": "1f4adb98da38ef66d7797b38b5f721cc2d1df20134f32c5a837d859e652c389e",
+   "pinned_cases_sha256": "1f4adb98da38ef66d7797b38b5f721cc2d1df20134f32c5a837d859e652c389e",
+   "base_files_sha256": "2f13f99afc6e7fee8445914924d7ce92797262d822ca6aac8b6156aaa5a55236",
+   "owned": "main.lua",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/lua2/codecontests-1562-a-the-miracle-and-the-sleeper-lua",
@@ -15250,6 +15653,19 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/moo2/codecontests-1019-e-raining-season-moo",
+   "slot": "codecontests-1019-e-raining-season-moo",
+   "base": "3bf9caf125ad94a64ecf3501f544d930f41ddf92",
+   "revision": 1,
+   "brief_sha256": "19197132a239abcb831a30557174f700c36cc21185b711512cb50e98d75c8dbe",
+   "cases_sha256": "4e9162fe6960df8ac29d33bee1763b735949df9ecf34bc1543e0578044f43b5f",
+   "pinned_cases_sha256": "4e9162fe6960df8ac29d33bee1763b735949df9ecf34bc1543e0578044f43b5f",
+   "base_files_sha256": "e9f0fc6c68176a0dad85a56c4791201f5140b1e3ffcd41e8a7a26ab7aa1821e8",
+   "owned": "main.moo",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/moo2/codecontests-1023-g-pisces-moo",
    "slot": "codecontests-1023-g-pisces-moo",
    "base": "06bc1c3baf4de95b87f46a0d2a194b68e8f62290",
@@ -15601,6 +16017,19 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/moo2/codecontests-1366-f-jog-around-the-graph-moo",
+   "slot": "codecontests-1366-f-jog-around-the-graph-moo",
+   "base": "e4f6b43fb31e8ad9074528e0c2ff966165bf11fb",
+   "revision": 1,
+   "brief_sha256": "36a2d3e7df6ba0653d598c25eb30c046cbbf3ac241d1e8b21d5e6bf782090bae",
+   "cases_sha256": "df379b79043ed44747485f9fbb2f5e5ef80162082d33fac236486734a04dfc30",
+   "pinned_cases_sha256": "df379b79043ed44747485f9fbb2f5e5ef80162082d33fac236486734a04dfc30",
+   "base_files_sha256": "6bc854a66fe2ff379d40d3682f223b07ce4c49a465ef7fc380a8b5f40c3ce23f",
+   "owned": "main.moo",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/moo2/codecontests-1366-g-construct-the-string-moo",
    "slot": "codecontests-1366-g-construct-the-string-moo",
    "base": "06bee2deebdc7143c9554a67d925021ee3b2cea9",
@@ -15700,6 +16129,19 @@
    "cases_sha256": "d6098ef6be97afb9f6816073fefa2100d3755df4af1e5f688461c19e78266544",
    "pinned_cases_sha256": "d6098ef6be97afb9f6816073fefa2100d3755df4af1e5f688461c19e78266544",
    "base_files_sha256": "cbd5ce2a806ded7d6f23fa6107e5edfafb9e802569112f38d74865e31b8e202a",
+   "owned": "main.moo",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/moo2/codecontests-1439-e-cheat-and-win-moo",
+   "slot": "codecontests-1439-e-cheat-and-win-moo",
+   "base": "0cbd6c9a7543f6e548ae9e7bbbb89bea45525fb4",
+   "revision": 1,
+   "brief_sha256": "85fe4133fec82396d42e448f171cdc1347afdf6c27c5069c8d6911b9d351aa9b",
+   "cases_sha256": "05de63b3716134ca164d7ac5da9ab87acb6545e187321b2387b39e1ef36195dd",
+   "pinned_cases_sha256": "05de63b3716134ca164d7ac5da9ab87acb6545e187321b2387b39e1ef36195dd",
+   "base_files_sha256": "e92b583142266ce759cacc7cd72b96f5a1bdbdbbc5b5cf1a55cfe6f5b48fdde7",
    "owned": "main.moo",
    "family": "corpus",
    "catalog": "pro"
@@ -15809,6 +16251,32 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/moo2/codecontests-1464-f-my-beautiful-madness-moo",
+   "slot": "codecontests-1464-f-my-beautiful-madness-moo",
+   "base": "40d154dc8c8b27d49e68618c81e1e0e57722ff98",
+   "revision": 1,
+   "brief_sha256": "a26d3a4f744deb30d2cdbf94c66e76313d1ff0422d80fe415590348341c723e4",
+   "cases_sha256": "fe16fbddafaa3cfa65925a13d70a77ae13191dc38b024cf6426231c2305acbe9",
+   "pinned_cases_sha256": "fe16fbddafaa3cfa65925a13d70a77ae13191dc38b024cf6426231c2305acbe9",
+   "base_files_sha256": "d31afe94d2896a35befc4698c346bb3d27a2957751897b94b917a7fa371a8cb4",
+   "owned": "main.moo",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/moo2/codecontests-1470-e-strange-permutation-moo",
+   "slot": "codecontests-1470-e-strange-permutation-moo",
+   "base": "15caca001473d2be62742ed5a61698116cb63366",
+   "revision": 1,
+   "brief_sha256": "c25ed99f57fe56b7ec241e1281f62c1bd7b0153a139f3a5d003bd61d49c02cb8",
+   "cases_sha256": "57bdbc6ea90ee396cc7465be7ef0dd279e6e4c931996f8b70d605eb13969b50f",
+   "pinned_cases_sha256": "57bdbc6ea90ee396cc7465be7ef0dd279e6e4c931996f8b70d605eb13969b50f",
+   "base_files_sha256": "8bbcd3ec8ee9019a9028b5bdbf16115462a9285f42603901b7406125d773390a",
+   "owned": "main.moo",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/moo2/codecontests-1491-h-yuezheng-ling-and-dynamic-tree-moo",
    "slot": "codecontests-1491-h-yuezheng-ling-and-dynamic-tree-moo",
    "base": "ccf040c7143f16e96bb65cdf9098d6b8a7a9f14b",
@@ -15843,6 +16311,19 @@
    "cases_sha256": "1deb19a7fca48fe3c1e88d0ae6e9158a990c30a8de59179bb7b7e71f0de957e7",
    "pinned_cases_sha256": "1deb19a7fca48fe3c1e88d0ae6e9158a990c30a8de59179bb7b7e71f0de957e7",
    "base_files_sha256": "a2f52e7b96d1f21ca21c6341600f25c6d4a69aae802535cfaca664a609917ab6",
+   "owned": "main.moo",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/moo2/codecontests-1517-g-starry-night-camping-moo",
+   "slot": "codecontests-1517-g-starry-night-camping-moo",
+   "base": "7849ac5bfa63967b1236b1898d783fa5cd0f88a7",
+   "revision": 1,
+   "brief_sha256": "20207f0f8f04f44f9cb5d30155a1c45892b8063beb33e98df98d2dea92763ddd",
+   "cases_sha256": "2b1770bbf8a56a63d2fc5886e3763c92ff2a9b2e630107966bfa688cd7b6bf3c",
+   "pinned_cases_sha256": "2b1770bbf8a56a63d2fc5886e3763c92ff2a9b2e630107966bfa688cd7b6bf3c",
+   "base_files_sha256": "816d31d127338333ad996929a512115333f7f88bd9ca81ad41c1b0fb7553e2eb",
    "owned": "main.moo",
    "family": "corpus",
    "catalog": "pro"
@@ -16927,6 +17408,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/odin/codecontests-1366-f-jog-around-the-graph-odin",
+   "slot": "codecontests-1366-f-jog-around-the-graph-odin",
+   "base": "5a216eadf7bdcf77bffcd9079cccdc2bba1918b9",
+   "revision": 1,
+   "brief_sha256": "f1fdac3618c53c6ea3f78d1b840be1dbe309ca3c34841e7a06d5ad4aace3ad56",
+   "cases_sha256": "e8ee82813f50cf16bc299b9e557d505a68429a96f9d9fe776e9d5e18ea81e590",
+   "pinned_cases_sha256": "e8ee82813f50cf16bc299b9e557d505a68429a96f9d9fe776e9d5e18ea81e590",
+   "base_files_sha256": "cafd5bf97973d469bd9675a7092bd445a4a7134c1d34eac630b67f3417f2cb0b",
+   "owned": "main/main.odin",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/odin/codecontests-1366-g-construct-the-string-odin",
    "slot": "codecontests-1366-g-construct-the-string-odin",
    "base": "c59b34d066f9571c6b90eb00af2217623c388f80",
@@ -16992,6 +17486,19 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/odin/codecontests-1439-e-cheat-and-win-odin",
+   "slot": "codecontests-1439-e-cheat-and-win-odin",
+   "base": "a6b160a107e66a6556e38de1cb28c2e6b6457452",
+   "revision": 1,
+   "brief_sha256": "1d320965d417d74b5c78e7cb07b8a67c61314f4892d5163e09a5465d07b33b56",
+   "cases_sha256": "505ad2e0a8537f570fa04b299f4216b6690402e4b56276239a0c39b51eaedf4e",
+   "pinned_cases_sha256": "505ad2e0a8537f570fa04b299f4216b6690402e4b56276239a0c39b51eaedf4e",
+   "base_files_sha256": "3c97fbc3596777104f83813b1588da618316283aad031d5de7b29a92b577b7cf",
+   "owned": "main/main.odin",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/odin/codecontests-1445-b-elimination-odin",
    "slot": "codecontests-1445-b-elimination-odin",
    "base": "805215602c3355735f77976d032706ddfd21d5ce",
@@ -17026,6 +17533,32 @@
    "cases_sha256": "e446eace01cab97db5dacdfde9e1631734f405ac239b119ba536910d8c09c845",
    "pinned_cases_sha256": "e446eace01cab97db5dacdfde9e1631734f405ac239b119ba536910d8c09c845",
    "base_files_sha256": "9e42b91ce57e0f708c7479b2a386b11dedf8432456e3cbb8e984116bd20a47a9",
+   "owned": "main/main.odin",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/odin/codecontests-1464-f-my-beautiful-madness-odin",
+   "slot": "codecontests-1464-f-my-beautiful-madness-odin",
+   "base": "e6e25bace7e52c7fa2a97e7166f94e90773eb18c",
+   "revision": 1,
+   "brief_sha256": "7c5a1fbc4ea14ecc3f4c24e5fe9b24a7f45b004ff41084bcbc58e5e870314eea",
+   "cases_sha256": "a977d12e51d28b706c8de2edd81cf6297b4e885edab2b23092c25166d96cd5e3",
+   "pinned_cases_sha256": "a977d12e51d28b706c8de2edd81cf6297b4e885edab2b23092c25166d96cd5e3",
+   "base_files_sha256": "7b2f4fbd255767e529b1bb595c6f315dadc14834f9b14e5f9703092baac53f68",
+   "owned": "main/main.odin",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/odin/codecontests-1470-e-strange-permutation-odin",
+   "slot": "codecontests-1470-e-strange-permutation-odin",
+   "base": "08bdeebb2cf7b4aec5bb9553012c05336d2fa127",
+   "revision": 1,
+   "brief_sha256": "70014571c25ea9c1be18146d79e98d55b517a1c7cd9b4ff6a185690e112226d9",
+   "cases_sha256": "f6b47a63e10034a95b8eabcc2b938bf352e2ea1907df11374ab8d3cb0de1ce63",
+   "pinned_cases_sha256": "f6b47a63e10034a95b8eabcc2b938bf352e2ea1907df11374ab8d3cb0de1ce63",
+   "base_files_sha256": "0b2c25e293f3f75bc9b19313dd8822fb3a354b4fda07d4853e14bc1ccd08915c",
    "owned": "main/main.odin",
    "family": "corpus",
    "catalog": "pro"
@@ -17070,6 +17603,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/odin/codecontests-1517-g-starry-night-camping-odin",
+   "slot": "codecontests-1517-g-starry-night-camping-odin",
+   "base": "9ba347a2eff0f0bff80241c4623a5bbbab193a15",
+   "revision": 1,
+   "brief_sha256": "6a1b81102f203d7858e65eae3af07d0ded56b2e07863947c95ebfde0fdc8fffd",
+   "cases_sha256": "e8b743b772aabe9411ef2527b17649077719cda27de63b5e12cdf4672f4462ee",
+   "pinned_cases_sha256": "e8b743b772aabe9411ef2527b17649077719cda27de63b5e12cdf4672f4462ee",
+   "base_files_sha256": "de39ff3d1de650732985cfbad496482504eb6aec708be869652c63dcaf01513b",
+   "owned": "main/main.odin",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/odin/codecontests-1519-f-chests-and-keys-odin",
    "slot": "codecontests-1519-f-chests-and-keys-odin",
    "base": "0b5d66123940bedfa1b994d27bb8574af5b7ec88",
@@ -17094,6 +17640,32 @@
    "owned": "main/main.odin",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/odin/codecontests-1540-e-tasty-dishes-odin",
+   "slot": "codecontests-1540-e-tasty-dishes-odin",
+   "base": "417077c140acc46f622a010c09c120b2a599a2f9",
+   "revision": 1,
+   "brief_sha256": "ef0e71b96fe7da493a5f783351dc0beca05b1e50d89b1aa0f353274aeca3eb9e",
+   "cases_sha256": "56c51838dee01b02717768d22ccdd363fd09560dccd6616afb3c98c9f6b14422",
+   "pinned_cases_sha256": "56c51838dee01b02717768d22ccdd363fd09560dccd6616afb3c98c9f6b14422",
+   "base_files_sha256": "0397fa35a1f15e2ce787522a7c74b50ced082e8b65408c78fa7c4d7df6e136c7",
+   "owned": "main/main.odin",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/odin/codecontests-1553-g-common-divisor-graph-odin",
+   "slot": "codecontests-1553-g-common-divisor-graph-odin",
+   "base": "48b96e4b4f2d9d5a315bc0ba0b34d9d3ed1abaac",
+   "revision": 1,
+   "brief_sha256": "9f46e1520024c8cd2dbfddbfe563d405653668cea90fb2796f5597e819a5ca94",
+   "cases_sha256": "76654b3a1ed47702e085c4ead98ae53b27dd424edbf3701a9618bf6a2aec5b92",
+   "pinned_cases_sha256": "76654b3a1ed47702e085c4ead98ae53b27dd424edbf3701a9618bf6a2aec5b92",
+   "base_files_sha256": "6da5d25dad8ea4fd9c22dbce4a5c7090da5dc477f07bb1e7237471b65f2d9327",
+   "owned": "main/main.odin",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/odin/codecontests-1562-a-the-miracle-and-the-sleeper-odin",
@@ -17148,6 +17720,32 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/odin/codecontests-1586-i-omkar-and-mosaic-odin",
+   "slot": "codecontests-1586-i-omkar-and-mosaic-odin",
+   "base": "3eeb448fac7a361ad9cdc977e19c2fc6380706d2",
+   "revision": 1,
+   "brief_sha256": "04f60c0d9e5cfc5a9107b1791d350f541015e12cff1a114a057c9879e2fd46a0",
+   "cases_sha256": "7662cdfa71f83cdcef3a1ee3fe6837975e3992ec51f27c1a9ae84b06261b71a4",
+   "pinned_cases_sha256": "7662cdfa71f83cdcef3a1ee3fe6837975e3992ec51f27c1a9ae84b06261b71a4",
+   "base_files_sha256": "43eeb039608b21d9328646495f3a6c42146a36e1cec05d08a02931e1d4aa5da2",
+   "owned": "main/main.odin",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/odin/codecontests-1608-e-the-cells-on-the-paper-odin",
+   "slot": "codecontests-1608-e-the-cells-on-the-paper-odin",
+   "base": "be3e79b215ac46e7e7100e54e1c95ead0343635f",
+   "revision": 1,
+   "brief_sha256": "3e6ba05b0f59b3b92e5d7af97055b73c189b6c9242b862df3bed0a6f46d69ee4",
+   "cases_sha256": "c4aab5ccf724c6a6141459bec721ca4e03be855ea9001d041c5c108eafb2ebb4",
+   "pinned_cases_sha256": "c4aab5ccf724c6a6141459bec721ca4e03be855ea9001d041c5c108eafb2ebb4",
+   "base_files_sha256": "0697898029c17110957433b87daacc2fbe9167a582d01cf2429304c05d81ec88",
+   "owned": "main/main.odin",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/odin/codecontests-1619-b-squares-and-cubes-odin",
    "slot": "codecontests-1619-b-squares-and-cubes-odin",
    "base": "57123ec429c4615cc67662e98c6bdcd0372a5ba3",
@@ -17172,6 +17770,19 @@
    "owned": "main/main.odin",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/odin/codecontests-191-d-metro-scheme-odin",
+   "slot": "codecontests-191-d-metro-scheme-odin",
+   "base": "0d377f0188b5ae31184555816b9489b83beeb05c",
+   "revision": 1,
+   "brief_sha256": "df44ab155efb913394deba5bde79acce8d407281e72231a6c1fb65ff541ece10",
+   "cases_sha256": "2abfdd00f0533d7b41d8bc51209f61ccfb68b457261a98c5e75b078dedb5ae85",
+   "pinned_cases_sha256": "2abfdd00f0533d7b41d8bc51209f61ccfb68b457261a98c5e75b078dedb5ae85",
+   "base_files_sha256": "3d78001367a7d47fc2b7bc7857f17c2cfe7d272cdc6010250a5f9bc5c00321bb",
+   "owned": "main/main.odin",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/odin/codecontests-21-c-stripe-2-odin",
@@ -19761,6 +20372,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/rust2/codecontests-1334-g-substring-search-rust",
+   "slot": "codecontests-1334-g-substring-search-rust",
+   "base": "0f23e066a8a87014b515d095cfa2e7220ba37e79",
+   "revision": 1,
+   "brief_sha256": "d19d46dd168fd5038b312bccdb5b0d849d29ab902488c8f29cbbd43849b1df6a",
+   "cases_sha256": "cf4ee2b55661f1693876c1b99cbd4d78458ae1205832c515e99a4b6bfec429b0",
+   "pinned_cases_sha256": "cf4ee2b55661f1693876c1b99cbd4d78458ae1205832c515e99a4b6bfec429b0",
+   "base_files_sha256": "a96e72825130e573567d07f7dcc9b557172d4c4db2cfda38e7ef1296bf0e2f59",
+   "owned": "main.rs",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/rust2/codecontests-1335-a-candies-and-two-sisters-rust",
    "slot": "codecontests-1335-a-candies-and-two-sisters-rust",
    "base": "254e7d2b59eb2fb630ed59bd64b9dbeee9e9e8c1",
@@ -19785,6 +20409,19 @@
    "owned": "main.rs",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/rust2/codecontests-1366-f-jog-around-the-graph-rust",
+   "slot": "codecontests-1366-f-jog-around-the-graph-rust",
+   "base": "c18179cdd58b3c03877c5b4eee5d1945f84c900c",
+   "revision": 1,
+   "brief_sha256": "d2dc43abc3636f4c3fc7490518de1a45e11620cdf349fe841c8d484cf1c2370b",
+   "cases_sha256": "5bff6a156b635f97eba46d800441dc08c5e78ed4799e71ba581740e2a8509a42",
+   "pinned_cases_sha256": "5bff6a156b635f97eba46d800441dc08c5e78ed4799e71ba581740e2a8509a42",
+   "base_files_sha256": "044187e250b1a25451997a30f73999f0362ce8850dfaa12e43ccd60b66b32612",
+   "owned": "main.rs",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/rust2/codecontests-1366-g-construct-the-string-rust",
@@ -19967,6 +20604,32 @@
    "owned": "main.rs",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/rust2/codecontests-1464-f-my-beautiful-madness-rust",
+   "slot": "codecontests-1464-f-my-beautiful-madness-rust",
+   "base": "2c20b4f1c94b75913215f675532c1d3684d73e85",
+   "revision": 1,
+   "brief_sha256": "2aca44ee6fc93cb19f14ea2b015a0b7e2a87cd473f6380948501fae7c336af39",
+   "cases_sha256": "9ce2041177ef930c4ea9dbef506e07474633614047386a2b57e3e1f38870bba0",
+   "pinned_cases_sha256": "9ce2041177ef930c4ea9dbef506e07474633614047386a2b57e3e1f38870bba0",
+   "base_files_sha256": "74d64659c94b1a093e2843d1acc57b917d2fa0c14501b2734cb182f8bba57cea",
+   "owned": "main.rs",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/rust2/codecontests-1470-e-strange-permutation-rust",
+   "slot": "codecontests-1470-e-strange-permutation-rust",
+   "base": "50a58bb524ab9c162d75388f88ec1d516b3cbf8b",
+   "revision": 1,
+   "brief_sha256": "5ee3b289436bfac2624294bff2ac77f816159636178f13fac365868e8799d61f",
+   "cases_sha256": "ec43425c8e7aad58e23ba6e056a1223e209ef2c6abbd370a4640ee5b37810ffd",
+   "pinned_cases_sha256": "ec43425c8e7aad58e23ba6e056a1223e209ef2c6abbd370a4640ee5b37810ffd",
+   "base_files_sha256": "a21a15392be9257d3f7efe33cee15eb964b8eccf76860f838723655e4ecea4d7",
+   "owned": "main.rs",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/rust2/codecontests-1473-a-replacing-elements-rust",
@@ -20944,6 +21607,19 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/scala/codecontests-1334-g-substring-search-scala",
+   "slot": "codecontests-1334-g-substring-search-scala",
+   "base": "5e148de0b61cb653589a22e3163ed97d7e9262b4",
+   "revision": 1,
+   "brief_sha256": "39f1f9ae9aac48e4a8a396299094ec35122fbe02654ce25a4dd72205691aea50",
+   "cases_sha256": "bd4f0c13497b96ad4eadf4526096689eab98aa9a6ec0642bc79d42ecafc4e05c",
+   "pinned_cases_sha256": "bd4f0c13497b96ad4eadf4526096689eab98aa9a6ec0642bc79d42ecafc4e05c",
+   "base_files_sha256": "822a7e68a16f8bbe31288ccd2c052f50d8784def374407f57ea1ad69eb7b3f74",
+   "owned": "main.scala",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/scala/codecontests-1353-f-decreasing-heights-scala",
    "slot": "codecontests-1353-f-decreasing-heights-scala",
    "base": "4184fd3edb56a922d516fd1a303d77620932c041",
@@ -20952,6 +21628,32 @@
    "cases_sha256": "5f9f098c7bcca711071944d18610a5eb314d6d4cab8f6258c80c1fd5a022135a",
    "pinned_cases_sha256": "5f9f098c7bcca711071944d18610a5eb314d6d4cab8f6258c80c1fd5a022135a",
    "base_files_sha256": "d99d1b9b1e253455c38261a2e14d4268a1a09962ebb0772e4fecbfd9c67b76cb",
+   "owned": "main.scala",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/scala/codecontests-1361-e-james-and-the-chase-scala",
+   "slot": "codecontests-1361-e-james-and-the-chase-scala",
+   "base": "6eddf3c054bdb5897a94ba661372e3a3cc93c9d5",
+   "revision": 1,
+   "brief_sha256": "865162e3c25c606759135c1afb409c27fe5e7f30edd581cfe1c5bf024ec238df",
+   "cases_sha256": "97dece89c9be48de873d2eb95117960db429dc02781b18fa099be4cb8960d684",
+   "pinned_cases_sha256": "97dece89c9be48de873d2eb95117960db429dc02781b18fa099be4cb8960d684",
+   "base_files_sha256": "03c761ad5aec308e4caaed7c3acd775ebfb81bdbca308d920cb63ccde42abf74",
+   "owned": "main.scala",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/scala/codecontests-1366-f-jog-around-the-graph-scala",
+   "slot": "codecontests-1366-f-jog-around-the-graph-scala",
+   "base": "cded38f8c1e41eed03ee6f622c21cfe4f9333ce9",
+   "revision": 1,
+   "brief_sha256": "af3f097214fd95edfbeaabb492c9fb33c2646974d2ceabcff84f3583370e662d",
+   "cases_sha256": "8d34524271e286f0aa6ac0a4a419305279939f4ac4287649d3fc0db1f71dbcf6",
+   "pinned_cases_sha256": "8d34524271e286f0aa6ac0a4a419305279939f4ac4287649d3fc0db1f71dbcf6",
+   "base_files_sha256": "7fb6b19b7420b2088f7c2ffb4c2cb390b50be43d6506355b94e84e7d5344e284",
    "owned": "main.scala",
    "family": "corpus",
    "catalog": "pro"
@@ -21009,6 +21711,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/scala/codecontests-1392-i-kevin-and-grid-scala",
+   "slot": "codecontests-1392-i-kevin-and-grid-scala",
+   "base": "16a3cbe24e60aaba9edaf0cd938d2a9063827385",
+   "revision": 1,
+   "brief_sha256": "bcc0e5099503491f18a07489fd2aa16f9dbba7116c840268b8c245c90bb3e1a4",
+   "cases_sha256": "2d1ca996a20408876d171aacb9a0b98115150e54a2566419bd664eebaff7b5a9",
+   "pinned_cases_sha256": "2d1ca996a20408876d171aacb9a0b98115150e54a2566419bd664eebaff7b5a9",
+   "base_files_sha256": "462e497ee104fd49f95c3a742baa5ba6ac5a46c8009ec5cd93af55c12f27fed9",
+   "owned": "main.scala",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/scala/codecontests-1425-c-captain-of-knights-scala",
    "slot": "codecontests-1425-c-captain-of-knights-scala",
    "base": "675a6828dd06bed5900609889b79b928bb186457",
@@ -21035,6 +21750,32 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/scala/codecontests-1455-f-string-and-operations-scala",
+   "slot": "codecontests-1455-f-string-and-operations-scala",
+   "base": "4d2ec8e14f05246412853e545ff102eb99b207e9",
+   "revision": 1,
+   "brief_sha256": "63b8986a4be248a58866f05a227e185232534e3d896b1b3ea3b46adc7dcfdef0",
+   "cases_sha256": "856a85cd413ff796932350c71de8ff56a68999d0b660eedaffafa09c7e21c28b",
+   "pinned_cases_sha256": "856a85cd413ff796932350c71de8ff56a68999d0b660eedaffafa09c7e21c28b",
+   "base_files_sha256": "f6d3a49107586435320d5a9801f964ddee997d732e9f3b48b2af4fa792314f93",
+   "owned": "main.scala",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/scala/codecontests-1455-g-forbidden-value-scala",
+   "slot": "codecontests-1455-g-forbidden-value-scala",
+   "base": "cf4011079aeb12182edcb54f0450334a658a7083",
+   "revision": 1,
+   "brief_sha256": "e43dd167d42be87cac6a6e88e94ba9f7a4db7bd922f3692b5327a4abe08ed687",
+   "cases_sha256": "24a8f1336a13fe3ebd0af8d0a5dc0120a6c86b125a50abcc073252646b3c7f6c",
+   "pinned_cases_sha256": "24a8f1336a13fe3ebd0af8d0a5dc0120a6c86b125a50abcc073252646b3c7f6c",
+   "base_files_sha256": "2f19f63433e05915eccfc670e033332d9e815e1d8780511d8e3e70302fb41b18",
+   "owned": "main.scala",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/scala/codecontests-1458-d-flip-and-reverse-scala",
    "slot": "codecontests-1458-d-flip-and-reverse-scala",
    "base": "218cbfbb116935323a7c07c146432fbabbe63f50",
@@ -21043,6 +21784,19 @@
    "cases_sha256": "f7799f28fab29b03819ad57b7045642c48ad8af2ad1ac6108acd056fc477501d",
    "pinned_cases_sha256": "f7799f28fab29b03819ad57b7045642c48ad8af2ad1ac6108acd056fc477501d",
    "base_files_sha256": "a13cdc5df4b3dad4e60694b57734f0f8877398aee99fa690e457e7c83ee229e8",
+   "owned": "main.scala",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/scala/codecontests-1464-f-my-beautiful-madness-scala",
+   "slot": "codecontests-1464-f-my-beautiful-madness-scala",
+   "base": "2b539cab5e4fc37a9d36164eeb42035ae9a6f389",
+   "revision": 1,
+   "brief_sha256": "cbaa335c3bf4fb3798f3a06d31ef9d4ae3fbc1ad10ed2ece085b749574adaa42",
+   "cases_sha256": "c2c7f4d310e4419549438c667b0135f0a6983f4f473263dc990db1e68bf7febe",
+   "pinned_cases_sha256": "c2c7f4d310e4419549438c667b0135f0a6983f4f473263dc990db1e68bf7febe",
+   "base_files_sha256": "83b6ee92c8d9855062b95a6d8ba9fe482496c6801d3cb69bc5197e3494075c39",
    "owned": "main.scala",
    "family": "corpus",
    "catalog": "pro"
@@ -21173,6 +21927,19 @@
    "cases_sha256": "2da82fdd28621337ffd00534c36ed2a22b0d54ec4637d94d61974ffb2fb8739d",
    "pinned_cases_sha256": "2da82fdd28621337ffd00534c36ed2a22b0d54ec4637d94d61974ffb2fb8739d",
    "base_files_sha256": "644543d5ab3feb97e7f2e6275850b819464f75bf5a28e5d4da13759760a34ee6",
+   "owned": "main.scala",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/scala/codecontests-1586-i-omkar-and-mosaic-scala",
+   "slot": "codecontests-1586-i-omkar-and-mosaic-scala",
+   "base": "faed656770da92ac54e811cf055f10f08eb2ecf0",
+   "revision": 1,
+   "brief_sha256": "8cfba3b76e547b9e6daea650ba4f892e0f11252413c60735685a8714c7ec53c1",
+   "cases_sha256": "f606498c2e507fa8e605278cf3c06ee51988b26b3f13c531f64b20e39d8316b4",
+   "pinned_cases_sha256": "f606498c2e507fa8e605278cf3c06ee51988b26b3f13c531f64b20e39d8316b4",
+   "base_files_sha256": "632ae8139c67f32629e7100b02a49516b7539c67cc03a98d0c5a0678bf52e19f",
    "owned": "main.scala",
    "family": "corpus",
    "catalog": "pro"
@@ -23882,6 +24649,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/zig/codecontests-1366-f-jog-around-the-graph-zig",
+   "slot": "codecontests-1366-f-jog-around-the-graph-zig",
+   "base": "0c027559fe8ed2bf3c203e9b3c92cd71d650f86c",
+   "revision": 1,
+   "brief_sha256": "805ab5e13de1c927b2cc7d3a395cc415a24a1ff94644946934aeb85b1af2e2df",
+   "cases_sha256": "a5681daf3b16554bf50cfb71aeee3c602787233c1a072645de5f7b1c4edcc345",
+   "pinned_cases_sha256": "a5681daf3b16554bf50cfb71aeee3c602787233c1a072645de5f7b1c4edcc345",
+   "base_files_sha256": "e514eef6df6231c415c32c4063e9051356fd7053dcb275dd089d43437299e49d",
+   "owned": "main.zig",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/zig/codecontests-1366-g-construct-the-string-zig",
    "slot": "codecontests-1366-g-construct-the-string-zig",
    "base": "c6dd7e3f90fc8988ebb81e89fe98a12599610558",
@@ -23960,6 +24740,19 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/zig/codecontests-1439-e-cheat-and-win-zig",
+   "slot": "codecontests-1439-e-cheat-and-win-zig",
+   "base": "3d665a6f45ea4be57a1fc1f957d09efc10e08938",
+   "revision": 1,
+   "brief_sha256": "257fa867ebfef5c221f28563285645b79faa73e9d5a47a3f793a97208395463e",
+   "cases_sha256": "0ab47d9e204f2f5534cb8cbe1ef289e54b7742a00e88cee2fa5ccd4b26d3af6a",
+   "pinned_cases_sha256": "0ab47d9e204f2f5534cb8cbe1ef289e54b7742a00e88cee2fa5ccd4b26d3af6a",
+   "base_files_sha256": "17869d843e0769ed0fc39cf8383e3aaf0afb3fe28ee7ab07248cfb9b4f610c2e",
+   "owned": "main.zig",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/zig/codecontests-1445-b-elimination-zig",
    "slot": "codecontests-1445-b-elimination-zig",
    "base": "4ce951d3cb82874ec0173bec51f83611af74dc0a",
@@ -24012,6 +24805,32 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/zig/codecontests-1464-f-my-beautiful-madness-zig",
+   "slot": "codecontests-1464-f-my-beautiful-madness-zig",
+   "base": "006bff39a5625a418fd2899dd3c5d24d80191932",
+   "revision": 1,
+   "brief_sha256": "3e48eef9f3eae3d0c784e4fad393a8508ce42b65c7b1866ba623e6e32f87c0b2",
+   "cases_sha256": "256400fd8939b8d8cb84ace31f483e5fd241e80ed8062aa0df917cbd7c2d3c55",
+   "pinned_cases_sha256": "256400fd8939b8d8cb84ace31f483e5fd241e80ed8062aa0df917cbd7c2d3c55",
+   "base_files_sha256": "35eba35ca45a399be36fc756ed6a6cf310171885d2931828056edbc535935cdc",
+   "owned": "main.zig",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/zig/codecontests-1470-e-strange-permutation-zig",
+   "slot": "codecontests-1470-e-strange-permutation-zig",
+   "base": "443f655279da702550de2ed80da32791040b882e",
+   "revision": 1,
+   "brief_sha256": "1a0ab5655479cbf0ca7b19ae1b90d033dde7776928c723591510d1466c494657",
+   "cases_sha256": "dee17433fdb888b82b6cddbf22c40026c70d60ef1cda271cc5859ee20beefa9b",
+   "pinned_cases_sha256": "dee17433fdb888b82b6cddbf22c40026c70d60ef1cda271cc5859ee20beefa9b",
+   "base_files_sha256": "862819bedee6933d0dac14b2108040696e51ece2700ba911a03d5a245048bb8f",
+   "owned": "main.zig",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/zig/codecontests-1486-e-paired-payment-zig",
    "slot": "codecontests-1486-e-paired-payment-zig",
    "base": "30a77f7a9bd98be54b8d11b4c1cb3b2903a17f3f",
@@ -24051,6 +24870,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/zig/codecontests-1517-g-starry-night-camping-zig",
+   "slot": "codecontests-1517-g-starry-night-camping-zig",
+   "base": "8982ee894e3641fd6b8926ec3970e9246d2f2099",
+   "revision": 1,
+   "brief_sha256": "aa575d99cb74d7c4635589324b76a3bb24d0defca6a38cb4e255418e9d44c470",
+   "cases_sha256": "377e5363d02ac3d8cd39b9e7764d78a485071ae3b63c0b9fed512ba668fd0316",
+   "pinned_cases_sha256": "377e5363d02ac3d8cd39b9e7764d78a485071ae3b63c0b9fed512ba668fd0316",
+   "base_files_sha256": "2be573e12e352882997dc3b580688d46d9378383ccab0235893337a72313dfdc",
+   "owned": "main.zig",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/zig/codecontests-1519-f-chests-and-keys-zig",
    "slot": "codecontests-1519-f-chests-and-keys-zig",
    "base": "3a60098a60f1b80132b61e24977cb529a6f2f678",
@@ -24085,6 +24917,32 @@
    "cases_sha256": "57eb4330be9fb6bb68da94ab3fb5a604b20d1d40ee3f6f77a839d7fb14cf58de",
    "pinned_cases_sha256": "57eb4330be9fb6bb68da94ab3fb5a604b20d1d40ee3f6f77a839d7fb14cf58de",
    "base_files_sha256": "6313f5c9cbfc85d6237bb17714e81475491c81c411f9a31a081f7bff696d18d7",
+   "owned": "main.zig",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/zig/codecontests-1540-e-tasty-dishes-zig",
+   "slot": "codecontests-1540-e-tasty-dishes-zig",
+   "base": "5964b337a7482f22795e4d4901e60ce991468f62",
+   "revision": 1,
+   "brief_sha256": "18ceda69156d062a952b321d12979dd2eb2c91813a331e4ab69f60ed9f422d61",
+   "cases_sha256": "2d41b81d6c3daae00dd14ed4ffb9c696034f9e83037bc11ac30be2dbd298205a",
+   "pinned_cases_sha256": "2d41b81d6c3daae00dd14ed4ffb9c696034f9e83037bc11ac30be2dbd298205a",
+   "base_files_sha256": "085a01d5b9a3876767af4e47be00c2b0024d5bd75ef9847cfb2a56a7b141c32c",
+   "owned": "main.zig",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/zig/codecontests-1553-g-common-divisor-graph-zig",
+   "slot": "codecontests-1553-g-common-divisor-graph-zig",
+   "base": "9c539a6df9c2bcfa84520ab5f8afc5958616793f",
+   "revision": 1,
+   "brief_sha256": "b9eb47639d21cb39505d1603abdd0eb4bad4a8143db69be281d89e964212c631",
+   "cases_sha256": "e3ea6bd9984d771882344f87a2f51b769c9d44b5a8b65cc2907dbbe67b8d92b8",
+   "pinned_cases_sha256": "e3ea6bd9984d771882344f87a2f51b769c9d44b5a8b65cc2907dbbe67b8d92b8",
+   "base_files_sha256": "3ba390e348077b86a28d6fbdbebb58b2732c923a2c8d3b411c5be891d95b1067",
    "owned": "main.zig",
    "family": "corpus",
    "catalog": "pro"
@@ -24142,6 +25000,32 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/zig/codecontests-1586-i-omkar-and-mosaic-zig",
+   "slot": "codecontests-1586-i-omkar-and-mosaic-zig",
+   "base": "716362383633c588aedc8845f5239345ac7c020f",
+   "revision": 1,
+   "brief_sha256": "cfb882b07895d015d1ce58f391cb00e544acc28e4189ae9acd3b1336f4e2318d",
+   "cases_sha256": "d1659757b35918ea3dc48a6813e52db5db39139df121680f8d80707988cddc7e",
+   "pinned_cases_sha256": "d1659757b35918ea3dc48a6813e52db5db39139df121680f8d80707988cddc7e",
+   "base_files_sha256": "df8bcd77cec2ca052243b9dc00bfa53ca6198ec0045e722f7f588a72d55ba134",
+   "owned": "main.zig",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/zig/codecontests-1608-e-the-cells-on-the-paper-zig",
+   "slot": "codecontests-1608-e-the-cells-on-the-paper-zig",
+   "base": "1aebccf3e70b5eac6ef7121c26274103f4d7f25b",
+   "revision": 1,
+   "brief_sha256": "a2442ad94a9a1a05cf6ee63a50c7b995a716d00b30af6a887f6c9a93908ded33",
+   "cases_sha256": "ae70ef58a7cb7e343b2b90705a1c56cf6353923c94805c15de62d24cb0b02d00",
+   "pinned_cases_sha256": "ae70ef58a7cb7e343b2b90705a1c56cf6353923c94805c15de62d24cb0b02d00",
+   "base_files_sha256": "ec4b53d4fe0309efcf4018b791fa33e9eefa27e38a69c7f5d89b47b7dc5dca4f",
+   "owned": "main.zig",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/zig/codecontests-1619-b-squares-and-cubes-zig",
    "slot": "codecontests-1619-b-squares-and-cubes-zig",
    "base": "4a60e5c0bd0346cbb117a12f2bdcf22f04184720",
@@ -24153,6 +25037,19 @@
    "owned": "main.zig",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/zig/codecontests-191-d-metro-scheme-zig",
+   "slot": "codecontests-191-d-metro-scheme-zig",
+   "base": "34363a21a52741ad945f04184fed95cf94709299",
+   "revision": 1,
+   "brief_sha256": "42ec852cf8019e20b3eb73f11914b4006d395603425a80a8695ccfdabe66489b",
+   "cases_sha256": "ae3c9a125da4b3c18838c21f57a7c70055d1fc86bcf756ffabfb7b3bfe69dbe8",
+   "pinned_cases_sha256": "ae3c9a125da4b3c18838c21f57a7c70055d1fc86bcf756ffabfb7b3bfe69dbe8",
+   "base_files_sha256": "d2f877d77c8b6eacb21f5a22fefc6252a058ebe21cb1cac87562b594480cddd0",
+   "owned": "main.zig",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/zig/codecontests-21-c-stripe-2-zig",

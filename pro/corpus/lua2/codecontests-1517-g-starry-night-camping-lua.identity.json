@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1517-g-starry-night-camping"
+ ],
+ "identity": "card-identity/1",
+ "language": "lua",
+ "port_of": null,
+ "problem_key": "codeforces:1517G",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1517-g-starry-night-camping"
+ ]
+}

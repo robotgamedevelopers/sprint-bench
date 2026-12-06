@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1586I",
+ "language": "scala",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1586-i-omkar-and-mosaic"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1586-i-omkar-and-mosaic"
+ ]
+}

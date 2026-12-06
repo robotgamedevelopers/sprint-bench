@@ -1,0 +1,59 @@
+{
+  "build": [
+    [
+      "lua",
+      "-e",
+      "assert(loadfile('main.lua', 't'))"
+    ]
+  ],
+  "canary": "sprint-corpus-e26d2786-c9d2-4250-9283-a2b3ad295fd7",
+  "cases": [
+    {
+      "expected": {
+        "stdout": "\nYes\n"
+      },
+      "id": "p001",
+      "stdin": "1 4\n1 1 1\n1 1 1\n2 1 1\n3 0\n"
+    },
+    {
+      "expected": {
+        "stdout": "\nNo\nYes\nYes\n"
+      },
+      "id": "p002",
+      "stdin": "10 6\n1 2\n2 3\n3 4\n4 7\n7 10\n2 5\n5 6\n6 8\n8 9\n1 9 9\n1 9 8\n1 8 5\n3 0\n3 1\n3 2\n"
+    },
+    {
+      "expected": {
+        "stdout": "\nNo\n"
+      },
+      "id": "p003",
+      "stdin": "5 3\n1 2\n1 3\n3 4\n4 5\n1 1 2\n1 5 5\n3 1\n"
+    }
+  ],
+  "env": {},
+  "interface": {
+    "checker": null,
+    "compare": "tokens",
+    "kind": "stdio",
+    "limits": {
+      "memory_mb": 512,
+      "time_ms": 2000
+    }
+  },
+  "language": "lua",
+  "run": [
+    "lua",
+    "main.lua"
+  ],
+  "time_factor": 10.0,
+  "toolchain": [
+    {
+      "cmd": [
+        "lua",
+        "-v"
+      ],
+      "min": "5.4",
+      "pattern": "(\\d+\\.\\d+(?:\\.\\d+)?)"
+    }
+  ]
+}

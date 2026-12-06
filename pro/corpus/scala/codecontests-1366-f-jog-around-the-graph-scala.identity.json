@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1366F",
+ "language": "scala",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1366-f-jog-around-the-graph"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1366-f-jog-around-the-graph"
+ ]
+}
