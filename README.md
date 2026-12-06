@@ -42,7 +42,8 @@ giving every language 27 or 28 cards overall.
 
 A saved blind DeepSeek Flash solution passed the public examples and held-back tests
 for every selected card. We replayed all 500 saved solutions through both the
-single-card and batch scoring commands. The five tier names describe difficulty.
+single-card and batch scoring commands. The tiers are reviewers’ difficulty estimates.
+DeepSeek Flash solved all 100 Beyond cards on its first attempts across six distinct problems.
 
 Select a panel with the `--tier` option, for example `--tier frontier`.
 The default is Flash. Reviewers assign difficulty based on the reasoning
