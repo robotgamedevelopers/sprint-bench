@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "7ab2eee01dd84ed05524ec97fe896eb7e010e999eb61f1938e355ff8d8234ecd",
+ "digest": "7b76a2971ffa558ef00768290b1d159c53880d07d6ff61b33f1ae229786ea9ac",
  "version": "flash-pro-candidates",
  "scoring_sha256": "2a991dd91864fd13cd410087f4c20d4bc1b98596f6afc2e6acfe95df6b7bd69b",
  "cards": [
@@ -9293,7 +9293,7 @@
    "base_files_sha256": "a06619b4c858cabdd656f67aeea3debc464f41708a98c0f829bff0a9fe4568d5",
    "owned": "solution.js",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/js2/ex-rate-limiter-js",

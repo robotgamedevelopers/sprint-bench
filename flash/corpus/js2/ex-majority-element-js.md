@@ -9,7 +9,7 @@ base_files_sha256: a06619b4c858cabdd656f67aeea3debc464f41708a98c0f829bff0a9fe456
 cases_sha256: 119274fb197b89c3bc8cde8f1fbe86eed225d106ac04f392fae9bb1a0e289367
 owned: solution.js
 licence: MIT
-notice: extra/corpus/js2/ex-majority-element-js.base/NOTICE.md
+notice: flash/corpus/js2/ex-majority-element-js.base/NOTICE.md
 ---
 tier: flash
 PATHS: solution.js
