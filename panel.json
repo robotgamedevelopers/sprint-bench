@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "50f4041ff4bb3c08ce69593b091d3ee8941f440be0544f72e993babc56fdba25",
+ "digest": "a71dc34a540cc4036de1637860fdbc6a0c4bdff19d412815f289c159ee1deb6d",
  "version": "tier500",
  "scoring_sha256": "b2b0b3dc42f5ba4a409759f7c795de8b518ba309b20f521df0df95b4b1514997",
  "cards": [
@@ -2666,6 +2666,19 @@
    "catalog": "extra"
   },
   {
+   "card": "corpus/lobster2/codecontests-1202-f-you-are-given-some-letters-lobster",
+   "slot": "codecontests-1202-f-you-are-given-some-letters-lobster",
+   "base": "52c672d32e66fb3305f506e3b8f0dd097a4b71c5",
+   "revision": 1,
+   "brief_sha256": "c83c3d83db7082f31f040c6162034c20ffbe7aff05b5d03e0c89bf0d0e191b7a",
+   "cases_sha256": "47a63c4ab810598ef69610957bc05299577c4f40c77dee10eb5af13326e5fe16",
+   "pinned_cases_sha256": "47a63c4ab810598ef69610957bc05299577c4f40c77dee10eb5af13326e5fe16",
+   "base_files_sha256": "f76d05f5277b1ae74bd8e71deed6f8eb7fb1b7ea0b34934366a383a8cf406e20",
+   "owned": "main.lobster",
+   "family": "corpus",
+   "catalog": "frontier"
+  },
+  {
    "card": "corpus/lobster2/codecontests-1328-a-divisibility-problem-lobster",
    "slot": "codecontests-1328-a-divisibility-problem-lobster",
    "base": "3a731b8c7d9d516b1cca75363fbd2d90e2f64fe5",
@@ -3251,6 +3264,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/moo2/codecontests-1221-g-graph-and-numbers-moo",
+   "slot": "codecontests-1221-g-graph-and-numbers-moo",
+   "base": "12d6740bad0645e840b67db9ac459c3e084d1b74",
+   "revision": 1,
+   "brief_sha256": "f06a9f039d0255a084937fe20819db7783141d95b2cde661073d10273c3782d9",
+   "cases_sha256": "8146f73f0f60bc23e79ae672a83ccfe816641e425da5db2310dc749ec3117f6c",
+   "pinned_cases_sha256": "8146f73f0f60bc23e79ae672a83ccfe816641e425da5db2310dc749ec3117f6c",
+   "base_files_sha256": "a016ed0a312e3975b6c10317a9eb406e077697e26450c6c65cb0a05471b07981",
+   "owned": "main.moo",
+   "family": "corpus",
+   "catalog": "frontier"
+  },
+  {
    "card": "corpus/moo2/codecontests-1459-b-move-and-turn-moo",
    "slot": "codecontests-1459-b-move-and-turn-moo",
    "base": "112ae53ff668d6bf8cf22686d6599fe55de7be07",
@@ -3431,6 +3457,19 @@
    "owned": "main/main.odin",
    "family": "corpus",
    "catalog": "heavy"
+  },
+  {
+   "card": "corpus/odin/codecontests-13-e-holes-odin",
+   "slot": "codecontests-13-e-holes-odin",
+   "base": "615a78033f371ab2f3aef5c85032d0b3d98a8eaa",
+   "revision": 1,
+   "brief_sha256": "9e859ac27076717148d75e7ced35f145e5a9a2e0773df2360b19b1a0a4800a4f",
+   "cases_sha256": "de2fc1101020ec9e494aee26f932dd4630444d3b59fe65cd090deae9ef36d2db",
+   "pinned_cases_sha256": "de2fc1101020ec9e494aee26f932dd4630444d3b59fe65cd090deae9ef36d2db",
+   "base_files_sha256": "d0db5905285889e497353b18175b35e8cd6db9ab3c3a77203e600215d23746bd",
+   "owned": "main/main.odin",
+   "family": "corpus",
+   "catalog": "frontier"
   },
   {
    "card": "corpus/odin/codecontests-1486-e-paired-payment-odin",
@@ -4733,6 +4772,19 @@
    "catalog": "extra"
   },
   {
+   "card": "corpus/scala/codecontests-1216-f-wi-fi-scala",
+   "slot": "codecontests-1216-f-wi-fi-scala",
+   "base": "7f4442a3caa3eb2d0d215d69c7866ca57493ff92",
+   "revision": 1,
+   "brief_sha256": "62efe14ca80802db596946afc1a6645be70914d4674ba9975ce8330beb4cd71c",
+   "cases_sha256": "c612efc41daf27caa6f15aa2af503c2b5644049a0fbc9c34dc4fd99805ada397",
+   "pinned_cases_sha256": "c612efc41daf27caa6f15aa2af503c2b5644049a0fbc9c34dc4fd99805ada397",
+   "base_files_sha256": "1a4c355746095477318530c07459c5da03b41fc2aa7ae91b837d65af4581933e",
+   "owned": "main.scala",
+   "family": "corpus",
+   "catalog": "heavy"
+  },
+  {
    "card": "corpus/scala/codecontests-1221-g-graph-and-numbers-scala",
    "slot": "codecontests-1221-g-graph-and-numbers-scala",
    "base": "0ed4a3efc62da6cecc910134ad0231047401408e",
@@ -5082,6 +5134,19 @@
    "owned": "main.zig",
    "family": "corpus",
    "catalog": "extra"
+  },
+  {
+   "card": "corpus/zig/codecontests-1216-f-wi-fi-zig",
+   "slot": "codecontests-1216-f-wi-fi-zig",
+   "base": "15c3599d2e8b3994adc92dd562a456cc0df8f91d",
+   "revision": 1,
+   "brief_sha256": "d78f1e3a02fd8f0b9d20e58ed309009c30fd9f1064626d60b8e14dd04fafbeac",
+   "cases_sha256": "829fae6a7d88e4cf45d963a6dff1b1eb97ffd54f00a59cf6fc6c8988690d1a1a",
+   "pinned_cases_sha256": "829fae6a7d88e4cf45d963a6dff1b1eb97ffd54f00a59cf6fc6c8988690d1a1a",
+   "base_files_sha256": "258391a687e2b951f1d2dee104479c4da0c6c1e2302d4dbb1f8cf60f0376e74d",
+   "owned": "main.zig",
+   "family": "corpus",
+   "catalog": "heavy"
   },
   {
    "card": "corpus/zig/codecontests-1463-a-dungeon-zig",
