@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:389-e-fox-and-card-game"
+ ],
+ "identity": "card-identity/1",
+ "language": "cpp",
+ "port_of": null,
+ "problem_key": "codeforces:389E",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/389-e-fox-and-card-game"
+ ]
+}

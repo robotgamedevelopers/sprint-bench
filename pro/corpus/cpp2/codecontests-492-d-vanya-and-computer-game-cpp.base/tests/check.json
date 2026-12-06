@@ -1,0 +1,53 @@
+{
+ "canary": "sprint-corpus-383fb86a-8f27-481d-9cf3-7975e6d552a9",
+ "language": "cpp",
+ "toolchain": [
+  {
+   "cmd": [
+    "c++",
+    "--version"
+   ],
+   "pattern": "version (\\d+\\.\\d+(?:\\.\\d+)?)"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "c++",
+   "-std=c++20",
+   "-O2",
+   "-o",
+   "tests/main.bin",
+   "main.cpp"
+  ]
+ ],
+ "run": [
+  "tests/main.bin"
+ ],
+ "interface": {
+  "kind": "stdio",
+  "compare": "tokens",
+  "checker": null,
+  "limits": {
+   "time_ms": 2000,
+   "memory_mb": 256
+  }
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "stdin": "2 1 1\n1\n2\n",
+   "expected": {
+    "stdout": "Both\nBoth\n"
+   }
+  },
+  {
+   "id": "p002",
+   "stdin": "4 3 2\n1\n2\n3\n4\n",
+   "expected": {
+    "stdout": "Vanya\nVova\nVanya\nBoth\n"
+   }
+  }
+ ],
+ "time_factor": 1.0
+}

@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "0d1ef4f838226ff8e373d3dac8ea7e658079dcfb6be6127a1e3a9586656f0b02",
+ "digest": "de4bfe897f22a001366c652b0259945a5131ef9d23ab63e0589bb9284cfb3e22",
  "version": "flash-pro-candidates",
  "scoring_sha256": "132ac046d3b707c73ba1c538e464632d23111587026e4ccea58c17a54e163daa",
  "cards": [
@@ -2029,6 +2029,32 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/cpp2/codecontests-14-e-camels-cpp",
+   "slot": "codecontests-14-e-camels-cpp",
+   "base": "702e85729b0d1ba964095f7dd0032d035c37e698",
+   "revision": 1,
+   "brief_sha256": "38e00faadefbe22bb45c426d31378de9cebc272b98705c2b0621cfe26c690005",
+   "cases_sha256": "f4938d6ec8f9436ea3acd618436b82f77c97022eeab9a7619745610ccf33a97e",
+   "pinned_cases_sha256": "f4938d6ec8f9436ea3acd618436b82f77c97022eeab9a7619745610ccf33a97e",
+   "base_files_sha256": "bc466deed5586c9d53220fd67597e5527d5892ff929e4cbcd6c0022ec1136eaf",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/cpp2/codecontests-140-a-new-year-table-cpp",
+   "slot": "codecontests-140-a-new-year-table-cpp",
+   "base": "460fe5ad4a3500e8c754997c064e7455a6a482b9",
+   "revision": 1,
+   "brief_sha256": "b967237cc3904b5e3aeeb0ef44eba919f551e3f4ded13cbd231183d39ea6af26",
+   "cases_sha256": "4dcf3ce5417642ce18ec8c1b75d6171063b602a3e50c5308baf4369322845896",
+   "pinned_cases_sha256": "4dcf3ce5417642ce18ec8c1b75d6171063b602a3e50c5308baf4369322845896",
+   "base_files_sha256": "eb1ae291f33a47b7102f40addb73c26862863cc420f03bebc75a99b418264514",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/cpp2/codecontests-1400-d-zigzags-cpp",
    "slot": "codecontests-1400-d-zigzags-cpp",
    "base": "2061cc343aa0a645214795a7969eeba5e21894db",
@@ -2432,6 +2458,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/cpp2/codecontests-389-e-fox-and-card-game-cpp",
+   "slot": "codecontests-389-e-fox-and-card-game-cpp",
+   "base": "8381232e19c83c5c9cc1a2b9e7448c86929cd1b5",
+   "revision": 1,
+   "brief_sha256": "317fe36fbbf46074059cbb01225d677abab67a6f0bad7ad710fe9f583b8ff421",
+   "cases_sha256": "9b1f3a430d1df2a93d5cb1877194f703a3e20129706ad7cbbfc366d9ed47ccfa",
+   "pinned_cases_sha256": "9b1f3a430d1df2a93d5cb1877194f703a3e20129706ad7cbbfc366d9ed47ccfa",
+   "base_files_sha256": "70a9828f0538ef8d43ae893bd2bd00a86c970124df6346b4179d3bd4e2ba8478",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/cpp2/codecontests-39-e-what-has-dirichlet-got-to-do-with-that-cpp",
    "slot": "codecontests-39-e-what-has-dirichlet-got-to-do-with-that-cpp",
    "base": "858dafb89d977c1c8e5ef0b36d8a30fc9898ac92",
@@ -2523,6 +2562,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/cpp2/codecontests-451-d-count-good-substrings-cpp",
+   "slot": "codecontests-451-d-count-good-substrings-cpp",
+   "base": "c55f46e1159b18db1dabfda8a753f67a29a674e2",
+   "revision": 1,
+   "brief_sha256": "cbcd4c397cbff919208828919bcdfebe507c2388e78aaf8e80262e01925d8559",
+   "cases_sha256": "d4f52ecea3a1f1bdf1192503308655267be000e68dfac298a886109dc03d7427",
+   "pinned_cases_sha256": "d4f52ecea3a1f1bdf1192503308655267be000e68dfac298a886109dc03d7427",
+   "base_files_sha256": "54e9cb6ba02828aef07ac2ebc4da79eda9c6d515df39a4eeab8523535ff8318b",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/cpp2/codecontests-455-b-a-lot-of-games-cpp",
    "slot": "codecontests-455-b-a-lot-of-games-cpp",
    "base": "a61de10abea7e6e0fcd9b4baea421b9af94e29be",
@@ -2560,6 +2612,19 @@
    "owned": "main.cpp",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/cpp2/codecontests-492-d-vanya-and-computer-game-cpp",
+   "slot": "codecontests-492-d-vanya-and-computer-game-cpp",
+   "base": "389bae46256c4c79bf1855556bdda6058f652ba5",
+   "revision": 1,
+   "brief_sha256": "e581bb355cdf18d14e886dc42ab0a7397f6989173bbdb73923c06cda35cd16e6",
+   "cases_sha256": "b0e9a55fe5083c810e91704c690a6f855d1b76565bf76f6f5d2e368abe067884",
+   "pinned_cases_sha256": "b0e9a55fe5083c810e91704c690a6f855d1b76565bf76f6f5d2e368abe067884",
+   "base_files_sha256": "0f6e6aca9b6271d57a77df4610b806f298bc0db4eeda1ab398c9124780e0d72c",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/cpp2/codecontests-50-a-domino-piling-cpp",
