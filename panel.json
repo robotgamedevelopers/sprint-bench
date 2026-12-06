@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "4b45cc708f338757399c0c00851e1f199137d2fea1847e75182f4bc5526cc1aa",
+ "digest": "507c699dc32130d24772abf8054d8c8473a3d106ed91827305c0981e0723fd2b",
  "version": "tier500",
  "scoring_sha256": "b2b0b3dc42f5ba4a409759f7c795de8b518ba309b20f521df0df95b4b1514997",
  "cards": [
@@ -1288,6 +1288,19 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/gdscript/codecontests-21-c-stripe-2-gdscript",
+   "slot": "codecontests-21-c-stripe-2-gdscript",
+   "base": "4e7c982c29c855e6070a64983fc20e0ced89d022",
+   "revision": 1,
+   "brief_sha256": "593536bff05cacebea28f3ec643f6441cbe5f3d0b1f8e62174146e035d7375bb",
+   "cases_sha256": "d06c4d1d7fae9139f56403a0c848252f73ebfddec63a5342844d839c0f807e01",
+   "pinned_cases_sha256": "d06c4d1d7fae9139f56403a0c848252f73ebfddec63a5342844d839c0f807e01",
+   "base_files_sha256": "e0e2e5026ad90a0772dbb77070afaa91bd62d4e2d3325d1816f907854d875c81",
+   "owned": "main.gd",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/gdscript/codecontests-230-c-shifts-gdscript",
    "slot": "codecontests-230-c-shifts-gdscript",
    "base": "1a7152314b67836db002e5154812c6b491aaf01d",
@@ -1652,6 +1665,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/go2/codecontests-1580-d-subsequence-go",
+   "slot": "codecontests-1580-d-subsequence-go",
+   "base": "42802969d17416238852b8644bb463e1e7035e84",
+   "revision": 1,
+   "brief_sha256": "1e8d5a4bb61d530b09fc2f315007ae030be2eacce36551b2c59b12213b3a4be4",
+   "cases_sha256": "cdaff1d20dc6a0290b74164f52db0fccabff31c249fc545cd8944940e1b9f5cb",
+   "pinned_cases_sha256": "cdaff1d20dc6a0290b74164f52db0fccabff31c249fc545cd8944940e1b9f5cb",
+   "base_files_sha256": "c058ac1eb47ad5c8fb704a83c6c06c2719dcea8cfbc926fe49526033fe253d63",
+   "owned": "main.go",
+   "family": "corpus",
+   "catalog": "frontier"
+  },
+  {
    "card": "corpus/go2/codecontests-1619-b-squares-and-cubes-go",
    "slot": "codecontests-1619-b-squares-and-cubes-go",
    "base": "1a3473092743f099eb33c114f6cf49b8e34691de",
@@ -1884,6 +1910,19 @@
    "owned": "packetheader.go",
    "family": "corpus",
    "catalog": "incoming"
+  },
+  {
+   "card": "corpus/go2/sprint-math-matching-barrier-go",
+   "slot": "sprint-math-matching-barrier-go",
+   "base": "661117614fb4f0b2739e1c6c3450bc2975b0fad1",
+   "revision": 1,
+   "brief_sha256": "fdb7d3e9e89298df56a5f1430e78b45fafcded7ad768eb35756522f1f491feb0",
+   "cases_sha256": "9008f5532ff4c9f2771b41c5d0cede7f4b74fe6360b8b18aa34add3fb7bd3939",
+   "pinned_cases_sha256": "9008f5532ff4c9f2771b41c5d0cede7f4b74fe6360b8b18aa34add3fb7bd3939",
+   "base_files_sha256": "d66243cf51b477db914d58508f4c691032d002f66ac9250f258550ccf798cdc9",
+   "owned": "matchingbarrier.go",
+   "family": "corpus",
+   "catalog": "beyond"
   },
   {
    "card": "corpus/go2/sprint-math-one-lie-identification-go",
@@ -2274,6 +2313,19 @@
    "owned": "solution.goose",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/goose2/sprint-math-matching-barrier-goose",
+   "slot": "sprint-math-matching-barrier-goose",
+   "base": "dc6465345249b79d13ab9ca5984ed2d0da578c6b",
+   "revision": 1,
+   "brief_sha256": "c99e604b38330c0a04e206d78ead40c203ab97b70ff36b4e433653b96a22937e",
+   "cases_sha256": "e89fe0ab33759929311d1340d0b0705eceb1c7e75d2d4292fccd43fccf0b0fbf",
+   "pinned_cases_sha256": "e89fe0ab33759929311d1340d0b0705eceb1c7e75d2d4292fccd43fccf0b0fbf",
+   "base_files_sha256": "fcceab89c89d738eb556542ed24ae12de78245b37c79ffc725641cb3fce457d5",
+   "owned": "solution.goose",
+   "family": "corpus",
+   "catalog": "beyond"
   },
   {
    "card": "corpus/goose2/sprint-math-one-lie-identification-goose",
@@ -4915,6 +4967,19 @@
    "catalog": "extra"
   },
   {
+   "card": "corpus/odin/cyclic-spectrum-identifiability-odin",
+   "slot": "cyclic-spectrum-identifiability-odin",
+   "base": "cfd56118a392d4d1d3c1ef7da6ac009b94bc6c21",
+   "revision": 1,
+   "brief_sha256": "58e02b15a5e7fc1bf604186223022caeb49e796b4feee349ce61f508e98fbcaa",
+   "cases_sha256": "9661733af3c7ac00a7464ba808a64afd88ea46e4357287a380943e86b704d2bb",
+   "pinned_cases_sha256": "9661733af3c7ac00a7464ba808a64afd88ea46e4357287a380943e86b704d2bb",
+   "base_files_sha256": "dea2af0114034013fe2d5870e413731e69c706e656a0019e284fa17543a2a8d5",
+   "owned": "solution/solution.odin",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
    "card": "corpus/odin/ex-basics-monitor-rush-odin",
    "slot": "ex-basics-monitor-rush-odin",
    "base": "852220188eee03547118a8197f5c85f361a7d363",
@@ -5066,6 +5131,19 @@
    "cases_sha256": "d84fcce5d7825df2c9872576135133b68d947685580d63418716983c3d4c2998",
    "pinned_cases_sha256": "d84fcce5d7825df2c9872576135133b68d947685580d63418716983c3d4c2998",
    "base_files_sha256": "7034c43238845684d314c22f4b7fb009c54c7b4fa8c16385b241e2e14578b3b8",
+   "owned": "main.py",
+   "family": "corpus",
+   "catalog": "frontier"
+  },
+  {
+   "card": "corpus/python2/codecontests-1221-g-graph-and-numbers-python",
+   "slot": "codecontests-1221-g-graph-and-numbers-python",
+   "base": "bb6e40595fdddeb408a5b32ac5e87ffeab321ec7",
+   "revision": 1,
+   "brief_sha256": "798267bcdebe0a780dda0599a5c8fb5b484747f39c9e1956e1829459e1444f02",
+   "cases_sha256": "1db14dd7eabeff68ff6c0299e5a89e40b8180a84ecdbbe2096cd5ae618fa129c",
+   "pinned_cases_sha256": "1db14dd7eabeff68ff6c0299e5a89e40b8180a84ecdbbe2096cd5ae618fa129c",
+   "base_files_sha256": "1d18f527ce8ae4fa930e2533ebec43def367dad884ded8327c5a4f42d9bd1d0a",
    "owned": "main.py",
    "family": "corpus",
    "catalog": "frontier"
