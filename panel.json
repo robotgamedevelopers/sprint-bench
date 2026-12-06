@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "66eed6246c53a176c95a92ecd0b7e802e75dca3e9da9e81d4f0d8e923a7e4fa1",
+ "digest": "f46383eb9bb23299dcff6945667242a335c27894b554ae96eabb208c25bf77dd",
  "version": "flash-pro-candidates",
  "scoring_sha256": "132ac046d3b707c73ba1c538e464632d23111587026e4ccea58c17a54e163daa",
  "cards": [
@@ -2851,8 +2851,8 @@
    "card": "corpus/cpp2/codecontests-50-b-choosing-symbol-pairs-cpp",
    "slot": "codecontests-50-b-choosing-symbol-pairs-cpp",
    "base": "285c5e8d33970d45736c3b91ee3a013811ccf2b6",
-   "revision": 1,
-   "brief_sha256": "eb7415c5a2983aec3951d6e58b3caf13634c46201c399b924fb692ea03ffac7d",
+   "revision": 2,
+   "brief_sha256": "c80426e4e9855af7bbf005e56201af144411ee50e37841252bbe3738fe282619",
    "cases_sha256": "4d5d291705ca1075d3cebb22e3702d83db4bbb9c5ab7613a15002bf0d5276b17",
    "pinned_cases_sha256": "4d5d291705ca1075d3cebb22e3702d83db4bbb9c5ab7613a15002bf0d5276b17",
    "base_files_sha256": "c758335bea89655192fcc3d0097bdc584844fbc862073a3f982cfd3f70344ae4",

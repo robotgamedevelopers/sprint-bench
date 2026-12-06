@@ -3,7 +3,7 @@ family: corpus
 slot: codecontests-50-b-choosing-symbol-pairs-cpp
 language: cpp2
 corpus_language: cpp
-revision: 1
+revision: 2
 base: 285c5e8d33970d45736c3b91ee3a013811ccf2b6
 base_files_sha256: c758335bea89655192fcc3d0097bdc584844fbc862073a3f982cfd3f70344ae4
 cases_sha256: 4d5d291705ca1075d3cebb22e3702d83db4bbb9c5ab7613a15002bf0d5276b17
@@ -30,7 +30,7 @@ There is a given string S consisting of N symbols. Your task is to find the numb
 
 Input
 
-The single input line contains S, consisting of lowercase Latin letters and digits. It is guaranteed that string S in not empty and its length does not exceed 105.
+The single input line contains S, consisting of lowercase Latin letters and digits. It is guaranteed that string S in not empty and its length does not exceed 10^5.
 
 Output
 

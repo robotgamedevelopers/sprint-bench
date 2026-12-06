@@ -23,6 +23,10 @@ The C and Rust Pro candidates now accept upper- and lowercase verdicts in both p
 
 The reserve now checks 115 hidden cases. A comparison that stops after 64 bases passes revision 2 and fails 23 cases in revision 3. Both the original DeepSeek Flash and Inky low-effort submissions pass the strengthened checks. The original 100-card panel continues to use revision 2.
 
+## Choosing Symbol Pairs input bound
+
+The C++ card now prints the maximum input length as 10^5, matching its examples and tests.
+
 ## Rust Hamming revision 2
 
 The public task and starter match revision 1. The hidden suite now has 115 cases, including strands up to 4,096 bases and mismatches after position 64. A solution that compares just the first 64 bases passed every original check. It fails 23 of the new cases. The original blind DeepSeek Flash submission passes both revisions. Earlier scores refer to the 48-case revision until their saved submissions are checked again. Use `--legacy-100` to reproduce that revision.
