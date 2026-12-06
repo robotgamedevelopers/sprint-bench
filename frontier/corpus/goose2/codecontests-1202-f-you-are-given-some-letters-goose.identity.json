@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1202-f-you-are-given-some-letters"
+ ],
+ "identity": "card-identity/1",
+ "language": "goose",
+ "port_of": null,
+ "problem_key": "codeforces:1202F",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1202-f-you-are-given-some-letters"
+ ]
+}

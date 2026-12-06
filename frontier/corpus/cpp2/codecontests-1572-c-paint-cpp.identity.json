@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1572-c-paint"
+ ],
+ "identity": "card-identity/1",
+ "language": "cpp",
+ "port_of": null,
+ "problem_key": "codeforces:1572C",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1572-c-paint"
+ ]
+}
