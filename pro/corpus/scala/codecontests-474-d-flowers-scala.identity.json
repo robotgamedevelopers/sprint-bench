@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:474D",
+ "language": "scala",
+ "revision": 1,
+ "aliases": [
+  "codecontests:474-d-flowers"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/474-d-flowers"
+ ]
+}

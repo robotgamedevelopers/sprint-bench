@@ -1,0 +1,60 @@
+{
+ "canary": "sprint-corpus-05fb588b-2a30-4ce2-99db-bade7fe3196c",
+ "language": "cpp",
+ "toolchain": [
+  {
+   "cmd": [
+    "c++",
+    "--version"
+   ],
+   "pattern": "version (\\d+\\.\\d+(?:\\.\\d+)?)"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "c++",
+   "-std=c++20",
+   "-O2",
+   "-o",
+   "tests/main.bin",
+   "main.cpp"
+  ]
+ ],
+ "run": [
+  "tests/main.bin"
+ ],
+ "interface": {
+  "kind": "stdio",
+  "compare": "tokens",
+  "checker": null,
+  "limits": {
+   "time_ms": 3500,
+   "memory_mb": 512
+  }
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "stdin": "35 29\n1 2\n2 3\n3 1\n4 1\n4 2\n3 4\n7 8\n8 9\n9 10\n10 7\n11 12\n12 13\n13 14\n14 15\n15 16\n16 17\n17 18\n18 19\n19 20\n20 21\n21 22\n22 23\n23 24\n24 25\n25 26\n26 27\n27 28\n28 29\n29 30\n",
+   "expected": {
+    "stdout": "34201047040\n"
+   }
+  },
+  {
+   "id": "p002",
+   "stdin": "6 5\n1 2\n2 3\n3 4\n4 5\n5 1\n",
+   "expected": {
+    "stdout": "20\n"
+   }
+  },
+  {
+   "id": "p003",
+   "stdin": "4 4\n1 2\n2 3\n3 4\n4 1\n",
+   "expected": {
+    "stdout": "4\n"
+   }
+  }
+ ],
+ "time_factor": 1.0
+}

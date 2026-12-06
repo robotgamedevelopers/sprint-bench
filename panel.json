@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "c0edd94ae460a9739288abdc14b2c5c87d812be8bb4b090488c1ac9214165894",
+ "digest": "e41d2fc343ae39824f1c5d49eb799ef1c330809e331441973107f8f9a53eeef6",
  "version": "tier500",
  "scoring_sha256": "28407590591e3ae69ba55a7aed36f1a7a6252743f37de9a5dab0173d20f34897",
  "cards": [
@@ -558,6 +558,19 @@
    "owned": "main.cpp",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/cpp2/codecontests-1221-g-graph-and-numbers-cpp",
+   "slot": "codecontests-1221-g-graph-and-numbers-cpp",
+   "base": "1d816d7137751c9a8290e98ee9cb5fabfa961e3e",
+   "revision": 1,
+   "brief_sha256": "9b0367eb7729a36dca0ca49667385a93b1a5279f2c228a78a3ead5717b8a8ee8",
+   "cases_sha256": "ed0f4b52a255b472976071f9a5f54ccd09daaa1dfd333ed84a641937ef39d9ae",
+   "pinned_cases_sha256": "ed0f4b52a255b472976071f9a5f54ccd09daaa1dfd333ed84a641937ef39d9ae",
+   "base_files_sha256": "eb5e3a7fb1870bf52da9a5954c1b8ca0f3a221bbe3c93061856f1d7c2c9df29f",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "frontier"
   },
   {
    "card": "corpus/cpp2/codecontests-1353-f-decreasing-heights-cpp",
@@ -3810,6 +3823,19 @@
    "catalog": "incoming"
   },
   {
+   "card": "corpus/js2/sprint-math-one-lie-identification-js",
+   "slot": "sprint-math-one-lie-identification-js",
+   "base": "bfd830fd512a8e95a52d33726729865059181033",
+   "revision": 1,
+   "brief_sha256": "7a111c685515c9f28fecfbb284423b764522eef020908dc2be9d855ac326aa6c",
+   "cases_sha256": "3a5d8e4315ebf3c4af3bcc3caa53004b06ffab4e6e330cc5b1c0c3144b0ba22b",
+   "pinned_cases_sha256": "3a5d8e4315ebf3c4af3bcc3caa53004b06ffab4e6e330cc5b1c0c3144b0ba22b",
+   "base_files_sha256": "39904c36e45c8f5eafdcbf191eff020c73c1e5538ad43b0356c3abbf3073c763",
+   "owned": "solution.js",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
    "card": "corpus/js2/stella-bottleneck-shipment-js",
    "slot": "stella-bottleneck-shipment-js",
    "base": "e320de66cd7e67d5c69e19abc480da298259f270",
@@ -5760,6 +5786,19 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/odin/codecontests-448-d-multiplication-table-odin",
+   "slot": "codecontests-448-d-multiplication-table-odin",
+   "base": "357b99ed5fa44e2a00ba26fb122c8f67a1c8549e",
+   "revision": 1,
+   "brief_sha256": "8c19248982959e49c120e267554f5578625f4c249df4e8a3220a63f0e3e69153",
+   "cases_sha256": "40a63ff6fd53c90aa512eb738ed9075dc2adde2432236a9b4e1117cd66d4fc47",
+   "pinned_cases_sha256": "40a63ff6fd53c90aa512eb738ed9075dc2adde2432236a9b4e1117cd66d4fc47",
+   "base_files_sha256": "9c8477480fee559c7ed0e2a3fa8d6a3b6e63ae63486bb3ae99ffa5ae6e8c704d",
+   "owned": "main/main.odin",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/odin/codecontests-465-a-inc-arg-odin",
    "slot": "codecontests-465-a-inc-arg-odin",
    "base": "9218060a6524a77c1f47360e446caed0a5e4e216",
@@ -7643,6 +7682,19 @@
    "owned": "main.scala",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/scala/codecontests-474-d-flowers-scala",
+   "slot": "codecontests-474-d-flowers-scala",
+   "base": "ea3194d1df60e828d3f6c98c8daa7c0d14f2f996",
+   "revision": 1,
+   "brief_sha256": "a26077b6f5038a258060bb6cf4ae0109e93c16efa38c61caad1fc03b6c198e0d",
+   "cases_sha256": "908b7730b82523c82816178a96dec30547fa4e64f46198ec6358af104159866b",
+   "pinned_cases_sha256": "908b7730b82523c82816178a96dec30547fa4e64f46198ec6358af104159866b",
+   "base_files_sha256": "45d1bead1a2ec79b8108131c1821b6245dee004c2bc2ad7a049277193e522b74",
+   "owned": "main.scala",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/scala/codecontests-555-e-case-of-computer-network-scala",

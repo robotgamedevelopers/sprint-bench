@@ -1,0 +1,137 @@
+{
+ "canary": "sprint-corpus-5e9a7102-40dc-4f3a-9929-d5a2e391f465",
+ "language": "js",
+ "toolchain": [
+  {
+   "cmd": [
+    "node",
+    "--version"
+   ],
+   "min": "26"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "node",
+   "--check",
+   "solution.js"
+  ]
+ ],
+ "run": [
+  "node",
+  "tests/gate_driver.cjs"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "certify_identification",
+    "params": [
+     {
+      "name": "n",
+      "type": "int"
+     },
+     {
+      "name": "budget",
+      "type": "int"
+     },
+     {
+      "name": "masks",
+      "type": "list<int>"
+     },
+     {
+      "name": "costs",
+      "type": "list<int>"
+     }
+    ],
+    "returns": "list<int>",
+    "checker": {
+     "language": "python",
+     "path": "private/checkers/sprint-math/one-lie-identification.py",
+     "export_safe": true
+    },
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p-majority",
+   "fn": "certify_identification",
+   "args": [
+    2,
+    3,
+    [
+     2
+    ],
+    [
+     1
+    ]
+   ],
+   "expected": {
+    "value": [
+     1,
+     51,
+     0,
+     38,
+     0,
+     28,
+     0,
+     41,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p-two-reports",
+   "fn": "certify_identification",
+   "args": [
+    2,
+    2,
+    [
+     2
+    ],
+    [
+     1
+    ]
+   ],
+   "expected": {
+    "value": [
+     0,
+     35,
+     0,
+     25,
+     1
+    ]
+   }
+  },
+  {
+   "id": "p-disabled",
+   "fn": "certify_identification",
+   "args": [
+    3,
+    0,
+    [
+     2,
+     4
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "expected": {
+    "value": [
+     0
+    ]
+   }
+  }
+ ],
+ "function_checkers": {
+  "certify_identification": {
+   "sha256": "88b83526247c73c9cabc4c93264eee3b1487e59049d2925ce6a5439b0b33cfe6",
+   "source": "\"\"\"Validate a finite strategy certificate using explicit hypothesis/lie possibilities.\"\"\"\nimport json\nimport sys\ndef right(args, expected, actual):\n    n,initial,masks,costs=args\n    result=actual.get('value') if isinstance(actual,dict) else None\n    if type(result) is not list or not result or len(result)%2!=1:return False\n    if len(result)>1+2*(initial+1)*3**n or any(type(v) is not int for v in result):return False\n    win=result[0]\n    if win not in (0,1):return False\n    records=dict(zip(result[1::2],result[2::2]))\n    if 2*len(records)+1!=len(result):return False\n    # Different transcripts can represent the same set of explicit (h,errors) pairs.\n    todo=[(initial,tuple((i,0) for i in range(n)))];visited=set();accessed=set()\n    while todo:\n        remaining,worlds=todo.pop()\n        if (remaining,worlds) in visited:continue\n        visited.add((remaining,worlds))\n        possible={h for h,e in worlds}\n        if len(possible)<2:\n            if not win:return False\n            continue\n        available=[j for j in range(len(masks)) if 0<costs[j]<=remaining]\n        if not available:\n            if win:return False\n            continue\n        clean=sum(1<<h for h,e in worlds if e==0);dirty=sum(1<<h for h,e in worlds if e==1)\n        key=(remaining<<(2*n))+(dirty<<n)+clean\n        if key not in records:return False\n        instruction=records[key];accessed.add(key)\n        if win:\n            if instruction not in available:return False\n            actions=[(instruction,0),(instruction,1)]\n        else:\n            if not 0<=instruction<(1<<len(masks)):return False\n            actions=[(j,instruction>>j&1) for j in available]\n        for j,answer in actions:\n            future=[]\n            for h,e in worlds:\n                err=e+int(((masks[j]>>h)&1)!=answer)\n                if err<=1:future.append((h,err))\n            todo.append((remaining-costs[j],tuple(future)))\n    return accessed==set(records)\nif __name__=='__main__':\n    args,expected,actual=[json.load(open(p)) for p in sys.argv[1:4]]\n    sys.exit(0 if right(args,expected,actual) else 1)\n\n"
+  }
+ }
+}
