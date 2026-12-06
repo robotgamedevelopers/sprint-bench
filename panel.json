@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "3f6b3add664652f3c015e9676c0c7c5b623e9fd4d7e8bcd8f92f243d68e18a22",
+ "digest": "aea995341de03a90ec1f059c7c0fb27669c2cfa52d3a5a522c09c7200ef8def9",
  "version": "tier500",
  "scoring_sha256": "28407590591e3ae69ba55a7aed36f1a7a6252743f37de9a5dab0173d20f34897",
  "cards": [
@@ -1182,6 +1182,19 @@
    "owned": "Program.cs",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/csharp2/cyclic-spectrum-identifiability-csharp",
+   "slot": "cyclic-spectrum-identifiability-csharp",
+   "base": "b8853b99a5221b4fcd17fcfdb1b318492db975f0",
+   "revision": 1,
+   "brief_sha256": "2588d3f95ae728a18684a18f42712411afd46e95a6fb254d44553d84a7426fe4",
+   "cases_sha256": "d4b7eb4e3984153122216cbe7116fba3255030f12ca608f2833613810d4e0d89",
+   "pinned_cases_sha256": "d4b7eb4e3984153122216cbe7116fba3255030f12ca608f2833613810d4e0d89",
+   "base_files_sha256": "f2fb5bede4a6f97b0def4c134885035bc885cb41b3fe58d6f3e7e705486c8fa2",
+   "owned": "Solution.cs",
+   "family": "corpus",
+   "catalog": "beyond"
   },
   {
    "card": "corpus/csharp2/ex-hamming-csharp",
