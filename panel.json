@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "1585566e55529855d290a706685e6894d38d75bcdaa0c5ad1c14b4f3a35435b9",
+ "digest": "ce18f0749b9e69c0bc312fd2ab83dfffb48f7f80e0a8889aaa0fdf5fe07b50f4",
  "version": "tier500",
  "scoring_sha256": "28407590591e3ae69ba55a7aed36f1a7a6252743f37de9a5dab0173d20f34897",
  "cards": [
@@ -2636,6 +2636,19 @@
    "pinned_cases_sha256": "b98b3f38e14723f0cd1c0f78947ef36261ec8f65074b01fbc051c710679b8162",
    "base_files_sha256": "e9061139f58e047f3e41899ec29550758b69ba1f1e816042f65df2aa3196a909",
    "owned": "solution.goose",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
+   "card": "corpus/goose2/sprint-original-coupled-lift-goose",
+   "slot": "sprint-original-coupled-lift-goose",
+   "base": "dbfb4c6215c3a91f4535f0143d5f9b5ee477822e",
+   "revision": 1,
+   "brief_sha256": "8ba72cc441addf50154b9ecbdc3c58bed497cc679ae83e084db188edeff3bc25",
+   "cases_sha256": "f7a8c18a76c3225a104af9929d470cb2ded7e86139b15a4f728e84181e713a11",
+   "pinned_cases_sha256": "f7a8c18a76c3225a104af9929d470cb2ded7e86139b15a4f728e84181e713a11",
+   "base_files_sha256": "e2a5351329dad69e6f73209c31229820b94a37f2dfef4b81a95e654b305bb944",
+   "owned": "main.goose",
    "family": "corpus",
    "catalog": "beyond"
   },
