@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-expand-1000-intake",
- "digest": "c8b9e020d2deed44c9347816e568944a0b12ef3cc21b69f0662d11c45e981b48",
+ "digest": "7e7f138a5c1801a3a900c176a86f811f216cf9cb6ca624a12c1e1cd8ea1048f7",
  "version": "expand-1000-intake",
  "scoring_sha256": "485e4a9dab0a77cfaaf09d209eba68aac7d21cd12eb2147838488330ba0b053a",
  "cards": [
@@ -1327,6 +1327,19 @@
    "catalog": "ready"
   },
   {
+   "card": "corpus/python2/codecontests-23-b-party-python",
+   "slot": "codecontests-23-b-party-python",
+   "base": "3d68685484d96511752be8429e4ea81622e8651b",
+   "revision": 1,
+   "brief_sha256": "4384157187434766be2c03b650379e9dea151b3bc56c9da2e2a5fba319bea5ce",
+   "cases_sha256": "07418d407a3bd345559a6ef0e521356630f36102ba03cf8a0f83c2a07a6f6b21",
+   "pinned_cases_sha256": "07418d407a3bd345559a6ef0e521356630f36102ba03cf8a0f83c2a07a6f6b21",
+   "base_files_sha256": "5144e24a772b49abbeb669e140408235027e4b2df9a80d19f6216874cbd52e7d",
+   "owned": "main.py",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
    "card": "corpus/python2/codecontests-465-a-inc-arg-python",
    "slot": "codecontests-465-a-inc-arg-python",
    "base": "1239cb705a12592a63e649569e4c355d692495bf",
@@ -1335,6 +1348,19 @@
    "cases_sha256": "998ae68a6970ee53906d34bf2a274914219801ca8843f31ba3171b68d1b3f770",
    "pinned_cases_sha256": "998ae68a6970ee53906d34bf2a274914219801ca8843f31ba3171b68d1b3f770",
    "base_files_sha256": "f27415d8e57cfdebcbca892dd8932cce0ac0a13320dcb96cb3447da999802324",
+   "owned": "main.py",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
+   "card": "corpus/python2/codecontests-610-a-pasha-and-stick-python",
+   "slot": "codecontests-610-a-pasha-and-stick-python",
+   "base": "949425238fffbf5844633f4e1d6b211bad4a3749",
+   "revision": 1,
+   "brief_sha256": "4afffbf47ca9fae2a2b91ec25c8fe43f055fff5c3f682daa6042b80c8093b26c",
+   "cases_sha256": "61189e4642f87a1ee8ee93f3c7755ba359d0194daea94938e64126bd527b3ec7",
+   "pinned_cases_sha256": "61189e4642f87a1ee8ee93f3c7755ba359d0194daea94938e64126bd527b3ec7",
+   "base_files_sha256": "ea4247d9d198efb2ee631e0c651a07e9f6e7de07e515642241aced5e23cbc768",
    "owned": "main.py",
    "family": "corpus",
    "catalog": "ready"
