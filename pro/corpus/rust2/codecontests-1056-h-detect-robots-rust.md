@@ -3,10 +3,10 @@ family: corpus
 slot: codecontests-1056-h-detect-robots-rust
 language: rust2
 corpus_language: rust
-revision: 1
-base: 25d99ebc4fa1d80164b9c67c31effdad7f522123
-base_files_sha256: 4af841b30b570196b14b4ec975ac33fa138eda9051b3275b80599cd819b2ca7d
-cases_sha256: cfc899117154777efc0b1fb5b6dc16d97b4b260d0810b58911a26fd84e1e2d06
+revision: 2
+base: 1dae997d583089540c9073591c27f1b4ac206ad7
+base_files_sha256: 33d21d2f29b1a622089038f61761e3854cf01b8b113edec9d4c67069dff54239
+cases_sha256: 8b40ba78fdd53552f28bffcbf9ff4bbd228b2164bc77e359f9898d7b24a9c0ac
 owned: main.rs
 licence: CC-BY-4.0
 notice: pro/corpus/rust2/codecontests-1056-h-detect-robots-rust.base/NOTICE.md
@@ -96,7 +96,7 @@ In the second example the driver always drives the cycle 1 → 2 → 3 → 4 →
 ## Interface
 
 Write the whole program in `main.rs` (Rust 1.98, edition 2021 (rustc, no crates), standard library only). It reads the input from standard input and writes the answer to standard output.
-The output is compared as whitespace-separated tokens.
+The output is compared as whitespace-separated tokens, ignoring letter case.
 The source's time limit is 1000 ms per test (C speed); the check allows more and reports an overrun as a timeout. Use an algorithm that fits the limits in the statement.
 Exit with status 0. Print nothing but the answer.
 

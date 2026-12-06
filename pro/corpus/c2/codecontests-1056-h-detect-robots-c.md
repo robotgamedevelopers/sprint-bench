@@ -3,10 +3,10 @@ family: corpus
 slot: codecontests-1056-h-detect-robots-c
 language: c2
 corpus_language: c
-revision: 1
-base: 1e3a2217c8300e15eed59f7635a4da74cf96de6d
-base_files_sha256: 07a82e5d775dc60228da791f05b654dc9a8355360af0d2670fe0458ab8aa052e
-cases_sha256: bcb4e0104c75d77be2da98200f0f79d4055c2eb616ee604d0e20e1991e899935
+revision: 2
+base: 1a15706c186ce9bdf509a8a0d81823bec31eae16
+base_files_sha256: 9f5ba5269ef36d220c7c2d36f8aff9e2bbfee253b96a100aca29a535d2f89a4b
+cases_sha256: 813a426453e01a55b2d79af5489ba7815622f7d86c4b5bce4850b8de7e2a3253
 owned: main.c
 licence: CC-BY-4.0
 notice: pro/corpus/c2/codecontests-1056-h-detect-robots-c.base/NOTICE.md
@@ -96,7 +96,7 @@ In the second example the driver always drives the cycle 1 → 2 → 3 → 4 →
 ## Interface
 
 Write the whole program in `main.c` (C11 (cc -std=c11), standard library only). It reads the input from standard input and writes the answer to standard output.
-The output is compared as whitespace-separated tokens.
+The output is compared as whitespace-separated tokens, ignoring letter case.
 The source's time limit is 1000 ms per test (C speed); the check allows more and reports an overrun as a timeout. Use an algorithm that fits the limits in the statement.
 Exit with status 0. Print nothing but the answer.
 

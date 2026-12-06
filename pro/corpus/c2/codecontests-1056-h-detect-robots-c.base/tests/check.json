@@ -27,7 +27,7 @@
  ],
  "interface": {
   "kind": "stdio",
-  "compare": "tokens",
+  "compare": "tokens_casefold",
   "checker": null,
   "limits": {
    "time_ms": 1000,

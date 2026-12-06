@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "45fe6be69ae1aa6ca020fef5da74edd7e2d0b926cfb752471179922d53898390",
+ "digest": "042393442ca0e1e4f2c44f381c414db158b2b24a217b1b9d80176e573051b9c1",
  "version": "flash-pro-candidates",
  "scoring_sha256": "132ac046d3b707c73ba1c538e464632d23111587026e4ccea58c17a54e163daa",
  "cards": [
@@ -211,12 +211,12 @@
   {
    "card": "corpus/c2/codecontests-1056-h-detect-robots-c",
    "slot": "codecontests-1056-h-detect-robots-c",
-   "base": "1e3a2217c8300e15eed59f7635a4da74cf96de6d",
-   "revision": 1,
-   "brief_sha256": "efd8065b5fb576fd777b7cd5ceabf99fa498ef632c095e64970f8463c3387502",
-   "cases_sha256": "bcb4e0104c75d77be2da98200f0f79d4055c2eb616ee604d0e20e1991e899935",
-   "pinned_cases_sha256": "bcb4e0104c75d77be2da98200f0f79d4055c2eb616ee604d0e20e1991e899935",
-   "base_files_sha256": "07a82e5d775dc60228da791f05b654dc9a8355360af0d2670fe0458ab8aa052e",
+   "base": "1a15706c186ce9bdf509a8a0d81823bec31eae16",
+   "revision": 2,
+   "brief_sha256": "2f4e060e3c172f6d99aabc7e316147b8c579ab983fb674f887012f81bed88680",
+   "cases_sha256": "813a426453e01a55b2d79af5489ba7815622f7d86c4b5bce4850b8de7e2a3253",
+   "pinned_cases_sha256": "813a426453e01a55b2d79af5489ba7815622f7d86c4b5bce4850b8de7e2a3253",
+   "base_files_sha256": "9f5ba5269ef36d220c7c2d36f8aff9e2bbfee253b96a100aca29a535d2f89a4b",
    "owned": "main.c",
    "family": "corpus",
    "catalog": "pro"
@@ -20816,12 +20816,12 @@
   {
    "card": "corpus/rust2/codecontests-1056-h-detect-robots-rust",
    "slot": "codecontests-1056-h-detect-robots-rust",
-   "base": "25d99ebc4fa1d80164b9c67c31effdad7f522123",
-   "revision": 1,
-   "brief_sha256": "b77500541f5b77b7b281f15a6c2ba73b8a3f443da368c48f68c808900a9a5a67",
-   "cases_sha256": "cfc899117154777efc0b1fb5b6dc16d97b4b260d0810b58911a26fd84e1e2d06",
-   "pinned_cases_sha256": "cfc899117154777efc0b1fb5b6dc16d97b4b260d0810b58911a26fd84e1e2d06",
-   "base_files_sha256": "4af841b30b570196b14b4ec975ac33fa138eda9051b3275b80599cd819b2ca7d",
+   "base": "1dae997d583089540c9073591c27f1b4ac206ad7",
+   "revision": 2,
+   "brief_sha256": "fd9738ea597f2d346939c277057d598ffccd07df3ce3564a5e8e5179d3147ce5",
+   "cases_sha256": "8b40ba78fdd53552f28bffcbf9ff4bbd228b2164bc77e359f9898d7b24a9c0ac",
+   "pinned_cases_sha256": "8b40ba78fdd53552f28bffcbf9ff4bbd228b2164bc77e359f9898d7b24a9c0ac",
+   "base_files_sha256": "33d21d2f29b1a622089038f61761e3854cf01b8b113edec9d4c67069dff54239",
    "owned": "main.rs",
    "family": "corpus",
    "catalog": "pro"
