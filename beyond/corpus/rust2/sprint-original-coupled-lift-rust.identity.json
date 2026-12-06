@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "sprint-original:coupled-lift"
+ ],
+ "identity": "card-identity/1",
+ "language": "rust",
+ "port_of": null,
+ "problem_key": "content-v1:17c258cc5e54543521edb0798e15787a1f62104e525861c3ea3eaa78ab744072",
+ "revision": 1,
+ "source_ids": [
+  "sprint-original/coupled-lift"
+ ]
+}

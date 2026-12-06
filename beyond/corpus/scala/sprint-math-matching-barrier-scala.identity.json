@@ -1,0 +1,11 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "sprint-math:matching-barrier",
+ "language": "scala",
+ "revision": 1,
+ "source_ids": [
+  "sprint-math/matching-barrier"
+ ],
+ "aliases": [],
+ "port_of": null
+}
