@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:443A",
+ "language": "cpp",
+ "revision": 1,
+ "aliases": [
+  "codecontests:443-a-anton-and-letters"
+ ],
+ "source_ids": [
+  "codecontests/443-a-anton-and-letters"
+ ],
+ "port_of": null
+}

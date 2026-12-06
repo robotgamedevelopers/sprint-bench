@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:43-a-football"
+ ],
+ "identity": "card-identity/1",
+ "language": "cpp",
+ "port_of": null,
+ "problem_key": "codeforces:43A",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/43-a-football"
+ ]
+}
