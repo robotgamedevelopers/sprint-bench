@@ -1,0 +1,14 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1619B",
+ "language": "python",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1619-b-squares-and-cubes"
+ ],
+ "port_of": "codeforces:1619B@java#1",
+ "source_ids": [
+  "codecontests/1619-b-squares-and-cubes",
+  "https://codeforces.com/problemset/problem/1619/B"
+ ]
+}

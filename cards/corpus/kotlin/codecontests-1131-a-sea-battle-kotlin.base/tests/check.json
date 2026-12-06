@@ -1,0 +1,58 @@
+{
+  "canary": "sprint-corpus-e207ff29-34d4-4d74-98c9-b1160dbf62e8",
+  "language": "kotlin",
+  "toolchain": [
+    {
+      "cmd": [
+        "kotlinc",
+        "-version"
+      ],
+      "pattern": "(\\d+\\.\\d+(?:\\.\\d+)?)",
+      "min": "2.4"
+    }
+  ],
+  "env": {},
+  "build": [
+    [
+      "kotlinc",
+      "main.kt",
+      "-include-runtime",
+      "-jvm-target",
+      "21",
+      "-d",
+      "tests/main.jar"
+    ]
+  ],
+  "run": [
+    "java",
+    "-Xss64m",
+    "-jar",
+    "tests/main.jar"
+  ],
+  "interface": {
+    "kind": "stdio",
+    "compare": "tokens",
+    "checker": null,
+    "limits": {
+      "time_ms": 1000,
+      "memory_mb": 256
+    }
+  },
+  "cases": [
+    {
+      "id": "p001",
+      "stdin": "2\n1\n2\n1\n",
+      "expected": {
+        "stdout": "12\n"
+      }
+    },
+    {
+      "id": "p002",
+      "stdin": "2\n2\n1\n2\n",
+      "expected": {
+        "stdout": "16\n"
+      }
+    }
+  ],
+  "time_factor": 3.0
+}

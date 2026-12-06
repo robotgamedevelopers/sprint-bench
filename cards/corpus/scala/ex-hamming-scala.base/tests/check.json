@@ -1,0 +1,166 @@
+{
+ "canary": "sprint-corpus-7ba4b610-90b7-4ff9-9364-dfede7092846",
+ "language": "scala",
+ "toolchain": [
+  {
+   "cmd": [
+    "scala-cli",
+    "version"
+   ],
+   "pattern": "(\\d+\\.\\d+(?:\\.\\d+)?)",
+   "min": "1.19"
+  }
+ ],
+ "env": {
+  "COURSIER_MODE": "offline"
+ },
+ "build": [
+  [
+   "scala-cli",
+   "--power",
+   "package",
+   "--server=false",
+   "--offline",
+   "-S",
+   "3.10.1",
+   "--assembly",
+   "-f",
+   "-o",
+   "tests/function.jar",
+   "--main-class",
+   "FunctionDriver",
+   "Solution.scala",
+   "tests/gate.scala"
+  ]
+ ],
+ "run": [
+  "java",
+  "-jar",
+  "tests/function.jar",
+  "tests/gate.cases"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "distance",
+    "params": [
+     {
+      "name": "strand1",
+      "type": "string"
+     },
+     {
+      "name": "strand2",
+      "type": "string"
+     }
+    ],
+    "returns": "int",
+    "errors": true,
+    "compare": "exact",
+    "ascii": true,
+    "doc": "the Hamming distance between two DNA strands; an error when their lengths differ"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "fn": "distance",
+   "args": [
+    "",
+    ""
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "distance",
+   "args": [
+    "A",
+    "A"
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "distance",
+   "args": [
+    "G",
+    "T"
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "distance",
+   "args": [
+    "GGACTGAAATCTG",
+    "GGACTGAAATCTG"
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "distance",
+   "args": [
+    "GGACGGATTCTG",
+    "AGGACGGATTCT"
+   ],
+   "expected": {
+    "value": 9
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "distance",
+   "args": [
+    "AATG",
+    "AAA"
+   ],
+   "expected": {
+    "error": "strands must be of equal length"
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "distance",
+   "args": [
+    "ATA",
+    "AGTG"
+   ],
+   "expected": {
+    "error": "strands must be of equal length"
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "distance",
+   "args": [
+    "",
+    "G"
+   ],
+   "expected": {
+    "error": "strands must be of equal length"
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "distance",
+   "args": [
+    "G",
+    ""
+   ],
+   "expected": {
+    "error": "strands must be of equal length"
+   }
+  }
+ ]
+}

@@ -1,8 +1,8 @@
 """The card catalogs: cards/ (READY, the launch set), extra/ and incoming/.
 
-cards/ holds only top-bar cards (machine proof, gauntlet all-red, three independent blind reads,
-a first-attempt blind Flash pass and a native replay). The 256-card target reserves 14 places per
-language, plus four shared places. Each language can use at most one shared place.
+cards/ holds the READY release panel. All 100 cards passed a fresh blind Flash attempt on
+their public and private checks. The 100-card panel has five places in
+eight languages and six in the other ten. READY_LIMITS records the split.
 extra/ holds top-bar cards beyond their language's cap. incoming/ holds every other card: unproven
 candidates, not ready to use. All three share one layout, and the routing file (scoring/route.py)
 decides which card is where. A card's name is its path inside its catalog (go2/ranged-integers,
@@ -21,9 +21,9 @@ DIRS = {READY: "cards", EXTRA: "extra", INCOMING: "incoming"}
 LANGUAGES = frozenset("""
     c cpp csharp gdscript go goose java js kotlin lobster lua moo odin python rust scala starlark zig
 """.split())
-BASELINE = 14
-FLEX_PLACES = 4
-TARGET = BASELINE * len(LANGUAGES) + FLEX_PLACES
+SIX_PLACES = frozenset("js starlark cpp gdscript java lua go rust moo odin".split())
+READY_LIMITS = {lang: 6 if lang in SIX_PLACES else 5 for lang in LANGUAGES}
+TARGET = sum(READY_LIMITS.values())
 
 
 def check_capacity(languages) -> None:
@@ -35,10 +35,8 @@ def check_capacity(languages) -> None:
     if sum(counts.values()) > TARGET:
         raise ValueError(f"more than {TARGET} READY cards")
     for language, count in counts.items():
-        if count > BASELINE + 1:
-            raise ValueError(f"{count} READY cards in {language}; maximum {BASELINE + 1}")
-    if sum(n > BASELINE for n in counts.values()) > FLEX_PLACES:
-        raise ValueError(f"more than {FLEX_PLACES} languages use a flexible READY place")
+        if count > READY_LIMITS[language]:
+            raise ValueError(f"{count} READY cards in {language}; maximum {READY_LIMITS[language]}")
 
 
 

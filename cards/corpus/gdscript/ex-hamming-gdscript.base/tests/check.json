@@ -1,0 +1,155 @@
+{
+ "canary": "sprint-corpus-ce858538-43d0-4cc0-9b51-0030f9390e3f",
+ "language": "gdscript",
+ "toolchain": [
+  {
+   "cmd": [
+    "godot",
+    "--version"
+   ],
+   "min": "4.7.2"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "python3",
+   "-I",
+   "-B",
+   "tests/run_godot.py",
+   "--check-only",
+   "res://solution.gd"
+  ]
+ ],
+ "run": [
+  "python3",
+  "-I",
+  "-B",
+  "tests/run_godot.py",
+  "res://tests/gate_driver.gd"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "distance",
+    "params": [
+     {
+      "name": "strand1",
+      "type": "string"
+     },
+     {
+      "name": "strand2",
+      "type": "string"
+     }
+    ],
+    "returns": "int",
+    "errors": true,
+    "compare": "exact",
+    "ascii": true,
+    "doc": "the Hamming distance between two DNA strands; an error when their lengths differ"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "fn": "distance",
+   "args": [
+    "",
+    ""
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "distance",
+   "args": [
+    "A",
+    "A"
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "distance",
+   "args": [
+    "G",
+    "T"
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "distance",
+   "args": [
+    "GGACTGAAATCTG",
+    "GGACTGAAATCTG"
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "distance",
+   "args": [
+    "GGACGGATTCTG",
+    "AGGACGGATTCT"
+   ],
+   "expected": {
+    "value": 9
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "distance",
+   "args": [
+    "AATG",
+    "AAA"
+   ],
+   "expected": {
+    "error": "strands must be of equal length"
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "distance",
+   "args": [
+    "ATA",
+    "AGTG"
+   ],
+   "expected": {
+    "error": "strands must be of equal length"
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "distance",
+   "args": [
+    "",
+    "G"
+   ],
+   "expected": {
+    "error": "strands must be of equal length"
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "distance",
+   "args": [
+    "G",
+    ""
+   ],
+   "expected": {
+    "error": "strands must be of equal length"
+   }
+  }
+ ]
+}

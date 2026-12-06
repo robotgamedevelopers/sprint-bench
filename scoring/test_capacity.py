@@ -1,4 +1,4 @@
-"""Boundary cases for the 256-place READY catalog."""
+"""Boundary cases for the 100-place READY catalog and qualified overflow."""
 import contextlib
 import io
 import json
@@ -12,47 +12,52 @@ import route
 
 
 class CapacityTest(unittest.TestCase):
-    def test_full_panel_and_overflow(self):
-        languages = sorted(catalog.LANGUAGES)
-        self.assertEqual((len(languages), catalog.TARGET), (18, 256))
-        ready = languages * 14 + languages[:4]
-        catalog.check_capacity(ready)
-        with self.assertRaisesRegex(ValueError, "more than 256"):
-            catalog.check_capacity(ready + [languages[4]])
-
-    def test_flexible_places_in_partial_panel(self):
-        languages = sorted(catalog.LANGUAGES)
-        catalog.check_capacity(languages[:4] * 15)
-        with self.assertRaisesRegex(ValueError, "4 languages"):
-            catalog.check_capacity(languages[:5] * 15)
-        with self.assertRaisesRegex(ValueError, "maximum 15"):
-            catalog.check_capacity(["go"] * 16)
-        with self.assertRaisesRegex(ValueError, "unknown READY language"):
+    def test_full_and_partial_panels(self):
+        self.assertEqual((len(catalog.LANGUAGES), catalog.TARGET), (18, 100))
+        self.assertEqual(sum(n == 6 for n in catalog.READY_LIMITS.values()), 10)
+        full = [lang for lang, limit in catalog.READY_LIMITS.items() for _ in range(limit)]
+        catalog.check_capacity(full)
+        with self.assertRaisesRegex(ValueError, "more than 100"):
+            catalog.check_capacity(full + ["go"])
+        for lang, limit in catalog.READY_LIMITS.items():
+            with self.subTest(lang=lang):
+                catalog.check_capacity([lang] * limit)
+                with self.assertRaisesRegex(ValueError, f"maximum {limit}"):
+                    catalog.check_capacity([lang] * (limit + 1))
+        with self.assertRaisesRegex(ValueError, "unknown READY"):
             catalog.check_capacity(["other"])
 
-    def test_route_uses_installed_language_before_moving(self):
+    def test_qualified_overflow_proofs_and_failures(self):
         with tempfile.TemporaryDirectory() as t:
             root = Path(t)
-            paths = []
-            for i in range(16):
-                folder = "cards" if i < 15 else "extra"
+            rows = []
+            for i in range(8):
+                folder = "cards" if i < 5 else "incoming"
                 p = root / folder / "go2" / f"p{i}.md"
                 p.parent.mkdir(parents=True, exist_ok=True)
                 p.write_text(f"---\nlanguage: go2\nslot: p{i}\n---\nBody {i}\n")
                 identity.sidecar(p).write_text(json.dumps(identity.derive(p, root)))
-                paths.append(p)
-            rows = [dict(card="go2/" + p.stem, language="go", directory="cards",
-                         brief_sha256=route.brief_sha256(p)) for p in paths]
-            with self.assertRaisesRegex(ValueError, "maximum 15"):
+                rows.append(dict(card="go2/" + p.stem, language="go", directory="cards",
+                                 brief_sha256=route.brief_sha256(p), proof=f"packet-{i}"))
+            with self.assertRaisesRegex(ValueError, "maximum 6"):
                 route.plan(rows, root)
-            rows[-1]["directory"] = "extra"
-            self.assertEqual(route.plan(rows, root), [])
+            ordered = rows[5:] + rows[:5]
+            balanced = route.balance_qualified(ordered, root)
+            self.assertEqual([r["directory"] for r in balanced], ["cards", "extra", "extra"] + ["cards"] * 5)
+            self.assertEqual([r["proof"] for r in balanced], [r["proof"] for r in ordered])
+            self.assertEqual({(p.stem, w) for p, w in route.plan(balanced, root)},
+                             {("p5", catalog.READY), ("p6", catalog.EXTRA), ("p7", catalog.EXTRA)})
+            with self.assertRaisesRegex(ValueError, "omits installed"):
+                route.balance_qualified(ordered[:-1], root)
+            with self.assertRaisesRegex(ValueError, "demote"):
+                route.balance_qualified([dict(rows[0], directory="extra")] + rows[1:], root)
             with self.assertRaisesRegex(ValueError, "repeated"):
-                route.plan(rows + [rows[-1]], root)
-            rows[-1].update(directory="cards", language="cpp")
-            with self.assertRaisesRegex(ValueError, "differs from installed go"):
-                route.plan(rows, root)
-            with contextlib.redirect_stderr(io.StringIO()), contextlib.redirect_stdout(io.StringIO()):
-                self.assertEqual(route.main(["--move", "go2/p15", "cards"], root), 2)
-            self.assertTrue(paths[-1].is_file())
-            self.assertFalse((root / "cards/go2/p15.md").exists())
+                route.balance_qualified(ordered + [ordered[0]], root)
+            for field, value, error in [("brief_sha256", "wrong", "brief"), ("language", "cpp", "differs")]:
+                stale = [dict(ordered[0], **{field:value})] + ordered[1:]
+                with self.assertRaisesRegex(ValueError, error):
+                    route.plan(route.balance_qualified(stale, root), root)
+
+
+if __name__ == "__main__":
+    unittest.main()
