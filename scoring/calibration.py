@@ -1,6 +1,6 @@
 """Classify observations for one exact card revision under a fixed, documented protocol."""
 FLASH_MODELS = ('inky', 'deepseek-v4.1', 'haiku', 'luna', 'hydrogen')
-PRO_PEERS = ('deepseek-v4.1', 'hydrogen', 'terra', 'sonnet')
+PRO_PEERS = ('deepseek-v4.1', 'hydrogen', 'terra', 'sonnet', 'inky-pro')
 MODELS = set(FLASH_MODELS) | set(PRO_PEERS)
 STATUSES = {'pass', 'model_miss', 'timeout', 'infra', 'unknown'}
 
@@ -21,7 +21,7 @@ def classify(observations, *, card_pin, protocol, promptness_review=None):
         return observations.get(model, {}).get('status', 'unknown')
 
     if outcome('inky') == 'model_miss':
-        if sum(outcome(model) == 'pass' for model in PRO_PEERS) >= 3:
+        if sum(outcome(model) == 'pass' for model in PRO_PEERS) >= 4:
             return 'pro'
         return None
     if promptness_review != 'prompt-first-solves':

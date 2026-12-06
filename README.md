@@ -6,6 +6,7 @@
 | --- | --- |
 | [Flash](flash/) | Fast, easy tasks that Inky, DeepSeek v4.1, Haiku, Luna and Hydrogen all solve. |
 | [Pro](pro/) | Tasks Inky misses and most peer models solve. |
+| [Heavy](heavy/) | Tasks DeepSeek Flash missed on its first attempt. |
 
 The linked folders contain candidates you can try while we verify each card’s difficulty.
 

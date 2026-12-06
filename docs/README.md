@@ -14,7 +14,7 @@ Open any Markdown file in [Flash](../flash/) or [Pro](../pro/) to read a task. E
 
 Use `--tier pro` for Pro. Omit `--limit` to run the whole tier and set `--width` to the number of cards to run in parallel. Full scoring requires Linux, the language toolchain and, for corpus cards, the matching private held-back tests.
 
-The tier folders hold candidates while we measure their difficulty. For Flash, Inky, DeepSeek v4.1, Haiku, Luna and Hydrogen must each solve every card promptly on an independent attempt. Pro requires a low-effort inky miss and passes from at least three of DeepSeek v4.1 Flash, Hydrogen, Terra and Sonnet under comparable conditions. A broken grader or an interrupted run leaves the result open.
+The tier folders hold candidates while we measure their difficulty. For Flash, Inky, DeepSeek v4.1, Haiku, Luna and Hydrogen must each solve every card promptly on an independent attempt. Pro requires an `inky --flash` miss and passes from at least four of five peers (DeepSeek v4.1 Flash, Hydrogen, Terra, Sonnet and `inky --pro`) under comparable conditions. A broken grader or an interrupted run leaves the result open.
 
 Version 1.0.0 will ship when 1,000 Flash cards and 1,000 Pro cards meet these criteria.
 

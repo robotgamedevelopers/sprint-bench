@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 TIERS = ("flash", "pro", "heavy", "frontier", "beyond")
-BROWSE_TIERS = ("flash", "pro")
+BROWSE_TIERS = ("flash", "pro", "heavy")
 READY = TIERS[0]  # the default benchmark
 EXTRA, INCOMING = "extra", "incoming"
 DIRS = {name: name for name in (*TIERS, EXTRA, INCOMING)}
@@ -18,7 +18,7 @@ READY_LIMITS = {lang: count + 50 for lang, count in RELEASE_100_LIMITS.items()}
 PRO_56 = frozenset("c cpp csharp gdscript goose kotlin lobster python scala zig".split())
 PRO_LIMITS = {lang: 56 if lang in PRO_56 else 55 for lang in LANGUAGES}
 TIER_LIMITS = {tier: dict.fromkeys(LANGUAGES, 0) for tier in TIERS}
-TIER_LIMITS.update(flash=READY_LIMITS, pro=PRO_LIMITS)
+TIER_LIMITS.update(flash=READY_LIMITS, pro=PRO_LIMITS, heavy=dict.fromkeys(LANGUAGES, float("inf")))
 
 
 def check_capacity(languages, tier=READY) -> None:

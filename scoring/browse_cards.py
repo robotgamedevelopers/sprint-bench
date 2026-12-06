@@ -32,7 +32,7 @@ def render(card: Path, public_path: Path) -> bytes:
 def sync(root: Path, write: bool = False) -> None:
     import catalog
 
-    for tier in ("flash", "pro"):
+    for tier in catalog.BROWSE_TIERS:
         package_root = root / "extra" / tier
         if not package_root.is_dir():
             continue
