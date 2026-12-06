@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:813-d-two-melodies"
+ ],
+ "identity": "card-identity/1",
+ "language": "python",
+ "port_of": null,
+ "problem_key": "codeforces:813D",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/813-d-two-melodies"
+ ]
+}
