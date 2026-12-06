@@ -1,0 +1,110 @@
+{
+ "canary": "sprint-corpus-15558da1-368d-47bf-9ed3-2df5ef01d577",
+ "language": "js",
+ "toolchain": [
+  {
+   "cmd": [
+    "node",
+    "--version"
+   ],
+   "min": "26"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "node",
+   "--check",
+   "solution.js"
+  ]
+ ],
+ "run": [
+  "node",
+  "tests/gate_driver.cjs"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "checkout",
+    "params": [
+     {
+      "name": "prices",
+      "type": "list<int>"
+     },
+     {
+      "name": "offers",
+      "type": "list<tuple<int,int>>"
+     },
+     {
+      "name": "count",
+      "type": "int"
+     }
+    ],
+    "returns": "int"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p0",
+   "fn": "checkout",
+   "args": [
+    [
+     9,
+     2,
+     7,
+     4
+    ],
+    [
+     [
+      2,
+      1
+     ]
+    ],
+    3
+   ],
+   "expected": {
+    "value": 9
+   }
+  },
+  {
+   "id": "p1",
+   "fn": "checkout",
+   "args": [
+    [
+     3,
+     8,
+     2
+    ],
+    [],
+    2
+   ],
+   "expected": {
+    "value": 5
+   }
+  },
+  {
+   "id": "p2",
+   "fn": "checkout",
+   "args": [
+    [
+     6,
+     6,
+     6,
+     6
+    ],
+    [
+     [
+      2,
+      1
+     ]
+    ],
+    4
+   ],
+   "expected": {
+    "value": 12
+   }
+  }
+ ]
+}

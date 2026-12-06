@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "f7ff4de313ef8428e73b5a16b590fad7655c83eb5077992b6b49f48706cf4173",
+ "digest": "8ead71e6d84d27588a4097a473dcea2c515561d80f8bac1ed3251088d2acaa6f",
  "version": "tier500",
  "scoring_sha256": "b2b0b3dc42f5ba4a409759f7c795de8b518ba309b20f521df0df95b4b1514997",
  "cards": [
@@ -1884,6 +1884,19 @@
    "owned": "Solution.java",
    "family": "corpus",
    "catalog": "beyond"
+  },
+  {
+   "card": "corpus/js2/cf-1154f-js",
+   "slot": "cf-1154f-js",
+   "base": "53cb5e1963cafbbb2c4e2ebef38a3f07204e4398",
+   "revision": 1,
+   "brief_sha256": "9f6b57e8a3df864d61edd35bdc8fd7b1aa62db97c8a740e49ac3d7eaaf52c3bd",
+   "cases_sha256": "d6529f35f2de2d141327e00d17982ce50c723bc3ca3a686df849a91d0d0e17ba",
+   "pinned_cases_sha256": "d6529f35f2de2d141327e00d17982ce50c723bc3ca3a686df849a91d0d0e17ba",
+   "base_files_sha256": "0e3963772e1134428e96e3cf25bd3c2415994801910eb74489d589991aac06ce",
+   "owned": "solution.js",
+   "family": "corpus",
+   "catalog": "heavy"
   },
   {
    "card": "corpus/js2/codecontests-1202-f-you-are-given-some-letters-js",
@@ -5082,6 +5095,19 @@
    "owned": "Solution.scala",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/starlark/cf-1154f-starlark",
+   "slot": "cf-1154f-starlark",
+   "base": "a444d44af45f2daccabd999b3c9ef424d34b21c0",
+   "revision": 1,
+   "brief_sha256": "ea3557132a9af78c5b7141dae3771455b840a1bd53d8b22e1058eda05a2be69e",
+   "cases_sha256": "58890ab829e56a14a165546db8c924774a2ac7c8669fde5b866b3fd16c2096ce",
+   "pinned_cases_sha256": "58890ab829e56a14a165546db8c924774a2ac7c8669fde5b866b3fd16c2096ce",
+   "base_files_sha256": "a78c1173acaf894909a505cfe7bef175c54ea3ca377f02362b6059be6121dc7f",
+   "owned": "solution.star",
+   "family": "corpus",
+   "catalog": "heavy"
   },
   {
    "card": "corpus/starlark/codecontests-1202-f-you-are-given-some-letters-starlark",
