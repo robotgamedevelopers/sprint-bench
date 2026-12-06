@@ -1,8 +1,8 @@
 {
- "panel": "sprint-bench-panel-first-attempt-routing",
- "digest": "e290e1791acfae66d3f87871e4742f637883101936eac6b2f97aeafc1d4ce628",
- "version": "first-attempt-routing",
- "scoring_sha256": "86e7ae99684cc7e67131dcf9e2674c05fbc46e4a358038d9e6ac1315a2430e17",
+ "panel": "sprint-bench-panel-inky-first-flash-deadlines",
+ "digest": "9aeb365d9b6a4671452c59133833275b2642938ca5d182cda376a1da80f1ef93",
+ "version": "inky-first-flash-deadlines",
+ "scoring_sha256": "db227b4ed603a0948ba5c4f0c0955045dd2f1b54607f1d298379cae126c81bd8",
  "cards": [
   {
    "card": "c2/128-bit-integers-and-fixed-point",
@@ -271,7 +271,7 @@
    "base_files_sha256": "caa3dac0485d849ce355321db1db5d5a03ba846752ace4ca2b7c9b46bd6db236",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/c2/codecontests-1119-f-niyaz-and-small-degrees-c",
@@ -505,7 +505,7 @@
    "base_files_sha256": "e9dc31d0ab70aff220c7b3c402d908191756e3f727d152e4f7f02d35b8f62bcf",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/c2/codecontests-1370-e-binary-subsequence-rotation-c",
@@ -1376,7 +1376,7 @@
    "base_files_sha256": "eca12541c7710a6b5f15611bb904e170f2d5ad7f356deacdb455a8ba6f4ba8b8",
    "owned": "52.c",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/c2/mbpp-103-c",
@@ -1428,7 +1428,7 @@
    "base_files_sha256": "ff0ccd183ad66e2ed3ad059e82ab5783d33986d4fc9c4b169ea4ba6c46161983",
    "owned": "388.c",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/c2/mbpp-432-c",
@@ -1675,7 +1675,7 @@
    "base_files_sha256": "cc2f754a7a1075b28313d121a70df58b0f0aef560a4041e9983444ef82156f1d",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/cpp2/codecontests-1023-a-single-wildcard-pattern-matching-cpp",
@@ -3248,7 +3248,7 @@
    "base_files_sha256": "d237de5f27956e3a17dfa2d88ce12c021702c8fa9a12d741a88401ebbf35a1db",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/csharp2/codecontests-1149-d-abandoning-roads-csharp",
@@ -3313,7 +3313,7 @@
    "base_files_sha256": "65bbd58f4f552baa280fb7790df6f8ecffe39dc3e90ab40964bad30c24490b4d",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/csharp2/codecontests-1210-g-mateusz-and-escape-room-csharp",
@@ -4301,7 +4301,7 @@
    "base_files_sha256": "3fd647de25978e3d619accf1310bcfba81c51b4cf69fb0ae1cb0eb29317bccb1",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/csharp2/cyclic-spectrum-identifiability-csharp",
@@ -4652,7 +4652,7 @@
    "base_files_sha256": "40df3908a775e88cef211f107473c570d28c014690f45ddeeb4ad8e1246abc05",
    "owned": "main.gd",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/gdscript/codecontests-1137-e-train-car-selection-gdscript",
@@ -4743,7 +4743,7 @@
    "base_files_sha256": "5dafd1421933c7fa4c278993226ffa0e48c9919fd6d2fbd7be65d64af1644ac9",
    "owned": "main.gd",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/gdscript/codecontests-1208-h-red-blue-tree-gdscript",
@@ -4808,7 +4808,7 @@
    "base_files_sha256": "e96ef7621962291d486f83f34454ca76c7936470447a5a7b361919f7f9cd3c83",
    "owned": "main.gd",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/gdscript/codecontests-1328-a-divisibility-problem-gdscript",
@@ -4834,7 +4834,7 @@
    "base_files_sha256": "a9fdeb5e8780e4fa423f04d2ef5641e3e6cacac65724c1683fa304d6b6dc7916",
    "owned": "main.gd",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/gdscript/codecontests-1370-e-binary-subsequence-rotation-gdscript",
@@ -5679,7 +5679,7 @@
    "base_files_sha256": "808bbdc02656a8e071142d5671c880289ccf77c21ea8cc29e20ab73749f88cef",
    "owned": "solution.gd",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/gdscript/mbpp-644-gdscript",
@@ -5692,7 +5692,7 @@
    "base_files_sha256": "386d0d7870e613e8daac1fbc45b0c5d463c06f0a6ab7aa337d78e93fb6f9d7e4",
    "owned": "solution.gd",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/gdscript/mbpp-71-gdscript",
@@ -5718,7 +5718,7 @@
    "base_files_sha256": "cf7c6515347cba6c33a872f01700853a9621a000179ef87121d79bcd1a01efe2",
    "owned": "solution.gd",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/gdscript/mbpp-754-gdscript",
@@ -5835,7 +5835,7 @@
    "base_files_sha256": "e609631f937202af252a3ce469191b2bc8b8f64e4043b0453afa13f38ad19d45",
    "owned": "solution.gd",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/gdscript/sprint-math-matching-barrier-gdscript",
@@ -6004,7 +6004,7 @@
    "base_files_sha256": "82750d424ddfa3343e9a5e6a05eade1de8798bea616a24b10c7f59156b84b47e",
    "owned": "main.go",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/go2/codecontests-13-e-holes-go",
@@ -6017,7 +6017,7 @@
    "base_files_sha256": "d54a64c803e002b048d8bda794ee060893bbdd93c422767ea87da4ee5f585460",
    "owned": "main.go",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/go2/codecontests-1313-e-concatenation-with-intersection-go",
@@ -7252,7 +7252,7 @@
    "base_files_sha256": "c695de13eae6410b962a8d94e99a0dd6dadb244f886b70b6ba7a441a154af184",
    "owned": "task732.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/go2/mbpp-754-go",
@@ -7382,7 +7382,7 @@
    "base_files_sha256": "02bbb253aba35b196cb2897529754d3bf8eb8678243621ab90339c8b11f9a76d",
    "owned": "cyclicspectrumidentifiability.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/go2/sprint-math-matching-barrier-go",
@@ -7655,7 +7655,7 @@
    "base_files_sha256": "97cec61a68ccfed2c6aa489bb4f5675b032bf120cee8c66f524d090604b11b68",
    "owned": "main.goose",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/goose2/codecontests-1137-e-train-car-selection-goose",
@@ -7746,7 +7746,7 @@
    "base_files_sha256": "8b654bc91e659ea8da395b67a660520de773eca41e9cf3766a67f30b9f1b39af",
    "owned": "main.goose",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/goose2/codecontests-1208-h-red-blue-tree-goose",
@@ -7824,7 +7824,7 @@
    "base_files_sha256": "318ec4e329a21f6fbc793de9ba21e7e8295714dbd7bfc360f0ff531da4c41e56",
    "owned": "main.goose",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/goose2/codecontests-1307-f-cow-and-vacation-goose",
@@ -8851,7 +8851,7 @@
    "base_files_sha256": "9ec99ec89fd074e1b3a47b8522e796e574292895eff81c6874b7b4c7ac4c45b0",
    "owned": "solution.goose",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/goose2/mbpp-99-goose",
@@ -8981,7 +8981,7 @@
    "base_files_sha256": "83930f07c39c9c8f4fb7218ceece2e320071a94b613792d09e084ef43b59e22f",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/java2/codecontests-1131-a-sea-battle-java",
@@ -9007,7 +9007,7 @@
    "base_files_sha256": "a9677580e9d9ac5ccc072815897e366e95c1f8ede7cc6d4dec799b5a22e2f450",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/java2/codecontests-1165-e-two-arrays-and-sum-of-functions-java",
@@ -9033,7 +9033,7 @@
    "base_files_sha256": "965ba66aa97599d2d286f9c35ffd117030543d073b7bc1ff8d8f48845f4ef23a",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/java2/codecontests-1221-g-graph-and-numbers-java",
@@ -9046,7 +9046,7 @@
    "base_files_sha256": "8f2d71163dd620fe327528f3e68e85ce1de1b1b4a7a5c1caf4edad1a2717a351",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/java2/codecontests-1234-e-special-permutations-java",
@@ -9969,7 +9969,7 @@
    "base_files_sha256": "105dbf9db1a84e1531138760defc0a7ed02a9507bf765dcf18dacba1c66caa5a",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/java2/codecontests-644-b-processing-queries-java",
@@ -9982,7 +9982,7 @@
    "base_files_sha256": "38eafbe9bab11cf26afa00d2bd2e09a2c04383283c2c899dce776c27b0621fef",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/java2/codecontests-652-c-foe-pairs-java",
@@ -9995,7 +9995,7 @@
    "base_files_sha256": "90e1ec92fe16b44038e57de1738b5ed3831b217c281dfe854eeb5feed9d91f61",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/java2/codecontests-659-d-bicycle-race-java",
@@ -10008,7 +10008,7 @@
    "base_files_sha256": "814ffbd1e35150344df169f119016773fa5fd62fce6c5c611eec0955c2c71345",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/java2/codecontests-659-e-new-reform-java",
@@ -10437,7 +10437,7 @@
    "base_files_sha256": "0e3963772e1134428e96e3cf25bd3c2415994801910eb74489d589991aac06ce",
    "owned": "solution.js",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/js2/cf-1371f-js",
@@ -10450,7 +10450,7 @@
    "base_files_sha256": "3112f3731836990b1e0edcf79e485ddbe264a75e45f9dfbc52398ab4a10d20ce",
    "owned": "solution.js",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/js2/codecontests-1065-e-side-transmutations-js",
@@ -10528,7 +10528,7 @@
    "base_files_sha256": "dd2b77e813d12fcca86bd7f9f0a0a819af11154f6f9e0df03dcd9e1924ec6a54",
    "owned": "main.js",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/js2/codecontests-1216-f-wi-fi-js",
@@ -10554,7 +10554,7 @@
    "base_files_sha256": "5065e74dc0b92f4a7461f27859f230d5c774587b43a971bdc3c7e40d29902fd0",
    "owned": "main.js",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/js2/codecontests-1237-e-balanced-binary-search-trees-js",
@@ -10593,7 +10593,7 @@
    "base_files_sha256": "18b65cea98d6648933c8c2ac6fcbeaaec8f214e584b33e23a23458adc83d1825",
    "owned": "main.js",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/js2/codecontests-1353-f-decreasing-heights-js",
@@ -10606,7 +10606,7 @@
    "base_files_sha256": "1039e7d50f8b1f7c7f279b762ba743ce78f99db997c756795dec794bb5bffdc2",
    "owned": "main.js",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/js2/codecontests-1370-e-binary-subsequence-rotation-js",
@@ -11763,7 +11763,7 @@
    "base_files_sha256": "52ef8c8eda2df74b46bdc45610bedca2e644ed16ec52818162c274ff2a662079",
    "owned": "solution.js",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/js2/mbpp-616-js",
@@ -11776,7 +11776,7 @@
    "base_files_sha256": "c5d23c1e56f2e9aff7a473495d9ef2269eb706c44579306ead230e03b458bfad",
    "owned": "solution.js",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/js2/mbpp-623-js",
@@ -11815,7 +11815,7 @@
    "base_files_sha256": "a6c2603d1b96bf25d8d4d1e13f0293f8bb8bae5ca892ceb76b4c896e57a22b0a",
    "owned": "solution.js",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/js2/mbpp-732-js",
@@ -11841,7 +11841,7 @@
    "base_files_sha256": "137bde47e4447ed95a635c899a8b720a265edb62985dd0f15a0cc85e4a01025e",
    "owned": "solution.js",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/js2/mbpp-754-js",
@@ -11854,7 +11854,7 @@
    "base_files_sha256": "ba5283ea13fa8789a8ef0bdf4f26462921e92faa93b090ab1d0db87688ddbffd",
    "owned": "solution.js",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/js2/mbpp-770-js",
@@ -11867,7 +11867,7 @@
    "base_files_sha256": "a7a6ff91d7894377181cb3cbc28a0299f634dfc1aa67614229ca95237a5560e0",
    "owned": "solution.js",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/js2/mbpp-788-js",
@@ -12114,7 +12114,7 @@
    "base_files_sha256": "b2450b379290917d5f4542c424dfd35191fe89f8d9d17e337cfd7ebd0988841a",
    "owned": "main.kt",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/kotlin/codecontests-1131-a-sea-battle-kotlin",
@@ -12166,7 +12166,7 @@
    "base_files_sha256": "0b8117f61f6004e1b244d0c2e698ee7ec400b58c53502c5730af403d84b57743",
    "owned": "main.kt",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/kotlin/codecontests-1149-d-abandoning-roads-kotlin",
@@ -12283,7 +12283,7 @@
    "base_files_sha256": "b24cfa2c7b3e7b10ef961bc1e98fba2a36edbd9a70bb7585b0b903501c12f5dc",
    "owned": "main.kt",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/kotlin/codecontests-1238-g-adilbek-and-the-watering-system-kotlin",
@@ -13284,7 +13284,7 @@
    "base_files_sha256": "8d7bf61a6995958675b27c5df72fc7e87a148470a8e3c485b66bc801be38154b",
    "owned": "Solution.kt",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/kotlin/mbpp-788-kotlin",
@@ -13323,7 +13323,7 @@
    "base_files_sha256": "df8714169dbd8b7fe44373dad655d6864319b88f044f5188f0178f47a4b1012c",
    "owned": "Solution.kt",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/kotlin/mbpp-99-kotlin",
@@ -13336,7 +13336,7 @@
    "base_files_sha256": "8067d93345912a0e4607887c5897027d429d3dd7c43e974df95d36612ab6427f",
    "owned": "Solution.kt",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/kotlin/reliable-packet-header-kotlin",
@@ -13583,7 +13583,7 @@
    "base_files_sha256": "69b9e60a9e4e2be568796c95f008736409046869f9ec9fc4c439e9289c21a4af",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/codecontests-1114-a-got-any-grapes-lobster",
@@ -13752,7 +13752,7 @@
    "base_files_sha256": "f76d05f5277b1ae74bd8e71deed6f8eb7fb1b7ea0b34934366a383a8cf406e20",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/codecontests-1208-h-red-blue-tree-lobster",
@@ -15091,7 +15091,7 @@
    "base_files_sha256": "c80dbc3ca2ea852618b316c39aeaf8272068f378dd715f1887f86df1226e47fc",
    "owned": "main.lua",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lua2/codecontests-1114-a-got-any-grapes-lua",
@@ -16573,7 +16573,7 @@
    "base_files_sha256": "f59ccba02961ff3982dddcd7617bb6fe6cd196bb5dafa1a9edee5203208a3cc2",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/codecontests-1119-f-niyaz-and-small-degrees-moo",
@@ -16729,7 +16729,7 @@
    "base_files_sha256": "8c502a6a3c796d6d07478f35edb9462e898dea5d7a3b6498e606fac97a5adaa4",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/codecontests-1208-h-red-blue-tree-moo",
@@ -17730,7 +17730,7 @@
    "base_files_sha256": "1f50328758c6586f4e09a550a2d819257573d097d75c9a5fdd2d124dca1d0123",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/moo2/ex-basics-monitor-rush-moo",
@@ -18094,7 +18094,7 @@
    "base_files_sha256": "cc704091d9fbc5ecad1fdf6c2aa8dca5923851bfd90bf36f3a5cff4c6da61066",
    "owned": "main/main.odin",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/odin/codecontests-1149-d-abandoning-roads-odin",
@@ -19329,7 +19329,7 @@
    "base_files_sha256": "bac6c93e00b7a8eeaabec60a609471ed7d79cefdde4176cdceb2a85f9d080915",
    "owned": "1154f.py",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/python2/cf-1371f-python",
@@ -19485,7 +19485,7 @@
    "base_files_sha256": "7034c43238845684d314c22f4b7fb009c54c7b4fa8c16385b241e2e14578b3b8",
    "owned": "main.py",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/python2/codecontests-1221-g-graph-and-numbers-python",
@@ -19498,7 +19498,7 @@
    "base_files_sha256": "1d18f527ce8ae4fa930e2533ebec43def367dad884ded8327c5a4f42d9bd1d0a",
    "owned": "main.py",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/python2/codecontests-1237-e-balanced-binary-search-trees-python",
@@ -19524,7 +19524,7 @@
    "base_files_sha256": "eb1e9187c97f8e3cdffeffed5538375686bd1fbb4bf9ec8a7fcc90664e10fee3",
    "owned": "main.py",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/python2/codecontests-1313-e-concatenation-with-intersection-python",
@@ -19563,7 +19563,7 @@
    "base_files_sha256": "78cebd39765b5f12303e9e0c0debcf995fb2ba5bf80cb4cf7ddbfdc2c6d3569b",
    "owned": "main.py",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/python2/codecontests-1366-f-jog-around-the-graph-python",
@@ -20785,7 +20785,7 @@
    "base_files_sha256": "dc5d2faf97e3f8cf920a8f74e79cd23899c65f39eff1ac66bf4ef0a5cb51a7b7",
    "owned": "310.py",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/python2/mbpp-311-python",
@@ -20980,7 +20980,7 @@
    "base_files_sha256": "13629e3b6f6a823fbe7b343425aaf6ab4769f8938bb0b123c784aa60e1d78109",
    "owned": "769.py",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/python2/mbpp-770-python",
@@ -20993,7 +20993,7 @@
    "base_files_sha256": "5ea470096f243f9fafb6eff8ab6dd8dc66974d08f6ae2c30271d1ef520b78b71",
    "owned": "770.py",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/python2/mbpp-788-python",
@@ -21006,7 +21006,7 @@
    "base_files_sha256": "70192af37825cf955f06f02fba2c823a5f8721ba6fa4377cdd6fc2399201e743",
    "owned": "788.py",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/python2/sprint-math-matching-barrier-python",
@@ -21058,7 +21058,7 @@
    "base_files_sha256": "65bc4ec6fc142d03b55cf89d57a9d5803682a8a140c584650813fd2d15209db1",
    "owned": "main.py",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/python2/stella-bottleneck-shipment-python",
@@ -21253,7 +21253,7 @@
    "base_files_sha256": "7d35d4f9a81e43ff85002b5406ad75e42511c44b69e84c33916c39f5b8d0b2fd",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/rust2/codecontests-1119-f-niyaz-and-small-degrees-rust",
@@ -22293,7 +22293,7 @@
    "base_files_sha256": "5ae11f1773ca9c2559dccfe39ddac6ab713a8fb402c46bfac5f5d80010c59cdf",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/rust2/ex-basics-monitor-rush-rust",
@@ -22579,7 +22579,7 @@
    "base_files_sha256": "7895d4ac75ba7433609cb09592faacaf3e5f11684e44afaac6a3decf781e93bd",
    "owned": "main.scala",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/scala/codecontests-1131-a-sea-battle-scala",
@@ -22605,7 +22605,7 @@
    "base_files_sha256": "23e95dcb45db8dcdf54a19e4721588655587e15d20e7c79de9933076c044a628",
    "owned": "main.scala",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/scala/codecontests-1149-d-abandoning-roads-scala",
@@ -22709,7 +22709,7 @@
    "base_files_sha256": "1a4c355746095477318530c07459c5da03b41fc2aa7ae91b837d65af4581933e",
    "owned": "main.scala",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/scala/codecontests-1221-g-graph-and-numbers-scala",
@@ -22722,7 +22722,7 @@
    "base_files_sha256": "98b31d862f42f8ed1450425c58443c54b63e2f7a9544c7cedcadb4452e980c7a",
    "owned": "main.scala",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/scala/codecontests-1238-g-adilbek-and-the-watering-system-scala",
@@ -23840,7 +23840,7 @@
    "base_files_sha256": "358d8b4e54ab26aa0f4281632a9e6f2bd366603607db8cd91f889a583e278b9f",
    "owned": "Solution.scala",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/scala/mbpp-644-scala",
@@ -23944,7 +23944,7 @@
    "base_files_sha256": "705147905cb26a7e7828f8094c16b08192f49996ded045589c16f9f9f72734b2",
    "owned": "Solution.scala",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/scala/sprint-math-matching-barrier-scala",
@@ -24022,7 +24022,7 @@
    "base_files_sha256": "a78c1173acaf894909a505cfe7bef175c54ea3ca377f02362b6059be6121dc7f",
    "owned": "solution.star",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/starlark/cf-1371f-starlark",
@@ -24035,7 +24035,7 @@
    "base_files_sha256": "d5ebd6dc327e8b71b703ed96b7fddfa9e0b300720e40dbcdecf1970d18f5769a",
    "owned": "solution.star",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/starlark/codecontests-1029-e-tree-with-small-distances-starlark",
@@ -24165,7 +24165,7 @@
    "base_files_sha256": "1b8cbf6e13a90f42e2ae5c43d19b9cbad818b1dabfc94c5ee8f42c2a61b00e85",
    "owned": "main.star",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/starlark/codecontests-1216-f-wi-fi-starlark",
@@ -24191,7 +24191,7 @@
    "base_files_sha256": "de0f5161c1a3cb47e58cf81034fc5b40593c24f7753d6b654c90d78608b33ecf",
    "owned": "main.star",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/starlark/codecontests-1237-e-balanced-binary-search-trees-starlark",
@@ -24230,7 +24230,7 @@
    "base_files_sha256": "8d57ef4ec4c0599dc7ae1038a74a198b10d731bb75271837666b270656f753af",
    "owned": "main.star",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/starlark/codecontests-1353-f-decreasing-heights-starlark",
@@ -25101,7 +25101,7 @@
    "base_files_sha256": "beca0aec593994dc659be81df1306eba0153f996b4017a24c4352702fb70ad01",
    "owned": "solution.star",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/starlark/mbpp-170-starlark",
@@ -25127,7 +25127,7 @@
    "base_files_sha256": "51032895bb4ad5078e2c6d068c737d3535cc50785da4bfef9f0a2407f96bbfa8",
    "owned": "solution.star",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/starlark/mbpp-259-starlark",
@@ -25140,7 +25140,7 @@
    "base_files_sha256": "5f930c2bbfc5edab27b02c80db90c8645f6b0d6c2ab399f9e2649a94b392e7ac",
    "owned": "solution.star",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/starlark/mbpp-283-starlark",
@@ -25166,7 +25166,7 @@
    "base_files_sha256": "1440f66b382ad4bff5f7355bc4d7633c098e56726c2ef396e0b8a82d85745f40",
    "owned": "solution.star",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/starlark/mbpp-308-starlark",
@@ -25205,7 +25205,7 @@
    "base_files_sha256": "487fc3f2a6940a02fe3f2d7fb4e26a79e2241bbe01cd8f61f12d51b65c649e3f",
    "owned": "solution.star",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/starlark/mbpp-414-starlark",
@@ -25608,7 +25608,7 @@
    "base_files_sha256": "b9758b5e12767f3ab59a543faa12948c09298fc6e59771728cee403a623932e5",
    "owned": "main.zig",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/zig/codecontests-1137-e-train-car-selection-zig",
@@ -25647,7 +25647,7 @@
    "base_files_sha256": "153ea4021beccbf73ece8f686e2d882676c4b2fb7dea82e9d51e39dcf98a3884",
    "owned": "main.zig",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/zig/codecontests-1149-d-abandoning-roads-zig",
@@ -26726,7 +26726,7 @@
    "base_files_sha256": "fcf10cbe6c18531c8d21cfb2601f3b7da8a9d96e97dd8e35c607e470499825e8",
    "owned": "main.zig",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/zig/codecontests-799-a-carrot-cakes-zig",
@@ -28835,7 +28835,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-flash-pro-flat",
-  "digest": "74ca261fc67457835441c112120bd3d954418f83ec52222f157a02d6ae9d8bc1"
+  "panel": "sprint-bench-panel-first-attempt-routing",
+  "digest": "e290e1791acfae66d3f87871e4742f637883101936eac6b2f97aeafc1d4ce628"
  }
 }
