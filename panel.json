@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "cd29be849046f2ef075a9be6b2234a413c1348c5647b5abafc7fda6a44b366c0",
+ "digest": "179ee185ad3f6897afb6546a83e20918415fcfc144a68f42a82c06be0b2ef2a8",
  "version": "tier500",
  "scoring_sha256": "28407590591e3ae69ba55a7aed36f1a7a6252743f37de9a5dab0173d20f34897",
  "cards": [
@@ -1660,6 +1660,19 @@
    "cases_sha256": "23da795e4f0dcc970c03b979de132ba9c8e31fdd571d73b1f0c372f9fddf1d81",
    "pinned_cases_sha256": "23da795e4f0dcc970c03b979de132ba9c8e31fdd571d73b1f0c372f9fddf1d81",
    "base_files_sha256": "6f53f0257d7e025fec65f1aaf363138535f5f19fde62ad540186ae41fe284e99",
+   "owned": "main.gd",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
+   "card": "corpus/gdscript/sprint-original-orientation-prefix-gdscript",
+   "slot": "sprint-original-orientation-prefix-gdscript",
+   "base": "213cd2d9b5892763d12bc9de3026f516fbd964b1",
+   "revision": 1,
+   "brief_sha256": "a401c6524cf64c6ce36598746f3de9df68b1f8ebe0bb294864ab0f5e8a4c24d7",
+   "cases_sha256": "257584019da51bf1915d86983f2e308ec09580aff52a074f3f5b905141ac8ed7",
+   "pinned_cases_sha256": "257584019da51bf1915d86983f2e308ec09580aff52a074f3f5b905141ac8ed7",
+   "base_files_sha256": "d7e305c73b50568de895a490ec4f878307588cf1dc05d2158c898074c9fe8631",
    "owned": "main.gd",
    "family": "corpus",
    "catalog": "beyond"
