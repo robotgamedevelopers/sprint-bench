@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:555E",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:555-e-case-of-computer-network"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/555-e-case-of-computer-network"
+ ]
+}
