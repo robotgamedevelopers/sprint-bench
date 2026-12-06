@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-flash1000",
- "digest": "8864b05fcf8781e4d2678c275fc8085a0694970763e979d0e201f26ce017df81",
- "version": "flash1000",
+ "panel": "sprint-bench-panel-flash-pro-candidates",
+ "digest": "539c08749c751b0fe317a0ab3c7daec37f01a44944aa321daf254ed04d06663e",
+ "version": "flash-pro-candidates",
  "scoring_sha256": "8c8ec58014872cb5fc9ed0ef4923b0b64a8506bbb4905050d860b345c84bce32",
  "cards": [
   {
@@ -8737,6 +8737,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/lobster2/codecontests-1010-e-store-lobster",
+   "slot": "codecontests-1010-e-store-lobster",
+   "base": "0db5824c98d6e0dc624ea79b19e9076b6ed36ed1",
+   "revision": 1,
+   "brief_sha256": "ed4c0e79afa66703af30ff4a8cd51decf6753189b3260232d18fa284159c8f29",
+   "cases_sha256": "76a3d348a65c91d00ba7d51661cb1507ccf34f26b62d03212710324ae178611e",
+   "pinned_cases_sha256": "76a3d348a65c91d00ba7d51661cb1507ccf34f26b62d03212710324ae178611e",
+   "base_files_sha256": "71f32690a718bf2fcc2a780d6c6b6180f68024412501f70cf5cc005e936434cc",
+   "owned": "main.lobster",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/lobster2/codecontests-1091-a-new-year-and-the-christmas-ornament-lobster",
    "slot": "codecontests-1091-a-new-year-and-the-christmas-ornament-lobster",
    "base": "010d6e06e3ea13993a312000292e7a383cb73f80",
@@ -9673,6 +9686,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/lua2/codecontests-1010-e-store-lua",
+   "slot": "codecontests-1010-e-store-lua",
+   "base": "0273432f5604b5033b3e31133aa2a7293323a5bf",
+   "revision": 1,
+   "brief_sha256": "1ed40616bbd9bb0e51740ae5179898578ced8626e175041a311758dc7f939618",
+   "cases_sha256": "789937c80b8e3f2c82637c9d138f555210bee238d34bcaad985e09a1b20991a2",
+   "pinned_cases_sha256": "789937c80b8e3f2c82637c9d138f555210bee238d34bcaad985e09a1b20991a2",
+   "base_files_sha256": "84f7fccccaf62fcee527f0f3d7bddc38d88b8aa44ba7752b3b133171509f5966",
+   "owned": "main.lua",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/lua2/codecontests-1091-a-new-year-and-the-christmas-ornament-lua",
    "slot": "codecontests-1091-a-new-year-and-the-christmas-ornament-lua",
    "base": "1be0f25794e7eba4e3ac6433fd3ec12291cac084",
@@ -10542,6 +10568,19 @@
    "owned": "bottleneck_shipment.lua",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/moo2/codecontests-1010-e-store-moo",
+   "slot": "codecontests-1010-e-store-moo",
+   "base": "09035b8387f94c3f244850c718f0de8ea3dfe643",
+   "revision": 1,
+   "brief_sha256": "4c8b2f7e5a7ad663d13fc110b2c8519834753f6e50a63de5cb8b5a506fc073b8",
+   "cases_sha256": "bcbdf1e7c5cf92b4ee7357724dbeb186da7583e651156557681b3eb3d2e595c0",
+   "pinned_cases_sha256": "bcbdf1e7c5cf92b4ee7357724dbeb186da7583e651156557681b3eb3d2e595c0",
+   "base_files_sha256": "b0ceef349154d9783e8c52530991cb77f176235b5091fb01345f63e4cf71c87b",
+   "owned": "main.moo",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/codecontests-1108-f-mst-unification-moo",
@@ -18422,7 +18461,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-flash-pro-candidates",
-  "digest": "b750e2fb34caaf8946f25b0ab52f1bdccdd143ad2597df840d4d449a493aa5f6"
+  "panel": "sprint-bench-panel-flash1000",
+  "digest": "8864b05fcf8781e4d2678c275fc8085a0694970763e979d0e201f26ce017df81"
  }
 }
