@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "d454daa2a4114394934a977388b7937a1dfe5f0cc7400c99a32ef22e591bfdb8",
+ "digest": "b4d3becc52af0897fdbe6c034c2d0490846614ee6e9bf67b94be14d97a8a84fa",
  "version": "tier500",
  "scoring_sha256": "b2b0b3dc42f5ba4a409759f7c795de8b518ba309b20f521df0df95b4b1514997",
  "cards": [
@@ -1026,6 +1026,19 @@
    "owned": "solution.gd",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/gdscript/stella-bottleneck-shipment-gdscript",
+   "slot": "stella-bottleneck-shipment-gdscript",
+   "base": "75fd976efdf76e1dff64706942d1fe54ded1efa7",
+   "revision": 1,
+   "brief_sha256": "8a96235796070b3c10368fd984e5546d73b6b9ae2cff369f8e60977481d8c283",
+   "cases_sha256": "e13b7569b4c9a1362a84fc26f4346f0918a327cc6b41b5b49be53f51d1e8b5cf",
+   "pinned_cases_sha256": "e13b7569b4c9a1362a84fc26f4346f0918a327cc6b41b5b49be53f51d1e8b5cf",
+   "base_files_sha256": "1581153ea3d21178bcefa1514da0e5772df878db20978143c0406023e4f0a55c",
+   "owned": "solution.gd",
+   "family": "corpus",
+   "catalog": "beyond"
   },
   {
    "card": "corpus/go2/bapc-2021-lopsidedlineup-go",
@@ -2562,6 +2575,19 @@
    "catalog": "incoming"
   },
   {
+   "card": "corpus/js2/stella-bottleneck-shipment-js",
+   "slot": "stella-bottleneck-shipment-js",
+   "base": "e320de66cd7e67d5c69e19abc480da298259f270",
+   "revision": 1,
+   "brief_sha256": "5f02318801c39c0dda947097bb1cccf1b37204c9d596c165b743f089f658ede3",
+   "cases_sha256": "b7f81324afd76436c4b72539719607366587fdc75040ae2fdd21e63794bc5ecf",
+   "pinned_cases_sha256": "b7f81324afd76436c4b72539719607366587fdc75040ae2fdd21e63794bc5ecf",
+   "base_files_sha256": "8ca20eca2f6b6fdad3c821d1f1ee1747f369a4b0dfd86bf407132e02beca369d",
+   "owned": "solution.js",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
    "card": "corpus/kotlin/bapc-2024-jumbledscoreboards-kotlin",
    "slot": "bapc-2024-jumbledscoreboards-kotlin",
    "base": "6b87ebb4f2d47e441835435238b3a3987c086552",
@@ -3457,6 +3483,19 @@
    "owned": "packet_header.lua",
    "family": "corpus",
    "catalog": "incoming"
+  },
+  {
+   "card": "corpus/lua2/stella-bottleneck-shipment-lua",
+   "slot": "stella-bottleneck-shipment-lua",
+   "base": "3de5a24d04a6007f051ff996a5b9162ab5c6f1db",
+   "revision": 1,
+   "brief_sha256": "6f9bd790ff584d9721f3fa5de27f1fb758621194a681ccb4ccdc57b8c4756767",
+   "cases_sha256": "e968d9ccf7e0e85fd54310d4188e8709cdfcd5b27c631654439a2e3a6b318072",
+   "pinned_cases_sha256": "e968d9ccf7e0e85fd54310d4188e8709cdfcd5b27c631654439a2e3a6b318072",
+   "base_files_sha256": "adba9bb2e86fc32c1b36687a98bda11cd23122ba34846642f8288585b8e144d6",
+   "owned": "bottleneck_shipment.lua",
+   "family": "corpus",
+   "catalog": "beyond"
   },
   {
    "card": "corpus/moo2/codecontests-1131-a-sea-battle-moo",
@@ -4809,6 +4848,19 @@
    "owned": "732.py",
    "family": "corpus",
    "catalog": "extra"
+  },
+  {
+   "card": "corpus/python2/stella-bottleneck-shipment-python",
+   "slot": "stella-bottleneck-shipment-python",
+   "base": "3cd84e59799016f651aa119034e5eb319bc8544f",
+   "revision": 1,
+   "brief_sha256": "f7537f4509d89a2bc7d879dd8f312204bc4fc44481658517ff083e5c25affb39",
+   "cases_sha256": "93a8073b06bac7546eb63f0e75a708fa8f9a3749884454fd07e3cd5e742a2619",
+   "pinned_cases_sha256": "93a8073b06bac7546eb63f0e75a708fa8f9a3749884454fd07e3cd5e742a2619",
+   "base_files_sha256": "b6f6067051aaa5cf61e88cdd5a648150a935f8757e34df934623fcb3b3cdecfd",
+   "owned": "bottleneck_shipment.py",
+   "family": "corpus",
+   "catalog": "beyond"
   },
   {
    "card": "corpus/rust2/codecontests-1131-a-sea-battle-rust",
