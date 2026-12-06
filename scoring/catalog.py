@@ -5,7 +5,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-TIERS = ("flash", "pro", "heavy", "frontier")
+TIERS = ("flash", "pro", "heavy", "frontier", "beyond")
 READY = TIERS[0]  # the default benchmark
 EXTRA, INCOMING = "extra", "incoming"
 DIRS = {name: name for name in (*TIERS, EXTRA, INCOMING)}

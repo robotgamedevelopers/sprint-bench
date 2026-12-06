@@ -27,13 +27,13 @@ width, keeping the work in the cards rather than in any model's
 context, and reviews every result before it merges.
 
 sprint-bench is that same unit of work, published with its scoring:
-the cards in the four difficulty directories carry reviewed assignments. Use `--tier` to run a panel and `--legacy-100` for the original version 0.1.0 roster.
+the cards in the five difficulty directories carry reviewed assignments. Use `--tier` to run a panel and `--legacy-100` for the original version 0.1.0 roster.
 
 ## Difficulty tiers and routing
 
-Flash, Pro, Heavy and Frontier are separate 100-place panels. The default is Flash. `--extra` selects verified surplus and `--incoming` selects candidates. Each report names its selected catalog. Version 0.1.0 comparisons use the release tag or its pinned task roster as described in the main README.
+Flash, Pro, Heavy, Frontier and Beyond are separate 100-place panels. The default is Flash. `--extra` selects verified surplus and `--incoming` selects candidates. Each report names its selected catalog. Version 0.1.0 comparisons use the release tag or its pinned task roster as described in the main README.
 
-`python3 scoring/route.py ROUTING.tsv --balance-qualified` applies a complete approved table, with columns `card`, `language`, `directory` and `brief_sha256`. The four difficulty names and `extra` are valid destinations. New approved cards that exceed their tier's language quota go into `extra/`. Add `--check` to inspect the planned moves. After applying a table, run `python3 scoring/panel.py write VERSION` and `python3 scoring/panel.py check`.
+`python3 scoring/route.py ROUTING.tsv --balance-qualified` applies a complete approved table, with columns `card`, `language`, `directory` and `brief_sha256`. The five difficulty names and `extra` are valid destinations. New approved cards that exceed their tier's language quota go into `extra/`. Add `--check` to inspect the planned moves. After applying a table, run `python3 scoring/panel.py write VERSION` and `python3 scoring/panel.py check`.
 
 
 ## Card identity
@@ -105,7 +105,7 @@ rule caught while the cards were made).
 
 ## Layout
 
-- `flash/`, `pro/`, `heavy/`, `frontier/` — difficulty panels. `extra/` holds verified surplus and `incoming/` holds candidates.
+- `flash/`, `pro/`, `heavy/`, `frontier/`, `beyond/` — difficulty panels. `extra/` holds verified surplus and `incoming/` holds candidates.
 - `<catalog>/<language>/<feature>.md` — schema cards. Front matter
   names the language, feature, slot, the pinned schema commit (`base`),
   and a canary GUID (below). The body is the brief a solver receives.

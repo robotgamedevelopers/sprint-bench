@@ -282,7 +282,7 @@ def main() -> int:
     choice.add_argument("--tier", choices=catalog.TIERS, help="select a difficulty tier (default: flash)")
     choice.add_argument("--legacy-100", action="store_true", help="run the exact 100 v0.1.0 card revisions")
     choice.add_argument("--incoming", action="store_true", help="run unqualified candidates")
-    choice.add_argument("--extra", action="store_true", help="run verified cards outside the four difficulty panels")
+    choice.add_argument("--extra", action="store_true", help="run verified cards outside the five difficulty panels")
     ap.add_argument("--out", default="bench-results.json",
                     help="results file (default bench-results.json)")
     args = ap.parse_args()

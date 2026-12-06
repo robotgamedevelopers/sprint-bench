@@ -1,4 +1,4 @@
-"""Boundary cases for the four 100-card difficulty tiers and qualified overflow."""
+"""Boundary cases for the five 100-card difficulty tiers and qualified overflow."""
 from collections import Counter
 import json
 import tempfile
@@ -25,7 +25,7 @@ class CapacityTest(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, f"maximum {limit}"):
                     catalog.check_capacity([lang] * (limit + 1), tier)
             combined.update(full)
-        self.assertEqual(Counter(combined.values()), {22: 14, 23: 4})
+        self.assertEqual(Counter(combined.values()), {27: 4, 28: 14})
         with self.assertRaisesRegex(ValueError, "unknown flash language"):
             catalog.check_capacity(["other"])
 

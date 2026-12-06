@@ -29,9 +29,9 @@ been re-proved, run against real models, and had any defects fixed.
 
 ## Difficulty panels
 
-The four headline panels are `flash/`, `pro/`, `heavy/` and `frontier/`. Each has a target of 100 distinct cards across 18 languages. A full tier contains five or six cards per language. The six-card allocations rotate so the complete 400-card benchmark contains 22 or 23 per language.
+The five headline panels are `flash/`, `pro/`, `heavy/`, `frontier/` and `beyond/`. Each has a target of 100 distinct cards across 18 languages. A full tier contains five or six cards per language. The six-card allocations rotate so the complete 500-card benchmark contains 27 or 28 per language.
 
-Run `./bench --tier flash|pro|heavy|frontier` with the endpoint arguments below. The default is Flash. The directory records the difficulty of the task. Each admission also needs a checked solution. `extra/` holds verified cards outside the headline panels and `incoming/` holds unqualified candidates.
+Run `./bench --tier flash|pro|heavy|frontier|beyond` with the endpoint arguments below. The default is Flash. The directory records the difficulty of the task. Each admission also needs a checked solution. `extra/` holds verified cards outside the headline panels and `incoming/` holds unqualified candidates.
 
 **Reproduce the original 100.** `./bench --legacy-100` selects the exact 100 task revisions in [the v0.1.0 manifest](panels/v0.1.0.json) using the current scorer. The `v0.1.0` Git tag preserves the original scorer and panel digest for historical comparisons. All 100 original tasks passed a blind DeepSeek Flash attempt.
 
