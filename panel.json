@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "29042117300dff0936515ea5f6e4c7ca30c4f78db1699030f478b38aec144144",
+ "digest": "7ccb473005e7b884cff3c5eb305d4797c60037c5cc7abcefd8eaebae2f384d6b",
  "version": "flash-pro-candidates",
  "scoring_sha256": "2a991dd91864fd13cd410087f4c20d4bc1b98596f6afc2e6acfe95df6b7bd69b",
  "cards": [
@@ -14210,6 +14210,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/python2/codecontests-1366-f-jog-around-the-graph-python",
+   "slot": "codecontests-1366-f-jog-around-the-graph-python",
+   "base": "10cb93afdf5df62ee93708f2bf68e2cc6b6ed870",
+   "revision": 1,
+   "brief_sha256": "ae592d6b586a90e07040432c6469a233fb00c9a59f3943a177a1ed0d1a408451",
+   "cases_sha256": "ca5612300a30e49c32573747d005ed582494c5b2f6bbfbd6115de6ec79c69d49",
+   "pinned_cases_sha256": "ca5612300a30e49c32573747d005ed582494c5b2f6bbfbd6115de6ec79c69d49",
+   "base_files_sha256": "ab113c8a87ffb4627693fd7591a09eaa8a9cd109d78193984ee94b7762bfd4f7",
+   "owned": "main.py",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/python2/codecontests-1370-e-binary-subsequence-rotation-python",
    "slot": "codecontests-1370-e-binary-subsequence-rotation-python",
    "base": "f89105811b6326002e9a557f5be3317d227cfdfe",
@@ -14348,6 +14361,19 @@
    "cases_sha256": "95cd8076fc02a30c25d2396e1b898ae90cdd3e57fc0520825d427635c3610a2f",
    "pinned_cases_sha256": "95cd8076fc02a30c25d2396e1b898ae90cdd3e57fc0520825d427635c3610a2f",
    "base_files_sha256": "8472826299967d7f6f8a02b6b27f59d8ea305ea382a9d4641a1905c28be506e5",
+   "owned": "main.py",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/python2/codecontests-1550-d-excellent-arrays-python",
+   "slot": "codecontests-1550-d-excellent-arrays-python",
+   "base": "0c7f2795bc29c7db6b17ba8a858ae64791076f5a",
+   "revision": 1,
+   "brief_sha256": "813431a9302d584019df1381f01b54c825a904f02b49a984236462028ccf76ea",
+   "cases_sha256": "ce02373270ae1773864a3b532f9ec86aeb99a1e6e986803a8e057869189adcae",
+   "pinned_cases_sha256": "ce02373270ae1773864a3b532f9ec86aeb99a1e6e986803a8e057869189adcae",
+   "base_files_sha256": "6f91a7f47938b163a4f3500cd0cc85775a24850bca575140df7c7d9c99feb6b8",
    "owned": "main.py",
    "family": "corpus",
    "catalog": "pro"
@@ -14569,6 +14595,19 @@
    "cases_sha256": "c6a899f9d9713606d4f982996da81214b35cface139187c4bbf996c93e107975",
    "pinned_cases_sha256": "c6a899f9d9713606d4f982996da81214b35cface139187c4bbf996c93e107975",
    "base_files_sha256": "9c7989896b980a26610369904f843aad8e79554774db9246c9cb71cf162ffa44",
+   "owned": "main.py",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/python2/codecontests-852-e-casinos-and-travel-python",
+   "slot": "codecontests-852-e-casinos-and-travel-python",
+   "base": "739f1979972412653998925684df05a4cac90d9b",
+   "revision": 1,
+   "brief_sha256": "6c00fc072607ea7b7c19de92353fc91e4d4b46cae5d4f2671bfa4c5027c08c69",
+   "cases_sha256": "a45709331ca0f52c018b0e7698e9b3ec0bd6c1207d957c9aebf4326ebfb2880b",
+   "pinned_cases_sha256": "a45709331ca0f52c018b0e7698e9b3ec0bd6c1207d957c9aebf4326ebfb2880b",
+   "base_files_sha256": "84798ae3b3f3461645491d79cd11cf5ab9015415e563ed3493eda7514d9ca06a",
    "owned": "main.py",
    "family": "corpus",
    "catalog": "pro"
