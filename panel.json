@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "3aaca6534ce2e5942345184e67351b2b04b5eb05fd3e37f0bbb3ef11fedb3e82",
+ "digest": "3273700836424b2a36e1b22d01e71575210cef0f1cec7553e502de04bb445e22",
  "version": "tier500",
  "scoring_sha256": "b2b0b3dc42f5ba4a409759f7c795de8b518ba309b20f521df0df95b4b1514997",
  "cards": [
@@ -1663,6 +1663,19 @@
    "owned": "main.go",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/go2/codecontests-1572-c-paint-go",
+   "slot": "codecontests-1572-c-paint-go",
+   "base": "6cbc1f1d2982d6e153dd104820ac2f02d5252488",
+   "revision": 1,
+   "brief_sha256": "c1d941bac4e5a9e2658f4dc69b28e401e51198f9292d6e375f1de5123a15a6c5",
+   "cases_sha256": "85e1eb754175754ace4af639a157b89f028437de3b8a89617e4d3aefb6219501",
+   "pinned_cases_sha256": "85e1eb754175754ace4af639a157b89f028437de3b8a89617e4d3aefb6219501",
+   "base_files_sha256": "b2face60d0beabb7e6d5195bbf6e4dca0da7c8886cc5622a27eee44ee9545640",
+   "owned": "main.go",
+   "family": "corpus",
+   "catalog": "frontier"
   },
   {
    "card": "corpus/go2/codecontests-1580-d-subsequence-go",
@@ -3693,6 +3706,19 @@
    "catalog": "beyond"
   },
   {
+   "card": "corpus/kotlin/sprint-math-one-lie-identification-kotlin",
+   "slot": "sprint-math-one-lie-identification-kotlin",
+   "base": "3caa06295cdaab3f10a6336b256861c98f5f57db",
+   "revision": 1,
+   "brief_sha256": "635359c5cc996353e7de0aa4351d8bf7fcbd9e1067e6900962bd0d6be0ca488c",
+   "cases_sha256": "dd0c920ade76b4356d23b9bc797bcd6f7d0585deab8ac390b13055be53c8e592",
+   "pinned_cases_sha256": "dd0c920ade76b4356d23b9bc797bcd6f7d0585deab8ac390b13055be53c8e592",
+   "base_files_sha256": "3bc58ffc5c6609769206cf575557e30b59017d8cf2e0797d731c1bec52eb8557",
+   "owned": "Solution.kt",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
    "card": "corpus/kotlin/stella-bottleneck-shipment-kotlin",
    "slot": "stella-bottleneck-shipment-kotlin",
    "base": "361dc0e300da01893e32d1711630ab049794f295",
@@ -3953,6 +3979,19 @@
    "catalog": "extra"
   },
   {
+   "card": "corpus/lobster2/codecontests-578-d-lcs-again-lobster",
+   "slot": "codecontests-578-d-lcs-again-lobster",
+   "base": "da8f52f8abc49f00e45886efa08e1c9f0e06050f",
+   "revision": 1,
+   "brief_sha256": "c7d733848dcdb016f03f08f4876848dfc39d423e60ca7a27787a1922bd2c5b18",
+   "cases_sha256": "5734a7d86516ea413114bc15822b40091057aaf4d801ae2750154fb6c9403bee",
+   "pinned_cases_sha256": "5734a7d86516ea413114bc15822b40091057aaf4d801ae2750154fb6c9403bee",
+   "base_files_sha256": "2cc7f13e0179b4027a51a6141a77eb595157bf34a6795f900210e7153a46c65c",
+   "owned": "main.lobster",
+   "family": "corpus",
+   "catalog": "frontier"
+  },
+  {
    "card": "corpus/lobster2/codecontests-610-a-pasha-and-stick-lobster",
    "slot": "codecontests-610-a-pasha-and-stick-lobster",
    "base": "79c5d9b9fcf3843243d09e057b54a47f9058d824",
@@ -4068,6 +4107,19 @@
    "owned": "solution.lobster",
    "family": "corpus",
    "catalog": "incoming"
+  },
+  {
+   "card": "corpus/lobster2/sprint-original-coupled-lift-lobster",
+   "slot": "sprint-original-coupled-lift-lobster",
+   "base": "3867a48c15ca00a123ac06af76f526288f75b423",
+   "revision": 1,
+   "brief_sha256": "14050c9d7bd661828f6922580836fc4c7a8aecb2b33407f2452f704e8b91dcfc",
+   "cases_sha256": "919eba790b15b6f69cc3866d021e88eb714ad00cf985d3fa7a8b3576a644c8a9",
+   "pinned_cases_sha256": "919eba790b15b6f69cc3866d021e88eb714ad00cf985d3fa7a8b3576a644c8a9",
+   "base_files_sha256": "81c36a77a7de560427f205d5df3be4af182aede48f5bbc3302bb2a145a9b4d3a",
+   "owned": "main.lobster",
+   "family": "corpus",
+   "catalog": "beyond"
   },
   {
    "card": "corpus/lobster2/stella-bottleneck-shipment-lobster",
@@ -7383,6 +7435,19 @@
    "owned": "main.zig",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/zig/cyclic-spectrum-identifiability-zig",
+   "slot": "cyclic-spectrum-identifiability-zig",
+   "base": "30bfb5502d93daf90a60254b7f2f28c45ed18327",
+   "revision": 1,
+   "brief_sha256": "93800ce92ae0287d61cd905be998743d6cdc888656bb02e9d8c26b78ee5a7573",
+   "cases_sha256": "d97d8b7b641a0ad41e84676167af6e68b132c1edb2e66b7651efe18d0ee1a7f9",
+   "pinned_cases_sha256": "d97d8b7b641a0ad41e84676167af6e68b132c1edb2e66b7651efe18d0ee1a7f9",
+   "base_files_sha256": "ae83a5774d00347b29359fda02b305e8eef2fbbe3ad69ae39576bd047146efb5",
+   "owned": "solution.zig",
+   "family": "corpus",
+   "catalog": "beyond"
   },
   {
    "card": "corpus/zig/ex-hamming-zig",
