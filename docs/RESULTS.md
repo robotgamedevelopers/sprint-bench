@@ -10,7 +10,7 @@ Inky has verified **100/100** cards for the language-balanced Easy 100. Each has
 
 DeepSeek v4.1 Flash has run on **1,920/1,920** current Flash and Pro card revisions. The tables show the first attempt on each exact revision. Four Heavy cards passed their first DeepSeek attempt and failed a later run.
 
-Hydrogen has submitted **710/1,000** cards from the frozen Pro panel. The referee has confirmed **707 passes and 3 misses**. 0 submissions await a definitive grade. The submitting runner reported that the first 660 passed the public checks. It used the Antigravity harness with the Flash model setting.
+Hydrogen has submitted **760/1,000** cards from the frozen Pro panel. The referee has confirmed **757 passes and 3 misses**. 0 submissions await a definitive grade. The submitting runner reported that the first 660 passed the public checks. It used the Antigravity harness with the Flash model setting.
 
 Tables follow the [card catalog at a015e385](https://github.com/robotgamedevelopers/sprint-bench/tree/a015e385dc6ef0e206c1515d9ebcb0ec54840298).
 
@@ -1603,7 +1603,7 @@ Tables follow the [card catalog at a015e385](https://github.com/robotgamedevelop
 | moo | codecontests-1464-f-my-beautiful-madness-moo |  |  |  |  | ✅ |  |  |
 | moo | codecontests-1470-e-strange-permutation-moo |  |  | ✅ |  | ✅ |  |  |
 | moo | codecontests-1491-h-yuezheng-ling-and-dynamic-tree-moo |  |  | ✅ |  | ✅ |  |  |
-| moo | codecontests-1508-f-optimal-encoding-moo |  |  | ✅ |  |  |  |  |
+| moo | codecontests-1508-f-optimal-encoding-moo |  |  | ✅ |  | ✅ |  |  |
 | moo | codecontests-1517-g-starry-night-camping-moo |  |  | ✅ |  | ✅ |  |  |
 | moo | codecontests-1519-f-chests-and-keys-moo |  |  | ✅ |  | ✅ |  |  |
 | moo | codecontests-1525-a-potion-making-moo |  |  | ✅ |  | ✅ |  |  |
@@ -1614,13 +1614,13 @@ Tables follow the [card catalog at a015e385](https://github.com/robotgamedevelop
 | moo | codecontests-617-a-elephant-moo |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1010-e-store-odin |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1019-e-raining-season-odin |  |  | ✅ |  | ✅ |  |  |
-| odin | codecontests-1023-g-pisces-odin |  |  |  |  |  |  |  |
+| odin | codecontests-1023-g-pisces-odin |  |  |  |  | ✅ |  |  |
 | odin | codecontests-1036-g-sources-and-sinks-odin |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1037-g-a-game-on-strings-odin |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1054-g-new-road-network-odin |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1054-h-epic-convolution-odin |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1056-h-detect-robots-odin |  |  | ✅ |  | ✅ |  |  |
-| odin | codecontests-1081-h-palindromic-magic-odin |  |  | ✅ |  |  |  |  |
+| odin | codecontests-1081-h-palindromic-magic-odin |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1103-d-professional-layer-odin |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1119-f-niyaz-and-small-degrees-odin |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1129-d-isolation-odin |  |  | ✅ |  | ✅ |  |  |
@@ -1654,67 +1654,67 @@ Tables follow the [card catalog at a015e385](https://github.com/robotgamedevelop
 | odin | codecontests-1464-f-my-beautiful-madness-odin |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1470-e-strange-permutation-odin |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1491-h-yuezheng-ling-and-dynamic-tree-odin |  |  | ✅ |  | ✅ |  |  |
-| odin | codecontests-1508-f-optimal-encoding-odin |  |  | ✅ |  |  |  |  |
+| odin | codecontests-1508-f-optimal-encoding-odin |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1517-g-starry-night-camping-odin |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1519-f-chests-and-keys-odin |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1534-g-a-new-beginning-odin |  |  | ✅ |  | ✅ |  |  |
-| odin | codecontests-1540-e-tasty-dishes-odin |  |  | ✅ |  |  |  |  |
+| odin | codecontests-1540-e-tasty-dishes-odin |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1553-g-common-divisor-graph-odin |  |  | ✅ |  | ✅ |  |  |
-| odin | codecontests-1566-g-four-vertices-odin |  |  | ✅ |  |  |  |  |
+| odin | codecontests-1566-g-four-vertices-odin |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1575-c-cyclic-sum-odin |  |  | ✅ |  | ✅ |  |  |
-| odin | codecontests-1586-i-omkar-and-mosaic-odin |  |  | ✅ |  |  |  |  |
-| odin | codecontests-1608-e-the-cells-on-the-paper-odin |  |  | ✅ |  |  |  |  |
-| odin | codecontests-191-d-metro-scheme-odin |  |  | ✅ |  |  |  |  |
-| odin | codecontests-407-d-largest-submatrix-3-odin |  |  | ✅ |  |  |  |  |
-| odin | codecontests-794-e-choosing-carrot-odin |  |  | ✅ |  |  |  |  |
+| odin | codecontests-1586-i-omkar-and-mosaic-odin |  |  | ✅ |  | ✅ |  |  |
+| odin | codecontests-1608-e-the-cells-on-the-paper-odin |  |  | ✅ |  | ✅ |  |  |
+| odin | codecontests-191-d-metro-scheme-odin |  |  | ✅ |  | ✅ |  |  |
+| odin | codecontests-407-d-largest-submatrix-3-odin |  |  | ✅ |  | ✅ |  |  |
+| odin | codecontests-794-e-choosing-carrot-odin |  |  | ✅ |  | ✅ |  |  |
 | python | cf-1154f-python |  |  | ✅ |  |  |  |  |
-| python | cf-1371f-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-1029-e-tree-with-small-distances-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-1055-e-segments-on-the-line-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-1065-e-side-transmutations-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-1096-f-inversion-expectation-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-1108-f-mst-unification-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-1149-d-abandoning-roads-python |  |  |  |  |  |  |  |
-| python | codecontests-1181-d-irrigation-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-1185-g1-playlist-for-polycarp-easy-version-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-1187-f-expected-square-beauty-python |  |  | ✅ |  |  |  |  |
+| python | cf-1371f-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-1029-e-tree-with-small-distances-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-1055-e-segments-on-the-line-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-1065-e-side-transmutations-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-1096-f-inversion-expectation-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-1108-f-mst-unification-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-1149-d-abandoning-roads-python |  |  |  |  | ✅ |  |  |
+| python | codecontests-1181-d-irrigation-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-1185-g1-playlist-for-polycarp-easy-version-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-1187-f-expected-square-beauty-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-1202-f-you-are-given-some-letters-python |  |  | ✅ |  |  |  |  |
 | python | codecontests-1221-g-graph-and-numbers-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-1237-e-balanced-binary-search-trees-python |  |  | ✅ |  |  |  |  |
+| python | codecontests-1237-e-balanced-binary-search-trees-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-13-e-holes-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-1313-e-concatenation-with-intersection-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-1327-f-and-segments-python |  |  | ✅ |  |  |  |  |
+| python | codecontests-1313-e-concatenation-with-intersection-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-1327-f-and-segments-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-1353-f-decreasing-heights-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-1366-f-jog-around-the-graph-python |  |  |  |  |  |  |  |
-| python | codecontests-1420-c2-pok-mon-army-hard-version-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-1428-e-carrots-for-rabbits-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-1433-g-reducing-delivery-cost-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-1453-f-even-harder-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-1455-e-four-points-python |  |  | ✅ |  |  |  |  |
+| python | codecontests-1366-f-jog-around-the-graph-python |  |  |  |  | ✅ |  |  |
+| python | codecontests-1420-c2-pok-mon-army-hard-version-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-1428-e-carrots-for-rabbits-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-1433-g-reducing-delivery-cost-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-1453-f-even-harder-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-1455-e-four-points-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-1486-e-paired-payment-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-1513-e-cost-equilibrium-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-1517-g-starry-night-camping-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-1525-e-assimilation-iv-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-1527-c-sequence-pair-weight-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-1538-f-interesting-function-python |  |  | ✅ |  |  |  |  |
+| python | codecontests-1513-e-cost-equilibrium-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-1517-g-starry-night-camping-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-1525-e-assimilation-iv-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-1527-c-sequence-pair-weight-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-1538-f-interesting-function-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-1550-d-excellent-arrays-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-1552-f-telepanting-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-1575-l-longest-array-deconstruction-python |  |  |  |  |  |  |  |
+| python | codecontests-1552-f-telepanting-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-1575-l-longest-array-deconstruction-python |  |  |  |  | ✅ |  |  |
 | python | codecontests-1582-f2-korney-korneevich-and-xor-hard-version-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-1598-f-rbs-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-204-d-little-elephant-and-retro-strings-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-216-b-forming-teams-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-238-d-tape-programming-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-264-b-good-sequences-python |  |  | ✅ |  |  |  |  |
+| python | codecontests-1598-f-rbs-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-204-d-little-elephant-and-retro-strings-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-216-b-forming-teams-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-238-d-tape-programming-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-264-b-good-sequences-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-306-c-white-black-and-white-again-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-317-d-game-with-powers-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-429-d-tricky-function-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-573-b-bear-and-blocks-python |  |  | ✅ |  |  |  |  |
+| python | codecontests-317-d-game-with-powers-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-429-d-tricky-function-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-573-b-bear-and-blocks-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-578-d-lcs-again-python | ❌ |  | ✅ |  |  |  |  |
-| python | codecontests-712-d-memory-and-scores-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-714-e-sonya-and-problem-wihtout-a-legend-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-774-e-big-number-and-remainder-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-794-e-choosing-carrot-python |  |  | ✅ |  |  |  |  |
+| python | codecontests-712-d-memory-and-scores-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-714-e-sonya-and-problem-wihtout-a-legend-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-774-e-big-number-and-remainder-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-794-e-choosing-carrot-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-813-d-two-melodies-python |  |  | ✅ |  |  |  |  |
 | python | codecontests-852-e-casinos-and-travel-python |  |  | ✅ |  |  |  |  |
 | python | codecontests-859-g-circle-of-numbers-python |  |  | ✅ |  |  |  |  |
@@ -1975,7 +1975,7 @@ Tables follow the [card catalog at a015e385](https://github.com/robotgamedevelop
 | lobster | codecontests-865-d-buy-low-sell-high-lobster |  | ❌ |  |  |  |  | ✅ |
 | lua | codecontests-1081-h-palindromic-magic-lua |  | ❌ |  |  |  |  | ✅ |
 | moo | codecontests-1515-g-phoenix-and-odometers-moo |  | ❌ |  |  |  |  | ✅ |
-| odin | codecontests-230-c-shifts-odin |  | ❌ |  |  |  |  |  |
+| odin | codecontests-230-c-shifts-odin |  | ❌ |  |  |  |  | ✅ |
 | scala | codecontests-1172-e-nauuo-and-odt-scala |  | ❌ |  |  |  |  |  |
 | scala | codecontests-13-e-holes-scala |  | ❌ |  |  |  |  |  |
 | scala | codecontests-21-c-stripe-2-scala |  | ✅ |  |  |  |  |  |
