@@ -20,18 +20,22 @@ solution against the card's fixed cases. **Report the harness, the
 model and the width with every score** — scores without all three are
 not comparable.
 
-**Where the cards come from.** sprint-bench is our proven and vetted
-set. Its cards are promoted from
-[sprint-corpus](https://github.com/mas-bandwidth/sprint-corpus), the
-source of candidate cards: a large pool with mechanical checks that is
-not itself vetted. A corpus card joins sprint-bench only after it has
-been re-proved, run against real models, and had any defects fixed.
+Cards come from the evaluation split of
+[sprint-corpus](https://github.com/mas-bandwidth/sprint-corpus) and from
+original tasks written for Sprint Bench. Reviewers check each task and
+its test cases. Admission requires a saved solution that passes the
+public examples and the held-back tests.
 
 ## Difficulty panels
 
 The five headline panels are `flash/`, `pro/`, `heavy/`, `frontier/` and `beyond/`. Each has a target of 100 distinct cards across 18 languages. A full tier contains five or six cards per language. The six-card allocations rotate so the complete 500-card benchmark contains 27 or 28 per language.
 
-Run `./bench --tier flash|pro|heavy|frontier|beyond` with the endpoint arguments below. The default is Flash. The directory records the difficulty of the task. Each admission also needs a checked solution. `extra/` holds verified cards outside the headline panels and `incoming/` holds unqualified candidates.
+Select a panel with the `--tier` option, for example `--tier frontier`.
+The default is Flash. Reviewers assign difficulty based on the reasoning
+the problem requires. Beyond tasks need a result the grader can check,
+such as a construction with a certificate or an explicit counterexample.
+`extra/` holds verified cards outside the headline panels and `incoming/`
+holds unqualified candidates.
 
 **Reproduce the original 100.** `./bench --legacy-100` selects the exact 100 task revisions in [the v0.1.0 manifest](panels/v0.1.0.json) using the current scorer. The `v0.1.0` Git tag preserves the original scorer and panel digest for historical comparisons. All 100 original tasks passed a blind DeepSeek Flash attempt.
 
