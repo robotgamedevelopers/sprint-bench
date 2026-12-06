@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "cd77a9c45da11f6c87c6cece35999781c0987111774dc7847d068423f0e32b32",
+ "digest": "08a3b2e7d5b5230d8f730a680caebfe686222cef72951061e55217c6e0bb8366",
  "version": "tier500",
  "scoring_sha256": "b2b0b3dc42f5ba4a409759f7c795de8b518ba309b20f521df0df95b4b1514997",
  "cards": [
@@ -3888,6 +3888,19 @@
    "catalog": "extra"
   },
   {
+   "card": "corpus/kotlin/codecontests-555-e-case-of-computer-network-kotlin",
+   "slot": "codecontests-555-e-case-of-computer-network-kotlin",
+   "base": "cec11cb2aaba0373a0755d334172bfe08f9aa9f3",
+   "revision": 1,
+   "brief_sha256": "812e31e76dc2023d5dafb84c406859d0b6d5de214b1776b728484545c25b1b72",
+   "cases_sha256": "07830fa5c2505f4fa9f9dad6bcf1b76999a8ece6534be091d6253b11aae76b64",
+   "pinned_cases_sha256": "07830fa5c2505f4fa9f9dad6bcf1b76999a8ece6534be091d6253b11aae76b64",
+   "base_files_sha256": "a02a660eb3e1b2001a49335ecc05a444278b61d8ae933b5d864b48d1f4e33b27",
+   "owned": "main.kt",
+   "family": "corpus",
+   "catalog": "frontier"
+  },
+  {
    "card": "corpus/kotlin/codecontests-610-a-pasha-and-stick-kotlin",
    "slot": "codecontests-610-a-pasha-and-stick-kotlin",
    "base": "8b6d3b9feaac7bdd30475ccc514ae53616c211d9",
@@ -3964,6 +3977,19 @@
    "owned": "Solution.kt",
    "family": "corpus",
    "catalog": "incoming"
+  },
+  {
+   "card": "corpus/kotlin/sprint-math-cyclic-spectrum-identifiability-kotlin",
+   "slot": "sprint-math-cyclic-spectrum-identifiability-kotlin",
+   "base": "018d62205e7d9836dd4d18de377a6afcd666218b",
+   "revision": 1,
+   "brief_sha256": "75bda1e119df0b7963020a7eb608d8a9b5e912a08c8849c37c1cee8a3f5045e2",
+   "cases_sha256": "a586d79d0dee914e549fa39849a6461cd17e4d9409cfc8ec66ef9b7efd5ea459",
+   "pinned_cases_sha256": "a586d79d0dee914e549fa39849a6461cd17e4d9409cfc8ec66ef9b7efd5ea459",
+   "base_files_sha256": "54df49ccf58b215f0a46dd33ff50b83b5352150c37d6ba213272ba722b3365c5",
+   "owned": "Solution.kt",
+   "family": "corpus",
+   "catalog": "beyond"
   },
   {
    "card": "corpus/kotlin/sprint-math-matching-barrier-kotlin",
@@ -4406,6 +4432,19 @@
    "owned": "main.lobster",
    "family": "corpus",
    "catalog": "frontier"
+  },
+  {
+   "card": "corpus/lobster2/sprint-math-matching-barrier-lobster",
+   "slot": "sprint-math-matching-barrier-lobster",
+   "base": "b5deb7773c9dfe2bb5996b41a6636afd1f22d65d",
+   "revision": 1,
+   "brief_sha256": "8b8445454d3c3793255145121eefec78d971aaa186115902448db83f31c94901",
+   "cases_sha256": "686114c699ba36697f2b9b98143f248b4e87313164f7191a32b61412ad8deea8",
+   "pinned_cases_sha256": "686114c699ba36697f2b9b98143f248b4e87313164f7191a32b61412ad8deea8",
+   "base_files_sha256": "b3c855434bf57ca43d09c2ee619416abfaa7b80dd6aa35ab0181dd9110c406db",
+   "owned": "solution.lobster",
+   "family": "corpus",
+   "catalog": "beyond"
   },
   {
    "card": "corpus/lobster2/sprint-original-coupled-lift-lobster",
@@ -4876,6 +4915,19 @@
    "catalog": "incoming"
   },
   {
+   "card": "corpus/lua2/sprint-math-cyclic-spectrum-identifiability-lua",
+   "slot": "sprint-math-cyclic-spectrum-identifiability-lua",
+   "base": "2e0c4d1afc225397850d25d65cbaa3cc2dac504e",
+   "revision": 1,
+   "brief_sha256": "3d43e5090f3d42a3946090e271f373683d1485cb5f25441254656c52f717dabc",
+   "cases_sha256": "e273a952f37dba78228f585e282642a8b1d263fdee48c7bdf90120b5060c5cc7",
+   "pinned_cases_sha256": "e273a952f37dba78228f585e282642a8b1d263fdee48c7bdf90120b5060c5cc7",
+   "base_files_sha256": "41373b952b59f7fcfda7bb98bab322e2e6d2fcf7007b8e6cbd0e48cf14c438b9",
+   "owned": "cyclic_spectrum_identifiability.lua",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
    "card": "corpus/lua2/sprint-math-matching-barrier-lua",
    "slot": "sprint-math-matching-barrier-lua",
    "base": "66f4209c7dbd8f3e41f7f815f95c4d93f15c3935",
@@ -5173,6 +5225,19 @@
    "owned": "solution.moo",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/moo2/sprint-math-matching-barrier-moo",
+   "slot": "sprint-math-matching-barrier-moo",
+   "base": "03281b143474a32130cdd5ca17f47a40d979e46c",
+   "revision": 1,
+   "brief_sha256": "9895bda8d0d616b8e54a6c5f833a142bd9aa770661035cbf29c041bb09f1972f",
+   "cases_sha256": "a47cb4f9ac27f12a008c54fe7db4c28f07c293315eef97bb9d0119e94323fa02",
+   "pinned_cases_sha256": "a47cb4f9ac27f12a008c54fe7db4c28f07c293315eef97bb9d0119e94323fa02",
+   "base_files_sha256": "bc1458c0d6aaa072fe20fd59c85969032cf9f16d698b96ce7bd50604488d6114",
+   "owned": "solution.moo",
+   "family": "corpus",
+   "catalog": "beyond"
   },
   {
    "card": "corpus/moo2/sprint-math-one-lie-identification-moo",
@@ -8056,6 +8121,19 @@
    "cases_sha256": "5b31d76916eef8a66e46b1f050f1d516ad4d12e94ee83a6af1b988824adf7127",
    "pinned_cases_sha256": "5b31d76916eef8a66e46b1f050f1d516ad4d12e94ee83a6af1b988824adf7127",
    "base_files_sha256": "31e7e420155d3524561dd97d4e5ea13c04132e3d05234c16d99d102890f8ce83",
+   "owned": "solution.zig",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
+   "card": "corpus/zig/sprint-math-one-lie-identification-zig",
+   "slot": "sprint-math-one-lie-identification-zig",
+   "base": "26a933980588bbc6302a11026599feb216b29b63",
+   "revision": 1,
+   "brief_sha256": "0ed3060f69e27240f9ece0b8ede40f592f75341f2d900e56371c34701903f81a",
+   "cases_sha256": "69324a81f85f59919c1856a306f04c552455947d393f8fb2a807e04188039314",
+   "pinned_cases_sha256": "69324a81f85f59919c1856a306f04c552455947d393f8fb2a807e04188039314",
+   "base_files_sha256": "dbc320169497c07536b8b93a1136f962013c0039bae87a22703af5aa4be56f7d",
    "owned": "solution.zig",
    "family": "corpus",
    "catalog": "beyond"
