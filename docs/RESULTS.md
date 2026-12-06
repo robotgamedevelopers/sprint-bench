@@ -10,7 +10,7 @@ Inky has verified **100/100** cards for the language-balanced Easy 100. Each has
 
 DeepSeek v4.1 Flash has run on **1,920/1,920** current Flash and Pro card revisions. The tables show the first attempt on each exact revision. Four Heavy cards passed their first DeepSeek attempt and failed a later run.
 
-Hydrogen has submitted **760/1,000** cards from the frozen Pro panel. The referee has confirmed **757 passes and 3 misses**. 0 submissions await a definitive grade. The submitting runner reported that the first 660 passed the public checks. It used the Antigravity harness with the Flash model setting.
+Hydrogen has submitted **832/1,000** cards from the frozen Pro panel. The referee has confirmed **829 passes and 3 misses**. 0 submissions await a definitive grade. The submitting runner reported that the first 660 passed the public checks. It used the Antigravity harness with the Flash model setting.
 
 Tables follow the [card catalog at a015e385](https://github.com/robotgamedevelopers/sprint-bench/tree/a015e385dc6ef0e206c1515d9ebcb0ec54840298).
 
@@ -1691,22 +1691,22 @@ Tables follow the [card catalog at a015e385](https://github.com/robotgamedevelop
 | python | codecontests-1433-g-reducing-delivery-cost-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-1453-f-even-harder-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-1455-e-four-points-python |  |  | ✅ |  | ✅ |  |  |
-| python | codecontests-1486-e-paired-payment-python |  |  | ✅ |  |  |  |  |
+| python | codecontests-1486-e-paired-payment-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-1513-e-cost-equilibrium-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-1517-g-starry-night-camping-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-1525-e-assimilation-iv-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-1527-c-sequence-pair-weight-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-1538-f-interesting-function-python |  |  | ✅ |  | ✅ |  |  |
-| python | codecontests-1550-d-excellent-arrays-python |  |  | ✅ |  |  |  |  |
+| python | codecontests-1550-d-excellent-arrays-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-1552-f-telepanting-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-1575-l-longest-array-deconstruction-python |  |  |  |  | ✅ |  |  |
-| python | codecontests-1582-f2-korney-korneevich-and-xor-hard-version-python |  |  | ✅ |  |  |  |  |
+| python | codecontests-1582-f2-korney-korneevich-and-xor-hard-version-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-1598-f-rbs-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-204-d-little-elephant-and-retro-strings-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-216-b-forming-teams-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-238-d-tape-programming-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-264-b-good-sequences-python |  |  | ✅ |  | ✅ |  |  |
-| python | codecontests-306-c-white-black-and-white-again-python |  |  | ✅ |  |  |  |  |
+| python | codecontests-306-c-white-black-and-white-again-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-317-d-game-with-powers-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-429-d-tricky-function-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-573-b-bear-and-blocks-python |  |  | ✅ |  | ✅ |  |  |
@@ -1715,69 +1715,69 @@ Tables follow the [card catalog at a015e385](https://github.com/robotgamedevelop
 | python | codecontests-714-e-sonya-and-problem-wihtout-a-legend-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-774-e-big-number-and-remainder-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-794-e-choosing-carrot-python |  |  | ✅ |  | ✅ |  |  |
-| python | codecontests-813-d-two-melodies-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-852-e-casinos-and-travel-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-859-g-circle-of-numbers-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-865-d-buy-low-sell-high-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-868-d-huge-strings-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-883-a-automatic-door-python |  |  | ✅ |  |  |  |  |
-| python | codecontests-962-e-byteland-berland-and-disputed-cities-python |  |  | ✅ |  |  |  |  |
-| python | humaneval-132-python |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1010-e-store-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1019-e-raining-season-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1023-g-pisces-rust |  |  |  |  |  |  |  |
-| rust | codecontests-1036-g-sources-and-sinks-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1037-g-a-game-on-strings-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1054-g-new-road-network-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1054-h-epic-convolution-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1056-h-detect-robots-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1081-h-palindromic-magic-rust |  |  |  |  |  |  |  |
-| rust | codecontests-1103-d-professional-layer-rust |  |  | ✅ |  |  |  |  |
+| python | codecontests-813-d-two-melodies-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-852-e-casinos-and-travel-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-859-g-circle-of-numbers-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-865-d-buy-low-sell-high-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-868-d-huge-strings-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-883-a-automatic-door-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-962-e-byteland-berland-and-disputed-cities-python |  |  | ✅ |  | ✅ |  |  |
+| python | humaneval-132-python |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1010-e-store-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1019-e-raining-season-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1023-g-pisces-rust |  |  |  |  | ✅ |  |  |
+| rust | codecontests-1036-g-sources-and-sinks-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1037-g-a-game-on-strings-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1054-g-new-road-network-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1054-h-epic-convolution-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1056-h-detect-robots-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1081-h-palindromic-magic-rust |  |  |  |  | ✅ |  |  |
+| rust | codecontests-1103-d-professional-layer-rust |  |  | ✅ |  | ✅ |  |  |
 | rust | codecontests-1108-f-mst-unification-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1119-f-niyaz-and-small-degrees-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1129-d-isolation-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1137-e-train-car-selection-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1142-d-foreigner-rust |  |  |  |  |  |  |  |
-| rust | codecontests-1149-d-abandoning-roads-rust |  |  |  |  |  |  |  |
-| rust | codecontests-1172-e-nauuo-and-odt-rust |  |  |  |  |  |  |  |
-| rust | codecontests-1182-f-maximum-sine-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1197-f-coloring-game-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1208-h-red-blue-tree-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1210-g-mateusz-and-escape-room-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1221-g-graph-and-numbers-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1238-g-adilbek-and-the-watering-system-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1279-f-new-year-and-handle-change-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1307-f-cow-and-vacation-rust |  |  |  |  |  |  |  |
-| rust | codecontests-1313-e-concatenation-with-intersection-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1326-f2-wise-men-hard-version-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1334-g-substring-search-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1361-e-james-and-the-chase-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1366-f-jog-around-the-graph-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1366-g-construct-the-string-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1371-f-raging-thunder-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1379-f2-chess-strikes-back-hard-version-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1392-i-kevin-and-grid-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1425-c-captain-of-knights-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1439-e-cheat-and-win-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1453-f-even-harder-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1455-f-string-and-operations-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1455-g-forbidden-value-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1458-d-flip-and-reverse-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1464-f-my-beautiful-madness-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1470-e-strange-permutation-rust |  |  | ✅ |  |  |  |  |
-| rust | codecontests-1491-h-yuezheng-ling-and-dynamic-tree-rust |  |  | ✅ |  |  |  |  |
-| rust | codenet-p00357-rust |  |  | ✅ |  |  |  |  |
-| rust | codenet-p00378-rust |  |  | ✅ |  |  |  |  |
+| rust | codecontests-1119-f-niyaz-and-small-degrees-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1129-d-isolation-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1137-e-train-car-selection-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1142-d-foreigner-rust |  |  |  |  | ✅ |  |  |
+| rust | codecontests-1149-d-abandoning-roads-rust |  |  |  |  | ✅ |  |  |
+| rust | codecontests-1172-e-nauuo-and-odt-rust |  |  |  |  | ✅ |  |  |
+| rust | codecontests-1182-f-maximum-sine-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1197-f-coloring-game-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1208-h-red-blue-tree-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1210-g-mateusz-and-escape-room-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1221-g-graph-and-numbers-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1238-g-adilbek-and-the-watering-system-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1279-f-new-year-and-handle-change-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1307-f-cow-and-vacation-rust |  |  |  |  | ✅ |  |  |
+| rust | codecontests-1313-e-concatenation-with-intersection-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1326-f2-wise-men-hard-version-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1334-g-substring-search-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1361-e-james-and-the-chase-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1366-f-jog-around-the-graph-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1366-g-construct-the-string-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1371-f-raging-thunder-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1379-f2-chess-strikes-back-hard-version-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1392-i-kevin-and-grid-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1425-c-captain-of-knights-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1439-e-cheat-and-win-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1453-f-even-harder-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1455-f-string-and-operations-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1455-g-forbidden-value-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1458-d-flip-and-reverse-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1464-f-my-beautiful-madness-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1470-e-strange-permutation-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1491-h-yuezheng-ling-and-dynamic-tree-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codenet-p00357-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codenet-p00378-rust |  |  | ✅ |  | ✅ |  |  |
 | rust | codenet-p00740-rust |  |  | ✅ |  |  |  |  |
-| rust | codenet-p00753-rust |  |  | ✅ |  |  |  |  |
-| rust | codenet-p00754-rust |  |  | ✅ |  |  |  |  |
-| rust | codenet-p00777-rust |  |  | ✅ |  |  |  |  |
-| rust | codenet-p00836-rust |  |  | ✅ |  |  |  |  |
-| rust | codenet-p01093-rust |  |  | ✅ |  |  |  |  |
-| rust | codenet-p01094-rust |  |  | ✅ |  |  |  |  |
-| rust | codenet-p01101-rust |  |  | ✅ |  |  |  |  |
-| rust | codenet-p01109-rust |  |  | ✅ |  |  |  |  |
-| rust | codenet-p02004-rust |  |  | ✅ |  |  |  |  |
+| rust | codenet-p00753-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codenet-p00754-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codenet-p00777-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codenet-p00836-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codenet-p01093-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codenet-p01094-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codenet-p01101-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codenet-p01109-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codenet-p02004-rust |  |  | ✅ |  | ✅ |  |  |
 | scala | codecontests-1037-g-a-game-on-strings-scala |  |  | ✅ |  |  |  |  |
 | scala | codecontests-1108-f-mst-unification-scala |  |  | ✅ |  |  |  |  |
 | scala | codecontests-1129-d-isolation-scala |  |  | ✅ |  |  |  |  |
