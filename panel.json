@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "747e6a75c9a3a7875b4838634558bfaaa688a6da5af8b30be9e2bda0dbed6dcc",
+ "digest": "1585566e55529855d290a706685e6894d38d75bcdaa0c5ad1c14b4f3a35435b9",
  "version": "tier500",
  "scoring_sha256": "28407590591e3ae69ba55a7aed36f1a7a6252743f37de9a5dab0173d20f34897",
  "cards": [
@@ -2142,6 +2142,19 @@
    "pinned_cases_sha256": "8b1b166c1ce1f0412abba5db6503d3692f59e2f7eb4a7270ebf8533d4970b3ff",
    "base_files_sha256": "b27d1071333818670b576bb062795cb846bc4ec6a62c1df5cedcbdaef87b424e",
    "owned": "onelieidentification.go",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
+   "card": "corpus/go2/sprint-original-coupled-lift-go",
+   "slot": "sprint-original-coupled-lift-go",
+   "base": "eb44e76b0ae7c0367aab8147cff170ebd04b9c1d",
+   "revision": 1,
+   "brief_sha256": "e7beec4e66e69fd2fcfa7f5aa2474687e735600a6a07a84d77b35180244151a9",
+   "cases_sha256": "49a4c2a9399eab03b873952cc09ce7437aafb2763aeb0430fc859603bb92de62",
+   "pinned_cases_sha256": "49a4c2a9399eab03b873952cc09ce7437aafb2763aeb0430fc859603bb92de62",
+   "base_files_sha256": "ecd79857a5f153493b3a698422510e4b62c5720d2263d5a83006de7945f2ede6",
+   "owned": "main.go",
    "family": "corpus",
    "catalog": "beyond"
   },
