@@ -3511,7 +3511,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-sprint-bench-balance-100",
-  "digest": "cf5018acf888928d5aa0ea26c6fd22684a55622aa39924e1035bcdaa592849c2"
+  "panel": "sprint-bench-panel-launch-256-starlark-five",
+  "digest": "e5a4146f4881fee67abbadd420b1012835651cc36620c8eea5634e641bcf2066"
  }
 }
