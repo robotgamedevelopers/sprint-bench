@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash1000",
- "digest": "7bb8526e89782db101d234fd7454c2f49ef1d45d49363275d99e0b230e497b7c",
+ "digest": "4adf5899c3f29a6d7fbbe115ffac387d23add51f627d8a510e5f5bd462b31380",
  "version": "flash1000",
  "scoring_sha256": "8c8ec58014872cb5fc9ed0ef4923b0b64a8506bbb4905050d860b345c84bce32",
  "cards": [
@@ -16298,6 +16298,19 @@
    "cases_sha256": "b72e0bd6e7815859c4fa7e0970c3971e18b007a5bd161219e2d6679cb01dbc50",
    "pinned_cases_sha256": "b72e0bd6e7815859c4fa7e0970c3971e18b007a5bd161219e2d6679cb01dbc50",
    "base_files_sha256": "223f7672c99eef3daa10dc2a45f3f044fa48307907244c7830d53f402eced6b5",
+   "owned": "main.zig",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
+   "card": "corpus/zig/codecontests-617-a-elephant-zig",
+   "slot": "codecontests-617-a-elephant-zig",
+   "base": "60e8342a32bdd58dcd0f49aa3ecad2b842df4622",
+   "revision": 1,
+   "brief_sha256": "1b28e025eedef556db5baf6c818ec752ca8edd6fe8b41bbf1ed5e38df428ae8e",
+   "cases_sha256": "7d5b66036e549929b108e1bf73f6f27cf2ee4e2aea09eb6d292058b526b49665",
+   "pinned_cases_sha256": "7d5b66036e549929b108e1bf73f6f27cf2ee4e2aea09eb6d292058b526b49665",
+   "base_files_sha256": "3d2024955412a03d996754ad87f1501a77b9517b4263e038e97493f3f0908a29",
    "owned": "main.zig",
    "family": "corpus",
    "catalog": "flash"
