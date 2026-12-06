@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "f5d977d6ee043ae32f8404ff538404608a178e18fa6366909e3cedf5ff88a791",
+ "digest": "c425336a8a9e4588e32a7983b879c8ae6c93e5dffd5eb96a408bbec07c28d8a0",
  "version": "tier500",
  "scoring_sha256": "b2b0b3dc42f5ba4a409759f7c795de8b518ba309b20f521df0df95b4b1514997",
  "cards": [
@@ -3912,6 +3912,19 @@
    "owned": "main.rs",
    "family": "corpus",
    "catalog": "pro"
+  },
+  {
+   "card": "corpus/rust2/codecontests-1572-c-paint-rust",
+   "slot": "codecontests-1572-c-paint-rust",
+   "base": "26bbe6821bc3519eea38aeeb8aa9ee7bcbe8f5d0",
+   "revision": 1,
+   "brief_sha256": "d69497503c7d3a22add5615d6e9f41b7dd26c789014f93f6363b569dad462e3a",
+   "cases_sha256": "6bbaa1fe16ceed9fe16d09b40a8a7bd080005226e16e06b9d8476b6849b0d887",
+   "pinned_cases_sha256": "6bbaa1fe16ceed9fe16d09b40a8a7bd080005226e16e06b9d8476b6849b0d887",
+   "base_files_sha256": "ce41e503847ef83326c5e0cf12c285486f5253640076c019cc5e7b2efcc5a70f",
+   "owned": "main.rs",
+   "family": "corpus",
+   "catalog": "frontier"
   },
   {
    "card": "corpus/rust2/codecontests-1619-b-squares-and-cubes-rust",
