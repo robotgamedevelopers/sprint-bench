@@ -26,6 +26,41 @@ class CapacityTest(unittest.TestCase):
             self.assertEqual(route.brief_sha256(dest), pin)
             self.assertEqual(dest.read_bytes(), b"---\nnotice: heavy/go2/newlines.md\n---\n" + body)
 
+    def test_browse_alias_and_routed_notice_follow_package(self):
+        from browse_cards import sync
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            card = root / "extra/flash/corpus/go2/example.md"
+            card.parent.mkdir(parents=True)
+            body = b"Task with original line endings.\r\n"
+            card.write_bytes(b"---\nnotice: extra/flash/corpus/go2/example.base/NOTICE.md\n---\n" + body)
+            base = card.with_suffix(".base")
+            base.mkdir()
+            (base / "NOTICE.md").write_text("fixture")
+            identity.sidecar(card).write_text("{}")
+            sync(root, write=True)
+            view = root / "flash/example.md"
+            for name in ("flash/example.md", "flash/corpus/go2/example", "corpus/go2/example",
+                         "cards/corpus/go2/example", "extra/flash/corpus/go2/example.md"):
+                self.assertEqual(catalog.find(name, root), card)
+            self.assertEqual(catalog.of(view, root), ("flash", root / "extra/flash"))
+            self.assertEqual(catalog.card_name(view, root), "corpus/go2/example")
+            self.assertEqual(catalog.card_files("flash", root), [card])
+            subprocess.run(["git", "init", "-q", str(root)], check=True)
+            subprocess.run(["git", "-C", str(root), "add", "."], check=True)
+            dest = route.move(card, "pro", root)
+            self.assertFalse(view.exists())
+            self.assertEqual(catalog.find("pro/example.md", root), dest)
+            self.assertEqual(dest.read_bytes(), b"---\nnotice: extra/pro/corpus/go2/example.base/NOTICE.md\n---\n" + body)
+            self.assertTrue(identity.sidecar(dest).is_file())
+            self.assertTrue((dest.with_suffix(".base") / "NOTICE.md").is_file())
+            sync(root)
+            reserve = route.move(dest, "extra", root)
+            self.assertFalse((root / "pro/example.md").exists())
+            self.assertEqual(catalog.roots(root)["extra"], root / "extra/reserve")
+            self.assertEqual(catalog.find("extra/corpus/go2/example", root), reserve)
+            self.assertEqual(catalog.card_files("extra", root), [reserve])
+
     def test_full_and_partial_panels(self):
         self.assertEqual((len(catalog.LANGUAGES), catalog.TARGET), (18, 1000))
         self.assertEqual(Counter(catalog.READY_LIMITS.values()), {56: 10, 55: 8})
@@ -49,7 +84,10 @@ class CapacityTest(unittest.TestCase):
         self.assertEqual(len(catalog.legacy_cards(catalog.ROOT)), 100)
         historical = catalog.legacy_cards(catalog.ROOT, 500)
         self.assertEqual(len(historical), 500)
-        self.assertTrue(all(catalog.of(path)[0] == "flash" for path in historical))
+        manifest = json.loads((catalog.ROOT / "panels/five-tier-500.json").read_bytes())
+        expected = [r for r in manifest["cards"] if r["catalog"] in catalog.TIERS]
+        self.assertEqual([(catalog.card_name(p), route.brief_sha256(p)) for p in historical],
+                         [(r["card"], r["brief_sha256"]) for r in expected])
 
     def test_qualified_overflow_proofs_and_failures(self):
         with tempfile.TemporaryDirectory() as t:

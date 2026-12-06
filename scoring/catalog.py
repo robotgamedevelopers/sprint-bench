@@ -47,7 +47,7 @@ def roots(root: Path = ROOT) -> dict[str, Path]:
 
 
 def of(path: Path, root: Path = ROOT) -> tuple[str, Path]:
-    resolved = path.resolve()
+    resolved = canonical_path(path, root).resolve()
     for name, base in roots(root).items():
         if resolved.is_relative_to(base.resolve()):
             return name, base

@@ -239,7 +239,7 @@ def grade() -> int:
             return 2
         trusted_digest = panel.load()["scoring_sha256"]
         from tools.case_ledger import pin_problem
-        held = pin_problem(ROOT.parent / "cards", ROOT, lang, slot) or toolchains.hold_reason(lang)
+        held = pin_problem(ROOT.parent, ROOT, lang, slot) or toolchains.hold_reason(lang)
         if held:
             print("REFEREE_VERDICT=hold")
             print("REFEREE_HOLD=" + held)

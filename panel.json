@@ -1,8 +1,8 @@
 {
  "panel": "sprint-bench-panel-flash-pro-flat",
- "digest": "21c593fff07925dc8cb323797331e4baaf842c062c0730f720b31ffb65b88b08",
+ "digest": "74ca261fc67457835441c112120bd3d954418f83ec52222f157a02d6ae9d8bc1",
  "version": "flash-pro-flat",
- "scoring_sha256": "ad252be4f2e4ff5558e28a90b0baec47091f86fad8abfbf8d6e8e2d7e4a85224",
+ "scoring_sha256": "89ec6dd765fab78393943c72bdcd143754fc0fd778422321cd4b6f5da24e8ba5",
  "cards": [
   {
    "card": "c2/128-bit-integers-and-fixed-point",
