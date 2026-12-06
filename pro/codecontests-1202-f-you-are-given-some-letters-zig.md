@@ -1,23 +1,3 @@
----
-family: corpus
-slot: codecontests-1202-f-you-are-given-some-letters-zig
-language: zig
-corpus_language: zig
-revision: 1
-base: 269714a07d5010411f7e9401e4e6953617ec7dc8
-base_files_sha256: f4523827c88bfb634cd8ab01d16b5acf4ff2583839f571bca614f8fd846c3c7d
-cases_sha256: 28f2316c4124097fe932619bab75d83cc49c825c3560a9c94071bdb139f284c6
-owned: main.zig
-licence: CC-BY-4.0
-notice: extra/flash/corpus/zig/codecontests-1202-f-you-are-given-some-letters-zig.base/NOTICE.md
----
-tier: frontier
-PATHS: main.zig
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=zig source=codecontests/1202-f-you-are-given-some-letters kind=spec-impl
-
 # You Are Given Some Letters... (Zig)
 
 ## The task
@@ -102,3 +82,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 1202_F. You Are Given Some Letters...` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1202/F), via codeforces-or-description2code.); see `NOTICE.md`.
+
+[Full card](../extra/pro/corpus/zig/codecontests-1202-f-you-are-given-some-letters-zig.md) · [Starter files](../extra/pro/corpus/zig/codecontests-1202-f-you-are-given-some-letters-zig.base/)

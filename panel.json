@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-inky-first-flash-deadlines",
- "digest": "b158503246696a72acefde0a9e717e663e1152ad5a7877b755ec09d40d13deb0",
+ "digest": "ed829e3fde1d62beb492fa3ffb990ab085e9cd768af4cdd34c4122d6cdaac3d0",
  "version": "inky-first-flash-deadlines",
  "scoring_sha256": "db227b4ed603a0948ba5c4f0c0955045dd2f1b54607f1d298379cae126c81bd8",
  "cards": [
@@ -14051,7 +14051,7 @@
    "base_files_sha256": "3c459cacf4e248118e3ce5c07cf94b8dbfae11b2c866bd1c194e85b98205e8de",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/codecontests-1439-e-cheat-and-win-lobster",
@@ -25725,7 +25725,7 @@
    "base_files_sha256": "f4523827c88bfb634cd8ab01d16b5acf4ff2583839f571bca614f8fd846c3c7d",
    "owned": "main.zig",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/zig/codecontests-1210-g-mateusz-and-escape-room-zig",
@@ -26713,7 +26713,7 @@
    "base_files_sha256": "58f2ac7562d1452f4d8ce1db28aac5efaf14b9ef5e8ebbd1aec05b93079c8823",
    "owned": "main.zig",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/zig/codecontests-794-e-choosing-carrot-zig",

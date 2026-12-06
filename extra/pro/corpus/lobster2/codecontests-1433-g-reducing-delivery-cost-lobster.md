@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codecontests-1433-g-reducing-delivery-cost-lobster
+language: lobster2
+corpus_language: lobster
+revision: 1
+base: 7bff4d6dc60be06612e93d57439ba832b4448e4b
+base_files_sha256: 3c459cacf4e248118e3ce5c07cf94b8dbfae11b2c866bd1c194e85b98205e8de
+cases_sha256: 24bb6e30ac3b7c857b4fa39bda6b1cddadb322202bd5f076d13743d2568d9fc7
+owned: main.lobster
+licence: CC-BY-4.0
+notice: extra/pro/corpus/lobster2/codecontests-1433-g-reducing-delivery-cost-lobster.base/NOTICE.md
+---
+tier: heavy
+PATHS: main.lobster
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=lobster2 source=codecontests/1433-g-reducing-delivery-cost kind=spec-impl
+
 # Reducing Delivery Cost (Lobster)
 
 You are a mayor of Berlyatov. There are n districts and m two-way roads between them. The i-th road connects districts x_i and y_i. The cost of travelling along this road is w_i. There is some path between each pair of districts, so the city is connected.
@@ -90,5 +110,3 @@ Run `python3 tests/check.py` to check the published examples.
 ## Source
 
 CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1433/G), via codeforces-or-description2code. See `NOTICE.md`.
-
-[Full card](../extra/flash/corpus/lobster2/codecontests-1433-g-reducing-delivery-cost-lobster.md) · [Starter files](../extra/flash/corpus/lobster2/codecontests-1433-g-reducing-delivery-cost-lobster.base/)

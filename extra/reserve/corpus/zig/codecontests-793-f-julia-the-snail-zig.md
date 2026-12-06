@@ -9,7 +9,7 @@ base_files_sha256: 58f2ac7562d1452f4d8ce1db28aac5efaf14b9ef5e8ebbd1aec05b93079c8
 cases_sha256: b437594f556ff58ddc9f2bdf22a34b23c4991b247a16dc0de072a9fd6d70fe68
 owned: main.zig
 licence: CC-BY-4.0
-notice: extra/pro/corpus/zig/codecontests-793-f-julia-the-snail-zig.base/NOTICE.md
+notice: extra/reserve/corpus/zig/codecontests-793-f-julia-the-snail-zig.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.zig
