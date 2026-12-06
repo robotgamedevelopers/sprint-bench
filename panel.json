@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "de4bfe897f22a001366c652b0259945a5131ef9d23ab63e0589bb9284cfb3e22",
+ "digest": "c692ad4c2eb455d2a9a0839e6e27ffe13dc77e29524ed8b533731828de20c51a",
  "version": "flash-pro-candidates",
  "scoring_sha256": "132ac046d3b707c73ba1c538e464632d23111587026e4ccea58c17a54e163daa",
  "cards": [
@@ -2560,6 +2560,19 @@
    "owned": "main.cpp",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/cpp2/codecontests-45-e-director-cpp",
+   "slot": "codecontests-45-e-director-cpp",
+   "base": "833b22f2562dd4ea036071751f50cecce4a7b620",
+   "revision": 1,
+   "brief_sha256": "2779e6be60f569ead7f4a5be0b9a629d1e382068b3fb21d89745e38d49e9b5dd",
+   "cases_sha256": "aa9f7f267927954ce994d3893e794b2731f27ab625b18c6b357a3053368ad303",
+   "pinned_cases_sha256": "aa9f7f267927954ce994d3893e794b2731f27ab625b18c6b357a3053368ad303",
+   "base_files_sha256": "9d5716594369ad689a1c9e5c15d44da837b6ef37a6931466f9df3799a428f0ec",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/cpp2/codecontests-451-d-count-good-substrings-cpp",
