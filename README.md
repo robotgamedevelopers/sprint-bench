@@ -28,7 +28,21 @@ public examples and the held-back tests.
 
 ## Difficulty panels
 
-The five headline panels are `flash/`, `pro/`, `heavy/`, `frontier/` and `beyond/`. Each has a target of 100 distinct cards across 18 languages. A full tier contains five or six cards per language. The six-card allocations rotate so the complete 500-card benchmark contains 27 or 28 per language.
+Sprint Bench contains **500 verified language-specific cards** across 18 languages.
+They cover 114 distinct problems. Each tier has five or six cards per language,
+giving every language 27 or 28 cards overall.
+
+| Tier | Cards | Distinct problems |
+|---|---:|---:|
+| Flash | 100 | 52 |
+| Pro | 100 | 29 |
+| Heavy | 100 | 13 |
+| Frontier | 100 | 14 |
+| Beyond | 100 | 6 |
+
+A saved blind DeepSeek Flash solution passed the public examples and held-back tests
+for every selected card. We replayed all 500 saved solutions through both the
+single-card and batch scoring commands. The five tier names describe difficulty.
 
 Select a panel with the `--tier` option, for example `--tier frontier`.
 The default is Flash. Reviewers assign difficulty based on the reasoning
