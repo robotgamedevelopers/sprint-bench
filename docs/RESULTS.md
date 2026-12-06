@@ -1,4 +1,4 @@
-# Card results
+# Results
 
 Each table tracks candidates for its current tier. Only the first attempt counts. Models get the brief, starter files and public tests. We check each solution against both public and held-back tests.
 
