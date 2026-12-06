@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "eaf4bdefd7a90c35119e270f6e3b8c2670e582477540e14ac0953ad7470ecb11",
+ "digest": "af55b457dd63bc2a0fe7b2d775573cf1b76b90f733aead3d4d1e66fe1453fe7a",
  "version": "tier500",
  "scoring_sha256": "b2b0b3dc42f5ba4a409759f7c795de8b518ba309b20f521df0df95b4b1514997",
  "cards": [
@@ -4263,6 +4263,19 @@
    "owned": "solution.lobster",
    "family": "corpus",
    "catalog": "incoming"
+  },
+  {
+   "card": "corpus/lobster2/sprint-math-clock-ledger-gaps-lobster",
+   "slot": "sprint-math-clock-ledger-gaps-lobster",
+   "base": "15d19911ec50edb33ebc87ff0823dff9dbca2a95",
+   "revision": 1,
+   "brief_sha256": "b3e0eb7b00f22aebf057179cab3cda35845d8bc0888959bd79f857b2608db277",
+   "cases_sha256": "1f4c6525c1b66ef19266a3442cc0b7f5c20ee329643ea0e95ae76a30b030f5ec",
+   "pinned_cases_sha256": "1f4c6525c1b66ef19266a3442cc0b7f5c20ee329643ea0e95ae76a30b030f5ec",
+   "base_files_sha256": "e8d9389ca8e7e02d385264045be67077e1de7e0e2bd584f065ee53048e0da708",
+   "owned": "main.lobster",
+   "family": "corpus",
+   "catalog": "frontier"
   },
   {
    "card": "corpus/lobster2/sprint-original-coupled-lift-lobster",
