@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1326-f2-wise-men-hard-version"
+ ],
+ "identity": "card-identity/1",
+ "language": "moo",
+ "port_of": null,
+ "problem_key": "codeforces:1326F2",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1326-f2-wise-men-hard-version"
+ ]
+}

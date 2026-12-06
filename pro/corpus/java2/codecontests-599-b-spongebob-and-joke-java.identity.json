@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:599B",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:599-b-spongebob-and-joke"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/599-b-spongebob-and-joke"
+ ]
+}

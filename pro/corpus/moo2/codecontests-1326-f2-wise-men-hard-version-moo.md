@@ -1,0 +1,98 @@
+---
+family: corpus
+slot: codecontests-1326-f2-wise-men-hard-version-moo
+language: moo2
+corpus_language: moo
+revision: 1
+base: 6a878dc3a9e02dd5552d0d3f4d4aeea2e7c4899e
+base_files_sha256: afb35775876a37e4c466772f199958d0173746962668db55838ce4aeef8a91cd
+cases_sha256: aae748cdb28047221f36af5414c9b10d8a3048ce6254d4283bdd228c52869090
+owned: main.moo
+licence: CC-BY-4.0
+notice: pro/corpus/moo2/codecontests-1326-f2-wise-men-hard-version-moo.base/NOTICE.md
+---
+tier: pro
+PATHS: main.moo
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=moo2 source=codecontests/1326-f2-wise-men-hard-version kind=spec-impl
+
+# Wise Men (Hard Version) (Moo)
+
+This is the hard version of the problem. The difference is constraints on the number of wise men and the time limit. You can make hacks only if all versions of this task are solved.
+
+n wise men live in a beautiful city. Some of them know each other.
+
+For each of the n! possible permutations p_1, p_2, …, p_n of the wise men, let's generate a binary string of length n-1: for each 1 ≤ i < n set s_i=1 if p_i and p_{i+1} know each other, and s_i=0 otherwise. 
+
+For all possible 2^{n-1} binary strings, find the number of permutations that produce this binary string.
+
+Input
+
+The first line of input contains one integer n (2 ≤ n ≤ 18) — the number of wise men in the city.
+
+The next n lines contain a binary string of length n each, such that the j-th character of the i-th string is equal to '1' if wise man i knows wise man j, and equals '0' otherwise.
+
+It is guaranteed that if the i-th man knows the j-th man, then the j-th man knows i-th man and no man knows himself.
+
+Output
+
+Print 2^{n-1} space-separated integers. For each 0 ≤ x < 2^{n-1}:
+
+  * Let's consider a string s of length n-1, such that s_i = ⌊ \frac{x}{2^{i-1}} ⌋ mod 2 for all 1 ≤ i ≤ n - 1. 
+  * The (x+1)-th number should be equal to the required answer for s. 
+
+Examples
+
+Input
+
+
+3
+011
+101
+110
+
+
+Output
+
+
+0 0 0 6 
+
+
+Input
+
+
+4
+0101
+1000
+0001
+1010
+
+
+Output
+
+
+2 2 6 2 2 6 2 2 
+
+Note
+
+In the first test, each wise man knows each other, so every permutation will produce the string 11.
+
+In the second test:
+
+  * If p = \{1, 2, 3, 4\}, the produced string is 101, because wise men 1 and 2 know each other, 2 and 3 don't know each other, and 3 and 4 know each other; 
+  * If p = \{4, 1, 2, 3\}, the produced string is 110, because wise men 1 and 4 know each other, 1 and 2 know each other and 2, and 3 don't know each other; 
+  * If p = \{1, 3, 2, 4\}, the produced string is 000, because wise men 1 and 3 don't know each other, 3 and 2 don't know each other, and 2 and 4 don't know each other.
+
+## Interface
+
+Write the whole Moo program in `main.moo`. It receives the complete input as one program vararg containing lower-case hexadecimal bytes. Print the answer to standard output. The judge compares whitespace-separated tokens. Use only the standard library. Edit only the file listed in PATHS.
+
+## Checking
+
+Run `python3 tests/check.py` to check the published examples.
+
+## Source
+
+CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1326/F2), via codeforces-or-description2code. See `NOTICE.md`.

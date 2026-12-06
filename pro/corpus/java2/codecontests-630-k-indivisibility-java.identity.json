@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:630K",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:630-k-indivisibility"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/630-k-indivisibility"
+ ]
+}

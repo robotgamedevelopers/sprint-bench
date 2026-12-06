@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1103-d-professional-layer"
+ ],
+ "identity": "card-identity/1",
+ "language": "rust",
+ "port_of": null,
+ "problem_key": "codeforces:1103D",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1103-d-professional-layer"
+ ]
+}

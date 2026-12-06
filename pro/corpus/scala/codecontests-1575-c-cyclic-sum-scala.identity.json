@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1575C",
+ "language": "scala",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1575-c-cyclic-sum"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1575-c-cyclic-sum"
+ ]
+}

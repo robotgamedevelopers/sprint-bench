@@ -1,0 +1,71 @@
+{
+ "canary": "sprint-corpus-7d89dd9d-095c-475f-95d8-431e82a378db",
+ "language": "rust",
+ "toolchain": [
+  {
+   "cmd": [
+    "rustc",
+    "--version"
+   ],
+   "pattern": "(\\d+\\.\\d+(?:\\.\\d+)?)",
+   "min": "1.98"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "rustc",
+   "--edition",
+   "2021",
+   "-O",
+   "-C",
+   "debuginfo=0",
+   "-o",
+   "tests/main.bin",
+   "main.rs"
+  ]
+ ],
+ "run": [
+  "tests/main.bin"
+ ],
+ "interface": {
+  "kind": "stdio",
+  "compare": "tokens",
+  "checker": null,
+  "limits": {
+   "time_ms": 2000,
+   "memory_mb": 256
+  }
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "stdin": "5 1\nset 1 10\nset 2 15\nif 2\nset 1 7\nend\n",
+   "expected": {
+    "stdout": "\n17\n"
+   }
+  },
+  {
+   "id": "p002",
+   "stdin": "7 2\nset 3 4\nif 3\nset 10 4\nset 2 7\nset 10 1\nend\nset 4 2\n",
+   "expected": {
+    "stdout": "\n4\n"
+   }
+  },
+  {
+   "id": "p003",
+   "stdin": "9 200\nif 0\nset 5 5\nif 5\nset 100 13\nend\nif 100\nset 200 1\nend\nend\n",
+   "expected": {
+    "stdout": "\n1\n"
+   }
+  },
+  {
+   "id": "p004",
+   "stdin": "1 10\nset 1 15\n",
+   "expected": {
+    "stdout": "\n0\n"
+   }
+  }
+ ],
+ "time_factor": 1.0
+}

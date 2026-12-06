@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1513E",
+ "language": "scala",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1513-e-cost-equilibrium"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1513-e-cost-equilibrium"
+ ]
+}

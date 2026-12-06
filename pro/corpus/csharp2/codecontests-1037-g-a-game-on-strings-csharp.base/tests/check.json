@@ -1,0 +1,62 @@
+{
+ "canary": "sprint-corpus-24322228-fd28-4311-9dd0-dd17647d8870",
+ "language": "csharp",
+ "toolchain": [
+  {
+   "cmd": [
+    "dotnet",
+    "--version"
+   ],
+   "pattern": "(\\d+\\.\\d+(?:\\.\\d+)?)",
+   "min": "10.0"
+  }
+ ],
+ "env": {
+  "DOTNET_CLI_TELEMETRY_OPTOUT": "1",
+  "DOTNET_NOLOGO": "1",
+  "DOTNET_SKIP_FIRST_TIME_EXPERIENCE": "1",
+  "NUGET_PACKAGES": "{root}/tests/nuget"
+ },
+ "build": [
+  [
+   "dotnet",
+   "build",
+   "Main.csproj",
+   "-c",
+   "Release",
+   "--nologo",
+   "-o",
+   "tests/out"
+  ]
+ ],
+ "run": [
+  "dotnet",
+  "tests/out/Main.dll"
+ ],
+ "interface": {
+  "kind": "stdio",
+  "compare": "tokens",
+  "checker": null,
+  "limits": {
+   "time_ms": 4000,
+   "memory_mb": 256
+  }
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "stdin": "aaccbdb\n2\n5 7\n1 7\n",
+   "expected": {
+    "stdout": "Alice\nAlice\n"
+   }
+  },
+  {
+   "id": "p002",
+   "stdin": "aaab\n2\n1 2\n1 4\n",
+   "expected": {
+    "stdout": "Alice\nBob\n"
+   }
+  }
+ ],
+ "time_factor": 3.0
+}

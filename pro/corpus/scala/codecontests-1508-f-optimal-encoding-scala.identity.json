@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1508F",
+ "language": "scala",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1508-f-optimal-encoding"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1508-f-optimal-encoding"
+ ]
+}

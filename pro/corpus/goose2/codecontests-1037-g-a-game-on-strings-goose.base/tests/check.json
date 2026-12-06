@@ -1,0 +1,52 @@
+{
+ "canary": "sprint-corpus-9c911bad-9922-4df0-9b84-9982af0882e7",
+ "language": "goose",
+ "toolchain": [
+  {
+   "cmd": [
+    "goose",
+    "version"
+   ],
+   "pattern": "runtime (\\w+)"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "goose",
+   "check",
+   "main.goose"
+  ]
+ ],
+ "run": [
+  "goose",
+  "run",
+  "main.goose"
+ ],
+ "interface": {
+  "kind": "stdio",
+  "compare": "tokens",
+  "checker": null,
+  "limits": {
+   "time_ms": 4000,
+   "memory_mb": 256
+  }
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "stdin": "aaccbdb\n2\n5 7\n1 7\n",
+   "expected": {
+    "stdout": "Alice\nAlice\n"
+   }
+  },
+  {
+   "id": "p002",
+   "stdin": "aaab\n2\n1 2\n1 4\n",
+   "expected": {
+    "stdout": "Alice\nBob\n"
+   }
+  }
+ ],
+ "time_factor": 5.0
+}

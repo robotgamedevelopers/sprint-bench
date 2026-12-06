@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1081H",
+ "language": "kotlin",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1081-h-palindromic-magic"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1081-h-palindromic-magic"
+ ]
+}

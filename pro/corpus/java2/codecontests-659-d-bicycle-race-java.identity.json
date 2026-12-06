@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:659D",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:659-d-bicycle-race"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/659-d-bicycle-race"
+ ]
+}
