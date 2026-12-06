@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1361-e-james-and-the-chase"
+ ],
+ "identity": "card-identity/1",
+ "language": "csharp",
+ "port_of": null,
+ "problem_key": "codeforces:1361E",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1361-e-james-and-the-chase"
+ ]
+}

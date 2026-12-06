@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1149-d-abandoning-roads"
+ ],
+ "identity": "card-identity/1",
+ "language": "rust",
+ "port_of": null,
+ "problem_key": "codeforces:1149D",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1149-d-abandoning-roads"
+ ]
+}

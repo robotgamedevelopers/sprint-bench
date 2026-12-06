@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:219-d-choosing-capital-for-treeland"
+ ],
+ "identity": "card-identity/1",
+ "language": "cpp",
+ "port_of": null,
+ "problem_key": "codeforces:219D",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/219-d-choosing-capital-for-treeland"
+ ]
+}

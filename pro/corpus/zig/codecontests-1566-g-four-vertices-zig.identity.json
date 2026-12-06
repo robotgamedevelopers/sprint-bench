@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1566-g-four-vertices"
+ ],
+ "identity": "card-identity/1",
+ "language": "zig",
+ "port_of": null,
+ "problem_key": "codeforces:1566G",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1566-g-four-vertices"
+ ]
+}
