@@ -6,11 +6,11 @@ Each table tracks candidates for its current tier. See the [tier definitions and
 
 <!-- live-results:start -->
 
-Inky has verified **98/100** cards for the language-balanced Easy 100. Each has a correct vanilla v3.0.3 low-effort submission in under ten minutes. Referee time is outside the solve clock. The Fast 24 is the fixed subset for quick comparisons.
+Inky has verified **100/100** cards for the language-balanced Easy 100. Each has a correct vanilla v3.0.3 low-effort submission in under ten minutes. Referee time is outside the solve clock. The Fast 24 is the fixed subset for quick comparisons.
 
 DeepSeek v4.1 Flash has run on **1,923/1,923** current Flash and Pro card revisions. The tables show the first attempt on each exact revision. Four Heavy cards passed their first DeepSeek attempt and failed a later run.
 
-Hydrogen has submitted **660/1,000** cards from the frozen Pro panel. The referee has confirmed **111 passes and 1 misses**. 548 submissions await a definitive grade. The submitting runner reported that the first 660 passed the public checks. It used the Antigravity harness with the Flash model setting.
+Hydrogen has submitted **682/1,000** cards from the frozen Pro panel. The referee has confirmed **224 passes and 1 misses**. 457 submissions await a definitive grade. The submitting runner reported that the first 660 passed the public checks. It used the Antigravity harness with the Flash model setting.
 
 Tables follow the [card catalog at 6c8a8981](https://github.com/robotgamedevelopers/sprint-bench/tree/6c8a8981c8c4b565be728ea0e88531d7b81692c1).
 
@@ -394,8 +394,8 @@ Tables follow the [card catalog at 6c8a8981](https://github.com/robotgamedevelop
 | js | codecontests-988-f-rain-and-umbrellas-js |  | ✅ |  |  |  |
 | js | cyclic-spectrum-identifiability-js |  | ✅ |  |  |  |
 | js | ex-majority-element-js | ✅ | ✅ |  |  |  |
-| js | ex-rate-limiter-js |  | ✅ |  |  |  |
-| js | humaneval-120-js |  | ✅ |  |  |  |
+| js | ex-rate-limiter-js | ✅ | ✅ |  |  |  |
+| js | humaneval-120-js | ✅ | ✅ |  |  |  |
 | js | humaneval-128-js |  | ✅ |  |  |  |
 | js | humaneval-134-js |  | ✅ |  |  |  |
 | js | humaneval-140-js |  | ✅ |  |  |  |
@@ -1072,131 +1072,131 @@ Tables follow the [card catalog at 6c8a8981](https://github.com/robotgamedevelop
 | cpp | codecontests-474-c-captain-marmot-cpp |  |  | ✅ |  | ✅ |  |  |
 | cpp | codecontests-492-d-vanya-and-computer-game-cpp |  |  | ✅ |  | ✅ |  |  |
 | cpp | codecontests-50-b-choosing-symbol-pairs-cpp |  |  | ✅ |  | ✅ |  |  |
-| csharp | codecontests-1010-e-store-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1019-e-raining-season-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1023-g-pisces-csharp |  |  |  |  |  |  |  |
-| csharp | codecontests-1036-g-sources-and-sinks-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1037-g-a-game-on-strings-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1054-g-new-road-network-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1054-h-epic-convolution-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1081-h-palindromic-magic-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1103-d-professional-layer-csharp |  |  |  |  |  |  |  |
-| csharp | codecontests-1119-f-niyaz-and-small-degrees-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1129-d-isolation-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1137-e-train-car-selection-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1142-d-foreigner-csharp |  |  | ✅ |  |  |  |  |
+| csharp | codecontests-1010-e-store-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1019-e-raining-season-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1023-g-pisces-csharp |  |  |  |  | ✅ |  |  |
+| csharp | codecontests-1036-g-sources-and-sinks-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1037-g-a-game-on-strings-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1054-g-new-road-network-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1054-h-epic-convolution-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1081-h-palindromic-magic-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1103-d-professional-layer-csharp |  |  |  |  | ✅ |  |  |
+| csharp | codecontests-1119-f-niyaz-and-small-degrees-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1129-d-isolation-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1137-e-train-car-selection-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1142-d-foreigner-csharp |  |  | ✅ |  | ✅ |  |  |
 | csharp | codecontests-1149-b-three-religions-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1149-d-abandoning-roads-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1182-f-maximum-sine-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1197-f-coloring-game-csharp |  |  |  |  |  |  |  |
+| csharp | codecontests-1149-d-abandoning-roads-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1182-f-maximum-sine-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1197-f-coloring-game-csharp |  |  |  |  | ✅ |  |  |
 | csharp | codecontests-1202-f-you-are-given-some-letters-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1210-g-mateusz-and-escape-room-csharp |  |  |  |  |  |  |  |
-| csharp | codecontests-1221-g-graph-and-numbers-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1238-g-adilbek-and-the-watering-system-csharp |  |  |  |  |  |  |  |
-| csharp | codecontests-1279-f-new-year-and-handle-change-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1307-f-cow-and-vacation-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1313-e-concatenation-with-intersection-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1326-f2-wise-men-hard-version-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1334-g-substring-search-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1361-e-james-and-the-chase-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1366-f-jog-around-the-graph-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1366-g-construct-the-string-csharp |  |  |  |  |  |  |  |
-| csharp | codecontests-1371-f-raging-thunder-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1379-f2-chess-strikes-back-hard-version-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1392-i-kevin-and-grid-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1425-c-captain-of-knights-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1439-e-cheat-and-win-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1453-f-even-harder-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1455-f-string-and-operations-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1455-g-forbidden-value-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1458-d-flip-and-reverse-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1464-f-my-beautiful-madness-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1470-e-strange-permutation-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1508-f-optimal-encoding-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codecontests-1519-f-chests-and-keys-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codenet-p00018-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codenet-p00357-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codenet-p00378-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codenet-p00387-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codenet-p00590-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codenet-p00591-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codenet-p00603-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codenet-p00637-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codenet-p00740-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codenet-p01093-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codenet-p01094-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codenet-p01101-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codenet-p01109-csharp |  |  | ✅ |  |  |  |  |
-| csharp | codenet-p01880-csharp |  |  | ✅ |  |  |  |  |
-| gdscript | codecontests-1010-e-store-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | codecontests-1019-e-raining-season-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | codecontests-1023-g-pisces-gdscript |  |  |  |  |  |  |  |
-| gdscript | codecontests-1036-g-sources-and-sinks-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | codecontests-1037-g-a-game-on-strings-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | codecontests-1054-g-new-road-network-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | codecontests-1054-h-epic-convolution-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | codecontests-1056-h-detect-robots-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | codecontests-1081-h-palindromic-magic-gdscript |  |  |  |  |  |  |  |
-| gdscript | codecontests-1091-a-new-year-and-the-christmas-ornament-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | codecontests-1103-d-professional-layer-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | codecontests-1114-a-got-any-grapes-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | codecontests-1119-f-niyaz-and-small-degrees-gdscript |  |  | ✅ |  |  |  |  |
+| csharp | codecontests-1210-g-mateusz-and-escape-room-csharp |  |  |  |  | ✅ |  |  |
+| csharp | codecontests-1221-g-graph-and-numbers-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1238-g-adilbek-and-the-watering-system-csharp |  |  |  |  | ✅ |  |  |
+| csharp | codecontests-1279-f-new-year-and-handle-change-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1307-f-cow-and-vacation-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1313-e-concatenation-with-intersection-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1326-f2-wise-men-hard-version-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1334-g-substring-search-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1361-e-james-and-the-chase-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1366-f-jog-around-the-graph-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1366-g-construct-the-string-csharp |  |  |  |  | ✅ |  |  |
+| csharp | codecontests-1371-f-raging-thunder-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1379-f2-chess-strikes-back-hard-version-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1392-i-kevin-and-grid-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1425-c-captain-of-knights-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1439-e-cheat-and-win-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1453-f-even-harder-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1455-f-string-and-operations-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1455-g-forbidden-value-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1458-d-flip-and-reverse-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1464-f-my-beautiful-madness-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1470-e-strange-permutation-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1508-f-optimal-encoding-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1519-f-chests-and-keys-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codenet-p00018-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codenet-p00357-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codenet-p00378-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codenet-p00387-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codenet-p00590-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codenet-p00591-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codenet-p00603-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codenet-p00637-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codenet-p00740-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codenet-p01093-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codenet-p01094-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codenet-p01101-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codenet-p01109-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codenet-p01880-csharp |  |  | ✅ |  | ✅ |  |  |
+| gdscript | codecontests-1010-e-store-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | codecontests-1019-e-raining-season-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | codecontests-1023-g-pisces-gdscript |  |  |  |  | ✅ |  |  |
+| gdscript | codecontests-1036-g-sources-and-sinks-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | codecontests-1037-g-a-game-on-strings-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | codecontests-1054-g-new-road-network-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | codecontests-1054-h-epic-convolution-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | codecontests-1056-h-detect-robots-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | codecontests-1081-h-palindromic-magic-gdscript |  |  |  |  | ✅ |  |  |
+| gdscript | codecontests-1091-a-new-year-and-the-christmas-ornament-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | codecontests-1103-d-professional-layer-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | codecontests-1114-a-got-any-grapes-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | codecontests-1119-f-niyaz-and-small-degrees-gdscript |  |  | ✅ |  | ✅ |  |  |
 | gdscript | codecontests-1129-d-isolation-gdscript |  |  | ✅ |  |  |  |  |
 | gdscript | codecontests-1131-a-sea-battle-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | codecontests-1137-e-train-car-selection-gdscript |  |  |  |  |  |  |  |
-| gdscript | codecontests-1142-d-foreigner-gdscript |  |  | ✅ |  |  |  |  |
+| gdscript | codecontests-1137-e-train-car-selection-gdscript |  |  |  |  | ✅ |  |  |
+| gdscript | codecontests-1142-d-foreigner-gdscript |  |  | ✅ |  | ✅ |  |  |
 | gdscript | codecontests-1149-d-abandoning-roads-gdscript |  |  |  |  |  |  |  |
-| gdscript | codecontests-1172-e-nauuo-and-odt-gdscript |  |  |  |  |  |  |  |
-| gdscript | codecontests-1182-f-maximum-sine-gdscript |  |  | ✅ |  |  |  |  |
+| gdscript | codecontests-1172-e-nauuo-and-odt-gdscript |  |  |  |  | ✅ |  |  |
+| gdscript | codecontests-1182-f-maximum-sine-gdscript |  |  | ✅ |  | ✅ |  |  |
 | gdscript | codecontests-1197-f-coloring-game-gdscript |  |  |  |  |  |  |  |
 | gdscript | codecontests-1202-f-you-are-given-some-letters-gdscript |  |  | ✅ |  |  |  |  |
 | gdscript | codecontests-1208-h-red-blue-tree-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | codecontests-1210-g-mateusz-and-escape-room-gdscript |  |  | ✅ |  |  |  |  |
+| gdscript | codecontests-1210-g-mateusz-and-escape-room-gdscript |  |  | ✅ |  | ✅ |  |  |
 | gdscript | codecontests-1221-g-graph-and-numbers-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | codecontests-1279-f-new-year-and-handle-change-gdscript |  |  |  |  |  |  |  |
+| gdscript | codecontests-1279-f-new-year-and-handle-change-gdscript |  |  |  |  | ✅ |  |  |
 | gdscript | codecontests-13-e-holes-gdscript |  |  | ✅ |  |  |  |  |
 | gdscript | codecontests-1353-f-decreasing-heights-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | codecontests-1371-f-raging-thunder-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | codecontests-1515-g-phoenix-and-odometers-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | codecontests-1525-a-potion-making-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | codecontests-474-d-flowers-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | codecontests-476-a-dreamoon-and-stairs-gdscript |  |  | ✅ |  |  |  |  |
+| gdscript | codecontests-1371-f-raging-thunder-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | codecontests-1515-g-phoenix-and-odometers-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | codecontests-1525-a-potion-making-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | codecontests-474-d-flowers-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | codecontests-476-a-dreamoon-and-stairs-gdscript |  |  | ✅ |  | ✅ |  |  |
 | gdscript | codecontests-479-a-expression-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | codecontests-50-a-domino-piling-gdscript |  |  | ✅ |  |  |  |  |
+| gdscript | codecontests-50-a-domino-piling-gdscript |  |  | ✅ |  | ✅ |  |  |
 | gdscript | codecontests-610-a-pasha-and-stick-gdscript |  |  | ✅ |  |  |  |  |
 | gdscript | codecontests-617-a-elephant-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | codecontests-799-a-carrot-cakes-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | codecontests-988-f-rain-and-umbrellas-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | codecontests-990-a-commentary-boxes-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | exercism-knapsack-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | humaneval-26-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | humaneval-35-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | humaneval-52-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | humaneval-73-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | mbpp-139-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | mbpp-292-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | mbpp-311-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | mbpp-388-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | mbpp-420-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | mbpp-432-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | mbpp-477-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | mbpp-557-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | mbpp-586-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | mbpp-606-gdscript |  |  | ✅ |  |  |  |  |
-| gdscript | mbpp-614-gdscript |  |  | ✅ |  |  |  |  |
+| gdscript | codecontests-799-a-carrot-cakes-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | codecontests-988-f-rain-and-umbrellas-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | codecontests-990-a-commentary-boxes-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | exercism-knapsack-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | humaneval-26-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | humaneval-35-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | humaneval-52-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | humaneval-73-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | mbpp-139-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | mbpp-292-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | mbpp-311-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | mbpp-388-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | mbpp-420-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | mbpp-432-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | mbpp-477-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | mbpp-557-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | mbpp-586-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | mbpp-606-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | mbpp-614-gdscript |  |  | ✅ |  | ✅ |  |  |
 | go | bapc-2021-lopsidedlineup-go | ✅ |  | ✅ |  |  |  |  |
 | go | codecontests-1114-a-got-any-grapes-go | ✅ |  | ✅ |  |  |  |  |
-| go | codecontests-1149-d-abandoning-roads-go |  |  | ✅ |  |  |  |  |
+| go | codecontests-1149-d-abandoning-roads-go |  |  | ✅ |  | ✅ |  |  |
 | go | codecontests-1202-f-you-are-given-some-letters-go |  |  | ✅ |  |  |  |  |
 | go | codecontests-13-e-holes-go |  |  | ✅ |  |  |  |  |
-| go | codecontests-1313-e-concatenation-with-intersection-go |  |  | ✅ |  |  |  |  |
-| go | codecontests-1371-f-raging-thunder-go |  |  | ✅ |  |  |  |  |
-| go | codecontests-1389-c-good-string-go |  |  | ✅ |  |  |  |  |
-| go | codecontests-1562-a-the-miracle-and-the-sleeper-go |  |  | ✅ |  |  |  |  |
-| go | codecontests-21-c-stripe-2-go |  |  | ✅ |  |  |  |  |
-| go | codecontests-230-c-shifts-go |  |  | ✅ |  |  |  |  |
-| go | codecontests-448-d-multiplication-table-go |  |  | ✅ |  |  |  |  |
-| go | codecontests-474-d-flowers-go |  |  | ✅ |  |  |  |  |
+| go | codecontests-1313-e-concatenation-with-intersection-go |  |  | ✅ |  | ✅ |  |  |
+| go | codecontests-1371-f-raging-thunder-go |  |  | ✅ |  | ✅ |  |  |
+| go | codecontests-1389-c-good-string-go |  |  | ✅ |  | ✅ |  |  |
+| go | codecontests-1562-a-the-miracle-and-the-sleeper-go |  |  | ✅ |  | ✅ |  |  |
+| go | codecontests-21-c-stripe-2-go |  |  | ✅ |  | ✅ |  |  |
+| go | codecontests-230-c-shifts-go |  |  | ✅ |  | ✅ |  |  |
+| go | codecontests-448-d-multiplication-table-go |  |  | ✅ |  | ✅ |  |  |
+| go | codecontests-474-d-flowers-go |  |  | ✅ |  | ✅ |  |  |
 | go | codecontests-50-a-domino-piling-go |  |  | ✅ |  |  |  |  |
 | go | codecontests-610-a-pasha-and-stick-go |  |  | ✅ |  |  |  |  |
 | go | codenet-p00017-go |  |  | ✅ |  |  |  |  |
@@ -1606,7 +1606,7 @@ Tables follow the [card catalog at 6c8a8981](https://github.com/robotgamedevelop
 | moo | codecontests-1464-f-my-beautiful-madness-moo |  |  |  |  |  |  |  |
 | moo | codecontests-1470-e-strange-permutation-moo |  |  | ✅ |  |  |  |  |
 | moo | codecontests-1491-h-yuezheng-ling-and-dynamic-tree-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1508-f-optimal-encoding-moo |  |  |  |  |  |  |  |
+| moo | codecontests-1508-f-optimal-encoding-moo |  |  | ✅ |  |  |  |  |
 | moo | codecontests-1517-g-starry-night-camping-moo |  |  | ✅ |  |  |  |  |
 | moo | codecontests-1519-f-chests-and-keys-moo |  |  | ✅ |  |  |  |  |
 | moo | codecontests-1525-a-potion-making-moo |  |  | ✅ |  |  |  |  |
@@ -1627,7 +1627,7 @@ Tables follow the [card catalog at 6c8a8981](https://github.com/robotgamedevelop
 | odin | codecontests-1103-d-professional-layer-odin |  |  | ✅ |  |  |  |  |
 | odin | codecontests-1119-f-niyaz-and-small-degrees-odin |  |  | ✅ |  |  |  |  |
 | odin | codecontests-1129-d-isolation-odin |  |  | ✅ |  |  |  |  |
-| odin | codecontests-1137-e-train-car-selection-odin |  |  |  |  |  |  |  |
+| odin | codecontests-1137-e-train-car-selection-odin |  |  | ✅ |  |  |  |  |
 | odin | codecontests-1142-d-foreigner-odin |  |  | ✅ |  |  |  |  |
 | odin | codecontests-1149-b-three-religions-odin |  |  | ✅ |  |  |  |  |
 | odin | codecontests-1149-d-abandoning-roads-odin |  |  |  |  |  |  |  |
@@ -1635,7 +1635,7 @@ Tables follow the [card catalog at 6c8a8981](https://github.com/robotgamedevelop
 | odin | codecontests-1182-f-maximum-sine-odin |  |  | ✅ |  |  |  |  |
 | odin | codecontests-1197-f-coloring-game-odin |  |  | ✅ |  |  |  |  |
 | odin | codecontests-1210-g-mateusz-and-escape-room-odin |  |  |  |  |  |  |  |
-| odin | codecontests-1221-g-graph-and-numbers-odin |  |  |  |  |  |  |  |
+| odin | codecontests-1221-g-graph-and-numbers-odin |  |  | ✅ |  |  |  |  |
 | odin | codecontests-1238-g-adilbek-and-the-watering-system-odin |  |  | ✅ |  |  |  |  |
 | odin | codecontests-1279-f-new-year-and-handle-change-odin |  |  |  |  |  |  |  |
 | odin | codecontests-1307-f-cow-and-vacation-odin |  |  | ✅ |  |  |  |  |
@@ -1897,7 +1897,7 @@ Tables follow the [card catalog at 6c8a8981](https://github.com/robotgamedevelop
 | zig | codecontests-1037-g-a-game-on-strings-zig |  |  | ✅ |  |  |  |  |
 | zig | codecontests-1056-h-detect-robots-zig |  |  | ✅ |  |  |  |  |
 | zig | codecontests-1081-h-palindromic-magic-zig |  |  |  |  |  |  |  |
-| zig | codecontests-1103-d-professional-layer-zig |  |  |  |  |  |  |  |
+| zig | codecontests-1103-d-professional-layer-zig |  |  | ✅ |  |  |  |  |
 | zig | codecontests-1108-f-mst-unification-zig |  |  | ✅ |  |  |  |  |
 | zig | codecontests-1129-d-isolation-zig |  |  | ✅ |  |  |  |  |
 | zig | codecontests-1131-a-sea-battle-zig | ✅ |  | ✅ |  |  |  |  |
@@ -1918,7 +1918,7 @@ Tables follow the [card catalog at 6c8a8981](https://github.com/robotgamedevelop
 | zig | codecontests-1326-f2-wise-men-hard-version-zig |  |  | ✅ |  |  |  |  |
 | zig | codecontests-1334-g-substring-search-zig |  |  |  |  |  |  |  |
 | zig | codecontests-1361-e-james-and-the-chase-zig |  |  |  |  |  |  |  |
-| zig | codecontests-1366-f-jog-around-the-graph-zig |  |  |  |  |  |  |  |
+| zig | codecontests-1366-f-jog-around-the-graph-zig |  |  | ✅ |  |  |  |  |
 | zig | codecontests-1366-g-construct-the-string-zig |  |  |  |  |  |  |  |
 | zig | codecontests-1371-f-raging-thunder-zig |  |  | ✅ |  |  |  |  |
 | zig | codecontests-1379-f2-chess-strikes-back-hard-version-zig |  |  | ✅ |  |  |  |  |
@@ -1933,7 +1933,7 @@ Tables follow the [card catalog at 6c8a8981](https://github.com/robotgamedevelop
 | zig | codecontests-1464-f-my-beautiful-madness-zig |  |  | ✅ |  |  |  |  |
 | zig | codecontests-1470-e-strange-permutation-zig |  |  | ✅ |  |  |  |  |
 | zig | codecontests-1491-h-yuezheng-ling-and-dynamic-tree-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1508-f-optimal-encoding-zig |  |  |  |  |  |  |  |
+| zig | codecontests-1508-f-optimal-encoding-zig |  |  | ✅ |  |  |  |  |
 | zig | codecontests-1517-g-starry-night-camping-zig |  |  | ✅ |  |  |  |  |
 | zig | codecontests-1519-f-chests-and-keys-zig |  |  | ✅ |  |  |  |  |
 | zig | codecontests-1525-e-assimilation-iv-zig |  |  | ✅ |  |  |  |  |
@@ -1956,7 +1956,7 @@ Tables follow the [card catalog at 6c8a8981](https://github.com/robotgamedevelop
 | c | mbpp-432-c |  | ✅ |  |  |  |  |  |
 | cpp | bapc-2020-c-cpp |  | ❌ |  |  |  |  | ✅ |
 | cpp | codecontests-1260-d-a-game-with-traps-cpp |  | ❌ |  |  |  |  | ✅ |
-| csharp | codecontests-1056-h-detect-robots-csharp |  | ❌ |  |  |  |  |  |
+| csharp | codecontests-1056-h-detect-robots-csharp |  | ❌ |  |  |  |  | ✅ |
 | csharp | codecontests-230-c-shifts-csharp |  | ✅ |  |  |  |  |  |
 | goose | codecontests-1019-e-raining-season-goose |  | ❌ |  |  |  |  |  |
 | goose | codecontests-1081-h-palindromic-magic-goose |  | ❌ |  |  |  |  |  |
