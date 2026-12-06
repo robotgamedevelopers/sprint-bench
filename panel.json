@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "14537b7050d9955b79474cc0a72ff719f5adb518551bec14062dbba8d16226a7",
+ "digest": "667eb5076b3b5788f50387576460a1c7b8c0cc2fd3d9833c5ae1525ba369fda5",
  "version": "tier500",
  "scoring_sha256": "28407590591e3ae69ba55a7aed36f1a7a6252743f37de9a5dab0173d20f34897",
  "cards": [
@@ -7679,6 +7679,19 @@
    "cases_sha256": "bc4e524ad81ab4245ef1a337a418ef641bf2958198a4d903360f7df93f783e85",
    "pinned_cases_sha256": "bc4e524ad81ab4245ef1a337a418ef641bf2958198a4d903360f7df93f783e85",
    "base_files_sha256": "e075b1b83b5f2dee0ddaa60ebc1e9070d29a82bae7adb763ba9b8570bdc0ae3d",
+   "owned": "main.scala",
+   "family": "corpus",
+   "catalog": "frontier"
+  },
+  {
+   "card": "corpus/scala/codecontests-1572-c-paint-scala",
+   "slot": "codecontests-1572-c-paint-scala",
+   "base": "a07c740d45d6b947ce1a5487f4e716a62d9b775d",
+   "revision": 1,
+   "brief_sha256": "e94690b94d6fd033e1cfad6b3d30f47fefa89110c549b20b751c9bf89ab9e7fb",
+   "cases_sha256": "969731ee2c43cdd452921342c1d3f87a8a97ffead36f56ab614339e5f8e06747",
+   "pinned_cases_sha256": "969731ee2c43cdd452921342c1d3f87a8a97ffead36f56ab614339e5f8e06747",
+   "base_files_sha256": "26dc5e33332c3093e1f63a7c1cf8e54df3ea0d925b44312d5f2f656bfcea64ef",
    "owned": "main.scala",
    "family": "corpus",
    "catalog": "frontier"
