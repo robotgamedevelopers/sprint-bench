@@ -4,6 +4,21 @@ Proven trial cards and scoring for testing coding work. This is the full
 guide; the top-level [README](../README.md) is the short version.
 
 
+## Get the cards
+
+Open a task's Markdown file in its tier folder to read the brief. To try one Flash card against your model, set your endpoint and model name and run:
+
+```sh
+./bench --tier flash --limit 1 --api openai --base-url "$MODEL_ENDPOINT" --model "$MODEL_NAME"
+```
+
+Use `--tier pro` for Pro. Omit `--limit` to run the whole tier and set `--width` to the number of cards to run in parallel. Full scoring requires Linux, the language toolchain and, for corpus cards, the matching private held-back tests.
+
+The tier folders hold candidates while we measure their difficulty. For Flash, Inky, DeepSeek v4.1, Haiku, Luna and Hydrogen must each solve every card promptly on an independent attempt. Pro requires a genuine Inky miss and passes from at least four of DeepSeek v4.1, Haiku, Luna, Hydrogen, Terra and Sonnet under comparable conditions. A broken grader or an interrupted run leaves the result open.
+
+Heavy, Frontier and Beyond are judged across a set of independently solvable cards. DeepSeek should miss some Heavy cards, Opus 5.5 or Sol should miss some Frontier cards, and Fable 5.2 or Astra 6.2 should miss some Beyond cards.
+
+
 A public benchmark of small, self-contained implementation tasks ("cards")
 for coding agents and models. Each card has a task brief, a pinned starter tree, a public gate, and a referee
 that scores a solution against fixed cases. Tasks include corpus problems,
@@ -27,11 +42,11 @@ width, keeping the work in the cards rather than in any model's
 context, and reviews every result before it merges.
 
 sprint-bench is that same unit of work, published with its scoring:
-the cards in the five difficulty directories carry reviewed assignments. Use `--tier` to run a panel and `--legacy-100` for the original version 0.1.0 roster.
+each tier directory contains the briefs and starter files for that panel.
 
 ## Difficulty tiers and routing
 
-Flash, Pro, Heavy, Frontier and Beyond are separate 100-place panels. The default is Flash. `--extra` selects verified surplus and `--incoming` selects candidates. Each report names its selected catalog. Version 0.1.0 comparisons use the release tag or its pinned task roster as described in the main README.
+Flash is the default. `--extra` selects qualified surplus and `--incoming` selects cards awaiting qualification. To repeat a historical run, `--legacy-100` selects the [v0.1.0 roster](../panels/v0.1.0.json) and `--legacy-500` selects the [original five-tier roster](../panels/five-tier-500.json), both with the current scorer.
 
 `python3 scoring/route.py ROUTING.tsv --balance-qualified` applies a complete approved table, with columns `card`, `language`, `directory` and `brief_sha256`. The five difficulty names and `extra` are valid destinations. New approved cards that exceed their tier's language quota go into `extra/`. Add `--check` to inspect the planned moves. After applying a table, run `python3 scoring/panel.py write VERSION` and `python3 scoring/panel.py check`.
 
