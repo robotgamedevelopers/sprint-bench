@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-inky-first-flash-deadlines",
- "digest": "9aeb365d9b6a4671452c59133833275b2642938ca5d182cda376a1da80f1ef93",
+ "digest": "b158503246696a72acefde0a9e717e663e1152ad5a7877b755ec09d40d13deb0",
  "version": "inky-first-flash-deadlines",
  "scoring_sha256": "db227b4ed603a0948ba5c4f0c0955045dd2f1b54607f1d298379cae126c81bd8",
  "cards": [
@@ -5913,7 +5913,7 @@
    "base_files_sha256": "ac7624e81eb774e8bc90400d321a68b8dd52bc2c11f902edeee4e692493bc7fd",
    "owned": "main.go",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/go2/bapc-2022-bellevue-go",
@@ -5965,7 +5965,7 @@
    "base_files_sha256": "6b3f5afe78a2d789503b3bbab75237a4f2b494a01fa89baedb9867e387f7142c",
    "owned": "main.go",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/go2/codecontests-1131-a-sea-battle-go",
@@ -7213,7 +7213,7 @@
    "base_files_sha256": "aa4a1ede3b25185842e8482579c17d8fbcfd5793c3346250bf65d2b5310ebf99",
    "owned": "task623.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/go2/mbpp-644-go",
@@ -7226,7 +7226,7 @@
    "base_files_sha256": "e0122a4367f098dcb3cdee095f6494f942ff57d1bf922c5be782fbed50a245a3",
    "owned": "task644.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/go2/mbpp-71-go",
@@ -10710,7 +10710,7 @@
    "base_files_sha256": "ab7e86766cdd4edcdce29d281fe8e422016c9a387dff014cf6a1dc1bb0b20cc8",
    "owned": "main.js",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/js2/codecontests-1538-f-interesting-function-js",
@@ -11750,7 +11750,7 @@
    "base_files_sha256": "9166d78bc2fa3bdf5031ad0eeada6122984ed9f5a5a3ed432d8400a573d24ab1",
    "owned": "solution.js",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/js2/mbpp-614-js",
@@ -11984,7 +11984,7 @@
    "base_files_sha256": "662c654a756f48543f1ca8a8231822e01744d486f8c064d1dd953bf328b4a196",
    "owned": "main.kt",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/kotlin/codecontests-1010-e-store-kotlin",
@@ -12270,7 +12270,7 @@
    "base_files_sha256": "db94b184eaf599af373cad7db293696561f5ac84caf05f70beabc189d0cda80a",
    "owned": "main.kt",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/kotlin/codecontests-1221-g-graph-and-numbers-kotlin",
@@ -13102,7 +13102,7 @@
    "base_files_sha256": "25520d34269f4c8e7dd16b2c7e4a01863968d5b1aad7634d707c262338af462a",
    "owned": "Solution.kt",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/kotlin/mbpp-414-kotlin",
@@ -13219,7 +13219,7 @@
    "base_files_sha256": "6ab45c37feedaaa2ea5a3174856487ff123a6a459321a468544e14bf6bea8b91",
    "owned": "Solution.kt",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/kotlin/mbpp-614-kotlin",

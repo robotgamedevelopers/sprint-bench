@@ -9,7 +9,7 @@ base_files_sha256: ac7624e81eb774e8bc90400d321a68b8dd52bc2c11f902edeee4e692493bc
 cases_sha256: d27de519796269952895525e4bf638dc26238f492744859239322e3b0097dc00
 owned: main.go
 licence: CC-BY-SA-4.0
-notice: extra/flash/corpus/go2/bapc-2021-lopsidedlineup-go.base/NOTICE.md
+notice: extra/pro/corpus/go2/bapc-2021-lopsidedlineup-go.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.go

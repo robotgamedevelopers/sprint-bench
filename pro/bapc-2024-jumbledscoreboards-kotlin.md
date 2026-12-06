@@ -1,23 +1,3 @@
----
-family: corpus
-slot: bapc-2024-jumbledscoreboards-kotlin
-language: kotlin
-corpus_language: kotlin
-revision: 1
-base: 6b87ebb4f2d47e441835435238b3a3987c086552
-base_files_sha256: 662c654a756f48543f1ca8a8231822e01744d486f8c064d1dd953bf328b4a196
-cases_sha256: ee1701abe8ba63ef14f739f1e17b0a665c81e118854340a4e15eda37cf42792f
-owned: main.kt
-licence: CC-BY-SA-4.0
-notice: extra/flash/corpus/kotlin/bapc-2024-jumbledscoreboards-kotlin.base/NOTICE.md
----
-tier: pro
-PATHS: main.kt
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=kotlin source=bapc/2024-jumbledscoreboards kind=spec-impl
-
 # Jumbled Scoreboards (Kotlin)
 
 ## The task
@@ -74,3 +54,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from BAPC `jumbledscoreboards` at `sha256:87dad` (CC-BY-SA-4.0, "Jumbled Scoreboards" by Lammert Westerdijk, BAPC 2024; rights holder: Lammert Westerdijk; licence CC-BY-SA-4.0 (problem.yaml license: 'cc by-sa')); see `NOTICE.md`.
+
+[Full card](../extra/pro/corpus/kotlin/bapc-2024-jumbledscoreboards-kotlin.md) · [Starter files](../extra/pro/corpus/kotlin/bapc-2024-jumbledscoreboards-kotlin.base/)

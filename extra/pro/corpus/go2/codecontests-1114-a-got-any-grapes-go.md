@@ -9,7 +9,7 @@ base_files_sha256: 6b3f5afe78a2d789503b3bbab75237a4f2b494a01fa89baedb9867e387f71
 cases_sha256: aaa6a4fc43e8a54d0ac75b39328a62d2b5fa16ef14de1f34dbeed486ff40a002
 owned: main.go
 licence: CC-BY-4.0
-notice: extra/flash/corpus/go2/codecontests-1114-a-got-any-grapes-go.base/NOTICE.md
+notice: extra/pro/corpus/go2/codecontests-1114-a-got-any-grapes-go.base/NOTICE.md
 ---
 tier: flash
 PATHS: main.go

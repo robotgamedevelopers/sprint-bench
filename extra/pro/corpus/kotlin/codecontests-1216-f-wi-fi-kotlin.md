@@ -9,7 +9,7 @@ base_files_sha256: db94b184eaf599af373cad7db293696561f5ac84caf05f70beabc189d0cda
 cases_sha256: 2ae3fd765fa2c1842f24f2b700d83ce945fc0bbf32f4cb0151aa7d8d8941953a
 owned: main.kt
 licence: CC-BY-4.0
-notice: extra/flash/corpus/kotlin/codecontests-1216-f-wi-fi-kotlin.base/NOTICE.md
+notice: extra/pro/corpus/kotlin/codecontests-1216-f-wi-fi-kotlin.base/NOTICE.md
 ---
 tier: heavy
 PATHS: main.kt

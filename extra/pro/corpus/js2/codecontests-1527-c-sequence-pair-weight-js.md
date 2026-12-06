@@ -9,7 +9,7 @@ base_files_sha256: ab7e86766cdd4edcdce29d281fe8e422016c9a387dff014cf6a1dc1bb0b20
 cases_sha256: 15f3aee3ea9b0d460e0dedee86915f79683eeff5f5527c9463d910aeb8e369e3
 owned: main.js
 licence: CC-BY-4.0
-notice: extra/flash/corpus/js2/codecontests-1527-c-sequence-pair-weight-js.base/NOTICE.md
+notice: extra/pro/corpus/js2/codecontests-1527-c-sequence-pair-weight-js.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.js

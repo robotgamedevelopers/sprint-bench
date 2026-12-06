@@ -9,7 +9,7 @@ base_files_sha256: aa4a1ede3b25185842e8482579c17d8fbcfd5793c3346250bf65d2b5310eb
 cases_sha256: 5328b8c547da31e8ca46670fd76a3268373f28e3f9926d0f4c19f3a9610dee9a
 owned: task623.go
 licence: Apache-2.0 AND CC-BY-4.0
-notice: extra/pro/corpus/go2/mbpp-623-go.base/NOTICE.md
+notice: extra/reserve/corpus/go2/mbpp-623-go.base/NOTICE.md
 ---
 tier: flash
 PATHS: task623.go
