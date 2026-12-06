@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "5cc08f50dd78f657b058bdccaecce30f02b106961964fdbca7c356ef7b54d46d",
+ "digest": "9a6454282b311ff486ff6aaeb3558454cba2abcb88c734248332ce4b4d233c70",
  "version": "flash-pro-candidates",
  "scoring_sha256": "2a991dd91864fd13cd410087f4c20d4bc1b98596f6afc2e6acfe95df6b7bd69b",
  "cards": [
@@ -16301,6 +16301,71 @@
    "owned": "main.rs",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/rust2/codenet-p00357-rust",
+   "slot": "codenet-p00357-rust",
+   "base": "094f7b3e9704df04b21f60ec4dedf00334b9985d",
+   "revision": 1,
+   "brief_sha256": "45fbb59603bd8599ed21fd5e2eb5a6b4c0cd2cb0b4950a394c434ca0c5db863a",
+   "cases_sha256": "d7e072f1363e4d3ffa2cacf9bc1c8a63f5ddba82594002340d50e0e2345e6a3c",
+   "pinned_cases_sha256": "d7e072f1363e4d3ffa2cacf9bc1c8a63f5ddba82594002340d50e0e2345e6a3c",
+   "base_files_sha256": "3251c5827e4b956a2519b90618a14a9cbfa45b082d045a8ea539c04ae844712f",
+   "owned": "main.rs",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/rust2/codenet-p00378-rust",
+   "slot": "codenet-p00378-rust",
+   "base": "398c5e1b008f8769386ec8a2a0d157beed5dd96a",
+   "revision": 1,
+   "brief_sha256": "53c40e6bfb07dcc0225c10a333ffbf67fd166b39272f1e2427f7ee6e49d4caac",
+   "cases_sha256": "1e746ce4139a2c291e6b70482fd0527fafe6561906aab39f45f89c9e14d9e61a",
+   "pinned_cases_sha256": "1e746ce4139a2c291e6b70482fd0527fafe6561906aab39f45f89c9e14d9e61a",
+   "base_files_sha256": "19a83de9af694fae0476aad63512b4a680ce34a580767b36d67e5fa4b3b0d130",
+   "owned": "main.rs",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/rust2/codenet-p00753-rust",
+   "slot": "codenet-p00753-rust",
+   "base": "2394d3e11414a57598a47f946ddf87a9eebf6512",
+   "revision": 1,
+   "brief_sha256": "66cde852d918baefda4b3188308bc4ddd597fb5d2b00aa23ca9527e082c8c708",
+   "cases_sha256": "851e4d298cf0ea33dbc5c281e5f152a23ba0973544b64ebc836082789389af9d",
+   "pinned_cases_sha256": "851e4d298cf0ea33dbc5c281e5f152a23ba0973544b64ebc836082789389af9d",
+   "base_files_sha256": "b9948706b3d32544bcacd620fd36fbed71c3cde3d8dd6d4ece3db3257d34cdf4",
+   "owned": "main.rs",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/rust2/codenet-p01093-rust",
+   "slot": "codenet-p01093-rust",
+   "base": "085e7614fab8e87a74cc4da32be8cd21cb669e92",
+   "revision": 1,
+   "brief_sha256": "e69c22a928168678b9e5230a4d007430759ce7a03196807f0bf6d4b742704efb",
+   "cases_sha256": "71fd07d486862b269edaf0f4a8d083dfeb560f53b0360f2d1ab36c7c99eb7685",
+   "pinned_cases_sha256": "71fd07d486862b269edaf0f4a8d083dfeb560f53b0360f2d1ab36c7c99eb7685",
+   "base_files_sha256": "b39cedd43ce7c8860bf17bca59e0f92875c573e27441fe429d0988bc4ffb4397",
+   "owned": "main.rs",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/rust2/codenet-p02260-rust",
+   "slot": "codenet-p02260-rust",
+   "base": "1df94933313f82a6ac319c43fd3a794395d9d84f",
+   "revision": 1,
+   "brief_sha256": "655d2fbd84a342847f520a0c5135ac77481550c4ef8ff264841718925bf08cd0",
+   "cases_sha256": "ee4cff13238805ecf993cdf23c7137f3a4efd5ff54e9fbe6650f42cd8789db77",
+   "pinned_cases_sha256": "ee4cff13238805ecf993cdf23c7137f3a4efd5ff54e9fbe6650f42cd8789db77",
+   "base_files_sha256": "5ae11f1773ca9c2559dccfe39ddac6ab713a8fb402c46bfac5f5d80010c59cdf",
+   "owned": "main.rs",
+   "family": "corpus",
+   "catalog": "pro"
   },
   {
    "card": "corpus/rust2/ex-basics-monitor-rush-rust",
