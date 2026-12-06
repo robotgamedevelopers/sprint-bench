@@ -1,0 +1,58 @@
+{
+ "canary": "sprint-corpus-3930cb67-41e5-4acf-977e-6da0dc74f37f",
+ "language": "zig",
+ "toolchain": [
+  {
+   "cmd": [
+    "zig",
+    "version"
+   ],
+   "pattern": "(\\d+\\.\\d+(?:\\.\\d+)?)",
+   "min": "0.17.1"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "zig",
+   "build-exe",
+   "main.zig",
+   "-O",
+   "ReleaseSafe",
+   "--cache-dir",
+   "tests/zig-cache",
+   "--global-cache-dir",
+   "tests/zig-global",
+   "-femit-bin=tests/main.bin"
+  ]
+ ],
+ "run": [
+  "tests/main.bin"
+ ],
+ "interface": {
+  "kind": "stdio",
+  "compare": "tokens_casefold",
+  "checker": null,
+  "limits": {
+   "time_ms": 3000,
+   "memory_mb": 256
+  }
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "stdin": "6 8\nabdabc\n+ 1 a\n+ 1 d\n+ 2 b\n+ 2 c\n+ 3 a\n+ 3 b\n+ 1 c\n- 2\n",
+   "expected": {
+    "stdout": "YES\nYES\nYES\nYES\nYES\nYES\nNO\nYES\n"
+   }
+  },
+  {
+   "id": "p002",
+   "stdin": "6 8\nabbaab\n+ 1 a\n+ 2 a\n+ 3 a\n+ 1 b\n+ 2 b\n+ 3 b\n- 1\n+ 2 z\n",
+   "expected": {
+    "stdout": "YES\nYES\nYES\nYES\nYES\nNO\nYES\nNO\n"
+   }
+  }
+ ],
+ "time_factor": 1.0
+}

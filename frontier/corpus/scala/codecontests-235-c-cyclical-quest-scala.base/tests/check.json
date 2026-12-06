@@ -1,0 +1,65 @@
+{
+ "canary": "sprint-corpus-1422900c-e34f-41ed-911a-0973de94ce8c",
+ "language": "scala",
+ "toolchain": [
+  {
+   "cmd": [
+    "scala-cli",
+    "version"
+   ],
+   "pattern": "(\\d+\\.\\d+(?:\\.\\d+)?)",
+   "min": "1.19"
+  }
+ ],
+ "env": {
+  "COURSIER_MODE": "offline"
+ },
+ "build": [
+  [
+   "scala-cli",
+   "--power",
+   "package",
+   "--server=false",
+   "--offline",
+   "-S",
+   "3.10.1",
+   "--assembly",
+   "-f",
+   "-o",
+   "tests/main.jar",
+   "main.scala"
+  ]
+ ],
+ "run": [
+  "java",
+  "-Xss64m",
+  "-jar",
+  "tests/main.jar"
+ ],
+ "interface": {
+  "kind": "stdio",
+  "compare": "tokens",
+  "checker": null,
+  "limits": {
+   "time_ms": 3000,
+   "memory_mb": 512
+  }
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "stdin": "baabaabaaa\n5\na\nba\nbaa\naabaa\naaba\n",
+   "expected": {
+    "stdout": "7\n5\n7\n3\n5\n"
+   }
+  },
+  {
+   "id": "p002",
+   "stdin": "aabbaa\n3\naa\naabb\nabba\n",
+   "expected": {
+    "stdout": "2\n3\n3\n"
+   }
+  }
+ ],
+ "time_factor": 3.0
+}

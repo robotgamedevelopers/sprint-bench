@@ -1,0 +1,3 @@
+# canary: sprint-corpus-b9652e6e-41a1-4212-9dcf-422b22b1ebc8
+tests/*.bin
+__pycache__/

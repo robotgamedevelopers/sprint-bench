@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "b7b8459dc39730da722cd326404b000033985e571ba54a9c75dec78471d30639",
+ "digest": "b4786e2e98646fca674c5c28588e15573d8731632c511c08178910cf28db243b",
  "version": "tier500",
  "scoring_sha256": "b2b0b3dc42f5ba4a409759f7c795de8b518ba309b20f521df0df95b4b1514997",
  "cards": [
@@ -2588,6 +2588,19 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/kotlin/codecontests-235-c-cyclical-quest-kotlin",
+   "slot": "codecontests-235-c-cyclical-quest-kotlin",
+   "base": "c74e5d31933b8b24f513e7fb77a61f0a6f89029b",
+   "revision": 1,
+   "brief_sha256": "5c454d3136a8f8ca1bd02844fc1b80215f958b66e2ebda776dbe20cdd7f0dc03",
+   "cases_sha256": "d1bb3ab381f03079b4da3216486012952be324b40a338049468dfe36b516e237",
+   "pinned_cases_sha256": "d1bb3ab381f03079b4da3216486012952be324b40a338049468dfe36b516e237",
+   "base_files_sha256": "0b011b13abfee19ce03a23f4c2cd42ec16de6c79939d03c49e2f272cba54bc14",
+   "owned": "main.kt",
+   "family": "corpus",
+   "catalog": "frontier"
+  },
+  {
    "card": "corpus/kotlin/codecontests-465-a-inc-arg-kotlin",
    "slot": "codecontests-465-a-inc-arg-kotlin",
    "base": "24e481fa4ec2cffb868fb8ffd14c1c1223f4e502",
@@ -3030,6 +3043,19 @@
    "catalog": "extra"
   },
   {
+   "card": "corpus/lua2/codecontests-1202-f-you-are-given-some-letters-lua",
+   "slot": "codecontests-1202-f-you-are-given-some-letters-lua",
+   "base": "4660ef52615aaa5c3df2a6a9651a5482f267aaa0",
+   "revision": 1,
+   "brief_sha256": "e42cafb346cf717b6dfd021a95bde6584787566a534ad9faf35ec85499cac8cd",
+   "cases_sha256": "3cb1ec17c11623523651fd4e022a3f84d31deceb81c44e609cfc18f4a993403a",
+   "pinned_cases_sha256": "3cb1ec17c11623523651fd4e022a3f84d31deceb81c44e609cfc18f4a993403a",
+   "base_files_sha256": "fd14a5d778ca9587b7b4bdc4863a72a5db9f0a473c196fe15f55dcd81f741860",
+   "owned": "main.lua",
+   "family": "corpus",
+   "catalog": "frontier"
+  },
+  {
    "card": "corpus/lua2/codecontests-1221-g-graph-and-numbers-lua",
    "slot": "codecontests-1221-g-graph-and-numbers-lua",
    "base": "1a3d0025b4dc16f21bea993bd05f61ca139a498f",
@@ -3327,6 +3353,19 @@
    "owned": "main.moo",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/moo2/codecontests-1202-f-you-are-given-some-letters-moo",
+   "slot": "codecontests-1202-f-you-are-given-some-letters-moo",
+   "base": "482b95c2a0131daf6e740ec3f4ac7c8a062e7b3f",
+   "revision": 1,
+   "brief_sha256": "1495e1419a4abcbeb27a633d665766532a2afd974823799b061474ff3b8e4b2c",
+   "cases_sha256": "53cb2cfadec86001d78e73d20ac9b0e7166a8138e00c0c6638ad8db207b7262e",
+   "pinned_cases_sha256": "53cb2cfadec86001d78e73d20ac9b0e7166a8138e00c0c6638ad8db207b7262e",
+   "base_files_sha256": "8c502a6a3c796d6d07478f35edb9462e898dea5d7a3b6498e606fac97a5adaa4",
+   "owned": "main.moo",
+   "family": "corpus",
+   "catalog": "frontier"
   },
   {
    "card": "corpus/moo2/codecontests-1221-g-graph-and-numbers-moo",
@@ -4915,6 +4954,19 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/scala/codecontests-235-c-cyclical-quest-scala",
+   "slot": "codecontests-235-c-cyclical-quest-scala",
+   "base": "8f17be27cc379e17a0f74fd3168cda96c0761246",
+   "revision": 1,
+   "brief_sha256": "625a15a9ffcc2916ae8ff2e448dd5b4d81fbadcd0105932a74674d97a398f5c0",
+   "cases_sha256": "30ae42e63ff615a615da9031efa6c7e266ee4648de949e40296d77c71c6540cd",
+   "pinned_cases_sha256": "30ae42e63ff615a615da9031efa6c7e266ee4648de949e40296d77c71c6540cd",
+   "base_files_sha256": "5d2fb61e8add73a23f52ca0c81df16661f4b27cc14fe2192dfdfc68cb41bb338",
+   "owned": "main.scala",
+   "family": "corpus",
+   "catalog": "frontier"
+  },
+  {
    "card": "corpus/scala/codecontests-465-a-inc-arg-scala",
    "slot": "codecontests-465-a-inc-arg-scala",
    "base": "a14d1528055696c748c82023ada4b5231187ac67",
@@ -5214,6 +5266,19 @@
    "catalog": "extra"
   },
   {
+   "card": "corpus/zig/codecontests-1149-b-three-religions-zig",
+   "slot": "codecontests-1149-b-three-religions-zig",
+   "base": "4d5d988a43aec2e6b10cda544d793020d878ce26",
+   "revision": 1,
+   "brief_sha256": "542a9320cb587c36ecb679ffbad77f65a847b653b147b64e9ca3685deecc6d76",
+   "cases_sha256": "29e1a90a933bd96e50a17996eabb6eb6b5b4b91db56eb1dc58ad31113537ecfb",
+   "pinned_cases_sha256": "29e1a90a933bd96e50a17996eabb6eb6b5b4b91db56eb1dc58ad31113537ecfb",
+   "base_files_sha256": "153ea4021beccbf73ece8f686e2d882676c4b2fb7dea82e9d51e39dcf98a3884",
+   "owned": "main.zig",
+   "family": "corpus",
+   "catalog": "heavy"
+  },
+  {
    "card": "corpus/zig/codecontests-1216-f-wi-fi-zig",
    "slot": "codecontests-1216-f-wi-fi-zig",
    "base": "15c3599d2e8b3994adc92dd562a456cc0df8f91d",
@@ -5240,6 +5305,19 @@
    "catalog": "heavy"
   },
   {
+   "card": "corpus/zig/codecontests-13-e-holes-zig",
+   "slot": "codecontests-13-e-holes-zig",
+   "base": "475e39a2397eb41b3a9c04cac7b68a12a8c76f92",
+   "revision": 1,
+   "brief_sha256": "37e2e07641354c75b78b6d873beba15b3ef012d232cc06362cbf3db9ed076a90",
+   "cases_sha256": "2b1ebc1b32d319446a7115399e93d3efe97704bc342939a91411f4c9d6764241",
+   "pinned_cases_sha256": "2b1ebc1b32d319446a7115399e93d3efe97704bc342939a91411f4c9d6764241",
+   "base_files_sha256": "b09a2138a6e048713ae28a4982696c7a8f91b2f754d827d3b95367b6ec42d2fc",
+   "owned": "main.zig",
+   "family": "corpus",
+   "catalog": "frontier"
+  },
+  {
    "card": "corpus/zig/codecontests-1463-a-dungeon-zig",
    "slot": "codecontests-1463-a-dungeon-zig",
    "base": "b8924818d01b66e915a6d256e0c2b18cdeeb133d",
@@ -5264,6 +5342,19 @@
    "owned": "main.zig",
    "family": "corpus",
    "catalog": "heavy"
+  },
+  {
+   "card": "corpus/zig/codecontests-1572-c-paint-zig",
+   "slot": "codecontests-1572-c-paint-zig",
+   "base": "a6f411572df824232789d31c3b5fd84c082a13cc",
+   "revision": 1,
+   "brief_sha256": "ff4f40951976569c2394a4d629195da812af95e7d0b987530e7c99bef2015871",
+   "cases_sha256": "65ebe93397a009f53713dbe460d3a72d3fc62d774ec0075b860d170aa7803400",
+   "pinned_cases_sha256": "65ebe93397a009f53713dbe460d3a72d3fc62d774ec0075b860d170aa7803400",
+   "base_files_sha256": "5709137656a2808a17b12340e752aeded33aacb7ba5c74fe78d97851e17253f9",
+   "owned": "main.zig",
+   "family": "corpus",
+   "catalog": "frontier"
   },
   {
    "card": "corpus/zig/codecontests-1619-b-squares-and-cubes-zig",
