@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "c2bac26186b57c25e9ff5d6311ddb784866e20d48dab6457737359052d15010d",
+ "digest": "3f6b3add664652f3c015e9676c0c7c5b623e9fd4d7e8bcd8f92f243d68e18a22",
  "version": "tier500",
  "scoring_sha256": "28407590591e3ae69ba55a7aed36f1a7a6252743f37de9a5dab0173d20f34897",
  "cards": [
@@ -8228,6 +8228,19 @@
    "owned": "main.zig",
    "family": "corpus",
    "catalog": "frontier"
+  },
+  {
+   "card": "corpus/zig/codecontests-1353-f-decreasing-heights-zig",
+   "slot": "codecontests-1353-f-decreasing-heights-zig",
+   "base": "4c3c0dad1ffd64a7b8c44b325d7991c5ec32194f",
+   "revision": 1,
+   "brief_sha256": "f1bc44e7ff36e30aaeba402ce5b2de6553e508f2718f4cbfa6ae410ca29f5bbd",
+   "cases_sha256": "dd3265f29090fed8748284636eef21ba1354bf2f1c55e56f0ad0078fea3959a5",
+   "pinned_cases_sha256": "dd3265f29090fed8748284636eef21ba1354bf2f1c55e56f0ad0078fea3959a5",
+   "base_files_sha256": "c17675668bb7526e11afaf125d3bd23f0b1c547d5d604e04a125e31f7fe34f93",
+   "owned": "main.zig",
+   "family": "corpus",
+   "catalog": "heavy"
   },
   {
    "card": "corpus/zig/codecontests-1389-c-good-string-zig",
