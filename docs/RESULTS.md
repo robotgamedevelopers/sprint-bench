@@ -10,7 +10,7 @@ Inky has verified **100/100** cards for the language-balanced Easy 100. Each has
 
 DeepSeek v4.1 Flash has run on **1,921/1,921** current Flash and Pro card revisions. The tables show the first attempt on each exact revision. Four Heavy cards passed their first DeepSeek attempt and failed a later run.
 
-Hydrogen has submitted **682/1,000** cards from the frozen Pro panel. The referee has confirmed **475 passes and 1 miss**. 206 submissions await a definitive grade. The submitting runner reported that the first 660 passed the public checks. It used the Antigravity harness with the Flash model setting.
+Hydrogen has submitted **682/1,000** cards from the frozen Pro panel. The referee has confirmed **679 passes and 3 misses**. 0 submissions await a definitive grade. The submitting runner reported that the first 660 passed the public checks. It used the Antigravity harness with the Flash model setting.
 
 Tables follow the [card catalog at b7bcc047](https://github.com/robotgamedevelopers/sprint-bench/tree/b7bcc047616effd55bc636520d3fd6a4189c84b1).
 
@@ -1409,7 +1409,7 @@ Tables follow the [card catalog at b7bcc047](https://github.com/robotgamedevelop
 | kotlin | codecontests-1037-g-a-game-on-strings-kotlin |  |  |  |  | ✅ |  |  |
 | kotlin | codecontests-1054-h-epic-convolution-kotlin |  |  | ✅ |  | ✅ |  |  |
 | kotlin | codecontests-1056-h-detect-robots-kotlin |  |  | ✅ |  | ✅ |  |  |
-| kotlin | codecontests-1081-h-palindromic-magic-kotlin |  |  | ✅ |  |  |  |  |
+| kotlin | codecontests-1081-h-palindromic-magic-kotlin |  |  | ✅ |  | ✅ |  |  |
 | kotlin | codecontests-1103-d-professional-layer-kotlin |  |  | ✅ |  | ✅ |  |  |
 | kotlin | codecontests-1108-f-mst-unification-kotlin |  |  | ✅ |  | ✅ |  |  |
 | kotlin | codecontests-1119-f-niyaz-and-small-degrees-kotlin |  |  | ✅ |  | ✅ |  |  |
@@ -1439,205 +1439,205 @@ Tables follow the [card catalog at b7bcc047](https://github.com/robotgamedevelop
 | kotlin | codecontests-1370-e-binary-subsequence-rotation-kotlin |  |  | ✅ |  | ✅ |  |  |
 | kotlin | codecontests-1371-f-raging-thunder-kotlin |  |  | ✅ |  | ✅ |  |  |
 | kotlin | codecontests-1379-f2-chess-strikes-back-hard-version-kotlin |  |  | ✅ |  | ✅ |  |  |
-| kotlin | codecontests-1392-i-kevin-and-grid-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | codecontests-578-d-lcs-again-kotlin |  |  | ✅ |  |  |  |  |
+| kotlin | codecontests-1392-i-kevin-and-grid-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | codecontests-578-d-lcs-again-kotlin |  |  | ✅ |  | ✅ |  |  |
 | kotlin | humaneval-108-kotlin |  |  | ✅ |  | ✅ |  |  |
-| kotlin | humaneval-115-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | humaneval-117-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | humaneval-126-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | humaneval-128-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | humaneval-131-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | humaneval-134-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | humaneval-140-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | humaneval-155-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | humaneval-157-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | humaneval-158-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | humaneval-26-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | humaneval-35-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | humaneval-43-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | humaneval-52-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | humaneval-82-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | mbpp-139-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | mbpp-292-kotlin |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1010-e-store-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1019-e-raining-season-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1023-g-pisces-lobster |  |  |  |  |  |  |  |
-| lobster | codecontests-1036-g-sources-and-sinks-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1037-g-a-game-on-strings-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1054-g-new-road-network-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1056-h-detect-robots-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1081-h-palindromic-magic-lobster |  |  |  |  |  |  |  |
-| lobster | codecontests-1103-d-professional-layer-lobster |  |  |  |  |  |  |  |
+| kotlin | humaneval-115-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | humaneval-117-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | humaneval-126-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | humaneval-128-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | humaneval-131-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | humaneval-134-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | humaneval-140-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | humaneval-155-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | humaneval-157-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | humaneval-158-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | humaneval-26-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | humaneval-35-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | humaneval-43-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | humaneval-52-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | humaneval-82-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | mbpp-139-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | mbpp-292-kotlin |  |  | ✅ |  | ✅ |  |  |
+| lobster | codecontests-1010-e-store-lobster |  |  | ✅ |  | ✅ |  |  |
+| lobster | codecontests-1019-e-raining-season-lobster |  |  | ✅ |  | ✅ |  |  |
+| lobster | codecontests-1023-g-pisces-lobster |  |  |  |  | ✅ |  |  |
+| lobster | codecontests-1036-g-sources-and-sinks-lobster |  |  | ✅ |  | ✅ |  |  |
+| lobster | codecontests-1037-g-a-game-on-strings-lobster |  |  | ✅ |  | ✅ |  |  |
+| lobster | codecontests-1054-g-new-road-network-lobster |  |  | ✅ |  | ✅ |  |  |
+| lobster | codecontests-1056-h-detect-robots-lobster |  |  | ✅ |  | ✅ |  |  |
+| lobster | codecontests-1081-h-palindromic-magic-lobster |  |  |  |  | ✅ |  |  |
+| lobster | codecontests-1103-d-professional-layer-lobster |  |  |  |  | ✅ |  |  |
 | lobster | codecontests-1108-f-mst-unification-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1119-f-niyaz-and-small-degrees-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1137-e-train-car-selection-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1149-d-abandoning-roads-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1172-e-nauuo-and-odt-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1182-f-maximum-sine-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1197-f-coloring-game-lobster |  |  | ✅ |  |  |  |  |
+| lobster | codecontests-1119-f-niyaz-and-small-degrees-lobster |  |  | ✅ |  | ✅ |  |  |
+| lobster | codecontests-1137-e-train-car-selection-lobster |  |  | ✅ |  | ✅ |  |  |
+| lobster | codecontests-1149-d-abandoning-roads-lobster |  |  | ✅ |  | ✅ |  |  |
+| lobster | codecontests-1172-e-nauuo-and-odt-lobster |  |  | ✅ |  | ✅ |  |  |
+| lobster | codecontests-1182-f-maximum-sine-lobster |  |  | ✅ |  | ✅ |  |  |
+| lobster | codecontests-1197-f-coloring-game-lobster |  |  | ✅ |  | ✅ |  |  |
 | lobster | codecontests-1202-f-you-are-given-some-letters-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1208-h-red-blue-tree-lobster |  |  |  |  |  |  |  |
-| lobster | codecontests-1210-g-mateusz-and-escape-room-lobster |  |  |  |  |  |  |  |
-| lobster | codecontests-1279-f-new-year-and-handle-change-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1307-f-cow-and-vacation-lobster |  |  |  |  |  |  |  |
-| lobster | codecontests-1313-e-concatenation-with-intersection-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1326-f2-wise-men-hard-version-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1334-g-substring-search-lobster |  |  |  |  |  |  |  |
-| lobster | codecontests-1361-e-james-and-the-chase-lobster |  |  |  |  |  |  |  |
-| lobster | codecontests-1366-f-jog-around-the-graph-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1366-g-construct-the-string-lobster |  |  |  |  |  |  |  |
-| lobster | codecontests-1371-f-raging-thunder-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1379-f2-chess-strikes-back-hard-version-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1425-c-captain-of-knights-lobster |  |  | ✅ |  |  |  |  |
+| lobster | codecontests-1208-h-red-blue-tree-lobster |  |  |  |  | ❌ |  |  |
+| lobster | codecontests-1210-g-mateusz-and-escape-room-lobster |  |  |  |  | ✅ |  |  |
+| lobster | codecontests-1279-f-new-year-and-handle-change-lobster |  |  | ✅ |  | ✅ |  |  |
+| lobster | codecontests-1307-f-cow-and-vacation-lobster |  |  |  |  | ✅ |  |  |
+| lobster | codecontests-1313-e-concatenation-with-intersection-lobster |  |  | ✅ |  | ✅ |  |  |
+| lobster | codecontests-1326-f2-wise-men-hard-version-lobster |  |  | ✅ |  | ✅ |  |  |
+| lobster | codecontests-1334-g-substring-search-lobster |  |  |  |  | ✅ |  |  |
+| lobster | codecontests-1361-e-james-and-the-chase-lobster |  |  |  |  | ✅ |  |  |
+| lobster | codecontests-1366-f-jog-around-the-graph-lobster |  |  | ✅ |  | ✅ |  |  |
+| lobster | codecontests-1366-g-construct-the-string-lobster |  |  |  |  | ✅ |  |  |
+| lobster | codecontests-1371-f-raging-thunder-lobster |  |  | ✅ |  | ✅ |  |  |
+| lobster | codecontests-1379-f2-chess-strikes-back-hard-version-lobster |  |  | ✅ |  | ✅ |  |  |
+| lobster | codecontests-1425-c-captain-of-knights-lobster |  |  | ✅ |  | ✅ |  |  |
 | lobster | codecontests-1433-g-reducing-delivery-cost-lobster | ❌ |  | ✅ |  |  |  |  |
-| lobster | codecontests-1439-e-cheat-and-win-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1455-f-string-and-operations-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1455-g-forbidden-value-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1458-d-flip-and-reverse-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1464-f-my-beautiful-madness-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1491-h-yuezheng-ling-and-dynamic-tree-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1517-g-starry-night-camping-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1519-f-chests-and-keys-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1562-a-the-miracle-and-the-sleeper-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-23-b-party-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-401-a-vanya-and-cards-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-677-a-vanya-and-fence-lobster |  |  | ✅ |  |  |  |  |
-| lobster | mbpp-388-lobster |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1010-e-store-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1019-e-raining-season-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1023-g-pisces-lua |  |  |  |  |  |  |  |
-| lua | codecontests-1036-g-sources-and-sinks-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1037-g-a-game-on-strings-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1054-g-new-road-network-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1054-h-epic-convolution-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1056-h-detect-robots-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1103-d-professional-layer-lua |  |  | ✅ |  |  |  |  |
+| lobster | codecontests-1439-e-cheat-and-win-lobster |  |  | ✅ |  | ✅ |  |  |
+| lobster | codecontests-1455-f-string-and-operations-lobster |  |  | ✅ |  | ✅ |  |  |
+| lobster | codecontests-1455-g-forbidden-value-lobster |  |  | ✅ |  | ✅ |  |  |
+| lobster | codecontests-1458-d-flip-and-reverse-lobster |  |  | ✅ |  | ✅ |  |  |
+| lobster | codecontests-1464-f-my-beautiful-madness-lobster |  |  | ✅ |  | ❌ |  |  |
+| lobster | codecontests-1491-h-yuezheng-ling-and-dynamic-tree-lobster |  |  | ✅ |  | ✅ |  |  |
+| lobster | codecontests-1517-g-starry-night-camping-lobster |  |  | ✅ |  | ✅ |  |  |
+| lobster | codecontests-1519-f-chests-and-keys-lobster |  |  | ✅ |  | ✅ |  |  |
+| lobster | codecontests-1562-a-the-miracle-and-the-sleeper-lobster |  |  | ✅ |  | ✅ |  |  |
+| lobster | codecontests-23-b-party-lobster |  |  | ✅ |  | ✅ |  |  |
+| lobster | codecontests-401-a-vanya-and-cards-lobster |  |  | ✅ |  | ✅ |  |  |
+| lobster | codecontests-677-a-vanya-and-fence-lobster |  |  | ✅ |  | ✅ |  |  |
+| lobster | mbpp-388-lobster |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1010-e-store-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1019-e-raining-season-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1023-g-pisces-lua |  |  |  |  | ✅ |  |  |
+| lua | codecontests-1036-g-sources-and-sinks-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1037-g-a-game-on-strings-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1054-g-new-road-network-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1054-h-epic-convolution-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1056-h-detect-robots-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1103-d-professional-layer-lua |  |  | ✅ |  | ✅ |  |  |
 | lua | codecontests-1108-f-mst-unification-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1119-f-niyaz-and-small-degrees-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1129-d-isolation-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1137-e-train-car-selection-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1142-d-foreigner-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1149-d-abandoning-roads-lua |  |  |  |  |  |  |  |
-| lua | codecontests-1172-e-nauuo-and-odt-lua |  |  |  |  |  |  |  |
-| lua | codecontests-1182-f-maximum-sine-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1197-f-coloring-game-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1208-h-red-blue-tree-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1210-g-mateusz-and-escape-room-lua |  |  |  |  |  |  |  |
-| lua | codecontests-1238-g-adilbek-and-the-watering-system-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1279-f-new-year-and-handle-change-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1307-f-cow-and-vacation-lua |  |  |  |  |  |  |  |
-| lua | codecontests-1313-e-concatenation-with-intersection-lua |  |  |  |  |  |  |  |
-| lua | codecontests-1326-f2-wise-men-hard-version-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1334-g-substring-search-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1361-e-james-and-the-chase-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1366-f-jog-around-the-graph-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1366-g-construct-the-string-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1371-f-raging-thunder-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1379-f2-chess-strikes-back-hard-version-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1392-a-omkar-and-password-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1392-i-kevin-and-grid-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1425-c-captain-of-knights-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1439-e-cheat-and-win-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1453-f-even-harder-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1455-f-string-and-operations-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1455-g-forbidden-value-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1458-d-flip-and-reverse-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1464-f-my-beautiful-madness-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1470-e-strange-permutation-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1491-h-yuezheng-ling-and-dynamic-tree-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1508-f-optimal-encoding-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1517-g-starry-night-camping-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1519-f-chests-and-keys-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1534-g-a-new-beginning-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1540-e-tasty-dishes-lua |  |  |  |  |  |  |  |
-| lua | codecontests-1553-g-common-divisor-graph-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1562-a-the-miracle-and-the-sleeper-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-1566-g-four-vertices-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-158-a-next-round-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-230-c-shifts-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-401-a-vanya-and-cards-lua |  |  | ✅ |  |  |  |  |
-| lua | codecontests-677-a-vanya-and-fence-lua |  |  | ✅ |  |  |  |  |
-| lua | humaneval-35-lua |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1010-e-store-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1019-e-raining-season-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1023-g-pisces-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1036-g-sources-and-sinks-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1037-g-a-game-on-strings-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1054-g-new-road-network-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1054-h-epic-convolution-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1056-h-detect-robots-moo |  |  | ❌ |  |  |  |  |
-| moo | codecontests-1081-h-palindromic-magic-moo |  |  |  |  |  |  |  |
-| moo | codecontests-1103-d-professional-layer-moo |  |  |  |  |  |  |  |
+| lua | codecontests-1119-f-niyaz-and-small-degrees-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1129-d-isolation-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1137-e-train-car-selection-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1142-d-foreigner-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1149-d-abandoning-roads-lua |  |  |  |  | ✅ |  |  |
+| lua | codecontests-1172-e-nauuo-and-odt-lua |  |  |  |  | ✅ |  |  |
+| lua | codecontests-1182-f-maximum-sine-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1197-f-coloring-game-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1208-h-red-blue-tree-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1210-g-mateusz-and-escape-room-lua |  |  |  |  | ✅ |  |  |
+| lua | codecontests-1238-g-adilbek-and-the-watering-system-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1279-f-new-year-and-handle-change-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1307-f-cow-and-vacation-lua |  |  |  |  | ✅ |  |  |
+| lua | codecontests-1313-e-concatenation-with-intersection-lua |  |  |  |  | ✅ |  |  |
+| lua | codecontests-1326-f2-wise-men-hard-version-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1334-g-substring-search-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1361-e-james-and-the-chase-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1366-f-jog-around-the-graph-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1366-g-construct-the-string-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1371-f-raging-thunder-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1379-f2-chess-strikes-back-hard-version-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1392-a-omkar-and-password-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1392-i-kevin-and-grid-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1425-c-captain-of-knights-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1439-e-cheat-and-win-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1453-f-even-harder-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1455-f-string-and-operations-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1455-g-forbidden-value-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1458-d-flip-and-reverse-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1464-f-my-beautiful-madness-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1470-e-strange-permutation-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1491-h-yuezheng-ling-and-dynamic-tree-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1508-f-optimal-encoding-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1517-g-starry-night-camping-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1519-f-chests-and-keys-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1534-g-a-new-beginning-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1540-e-tasty-dishes-lua |  |  |  |  | ✅ |  |  |
+| lua | codecontests-1553-g-common-divisor-graph-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1562-a-the-miracle-and-the-sleeper-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1566-g-four-vertices-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-158-a-next-round-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-230-c-shifts-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-401-a-vanya-and-cards-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-677-a-vanya-and-fence-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | humaneval-35-lua |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1010-e-store-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1019-e-raining-season-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1023-g-pisces-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1036-g-sources-and-sinks-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1037-g-a-game-on-strings-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1054-g-new-road-network-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1054-h-epic-convolution-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1056-h-detect-robots-moo |  |  | ❌ |  | ✅ |  |  |
+| moo | codecontests-1081-h-palindromic-magic-moo |  |  |  |  | ✅ |  |  |
+| moo | codecontests-1103-d-professional-layer-moo |  |  |  |  | ✅ |  |  |
 | moo | codecontests-1108-f-mst-unification-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1119-f-niyaz-and-small-degrees-moo |  |  |  |  |  |  |  |
-| moo | codecontests-1129-d-isolation-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1137-e-train-car-selection-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1142-d-foreigner-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1149-d-abandoning-roads-moo |  |  |  |  |  |  |  |
-| moo | codecontests-1172-e-nauuo-and-odt-moo |  |  |  |  |  |  |  |
-| moo | codecontests-1182-f-maximum-sine-moo |  |  |  |  |  |  |  |
-| moo | codecontests-1197-f-coloring-game-moo |  |  | ✅ |  |  |  |  |
+| moo | codecontests-1119-f-niyaz-and-small-degrees-moo |  |  |  |  | ✅ |  |  |
+| moo | codecontests-1129-d-isolation-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1137-e-train-car-selection-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1142-d-foreigner-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1149-d-abandoning-roads-moo |  |  |  |  | ✅ |  |  |
+| moo | codecontests-1172-e-nauuo-and-odt-moo |  |  |  |  | ✅ |  |  |
+| moo | codecontests-1182-f-maximum-sine-moo |  |  |  |  | ✅ |  |  |
+| moo | codecontests-1197-f-coloring-game-moo |  |  | ✅ |  | ✅ |  |  |
 | moo | codecontests-1202-f-you-are-given-some-letters-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1208-h-red-blue-tree-moo |  |  |  |  |  |  |  |
-| moo | codecontests-1210-g-mateusz-and-escape-room-moo |  |  |  |  |  |  |  |
-| moo | codecontests-1238-g-adilbek-and-the-watering-system-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1279-f-new-year-and-handle-change-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1307-f-cow-and-vacation-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1313-e-concatenation-with-intersection-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1326-f2-wise-men-hard-version-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1328-a-divisibility-problem-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1334-g-substring-search-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1361-e-james-and-the-chase-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1366-f-jog-around-the-graph-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1366-g-construct-the-string-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1371-f-raging-thunder-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1379-f2-chess-strikes-back-hard-version-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1389-c-good-string-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1392-i-kevin-and-grid-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1425-c-captain-of-knights-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1439-e-cheat-and-win-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1451-a-subtract-or-divide-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1453-f-even-harder-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1455-f-string-and-operations-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1455-g-forbidden-value-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1458-d-flip-and-reverse-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1464-f-my-beautiful-madness-moo |  |  |  |  |  |  |  |
-| moo | codecontests-1470-e-strange-permutation-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1491-h-yuezheng-ling-and-dynamic-tree-moo |  |  | ✅ |  |  |  |  |
+| moo | codecontests-1208-h-red-blue-tree-moo |  |  |  |  | ✅ |  |  |
+| moo | codecontests-1210-g-mateusz-and-escape-room-moo |  |  |  |  | ✅ |  |  |
+| moo | codecontests-1238-g-adilbek-and-the-watering-system-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1279-f-new-year-and-handle-change-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1307-f-cow-and-vacation-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1313-e-concatenation-with-intersection-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1326-f2-wise-men-hard-version-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1328-a-divisibility-problem-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1334-g-substring-search-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1361-e-james-and-the-chase-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1366-f-jog-around-the-graph-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1366-g-construct-the-string-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1371-f-raging-thunder-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1379-f2-chess-strikes-back-hard-version-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1389-c-good-string-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1392-i-kevin-and-grid-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1425-c-captain-of-knights-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1439-e-cheat-and-win-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1451-a-subtract-or-divide-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1453-f-even-harder-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1455-f-string-and-operations-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1455-g-forbidden-value-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1458-d-flip-and-reverse-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1464-f-my-beautiful-madness-moo |  |  |  |  | ✅ |  |  |
+| moo | codecontests-1470-e-strange-permutation-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1491-h-yuezheng-ling-and-dynamic-tree-moo |  |  | ✅ |  | ✅ |  |  |
 | moo | codecontests-1508-f-optimal-encoding-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1517-g-starry-night-camping-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1519-f-chests-and-keys-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1525-a-potion-making-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-21-c-stripe-2-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-230-c-shifts-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-476-a-dreamoon-and-stairs-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-479-a-expression-moo |  |  | ✅ |  |  |  |  |
-| moo | codecontests-617-a-elephant-moo |  |  | ✅ |  |  |  |  |
-| odin | codecontests-1010-e-store-odin |  |  | ✅ |  |  |  |  |
-| odin | codecontests-1019-e-raining-season-odin |  |  | ✅ |  |  |  |  |
+| moo | codecontests-1517-g-starry-night-camping-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1519-f-chests-and-keys-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1525-a-potion-making-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-21-c-stripe-2-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-230-c-shifts-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-476-a-dreamoon-and-stairs-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-479-a-expression-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-617-a-elephant-moo |  |  | ✅ |  | ✅ |  |  |
+| odin | codecontests-1010-e-store-odin |  |  | ✅ |  | ✅ |  |  |
+| odin | codecontests-1019-e-raining-season-odin |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1023-g-pisces-odin |  |  |  |  |  |  |  |
-| odin | codecontests-1036-g-sources-and-sinks-odin |  |  | ✅ |  |  |  |  |
-| odin | codecontests-1037-g-a-game-on-strings-odin |  |  | ✅ |  |  |  |  |
+| odin | codecontests-1036-g-sources-and-sinks-odin |  |  | ✅ |  | ✅ |  |  |
+| odin | codecontests-1037-g-a-game-on-strings-odin |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1054-g-new-road-network-odin |  |  | ✅ |  |  |  |  |
 | odin | codecontests-1054-h-epic-convolution-odin |  |  | ✅ |  |  |  |  |
 | odin | codecontests-1056-h-detect-robots-odin |  |  | ✅ |  |  |  |  |
 | odin | codecontests-1081-h-palindromic-magic-odin |  |  | ✅ |  |  |  |  |
 | odin | codecontests-1103-d-professional-layer-odin |  |  | ✅ |  |  |  |  |
 | odin | codecontests-1119-f-niyaz-and-small-degrees-odin |  |  | ✅ |  |  |  |  |
-| odin | codecontests-1129-d-isolation-odin |  |  | ✅ |  |  |  |  |
-| odin | codecontests-1137-e-train-car-selection-odin |  |  | ✅ |  |  |  |  |
-| odin | codecontests-1142-d-foreigner-odin |  |  | ✅ |  |  |  |  |
+| odin | codecontests-1129-d-isolation-odin |  |  | ✅ |  | ✅ |  |  |
+| odin | codecontests-1137-e-train-car-selection-odin |  |  | ✅ |  | ✅ |  |  |
+| odin | codecontests-1142-d-foreigner-odin |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1149-b-three-religions-odin |  |  | ✅ |  |  |  |  |
-| odin | codecontests-1149-d-abandoning-roads-odin |  |  |  |  |  |  |  |
-| odin | codecontests-1172-e-nauuo-and-odt-odin |  |  |  |  |  |  |  |
-| odin | codecontests-1182-f-maximum-sine-odin |  |  | ✅ |  |  |  |  |
-| odin | codecontests-1197-f-coloring-game-odin |  |  | ✅ |  |  |  |  |
-| odin | codecontests-1210-g-mateusz-and-escape-room-odin |  |  |  |  |  |  |  |
-| odin | codecontests-1221-g-graph-and-numbers-odin |  |  | ✅ |  |  |  |  |
-| odin | codecontests-1238-g-adilbek-and-the-watering-system-odin |  |  | ✅ |  |  |  |  |
-| odin | codecontests-1279-f-new-year-and-handle-change-odin |  |  |  |  |  |  |  |
+| odin | codecontests-1149-d-abandoning-roads-odin |  |  |  |  | ✅ |  |  |
+| odin | codecontests-1172-e-nauuo-and-odt-odin |  |  |  |  | ✅ |  |  |
+| odin | codecontests-1182-f-maximum-sine-odin |  |  | ✅ |  | ✅ |  |  |
+| odin | codecontests-1197-f-coloring-game-odin |  |  | ✅ |  | ✅ |  |  |
+| odin | codecontests-1210-g-mateusz-and-escape-room-odin |  |  |  |  | ✅ |  |  |
+| odin | codecontests-1221-g-graph-and-numbers-odin |  |  | ✅ |  | ✅ |  |  |
+| odin | codecontests-1238-g-adilbek-and-the-watering-system-odin |  |  | ✅ |  | ✅ |  |  |
+| odin | codecontests-1279-f-new-year-and-handle-change-odin |  |  |  |  | ✅ |  |  |
 | odin | codecontests-1307-f-cow-and-vacation-odin |  |  | ✅ |  |  |  |  |
-| odin | codecontests-1313-e-concatenation-with-intersection-odin |  |  | ✅ |  |  |  |  |
+| odin | codecontests-1313-e-concatenation-with-intersection-odin |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1326-f2-wise-men-hard-version-odin |  |  |  |  |  |  |  |
 | odin | codecontests-1334-g-substring-search-odin |  |  | ✅ |  |  |  |  |
 | odin | codecontests-1361-e-james-and-the-chase-odin |  |  | ✅ |  |  |  |  |
@@ -1959,23 +1959,23 @@ Tables follow the [card catalog at b7bcc047](https://github.com/robotgamedevelop
 | goose | codecontests-1019-e-raining-season-goose |  | ❌ |  |  |  |  | ✅ |
 | goose | codecontests-1081-h-palindromic-magic-goose |  | ❌ |  |  |  |  | ✅ |
 | java | codecontests-23-b-party-java |  | ✅ |  |  |  |  |  |
-| lobster | codecontests-1054-h-epic-convolution-lobster |  | ❌ |  |  |  |  |  |
-| lobster | codecontests-1129-d-isolation-lobster |  | ❌ |  |  |  |  |  |
-| lobster | codecontests-1142-d-foreigner-lobster |  | ❌ |  |  |  |  |  |
-| lobster | codecontests-1216-f-wi-fi-lobster |  | ❌ |  |  |  |  |  |
-| lobster | codecontests-1238-g-adilbek-and-the-watering-system-lobster |  | ❌ |  |  |  |  |  |
-| lobster | codecontests-13-e-holes-lobster |  | ❌ |  |  |  |  |  |
-| lobster | codecontests-1370-e-binary-subsequence-rotation-lobster |  | ❌ |  |  |  |  |  |
-| lobster | codecontests-1392-i-kevin-and-grid-lobster |  | ❌ |  |  |  |  |  |
-| lobster | codecontests-1453-f-even-harder-lobster |  | ❌ |  |  |  |  |  |
-| lobster | codecontests-1470-e-strange-permutation-lobster |  | ❌ |  |  |  |  |  |
-| lobster | codecontests-1486-e-paired-payment-lobster |  | ❌ |  |  |  |  |  |
-| lobster | codecontests-1508-f-optimal-encoding-lobster |  | ❌ |  |  |  |  |  |
-| lobster | codecontests-21-c-stripe-2-lobster |  | ❌ |  |  |  |  |  |
-| lobster | codecontests-230-c-shifts-lobster |  | ❌ |  |  |  |  |  |
-| lobster | codecontests-865-d-buy-low-sell-high-lobster |  | ❌ |  |  |  |  |  |
-| lua | codecontests-1081-h-palindromic-magic-lua |  | ❌ |  |  |  |  |  |
-| moo | codecontests-1515-g-phoenix-and-odometers-moo |  | ❌ |  |  |  |  |  |
+| lobster | codecontests-1054-h-epic-convolution-lobster |  | ❌ |  |  |  |  | ✅ |
+| lobster | codecontests-1129-d-isolation-lobster |  | ❌ |  |  |  |  | ✅ |
+| lobster | codecontests-1142-d-foreigner-lobster |  | ❌ |  |  |  |  | ✅ |
+| lobster | codecontests-1216-f-wi-fi-lobster |  | ❌ |  |  |  |  | ✅ |
+| lobster | codecontests-1238-g-adilbek-and-the-watering-system-lobster |  | ❌ |  |  |  |  | ✅ |
+| lobster | codecontests-13-e-holes-lobster |  | ❌ |  |  |  |  | ✅ |
+| lobster | codecontests-1370-e-binary-subsequence-rotation-lobster |  | ❌ |  |  |  |  | ✅ |
+| lobster | codecontests-1392-i-kevin-and-grid-lobster |  | ❌ |  |  |  |  | ✅ |
+| lobster | codecontests-1453-f-even-harder-lobster |  | ❌ |  |  |  |  | ✅ |
+| lobster | codecontests-1470-e-strange-permutation-lobster |  | ❌ |  |  |  |  | ✅ |
+| lobster | codecontests-1486-e-paired-payment-lobster |  | ❌ |  |  |  |  | ✅ |
+| lobster | codecontests-1508-f-optimal-encoding-lobster |  | ❌ |  |  |  |  | ✅ |
+| lobster | codecontests-21-c-stripe-2-lobster |  | ❌ |  |  |  |  | ✅ |
+| lobster | codecontests-230-c-shifts-lobster |  | ❌ |  |  |  |  | ✅ |
+| lobster | codecontests-865-d-buy-low-sell-high-lobster |  | ❌ |  |  |  |  | ✅ |
+| lua | codecontests-1081-h-palindromic-magic-lua |  | ❌ |  |  |  |  | ✅ |
+| moo | codecontests-1515-g-phoenix-and-odometers-moo |  | ❌ |  |  |  |  | ✅ |
 | odin | codecontests-230-c-shifts-odin |  | ❌ |  |  |  |  |  |
 | scala | codecontests-1172-e-nauuo-and-odt-scala |  | ❌ |  |  |  |  |  |
 | scala | codecontests-13-e-holes-scala |  | ❌ |  |  |  |  |  |
