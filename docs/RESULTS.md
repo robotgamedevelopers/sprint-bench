@@ -8,11 +8,11 @@ Each table tracks candidates for its current tier. See the [tier definitions and
 
 Inky has verified **100/100** cards for the language-balanced Easy 100. Each has a correct vanilla v3.0.3 low-effort submission in under ten minutes. Referee time is outside the solve clock. The Fast 24 is the fixed subset for quick comparisons.
 
-DeepSeek v4.1 Flash has run on **1,921/1,921** current Flash and Pro card revisions. The tables show the first attempt on each exact revision. Four Heavy cards passed their first DeepSeek attempt and failed a later run.
+DeepSeek v4.1 Flash has run on **1,920/1,920** current Flash and Pro card revisions. The tables show the first attempt on each exact revision. Four Heavy cards passed their first DeepSeek attempt and failed a later run.
 
 Hydrogen has submitted **682/1,000** cards from the frozen Pro panel. The referee has confirmed **679 passes and 3 misses**. 0 submissions await a definitive grade. The submitting runner reported that the first 660 passed the public checks. It used the Antigravity harness with the Flash model setting.
 
-Tables follow the [card catalog at b7bcc047](https://github.com/robotgamedevelopers/sprint-bench/tree/b7bcc047616effd55bc636520d3fd6a4189c84b1).
+Tables follow the [card catalog at a015e385](https://github.com/robotgamedevelopers/sprint-bench/tree/a015e385dc6ef0e206c1515d9ebcb0ec54840298).
 
 <!-- live-results:end -->
 
@@ -853,7 +853,6 @@ Tables follow the [card catalog at b7bcc047](https://github.com/robotgamedevelop
 | scala | stella-bottleneck-shipment-scala |  | ✅ |  |  |  |
 | starlark | codecontests-1353-f-decreasing-heights-starlark | ❌ | ✅ |  |  |  |
 | starlark | codecontests-1370-e-binary-subsequence-rotation-starlark | ❌ | ✅ |  |  |  |
-| starlark | codecontests-1458-a-row-gcd-starlark | ✅ | ✅ |  |  |  |
 | starlark | codecontests-1458-d-flip-and-reverse-starlark |  | ✅ |  |  |  |
 | starlark | codecontests-1527-c-sequence-pair-weight-starlark |  | ✅ |  |  |  |
 | starlark | codecontests-216-b-forming-teams-starlark |  | ✅ |  |  |  |
@@ -1852,6 +1851,7 @@ Tables follow the [card catalog at b7bcc047](https://github.com/robotgamedevelop
 | starlark | codecontests-1237-e-balanced-binary-search-trees-starlark |  |  | ✅ |  |  |  |  |
 | starlark | codecontests-1263-e-editor-starlark |  |  | ✅ |  |  |  |  |
 | starlark | codecontests-13-e-holes-starlark |  |  | ✅ |  |  |  |  |
+| starlark | codecontests-1458-a-row-gcd-starlark | ✅ |  | ✅ |  |  |  |  |
 | starlark | codecontests-1486-e-paired-payment-starlark |  |  | ✅ |  |  |  |  |
 | starlark | codecontests-1513-e-cost-equilibrium-starlark |  |  | ✅ |  |  |  |  |
 | starlark | codecontests-1515-g-phoenix-and-odometers-starlark |  |  |  |  |  |  |  |
@@ -1889,7 +1889,6 @@ Tables follow the [card catalog at b7bcc047](https://github.com/robotgamedevelop
 | starlark | humaneval-43-starlark |  |  | ✅ |  |  |  |  |
 | starlark | humaneval-52-starlark |  |  | ✅ |  |  |  |  |
 | starlark | humaneval-82-starlark |  |  | ✅ |  |  |  |  |
-| starlark | mbpp-118-starlark |  |  | ✅ |  |  |  |  |
 | zig | codecontests-1010-e-store-zig |  |  | ✅ |  |  |  |  |
 | zig | codecontests-1036-g-sources-and-sinks-zig |  |  | ✅ |  |  |  |  |
 | zig | codecontests-1037-g-a-game-on-strings-zig |  |  | ✅ |  |  |  |  |
