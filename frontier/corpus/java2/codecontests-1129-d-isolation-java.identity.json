@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1129D",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1129-d-isolation"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1129-d-isolation"
+ ]
+}
