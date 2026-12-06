@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "f482565cf4e270df45ced21587dfdeedfce91d0063663ebd0a7056108ba34b0e",
+ "digest": "91149c0f040ba0600cefe78ce33db3c41f94f99a4fd224a82ac61f5f92279ede",
  "version": "tier500",
  "scoring_sha256": "28407590591e3ae69ba55a7aed36f1a7a6252743f37de9a5dab0173d20f34897",
  "cards": [
@@ -4468,6 +4468,19 @@
    "cases_sha256": "686114c699ba36697f2b9b98143f248b4e87313164f7191a32b61412ad8deea8",
    "pinned_cases_sha256": "686114c699ba36697f2b9b98143f248b4e87313164f7191a32b61412ad8deea8",
    "base_files_sha256": "b3c855434bf57ca43d09c2ee619416abfaa7b80dd6aa35ab0181dd9110c406db",
+   "owned": "solution.lobster",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
+   "card": "corpus/lobster2/sprint-math-one-lie-identification-lobster",
+   "slot": "sprint-math-one-lie-identification-lobster",
+   "base": "cc86a05a183ee00de839fa3b562bb9016b3b6370",
+   "revision": 1,
+   "brief_sha256": "3c9224c736196c744547996a9635882e912149054ed5f96a94524c7fc83b0e7a",
+   "cases_sha256": "78570e41a4f148e995edae5ee0145785d1ebcae87b7f627967e534eacaa82ea1",
+   "pinned_cases_sha256": "78570e41a4f148e995edae5ee0145785d1ebcae87b7f627967e534eacaa82ea1",
+   "base_files_sha256": "4e7c89ce241af1297949b91f422ab36abd639e290401bc023d60fe26fcc0ed9d",
    "owned": "solution.lobster",
    "family": "corpus",
    "catalog": "beyond"
