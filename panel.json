@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash1000",
- "digest": "4adf5899c3f29a6d7fbbe115ffac387d23add51f627d8a510e5f5bd462b31380",
+ "digest": "8864b05fcf8781e4d2678c275fc8085a0694970763e979d0e201f26ce017df81",
  "version": "flash1000",
  "scoring_sha256": "8c8ec58014872cb5fc9ed0ef4923b0b64a8506bbb4905050d860b345c84bce32",
  "cards": [
@@ -14951,6 +14951,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/starlark/cf-1371f-starlark",
+   "slot": "cf-1371f-starlark",
+   "base": "66e489821f4241ec76a12f6363dc61b04e579df7",
+   "revision": 1,
+   "brief_sha256": "a3d45b74b9ba848faaf8be83a4aad599db461a23f80e396d3c6423cf11bf1ab9",
+   "cases_sha256": "dfed34b46dfd3a64dcf952675e8fe9b3edbbf87afee43432f4ba0dd745baebad",
+   "pinned_cases_sha256": "dfed34b46dfd3a64dcf952675e8fe9b3edbbf87afee43432f4ba0dd745baebad",
+   "base_files_sha256": "d5ebd6dc327e8b71b703ed96b7fddfa9e0b300720e40dbcdecf1970d18f5769a",
+   "owned": "solution.star",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
    "card": "corpus/starlark/codecontests-1202-f-you-are-given-some-letters-starlark",
    "slot": "codecontests-1202-f-you-are-given-some-letters-starlark",
    "base": "80ecbe4e4185202020a13c0e379fb26881d4a47f",
@@ -16311,6 +16324,19 @@
    "cases_sha256": "7d5b66036e549929b108e1bf73f6f27cf2ee4e2aea09eb6d292058b526b49665",
    "pinned_cases_sha256": "7d5b66036e549929b108e1bf73f6f27cf2ee4e2aea09eb6d292058b526b49665",
    "base_files_sha256": "3d2024955412a03d996754ad87f1501a77b9517b4263e038e97493f3f0908a29",
+   "owned": "main.zig",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
+   "card": "corpus/zig/codecontests-865-d-buy-low-sell-high-zig",
+   "slot": "codecontests-865-d-buy-low-sell-high-zig",
+   "base": "a23dea91c0c46d89b006f933d34ee3835dd49889",
+   "revision": 1,
+   "brief_sha256": "3cb0d5ef503269b097e846ddc22a2e1e0590bf1e27a42b908a4e418214f668d8",
+   "cases_sha256": "6c3db84b7e0cbabdd90328d8f32891679d36efb9e0fcb63ab6320335c2195cf6",
+   "pinned_cases_sha256": "6c3db84b7e0cbabdd90328d8f32891679d36efb9e0fcb63ab6320335c2195cf6",
+   "base_files_sha256": "563b1315c577cfad38b1d8d3574b27f27361fc01fd61dd8d2e3a4fc28b0c2276",
    "owned": "main.zig",
    "family": "corpus",
    "catalog": "flash"

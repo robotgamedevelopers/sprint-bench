@@ -1,0 +1,5 @@
+# canary: sprint-corpus-a34f6ba0-0aef-416a-9f33-7f382f4fb8e3
+f	peak_holes	0	list<int>	string	list<tuple<int,int>>
+c	p0	0	["><>",[[1,1],[2,3]]]
+c	p1	0	["<><>",[[1,4]]]
+c	p2	0	["<<<",[[2,2],[1,1]]]
