@@ -1,7 +1,8 @@
 """The card catalogs: cards/ (READY, the launch set), extra/ and incoming/.
 
 cards/ holds only top-bar cards (machine proof, gauntlet all-red, three independent blind reads,
-a first-attempt blind Flash pass and a native replay), at most CAP per language: the launch set.
+a first-attempt blind Flash pass and a native replay). The 256-card target reserves 14 places per
+language, plus four shared places. Each language can use at most one shared place.
 extra/ holds top-bar cards beyond their language's cap. incoming/ holds every other card: unproven
 candidates, not ready to use. All three share one layout, and the routing file (scoring/route.py)
 decides which card is where. A card's name is its path inside its catalog (go2/ranged-integers,
@@ -11,12 +12,34 @@ panel.json and in every result. ./bench scores cards/ alone; --extra scores extr
 """
 from __future__ import annotations
 
+from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 READY, EXTRA, INCOMING = "ready", "extra", "incoming"
 DIRS = {READY: "cards", EXTRA: "extra", INCOMING: "incoming"}
-CAP = 6  # READY cards per language in cards/ for the launch set (18 languages x 6)
+LANGUAGES = frozenset("""
+    c cpp csharp gdscript go goose java js kotlin lobster lua moo odin python rust scala starlark zig
+""".split())
+BASELINE = 14
+FLEX_PLACES = 4
+TARGET = BASELINE * len(LANGUAGES) + FLEX_PLACES
+
+
+def check_capacity(languages) -> None:
+    """Validate READY placement, including partially filled catalogs."""
+    counts = Counter(languages)
+    unknown = sorted(counts.keys() - LANGUAGES)
+    if unknown:
+        raise ValueError("unknown READY language: " + ", ".join(unknown))
+    if sum(counts.values()) > TARGET:
+        raise ValueError(f"more than {TARGET} READY cards")
+    for language, count in counts.items():
+        if count > BASELINE + 1:
+            raise ValueError(f"{count} READY cards in {language}; maximum {BASELINE + 1}")
+    if sum(n > BASELINE for n in counts.values()) > FLEX_PLACES:
+        raise ValueError(f"more than {FLEX_PLACES} languages use a flexible READY place")
+
 
 
 def roots(root: Path = ROOT) -> dict[str, Path]:

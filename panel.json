@@ -1,8 +1,8 @@
 {
- "panel": "sprint-bench-panel-launch-wave11-js",
- "digest": "e2457705b42ee6014748a73d9f583d9a32b6eca4f929b0f2be328e24990bb23e",
- "version": "launch-wave11-js",
- "scoring_sha256": "05174faa7e4f14cbbcca75f071535404969e33ad8b28244938f5ce7d90182723",
+ "panel": "sprint-bench-panel-launch-256",
+ "digest": "903a898f0e894fbf911d55c88d606cb588dd1fdbc9ddd553783a074aaa7a7a6a",
+ "version": "launch-256",
+ "scoring_sha256": "87e37b50576aa4d78b5b66c06ba875206ea61e3f6c1f7d2df9e62cd38d052148",
  "cards": [
   {
    "card": "c2/128-bit-integers-and-fixed-point",
@@ -791,7 +791,7 @@
    "base_files_sha256": "331c1fe65d396dbb5c41dd90201a274da8adce63ba6534c253ad11ec332de22f",
    "owned": "108.py",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "incoming"
   },
   {
    "card": "corpus/python2/humaneval-115",
@@ -856,7 +856,7 @@
    "base_files_sha256": "a8782ee126c0e9e3c0ef1fcab3a1aa42c78dcf77b7aad96737fa00001ee19fc4",
    "owned": "14.py",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "incoming"
   },
   {
    "card": "corpus/python2/humaneval-155",
@@ -895,7 +895,7 @@
    "base_files_sha256": "1d82a35c75845355ea63dca1c8515f06f508a818cbf65ba171190261beda7d42",
    "owned": "43.py",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "incoming"
   },
   {
    "card": "corpus/python2/humaneval-52",
@@ -934,7 +934,7 @@
    "base_files_sha256": "37de56b79b850df05772c9e7f9d3800e55f027f6decec587f7e06b5bee6a9e98",
    "owned": "139.py",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "incoming"
   },
   {
    "card": "corpus/python2/mbpp-293",
@@ -3017,7 +3017,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-46",
-  "digest": "f7dd97a9ddac68e203b1dc75302a4aa9eaa042fb115ab6db0be956560be93985"
+  "panel": "sprint-bench-panel-launch-wave11-js",
+  "digest": "e2457705b42ee6014748a73d9f583d9a32b6eca4f929b0f2be328e24990bb23e"
  }
 }

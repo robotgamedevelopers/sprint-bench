@@ -16,7 +16,8 @@ of one problem in one language, in any folders, or a sidecar that contradicts th
 id). Each card's <card>.identity.json moves with it.
 
 Refused, with nothing moved (unless --skip-missing, which reports those rows and routes the rest): a row whose card is in no folder, or whose brief there is not the
-routed brief_sha256 (another revision); or more than CAP (6) cards of one language in cards/.
+routed brief_sha256 (another revision); a repeated card or wrong routing language; or a READY
+placement beyond the capacity declared in scoring/catalog.py.
 Moves are `git mv`, so history follows; a corpus card's <card>.base/ moves with it. --check
 reports what would move and exits 1 if anything would.
 """
@@ -57,7 +58,7 @@ def plan(rows: list[dict], root: Path = ROOT, skipped: list | None = None) -> li
     """(card file, target catalog) for every card that must move; ValueError when the file is refused.
     With a skipped list, a row whose card is absent or at another brief is noted there instead."""
     wanted: dict[Path, str] = {}
-    per_language: Counter = Counter()
+    ready_languages = []
     for row in rows:
         target = FOLDERS.get(row["directory"])
         if target not in (catalog.READY, catalog.EXTRA):
@@ -71,12 +72,15 @@ def plan(rows: list[dict], root: Path = ROOT, skipped: list | None = None) -> li
             continue
         if problem:
             raise ValueError(f"{row['card']}: {problem}")
+        if path.resolve() in wanted:
+            raise ValueError(f"{row['card']}: repeated routing row")
+        language = identity.derive(path, root)["language"]
+        if identity.language_key(row["language"]) != language:
+            raise ValueError(f"{row['card']}: routed language differs from installed {language}")
         wanted[path.resolve()] = target
         if target == catalog.READY:
-            per_language[row["language"]] += 1
-    over = {lang: n for lang, n in per_language.items() if n > catalog.CAP}
-    if over:
-        raise ValueError(f"more than {catalog.CAP} cards in cards/ for " + ", ".join(f"{k} ({v})" for k, v in over.items()))
+            ready_languages.append(language)
+    catalog.check_capacity(ready_languages)
     moves = []
     for where in (catalog.READY, catalog.EXTRA, catalog.INCOMING):
         for path in catalog.card_files(where, root):
@@ -113,7 +117,7 @@ def move(path: Path, target: str, root: Path = ROOT) -> Path:
     return dest
 
 
-def main(argv) -> int:
+def main(argv, root: Path = ROOT) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("routing", nargs="?", type=Path)
     ap.add_argument("--check", action="store_true")
@@ -122,7 +126,7 @@ def main(argv) -> int:
                     help="route the rest when a row's card is absent or at another revision (reported)")
     a = ap.parse_args(argv)
     # one problem, one card per language: refuse before anything moves (scoring/identity.py)
-    clash = identity.problems(ROOT)
+    clash = identity.problems(root)
     if clash:
         for _, _, line in clash:
             print("identity: " + line, file=sys.stderr)
@@ -130,28 +134,31 @@ def main(argv) -> int:
         return 2
     try:
         if a.move:
-            path = locate(a.move[0])
+            path = locate(a.move[0], root)
             if path is None or a.move[1] not in FOLDERS:
                 raise ValueError("no such card or folder")
-            print(f"{catalog.card_name(path)}\t{catalog.DIRS[catalog.of(path)[0]]} -> {a.move[1]}")
-            move(path, FOLDERS[a.move[1]])
+            print(f"{catalog.card_name(path, root)}\t{catalog.DIRS[catalog.of(path, root)[0]]} -> {a.move[1]}")
+            if a.move[1] == "cards":
+                ready = set(catalog.card_files(catalog.READY, root)) | {path}
+                catalog.check_capacity(identity.derive(p, root)["language"] for p in ready)
+            move(path, FOLDERS[a.move[1]], root)
             return 0
         with a.routing.open(newline="", encoding="utf-8") as f:
             rows = list(csv.DictReader(f, delimiter="\t"))
         skipped = [] if a.skip_missing else None
-        moves = plan(rows, skipped=skipped)
+        moves = plan(rows, root, skipped=skipped)
         for line in skipped or []:
             print("skipped\t" + line)
     except (OSError, ValueError, KeyError, TypeError) as exc:
         print(f"refused: {exc}", file=sys.stderr)
         return 2
     for path, target in moves:
-        print(f"{catalog.card_name(path)}\t{catalog.DIRS[catalog.of(path)[0]]} -> {catalog.DIRS[target]}")
+        print(f"{catalog.card_name(path, root)}\t{catalog.DIRS[catalog.of(path, root)[0]]} -> {catalog.DIRS[target]}")
         if not a.check:
-            move(path, target)
+            move(path, target, root)
     if a.check:
         return 1 if moves else 0
-    counts = Counter(catalog.of(p)[0] for w in catalog.DIRS for p in catalog.card_files(w))
+    counts = Counter(catalog.of(p, root)[0] for w in catalog.DIRS for p in catalog.card_files(w, root))
     print(f"cards/ {counts[catalog.READY]}, extra/ {counts[catalog.EXTRA]}, incoming/ {counts[catalog.INCOMING]}")
     return 0
 

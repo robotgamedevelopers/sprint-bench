@@ -29,6 +29,7 @@ sys.path.insert(0, str(ROOT / "scoring" / "tools"))
 from case_ledger import selected_sha256
 sys.path.insert(0, str(ROOT / "scoring"))
 import catalog  # noqa: E402
+import identity  # noqa: E402
 
 
 def sha(data: bytes) -> str:
@@ -36,6 +37,7 @@ def sha(data: bytes) -> str:
 
 
 def card_rows() -> list[dict]:
+    catalog.check_capacity(identity.derive(p, ROOT)["language"] for p in catalog.card_files(catalog.READY, ROOT))
     rows = []
     for where, base in catalog.roots(ROOT).items():
         rows += [dict(row, catalog=where) for row in catalog_rows(base)]
@@ -123,7 +125,10 @@ def verify(path: Path | None = None) -> str:
         return f"panel.json cannot be read ({exc})"
     if not isinstance(stored, dict) or not isinstance(stored.get("version"), str):
         return "panel.json has no version"
-    fresh = build(stored["version"])
+    try:
+        fresh = build(stored["version"])
+    except ValueError as exc:
+        return str(exc)
     extra = set(stored) - set(fresh) - {"replaces"}
     if extra:
         return "panel.json has unknown fields: " + ", ".join(sorted(extra))
@@ -159,7 +164,11 @@ def verify(path: Path | None = None) -> str:
 
 def main(argv: list[str]) -> int:
     if len(argv) == 2 and argv[0] == "write":
-        panel = build(argv[1])
+        try:
+            panel = build(argv[1])
+        except ValueError as exc:
+            print(f"panel refused: {exc}", file=sys.stderr)
+            return 1
         if PANEL.is_file():
             old = load()
             if old["version"] != panel["version"] and old["digest"] != panel["digest"]:
