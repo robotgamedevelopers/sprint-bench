@@ -1,0 +1,167 @@
+{
+ "canary": "sprint-corpus-bf656df8-9d8a-4989-9d42-5f26eedabe5a",
+ "language": "rust",
+ "toolchain": [
+  {
+   "cmd": [
+    "rustc",
+    "--version"
+   ],
+   "pattern": "rustc (\\d+\\.\\d+(?:\\.\\d+)?)",
+   "min": "1.98"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "rustc",
+   "--edition=2021",
+   "-C",
+   "debuginfo=0",
+   "-o",
+   "tests/gate.bin",
+   "tests/gate_driver.rs"
+  ]
+ ],
+ "run": [
+  "tests/gate.bin"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "certify_matching",
+    "params": [
+     {
+      "name": "n",
+      "type": "int"
+     },
+     {
+      "name": "edges",
+      "type": "list<int>"
+     }
+    ],
+    "returns": "list<int>",
+    "checker": {
+     "language": "python",
+     "path": "private/checkers/sprint-math/matching-barrier.py",
+     "export_safe": true
+    },
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "certify_matching",
+   "args": [
+    4,
+    [
+     0,
+     1,
+     1,
+     2,
+     2,
+     3
+    ]
+   ],
+   "expected": {
+    "value": [
+     1,
+     0,
+     3,
+     2,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "certify_matching",
+   "args": [
+    4,
+    [
+     0,
+     1,
+     0,
+     2,
+     0,
+     3
+    ]
+   ],
+   "expected": {
+    "value": [
+     1,
+     0,
+     -1,
+     -1,
+     1,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "certify_matching",
+   "args": [
+    6,
+    [
+     0,
+     1,
+     1,
+     2,
+     0,
+     2,
+     0,
+     3,
+     0,
+     4,
+     0,
+     5
+    ]
+   ],
+   "expected": {
+    "value": [
+     3,
+     2,
+     1,
+     0,
+     -1,
+     -1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "certify_matching",
+   "args": [
+    1,
+    []
+   ],
+   "expected": {
+    "value": [
+     -1,
+     0
+    ]
+   }
+  }
+ ],
+ "function_checkers": {
+  "certify_matching": {
+   "sha256": "556e750fc0c73fb852b1b046341b0cf38bb61987259c0cf1f4faf02d654a6c7e",
+   "source": "\"\"\"Verify a matching and tight Tutte–Berge barrier without solving a matching problem.\"\"\"\nimport json,sys\ndef right(args,expected,actual):\n    n,edges=args\n    answer=actual.get('value') if isinstance(actual,dict) else None\n    if not isinstance(answer,list) or len(answer)!=2*n or any(type(x) is not int for x in answer):return False\n    mate=answer[:n];flag=answer[n:]\n    if any(x not in (0,1) for x in flag):return False\n    adj=[set() for _ in range(n)]\n    for u,v in zip(edges[::2],edges[1::2]):adj[u].add(v);adj[v].add(u)\n    covered=0\n    for u,v in enumerate(mate):\n        if v==-1:continue\n        if not 0<=v<n or v==u or mate[v]!=u or v not in adj[u]:return False\n        covered+=1\n    unseen={u for u in range(n) if not flag[u]}\n    odd=0\n    while unseen:\n        root=unseen.pop();stack=[root];size=1\n        while stack:\n            u=stack.pop()\n            for v in adj[u]:\n                if v in unseen:\n                    unseen.remove(v);stack.append(v);size+=1\n        odd+=size%2\n    return covered==n+sum(flag)-odd\nif __name__=='__main__':\n    args,expected,actual=[json.load(open(p)) for p in sys.argv[1:4]]\n    sys.exit(0 if right(args,expected,actual) else 1)\n"
+  }
+ }
+}

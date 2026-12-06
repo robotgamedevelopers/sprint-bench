@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-tier500",
- "digest": "571a46d614027b44f843e6cb8c17f94c3b11dc342872d094edc2379d55fb2b87",
+ "digest": "f9e85aae2b396632042bcdf1d1a717003d3e996653cc4f18b13cfdd798ed2070",
  "version": "tier500",
  "scoring_sha256": "b2b0b3dc42f5ba4a409759f7c795de8b518ba309b20f521df0df95b4b1514997",
  "cards": [
@@ -391,6 +391,32 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/c2/sprint-math-matching-barrier-c",
+   "slot": "sprint-math-matching-barrier-c",
+   "base": "dbd26b374678296ce0acd0166a7c866a84857f46",
+   "revision": 1,
+   "brief_sha256": "59360f22dd76c96295080d0a3d57cd2985c53de7e24b74ace553888dae8daa74",
+   "cases_sha256": "95bdd3d58bfe79a01fe11de0065110bca001964732346aa5975336d84c2e9a03",
+   "pinned_cases_sha256": "95bdd3d58bfe79a01fe11de0065110bca001964732346aa5975336d84c2e9a03",
+   "base_files_sha256": "0a68283bc1e863fb23ec0073ba0543f6ff057fa65c7ffcc646d814ddc03f503e",
+   "owned": "matching_barrier.c",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
+   "card": "corpus/c2/sprint-math-one-lie-identification-c",
+   "slot": "sprint-math-one-lie-identification-c",
+   "base": "050f431fc2cb3a764c28aeadbe1a7f5eb5bf3df2",
+   "revision": 1,
+   "brief_sha256": "70a3330093fa4a5d13d4c43d758537096e4071f9a73e42c23ffd562cef59e697",
+   "cases_sha256": "a606bcd7d09d2d4c2c6665d751a48383a9668c9726c83d7e260a9e337f813303",
+   "pinned_cases_sha256": "a606bcd7d09d2d4c2c6665d751a48383a9668c9726c83d7e260a9e337f813303",
+   "base_files_sha256": "698c3359b115ecdb4cdf48d8ab967ab617355bc76a9384fe5d8760abadf703ca",
+   "owned": "one_lie_identification.c",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
    "card": "corpus/c2/sprint-original-coupled-lift-c",
    "slot": "sprint-original-coupled-lift-c",
    "base": "70f1854bd1a8547b0380bfe495e625e7feb7fe8c",
@@ -399,6 +425,19 @@
    "cases_sha256": "83d9ba6a7835e669c3453998136e385fe2ead6effb7bebe2b41d7ff2fb4c8359",
    "pinned_cases_sha256": "83d9ba6a7835e669c3453998136e385fe2ead6effb7bebe2b41d7ff2fb4c8359",
    "base_files_sha256": "47a8c13a659fcd62203622994e6fb82508091e8412a7b3341faca9da3f7c3998",
+   "owned": "main.c",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
+   "card": "corpus/c2/sprint-original-orientation-prefix-c",
+   "slot": "sprint-original-orientation-prefix-c",
+   "base": "48512f1e13d052c5ac3e4ec610d168dc9dc1cd93",
+   "revision": 1,
+   "brief_sha256": "4edeb93a19003337a4ae46840db6065fac8f54cf83a91915676c8c060c78eab8",
+   "cases_sha256": "9d5a1e3437d9598e013634ae126e264f3447983c4f258c2b617644b1e79f5565",
+   "pinned_cases_sha256": "9d5a1e3437d9598e013634ae126e264f3447983c4f258c2b617644b1e79f5565",
+   "base_files_sha256": "8efe410d23e95d56db82574c1240336bb62e8dc833f8aed44cc7741ddbce7e27",
    "owned": "main.c",
    "family": "corpus",
    "catalog": "beyond"
@@ -1067,6 +1106,19 @@
    "catalog": "frontier"
   },
   {
+   "card": "corpus/gdscript/codecontests-13-e-holes-gdscript",
+   "slot": "codecontests-13-e-holes-gdscript",
+   "base": "4af1540814c35e773d8e167db4f1fd0c1be75079",
+   "revision": 1,
+   "brief_sha256": "cec7bc853d58fcaf3a0165d838639e1cc04d9d98c232f32615e6df99ce5b645c",
+   "cases_sha256": "73fca2219c9ca5c77f2bb8c0e1329aea3700c77d4a2fec299ad3bab3d638a41d",
+   "pinned_cases_sha256": "73fca2219c9ca5c77f2bb8c0e1329aea3700c77d4a2fec299ad3bab3d638a41d",
+   "base_files_sha256": "e96ef7621962291d486f83f34454ca76c7936470447a5a7b361919f7f9cd3c83",
+   "owned": "main.gd",
+   "family": "corpus",
+   "catalog": "frontier"
+  },
+  {
    "card": "corpus/gdscript/codecontests-1328-a-divisibility-problem-gdscript",
    "slot": "codecontests-1328-a-divisibility-problem-gdscript",
    "base": "ccdc5ceb08b75ba6a3e80eee657a48b46a11cdee",
@@ -1179,6 +1231,19 @@
    "cases_sha256": "b019fa5d49dbed056b2dc296f3ce20750965b891981f67fa591de8e338069684",
    "pinned_cases_sha256": "b019fa5d49dbed056b2dc296f3ce20750965b891981f67fa591de8e338069684",
    "base_files_sha256": "c10d0d262608948695b7f678933dd738e449e2bfb57501eaf10a63240b7f119f",
+   "owned": "main.gd",
+   "family": "corpus",
+   "catalog": "heavy"
+  },
+  {
+   "card": "corpus/gdscript/codecontests-714-e-sonya-and-problem-wihtout-a-legend-gdscript",
+   "slot": "codecontests-714-e-sonya-and-problem-wihtout-a-legend-gdscript",
+   "base": "403f059bc3938aaccde8592e8ef69bbbca86be1b",
+   "revision": 1,
+   "brief_sha256": "ae1844cb29fdab2469096d789d653782b026595326c1280e95d32bb535704535",
+   "cases_sha256": "9fda0634c978de6579d02006df412fdcc0055992c564d28e8f71b795dd70fb99",
+   "pinned_cases_sha256": "9fda0634c978de6579d02006df412fdcc0055992c564d28e8f71b795dd70fb99",
+   "base_files_sha256": "41e135e09a135b912c1d6043d4266e00ce51b0adb7abb3e0e2274ca4ba7bbd11",
    "owned": "main.gd",
    "family": "corpus",
    "catalog": "heavy"
@@ -3602,6 +3667,19 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/lobster2/codecontests-235-c-cyclical-quest-lobster",
+   "slot": "codecontests-235-c-cyclical-quest-lobster",
+   "base": "c37936c4d6c2689fd2f26248fb0dd0ce8a337641",
+   "revision": 1,
+   "brief_sha256": "16c96a719f3b9c584c757110deb6b9b8353bdd6a2fe60521315d1ca48cb57134",
+   "cases_sha256": "43457b9eb75497fd03bd2954f08c428d777092c47e5cc0a2480790eaab8e1119",
+   "pinned_cases_sha256": "43457b9eb75497fd03bd2954f08c428d777092c47e5cc0a2480790eaab8e1119",
+   "base_files_sha256": "e31b304a0916f10eb4ad2b3f6595130043551a95ac3d6a3dde0981b946bf8200",
+   "owned": "main.lobster",
+   "family": "corpus",
+   "catalog": "frontier"
+  },
+  {
    "card": "corpus/lobster2/codecontests-465-a-inc-arg-lobster",
    "slot": "codecontests-465-a-inc-arg-lobster",
    "base": "298acf10af0fe0a9af13ce68b571788a9d516fa2",
@@ -4759,6 +4837,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/odin/sprint-math-matching-barrier-odin",
+   "slot": "sprint-math-matching-barrier-odin",
+   "base": "8d223f22ec196fe98dff9188f933a78a9edd2642",
+   "revision": 1,
+   "brief_sha256": "8b120029ed970c3e81e95d8473d4e030ed4c960bb5d0318d582a069546869c91",
+   "cases_sha256": "3fa30792828b134187f893b2562f4943db4d973661bd74b405d3f48c06b3efcf",
+   "pinned_cases_sha256": "3fa30792828b134187f893b2562f4943db4d973661bd74b405d3f48c06b3efcf",
+   "base_files_sha256": "956c5ad2dfa194c82a754dcbff6e699bed55745f06c218a307cb934ec16de9bc",
+   "owned": "solution/solution.odin",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
    "card": "corpus/odin/sprint-original-coupled-lift-odin",
    "slot": "sprint-original-coupled-lift-odin",
    "base": "82e2084c07cb9f731a97bccac134cc0eb30f8a0c",
@@ -5721,6 +5812,19 @@
    "catalog": "extra"
   },
   {
+   "card": "corpus/python2/sprint-math-one-lie-identification-python",
+   "slot": "sprint-math-one-lie-identification-python",
+   "base": "5f4c02d6bdd74d28df5fa47a3cb5c8967c602180",
+   "revision": 1,
+   "brief_sha256": "25c753fdafcb50691e74f4ec4e272079a3462a2fad7ec6e231c13c94ee303cc7",
+   "cases_sha256": "47f0f34a53d8c993ec53c7bfb25cf3105d97ed86cd8b44eedce8a0bb3b6273c6",
+   "pinned_cases_sha256": "47f0f34a53d8c993ec53c7bfb25cf3105d97ed86cd8b44eedce8a0bb3b6273c6",
+   "base_files_sha256": "b746a2268ac522369fae4c0c8bcf37d0d7094372e88cee3a24f8b9da5f0095b8",
+   "owned": "one_lie_identification.py",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
    "card": "corpus/python2/stella-bottleneck-shipment-python",
    "slot": "stella-bottleneck-shipment-python",
    "base": "3cd84e59799016f651aa119034e5eb319bc8544f",
@@ -6033,6 +6137,32 @@
    "catalog": "incoming"
   },
   {
+   "card": "corpus/rust2/sprint-math-matching-barrier-rust",
+   "slot": "sprint-math-matching-barrier-rust",
+   "base": "86d4988f59cddfa6a35c7ed81a3bbb508a793caa",
+   "revision": 1,
+   "brief_sha256": "5951beea4e2b1f276e04debf780ec775e7284788fe5b581e55495da867106b70",
+   "cases_sha256": "5ddf241486539bb8bd50512983f47c259143150f2db27f82fa52ce2acae1a933",
+   "pinned_cases_sha256": "5ddf241486539bb8bd50512983f47c259143150f2db27f82fa52ce2acae1a933",
+   "base_files_sha256": "2f53cc5b68d3c3ea00eb5f5339c5d4971c52c0e2824691f40351e6a83e18f110",
+   "owned": "solution.rs",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
+   "card": "corpus/rust2/sprint-math-one-lie-identification-rust",
+   "slot": "sprint-math-one-lie-identification-rust",
+   "base": "c40dda4bd81f491e9b38d846188bd7cd0094a394",
+   "revision": 1,
+   "brief_sha256": "557641332caff56810b130273d36aaef228d67ba3c4ebde647f4e6fc397a4222",
+   "cases_sha256": "7db68ccc09b11dd7c16f6371ae90c48928138c9d7ccb7ef16d4399a71d554a83",
+   "pinned_cases_sha256": "7db68ccc09b11dd7c16f6371ae90c48928138c9d7ccb7ef16d4399a71d554a83",
+   "base_files_sha256": "4a96ff3ef28eced3b707bff1c0fc103ea195d6e849c06fb2d0dc28d42d125450",
+   "owned": "solution.rs",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
    "card": "corpus/rust2/sprint-original-coupled-lift-rust",
    "slot": "sprint-original-coupled-lift-rust",
    "base": "f43543a14716ba05040c6fb21c44703d3f9e77c7",
@@ -6041,6 +6171,19 @@
    "cases_sha256": "e40134e8d78625731c1ff02ded6fc3f89249a5199cfbb9a88e638265d586f976",
    "pinned_cases_sha256": "e40134e8d78625731c1ff02ded6fc3f89249a5199cfbb9a88e638265d586f976",
    "base_files_sha256": "073da09573c6c41f602748620653a2bb5ca9743b0023302d43d73c29ad22b0c9",
+   "owned": "main.rs",
+   "family": "corpus",
+   "catalog": "beyond"
+  },
+  {
+   "card": "corpus/rust2/sprint-original-orientation-prefix-rust",
+   "slot": "sprint-original-orientation-prefix-rust",
+   "base": "3219c9dd69724399045409af8ed087feef227b04",
+   "revision": 1,
+   "brief_sha256": "a65009004eb5f4ae5f84cc67e604da5e05031c00ab2a51f2c2a033d056ee4dfb",
+   "cases_sha256": "0d9a1ad3f5eb6f122f0d2d6ea0209ab025f5821b088e633a2d2460080709f1e2",
+   "pinned_cases_sha256": "0d9a1ad3f5eb6f122f0d2d6ea0209ab025f5821b088e633a2d2460080709f1e2",
+   "base_files_sha256": "01825b5ac4ec8596f8eae62b07a616ac919f6e621dbcdc0fe15c0943a445c2b4",
    "owned": "main.rs",
    "family": "corpus",
    "catalog": "beyond"
