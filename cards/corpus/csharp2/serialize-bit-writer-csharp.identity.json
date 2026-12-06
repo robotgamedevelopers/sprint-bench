@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "serialize:bit-writer"
+ ],
+ "identity": "card-identity/1",
+ "language": "csharp",
+ "port_of": null,
+ "problem_key": "content-v1:da281fa5db234e7cc604426faba22d18f6eb2eb67c8f2348fab50c0859c0681d",
+ "revision": 1,
+ "source_ids": [
+  "serialize/bit-writer"
+ ]
+}

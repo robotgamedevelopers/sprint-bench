@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-launch-256",
- "digest": "903a898f0e894fbf911d55c88d606cb588dd1fdbc9ddd553783a074aaa7a7a6a",
- "version": "launch-256",
+ "panel": "sprint-bench-panel-launch-256-bitwriter",
+ "digest": "866a5281d99569d1036be648e334d062a04999ae701de1ca06f24ee868eaa93e",
+ "version": "launch-256-bitwriter",
  "scoring_sha256": "87e37b50576aa4d78b5b66c06ba875206ea61e3f6c1f7d2df9e62cd38d052148",
  "cards": [
   {
@@ -217,6 +217,19 @@
    "cases_sha256": "859fb982a7eaa03d723fa98975ec06a3bc54d628138716ef07828191304cccc7",
    "pinned_cases_sha256": "859fb982a7eaa03d723fa98975ec06a3bc54d628138716ef07828191304cccc7",
    "base_files_sha256": "648794be38ea909b839a60d9de3c8bf27da7ff1de2669864236c61366b64e2e5",
+   "owned": "Solution.cs",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
+   "card": "corpus/csharp2/serialize-bit-writer-csharp",
+   "slot": "serialize-bit-writer-csharp",
+   "base": "81c05b1d6c92a412b275196cfab20fd3030226ff",
+   "revision": 1,
+   "brief_sha256": "4906fe1664b12ed1882fdfb16c9a56e6f2ee4da69fbd3f5e1afc0f6c4e671276",
+   "cases_sha256": "8082d93cb88738b6b486c7eb57da586efafcd1ab2633314fac175af94976c324",
+   "pinned_cases_sha256": "8082d93cb88738b6b486c7eb57da586efafcd1ab2633314fac175af94976c324",
+   "base_files_sha256": "f294f434182beac3f01a8034595a165fa86cfc7ff66c6208ffa3ee6dedba95c3",
    "owned": "Solution.cs",
    "family": "corpus",
    "catalog": "ready"
@@ -3017,7 +3030,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-launch-wave11-js",
-  "digest": "e2457705b42ee6014748a73d9f583d9a32b6eca4f929b0f2be328e24990bb23e"
+  "panel": "sprint-bench-panel-launch-256",
+  "digest": "903a898f0e894fbf911d55c88d606cb588dd1fdbc9ddd553783a074aaa7a7a6a"
  }
 }

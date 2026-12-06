@@ -1,0 +1,194 @@
+{
+ "canary": "sprint-corpus-b031945d-feb3-472d-99d6-1300455beea4",
+ "language": "csharp",
+ "toolchain": [
+  {
+   "cmd": [
+    "dotnet",
+    "--version"
+   ],
+   "min": "10.0",
+   "pattern": "(\\d+\\.\\d+\\.\\d+)"
+  }
+ ],
+ "env": {
+  "DOTNET_CLI_TELEMETRY_OPTOUT": "1",
+  "DOTNET_NOLOGO": "1",
+  "DOTNET_SKIP_FIRST_TIME_EXPERIENCE": "1",
+  "NUGET_PACKAGES": "{root}/tests/nuget"
+ },
+ "build": [
+  [
+   "dotnet",
+   "build",
+   "tests/gate/CaseRunner.csproj",
+   "-c",
+   "Release",
+   "--configfile",
+   "NuGet.Config",
+   "--disable-build-servers",
+   "-m:1",
+   "-p:NuGetAudit=false"
+  ]
+ ],
+ "run": [
+  "dotnet",
+  "tests/gate/bin/Release/net10.0/CaseRunner.dll"
+ ],
+ "interface": {
+  "functions": [
+   {
+    "compare": "exact",
+    "name": "pack_bits",
+    "params": [
+     {
+      "name": "widths",
+      "type": "list<int>"
+     },
+     {
+      "name": "values",
+      "type": "list<int>"
+     }
+    ],
+    "returns": "list<int>"
+   }
+  ],
+  "kind": "function"
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "pack_bits",
+   "args": [
+    [],
+    []
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "pack_bits",
+   "args": [
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "expected": {
+    "value": [
+     13
+    ]
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "pack_bits",
+   "args": [
+    [
+     8
+    ],
+    [
+     255
+    ]
+   ],
+   "expected": {
+    "value": [
+     255
+    ]
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "pack_bits",
+   "args": [
+    [
+     4,
+     5
+    ],
+    [
+     1,
+     23
+    ]
+   ],
+   "expected": {
+    "value": [
+     113,
+     1
+    ]
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "pack_bits",
+   "args": [
+    [
+     32,
+     32,
+     2
+    ],
+    [
+     4294967295,
+     0,
+     3
+    ]
+   ],
+   "expected": {
+    "value": [
+     255,
+     255,
+     255,
+     255,
+     0,
+     0,
+     0,
+     0,
+     3
+    ]
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "pack_bits",
+   "args": [
+    [
+     1,
+     1,
+     8,
+     8,
+     10,
+     16,
+     32
+    ],
+    [
+     0,
+     1,
+     10,
+     255,
+     1000,
+     50000,
+     9999999
+    ]
+   ],
+   "expected": {
+    "value": [
+     42,
+     252,
+     163,
+     15,
+     53,
+     252,
+     103,
+     137,
+     9,
+     0
+    ]
+   }
+  }
+ ]
+}
