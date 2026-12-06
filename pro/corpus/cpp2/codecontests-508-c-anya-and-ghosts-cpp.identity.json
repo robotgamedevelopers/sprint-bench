@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:508-c-anya-and-ghosts"
+ ],
+ "identity": "card-identity/1",
+ "language": "cpp",
+ "port_of": null,
+ "problem_key": "codeforces:508C",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/508-c-anya-and-ghosts"
+ ]
+}

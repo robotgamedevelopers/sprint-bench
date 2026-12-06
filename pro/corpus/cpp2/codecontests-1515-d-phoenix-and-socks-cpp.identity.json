@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1515-d-phoenix-and-socks"
+ ],
+ "identity": "card-identity/1",
+ "language": "cpp",
+ "port_of": null,
+ "problem_key": "codeforces:1515D",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1515-d-phoenix-and-socks"
+ ]
+}

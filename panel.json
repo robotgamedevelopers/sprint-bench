@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-flash-pro-candidates",
- "digest": "dadb05e4a5fb0105ec692b4713485a06b6cb06843f98c466b47bc97bfb252c2e",
+ "digest": "68520e39a12351708d37f5673c64e9ca9f464438eb35c3faefd32c7e68e024b3",
  "version": "flash-pro-candidates",
  "scoring_sha256": "132ac046d3b707c73ba1c538e464632d23111587026e4ccea58c17a54e163daa",
  "cards": [
@@ -2289,6 +2289,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/cpp2/codecontests-1515-d-phoenix-and-socks-cpp",
+   "slot": "codecontests-1515-d-phoenix-and-socks-cpp",
+   "base": "4b75af15740607239875dd7cd11958f6f3e19bf6",
+   "revision": 1,
+   "brief_sha256": "6ea1d7d87dba82be8e279c21d67dfffdfbcb0b00631bd8f95339d57304b93e75",
+   "cases_sha256": "0245b4bf06f1ea54dee125804c6b9c1dd1181c131d04ca76449ddb7bc920c9cf",
+   "pinned_cases_sha256": "0245b4bf06f1ea54dee125804c6b9c1dd1181c131d04ca76449ddb7bc920c9cf",
+   "base_files_sha256": "b58966e541380781ae160e8a593075cac83247d3b1d664f046c8e9e8fa7adb77",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
    "card": "corpus/cpp2/codecontests-1515-g-phoenix-and-odometers-cpp",
    "slot": "codecontests-1515-g-phoenix-and-odometers-cpp",
    "base": "a96133dc71102dde7e8f75b0ef16d84cd92d161d",
@@ -2531,6 +2544,19 @@
    "cases_sha256": "fae79dd85d30a5ca16bcac10bb9db32046782faf6b0d975127081b1b08cbf23d",
    "pinned_cases_sha256": "fae79dd85d30a5ca16bcac10bb9db32046782faf6b0d975127081b1b08cbf23d",
    "base_files_sha256": "2eab6f35060b5ad477fdc7dee120acc366e7305e06f470a118d40a2fae8facfd",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/cpp2/codecontests-22-b-bargaining-table-cpp",
+   "slot": "codecontests-22-b-bargaining-table-cpp",
+   "base": "4d33110628519a4cbe123f4f67120d039147395f",
+   "revision": 1,
+   "brief_sha256": "ef2b99f2d1fe5244fbbe15d261d74771f0c22e32ff18109ad181ac324a2cd5dd",
+   "cases_sha256": "7a1fe9747a983a546669e1c1d91db46e8da62db3b4b33bc48259408755969213",
+   "pinned_cases_sha256": "7a1fe9747a983a546669e1c1d91db46e8da62db3b4b33bc48259408755969213",
+   "base_files_sha256": "d068e28bebc5a80d1e63cf3ca5465a45e3d7649401b3ede99c5985726db4b0ae",
    "owned": "main.cpp",
    "family": "corpus",
    "catalog": "pro"
@@ -2830,6 +2856,19 @@
    "cases_sha256": "4d5d291705ca1075d3cebb22e3702d83db4bbb9c5ab7613a15002bf0d5276b17",
    "pinned_cases_sha256": "4d5d291705ca1075d3cebb22e3702d83db4bbb9c5ab7613a15002bf0d5276b17",
    "base_files_sha256": "c758335bea89655192fcc3d0097bdc584844fbc862073a3f982cfd3f70344ae4",
+   "owned": "main.cpp",
+   "family": "corpus",
+   "catalog": "pro"
+  },
+  {
+   "card": "corpus/cpp2/codecontests-508-c-anya-and-ghosts-cpp",
+   "slot": "codecontests-508-c-anya-and-ghosts-cpp",
+   "base": "21d882a4c16bceedbfec0c19735cbe0afd2748d7",
+   "revision": 1,
+   "brief_sha256": "ef00fe8fe402e30de9f52490fa12002b4b17b6b6be5c2afc5b11653147d55f90",
+   "cases_sha256": "b67cbd3debcef33b072726addb8c06a03e97cd9cc55bb62e2504afcbb84b22de",
+   "pinned_cases_sha256": "b67cbd3debcef33b072726addb8c06a03e97cd9cc55bb62e2504afcbb84b22de",
+   "base_files_sha256": "897182dcdd204184f7b731b4d4d85c732752e5c50d2a1e95fb86ab5a294ee5a6",
    "owned": "main.cpp",
    "family": "corpus",
    "catalog": "pro"
