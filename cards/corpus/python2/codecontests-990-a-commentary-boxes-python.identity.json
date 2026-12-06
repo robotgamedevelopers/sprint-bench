@@ -1,0 +1,11 @@
+{
+ "aliases": [],
+ "identity": "card-identity/1",
+ "language": "python",
+ "port_of": null,
+ "problem_key": "codeforces:990A",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/990-a-commentary-boxes"
+ ]
+}

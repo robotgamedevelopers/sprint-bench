@@ -1,6 +1,6 @@
 {
  "panel": "sprint-bench-panel-expand-1000-intake",
- "digest": "346f7641c15a61b664e8614896ed9a38b7f5c806280aeac5cd1472d965cb2f32",
+ "digest": "bff053d5e0969a58578075c7a55fa1505e0483fc2a854a6415c8474928f312b9",
  "version": "expand-1000-intake",
  "scoring_sha256": "485e4a9dab0a77cfaaf09d209eba68aac7d21cd12eb2147838488330ba0b053a",
  "cards": [
@@ -2497,6 +2497,19 @@
    "catalog": "ready"
   },
   {
+   "card": "corpus/python2/bapc-2024-jumbledscoreboards-python",
+   "slot": "bapc-2024-jumbledscoreboards-python",
+   "base": "558f870885bcfc6fa3e175384b2ecba259cd2d71",
+   "revision": 1,
+   "brief_sha256": "88f6a3806cd4910e6e1657975199cdfa31b49b79928f9d6eb8895616d71fbbf0",
+   "cases_sha256": "e75ce6b877ced7c6fe408882f0b5770ad1d03565710d573a84ad2779a57ee064",
+   "pinned_cases_sha256": "e75ce6b877ced7c6fe408882f0b5770ad1d03565710d573a84ad2779a57ee064",
+   "base_files_sha256": "c4ed3ac6abc8aaaa0517f5415d85e13f150dbc3ec33e52f40dee8f53932e7926",
+   "owned": "main.py",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
    "card": "corpus/python2/codecontests-1131-a-sea-battle-python",
    "slot": "codecontests-1131-a-sea-battle-python",
    "base": "44eeaff96c43e5495427a7ebe0c1e04e7addb661",
@@ -2557,6 +2570,19 @@
    "cases_sha256": "61189e4642f87a1ee8ee93f3c7755ba359d0194daea94938e64126bd527b3ec7",
    "pinned_cases_sha256": "61189e4642f87a1ee8ee93f3c7755ba359d0194daea94938e64126bd527b3ec7",
    "base_files_sha256": "ea4247d9d198efb2ee631e0c651a07e9f6e7de07e515642241aced5e23cbc768",
+   "owned": "main.py",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
+   "card": "corpus/python2/codecontests-990-a-commentary-boxes-python",
+   "slot": "codecontests-990-a-commentary-boxes-python",
+   "base": "255cab1e6b8cd7ab514536236ebc2c0a72daece2",
+   "revision": 1,
+   "brief_sha256": "56fccbb681035ecbf42efe06042665268824436b5bba897ef0c1817d591817a9",
+   "cases_sha256": "9ec570324c3074b4dd9ee4bee10c8ccea23cc100747535a5c04fc6a5a11daecb",
+   "pinned_cases_sha256": "9ec570324c3074b4dd9ee4bee10c8ccea23cc100747535a5c04fc6a5a11daecb",
+   "base_files_sha256": "9f157f302518da40dea49ec40d0503c73068f4ba30c8836c329e0423ecd78663",
    "owned": "main.py",
    "family": "corpus",
    "catalog": "ready"
@@ -2844,6 +2870,19 @@
    "pinned_cases_sha256": "0f4703a509368fdb41ae6ca0f7ba1b3229dfd66bbb9603433781b5ad7c1e5900",
    "base_files_sha256": "fc100202c4008a684b17c26e3a4c76920e7f1c52fe95bd9e92e9cf53a26c0588",
    "owned": "18.py",
+   "family": "corpus",
+   "catalog": "ready"
+  },
+  {
+   "card": "corpus/python2/humaneval-26",
+   "slot": "humaneval-26",
+   "base": "23bf3d244b525b83017857365e56cce4abc683cd",
+   "revision": 1,
+   "brief_sha256": "129f5a97324f0884ea18d95a74f55aad3552f8cd740b8564c4eff8756816071d",
+   "cases_sha256": "73d13f9ab1f93631c2f3b2ae08e9bfba03a1545c692b08329286f8cf4a508c57",
+   "pinned_cases_sha256": "73d13f9ab1f93631c2f3b2ae08e9bfba03a1545c692b08329286f8cf4a508c57",
+   "base_files_sha256": "a1517510c60802fd137c99a624cd9cbc5a128d4530ec0a6164b259bd3342ebea",
+   "owned": "26.py",
    "family": "corpus",
    "catalog": "ready"
   },
