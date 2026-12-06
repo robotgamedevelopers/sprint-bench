@@ -5,7 +5,7 @@
 | Browse cards | Difficulty target |
 | --- | --- |
 | [Flash](https://github.com/robotgamedevelopers/sprint-bench/tree/stella/flash-pro-1000/flash/) | Fast, easy tasks that inky --flash, DeepSeek v4.1, Haiku, Luna and Hydrogen all solve. |
-| [Pro](https://github.com/robotgamedevelopers/sprint-bench/tree/stella/flash-pro-1000/pro/) | Tasks inky --flash misses and most pro-tier models solve. |
+| [Pro](https://github.com/robotgamedevelopers/sprint-bench/tree/stella/flash-pro-1000/pro/) | Tasks that Sonnet, Terra, Hydrogen and MiniMax M4 all solve on their first attempt. |
 | [Heavy](https://github.com/robotgamedevelopers/sprint-bench/tree/stella/flash-pro-1000/heavy/) | Tasks DeepSeek Flash missed on its first attempt. |
 
 The linked folders contain candidates you can try while we verify each card’s difficulty.
