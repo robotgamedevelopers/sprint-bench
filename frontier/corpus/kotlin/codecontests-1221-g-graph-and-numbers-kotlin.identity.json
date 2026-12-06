@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1221G",
+ "language": "kotlin",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1221-g-graph-and-numbers"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1221-g-graph-and-numbers"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1263E",
+ "language": "scala",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1263-e-editor"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1263-e-editor"
+ ]
+}

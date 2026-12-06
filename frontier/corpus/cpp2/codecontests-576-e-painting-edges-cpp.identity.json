@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:576-e-painting-edges"
+ ],
+ "identity": "card-identity/1",
+ "language": "cpp",
+ "port_of": null,
+ "problem_key": "codeforces:576E",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/576-e-painting-edges"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1486-e-paired-payment"
+ ],
+ "identity": "card-identity/1",
+ "language": "zig",
+ "port_of": null,
+ "problem_key": "codeforces:1486E",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1486-e-paired-payment"
+ ]
+}
