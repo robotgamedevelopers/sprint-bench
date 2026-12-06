@@ -48,7 +48,7 @@ the Flash and Pro directories contain the briefs and starter files for those pan
 
 Flash is the default. `--extra` selects qualified surplus and `--incoming` selects cards awaiting qualification. To repeat a historical run, `--legacy-100` selects the [v0.1.0 roster](../panels/v0.1.0.json) and `--legacy-500` selects the [original five-tier roster](../panels/five-tier-500.json), both with the current scorer.
 
-`python3 scoring/route.py ROUTING.tsv --balance-qualified` applies a complete approved table, with columns `card`, `language`, `directory` and `brief_sha256`. The five difficulty names and `extra` are valid destinations. New approved cards that exceed their tier's language quota go into `extra/`. Add `--check` to inspect the planned moves. After applying a table, run `python3 scoring/panel.py write VERSION` and `python3 scoring/panel.py check`.
+`python3 scoring/route.py ROUTING.tsv --balance-qualified` applies a complete approved table, with columns `card`, `language`, `directory` and `brief_sha256`. Route current candidates to `flash/` or `pro/`. Approved cards above their tier's language quota go into `extra/`. Add `--check` to inspect the planned moves. After applying a table, run `python3 scoring/panel.py write VERSION` and `python3 scoring/panel.py check`.
 
 
 ## Card identity
@@ -100,27 +100,15 @@ to the manifest's BASE, owned files are the brief's PATHS, the gate is
 card's, and nothing needs an interactor or a pinned dataset file. Project
 Euler answers are refused unless hashed.
 
-## The proven rule
+## How cards are checked
 
-Every card in a difficulty tier is **proven**: a genuine reference implementation,
-written from the brief and the pinned BASE tree alone, turns both the
-card's public gate (`DONE-WHEN`) and the referee green, while the
-unmodified BASE tree fails both. Card bodies are published as they were
-proven, with exactly one mechanical change: toolchain paths in `TEST`/
-`DONE-WHEN` lines are environment variables (`$JAVA_HOME`,
-`$JUNIT_CONSOLE`, `$GODOT`, `$GOOSE`, `$GOOSE_STDLIB`, `$LOBSTER`), set
-by the runner from your `PATH`. Nothing else differs.
+Reviewers check the brief, run a reference solution against the public and held-back tests, and check that the grader catches incorrect solutions. Placement in `flash/` or `pro/` makes a card available for model trials. Tier qualification requires the independent model results described under [Get the cards](#get-the-cards).
 
-Each body opens with a `tier:` line (`tier: pro`) from the original
-brief format. It names the trial tier the card was proven under and
-carries no scoring meaning here. A card is only as hard as its brief: everything a
-solver needs is in the brief or in the schema repository at the pinned
-commit (see [CARD-QUALITY.md](CARD-QUALITY.md) for the defect classes this
-rule caught while the cards were made).
+Some older schema briefs carry a `tier:` label from their original trial. Use the recorded model results to judge their difficulty. The [card quality guide](CARD-QUALITY.md) describes the defects found while reviewing those briefs.
 
 ## Layout
 
-- `flash/`, `pro/`, `heavy/`, `frontier/`, `beyond/` — difficulty panels. `extra/` holds verified surplus and `incoming/` holds candidates.
+- `flash/`, `pro/` — candidates for the two available tiers. `extra/` holds verified surplus and `incoming/` holds candidates.
 - `<catalog>/<language>/<feature>.md` — schema cards. Front matter
   names the language, feature, slot, the pinned schema commit (`base`),
   and a canary GUID (below). The body is the brief a solver receives.
