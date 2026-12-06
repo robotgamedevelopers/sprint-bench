@@ -15,6 +15,10 @@ Results are identified by panel digest, card, revision and brief SHA-256 (the ca
 after the front matter). `VOID.tsv` is the same void list in machine-readable form.
 
 
+## C++ Reliable Packet Header revision 3
+
+The referee now checks 339 packet headers, including acknowledgment octet 254 and 16-bit sequence-number wraparound. The original blind solution passes the expanded suite.
+
 ## Correct case-insensitive verdicts for Detect Robots
 
 The C and Rust Pro candidates now accept upper- and lowercase verdicts in both public and held-back checks, as the task specifies. Previous scores belong to their original revisions.
