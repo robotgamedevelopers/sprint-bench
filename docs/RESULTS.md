@@ -12,7 +12,7 @@ Failed includes card timeouts. Not Attempted includes every card without a recor
 | Luna | 842 | 157 | 1 |
 | DeepSeek v4.1 Flash | 788 | 0 | 212 |
 | Hydrogen | 767 | 0 | 233 |
-| Grok | 623 | 59 | 318 |
+| Grok | 645 | 59 | 296 |
 | Spark | 82 | 2 | 916 |
 | Terra | 63 | 1 | 936 |
 | Haiku | 0 | 0 | 1000 |
