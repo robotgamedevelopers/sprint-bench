@@ -49,9 +49,6 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | c | mbpp-293-c | ✅ | ✅ |  |  |  |
 | c | mbpp-606-c | ✅ | ✅ |  |  |  |
 | c | mbpp-92-c | ✅ | ✅ |  |  |  |
-| c | sprint-math-cyclic-spectrum-identifiability-c |  | ✅ |  |  |  |
-| c | sprint-math-matching-barrier-c |  | ✅ |  |  |  |
-| c | sprint-math-one-lie-identification-c |  | ✅ |  |  |  |
 | c | sprint-original-coupled-lift-c |  | ✅ |  |  |  |
 | c | sprint-original-orientation-prefix-c |  | ✅ |  |  |  |
 | c | stella-bottleneck-shipment-c |  | ✅ |  |  |  |
@@ -65,6 +62,7 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | cpp | codecontests-1070-d-garbage-disposal-cpp | ❌ | ✅ |  |  |  |
 | cpp | codecontests-1107-b-digital-root-cpp | ✅ | ✅ |  |  |  |
 | cpp | codecontests-1118-b-tanya-and-candies-cpp | ✅ | ✅ |  |  |  |
+| cpp | codecontests-1131-a-sea-battle-cpp | ✅ | ✅ |  |  |  |
 | cpp | codecontests-1216-d-swords-cpp | ✅ | ✅ |  |  |  |
 | cpp | codecontests-1300-a-non-zero-cpp |  | ✅ |  |  |  |
 | cpp | codecontests-1335-a-candies-and-two-sisters-cpp |  | ✅ |  |  |  |
@@ -93,13 +91,13 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | cpp | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-cpp | ✅ | ✅ |  |  |  |
 | cpp | humaneval-159-cpp | ✅ | ✅ |  |  |  |
 | cpp | reliable-packet-header-cpp | ✅ | ✅ |  |  |  |
-| cpp | sprint-math-matching-barrier-cpp |  | ✅ |  |  |  |
 | cpp | sprint-math-one-lie-identification-cpp |  | ✅ |  |  |  |
 | cpp | sprint-original-coupled-lift-cpp |  | ✅ |  |  |  |
 | cpp | sprint-original-orientation-prefix-cpp |  | ✅ |  |  |  |
 | cpp | stella-bottleneck-shipment-cpp |  | ✅ |  |  |  |
 | csharp | codecontests-1054-a-elevator-or-stairs-csharp | ✅ | ✅ |  |  |  |
 | csharp | codecontests-1091-a-new-year-and-the-christmas-ornament-csharp | ✅ | ✅ |  |  |  |
+| csharp | codecontests-1131-a-sea-battle-csharp | ✅ | ✅ |  |  |  |
 | csharp | codecontests-1167-a-telephone-number-csharp | ✅ | ✅ |  |  |  |
 | csharp | codecontests-1216-f-wi-fi-csharp |  | ✅ |  |  |  |
 | csharp | codecontests-1263-e-editor-csharp | ✅ | ✅ |  |  |  |
@@ -135,9 +133,6 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | csharp | humaneval-26-csharp | ✅ | ✅ |  |  |  |
 | csharp | port-reliable-sequence | ✅ | ✅ |  |  |  |
 | csharp | serialize-bit-writer-csharp | ✅ | ✅ |  |  |  |
-| csharp | sprint-math-matching-barrier-csharp |  | ✅ |  |  |  |
-| csharp | sprint-math-one-lie-identification-csharp |  | ✅ |  |  |  |
-| csharp | sprint-original-coupled-lift-csharp |  | ✅ |  |  |  |
 | csharp | sprint-original-orientation-prefix-csharp |  | ✅ |  |  |  |
 | csharp | stella-bottleneck-shipment-csharp |  | ✅ |  |  |  |
 | gdscript | codecontests-1081-a-definite-game-gdscript | ✅ | ✅ |  |  |  |
@@ -180,8 +175,6 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | gdscript | mbpp-90-gdscript | ✅ | ✅ |  |  |  |
 | gdscript | mbpp-99-gdscript | ✅ | ✅ |  |  |  |
 | gdscript | port-reliable-packet-header | ✅ | ✅ |  |  |  |
-| gdscript | sprint-math-matching-barrier-gdscript |  | ✅ |  |  |  |
-| gdscript | sprint-math-one-lie-identification-gdscript |  | ✅ |  |  |  |
 | gdscript | sprint-original-coupled-lift-gdscript |  | ✅ |  |  |  |
 | gdscript | sprint-original-orientation-prefix-gdscript |  | ✅ |  |  |  |
 | gdscript | stella-bottleneck-shipment-gdscript |  | ✅ |  |  |  |
@@ -225,11 +218,11 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | go | mbpp-803-go | ✅ | ✅ |  |  |  |
 | go | mbpp-809-go | ✅ | ✅ |  |  |  |
 | go | mbpp-90-go | ✅ | ✅ |  |  |  |
-| go | sprint-math-matching-barrier-go |  | ✅ |  |  |  |
 | go | sprint-math-one-lie-identification-go |  | ✅ |  |  |  |
 | go | sprint-original-coupled-lift-go |  | ✅ |  |  |  |
 | go | sprint-original-orientation-prefix-go |  | ✅ |  |  |  |
 | go | stella-bottleneck-shipment-go |  | ✅ |  |  |  |
+| goose | codecontests-1081-a-definite-game-goose | ✅ | ✅ |  |  |  |
 | goose | codecontests-1091-a-new-year-and-the-christmas-ornament-goose | ✅ | ✅ |  |  |  |
 | goose | codecontests-1114-a-got-any-grapes-goose | ✅ | ✅ |  |  |  |
 | goose | codecontests-1328-a-divisibility-problem-goose | ✅ | ✅ |  |  |  |
@@ -264,9 +257,6 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | goose | mbpp-311-goose |  | ✅ |  |  |  |
 | goose | mbpp-388-goose |  | ✅ |  |  |  |
 | goose | mbpp-737-goose | ✅ | ✅ |  |  |  |
-| goose | sprint-math-cyclic-spectrum-identifiability-goose |  | ✅ |  |  |  |
-| goose | sprint-math-matching-barrier-goose |  | ✅ |  |  |  |
-| goose | sprint-math-one-lie-identification-goose |  | ✅ |  |  |  |
 | goose | sprint-original-coupled-lift-goose |  | ✅ |  |  |  |
 | goose | sprint-original-orientation-prefix-goose |  | ✅ |  |  |  |
 | goose | stella-bottleneck-shipment-goose |  | ✅ |  |  |  |
@@ -311,7 +301,6 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | java | humaneval-162-java | ✅ | ✅ |  |  |  |
 | java | humaneval-43-java | ✅ | ✅ |  |  |  |
 | java | humaneval-52-java | ✅ | ✅ |  |  |  |
-| java | sprint-math-matching-barrier-java |  | ✅ |  |  |  |
 | java | sprint-math-one-lie-identification-java |  | ✅ |  |  |  |
 | java | sprint-original-coupled-lift-java |  | ✅ |  |  |  |
 | java | sprint-original-orientation-prefix-java |  | ✅ |  |  |  |
@@ -319,6 +308,7 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | js | codecontests-1370-e-binary-subsequence-rotation-js |  | ✅ |  |  |  |
 | js | codecontests-1458-a-row-gcd-js | ✅ | ✅ |  |  |  |
 | js | codecontests-1458-d-flip-and-reverse-js | ❌ | ✅ |  |  |  |
+| js | codecontests-675-c-money-transfers-js | ✅ | ✅ |  |  |  |
 | js | ex-majority-element-js | ✅ | ✅ |  |  |  |
 | js | ex-rate-limiter-js | ✅ | ✅ |  |  |  |
 | js | humaneval-120-js | ✅ | ✅ |  |  |  |
@@ -354,11 +344,11 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | js | mbpp-644-js | ✅ | ✅ |  |  |  |
 | js | mbpp-732-js | ✅ | ✅ |  |  |  |
 | js | mbpp-788-js | ✅ | ✅ |  |  |  |
-| js | sprint-math-matching-barrier-js |  | ✅ |  |  |  |
 | js | sprint-math-one-lie-identification-js |  | ✅ |  |  |  |
 | js | sprint-original-coupled-lift-js |  | ✅ |  |  |  |
 | js | sprint-original-orientation-prefix-js |  | ✅ |  |  |  |
 | js | stella-bottleneck-shipment-js |  | ✅ |  |  |  |
+| kotlin | codecontests-1131-a-sea-battle-kotlin | ✅ | ✅ |  |  |  |
 | kotlin | codecontests-1263-e-editor-kotlin |  | ✅ |  |  |  |
 | kotlin | codecontests-13-e-holes-kotlin |  | ✅ |  |  |  |
 | kotlin | codecontests-1389-c-good-string-kotlin |  | ✅ |  |  |  |
@@ -401,10 +391,6 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | kotlin | mbpp-644-kotlin |  | ✅ |  |  |  |
 | kotlin | mbpp-788-kotlin | ✅ | ✅ |  |  |  |
 | kotlin | port-reliable-sequence-buffer | ✅ | ✅ |  |  |  |
-| kotlin | sprint-math-cyclic-spectrum-identifiability-kotlin |  | ✅ |  |  |  |
-| kotlin | sprint-math-matching-barrier-kotlin |  | ✅ |  |  |  |
-| kotlin | sprint-math-one-lie-identification-kotlin |  | ✅ |  |  |  |
-| kotlin | sprint-original-coupled-lift-kotlin |  | ✅ |  |  |  |
 | kotlin | sprint-original-orientation-prefix-kotlin |  | ✅ |  |  |  |
 | kotlin | stella-bottleneck-shipment-kotlin |  | ✅ |  |  |  |
 | lobster | codecontests-1091-a-new-year-and-the-christmas-ornament-lobster | ✅ | ✅ |  |  |  |
@@ -414,6 +400,7 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | lobster | codecontests-1221-g-graph-and-numbers-lobster |  | ✅ |  |  |  |
 | lobster | codecontests-1263-e-editor-lobster | ❌ | ✅ |  |  |  |
 | lobster | codecontests-1328-a-divisibility-problem-lobster | ✅ | ✅ |  |  |  |
+| lobster | codecontests-1445-b-elimination-lobster | ✅ | ✅ |  |  |  |
 | lobster | codecontests-145-a-lucky-conversion-lobster | ✅ | ✅ |  |  |  |
 | lobster | codecontests-1459-b-move-and-turn-lobster | ✅ | ✅ |  |  |  |
 | lobster | codecontests-1515-g-phoenix-and-odometers-lobster |  | ✅ |  |  |  |
@@ -429,10 +416,6 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | lobster | codecontests-888-b-buggy-robot-lobster |  | ✅ |  |  |  |
 | lobster | codecontests-899-a-splitting-in-teams-lobster |  | ✅ |  |  |  |
 | lobster | codecontests-911-c-three-garlands-lobster |  | ✅ |  |  |  |
-| lobster | codecontests-990-a-commentary-boxes-lobster |  | ✅ |  |  |  |
-| lobster | sprint-math-clock-ledger-gaps-lobster |  | ✅ |  |  |  |
-| lobster | sprint-math-matching-barrier-lobster |  | ✅ |  |  |  |
-| lobster | sprint-math-one-lie-identification-lobster |  | ✅ |  |  |  |
 | lobster | sprint-original-coupled-lift-lobster |  | ✅ |  |  |  |
 | lobster | sprint-original-orientation-prefix-lobster |  | ✅ |  |  |  |
 | lobster | stella-bottleneck-shipment-lobster |  | ✅ |  |  |  |
@@ -474,8 +457,6 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | lua | ex-basics-monitor-rush-lua | ✅ | ✅ |  |  |  |
 | lua | ex-series-lua | ✅ | ✅ |  |  |  |
 | lua | humaneval-52-lua | ✅ | ✅ |  |  |  |
-| lua | sprint-math-cyclic-spectrum-identifiability-lua |  | ✅ |  |  |  |
-| lua | sprint-math-matching-barrier-lua |  | ✅ |  |  |  |
 | lua | sprint-math-one-lie-identification-lua |  | ✅ |  |  |  |
 | lua | sprint-original-coupled-lift-lua |  | ✅ |  |  |  |
 | lua | sprint-original-orientation-prefix-lua |  | ✅ |  |  |  |
@@ -511,16 +492,14 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | moo | codecontests-984-a-game-moo | ✅ | ✅ |  |  |  |
 | moo | ex-basics-monitor-rush-moo | ✅ | ✅ |  |  |  |
 | moo | humaneval-108-moo | ✅ | ✅ |  |  |  |
+| moo | humaneval-131-moo | ✅ | ✅ |  |  |  |
 | moo | port-fixed-sqrt | ✅ | ✅ |  |  |  |
-| moo | sprint-math-clock-ledger-gaps-moo |  | ✅ |  |  |  |
-| moo | sprint-math-cyclic-spectrum-identifiability-moo |  | ✅ |  |  |  |
-| moo | sprint-math-matching-barrier-moo |  | ✅ |  |  |  |
-| moo | sprint-math-one-lie-identification-moo |  | ✅ |  |  |  |
 | moo | sprint-original-coupled-lift-moo |  | ✅ |  |  |  |
 | moo | sprint-original-orientation-prefix-moo |  | ✅ |  |  |  |
 | moo | stella-bottleneck-shipment-moo |  | ✅ |  |  |  |
 | odin | codecontests-1091-a-new-year-and-the-christmas-ornament-odin | ✅ | ✅ |  |  |  |
 | odin | codecontests-1114-a-got-any-grapes-odin | ✅ | ✅ |  |  |  |
+| odin | codecontests-1131-a-sea-battle-odin | ✅ | ✅ |  |  |  |
 | odin | codecontests-1167-a-telephone-number-odin | ✅ | ✅ |  |  |  |
 | odin | codecontests-1202-f-you-are-given-some-letters-odin |  | ✅ |  |  |  |
 | odin | codecontests-1216-f-wi-fi-odin |  | ✅ |  |  |  |
@@ -528,6 +507,7 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | odin | codecontests-1271-a-suits-odin |  | ✅ |  |  |  |
 | odin | codecontests-13-e-holes-odin |  | ✅ |  |  |  |
 | odin | codecontests-1353-f-decreasing-heights-odin | ❌ | ✅ |  |  |  |
+| odin | codecontests-1366-a-shovels-and-swords-odin | ✅ | ✅ |  |  |  |
 | odin | codecontests-1445-b-elimination-odin |  | ✅ |  |  |  |
 | odin | codecontests-1486-e-paired-payment-odin |  | ✅ |  |  |  |
 | odin | codecontests-1515-g-phoenix-and-odometers-odin |  | ✅ |  |  |  |
@@ -553,7 +533,6 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | odin | ex-majority-element-odin | ✅ | ✅ |  |  |  |
 | odin | mbpp-139-odin | ✅ | ✅ |  |  |  |
 | odin | mbpp-606-odin | ✅ | ✅ |  |  |  |
-| odin | sprint-math-matching-barrier-odin |  | ✅ |  |  |  |
 | odin | sprint-math-one-lie-identification-odin |  | ✅ |  |  |  |
 | odin | sprint-original-coupled-lift-odin |  | ✅ |  |  |  |
 | odin | sprint-original-orientation-prefix-odin |  | ✅ |  |  |  |
@@ -599,14 +578,14 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | python | mbpp-420-python | ✅ | ✅ |  |  |  |
 | python | mbpp-432-python | ✅ | ✅ |  |  |  |
 | python | mbpp-458-python | ✅ | ✅ |  |  |  |
-| python | mbpp-477-python |  | ✅ |  |  |  |
-| python | sprint-math-matching-barrier-python |  | ✅ |  |  |  |
+| python | mbpp-477-python | ✅ | ✅ |  |  |  |
 | python | sprint-math-one-lie-identification-python |  | ✅ |  |  |  |
 | python | sprint-original-coupled-lift-python |  | ✅ |  |  |  |
 | python | stella-bottleneck-shipment-python |  | ✅ |  |  |  |
 | rust | codecontests-1047-b-cover-points-rust | ✅ | ✅ |  |  |  |
 | rust | codecontests-1054-a-elevator-or-stairs-rust | ✅ | ✅ |  |  |  |
 | rust | codecontests-1107-b-digital-root-rust | ✅ | ✅ |  |  |  |
+| rust | codecontests-1131-a-sea-battle-rust | ✅ | ✅ |  |  |  |
 | rust | codecontests-1300-a-non-zero-rust | ✅ | ✅ |  |  |  |
 | rust | codecontests-1328-a-divisibility-problem-rust | ✅ | ✅ |  |  |  |
 | rust | codecontests-1335-a-candies-and-two-sisters-rust | ✅ | ✅ |  |  |  |
@@ -644,7 +623,6 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | rust | mbpp-614-rust | ✅ | ✅ |  |  |  |
 | rust | mbpp-770-rust | ✅ | ✅ |  |  |  |
 | rust | mbpp-99-rust | ✅ | ✅ |  |  |  |
-| rust | sprint-math-cyclic-spectrum-identifiability-rust |  | ✅ |  |  |  |
 | rust | sprint-math-matching-barrier-rust |  | ✅ |  |  |  |
 | rust | sprint-math-one-lie-identification-rust |  | ✅ |  |  |  |
 | rust | sprint-original-coupled-lift-rust |  | ✅ |  |  |  |
@@ -692,7 +670,6 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | scala | mbpp-787-scala | ✅ | ✅ |  |  |  |
 | scala | mbpp-788-scala | ✅ | ✅ |  |  |  |
 | scala | mbpp-90-scala | ✅ | ✅ |  |  |  |
-| scala | sprint-math-matching-barrier-scala |  | ✅ |  |  |  |
 | scala | sprint-math-one-lie-identification-scala |  | ✅ |  |  |  |
 | scala | sprint-original-coupled-lift-scala |  | ✅ |  |  |  |
 | scala | sprint-original-orientation-prefix-scala |  | ✅ |  |  |  |
@@ -737,7 +714,6 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | starlark | mbpp-586-starlark | ✅ | ✅ |  |  |  |
 | starlark | mbpp-606-starlark | ✅ | ✅ |  |  |  |
 | starlark | mbpp-614-starlark | ✅ | ✅ |  |  |  |
-| starlark | sprint-math-matching-barrier-starlark |  | ✅ |  |  |  |
 | starlark | sprint-math-one-lie-identification-starlark |  | ✅ |  |  |  |
 | starlark | sprint-original-coupled-lift-starlark |  | ✅ |  |  |  |
 | starlark | sprint-original-orientation-prefix-starlark |  | ✅ |  |  |  |
@@ -837,10 +813,10 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | c | codenet-p00740-c |  |  | ✅ |  | ✅ |  |  |
 | c | codenet-p00753-c |  |  | ✅ |  | ✅ |  |  |
 | c | codenet-p00754-c |  |  | ✅ |  | ✅ |  |  |
-| c | codenet-p00777-c |  |  | ✅ |  | ✅ |  |  |
-| c | codenet-p00836-c |  |  | ✅ |  | ✅ |  |  |
-| c | codenet-p01093-c |  |  | ✅ |  | ✅ |  |  |
 | c | ex-knapsack-c | ❌ |  | ✅ |  |  |  |  |
+| c | sprint-math-cyclic-spectrum-identifiability-c | ❌ |  | ✅ |  |  |  |  |
+| c | sprint-math-matching-barrier-c | ❌ |  | ✅ |  |  |  |  |
+| c | sprint-math-one-lie-identification-c | ❌ |  | ✅ |  |  |  |  |
 | cpp | bapc-2018-hamster-cpp |  |  | ✅ |  | ✅ |  |  |
 | cpp | bapc-2019-g-cpp |  |  | ✅ |  | ✅ |  |  |
 | cpp | bapc-2023-examstudyplanning-cpp |  |  | ✅ |  | ✅ |  |  |
@@ -854,7 +830,6 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | cpp | codecontests-1095-f-make-it-connected-cpp |  |  | ✅ |  | ✅ |  |  |
 | cpp | codecontests-1101-e-polycarp-s-new-job-cpp |  |  | ✅ |  | ✅ |  |  |
 | cpp | codecontests-1108-f-mst-unification-cpp | ❌ |  | ✅ |  |  |  |  |
-| cpp | codecontests-1131-a-sea-battle-cpp | ✅ |  | ✅ |  |  |  |  |
 | cpp | codecontests-1136-d-nastya-is-buying-lunch-cpp |  |  | ✅ |  | ✅ |  |  |
 | cpp | codecontests-1165-e-two-arrays-and-sum-of-functions-cpp |  |  | ✅ |  | ✅ |  |  |
 | cpp | codecontests-1183-h-subsequences-hard-version-cpp |  |  | ✅ |  | ✅ |  |  |
@@ -897,6 +872,7 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | cpp | codecontests-487-e-tourists-cpp | ❌ |  | ✅ |  |  |  |  |
 | cpp | codecontests-50-b-choosing-symbol-pairs-cpp |  |  | ✅ |  | ✅ |  |  |
 | cpp | codecontests-865-d-buy-low-sell-high-cpp | ❌ |  | ✅ |  |  |  |  |
+| cpp | sprint-math-matching-barrier-cpp | ❌ |  | ✅ |  |  |  |  |
 | csharp | codecontests-1010-e-store-csharp |  |  | ✅ |  | ✅ |  |  |
 | csharp | codecontests-1019-e-raining-season-csharp |  |  | ✅ |  | ✅ |  |  |
 | csharp | codecontests-1023-g-pisces-csharp |  |  |  |  | ✅ |  |  |
@@ -908,7 +884,6 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | csharp | codecontests-1103-d-professional-layer-csharp |  |  |  |  | ✅ |  |  |
 | csharp | codecontests-1119-f-niyaz-and-small-degrees-csharp |  |  | ✅ |  | ✅ |  |  |
 | csharp | codecontests-1129-d-isolation-csharp |  |  | ✅ |  | ✅ |  |  |
-| csharp | codecontests-1131-a-sea-battle-csharp | ✅ |  | ✅ |  |  |  |  |
 | csharp | codecontests-1137-e-train-car-selection-csharp |  |  | ✅ |  | ✅ |  |  |
 | csharp | codecontests-1142-d-foreigner-csharp |  |  | ✅ |  | ✅ |  |  |
 | csharp | codecontests-1149-b-three-religions-csharp |  |  | ✅ |  |  |  |  |
@@ -948,11 +923,12 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | csharp | codecontests-578-d-lcs-again-csharp | ❌ |  | ✅ |  |  |  |  |
 | csharp | codecontests-743-a-vladik-and-flights-csharp | ❌ |  | ✅ |  |  |  |  |
 | csharp | codecontests-865-d-buy-low-sell-high-csharp | ❌ |  | ✅ |  |  |  |  |
-| csharp | codenet-p00018-csharp |  |  | ✅ |  | ✅ |  |  |
-| csharp | codenet-p00357-csharp |  |  | ✅ |  | ✅ |  |  |
 | csharp | codenet-p00378-csharp |  |  | ✅ |  | ✅ |  |  |
 | csharp | codenet-p00591-csharp |  |  | ✅ |  | ✅ |  |  |
 | csharp | cyclic-spectrum-identifiability-csharp | ❌ |  | ✅ |  |  |  |  |
+| csharp | sprint-math-matching-barrier-csharp | ❌ |  | ✅ |  |  |  |  |
+| csharp | sprint-math-one-lie-identification-csharp | ❌ |  | ✅ |  |  |  |  |
+| csharp | sprint-original-coupled-lift-csharp | ❌ |  | ✅ |  |  |  |  |
 | gdscript | codecontests-1010-e-store-gdscript |  |  | ✅ |  | ✅ |  |  |
 | gdscript | codecontests-1019-e-raining-season-gdscript |  |  | ✅ |  | ✅ |  |  |
 | gdscript | codecontests-1023-g-pisces-gdscript |  |  |  |  | ✅ |  |  |
@@ -983,7 +959,6 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | gdscript | codecontests-1353-f-decreasing-heights-gdscript |  |  | ✅ |  |  |  |  |
 | gdscript | codecontests-1371-f-raging-thunder-gdscript |  |  | ✅ |  | ✅ |  |  |
 | gdscript | codecontests-1515-g-phoenix-and-odometers-gdscript |  |  | ✅ |  | ✅ |  |  |
-| gdscript | codecontests-1525-a-potion-making-gdscript |  |  | ✅ |  | ✅ |  |  |
 | gdscript | codecontests-1562-a-the-miracle-and-the-sleeper-gdscript | ❌ |  | ✅ |  |  |  |  |
 | gdscript | codecontests-1572-c-paint-gdscript | ❌ |  | ✅ |  |  |  |  |
 | gdscript | codecontests-1580-d-subsequence-gdscript | ❌ |  | ✅ |  |  |  |  |
@@ -999,7 +974,6 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | gdscript | codecontests-799-a-carrot-cakes-gdscript |  |  | ✅ |  | ✅ |  |  |
 | gdscript | codecontests-865-d-buy-low-sell-high-gdscript | ❌ |  | ✅ |  |  |  |  |
 | gdscript | codecontests-988-f-rain-and-umbrellas-gdscript |  |  | ✅ |  | ✅ |  |  |
-| gdscript | codecontests-990-a-commentary-boxes-gdscript |  |  | ✅ |  | ✅ |  |  |
 | gdscript | humaneval-26-gdscript |  |  | ✅ |  | ✅ |  |  |
 | gdscript | humaneval-35-gdscript |  |  | ✅ |  | ✅ |  |  |
 | gdscript | mbpp-292-gdscript |  |  | ✅ |  | ✅ |  |  |
@@ -1009,6 +983,8 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | gdscript | mbpp-586-gdscript |  |  | ✅ |  | ✅ |  |  |
 | gdscript | mbpp-606-gdscript |  |  | ✅ |  | ✅ |  |  |
 | gdscript | mbpp-614-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | sprint-math-matching-barrier-gdscript | ❌ |  | ✅ |  |  |  |  |
+| gdscript | sprint-math-one-lie-identification-gdscript | ❌ |  | ✅ |  |  |  |  |
 | go | bapc-2021-lopsidedlineup-go | ✅ |  | ✅ |  |  |  |  |
 | go | codecontests-1114-a-got-any-grapes-go | ✅ |  | ✅ |  |  |  |  |
 | go | codecontests-1149-d-abandoning-roads-go |  |  | ✅ |  | ✅ |  |  |
@@ -1054,7 +1030,6 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | go | humaneval-42-go |  |  | ✅ |  | ✅ |  |  |
 | go | humaneval-43-go |  |  | ✅ |  | ✅ |  |  |
 | go | humaneval-52-go |  |  | ✅ |  | ✅ |  |  |
-| go | humaneval-73-go |  |  | ✅ |  | ✅ |  |  |
 | go | mbpp-139-go |  |  | ✅ |  | ✅ |  |  |
 | go | mbpp-292-go |  |  | ✅ |  | ✅ |  |  |
 | go | mbpp-293-go |  |  | ✅ |  | ✅ |  |  |
@@ -1064,6 +1039,7 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | go | mbpp-432-go |  |  | ✅ |  | ✅ |  |  |
 | go | mbpp-606-go |  |  | ✅ |  | ✅ |  |  |
 | go | mbpp-614-go |  |  | ✅ |  | ✅ |  |  |
+| go | sprint-math-matching-barrier-go | ❌ |  | ✅ |  |  |  |  |
 | goose | codecontests-1010-e-store-goose |  |  | ✅ |  | ✅ |  |  |
 | goose | codecontests-1023-g-pisces-goose |  |  |  |  | ✅ |  |  |
 | goose | codecontests-1036-g-sources-and-sinks-goose |  |  | ✅ |  | ✅ |  |  |
@@ -1071,7 +1047,6 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | goose | codecontests-1054-g-new-road-network-goose |  |  | ✅ |  | ✅ |  |  |
 | goose | codecontests-1054-h-epic-convolution-goose |  |  | ✅ |  | ✅ |  |  |
 | goose | codecontests-1056-h-detect-robots-goose |  |  | ✅ |  | ✅ |  |  |
-| goose | codecontests-1081-a-definite-game-goose | ✅ |  | ✅ |  |  |  |  |
 | goose | codecontests-1103-d-professional-layer-goose |  |  |  |  | ✅ |  |  |
 | goose | codecontests-1119-f-niyaz-and-small-degrees-goose |  |  |  |  | ✅ |  |  |
 | goose | codecontests-1129-d-isolation-goose |  |  | ✅ |  | ✅ |  |  |
@@ -1087,9 +1062,7 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | goose | codecontests-1210-g-mateusz-and-escape-room-goose |  |  | ✅ |  | ✅ |  |  |
 | goose | codecontests-1221-g-graph-and-numbers-goose |  |  | ✅ |  | ✅ |  |  |
 | goose | codecontests-1238-g-adilbek-and-the-watering-system-goose |  |  | ✅ |  | ✅ |  |  |
-| goose | codecontests-1279-f-new-year-and-handle-change-goose |  |  | ✅ |  | ✅ |  |  |
 | goose | codecontests-13-e-holes-goose |  |  | ✅ |  |  |  |  |
-| goose | codecontests-1307-f-cow-and-vacation-goose |  |  |  |  | ✅ |  |  |
 | goose | codecontests-1371-f-raging-thunder-goose |  |  | ✅ |  | ✅ |  |  |
 | goose | codecontests-1451-a-subtract-or-divide-goose | ❌ |  | ✅ |  |  |  |  |
 | goose | codecontests-1458-d-flip-and-reverse-goose | ❌ |  | ✅ |  |  |  |  |
@@ -1120,6 +1093,9 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | goose | mbpp-787-goose |  |  | ✅ |  | ✅ |  |  |
 | goose | mbpp-803-goose |  |  | ✅ |  | ✅ |  |  |
 | goose | mbpp-99-goose | ❌ |  | ✅ |  |  |  |  |
+| goose | sprint-math-cyclic-spectrum-identifiability-goose | ❌ |  | ✅ |  |  |  |  |
+| goose | sprint-math-matching-barrier-goose | ❌ |  | ✅ |  |  |  |  |
+| goose | sprint-math-one-lie-identification-goose | ❌ |  | ✅ |  |  |  |  |
 | java | bapc-2025-accidentalarithmetic-java |  |  | ✅ |  | ✅ |  |  |
 | java | codecontests-1129-d-isolation-java |  |  | ✅ |  |  |  |  |
 | java | codecontests-1131-a-sea-battle-java |  |  | ✅ |  | ✅ |  |  |
@@ -1169,12 +1145,12 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | java | codecontests-48-c-the-race-java |  |  | ✅ |  | ✅ |  |  |
 | java | codecontests-492-d-vanya-and-computer-game-java |  |  | ✅ |  | ✅ |  |  |
 | java | codecontests-493-c-vasya-and-basketball-java |  |  | ✅ |  | ✅ |  |  |
-| java | codecontests-50-b-choosing-symbol-pairs-java |  |  | ✅ |  | ✅ |  |  |
 | java | codecontests-584-b-kolya-and-tanya-java |  |  | ✅ |  | ✅ |  |  |
 | java | codecontests-599-b-spongebob-and-joke-java |  |  | ✅ |  | ✅ |  |  |
 | java | codecontests-630-g-challenge-pennants-java |  |  | ✅ |  | ✅ |  |  |
 | java | codecontests-865-d-buy-low-sell-high-java | ❌ |  | ✅ |  |  |  |  |
 | java | humaneval-134-java | ❌ |  | ✅ |  |  |  |  |
+| java | sprint-math-matching-barrier-java | ❌ |  | ✅ |  |  |  |  |
 | js | cf-1154f-js |  |  | ✅ |  |  |  |  |
 | js | cf-1371f-js |  |  | ✅ |  |  |  |  |
 | js | codecontests-1065-e-side-transmutations-js |  |  | ✅ |  | ✅ |  |  |
@@ -1201,7 +1177,6 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | js | codecontests-264-b-good-sequences-js |  |  | ✅ |  | ✅ |  |  |
 | js | codecontests-573-b-bear-and-blocks-js |  |  | ✅ |  | ✅ |  |  |
 | js | codecontests-578-d-lcs-again-js | ❌ |  | ✅ |  |  |  |  |
-| js | codecontests-675-c-money-transfers-js | ✅ |  | ✅ |  |  |  |  |
 | js | codecontests-714-e-sonya-and-problem-wihtout-a-legend-js | ❌ |  | ✅ |  |  |  |  |
 | js | codecontests-865-d-buy-low-sell-high-js |  |  | ✅ |  | ✅ |  |  |
 | js | codecontests-988-f-rain-and-umbrellas-js | ❌ |  | ✅ |  |  |  |  |
@@ -1230,6 +1205,7 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | js | humaneval-14-js |  |  | ✅ |  | ✅ |  |  |
 | js | humaneval-157-js |  |  | ✅ |  | ✅ |  |  |
 | js | humaneval-43-js |  |  | ✅ |  | ✅ |  |  |
+| js | sprint-math-matching-barrier-js | ❌ |  | ✅ |  |  |  |  |
 | kotlin | bapc-2024-jumbledscoreboards-kotlin | ✅ |  | ✅ |  |  |  |  |
 | kotlin | codecontests-1010-e-store-kotlin |  |  | ✅ |  | ✅ |  |  |
 | kotlin | codecontests-1036-g-sources-and-sinks-kotlin |  |  | ✅ |  | ✅ |  |  |
@@ -1241,7 +1217,6 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | kotlin | codecontests-1108-f-mst-unification-kotlin |  |  | ✅ |  | ✅ |  |  |
 | kotlin | codecontests-1119-f-niyaz-and-small-degrees-kotlin |  |  | ✅ |  | ✅ |  |  |
 | kotlin | codecontests-1129-d-isolation-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | codecontests-1131-a-sea-battle-kotlin | ✅ |  | ✅ |  |  |  |  |
 | kotlin | codecontests-1137-e-train-car-selection-kotlin |  |  | ✅ |  | ✅ |  |  |
 | kotlin | codecontests-1142-d-foreigner-kotlin |  |  | ✅ |  | ✅ |  |  |
 | kotlin | codecontests-1149-b-three-religions-kotlin |  |  | ✅ |  |  |  |  |
@@ -1274,18 +1249,19 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | kotlin | humaneval-115-kotlin |  |  | ✅ |  | ✅ |  |  |
 | kotlin | humaneval-117-kotlin |  |  | ✅ |  | ✅ |  |  |
 | kotlin | humaneval-126-kotlin |  |  | ✅ |  | ✅ |  |  |
-| kotlin | humaneval-128-kotlin |  |  | ✅ |  | ✅ |  |  |
 | kotlin | humaneval-131-kotlin |  |  | ✅ |  | ✅ |  |  |
 | kotlin | humaneval-134-kotlin |  |  | ✅ |  | ✅ |  |  |
 | kotlin | humaneval-140-kotlin |  |  | ✅ |  | ✅ |  |  |
 | kotlin | humaneval-155-kotlin |  |  | ✅ |  | ✅ |  |  |
 | kotlin | humaneval-157-kotlin |  |  | ✅ |  | ✅ |  |  |
 | kotlin | humaneval-158-kotlin |  |  | ✅ |  | ✅ |  |  |
-| kotlin | humaneval-26-kotlin |  |  | ✅ |  | ✅ |  |  |
-| kotlin | humaneval-35-kotlin |  |  | ✅ |  | ✅ |  |  |
 | kotlin | humaneval-43-kotlin |  |  | ✅ |  | ✅ |  |  |
 | kotlin | humaneval-52-kotlin |  |  | ✅ |  | ✅ |  |  |
 | kotlin | humaneval-82-kotlin |  |  | ✅ |  | ✅ |  |  |
+| kotlin | sprint-math-cyclic-spectrum-identifiability-kotlin | ❌ |  | ✅ |  |  |  |  |
+| kotlin | sprint-math-matching-barrier-kotlin | ❌ |  | ✅ |  |  |  |  |
+| kotlin | sprint-math-one-lie-identification-kotlin | ❌ |  | ✅ |  |  |  |  |
+| kotlin | sprint-original-coupled-lift-kotlin | ❌ |  | ✅ |  |  |  |  |
 | lobster | codecontests-1010-e-store-lobster |  |  | ✅ |  | ✅ |  |  |
 | lobster | codecontests-1019-e-raining-season-lobster |  |  | ✅ |  | ✅ |  |  |
 | lobster | codecontests-1023-g-pisces-lobster |  |  |  |  | ✅ |  |  |
@@ -1303,18 +1279,14 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | lobster | codecontests-1182-f-maximum-sine-lobster |  |  | ✅ |  | ✅ |  |  |
 | lobster | codecontests-1197-f-coloring-game-lobster |  |  | ✅ |  | ✅ |  |  |
 | lobster | codecontests-1202-f-you-are-given-some-letters-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1210-g-mateusz-and-escape-room-lobster |  |  |  |  | ✅ |  |  |
 | lobster | codecontests-1279-f-new-year-and-handle-change-lobster |  |  | ✅ |  | ✅ |  |  |
-| lobster | codecontests-1307-f-cow-and-vacation-lobster |  |  |  |  | ✅ |  |  |
 | lobster | codecontests-1313-e-concatenation-with-intersection-lobster |  |  | ✅ |  | ✅ |  |  |
-| lobster | codecontests-1326-f2-wise-men-hard-version-lobster |  |  | ✅ |  | ✅ |  |  |
 | lobster | codecontests-1366-f-jog-around-the-graph-lobster |  |  | ✅ |  | ✅ |  |  |
 | lobster | codecontests-1371-f-raging-thunder-lobster |  |  | ✅ |  | ✅ |  |  |
 | lobster | codecontests-1389-c-good-string-lobster | ❌ |  | ✅ |  |  |  |  |
 | lobster | codecontests-1425-c-captain-of-knights-lobster |  |  | ✅ |  | ✅ |  |  |
 | lobster | codecontests-1433-g-reducing-delivery-cost-lobster | ❌ |  | ✅ |  |  |  |  |
 | lobster | codecontests-1439-e-cheat-and-win-lobster |  |  | ✅ |  | ✅ |  |  |
-| lobster | codecontests-1445-b-elimination-lobster | ✅ |  | ✅ |  |  |  |  |
 | lobster | codecontests-1451-a-subtract-or-divide-lobster | ❌ |  | ✅ |  |  |  |  |
 | lobster | codecontests-1455-f-string-and-operations-lobster |  |  | ✅ |  | ✅ |  |  |
 | lobster | codecontests-1455-g-forbidden-value-lobster |  |  | ✅ |  | ✅ |  |  |
@@ -1342,6 +1314,10 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | lobster | codecontests-799-a-carrot-cakes-lobster | ❌ |  | ✅ |  |  |  |  |
 | lobster | codecontests-859-a-declined-finalists-lobster | ❌ |  | ✅ |  |  |  |  |
 | lobster | codecontests-988-f-rain-and-umbrellas-lobster | ❌ |  | ✅ |  |  |  |  |
+| lobster | codecontests-990-a-commentary-boxes-lobster | ❌ |  | ✅ |  |  |  |  |
+| lobster | sprint-math-clock-ledger-gaps-lobster | ❌ |  | ✅ |  |  |  |  |
+| lobster | sprint-math-matching-barrier-lobster | ❌ |  | ✅ |  |  |  |  |
+| lobster | sprint-math-one-lie-identification-lobster | ❌ |  | ✅ |  |  |  |  |
 | lua | codecontests-1010-e-store-lua |  |  | ✅ |  | ✅ |  |  |
 | lua | codecontests-1019-e-raining-season-lua |  |  | ✅ |  | ✅ |  |  |
 | lua | codecontests-1023-g-pisces-lua |  |  |  |  | ✅ |  |  |
@@ -1382,9 +1358,7 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | lua | codecontests-1425-c-captain-of-knights-lua |  |  | ✅ |  | ✅ |  |  |
 | lua | codecontests-1439-e-cheat-and-win-lua |  |  | ✅ |  | ✅ |  |  |
 | lua | codecontests-1445-b-elimination-lua | ❌ |  | ✅ |  |  |  |  |
-| lua | codecontests-1453-f-even-harder-lua |  |  | ✅ |  | ✅ |  |  |
 | lua | codecontests-1455-f-string-and-operations-lua |  |  | ✅ |  | ✅ |  |  |
-| lua | codecontests-1455-g-forbidden-value-lua |  |  | ✅ |  | ✅ |  |  |
 | lua | codecontests-1458-d-flip-and-reverse-lua |  |  | ✅ |  | ✅ |  |  |
 | lua | codecontests-1515-g-phoenix-and-odometers-lua | ❌ |  | ✅ |  |  |  |  |
 | lua | codecontests-1517-g-starry-night-camping-lua |  |  | ✅ |  | ✅ |  |  |
@@ -1397,6 +1371,8 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | lua | codecontests-743-a-vladik-and-flights-lua | ❌ |  | ✅ |  |  |  |  |
 | lua | codecontests-865-d-buy-low-sell-high-lua | ❌ |  | ✅ |  |  |  |  |
 | lua | humaneval-35-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | sprint-math-cyclic-spectrum-identifiability-lua | ❌ |  | ✅ |  |  |  |  |
+| lua | sprint-math-matching-barrier-lua | ❌ |  | ✅ |  |  |  |  |
 | moo | codecontests-1010-e-store-moo |  |  | ✅ |  | ✅ |  |  |
 | moo | codecontests-1019-e-raining-season-moo |  |  | ✅ |  | ✅ |  |  |
 | moo | codecontests-1023-g-pisces-moo |  |  | ✅ |  | ✅ |  |  |
@@ -1420,10 +1396,7 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | moo | codecontests-1208-h-red-blue-tree-moo |  |  |  |  | ✅ |  |  |
 | moo | codecontests-1210-g-mateusz-and-escape-room-moo |  |  |  |  | ✅ |  |  |
 | moo | codecontests-1216-f-wi-fi-moo | ❌ |  | ✅ |  |  |  |  |
-| moo | codecontests-1238-g-adilbek-and-the-watering-system-moo |  |  | ✅ |  | ✅ |  |  |
-| moo | codecontests-1279-f-new-year-and-handle-change-moo |  |  | ✅ |  | ✅ |  |  |
 | moo | codecontests-1307-f-cow-and-vacation-moo |  |  | ✅ |  | ✅ |  |  |
-| moo | codecontests-1313-e-concatenation-with-intersection-moo |  |  | ✅ |  | ✅ |  |  |
 | moo | codecontests-1334-g-substring-search-moo |  |  | ✅ |  | ✅ |  |  |
 | moo | codecontests-1366-f-jog-around-the-graph-moo |  |  | ✅ |  | ✅ |  |  |
 | moo | codecontests-1366-g-construct-the-string-moo |  |  | ✅ |  | ✅ |  |  |
@@ -1451,7 +1424,10 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | moo | codecontests-859-a-declined-finalists-moo | ❌ |  | ✅ |  |  |  |  |
 | moo | codecontests-865-d-buy-low-sell-high-moo | ❌ |  | ✅ |  |  |  |  |
 | moo | codecontests-911-c-three-garlands-moo | ❌ |  | ✅ |  |  |  |  |
-| moo | humaneval-131-moo | ✅ |  | ✅ |  |  |  |  |
+| moo | sprint-math-clock-ledger-gaps-moo | ❌ |  | ✅ |  |  |  |  |
+| moo | sprint-math-cyclic-spectrum-identifiability-moo | ❌ |  | ✅ |  |  |  |  |
+| moo | sprint-math-matching-barrier-moo | ❌ |  | ✅ |  |  |  |  |
+| moo | sprint-math-one-lie-identification-moo | ❌ |  | ✅ |  |  |  |  |
 | odin | codecontests-1010-e-store-odin |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1019-e-raining-season-odin |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1023-g-pisces-odin |  |  |  |  | ✅ |  |  |
@@ -1464,7 +1440,6 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | odin | codecontests-1103-d-professional-layer-odin |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1119-f-niyaz-and-small-degrees-odin |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1129-d-isolation-odin |  |  | ✅ |  | ✅ |  |  |
-| odin | codecontests-1131-a-sea-battle-odin | ✅ |  | ✅ |  |  |  |  |
 | odin | codecontests-1137-e-train-car-selection-odin |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1142-d-foreigner-odin |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1149-b-three-religions-odin |  |  | ✅ |  |  |  |  |
@@ -1480,7 +1455,6 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | odin | codecontests-1313-e-concatenation-with-intersection-odin |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1335-a-candies-and-two-sisters-odin | ❌ |  | ✅ |  |  |  |  |
 | odin | codecontests-1361-e-james-and-the-chase-odin |  |  | ✅ |  | ✅ |  |  |
-| odin | codecontests-1366-a-shovels-and-swords-odin | ✅ |  | ✅ |  |  |  |  |
 | odin | codecontests-1366-f-jog-around-the-graph-odin |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1389-c-good-string-odin | ❌ |  | ✅ |  |  |  |  |
 | odin | codecontests-1392-i-kevin-and-grid-odin |  |  | ✅ |  | ✅ |  |  |
@@ -1507,6 +1481,7 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | odin | codecontests-865-d-buy-low-sell-high-odin | ❌ |  | ✅ |  |  |  |  |
 | odin | codecontests-876-a-trip-for-meal-odin | ❌ |  | ✅ |  |  |  |  |
 | odin | codecontests-984-a-game-odin | ❌ |  | ✅ |  |  |  |  |
+| odin | sprint-math-matching-barrier-odin | ❌ |  | ✅ |  |  |  |  |
 | python | cf-1154f-python |  |  | ✅ |  |  |  |  |
 | python | cf-1371f-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-1029-e-tree-with-small-distances-python |  |  | ✅ |  | ✅ |  |  |
@@ -1560,9 +1535,9 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | python | codecontests-852-e-casinos-and-travel-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-859-g-circle-of-numbers-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-865-d-buy-low-sell-high-python |  |  | ✅ |  | ✅ |  |  |
-| python | codecontests-868-d-huge-strings-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-988-f-rain-and-umbrellas-python | ❌ |  | ✅ |  |  |  |  |
 | python | humaneval-134-python | ❌ |  | ✅ |  |  |  |  |
+| python | sprint-math-matching-barrier-python | ❌ |  | ✅ |  |  |  |  |
 | rust | codecontests-1010-e-store-rust |  |  | ✅ |  | ✅ |  |  |
 | rust | codecontests-1019-e-raining-season-rust |  |  | ✅ |  | ✅ |  |  |
 | rust | codecontests-1023-g-pisces-rust |  |  |  |  | ✅ |  |  |
@@ -1576,7 +1551,6 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | rust | codecontests-1108-f-mst-unification-rust |  |  | ✅ |  |  |  |  |
 | rust | codecontests-1119-f-niyaz-and-small-degrees-rust |  |  | ✅ |  | ✅ |  |  |
 | rust | codecontests-1129-d-isolation-rust |  |  | ✅ |  | ✅ |  |  |
-| rust | codecontests-1131-a-sea-battle-rust | ✅ |  | ✅ |  |  |  |  |
 | rust | codecontests-1137-e-train-car-selection-rust |  |  | ✅ |  | ✅ |  |  |
 | rust | codecontests-1142-d-foreigner-rust |  |  |  |  | ✅ |  |  |
 | rust | codecontests-1149-d-abandoning-roads-rust |  |  |  |  | ✅ |  |  |
@@ -1618,6 +1592,7 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | rust | codenet-p00357-rust |  |  | ✅ |  | ✅ |  |  |
 | rust | codenet-p00378-rust |  |  | ✅ |  | ✅ |  |  |
 | rust | codenet-p00740-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | sprint-math-cyclic-spectrum-identifiability-rust | ❌ |  | ✅ |  |  |  |  |
 | scala | codecontests-1037-g-a-game-on-strings-scala |  |  | ✅ |  | ✅ |  |  |
 | scala | codecontests-1108-f-mst-unification-scala |  |  | ✅ |  | ✅ |  |  |
 | scala | codecontests-1129-d-isolation-scala |  |  | ✅ |  |  |  |  |
@@ -1671,9 +1646,9 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | scala | humaneval-26-scala |  |  | ✅ |  | ✅ |  |  |
 | scala | humaneval-35-scala |  |  | ✅ |  | ✅ |  |  |
 | scala | humaneval-82-scala |  |  | ✅ |  | ✅ |  |  |
-| scala | mbpp-139-scala |  |  | ✅ |  | ✅ |  |  |
 | scala | mbpp-557-scala |  |  | ✅ |  | ✅ |  |  |
 | scala | mbpp-614-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | sprint-math-matching-barrier-scala | ❌ |  | ✅ |  |  |  |  |
 | starlark | cf-1154f-starlark |  |  | ✅ |  |  |  |  |
 | starlark | cf-1371f-starlark |  |  | ✅ |  |  |  |  |
 | starlark | codecontests-1029-e-tree-with-small-distances-starlark |  |  | ✅ |  | ✅ |  |  |
@@ -1723,12 +1698,12 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | starlark | codecontests-988-f-rain-and-umbrellas-starlark | ❌ |  | ✅ |  |  |  |  |
 | starlark | humaneval-126-starlark |  |  | ✅ |  | ✅ |  |  |
 | starlark | humaneval-128-starlark |  |  | ✅ |  | ✅ |  |  |
-| starlark | humaneval-131-starlark |  |  | ✅ |  | ✅ |  |  |
 | starlark | humaneval-134-starlark |  |  | ✅ |  | ✅ |  |  |
 | starlark | humaneval-158-starlark |  |  | ✅ |  | ✅ |  |  |
 | starlark | humaneval-35-starlark |  |  | ✅ |  | ✅ |  |  |
 | starlark | humaneval-43-starlark |  |  | ✅ |  | ✅ |  |  |
 | starlark | humaneval-52-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | sprint-math-matching-barrier-starlark | ❌ |  | ✅ |  |  |  |  |
 | zig | codecontests-1010-e-store-zig |  |  | ✅ |  | ✅ |  |  |
 | zig | codecontests-1036-g-sources-and-sinks-zig |  |  | ✅ |  | ✅ |  |  |
 | zig | codecontests-1037-g-a-game-on-strings-zig |  |  | ✅ |  | ✅ |  |  |
