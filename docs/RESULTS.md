@@ -31,7 +31,7 @@ Successful and Failed count graded cards. Not Attempted counts selected cards wi
 | Hydrogen | 100 | 0 | 0 |
 | DeepSeek v4.1 Flash | 90 | 0 | 10 |
 | Grok | 90 | 2 | 0 |
-| Terra | 8 | 3 | 87 |
+| Terra | 10 | 5 | 85 |
 | inky pro | 3 | 0 | 94 |
 | DeepSeek v4.0 Pro | 0 | 0 | 100 |
 | Haiku | 0 | 0 | 100 |
@@ -51,8 +51,8 @@ Successful and Failed count graded cards. Not Attempted counts selected cards wi
 | Hydrogen | 20 | 0 | 0 |
 | Neon | 20 | 0 | 0 |
 | Grok | 9 | 6 | 0 |
-| Sol 6.2 | 4 | 10 | 6 |
-| Terra | 3 | 9 | 6 |
+| Sol 6.2 | 6 | 11 | 3 |
+| Terra | 5 | 13 | 2 |
 | DeepSeek v4.0 Pro | 0 | 0 | 19 |
 | DeepSeek v4.1 Flash | 0 | 20 | 0 |
 | Haiku | 0 | 0 | 20 |
