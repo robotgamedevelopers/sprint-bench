@@ -9,7 +9,7 @@ base_files_sha256: 43e1a5ab0afd3ea78fd5fc7837a94eb2d8cf90fa7d48afbf5bd1f41a7d72b
 cases_sha256: f6a484eaee1afed879209116259c03e77bf3707f2977a18b04b29d9fdf7d9e4b
 owned: main.js
 licence: CC-BY-4.0
-notice: extra/pro/corpus/js2/codecontests-264-b-good-sequences-js.base/NOTICE.md
+notice: extra/flash/corpus/js2/codecontests-264-b-good-sequences-js.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.js

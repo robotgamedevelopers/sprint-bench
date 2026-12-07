@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codecontests-21-c-stripe-2-js
+language: js2
+corpus_language: js
+revision: 1
+base: a6bfa8f00732fd3b2c22fea5780ef5151d19b71d
+base_files_sha256: 951ec323eff6e799ba33a5fc3f1191838d77e54eeb89df423ce0a1f6552c57d7
+cases_sha256: 314fe3b4f3e3c316502988123b08024c7667e526373d333f7b73592011249dd6
+owned: main.js
+licence: CC-BY-4.0
+notice: extra/flash/corpus/js2/codecontests-21-c-stripe-2-js.base/NOTICE.md
+---
+tier: pro
+PATHS: main.js
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=js2 source=codecontests/21-c-stripe-2 kind=spec-impl
+
 # Stripe 2 (JavaScript)
 
 ## The task
@@ -51,5 +71,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 21_C. Stripe 2` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/21/C), via codeforces-or-description2code.); see `NOTICE.md`.
-
-[Full card](../extra/pro/corpus/js2/codecontests-21-c-stripe-2-js.md) · [Starter files](../extra/pro/corpus/js2/codecontests-21-c-stripe-2-js.base/)

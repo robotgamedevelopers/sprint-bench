@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codecontests-172-d-calendar-reform-java
+language: java2
+corpus_language: java
+revision: 1
+base: 347b74f11a986cfb19d6019d8d7df682c4d6ec7e
+base_files_sha256: a4ac50cac5b2a8a1f15092c3141972d62eed62aeef6b35210d841388f064b20d
+cases_sha256: 0802252045c5144effcab7cce4e9a70e23f7965bc714add62212a064721b7d96
+owned: Main.java
+licence: CC-BY-4.0
+notice: extra/flash/corpus/java2/codecontests-172-d-calendar-reform-java.base/NOTICE.md
+---
+tier: pro
+PATHS: Main.java
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=java2 source=codecontests/172-d-calendar-reform kind=spec-impl
+
 # Calendar Reform (Java)
 
 ## The task
@@ -69,5 +89,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 172_D. Calendar Reform` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/172/D), via codeforces-or-description2code.); see `NOTICE.md`.
-
-[Full card](../extra/pro/corpus/java2/codecontests-172-d-calendar-reform-java.md) · [Starter files](../extra/pro/corpus/java2/codecontests-172-d-calendar-reform-java.base/)

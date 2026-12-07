@@ -1,23 +1,3 @@
----
-family: corpus
-slot: codecontests-1216-e1-numerical-sequence-easy-version-cpp
-language: cpp2
-corpus_language: cpp
-revision: 1
-base: 1bece68830a862bf56dc92c7ca8884dca9ee7f65
-base_files_sha256: 3b86fa213c61f07edf320b410483d3eeb2e69ff07e703801d82559898ee1b4df
-cases_sha256: e10a5c359fd7a7d77f492bc7694bf86202a5de9041ad8ef6484e4342e044fabe
-owned: main.cpp
-licence: CC-BY-4.0
-notice: extra/pro/corpus/cpp2/codecontests-1216-e1-numerical-sequence-easy-version-cpp.base/NOTICE.md
----
-tier: pro
-PATHS: main.cpp
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=cpp2 source=codecontests/1216-e1-numerical-sequence-easy-version kind=spec-impl
-
 # Numerical Sequence (easy version) (C++)
 
 ## The task
@@ -101,3 +81,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 1216_E1. Numerical Sequence (easy version)` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1216/E1), via codeforces-or-description2code.); see `NOTICE.md`.
+
+[Full card](../extra/flash/corpus/cpp2/codecontests-1216-e1-numerical-sequence-easy-version-cpp.md) · [Starter files](../extra/flash/corpus/cpp2/codecontests-1216-e1-numerical-sequence-easy-version-cpp.base/)

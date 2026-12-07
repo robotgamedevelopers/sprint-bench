@@ -1,23 +1,3 @@
----
-family: corpus
-slot: codecontests-17-b-hierarchy-java
-language: java2
-corpus_language: java
-revision: 1
-base: 63b8458a6486f86c9bb2b8e88f5124ddbf6fbe8a
-base_files_sha256: 54d47e595ea58e3149d31a6e896f73a0bee67808b0e1b9a876b10fa888fb1388
-cases_sha256: 8f27fcff19ea5405a8e3d3575a54cdee5dee4910b0c65b83ba23d1c4c3a3555d
-owned: Main.java
-licence: CC-BY-4.0
-notice: extra/pro/corpus/java2/codecontests-17-b-hierarchy-java.base/NOTICE.md
----
-tier: pro
-PATHS: Main.java
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=java2 source=codecontests/17-b-hierarchy kind=spec-impl
-
 # Hierarchy (Java)
 
 ## The task
@@ -85,3 +65,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 17_B. Hierarchy` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/17/B), via codeforces-or-description2code.); see `NOTICE.md`.
+
+[Full card](../extra/flash/corpus/java2/codecontests-17-b-hierarchy-java.md) · [Starter files](../extra/flash/corpus/java2/codecontests-17-b-hierarchy-java.base/)
