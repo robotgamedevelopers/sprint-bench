@@ -18,12 +18,12 @@ No Frontier cards have been selected yet.
 | Language | Card | DeepSeek<br>v4.1 Flash | DeepSeek<br>v4.0 Pro | Opus<br>5.5 | Luna | Terra | Sol<br>6.2 | Hydrogen | Neon | MiniMax<br>M4 | Grok | Spark |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | cpp | bapc-2020-c-cpp | ❌ | ❌ |  |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| cpp | codecontests-1260-d-a-game-with-traps-cpp | ❌ |  |  |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| cpp | codecontests-1260-d-a-game-with-traps-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | csharp | codecontests-1056-h-detect-robots-csharp | ❌ |  |  |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | goose | codecontests-1019-e-raining-season-goose | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  | ✅ |  |
-| lobster | codecontests-1054-h-epic-convolution-lobster | ❌ |  |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |
+| lobster | codecontests-1054-h-epic-convolution-lobster | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |
 | lobster | codecontests-1129-d-isolation-lobster | ❌ | ❌ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |
-| lobster | codecontests-1216-f-wi-fi-lobster | ❌ |  |  |  | ❌ | ❌ | ✅ | ✅ |  | ❌ |  |
+| lobster | codecontests-1216-f-wi-fi-lobster | ❌ | ❌ |  |  | ❌ | ❌ | ✅ | ✅ |  | ❌ |  |
 | lobster | codecontests-1238-g-adilbek-and-the-watering-system-lobster | ❌ |  |  |  | ❌ | ❌ | ✅ | ✅ |  | ❌ |  |
 | lobster | codecontests-1370-e-binary-subsequence-rotation-lobster | ❌ | ❌ |  |  | ❌ | ❌ | ✅ | ✅ |  | ❌ |  |
 | lobster | codecontests-1392-i-kevin-and-grid-lobster | ❌ |  |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |
@@ -77,7 +77,7 @@ No Frontier cards have been selected yet.
 | java | codecontests-358-d-dima-and-hares-java | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | java | codecontests-382-b-number-busters-java | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | java | codecontests-39-e-what-has-dirichlet-got-to-do-with-that-java | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
-| java | codecontests-630-g-challenge-pennants-java | ❌ |  | ✅ |  |  |  | ❌ | ✅ |  | ✅ |  |
+| java | codecontests-630-g-challenge-pennants-java | ❌ |  | ✅ | ✅ |  |  | ❌ | ✅ |  | ✅ |  |
 | js | codecontests-1149-b-three-religions-js | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | js | codecontests-1181-d-irrigation-js | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | js | codecontests-1263-e-editor-js | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
