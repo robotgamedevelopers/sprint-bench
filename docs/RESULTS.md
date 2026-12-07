@@ -34,13 +34,13 @@ Failed includes card timeouts. Not Attempted includes every card without a recor
 | DeepSeek v4.0 Pro | 17 | 0 | 83 |
 | Terra | 10 | 5 | 85 |
 | inky pro | 3 | 3 | 94 |
+| Sol 6.2 | 1 | 0 | 99 |
 | Haiku | 0 | 0 | 100 |
 | inky flash | 0 | 95 | 5 |
 | Luna | 0 | 0 | 100 |
 | MiniMax M4 | 0 | 0 | 100 |
 | Neon | 0 | 0 | 100 |
 | Opus 5.5 | 0 | 0 | 100 |
-| Sol 6.2 | 0 | 0 | 100 |
 | Sonnet | 0 | 0 | 100 |
 | Spark | 0 | 0 | 100 |
 
