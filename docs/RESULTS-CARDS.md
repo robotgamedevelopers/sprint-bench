@@ -194,8 +194,8 @@ No Frontier cards have been selected yet.
 | c | codenet-p00603-c | ✅ | ✅ |  | ❌ | ✅ | ✅ |  |  |  |
 | c | codenet-p00637-c | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | c | codenet-p00740-c | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
-| c | codenet-p00753-c | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
-| c | codenet-p00754-c | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+| c | codenet-p00753-c | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+| c | codenet-p00754-c | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | c | codenet-p00836-c | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | c | codenet-p01093-c | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | c | codenet-p01094-c | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
@@ -269,10 +269,10 @@ No Frontier cards have been selected yet.
 | cpp | codecontests-465-a-inc-arg-cpp | ✅ |  |  | ✅ |  |  |  |  |  |
 | cpp | codecontests-474-c-captain-marmot-cpp | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | cpp | codecontests-476-a-dreamoon-and-stairs-cpp | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
-| cpp | codecontests-50-b-choosing-symbol-pairs-cpp | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+| cpp | codecontests-50-b-choosing-symbol-pairs-cpp | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | cpp | codecontests-617-a-elephant-cpp | ✅ |  |  |  |  |  |  |  |  |
 | cpp | codecontests-677-a-vanya-and-fence-cpp | ✅ | ✅ |  |  | ✅ |  |  |  |  |
-| cpp | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-cpp | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-cpp | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | cpp | humaneval-159-cpp | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | cpp | reliable-packet-header-cpp | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
 | csharp | codecontests-10-a-power-consumption-calculation-csharp | ✅ |  |  | ✅ |  | ✅ |  |  |  |
@@ -294,7 +294,7 @@ No Frontier cards have been selected yet.
 | csharp | codecontests-1459-b-move-and-turn-csharp | ✅ |  |  | ✅ |  | ✅ |  |  |  |
 | csharp | codecontests-1475-a-odd-divisor-csharp | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | csharp | codecontests-1581-b-diameter-of-graph-csharp | ✅ |  |  | ✅ |  | ✅ |  |  |  |
-| csharp | codecontests-168-a-wizards-and-demonstration-csharp | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+| csharp | codecontests-168-a-wizards-and-demonstration-csharp | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | csharp | codecontests-194-a-exams-csharp | ✅ |  |  |  |  | ✅ |  |  |  |
 | csharp | codecontests-365-a-good-number-csharp | ✅ |  |  | ✅ |  |  |  |  |  |
 | csharp | codecontests-381-a-sereja-and-dima-csharp | ✅ |  |  | ✅ |  | ✅ |  |  |  |
@@ -305,7 +305,7 @@ No Frontier cards have been selected yet.
 | csharp | codecontests-476-a-dreamoon-and-stairs-csharp | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | csharp | codecontests-479-a-expression-csharp | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | csharp | codecontests-50-a-domino-piling-csharp | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
-| csharp | codecontests-50-b-choosing-symbol-pairs-csharp | ✅ |  |  |  |  | ✅ |  |  |  |
+| csharp | codecontests-50-b-choosing-symbol-pairs-csharp | ✅ |  |  | ✅ |  | ✅ |  |  |  |
 | csharp | codecontests-610-a-pasha-and-stick-csharp | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
 | csharp | codecontests-617-a-elephant-csharp | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
 | csharp | codecontests-735-a-ostap-and-grasshopper-csharp | ✅ |  |  | ✅ |  | ✅ |  |  |  |
@@ -329,12 +329,12 @@ No Frontier cards have been selected yet.
 | csharp | codenet-p01880-csharp | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | csharp | humaneval-115-csharp | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | csharp | humaneval-117-csharp | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
-| csharp | humaneval-26-csharp | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+| csharp | humaneval-26-csharp | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | csharp | port-reliable-sequence | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
 | csharp | serialize-bit-writer-csharp | ✅ | ✅ |  |  | ✅ |  |  |  |  |
 | gdscript | codecontests-1081-a-definite-game-gdscript | ✅ | ✅ |  | ✅ | ✅ |  | ❌ |  |  |
 | gdscript | codecontests-1091-a-new-year-and-the-christmas-ornament-gdscript | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
-| gdscript | codecontests-1114-a-got-any-grapes-gdscript | ✅ | ✅ |  | ❌ | ✅ |  | ❌ |  |  |
+| gdscript | codecontests-1114-a-got-any-grapes-gdscript | ✅ | ✅ |  | ❌ | ✅ | ❌ | ❌ |  |  |
 | gdscript | codecontests-1459-b-move-and-turn-gdscript | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | gdscript | codecontests-448-d-multiplication-table-gdscript | ✅ | ✅ |  | ✅ |  | ✅ |  |  |  |
 | gdscript | codecontests-617-a-elephant-gdscript | ✅ | ✅ |  |  | ✅ |  | ✅ |  |  |
@@ -353,7 +353,7 @@ No Frontier cards have been selected yet.
 | gdscript | humaneval-140-gdscript | ✅ |  |  | ✅ |  |  |  |  |  |
 | gdscript | humaneval-157-gdscript | ✅ | ✅ |  | ❌ | ✅ |  |  |  |  |
 | gdscript | humaneval-18-gdscript | ✅ |  |  | ✅ |  |  |  |  |  |
-| gdscript | humaneval-26-gdscript | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+| gdscript | humaneval-26-gdscript | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | gdscript | humaneval-35-gdscript | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
 | gdscript | humaneval-42-gdscript | ✅ |  |  |  |  |  |  |  |  |
 | gdscript | humaneval-52-gdscript | ✅ | ✅ |  |  | ✅ |  |  |  |  |
@@ -378,12 +378,12 @@ No Frontier cards have been selected yet.
 | gdscript | mbpp-586-gdscript | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  |
 | gdscript | mbpp-606-gdscript | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  |
 | gdscript | mbpp-614-gdscript | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
-| gdscript | mbpp-623-gdscript | ✅ |  |  |  | ✅ |  |  |  |  |
+| gdscript | mbpp-623-gdscript | ✅ |  |  | ✅ | ✅ |  |  |  |  |
 | gdscript | mbpp-644-gdscript | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |
 | gdscript | mbpp-71-gdscript | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | gdscript | mbpp-732-gdscript | ✅ |  |  | ✅ | ✅ |  |  |  |  |
-| gdscript | mbpp-754-gdscript | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
-| gdscript | mbpp-770-gdscript | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+| gdscript | mbpp-754-gdscript | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+| gdscript | mbpp-770-gdscript | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | gdscript | mbpp-782-gdscript | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
 | gdscript | mbpp-787-gdscript | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
 | gdscript | mbpp-803-gdscript | ✅ | ✅ |  |  |  |  |  |  |  |
@@ -402,11 +402,11 @@ No Frontier cards have been selected yet.
 | go | codecontests-474-d-flowers-go | ✅ | ✅ |  | ✅ | ✅ |  |  |  | ✅ |
 | go | codecontests-799-a-carrot-cakes-go | ✅ | ✅ |  | ✅ |  |  |  |  | ✅ |
 | go | codecontests-990-a-commentary-boxes-go | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  | ✅ |
-| go | codenet-p00017-go | ✅ | ✅ |  | ✅ | ✅ |  |  |  | ✅ |
+| go | codenet-p00017-go | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  | ✅ |
 | go | codenet-p00018-go | ✅ | ✅ |  | ✅ | ✅ |  |  |  | ✅ |
 | go | codenet-p00387-go | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  | ✅ |
 | go | codenet-p00740-go | ✅ | ✅ |  | ✅ | ✅ |  |  |  | ✅ |
-| go | codenet-p00754-go | ✅ | ✅ |  |  | ✅ |  |  |  | ✅ |
+| go | codenet-p00754-go | ✅ | ✅ |  | ✅ | ✅ |  |  |  | ✅ |
 | go | codenet-p01093-go | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  | ✅ |
 | go | codenet-p01101-go | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  | ✅ |
 | go | codenet-p01109-go | ✅ | ✅ |  | ✅ | ✅ |  |  |  | ✅ |
@@ -450,10 +450,10 @@ No Frontier cards have been selected yet.
 | go | mbpp-572-go | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | go | mbpp-586-go | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | go | mbpp-614-go | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
-| go | mbpp-623-go | ✅ |  |  |  | ✅ | ✅ |  |  |  |
+| go | mbpp-623-go | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |
 | go | mbpp-71-go | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | go | mbpp-754-go | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
-| go | mbpp-770-go | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |
+| go | mbpp-770-go | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  |
 | go | mbpp-782-go | ✅ | ✅ |  |  | ✅ |  |  |  |  |
 | go | mbpp-787-go | ✅ | ✅ |  |  | ✅ |  |  |  |  |
 | go | mbpp-803-go | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
@@ -481,8 +481,8 @@ No Frontier cards have been selected yet.
 | goose | humaneval-132-goose | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | goose | humaneval-140-goose | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  |
 | goose | humaneval-159-goose | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
-| goose | humaneval-18-goose | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
-| goose | humaneval-26-goose | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+| goose | humaneval-18-goose | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+| goose | humaneval-26-goose | ✅ | ✅ |  | ❌ | ✅ | ✅ |  |  |  |
 | goose | humaneval-35-goose | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
 | goose | humaneval-42-goose | ✅ | ✅ |  |  | ✅ |  |  |  |  |
 | goose | humaneval-43-goose | ✅ | ✅ |  |  | ✅ |  |  |  |  |
@@ -494,7 +494,7 @@ No Frontier cards have been selected yet.
 | goose | mbpp-264-goose | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | goose | mbpp-292-goose | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | goose | mbpp-311-goose | ✅ | ✅ |  | ✅ |  | ✅ |  |  |  |
-| goose | mbpp-388-goose | ✅ | ✅ |  | ✅ |  |  |  |  |  |
+| goose | mbpp-388-goose | ✅ | ✅ |  | ✅ |  | ✅ |  |  |  |
 | goose | mbpp-414-goose | ✅ |  |  | ✅ |  | ✅ |  |  |  |
 | goose | mbpp-420-goose | ✅ |  |  | ✅ |  |  |  |  |  |
 | goose | mbpp-432-goose | ✅ |  |  | ✅ |  | ✅ |  |  |  |
@@ -505,12 +505,12 @@ No Frontier cards have been selected yet.
 | goose | mbpp-56-goose | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | goose | mbpp-606-goose | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | goose | mbpp-614-goose | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
-| goose | mbpp-623-goose | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+| goose | mbpp-623-goose | ✅ | ✅ |  | ❌ | ✅ |  |  |  |  |
 | goose | mbpp-644-goose | ✅ | ✅ |  | ❌ | ✅ |  |  |  |  |
 | goose | mbpp-732-goose | ✅ | ✅ |  | ❌ | ✅ |  |  |  |  |
 | goose | mbpp-737-goose | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  |
 | goose | mbpp-754-goose | ✅ | ✅ |  | ❌ | ✅ | ✅ |  |  |  |
-| goose | mbpp-770-goose | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |
+| goose | mbpp-770-goose | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  |
 | goose | mbpp-782-goose | ✅ | ✅ |  |  | ✅ |  |  |  |  |
 | goose | mbpp-787-goose | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
 | goose | mbpp-803-goose | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
@@ -542,7 +542,7 @@ No Frontier cards have been selected yet.
 | java | codecontests-465-a-inc-arg-java | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | java | codecontests-474-c-captain-marmot-java | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | java | codecontests-492-d-vanya-and-computer-game-java | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
-| java | codecontests-50-b-choosing-symbol-pairs-java | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+| java | codecontests-50-b-choosing-symbol-pairs-java | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | java | codecontests-584-b-kolya-and-tanya-java | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
 | java | codecontests-599-b-spongebob-and-joke-java | ✅ | ✅ |  |  | ✅ |  |  |  |  |
 | java | codecontests-61-d-eternal-victory-java | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
@@ -550,8 +550,8 @@ No Frontier cards have been selected yet.
 | java | codecontests-644-b-processing-queries-java | ✅ |  |  |  | ✅ |  |  |  |  |
 | java | codecontests-652-c-foe-pairs-java | ✅ |  |  |  | ✅ | ✅ |  |  |  |
 | java | codecontests-659-e-new-reform-java | ✅ |  |  |  |  |  |  |  |  |
-| java | codecontests-660-d-number-of-parallelograms-java | ✅ |  |  |  |  |  |  |  |  |
-| java | codecontests-769-a-year-of-university-entrance-java | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+| java | codecontests-660-d-number-of-parallelograms-java | ✅ |  |  |  |  | ✅ |  |  |  |
+| java | codecontests-769-a-year-of-university-entrance-java | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | java | codecontests-879-a-borya-s-diagnosis-java | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | java | codecontests-931-a-friends-meeting-java | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | java | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-java | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
@@ -570,11 +570,11 @@ No Frontier cards have been selected yet.
 | java | humaneval-158-java | ✅ |  |  | ✅ |  |  |  |  |  |
 | java | humaneval-159-java | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  |
 | java | humaneval-162-java | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
-| java | humaneval-26-java | ✅ |  |  |  |  | ✅ |  |  |  |
+| java | humaneval-26-java | ✅ |  |  | ✅ |  | ✅ |  |  |  |
 | java | humaneval-35-java | ✅ |  |  |  |  | ✅ | ✅ |  |  |
 | java | humaneval-43-java | ✅ | ✅ |  |  | ✅ |  |  |  |  |
-| java | humaneval-52-java | ✅ | ✅ |  |  | ✅ |  |  |  |  |
-| java | humaneval-82-java | ✅ |  |  |  |  |  |  |  |  |
+| java | humaneval-52-java | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+| java | humaneval-82-java | ✅ |  |  |  |  | ✅ |  |  |  |
 | js | codecontests-1216-f-wi-fi-js | ✅ | ✅ |  | ❌ | ✅ |  |  |  |  |
 | js | codecontests-1458-a-row-gcd-js | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | js | codecontests-1538-f-interesting-function-js | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
@@ -582,20 +582,20 @@ No Frontier cards have been selected yet.
 | js | codecontests-675-c-money-transfers-js | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |
 | js | codenet-p00017-js | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | js | codenet-p00018-js | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
-| js | codenet-p00378-js | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+| js | codenet-p00378-js | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | js | codenet-p00387-js | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | js | codenet-p00590-js | ✅ | ✅ |  | ❌ | ✅ |  |  |  |  |
 | js | codenet-p00591-js | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | js | codenet-p00603-js | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | js | codenet-p00637-js | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | js | codenet-p00740-js | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  |
-| js | codenet-p00753-js | ✅ | ✅ |  |  | ✅ |  |  |  |  |
-| js | codenet-p00754-js | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+| js | codenet-p00753-js | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+| js | codenet-p00754-js | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
 | js | codenet-p00780-js | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | js | codenet-p00836-js | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | js | codenet-p01093-js | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | js | codenet-p01094-js | ✅ | ✅ |  | ❌ | ✅ |  |  |  |  |
-| js | codenet-p01101-js | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+| js | codenet-p01101-js | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | js | codenet-p01109-js | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | js | codenet-p01880-js | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | js | codenet-p02004-js | ✅ | ✅ |  | ❌ | ✅ |  |  |  |  |
@@ -610,7 +610,7 @@ No Frontier cards have been selected yet.
 | js | humaneval-14-js | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | js | humaneval-157-js | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | js | humaneval-158-js | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
-| js | humaneval-18-js | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+| js | humaneval-18-js | ✅ | ✅ |  | ❌ | ✅ |  |  |  |  |
 | js | humaneval-42-js | ✅ | ✅ |  |  |  |  |  |  |  |
 | js | humaneval-43-js | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
 | js | humaneval-73-js | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
@@ -643,12 +643,12 @@ No Frontier cards have been selected yet.
 | js | mbpp-732-js | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | js | mbpp-753-js | ✅ |  |  | ❌ | ✅ |  |  |  |  |
 | js | mbpp-754-js | ✅ |  |  | ✅ | ✅ |  |  |  |  |
-| js | mbpp-770-js | ✅ |  |  |  | ✅ | ✅ |  |  |  |
+| js | mbpp-770-js | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |
 | js | mbpp-788-js | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
 | kotlin | bapc-2024-jumbledscoreboards-kotlin | ✅ | ✅ |  | ✅ |  |  | ✅ |  |  |
 | kotlin | codecontests-1131-a-sea-battle-kotlin | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | kotlin | codecontests-1389-c-good-string-kotlin | ✅ | ✅ |  | ✅ |  |  |  |  |  |
-| kotlin | codecontests-1619-b-squares-and-cubes-kotlin | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+| kotlin | codecontests-1619-b-squares-and-cubes-kotlin | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | kotlin | codecontests-21-c-stripe-2-kotlin | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |
 | kotlin | codecontests-230-c-shifts-kotlin | ✅ | ✅ |  | ❌ | ✅ |  |  |  |  |
 | kotlin | codecontests-448-d-multiplication-table-kotlin | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
@@ -666,7 +666,7 @@ No Frontier cards have been selected yet.
 | kotlin | humaneval-157-kotlin | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | kotlin | humaneval-158-kotlin | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | kotlin | humaneval-162-kotlin | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
-| kotlin | humaneval-26-kotlin | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+| kotlin | humaneval-26-kotlin | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | kotlin | humaneval-35-kotlin | ✅ | ✅ |  |  | ✅ |  |  |  |  |
 | kotlin | humaneval-43-kotlin | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
 | kotlin | humaneval-52-kotlin | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
@@ -692,7 +692,7 @@ No Frontier cards have been selected yet.
 | kotlin | mbpp-606-kotlin | ✅ |  |  | ✅ | ✅ |  |  |  |  |
 | kotlin | mbpp-614-kotlin | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | kotlin | mbpp-616-kotlin | ✅ |  |  | ✅ |  | ✅ |  |  |  |
-| kotlin | mbpp-622-kotlin | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+| kotlin | mbpp-622-kotlin | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | kotlin | mbpp-623-kotlin | ✅ | ✅ |  |  |  | ✅ |  |  |  |
 | kotlin | mbpp-644-kotlin | ✅ | ✅ |  | ❌ |  | ✅ |  |  |  |
 | kotlin | mbpp-71-kotlin | ✅ |  |  | ✅ |  | ✅ |  |  |  |
@@ -701,7 +701,7 @@ No Frontier cards have been selected yet.
 | kotlin | mbpp-787-kotlin | ✅ |  |  |  | ✅ |  |  |  |  |
 | kotlin | mbpp-788-kotlin | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
 | kotlin | mbpp-90-kotlin | ✅ |  |  |  | ✅ | ✅ |  |  |  |
-| kotlin | mbpp-99-kotlin | ✅ |  |  |  | ✅ |  |  |  |  |
+| kotlin | mbpp-99-kotlin | ✅ |  |  |  | ✅ | ✅ |  |  |  |
 | kotlin | port-reliable-sequence-buffer | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
 | lobster | codecontests-1091-a-new-year-and-the-christmas-ornament-lobster | ✅ | ✅ |  | ❌ | ✅ | ✅ | ✅ |  |  |
 | lobster | codecontests-1114-a-got-any-grapes-lobster | ✅ | ✅ |  | ❌ | ✅ |  |  |  |  |
@@ -713,17 +713,17 @@ No Frontier cards have been selected yet.
 | lobster | codecontests-145-a-lucky-conversion-lobster | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | lobster | codecontests-1459-b-move-and-turn-lobster | ✅ | ✅ |  | ❌ | ✅ |  |  |  |  |
 | lobster | codecontests-1525-a-potion-making-lobster | ✅ | ✅ |  | ❌ |  |  |  |  |  |
-| lobster | codecontests-1619-b-squares-and-cubes-lobster | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+| lobster | codecontests-1619-b-squares-and-cubes-lobster | ✅ | ✅ |  | ❌ | ✅ | ✅ |  |  |  |
 | lobster | codecontests-4-a-watermelon-lobster | ✅ |  |  | ❌ |  |  |  |  |  |
 | lobster | codecontests-401-a-vanya-and-cards-lobster | ✅ | ✅ |  | ❌ | ✅ |  |  |  |  |
 | lobster | codecontests-479-a-expression-lobster | ✅ | ✅ |  | ❌ | ✅ | ✅ |  |  |  |
 | lobster | codecontests-50-a-domino-piling-lobster | ✅ |  |  | ✅ |  |  |  |  |  |
-| lobster | codecontests-50-b-choosing-symbol-pairs-lobster | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+| lobster | codecontests-50-b-choosing-symbol-pairs-lobster | ✅ | ✅ |  | ❌ | ✅ | ✅ |  |  |  |
 | lobster | codecontests-92-a-chips-lobster | ✅ |  |  | ❌ |  | ✅ |  |  |  |
 | lobster | codecontests-931-a-friends-meeting-lobster | ✅ |  |  | ❌ |  |  |  |  |  |
 | lobster | codecontests-984-a-game-lobster | ✅ |  |  | ❌ |  |  |  |  |  |
 | lobster | mbpp-572-lobster | ✅ |  |  | ✅ |  |  |  |  |  |
-| lua | codecontests-1047-b-cover-points-lua | ✅ |  |  | ✅ |  |  |  |  |  |
+| lua | codecontests-1047-b-cover-points-lua | ✅ |  |  | ✅ |  | ✅ |  |  |  |
 | lua | codecontests-1081-a-definite-game-lua | ✅ |  |  | ✅ |  | ✅ |  |  |  |
 | lua | codecontests-1091-a-new-year-and-the-christmas-ornament-lua | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  |  |
 | lua | codecontests-1114-a-got-any-grapes-lua | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  |  |
@@ -736,7 +736,7 @@ No Frontier cards have been selected yet.
 | lua | codecontests-1328-a-divisibility-problem-lua | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | lua | codecontests-1392-a-omkar-and-password-lua | ✅ | ✅ |  | ❌ | ✅ | ✅ |  |  |  |
 | lua | codecontests-145-a-lucky-conversion-lua | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
-| lua | codecontests-1475-a-odd-divisor-lua | ✅ |  |  | ❌ |  |  |  |  |  |
+| lua | codecontests-1475-a-odd-divisor-lua | ✅ |  |  | ❌ |  | ✅ |  |  |  |
 | lua | codecontests-1490-a-dense-array-lua | ✅ |  |  | ✅ |  |  |  |  |  |
 | lua | codecontests-1525-a-potion-making-lua | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | lua | codecontests-1535-a-fair-playoff-lua | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
@@ -744,9 +744,9 @@ No Frontier cards have been selected yet.
 | lua | codecontests-158-a-next-round-lua | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | lua | codecontests-1581-b-diameter-of-graph-lua | ✅ | ✅ |  | ✅ |  | ✅ |  |  |  |
 | lua | codecontests-1604-a-era-lua | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
-| lua | codecontests-1619-b-squares-and-cubes-lua | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
-| lua | codecontests-1620-a-equal-or-not-equal-lua | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
-| lua | codecontests-168-a-wizards-and-demonstration-lua | ✅ |  |  |  |  | ✅ |  |  |  |
+| lua | codecontests-1619-b-squares-and-cubes-lua | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+| lua | codecontests-1620-a-equal-or-not-equal-lua | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+| lua | codecontests-168-a-wizards-and-demonstration-lua | ✅ |  |  | ✅ |  | ✅ |  |  |  |
 | lua | codecontests-21-c-stripe-2-lua | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
 | lua | codecontests-381-a-sereja-and-dima-lua | ✅ | ✅ |  | ✅ |  | ✅ |  |  |  |
 | lua | codecontests-386-a-second-price-auction-lua | ✅ | ✅ |  | ✅ |  | ✅ |  |  |  |
@@ -783,7 +783,7 @@ No Frontier cards have been selected yet.
 | moo | codecontests-1091-a-new-year-and-the-christmas-ornament-moo | ✅ |  |  | ✅ |  |  |  |  |  |
 | moo | codecontests-1107-b-digital-root-moo | ✅ |  |  | ✅ |  |  |  |  |  |
 | moo | codecontests-1114-a-got-any-grapes-moo | ✅ |  |  | ✅ |  |  |  |  |  |
-| moo | codecontests-112-a-petya-and-strings-moo | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+| moo | codecontests-112-a-petya-and-strings-moo | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | moo | codecontests-1131-a-sea-battle-moo | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | moo | codecontests-1167-a-telephone-number-moo | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | moo | codecontests-1236-a-stones-moo | ✅ |  |  | ✅ |  | ✅ |  |  |  |
@@ -798,8 +798,8 @@ No Frontier cards have been selected yet.
 | moo | codecontests-1562-a-the-miracle-and-the-sleeper-moo | ✅ |  |  | ✅ |  | ✅ |  |  |  |
 | moo | codecontests-158-a-next-round-moo | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | moo | codecontests-1581-b-diameter-of-graph-moo | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
-| moo | codecontests-1604-a-era-moo | ✅ | ✅ |  |  | ✅ |  |  |  |  |
-| moo | codecontests-1619-b-squares-and-cubes-moo | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+| moo | codecontests-1604-a-era-moo | ✅ | ✅ |  | ❌ | ✅ |  |  |  |  |
+| moo | codecontests-1619-b-squares-and-cubes-moo | ✅ | ✅ |  | ❌ | ✅ | ✅ |  |  |  |
 | moo | codecontests-168-a-wizards-and-demonstration-moo | ✅ |  |  |  |  |  |  |  |  |
 | moo | codecontests-21-c-stripe-2-moo | ✅ | ✅ |  |  | ✅ |  |  |  |  |
 | moo | codecontests-230-c-shifts-moo | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
@@ -828,7 +828,7 @@ No Frontier cards have been selected yet.
 | moo | codecontests-92-a-chips-moo | ✅ |  |  | ✅ |  | ✅ |  |  |  |
 | moo | codecontests-931-a-friends-meeting-moo | ✅ |  |  | ✅ |  |  |  |  |  |
 | moo | codecontests-984-a-game-moo | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
-| moo | codecontests-990-a-commentary-boxes-moo | ✅ |  |  | ✅ | ✅ |  |  |  |  |
+| moo | codecontests-990-a-commentary-boxes-moo | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |
 | moo | ex-basics-monitor-rush-moo | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  |
 | moo | humaneval-108-moo | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | moo | humaneval-131-moo | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  |
@@ -843,8 +843,8 @@ No Frontier cards have been selected yet.
 | odin | codecontests-1366-a-shovels-and-swords-odin | ✅ | ✅ |  | ❌ | ✅ |  |  |  |  |
 | odin | codecontests-1475-a-odd-divisor-odin | ✅ |  |  | ❌ |  | ✅ |  |  |  |
 | odin | codecontests-158-a-next-round-odin | ✅ |  |  | ❌ |  |  |  |  |  |
-| odin | codecontests-1604-a-era-odin | ✅ |  |  |  |  |  |  |  |  |
-| odin | codecontests-1619-b-squares-and-cubes-odin | ✅ | ✅ |  |  |  |  |  |  |  |
+| odin | codecontests-1604-a-era-odin | ✅ |  |  | ✅ |  |  |  |  |  |
+| odin | codecontests-1619-b-squares-and-cubes-odin | ✅ | ✅ |  | ❌ |  |  |  |  |  |
 | odin | codecontests-168-a-wizards-and-demonstration-odin | ✅ | ✅ |  |  | ✅ |  |  |  |  |
 | odin | codecontests-381-a-sereja-and-dima-odin | ✅ |  |  | ❌ |  | ✅ |  |  |  |
 | odin | codecontests-386-a-second-price-auction-odin | ✅ |  |  | ❌ |  |  |  |  |  |
@@ -860,7 +860,7 @@ No Frontier cards have been selected yet.
 | odin | codecontests-617-a-elephant-odin | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
 | odin | codecontests-735-a-ostap-and-grasshopper-odin | ✅ |  |  | ❌ |  |  |  |  |  |
 | odin | codecontests-888-b-buggy-robot-odin | ✅ |  |  | ❌ |  | ✅ | ✅ |  |  |
-| odin | codecontests-92-a-chips-odin | ✅ |  |  | ❌ |  |  |  |  |  |
+| odin | codecontests-92-a-chips-odin | ✅ |  |  | ❌ |  | ✅ |  |  |  |
 | odin | codecontests-931-a-friends-meeting-odin | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | odin | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-odin | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  |
 | odin | codecontests-990-a-commentary-boxes-odin | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  |
@@ -896,7 +896,7 @@ No Frontier cards have been selected yet.
 | python | humaneval-140-python | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | python | humaneval-158-python | ✅ | ✅ |  | ✅ |  | ✅ |  |  |  |
 | python | humaneval-162 | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
-| python | humaneval-18-python | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+| python | humaneval-18-python | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | python | humaneval-26 | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
 | python | humaneval-42-python | ✅ | ✅ |  |  | ✅ |  |  |  |  |
 | python | humaneval-73-python | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
@@ -909,7 +909,7 @@ No Frontier cards have been selected yet.
 | python | mbpp-259-python | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | python | mbpp-264-python | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |
 | python | mbpp-283-python | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
-| python | mbpp-292-python | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+| python | mbpp-292-python | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | python | mbpp-308-python | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | python | mbpp-310-python | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |
 | python | mbpp-311-python | ✅ | ✅ |  | ✅ |  | ✅ |  |  |  |
@@ -930,12 +930,12 @@ No Frontier cards have been selected yet.
 | python | mbpp-753-python | ✅ |  |  | ✅ |  |  |  |  |  |
 | python | mbpp-759-python | ✅ |  |  | ✅ |  |  | ✅ |  |  |
 | python | mbpp-769-python | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |
-| python | mbpp-770-python | ✅ |  |  |  | ✅ | ✅ |  |  |  |
+| python | mbpp-770-python | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |
 | python | mbpp-788-python | ✅ |  |  |  | ✅ | ✅ |  |  |  |
 | rust | codecontests-1047-b-cover-points-rust | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  |
 | rust | codecontests-1054-a-elevator-or-stairs-rust | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | rust | codecontests-1107-b-digital-root-rust | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
-| rust | codecontests-1131-a-sea-battle-rust | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+| rust | codecontests-1131-a-sea-battle-rust | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | rust | codecontests-1300-a-non-zero-rust | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | rust | codecontests-1328-a-divisibility-problem-rust | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | rust | codecontests-1335-a-candies-and-two-sisters-rust | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
@@ -948,7 +948,7 @@ No Frontier cards have been selected yet.
 | rust | codecontests-1525-a-potion-making-rust | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | rust | codecontests-1562-a-the-miracle-and-the-sleeper-rust | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | rust | codecontests-158-a-next-round-rust | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
-| rust | codecontests-1619-b-squares-and-cubes-rust | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+| rust | codecontests-1619-b-squares-and-cubes-rust | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | rust | codecontests-264-b-good-sequences-rust | ✅ | ✅ |  | ✅ |  | ✅ |  |  |  |
 | rust | codecontests-4-a-watermelon-rust | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | rust | codecontests-401-a-vanya-and-cards-rust | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
@@ -961,7 +961,7 @@ No Frontier cards have been selected yet.
 | rust | codenet-p00357-rust | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | rust | codenet-p00378-rust | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | rust | codenet-p00740-rust | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
-| rust | codenet-p00753-rust | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+| rust | codenet-p00753-rust | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | rust | codenet-p00754-rust | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | rust | codenet-p00836-rust | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | rust | codenet-p01093-rust | ✅ | ✅ |  | ❌ | ✅ | ✅ |  |  |  |
@@ -995,7 +995,7 @@ No Frontier cards have been selected yet.
 | rust | mbpp-99-rust | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
 | scala | codecontests-1131-a-sea-battle-scala | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | scala | codecontests-1263-e-editor-scala | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
-| scala | codecontests-1619-b-squares-and-cubes-scala | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+| scala | codecontests-1619-b-squares-and-cubes-scala | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | scala | codecontests-23-b-party-scala | ✅ | ✅ |  |  | ✅ |  |  |  |  |
 | scala | codecontests-230-c-shifts-scala | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | scala | codecontests-448-d-multiplication-table-scala | ✅ | ✅ |  | ✅ |  | ✅ |  |  |  |
@@ -1007,7 +1007,7 @@ No Frontier cards have been selected yet.
 | scala | humaneval-108-scala | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | scala | humaneval-115-scala | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | scala | humaneval-117-scala | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
-| scala | humaneval-126-scala | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+| scala | humaneval-126-scala | ✅ | ✅ |  | ✅ | ✅ | ❌ |  |  |  |
 | scala | humaneval-128-scala | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | scala | humaneval-131-scala | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | scala | humaneval-14-scala | ✅ | ✅ |  | ✅ |  | ✅ |  |  |  |
@@ -1017,7 +1017,7 @@ No Frontier cards have been selected yet.
 | scala | humaneval-158-scala | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | scala | humaneval-159-scala | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | scala | humaneval-162-scala | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
-| scala | humaneval-26-scala | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+| scala | humaneval-26-scala | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | scala | humaneval-35-scala | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
 | scala | humaneval-43-scala | ✅ |  |  |  |  |  |  |  |  |
 | scala | humaneval-52-scala | ✅ | ✅ |  |  | ✅ |  |  |  |  |
@@ -1032,14 +1032,14 @@ No Frontier cards have been selected yet.
 | scala | mbpp-308-scala | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | scala | mbpp-388-scala | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | scala | mbpp-414-scala | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
-| scala | mbpp-420-scala | ✅ |  |  | ✅ |  |  |  |  |  |
+| scala | mbpp-420-scala | ✅ |  |  | ✅ |  | ✅ |  |  |  |
 | scala | mbpp-439-scala | ✅ |  |  | ✅ |  | ✅ |  |  |  |
 | scala | mbpp-458-scala | ✅ |  |  | ✅ |  |  |  |  |  |
 | scala | mbpp-557-scala | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | scala | mbpp-586-scala | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | scala | mbpp-606-scala | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | scala | mbpp-614-scala | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
-| scala | mbpp-622-scala | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+| scala | mbpp-622-scala | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | scala | mbpp-623-scala | ✅ |  |  |  | ✅ | ✅ | ✅ |  |  |
 | scala | mbpp-644-scala | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | scala | mbpp-71-scala | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
@@ -1061,7 +1061,7 @@ No Frontier cards have been selected yet.
 | starlark | codecontests-852-e-casinos-and-travel-starlark | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | starlark | codecontests-931-a-friends-meeting-starlark | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | starlark | ex-hamming-starlark | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
-| starlark | humaneval-101-starlark | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+| starlark | humaneval-101-starlark | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | starlark | humaneval-117-starlark | ✅ | ✅ |  | ❌ | ✅ | ✅ |  |  |  |
 | starlark | humaneval-120-starlark | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | starlark | humaneval-126-starlark | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
@@ -1071,10 +1071,10 @@ No Frontier cards have been selected yet.
 | starlark | humaneval-14-starlark | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | starlark | humaneval-140-starlark | ✅ | ✅ |  | ❌ | ✅ | ✅ |  |  |  |
 | starlark | humaneval-155-starlark | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
-| starlark | humaneval-157-starlark | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+| starlark | humaneval-157-starlark | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | starlark | humaneval-158-starlark | ✅ | ✅ |  | ❌ | ✅ | ✅ |  |  |  |
 | starlark | humaneval-159-starlark | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
-| starlark | humaneval-18-starlark | ✅ | ✅ |  |  |  |  |  |  |  |
+| starlark | humaneval-18-starlark | ✅ | ✅ |  | ✅ |  |  |  |  |  |
 | starlark | humaneval-26-starlark | ✅ | ✅ |  |  | ✅ |  |  |  |  |
 | starlark | humaneval-35-starlark | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
 | starlark | humaneval-42-starlark | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
@@ -1121,7 +1121,7 @@ No Frontier cards have been selected yet.
 | zig | codecontests-112-a-petya-and-strings-zig | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | zig | codecontests-1131-a-sea-battle-zig | ✅ | ✅ |  | ❌ |  | ✅ |  |  |  |
 | zig | codecontests-1167-a-telephone-number-zig | ✅ | ✅ |  | ❌ | ✅ | ✅ |  |  |  |
-| zig | codecontests-1236-a-stones-zig | ✅ |  |  | ❌ |  |  |  |  |  |
+| zig | codecontests-1236-a-stones-zig | ✅ |  |  | ❌ |  | ✅ |  |  |  |
 | zig | codecontests-1271-a-suits-zig | ✅ | ✅ |  | ❌ | ✅ | ✅ | ✅ |  |  |
 | zig | codecontests-1300-a-non-zero-zig | ✅ |  |  | ❌ |  | ✅ |  |  |  |
 | zig | codecontests-1445-b-elimination-zig | ✅ | ✅ |  | ❌ | ✅ |  |  |  |  |
@@ -1135,9 +1135,9 @@ No Frontier cards have been selected yet.
 | zig | codecontests-448-d-multiplication-table-zig | ✅ | ✅ |  | ❌ | ✅ | ✅ |  |  |  |
 | zig | codecontests-465-a-inc-arg-zig | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | zig | codecontests-471-a-muh-and-sticks-zig | ✅ |  |  | ❌ |  |  |  |  |  |
-| zig | codecontests-476-a-dreamoon-and-stairs-zig | ✅ | ✅ |  | ❌ | ✅ |  |  |  |  |
+| zig | codecontests-476-a-dreamoon-and-stairs-zig | ✅ | ✅ |  | ❌ | ✅ | ✅ |  |  |  |
 | zig | codecontests-479-a-expression-zig | ✅ | ✅ |  | ❌ | ✅ | ✅ |  |  |  |
-| zig | codecontests-50-a-domino-piling-zig | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+| zig | codecontests-50-a-domino-piling-zig | ✅ | ✅ |  | ❌ | ✅ | ✅ |  |  |  |
 | zig | codecontests-50-b-choosing-symbol-pairs-zig | ✅ | ✅ |  |  | ✅ |  |  |  |  |
 | zig | codecontests-610-a-pasha-and-stick-zig | ✅ | ✅ |  |  | ✅ |  |  |  |  |
 | zig | codecontests-617-a-elephant-zig | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
