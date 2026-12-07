@@ -472,7 +472,7 @@ No Frontier cards have been selected yet.
 | goose | codecontests-476-a-dreamoon-and-stairs-goose | ✅ | ✅ |  |  | ✅ |  |  |
 | goose | codecontests-479-a-expression-goose | ✅ | ✅ |  |  |  |  |  |
 | goose | codecontests-50-a-domino-piling-goose | ✅ | ✅ |  |  | ✅ |  |  |
-| goose | codecontests-610-a-pasha-and-stick-goose | ✅ | ✅ |  |  | ✅ | ✅ |  |
+| goose | codecontests-610-a-pasha-and-stick-goose | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |
 | goose | codecontests-990-a-commentary-boxes-goose | ✅ | ✅ |  |  |  |  |  |
 | goose | ex-hamming-goose | ✅ |  |  |  |  |  |  |
 | goose | humaneval-115-goose | ✅ | ✅ |  |  | ✅ |  |  |
@@ -1108,7 +1108,7 @@ No Frontier cards have been selected yet.
 | starlark | mbpp-586-starlark | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | starlark | mbpp-606-starlark | ✅ | ✅ |  |  | ✅ |  |  |
 | starlark | mbpp-614-starlark | ✅ | ✅ |  |  | ✅ |  |  |
-| starlark | mbpp-616-starlark | ✅ |  |  |  |  | ✅ |  |
+| starlark | mbpp-616-starlark | ✅ |  |  |  |  | ✅ | ✅ |
 | starlark | mbpp-644-starlark | ✅ |  |  |  |  |  |  |
 | starlark | mbpp-71-starlark | ✅ |  |  |  |  |  |  |
 | starlark | mbpp-732-starlark | ✅ |  |  |  |  |  |  |
