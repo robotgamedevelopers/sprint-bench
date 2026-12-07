@@ -1,6 +1,6 @@
 # Results
 
-Each cell counts successful cards. A blank means no graded attempts.
+Each cell counts successful cards. A blank means no graded attempts. Medium effort unless otherwise specified.
 
 [Download results as csv](https://github.com/robotgamedevelopers/sprint-bench/raw/refs/heads/main/docs/RESULTS.csv)
 
