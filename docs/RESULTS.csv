@@ -63,7 +63,7 @@ Pro,js,codecontests-865-d-buy-low-sell-high-js,fail,pass,pass,,,,fail,,,pass,,,p
 Pro,js,codenet-p00357-js,fail,pass,pass,,,,pass,pass,,pass,,,pass,pass,,
 Pro,kotlin,codecontests-1238-g-adilbek-and-the-watering-system-kotlin,fail,pass,pass,,,,fail,,,pass,,,pass,pass,,
 Pro,kotlin,codecontests-1353-f-decreasing-heights-kotlin,fail,pass,,,,,pass,,,pass,,,pass,pass,,
-Pro,kotlin,codecontests-1361-e-james-and-the-chase-kotlin,fail,,pass,,,,fail,,,pass,,,fail,pass,,
+Pro,kotlin,codecontests-1361-e-james-and-the-chase-kotlin,fail,fail,pass,,,,fail,,,pass,,,fail,pass,,
 Pro,kotlin,codecontests-1370-e-binary-subsequence-rotation-kotlin,fail,pass,pass,,,,fail,,,pass,,,pass,pass,,
 Pro,kotlin,humaneval-115-kotlin,fail,pass,,,,,pass,,,pass,,,pass,pass,pass,
 Pro,kotlin,humaneval-134-kotlin,fail,pass,pass,,,,pass,pass,,pass,,,pass,pass,,

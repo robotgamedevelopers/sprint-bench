@@ -86,7 +86,7 @@ No Frontier cards have been selected yet.
 | js | codenet-p00357-js | ❌ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  |
 | kotlin | codecontests-1238-g-adilbek-and-the-watering-system-kotlin | ❌ | ✅ | ✅ |  | ❌ |  |  | ✅ | ✅ |  | ✅ |  |
 | kotlin | codecontests-1353-f-decreasing-heights-kotlin | ❌ | ✅ |  |  | ✅ |  |  | ✅ | ✅ |  | ✅ |  |
-| kotlin | codecontests-1361-e-james-and-the-chase-kotlin | ❌ |  | ✅ |  | ❌ |  |  | ✅ | ✅ |  | ❌ |  |
+| kotlin | codecontests-1361-e-james-and-the-chase-kotlin | ❌ | ❌ | ✅ |  | ❌ |  |  | ✅ | ✅ |  | ❌ |  |
 | kotlin | codecontests-1370-e-binary-subsequence-rotation-kotlin | ❌ | ✅ | ✅ |  | ❌ |  |  | ✅ | ✅ |  | ✅ |  |
 | kotlin | humaneval-115-kotlin | ❌ | ✅ |  |  | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |
 | kotlin | humaneval-134-kotlin | ❌ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  |

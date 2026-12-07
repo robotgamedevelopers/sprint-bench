@@ -24,7 +24,7 @@ Failed includes card timeouts. Not Attempted includes every card without a recor
 |---|---:|---:|---:|
 | Hydrogen | 100 | 0 | 0 |
 | MiniMax M4 | 91 | 9 | 0 |
-| DeepSeek v4.1 Flash | 90 | 0 | 10 |
+| DeepSeek v4.1 Flash | 90 | 1 | 9 |
 | Grok | 90 | 2 | 8 |
 | DeepSeek v4.0 Pro | 77 | 6 | 17 |
 | Luna | 30 | 64 | 6 |
