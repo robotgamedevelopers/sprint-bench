@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-heavy-diverse-20",
- "digest": "a243cc400404ddb85e1ed6314a8add145e92d8259821ebba6152b3c0e61a8625",
- "version": "heavy-diverse-20",
+ "panel": "sprint-bench-panel-inky-parity-6214d0d884b2",
+ "digest": "076833f294fc98d7e0d1255d984359ae4f5d9ede75656b35ade0815c41f4e784",
+ "version": "inky-parity-6214d0d884b2",
  "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
  "cards": [
   {
@@ -8659,6 +8659,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/goose2/codecontests-1475-a-odd-divisor-goose",
+   "slot": "codecontests-1475-a-odd-divisor-goose",
+   "base": "ebe09ee429766be717ae2af10521438338dab452",
+   "revision": 1,
+   "brief_sha256": "2cf37e58373684bf367e956e9444ff604d67033af94a1789aaf2224de1dd6ebd",
+   "cases_sha256": "c00cfec2b736288913ba4865031ca7ff84eca179e11818507ca79c62a661b06f",
+   "pinned_cases_sha256": "c00cfec2b736288913ba4865031ca7ff84eca179e11818507ca79c62a661b06f",
+   "base_files_sha256": "728b667db5fbd407a0815cf7faa9dadefa9a6b30934252e68ee79f0c3921eac7",
+   "owned": "main.goose",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
    "card": "corpus/goose2/codecontests-1508-f-optimal-encoding-goose",
    "slot": "codecontests-1508-f-optimal-encoding-goose",
    "base": "7261bb105148ae0cc639c519b0978ecd87aced45",
@@ -8761,6 +8774,19 @@
    "owned": "main.goose",
    "family": "corpus",
    "catalog": "extra"
+  },
+  {
+   "card": "corpus/goose2/codecontests-4-a-watermelon-goose",
+   "slot": "codecontests-4-a-watermelon-goose",
+   "base": "af73f85c61b3b183946396d7b0a13b5f049c6ab7",
+   "revision": 1,
+   "brief_sha256": "9c0e7975d55c6298ba9aa62d9d7818993814b4cf04339b2a8e181f1bfbd682d5",
+   "cases_sha256": "2bb962f975d8397060539488edeff76e74899368b0512d7c0dd7523525b1c8d3",
+   "pinned_cases_sha256": "2bb962f975d8397060539488edeff76e74899368b0512d7c0dd7523525b1c8d3",
+   "base_files_sha256": "b030c7a8770db9d1c6a6febdd4620a8f1d3f4abac528a3c2ff9ced5321f8ba57",
+   "owned": "main.goose",
+   "family": "corpus",
+   "catalog": "flash"
   },
   {
    "card": "corpus/goose2/codecontests-448-d-multiplication-table-goose",
@@ -15718,6 +15744,19 @@
    "catalog": "extra"
   },
   {
+   "card": "corpus/lobster2/codecontests-92-a-chips-lobster",
+   "slot": "codecontests-92-a-chips-lobster",
+   "base": "0039dad66ee25b220346d910164eb7a2f60aa91d",
+   "revision": 1,
+   "brief_sha256": "7e6f85af93eff5eaff30d7e63c3713af863668bd16115ed87296276975a17a63",
+   "cases_sha256": "36b4c6ec6269211f391a042a5be8a80e05d4bd2383c1ceea0942a4b1039d2056",
+   "pinned_cases_sha256": "36b4c6ec6269211f391a042a5be8a80e05d4bd2383c1ceea0942a4b1039d2056",
+   "base_files_sha256": "bb7f10830ad95d97a4665327734d3438d564888c10ecf74ce18401de336ad1b7",
+   "owned": "main.lobster",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
    "card": "corpus/lobster2/codecontests-931-a-friends-meeting-lobster",
    "slot": "codecontests-931-a-friends-meeting-lobster",
    "base": "7492c2408bf1e1cf861a2cecfd4923bd5441ceab",
@@ -16303,6 +16342,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/lua2/codecontests-1236-a-stones-lua",
+   "slot": "codecontests-1236-a-stones-lua",
+   "base": "2f426eecb843cf7dd0d5642d038f214e9870e16a",
+   "revision": 1,
+   "brief_sha256": "6ac9aa585ba138038c4b68082440046e8a6b9c649b96a175feeac220e8940011",
+   "cases_sha256": "c93560b064c6067906a14f0fdc7fe37a1362f9a22629334b3ddf3541001835e5",
+   "pinned_cases_sha256": "c93560b064c6067906a14f0fdc7fe37a1362f9a22629334b3ddf3541001835e5",
+   "base_files_sha256": "badb7afb411fddb355a0e194d91f8e8cbb5edbca2386b79243fb8779771759eb",
+   "owned": "main.lua",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
    "card": "corpus/lua2/codecontests-1238-g-adilbek-and-the-watering-system-lua",
    "slot": "codecontests-1238-g-adilbek-and-the-watering-system-lua",
    "base": "a13f23a5d2334e7c1e98b3c5ed3aed437f11667f",
@@ -16366,6 +16418,19 @@
    "owned": "main.lua",
    "family": "corpus",
    "catalog": "extra"
+  },
+  {
+   "card": "corpus/lua2/codecontests-1300-a-non-zero-lua",
+   "slot": "codecontests-1300-a-non-zero-lua",
+   "base": "379dcfed04ff99faec67f8a2120a0d291b420ffd",
+   "revision": 1,
+   "brief_sha256": "10a4a3fae98bf7eb9ebe038920d4e598e1839eeffe98dcfa7dfd6e023bc59e71",
+   "cases_sha256": "655f1e613078b7771b8046ce36564e84cea77d8e2f2676a69e63422716c43914",
+   "pinned_cases_sha256": "655f1e613078b7771b8046ce36564e84cea77d8e2f2676a69e63422716c43914",
+   "base_files_sha256": "89f1d5d26e24c83de37991b237cad24b920d51b810e7c00e22f656010a0ff2c6",
+   "owned": "main.lua",
+   "family": "corpus",
+   "catalog": "flash"
   },
   {
    "card": "corpus/lua2/codecontests-1307-f-cow-and-vacation-lua",
@@ -16706,6 +16771,19 @@
    "catalog": "extra"
   },
   {
+   "card": "corpus/lua2/codecontests-1475-a-odd-divisor-lua",
+   "slot": "codecontests-1475-a-odd-divisor-lua",
+   "base": "607f4b76df52cd3818c48edec4af24979a867c9d",
+   "revision": 1,
+   "brief_sha256": "5c14e1268ab3320d8202d520652144dcb75068f1dccfc198ba01f56d75126a69",
+   "cases_sha256": "23b3fbbc8e811474fd52d162035b3a9ef6657360d660ac7163996074ffed73f5",
+   "pinned_cases_sha256": "23b3fbbc8e811474fd52d162035b3a9ef6657360d660ac7163996074ffed73f5",
+   "base_files_sha256": "daccec32795b664db3d14ce7400978f31c2c6a1535899b8113d0d5733fbdd219",
+   "owned": "main.lua",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
    "card": "corpus/lua2/codecontests-1491-h-yuezheng-ling-and-dynamic-tree-lua",
    "slot": "codecontests-1491-h-yuezheng-ling-and-dynamic-tree-lua",
    "base": "563472ed7a3d92be58c0727d9687a02bc5c8c719",
@@ -17018,6 +17096,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/lua2/codecontests-4-a-watermelon-lua",
+   "slot": "codecontests-4-a-watermelon-lua",
+   "base": "54a55bb1a7b02fd38d4bbaf9bb44f5116ca7a33b",
+   "revision": 1,
+   "brief_sha256": "a7e3130527d4c1d2c091e1185f7da29d696f257ff262c6885f52d4260d2d911f",
+   "cases_sha256": "05a918ac746d3820aa1062fc999c8e4ac6d31e4c52d2d930b0a2cd0ce6fac291",
+   "pinned_cases_sha256": "05a918ac746d3820aa1062fc999c8e4ac6d31e4c52d2d930b0a2cd0ce6fac291",
+   "base_files_sha256": "01dd5f421e1e7b621aa763a8e0148b2dc7b3c354afdec2e6ebfe9506a4967c92",
+   "owned": "main.lua",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
    "card": "corpus/lua2/codecontests-401-a-vanya-and-cards-lua",
    "slot": "codecontests-401-a-vanya-and-cards-lua",
    "base": "8aca82cf31d0b81786ba571531f12584085ed746",
@@ -17315,6 +17406,19 @@
    "owned": "main.lua",
    "family": "corpus",
    "catalog": "extra"
+  },
+  {
+   "card": "corpus/lua2/codecontests-92-a-chips-lua",
+   "slot": "codecontests-92-a-chips-lua",
+   "base": "16af2115e2dc08e2298362b630a980fafca16aef",
+   "revision": 1,
+   "brief_sha256": "299585ad4ed97bdf143b0bf050cfe44e18e93722f500b39e11b568e35a181a69",
+   "cases_sha256": "a362af37c7eb94228d7d5fb80b4803d73c58cfcf33fa0ab1fa958cf173ec0928",
+   "pinned_cases_sha256": "a362af37c7eb94228d7d5fb80b4803d73c58cfcf33fa0ab1fa958cf173ec0928",
+   "base_files_sha256": "bde8d72169d3fac243fcea93f878101dbdacac9f4c648d8c5194d90188e8c872",
+   "owned": "main.lua",
+   "family": "corpus",
+   "catalog": "flash"
   },
   {
    "card": "corpus/lua2/codecontests-931-a-friends-meeting-lua",
@@ -17913,6 +18017,19 @@
    "owned": "main.moo",
    "family": "corpus",
    "catalog": "extra"
+  },
+  {
+   "card": "corpus/moo2/codecontests-1236-a-stones-moo",
+   "slot": "codecontests-1236-a-stones-moo",
+   "base": "4f87bed8c2ab28e9c13bfcd3d7a6faf9cae61dbd",
+   "revision": 1,
+   "brief_sha256": "a427075a6bf8c53a18f5f3f0f73ad6de91aebff93985d1621544617da55ae858",
+   "cases_sha256": "24f84fe30f01d15e6c2b2609bf14891e7a68a73fd54d3fec9a803efd0e964cbe",
+   "pinned_cases_sha256": "24f84fe30f01d15e6c2b2609bf14891e7a68a73fd54d3fec9a803efd0e964cbe",
+   "base_files_sha256": "090dd6971b2016143b978ce688b6cf564c049af7c4505c5b253fb64012c8a910",
+   "owned": "main.moo",
+   "family": "corpus",
+   "catalog": "flash"
   },
   {
    "card": "corpus/moo2/codecontests-1238-g-adilbek-and-the-watering-system-moo",
@@ -18591,6 +18708,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/moo2/codecontests-4-a-watermelon-moo",
+   "slot": "codecontests-4-a-watermelon-moo",
+   "base": "1ddcac0b0afb8ce52367e558c7def4e5da0760cc",
+   "revision": 1,
+   "brief_sha256": "dda58e759042791375fe4cb44154d1c3f43855b46fae23221c155bbecf05aff5",
+   "cases_sha256": "227d9be5c5a106966d341459c1b0d83b5b84f5bea5c1583ec48293e3205e099d",
+   "pinned_cases_sha256": "227d9be5c5a106966d341459c1b0d83b5b84f5bea5c1583ec48293e3205e099d",
+   "base_files_sha256": "1ca0c6a6dbced0ff2537bcb8016287b1b0a92358f15e25bbb40eb37b5b7a2295",
+   "owned": "main.moo",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
    "card": "corpus/moo2/codecontests-401-a-vanya-and-cards-moo",
    "slot": "codecontests-401-a-vanya-and-cards-moo",
    "base": "a565124843969caa742b5ef953b0ae721b81e4f0",
@@ -18914,6 +19044,19 @@
    "owned": "main.moo",
    "family": "corpus",
    "catalog": "extra"
+  },
+  {
+   "card": "corpus/moo2/codecontests-92-a-chips-moo",
+   "slot": "codecontests-92-a-chips-moo",
+   "base": "394bc83d0d7ae7e71d7deb32a4c84dce51b5d54c",
+   "revision": 1,
+   "brief_sha256": "ca19fc254145a382c174257371c75f05dffb4a712ac51b2b769bba19598ad0e7",
+   "cases_sha256": "c8bd5e8aaae1ce9ac6ea7eb927bd77d27e053d4a66396dd6b32867bf6d564ba5",
+   "pinned_cases_sha256": "c8bd5e8aaae1ce9ac6ea7eb927bd77d27e053d4a66396dd6b32867bf6d564ba5",
+   "base_files_sha256": "c42fcde86231ec4b16b5f6c77fa2b2ef9bdb3dde7a8eb54cb55697059fcee8c0",
+   "owned": "main.moo",
+   "family": "corpus",
+   "catalog": "flash"
   },
   {
    "card": "corpus/moo2/codecontests-931-a-friends-meeting-moo",
@@ -19434,6 +19577,19 @@
    "owned": "main/main.odin",
    "family": "corpus",
    "catalog": "pro"
+  },
+  {
+   "card": "corpus/odin/codecontests-1236-a-stones-odin",
+   "slot": "codecontests-1236-a-stones-odin",
+   "base": "30b95bc404991ea14f1c00f0cce61b9462570d35",
+   "revision": 1,
+   "brief_sha256": "7ba10afb0bbbf2d76cfdbdfbd2e4646c4a68774c9e29656658c37ca4c8b53e20",
+   "cases_sha256": "458faee4372f97465ee6f89b7e8fe9feea845b357174437947a8f4eb33ddb281",
+   "pinned_cases_sha256": "458faee4372f97465ee6f89b7e8fe9feea845b357174437947a8f4eb33ddb281",
+   "base_files_sha256": "ef7bbf7dd3ee0872449640b093e09a545748555277a680b0fec01e7908724c56",
+   "owned": "main/main.odin",
+   "family": "corpus",
+   "catalog": "flash"
   },
   {
    "card": "corpus/odin/codecontests-1238-g-adilbek-and-the-watering-system-odin",
@@ -20008,6 +20164,19 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/odin/codecontests-1604-a-era-odin",
+   "slot": "codecontests-1604-a-era-odin",
+   "base": "488f49999c8205786bad7db85aa9f8190a91e01e",
+   "revision": 1,
+   "brief_sha256": "67f00ea687fd6495f9773aeff44f7b53f9706c6c2230af837a4bd9c14882de9f",
+   "cases_sha256": "852e45357d845f8cfafff3a6a245a614558489e856a0af72e4c71857e356c3f2",
+   "pinned_cases_sha256": "852e45357d845f8cfafff3a6a245a614558489e856a0af72e4c71857e356c3f2",
+   "base_files_sha256": "b27038cad8ecbe34c9cb052bd8093ab16353438bc51d0196d33bf333601b4f39",
+   "owned": "main/main.odin",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
    "card": "corpus/odin/codecontests-1608-e-the-cells-on-the-paper-odin",
    "slot": "codecontests-1608-e-the-cells-on-the-paper-odin",
    "base": "be3e79b215ac46e7e7100e54e1c95ead0343635f",
@@ -20268,6 +20437,19 @@
    "catalog": "flash"
   },
   {
+   "card": "corpus/odin/codecontests-520-a-pangram-odin",
+   "slot": "codecontests-520-a-pangram-odin",
+   "base": "39f643bfa1742298d564a641d582f31f7407cec3",
+   "revision": 1,
+   "brief_sha256": "8dfcb9e5f5b06acd44c3f4cb25e37be8611552682f2ee613c1b73bca0dd4ed72",
+   "cases_sha256": "4d4e6fa637ba476ec27414404a7e28267ec1096a379c36cd897bcba37f24a322",
+   "pinned_cases_sha256": "4d4e6fa637ba476ec27414404a7e28267ec1096a379c36cd897bcba37f24a322",
+   "base_files_sha256": "d70feb482c2d2b50e0e7d469cc144381b6c75c25f8bd221db40c303784a7f968",
+   "owned": "main/main.odin",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
    "card": "corpus/odin/codecontests-578-d-lcs-again-odin",
    "slot": "codecontests-578-d-lcs-again-odin",
    "base": "af855e9b4af8f2298db00d7a44e5806814952c6d",
@@ -20393,6 +20575,19 @@
    "cases_sha256": "22155a43acd4b9653349080833797f4dc7a648194bc4d221a9f4b9de8e0293a3",
    "pinned_cases_sha256": "22155a43acd4b9653349080833797f4dc7a648194bc4d221a9f4b9de8e0293a3",
    "base_files_sha256": "aa9e9b077382b4437a3db501021c63fbe8ff670e742d5a69d7cc19608cc757bb",
+   "owned": "main/main.odin",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
+   "card": "corpus/odin/codecontests-92-a-chips-odin",
+   "slot": "codecontests-92-a-chips-odin",
+   "base": "7bf0b303d0749ec5123d57a9af10bc60ed483961",
+   "revision": 1,
+   "brief_sha256": "7a1c73ab959f46844ce0c44e49b3ada1fb993bd446260ef171342d89c7eb1d21",
+   "cases_sha256": "cb1105e6e860a055f342dd5bdd88ee6a0024f2cfc87f341efdd22bfa382e1304",
+   "pinned_cases_sha256": "cb1105e6e860a055f342dd5bdd88ee6a0024f2cfc87f341efdd22bfa382e1304",
+   "base_files_sha256": "1d72c3d3cc2c647e4b27549e97e1614c6c465b706eba83dfceb142272da6f98d",
    "owned": "main/main.odin",
    "family": "corpus",
    "catalog": "flash"
@@ -27418,6 +27613,19 @@
    "catalog": "extra"
   },
   {
+   "card": "corpus/zig/codecontests-1236-a-stones-zig",
+   "slot": "codecontests-1236-a-stones-zig",
+   "base": "1973084935672e9a100eb714b1198a8656640ac8",
+   "revision": 1,
+   "brief_sha256": "ec45bdf3f428e537430d5009cd2357233bb465a6aa384a53fa6667689334cae6",
+   "cases_sha256": "be99b245c59a302021b9040cf4ac38b42cd77c3e916444d1d7d5f1b940ab2b24",
+   "pinned_cases_sha256": "be99b245c59a302021b9040cf4ac38b42cd77c3e916444d1d7d5f1b940ab2b24",
+   "base_files_sha256": "e8c6cd47079a945cc540d035ec95d07faafbffb81f86514343f2fbf0c8519e3a",
+   "owned": "main.zig",
+   "family": "corpus",
+   "catalog": "flash"
+  },
+  {
    "card": "corpus/zig/codecontests-1237-e-balanced-binary-search-trees-zig",
    "slot": "codecontests-1237-e-balanced-binary-search-trees-zig",
    "base": "3c95f035b023c8684c956a9a3b393c6846da42f9",
@@ -30512,7 +30720,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-inky-v306-b128291c7a4b",
-  "digest": "d6ac985f745deedb00ac403858bf0384bbbacd429b6f69edb9412692bf7c4949"
+  "panel": "sprint-bench-panel-heavy-diverse-20",
+  "digest": "a243cc400404ddb85e1ed6314a8add145e92d8259821ebba6152b3c0e61a8625"
  }
 }
