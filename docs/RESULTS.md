@@ -70,7 +70,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | cpp | codecontests-1070-d-garbage-disposal-cpp | ❌ |  | ✅ |  |  |  |
 | cpp | codecontests-1107-b-digital-root-cpp | ✅ | ✅ | ✅ |  |  |  |
 | cpp | codecontests-1108-f-mst-unification-cpp |  |  | ✅ |  |  |  |
-| cpp | codecontests-1118-b-tanya-and-candies-cpp |  |  | ✅ |  |  |  |
+| cpp | codecontests-1118-b-tanya-and-candies-cpp |  | ✅ | ✅ |  |  |  |
 | cpp | codecontests-1131-a-sea-battle-cpp | ✅ |  | ✅ |  |  |  |
 | cpp | codecontests-1216-d-swords-cpp |  |  | ✅ |  |  |  |
 | cpp | codecontests-1221-g-graph-and-numbers-cpp |  |  | ✅ |  |  |  |
@@ -172,7 +172,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | gdscript | codecontests-1389-c-good-string-gdscript | ❌ |  | ✅ |  |  |  |
 | gdscript | codecontests-1451-a-subtract-or-divide-gdscript | ❌ |  | ✅ |  |  |  |
 | gdscript | codecontests-1458-d-flip-and-reverse-gdscript |  |  | ✅ |  |  |  |
-| gdscript | codecontests-1459-b-move-and-turn-gdscript |  |  | ✅ |  |  |  |
+| gdscript | codecontests-1459-b-move-and-turn-gdscript |  | ✅ | ✅ |  |  |  |
 | gdscript | codecontests-1562-a-the-miracle-and-the-sleeper-gdscript |  |  | ✅ |  |  |  |
 | gdscript | codecontests-1572-c-paint-gdscript |  |  | ✅ |  |  |  |
 | gdscript | codecontests-1580-d-subsequence-gdscript |  |  | ✅ |  |  |  |
@@ -526,7 +526,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | lua | codecontests-1221-g-graph-and-numbers-lua | ❌ |  | ✅ |  |  |  |
 | lua | codecontests-1263-e-editor-lua |  |  | ✅ |  |  |  |
 | lua | codecontests-13-e-holes-lua |  |  | ✅ |  |  |  |
-| lua | codecontests-1328-a-divisibility-problem-lua |  |  | ✅ |  |  |  |
+| lua | codecontests-1328-a-divisibility-problem-lua |  | ✅ | ✅ |  |  |  |
 | lua | codecontests-1370-e-binary-subsequence-rotation-lua |  |  | ✅ |  |  |  |
 | lua | codecontests-1389-c-good-string-lua |  |  | ✅ |  |  |  |
 | lua | codecontests-1445-b-elimination-lua |  |  | ✅ |  |  |  |
@@ -579,7 +579,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | moo | codecontests-1263-e-editor-moo | ❌ |  | ✅ |  |  |  |
 | moo | codecontests-13-e-holes-moo |  |  | ✅ |  |  |  |
 | moo | codecontests-1370-e-binary-subsequence-rotation-moo |  |  | ✅ |  |  |  |
-| moo | codecontests-1392-a-omkar-and-password-moo |  |  | ✅ |  |  |  |
+| moo | codecontests-1392-a-omkar-and-password-moo |  | ✅ | ✅ |  |  |  |
 | moo | codecontests-1445-b-elimination-moo |  |  | ✅ |  |  |  |
 | moo | codecontests-145-a-lucky-conversion-moo |  |  | ✅ |  |  |  |
 | moo | codecontests-1459-b-move-and-turn-moo |  |  | ✅ |  |  |  |
@@ -736,7 +736,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | rust | codecontests-1335-a-candies-and-two-sisters-rust | ✅ | ✅ | ✅ |  |  |  |
 | rust | codecontests-1353-f-decreasing-heights-rust |  |  | ✅ |  |  |  |
 | rust | codecontests-1370-e-binary-subsequence-rotation-rust |  |  | ✅ |  |  |  |
-| rust | codecontests-1392-a-omkar-and-password-rust |  |  | ✅ |  |  |  |
+| rust | codecontests-1392-a-omkar-and-password-rust |  | ✅ | ✅ |  |  |  |
 | rust | codecontests-1433-g-reducing-delivery-cost-rust |  |  | ✅ |  |  |  |
 | rust | codecontests-1451-a-subtract-or-divide-rust |  |  | ✅ |  |  |  |
 | rust | codecontests-1455-a-strange-functions-rust |  |  | ✅ |  |  |  |
@@ -835,7 +835,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | starlark | codecontests-1353-f-decreasing-heights-starlark | ❌ |  | ✅ |  |  |  |
 | starlark | codecontests-1370-e-binary-subsequence-rotation-starlark | ❌ |  | ✅ |  |  |  |
 | starlark | codecontests-1458-d-flip-and-reverse-starlark |  |  | ✅ |  |  |  |
-| starlark | codecontests-1527-c-sequence-pair-weight-starlark |  |  | ✅ |  |  |  |
+| starlark | codecontests-1527-c-sequence-pair-weight-starlark |  | ✅ | ✅ |  |  |  |
 | starlark | codecontests-216-b-forming-teams-starlark |  |  | ✅ |  |  |  |
 | starlark | codecontests-264-b-good-sequences-starlark |  |  | ✅ |  |  |  |
 | starlark | codecontests-465-a-inc-arg-starlark | ✅ |  | ✅ |  |  |  |
@@ -888,7 +888,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | zig | codecontests-1167-a-telephone-number-zig | ✅ | ✅ | ✅ |  |  |  |
 | zig | codecontests-1216-f-wi-fi-zig |  |  | ✅ |  |  |  |
 | zig | codecontests-1263-e-editor-zig | ❌ |  | ✅ |  |  |  |
-| zig | codecontests-1271-a-suits-zig |  |  | ✅ |  |  |  |
+| zig | codecontests-1271-a-suits-zig |  | ✅ | ✅ |  |  |  |
 | zig | codecontests-13-e-holes-zig | ❌ |  | ✅ |  |  |  |
 | zig | codecontests-1353-f-decreasing-heights-zig |  |  | ✅ |  |  |  |
 | zig | codecontests-1389-c-good-string-zig |  |  | ✅ |  |  |  |
