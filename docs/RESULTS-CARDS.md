@@ -29,7 +29,7 @@ No Frontier cards have been selected yet.
 | lobster | codecontests-1392-i-kevin-and-grid-lobster | ❌ |  |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |
 | lobster | codecontests-1470-e-strange-permutation-lobster | ❌ |  |  |  | ❌ | ❌ | ✅ | ✅ |  | ❌ |  |
 | lobster | codecontests-1486-e-paired-payment-lobster | ❌ |  |  |  | ❌ | ✅ | ✅ | ✅ |  | ✅ |  |
-| lobster | codecontests-1508-f-optimal-encoding-lobster | ❌ |  |  |  | ❌ |  | ✅ | ✅ |  | ❌ |  |
+| lobster | codecontests-1508-f-optimal-encoding-lobster | ❌ | ❌ |  |  | ❌ |  | ✅ | ✅ |  | ❌ |  |
 | lobster | codecontests-865-d-buy-low-sell-high-lobster | ❌ |  |  |  | ❌ | ❌ | ✅ | ✅ |  | ❌ |  |
 | lua | codecontests-1081-h-palindromic-magic-lua | ❌ |  |  |  |  |  | ✅ | ✅ |  |  |  |
 | moo | codecontests-1515-g-phoenix-and-odometers-moo | ❌ |  |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |
@@ -51,7 +51,7 @@ No Frontier cards have been selected yet.
 | cpp | bapc-2023-examstudyplanning-cpp | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | cpp | bapc-2023-lockingdoors-cpp | ❌ |  | ✅ | ✅ |  |  |  | ✅ |  | ✅ |  |
 | cpp | bapc-2025-accidentalarithmetic-cpp | ❌ |  | ✅ | ✅ |  |  | ✅ | ✅ |  | ✅ |  |
-| cpp | codecontests-1136-d-nastya-is-buying-lunch-cpp | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
+| cpp | codecontests-1136-d-nastya-is-buying-lunch-cpp | ❌ |  | ✅ | ✅ |  |  |  | ✅ |  | ✅ |  |
 | cpp | codecontests-1237-d-balanced-playlist-cpp | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | csharp | codecontests-1036-g-sources-and-sinks-csharp | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | csharp | codecontests-1279-f-new-year-and-handle-change-csharp | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
@@ -106,7 +106,7 @@ No Frontier cards have been selected yet.
 | moo | codecontests-1081-h-palindromic-magic-moo | ❌ |  |  |  |  |  |  | ✅ |  | ✅ |  |
 | moo | codecontests-1182-f-maximum-sine-moo | ❌ |  |  | ✅ |  |  | ✅ | ✅ |  | ❌ |  |
 | moo | codecontests-1453-f-even-harder-moo | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
-| moo | codecontests-1519-f-chests-and-keys-moo | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
+| moo | codecontests-1519-f-chests-and-keys-moo | ❌ |  | ✅ | ✅ |  |  |  | ✅ |  | ✅ |  |
 | odin | codecontests-1056-h-detect-robots-odin | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | odin | codecontests-1221-g-graph-and-numbers-odin | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | odin | codecontests-1392-i-kevin-and-grid-odin | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
