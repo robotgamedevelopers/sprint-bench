@@ -8,10 +8,10 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 
 | Language | Card | inky flash | inky flash v3.0.6 | DeepSeek | Luna | Hydrogen | Haiku |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|
-| c | codecontests-1047-b-cover-points-c | ✅ |  | ✅ |  |  |  |
+| c | codecontests-1047-b-cover-points-c | ✅ | ✅ | ✅ |  |  |  |
 | c | codecontests-1107-b-digital-root-c | ✅ | ✅ | ✅ |  |  |  |
 | c | codecontests-1300-a-non-zero-c | ✅ |  | ✅ |  |  |  |
-| c | codecontests-1335-a-candies-and-two-sisters-c | ✅ |  | ✅ |  |  |  |
+| c | codecontests-1335-a-candies-and-two-sisters-c | ✅ | ✅ | ✅ |  |  |  |
 | c | codecontests-1370-e-binary-subsequence-rotation-c |  |  | ✅ |  |  |  |
 | c | codecontests-1392-a-omkar-and-password-c | ✅ |  | ✅ |  |  |  |
 | c | codecontests-1433-g-reducing-delivery-cost-c | ❌ |  | ✅ |  |  |  |
@@ -61,8 +61,8 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | c | sprint-original-orientation-prefix-c |  |  | ✅ |  |  |  |
 | c | stella-bottleneck-shipment-c |  |  | ✅ |  |  |  |
 | cpp | bapc-2021-lopsidedlineup-cpp | ✅ |  | ✅ |  |  |  |
-| cpp | codecontests-1011-a-stages-cpp | ✅ |  | ✅ |  |  |  |
-| cpp | codecontests-1023-a-single-wildcard-pattern-matching-cpp | ✅ |  | ✅ |  |  |  |
+| cpp | codecontests-1011-a-stages-cpp | ✅ | ✅ | ✅ |  |  |  |
+| cpp | codecontests-1023-a-single-wildcard-pattern-matching-cpp | ✅ | ✅ | ✅ |  |  |  |
 | cpp | codecontests-1037-b-reach-median-cpp | ✅ |  | ✅ |  |  |  |
 | cpp | codecontests-1047-b-cover-points-cpp | ✅ |  | ✅ |  |  |  |
 | cpp | codecontests-1054-a-elevator-or-stairs-cpp | ✅ |  | ✅ |  |  |  |
@@ -115,10 +115,10 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | cpp | sprint-original-coupled-lift-cpp |  |  | ✅ |  |  |  |
 | cpp | sprint-original-orientation-prefix-cpp |  |  | ✅ |  |  |  |
 | cpp | stella-bottleneck-shipment-cpp |  |  | ✅ |  |  |  |
-| csharp | codecontests-1054-a-elevator-or-stairs-csharp | ✅ |  | ✅ |  |  |  |
+| csharp | codecontests-1054-a-elevator-or-stairs-csharp | ✅ | ✅ | ✅ |  |  |  |
 | csharp | codecontests-1091-a-new-year-and-the-christmas-ornament-csharp | ✅ | ✅ | ✅ |  |  |  |
 | csharp | codecontests-1131-a-sea-battle-csharp | ✅ |  | ✅ |  |  |  |
-| csharp | codecontests-1167-a-telephone-number-csharp | ✅ |  | ✅ |  |  |  |
+| csharp | codecontests-1167-a-telephone-number-csharp | ✅ | ✅ | ✅ |  |  |  |
 | csharp | codecontests-1216-f-wi-fi-csharp |  |  | ✅ |  |  |  |
 | csharp | codecontests-1263-e-editor-csharp | ✅ |  | ✅ |  |  |  |
 | csharp | codecontests-13-e-holes-csharp |  |  | ✅ |  |  |  |
@@ -167,7 +167,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | csharp | sprint-original-coupled-lift-csharp |  |  | ✅ |  |  |  |
 | csharp | sprint-original-orientation-prefix-csharp |  |  | ✅ |  |  |  |
 | csharp | stella-bottleneck-shipment-csharp |  |  | ✅ |  |  |  |
-| gdscript | codecontests-1081-a-definite-game-gdscript | ✅ |  | ✅ |  |  |  |
+| gdscript | codecontests-1081-a-definite-game-gdscript | ✅ | ✅ | ✅ |  |  |  |
 | gdscript | codecontests-1328-a-divisibility-problem-gdscript |  |  | ✅ |  |  |  |
 | gdscript | codecontests-1370-e-binary-subsequence-rotation-gdscript |  |  | ✅ |  |  |  |
 | gdscript | codecontests-1389-c-good-string-gdscript | ❌ |  | ✅ |  |  |  |
@@ -219,7 +219,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | gdscript | sprint-original-coupled-lift-gdscript |  |  | ✅ |  |  |  |
 | gdscript | sprint-original-orientation-prefix-gdscript |  |  | ✅ |  |  |  |
 | gdscript | stella-bottleneck-shipment-gdscript |  |  | ✅ |  |  |  |
-| go | codecontests-1081-a-definite-game-go | ✅ |  | ✅ |  |  |  |
+| go | codecontests-1081-a-definite-game-go | ✅ | ✅ | ✅ |  |  |  |
 | go | codecontests-1091-a-new-year-and-the-christmas-ornament-go | ✅ | ✅ | ✅ |  |  |  |
 | go | codecontests-1328-a-divisibility-problem-go | ✅ |  | ✅ |  |  |  |
 | go | codecontests-1353-f-decreasing-heights-go |  |  | ✅ |  |  |  |
@@ -272,7 +272,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | go | sprint-original-orientation-prefix-go |  |  | ✅ |  |  |  |
 | go | stella-bottleneck-shipment-go |  |  | ✅ |  |  |  |
 | goose | codecontests-1081-a-definite-game-goose | ✅ |  | ✅ |  |  |  |
-| goose | codecontests-1091-a-new-year-and-the-christmas-ornament-goose | ✅ |  | ✅ |  |  |  |
+| goose | codecontests-1091-a-new-year-and-the-christmas-ornament-goose | ✅ | ✅ | ✅ |  |  |  |
 | goose | codecontests-1114-a-got-any-grapes-goose |  |  | ✅ |  |  |  |
 | goose | codecontests-1328-a-divisibility-problem-goose | ✅ |  | ✅ |  |  |  |
 | goose | codecontests-1353-f-decreasing-heights-goose | ❌ |  | ✅ |  |  |  |
@@ -522,8 +522,8 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | lobster | sprint-original-orientation-prefix-lobster |  |  | ✅ |  |  |  |
 | lobster | stella-bottleneck-shipment-lobster |  |  | ✅ |  |  |  |
 | lua | codecontests-1091-a-new-year-and-the-christmas-ornament-lua | ✅ | ✅ | ✅ |  |  |  |
-| lua | codecontests-1114-a-got-any-grapes-lua | ✅ |  | ✅ |  |  |  |
-| lua | codecontests-112-a-petya-and-strings-lua | ✅ |  | ✅ |  |  |  |
+| lua | codecontests-1114-a-got-any-grapes-lua | ✅ | ✅ | ✅ |  |  |  |
+| lua | codecontests-112-a-petya-and-strings-lua | ✅ | ✅ | ✅ |  |  |  |
 | lua | codecontests-1167-a-telephone-number-lua | ✅ |  | ✅ |  |  |  |
 | lua | codecontests-1202-f-you-are-given-some-letters-lua |  |  | ✅ |  |  |  |
 | lua | codecontests-1216-f-wi-fi-lua | ❌ |  | ✅ |  |  |  |
@@ -631,7 +631,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | moo | sprint-original-orientation-prefix-moo |  |  | ✅ |  |  |  |
 | moo | stella-bottleneck-shipment-moo |  |  | ✅ |  |  |  |
 | odin | codecontests-1091-a-new-year-and-the-christmas-ornament-odin | ✅ |  | ✅ |  |  |  |
-| odin | codecontests-1114-a-got-any-grapes-odin | ✅ |  | ✅ |  |  |  |
+| odin | codecontests-1114-a-got-any-grapes-odin | ✅ | ✅ | ✅ |  |  |  |
 | odin | codecontests-1131-a-sea-battle-odin | ✅ |  | ✅ |  |  |  |
 | odin | codecontests-1167-a-telephone-number-odin | ✅ |  | ✅ |  |  |  |
 | odin | codecontests-1202-f-you-are-given-some-letters-odin |  |  | ✅ |  |  |  |
@@ -734,9 +734,9 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | python | sprint-math-one-lie-identification-python |  |  | ✅ |  |  |  |
 | python | sprint-original-coupled-lift-python |  |  | ✅ |  |  |  |
 | python | stella-bottleneck-shipment-python |  |  | ✅ |  |  |  |
-| rust | codecontests-1047-b-cover-points-rust | ✅ |  | ✅ |  |  |  |
-| rust | codecontests-1054-a-elevator-or-stairs-rust | ✅ |  | ✅ |  |  |  |
-| rust | codecontests-1107-b-digital-root-rust | ✅ |  | ✅ |  |  |  |
+| rust | codecontests-1047-b-cover-points-rust | ✅ | ✅ | ✅ |  |  |  |
+| rust | codecontests-1054-a-elevator-or-stairs-rust | ✅ | ✅ | ✅ |  |  |  |
+| rust | codecontests-1107-b-digital-root-rust | ✅ | ✅ | ✅ |  |  |  |
 | rust | codecontests-1131-a-sea-battle-rust | ✅ |  | ✅ |  |  |  |
 | rust | codecontests-1300-a-non-zero-rust | ✅ |  | ✅ |  |  |  |
 | rust | codecontests-1328-a-divisibility-problem-rust | ✅ |  | ✅ |  |  |  |
@@ -890,7 +890,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | starlark | starlark-nexus-server-wall | ✅ |  | ✅ |  |  |  |
 | starlark | stella-bottleneck-shipment-starlark |  |  | ✅ |  |  |  |
 | zig | codecontests-1054-a-elevator-or-stairs-zig | ✅ |  | ✅ |  |  |  |
-| zig | codecontests-1091-a-new-year-and-the-christmas-ornament-zig | ✅ |  | ✅ |  |  |  |
+| zig | codecontests-1091-a-new-year-and-the-christmas-ornament-zig | ✅ | ✅ | ✅ |  |  |  |
 | zig | codecontests-112-a-petya-and-strings-zig |  |  | ✅ |  |  |  |
 | zig | codecontests-1167-a-telephone-number-zig | ✅ |  | ✅ |  |  |  |
 | zig | codecontests-1216-f-wi-fi-zig |  |  | ✅ |  |  |  |
