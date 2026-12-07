@@ -9,7 +9,7 @@ base_files_sha256: 8fdc85fdf0e1d2b24389c36fac8b264d4176d97c26901803339f43b40c83b
 cases_sha256: 38033b0b059fd3535895ec9282d90e6db3630d593ad80491eb8935ae90a47495
 owned: main.goose
 licence: CC-BY-4.0
-notice: extra/pro/corpus/goose2/codecontests-1313-e-concatenation-with-intersection-goose.base/NOTICE.md
+notice: extra/reserve/corpus/goose2/codecontests-1313-e-concatenation-with-intersection-goose.base/NOTICE.md
 ---
 tier: frontier
 PATHS: main.goose

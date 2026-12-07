@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: cyclic-spectrum-identifiability-zig
+language: zig
+corpus_language: zig
+revision: 1
+base: 30bfb5502d93daf90a60254b7f2f28c45ed18327
+base_files_sha256: ae83a5774d00347b29359fda02b305e8eef2fbbe3ad69ae39576bd047146efb5
+cases_sha256: d97d8b7b641a0ad41e84676167af6e68b132c1edb2e66b7651efe18d0ee1a7f9
+owned: solution.zig
+licence: AGPL-3.0-or-later
+notice: extra/pro/corpus/zig/cyclic-spectrum-identifiability-zig.base/NOTICE.md
+---
+tier: beyond
+PATHS: solution.zig
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=zig source=sprint-math/cyclic-spectrum-identifiability kind=spec-impl
+
 # Identifiability from cyclic local measurements (Zig)
 
 ## The task
@@ -23,5 +43,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Original evaluation-only task, authored by Stella for the Sprint Bench contributors, 2026-12-06. Original wording, examples, oracle and references.
-
-[Full card](../extra/flash/corpus/zig/cyclic-spectrum-identifiability-zig.md) · [Starter files](../extra/flash/corpus/zig/cyclic-spectrum-identifiability-zig.base/)

@@ -9,7 +9,7 @@ base_files_sha256: 4580152b8292d79c7232f63c4a13df30089842886f937a8291c1f854aa384
 cases_sha256: 91a5b89c298dff7c6b0cb74191fa73e50c7750443cfdf1fd489560ea76ac1a9d
 owned: main.zig
 licence: CC-BY-4.0
-notice: extra/pro/corpus/zig/codecontests-1361-e-james-and-the-chase-zig.base/NOTICE.md
+notice: extra/reserve/corpus/zig/codecontests-1361-e-james-and-the-chase-zig.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.zig

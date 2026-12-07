@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-inky-v306-899c99b156d7",
- "digest": "d6daf54eafe1de494c5cbb5af3433fbfb9da9de54fd1d4d504a24a69a0a9cc25",
- "version": "inky-v306-899c99b156d7",
+ "panel": "sprint-bench-panel-inky-v306-b5b8ac73fae8",
+ "digest": "48a809a54bfc31902bf8999bf8243b8f69e528f81a1ab3117b76241e1699d39f",
+ "version": "inky-v306-b5b8ac73fae8",
  "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
  "cards": [
   {
@@ -7850,7 +7850,7 @@
    "base_files_sha256": "8fdc85fdf0e1d2b24389c36fac8b264d4176d97c26901803339f43b40c83b3c1",
    "owned": "main.goose",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/goose2/codecontests-1328-a-divisibility-problem-goose",
@@ -8864,7 +8864,7 @@
    "base_files_sha256": "463ac7b58a52970b828973f6ea4757e63db53c3f579eead8b7e0d332be5d9b58",
    "owned": "solution.goose",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/goose2/sprint-math-cyclic-spectrum-identifiability-goose",
@@ -25920,7 +25920,7 @@
    "base_files_sha256": "4580152b8292d79c7232f63c4a13df30089842886f937a8291c1f854aa384d8a",
    "owned": "main.zig",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/zig/codecontests-1366-f-jog-around-the-graph-zig",
@@ -26804,7 +26804,7 @@
    "base_files_sha256": "ae83a5774d00347b29359fda02b305e8eef2fbbe3ad69ae39576bd047146efb5",
    "owned": "solution.zig",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/zig/ex-hamming-zig",
@@ -28835,7 +28835,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-heavy-diverse-20",
-  "digest": "df88252bc5a0f366909fc865fddd70ed7786cd0c94e3c096bde363ce00a33964"
+  "panel": "sprint-bench-panel-inky-v306-899c99b156d7",
+  "digest": "d6daf54eafe1de494c5cbb5af3433fbfb9da9de54fd1d4d504a24a69a0a9cc25"
  }
 }
