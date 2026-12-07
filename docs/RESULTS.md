@@ -21,3 +21,4 @@ Each cell counts successful cards. A blank means no graded attempts.
 | MiniMax M4 |  |  |  |  |
 | Grok |  | 90 | 9 |  |
 | Spark | 15 |  |  |  |
+| **Tier total** | **1000** | **100** | **20** | **10** |
