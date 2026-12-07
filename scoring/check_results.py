@@ -16,6 +16,7 @@ def verify(docs):
     counts = Counter()
     totals = Counter()
     cards = set()
+    published = {}
     with (docs / 'RESULTS.csv').open(newline='', encoding='utf-8') as stream:
         reader = csv.DictReader(stream)
         fields = reader.fieldnames
@@ -24,6 +25,9 @@ def verify(docs):
         if {'Luna', 'Terra', 'Spark'}.intersection(fields):
             raise ValueError('Unversioned model in CSV header')
         models = {aliases.get(c, c) for c in fields[3:]}
+        expected_models = set().union(*rosters.values())
+        if set(fields[3:]) != expected_models:
+            raise ValueError('CSV columns differ from the model rosters')
         for row in reader:
             tier = row['Tier']
             key = tier, row['Language'], row['Card']
@@ -31,6 +35,7 @@ def verify(docs):
                 raise ValueError(f'Invalid CSV card {key}')
             cards.add(key)
             totals[tier] += 1
+            published[key] = {m: row[m] for m in rosters[tier]}
             graded = set()
             for column in fields[3:]:
                 model = aliases.get(column, column)
@@ -43,6 +48,33 @@ def verify(docs):
                     raise ValueError(f'Invalid grade for {key} / {model}')
                 counts[tier, model, mark] += 1
                 graded.add(model)
+
+    detail = {}
+    for line in (docs / 'RESULTS-CARDS.md').read_text().splitlines():
+        title = line.lstrip('# ')
+        if line.startswith('#') and title in rosters:
+            tier = title
+        elif line.startswith('| '):
+            cells = [c.strip().replace('<br>', ' ') for c in line.strip('|').split('|')]
+            if cells[:2] == ['Language', 'Card']:
+                columns = cells[2:]
+                if len(columns) != len(set(columns)) or set(columns) != set(rosters[tier]):
+                    raise ValueError(f'{tier} per-card headers differ from roster')
+            elif cells[0] != '---':
+                key = (tier, *cells[:2])
+                if key in detail or len(cells) != 2 + len(columns):
+                    raise ValueError(f'Invalid per-card row {key}')
+                detail[key] = dict(zip(columns, ({'✅': 'pass', '❌': 'fail', '': ''}[v] for v in cells[2:])))
+    if detail != published:
+        raise ValueError('Per-card Markdown and CSV scores differ')
+
+    rulings = docs.parent / 'scoring/first-attempt-rulings.csv'
+    by_card = {(tier, card): marks for (tier, _, card), marks in published.items()}
+    with rulings.open(newline='') as stream:
+        for row in csv.DictReader(stream):
+            actual = by_card[row['tier'], row['card']][row['model']]
+            if actual != row['outcome']:
+                raise ValueError(f"First-attempt ruling differs for {row['card']} / {row['model']}")
 
     seen = set()
     tier = None

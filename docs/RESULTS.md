@@ -1,6 +1,6 @@
 # Results
 
-Failed includes card timeouts. Not Attempted includes every card without a recorded success or failure. Medium effort unless otherwise specified.
+Each score uses the first attempt on that card. A completed attempt without a solution or a card timeout counts as a failure. Only the benchmark manager may authorize a redo after a documented external interruption. Not Attempted includes cards awaiting a verified grade. Medium effort unless otherwise specified.
 
 [Download results as csv](https://github.com/robotgamedevelopers/sprint-bench/raw/refs/heads/main/docs/RESULTS.csv)
 
@@ -8,11 +8,11 @@ Failed includes card timeouts. Not Attempted includes every card without a recor
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
-| inky | 1000 | 0 | 0 |
+| inky | 961 | 0 | 39 |
 | Luna 6.0 | 842 | 158 | 0 |
 | DeepSeek v4.1 Flash | 788 | 0 | 212 |
 | Hydrogen | 767 | 0 | 233 |
-| Grok | 665 | 59 | 276 |
+| Grok | 660 | 59 | 281 |
 | Muse Spark 1.3 | 82 | 2 | 916 |
 | Terra 6.1 | 63 | 1 | 936 |
 | Haiku | 0 | 0 | 1000 |
@@ -26,13 +26,13 @@ Failed includes card timeouts. Not Attempted includes every card without a recor
 | MiniMax M4 | 91 | 9 | 0 |
 | DeepSeek v4.1 Flash | 90 | 1 | 9 |
 | Grok | 90 | 2 | 8 |
-| DeepSeek v4.0 Pro | 83 | 6 | 11 |
-| Luna 6.0 | 31 | 66 | 3 |
+| DeepSeek v4.0 Pro | 86 | 6 | 8 |
+| Luna 6.0 | 31 | 67 | 2 |
 | Muse Spark 1.3 | 20 | 0 | 80 |
-| Terra 6.1 | 12 | 5 | 83 |
+| Terra 6.1 | 13 | 3 | 84 |
 | Sol 6.2 | 2 | 0 | 98 |
 | Haiku | 0 | 0 | 100 |
-| inky | 0 | 100 | 0 |
+| inky | 0 | 98 | 2 |
 | Sonnet | 0 | 0 | 100 |
 
 ## Heavy
@@ -50,10 +50,10 @@ Failed includes card timeouts. Not Attempted includes every card without a recor
 | Luna 6.0 | 2 | 18 | 0 |
 | DeepSeek v4.1 Flash | 0 | 20 | 0 |
 | Haiku | 0 | 0 | 20 |
+| Muse Spark 1.3 | 0 | 0 | 20 |
 | Muse Wonder | 0 | 0 | 20 |
 | Opus 5.5 | 0 | 0 | 20 |
 | Sonnet | 0 | 0 | 20 |
-| Muse Spark 1.3 | 0 | 0 | 20 |
 
 ## Frontier
 
