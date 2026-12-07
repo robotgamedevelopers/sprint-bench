@@ -8,7 +8,7 @@ Failed includes card timeouts. Not Attempted includes every card without a recor
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
-| inky flash | 1000 | 0 | 0 |
+| inky | 1000 | 0 | 0 |
 | DeepSeek v4.1 Flash | 788 | 0 | 212 |
 | Hydrogen | 767 | 0 | 233 |
 | Grok | 233 | 0 | 767 |
@@ -16,7 +16,6 @@ Failed includes card timeouts. Not Attempted includes every card without a recor
 | Astra 6.2 | 0 | 0 | 1000 |
 | DeepSeek v4.0 Pro | 0 | 0 | 1000 |
 | Haiku | 0 | 0 | 1000 |
-| inky pro | 0 | 0 | 1000 |
 | Luna | 0 | 0 | 1000 |
 | MiniMax M4 | 0 | 0 | 1000 |
 | Neon | 0 | 0 | 1000 |
@@ -34,11 +33,10 @@ Failed includes card timeouts. Not Attempted includes every card without a recor
 | Grok | 90 | 2 | 8 |
 | DeepSeek v4.0 Pro | 17 | 0 | 83 |
 | Terra | 10 | 5 | 85 |
-| inky pro | 3 | 3 | 94 |
 | Sol 6.2 | 1 | 0 | 99 |
 | Astra 6.2 | 0 | 0 | 100 |
 | Haiku | 0 | 0 | 100 |
-| inky flash | 0 | 95 | 5 |
+| inky | 0 | 95 | 5 |
 | Luna | 0 | 0 | 100 |
 | MiniMax M4 | 0 | 0 | 100 |
 | Neon | 0 | 0 | 100 |
@@ -59,8 +57,7 @@ Failed includes card timeouts. Not Attempted includes every card without a recor
 | Astra 6.2 | 1 | 0 | 19 |
 | DeepSeek v4.1 Flash | 0 | 20 | 0 |
 | Haiku | 0 | 0 | 20 |
-| inky flash | 0 | 0 | 20 |
-| inky pro | 0 | 0 | 20 |
+| inky | 0 | 0 | 20 |
 | Luna | 0 | 0 | 20 |
 | MiniMax M4 | 0 | 0 | 20 |
 | Opus 5.5 | 0 | 0 | 20 |
@@ -79,8 +76,7 @@ No Frontier cards have been selected yet.
 | Grok | 0 | 0 | 0 |
 | Haiku | 0 | 0 | 0 |
 | Hydrogen | 0 | 0 | 0 |
-| inky flash | 0 | 0 | 0 |
-| inky pro | 0 | 0 | 0 |
+| inky | 0 | 0 | 0 |
 | Luna | 0 | 0 | 0 |
 | MiniMax M4 | 0 | 0 | 0 |
 | Neon | 0 | 0 | 0 |
