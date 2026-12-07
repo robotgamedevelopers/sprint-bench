@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-inky-v306-f3361438a6dd",
- "digest": "b6975c89a5b0120d48bd2d4bcabba5fa26a0cb72f0ed637ccc0272ac386149bc",
- "version": "inky-v306-f3361438a6dd",
+ "panel": "sprint-bench-panel-inky-v306-b713d9f75f12",
+ "digest": "b63ade1714ef967c0cca88b7282b4300767ef4d72fc8dd581c0abfe48f93da48",
+ "version": "inky-v306-b713d9f75f12",
  "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
  "cards": [
   {
@@ -1116,7 +1116,7 @@
    "base_files_sha256": "c735c1564231bd5177094e22319d0552c287b5c7bd9cc95abf5bd8dff8c023c8",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/c2/codenet-p00777-c",
@@ -1519,7 +1519,7 @@
    "base_files_sha256": "47a8c13a659fcd62203622994e6fb82508091e8412a7b3341faca9da3f7c3998",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/c2/sprint-original-orientation-prefix-c",
@@ -2338,7 +2338,7 @@
    "base_files_sha256": "d2b09ab118b7894f48b38c5a9af317b71f73ef72cc707820b0716514c85d53c4",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/cpp2/codecontests-1527-c-sequence-pair-weight-cpp",
@@ -2975,7 +2975,7 @@
    "base_files_sha256": "879135d016139b169ef37def92f9fd6349e3996c293eff700104f5014be234d3",
    "owned": "solution.cpp",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/cpp2/sprint-original-coupled-lift-cpp",
@@ -3677,7 +3677,7 @@
    "base_files_sha256": "aad5ccf59b3b50f8f8282e7ca15ee2b6af9860666cecaac4ce766b4f27b5c884",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/csharp2/codecontests-1464-f-my-beautiful-madness-csharp",
@@ -4431,7 +4431,7 @@
    "base_files_sha256": "80c34c4086ee967e39943498f041350f97a813a84f03eb36da7e2f732007d6a7",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/csharp2/stella-bottleneck-shipment-csharp",
@@ -4860,7 +4860,7 @@
    "base_files_sha256": "b01f7bfcdaea5ee5ed48a5a80d5f19de28b059ce9cdf45c2b5496b0f3b3a3ac2",
    "owned": "main.gd",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/gdscript/codecontests-1389-c-good-string-gdscript",
@@ -5874,7 +5874,7 @@
    "base_files_sha256": "6f53f0257d7e025fec65f1aaf363138535f5f19fde62ad540186ae41fe284e99",
    "owned": "main.gd",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/gdscript/sprint-original-orientation-prefix-gdscript",
@@ -6901,7 +6901,7 @@
    "base_files_sha256": "f720d81d6bf1731498fe2484317cbfde59f925d7cd696186db1250eca3242e23",
    "owned": "task52.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/go2/humaneval-73-go",
@@ -7408,7 +7408,7 @@
    "base_files_sha256": "b27d1071333818670b576bb062795cb846bc4ec6a62c1df5cedcbdaef87b424e",
    "owned": "onelieidentification.go",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/go2/sprint-original-coupled-lift-go",
@@ -7785,7 +7785,7 @@
    "base_files_sha256": "ee52394c56bdd01e1a06bcaefb4ffba10d6d05568ea7a32d0dbbd397e2b137a2",
    "owned": "main.goose",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/goose2/codecontests-1238-g-adilbek-and-the-watering-system-goose",
@@ -8916,7 +8916,7 @@
    "base_files_sha256": "e2a5351329dad69e6f73209c31229820b94a37f2dfef4b81a95e654b305bb944",
    "owned": "main.goose",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/goose2/sprint-original-orientation-prefix-goose",
@@ -9787,7 +9787,7 @@
    "base_files_sha256": "fb8bb2a8f0e622d6be0df4c5784ada7d38c7404e956f027013e812ec2064f310",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/java2/codecontests-493-c-vasya-and-basketball-java",
@@ -10385,7 +10385,7 @@
    "base_files_sha256": "370dd424fc3262e473acb92d92a07a78c4618912590096edb4e42be03aaf05e3",
    "owned": "Solution.java",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/java2/sprint-original-coupled-lift-java",
@@ -11113,7 +11113,7 @@
    "base_files_sha256": "e4274ca99e6a0c591fd78519c650307db7e2ba5db6a7b383a7584358f1d78db0",
    "owned": "main.js",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/js2/codenet-p02260-js",
@@ -11932,7 +11932,7 @@
    "base_files_sha256": "39904c36e45c8f5eafdcbf191eff020c73c1e5538ad43b0356c3abbf3073c763",
    "owned": "solution.js",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/js2/sprint-original-coupled-lift-js",
@@ -12777,7 +12777,7 @@
    "base_files_sha256": "ad2a20aaeecac6b13894a28118072868d24fd26e9ffbbdb28ca0a4bdda77199b",
    "owned": "Solution.kt",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/kotlin/humaneval-128-kotlin",
@@ -13414,7 +13414,7 @@
    "base_files_sha256": "f713c0e803a160f6a26ea7088b459981d456aa3922325b675c9c9e5bf256d5d7",
    "owned": "main.kt",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/kotlin/stella-bottleneck-shipment-kotlin",
@@ -13726,7 +13726,7 @@
    "base_files_sha256": "51d8a51c382c58eefe723d29aef14eda4c329f7bf672204a6b758e271ea0e1e9",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lobster2/codecontests-1197-f-coloring-game-lobster",
@@ -14909,7 +14909,7 @@
    "base_files_sha256": "81c36a77a7de560427f205d5df3be4af182aede48f5bbc3302bb2a145a9b4d3a",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/sprint-original-orientation-prefix-lobster",
@@ -15572,7 +15572,7 @@
    "base_files_sha256": "cfe9190263ca4d79b4900c67bc1413cb19446c79eccbf3a20135ac4bbf086fee",
    "owned": "main.lua",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lua2/codecontests-1445-b-elimination-lua",
@@ -16391,7 +16391,7 @@
    "base_files_sha256": "d2d18a974d1cd1f1b2fa6c3d06e66bed39d499f25bb12b21ff10a7bf16be2cd2",
    "owned": "one_lie_identification.lua",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lua2/sprint-original-coupled-lift-lua",
@@ -16755,7 +16755,7 @@
    "base_files_sha256": "05113d5f2b491eaeec8c0118cf3b287f844019daa62144e1ce5a8c63e2c8bb7d",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/moo2/codecontests-1216-f-wi-fi-moo",
@@ -17834,7 +17834,7 @@
    "base_files_sha256": "945a63267c73a5877723bfd14f6e6109286b880c9ccb3f64d643e3b50a76789c",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/sprint-original-orientation-prefix-moo",
@@ -19264,7 +19264,7 @@
    "base_files_sha256": "8b97c3c8efd678f07ca079cb3ac28da28622476f73b9a879d4362db613d6c944",
    "owned": "solution/solution.odin",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/odin/sprint-original-coupled-lift-odin",
@@ -20083,7 +20083,7 @@
    "base_files_sha256": "f3d5bbf42846bcdf8d71cc1005a5da84294945c52f2589ba5607f49542a7617e",
    "owned": "main.py",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/python2/codecontests-852-e-casinos-and-travel-python",
@@ -21032,7 +21032,7 @@
    "base_files_sha256": "b746a2268ac522369fae4c0c8bcf37d0d7094372e88cee3a24f8b9da5f0095b8",
    "owned": "one_lie_identification.py",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/python2/sprint-original-coupled-lift-python",
@@ -22137,7 +22137,7 @@
    "base_files_sha256": "3251c5827e4b956a2519b90618a14a9cbfa45b082d045a8ea539c04ae844712f",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/rust2/codenet-p00378-rust",
@@ -22150,7 +22150,7 @@
    "base_files_sha256": "19a83de9af694fae0476aad63512b4a680ce34a580767b36d67e5fa4b3b0d130",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/rust2/codenet-p00740-rust",
@@ -22488,7 +22488,7 @@
    "base_files_sha256": "2f53cc5b68d3c3ea00eb5f5339c5d4971c52c0e2824691f40351e6a83e18f110",
    "owned": "solution.rs",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/rust2/sprint-math-one-lie-identification-rust",
@@ -22501,7 +22501,7 @@
    "base_files_sha256": "4a96ff3ef28eced3b707bff1c0fc103ea195d6e849c06fb2d0dc28d42d125450",
    "owned": "solution.rs",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/rust2/sprint-original-coupled-lift-rust",
@@ -23554,7 +23554,7 @@
    "base_files_sha256": "d6520bc432888949754d6aa4e4c14da809ec6351d1ee4c63f6a4d1ffe63859aa",
    "owned": "Solution.scala",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/scala/humaneval-35-scala",
@@ -23970,7 +23970,7 @@
    "base_files_sha256": "ab3403f8056f4808bff909b0c3f8108decff2ede08ce7ea5b71b9f3be12517cb",
    "owned": "Solution.scala",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/scala/sprint-original-coupled-lift-scala",
@@ -24711,7 +24711,7 @@
    "base_files_sha256": "24dd3f44876fffe97423cb42e38a0743cc4d03aa786c19ea8d2b77687227ed8a",
    "owned": "main.star",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/starlark/codecontests-883-a-automatic-door-starlark",
@@ -25413,7 +25413,7 @@
    "base_files_sha256": "40da5510be36a6fd15994783fa17b18f4c84017c1437c4f7dbcc9db77c0a7e91",
    "owned": "solution.star",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/starlark/sprint-original-coupled-lift-starlark",
@@ -25894,7 +25894,7 @@
    "base_files_sha256": "57137b9c759ba3f27ebe765a31f0d1b5fdf181f27c5ad787b16a5c79c012263a",
    "owned": "main.zig",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/zig/codecontests-1353-f-decreasing-heights-zig",
@@ -26856,7 +26856,7 @@
    "base_files_sha256": "31e7e420155d3524561dd97d4e5ea13c04132e3d05234c16d99d102890f8ce83",
    "owned": "solution.zig",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/zig/sprint-math-one-lie-identification-zig",
@@ -28835,7 +28835,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-inky-v306-b5b8ac73fae8",
-  "digest": "48a809a54bfc31902bf8999bf8243b8f69e528f81a1ab3117b76241e1699d39f"
+  "panel": "sprint-bench-panel-inky-v306-f3361438a6dd",
+  "digest": "b6975c89a5b0120d48bd2d4bcabba5fa26a0cb72f0ed637ccc0272ac386149bc"
  }
 }
