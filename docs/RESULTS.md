@@ -11,9 +11,9 @@ Each cell counts successful cards. A blank means no graded attempts. Medium effo
 | inky flash | 1000 |
 | DeepSeek v4.1 Flash | 788 |
 | Hydrogen | 767 |
+| Grok | 22 |
 | Spark | 15 |
 | DeepSeek v4.0 Pro |  |
-| Grok |  |
 | Haiku |  |
 | inky pro |  |
 | Luna |  |
