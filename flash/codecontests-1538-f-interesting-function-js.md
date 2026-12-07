@@ -63,4 +63,4 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 
 Adapted from deepmind/code_contests `train split, problem 1538_F. Interesting Function` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1538/F), via codeforces-or-description2code.); see `NOTICE.md`.
 
-[Full card](../extra/pro/corpus/js2/codecontests-1538-f-interesting-function-js.md) · [Starter files](../extra/pro/corpus/js2/codecontests-1538-f-interesting-function-js.base/)
+[Full card](../extra/flash/corpus/js2/codecontests-1538-f-interesting-function-js.md) · [Starter files](../extra/flash/corpus/js2/codecontests-1538-f-interesting-function-js.base/)

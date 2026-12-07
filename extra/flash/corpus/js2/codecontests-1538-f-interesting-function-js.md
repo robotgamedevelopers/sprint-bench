@@ -9,7 +9,7 @@ base_files_sha256: f8d6a33e1250bd0f8e78bd0b70255627d53c117cf23d774ac97f37840dc17
 cases_sha256: 6c8ab23dec1ab2546277270ec4f698467458dd766f86026d20d984db4968014f
 owned: main.js
 licence: CC-BY-4.0
-notice: extra/pro/corpus/js2/codecontests-1538-f-interesting-function-js.base/NOTICE.md
+notice: extra/flash/corpus/js2/codecontests-1538-f-interesting-function-js.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.js

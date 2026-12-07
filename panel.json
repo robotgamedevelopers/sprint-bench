@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-inky-v306-63945fe15570",
- "digest": "e125f55207f711dcef9e8051f703da3886dfb850db8b523656509b4670f706fd",
- "version": "inky-v306-63945fe15570",
+ "panel": "sprint-bench-panel-inky-v306-7a2a83a3b107",
+ "digest": "ac692a0d95304f14f21db6112a6886409bb2f1b12728dd911d097de8900a061b",
+ "version": "inky-v306-7a2a83a3b107",
  "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
  "cards": [
   {
@@ -1818,7 +1818,7 @@
    "base_files_sha256": "6ae9ad85a4f1e2b7b5102a3c4c0fe450fdaed150f514b9dac31f6f64e8ea4602",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/cpp2/codecontests-1107-b-digital-root-cpp",
@@ -4587,7 +4587,7 @@
    "base_files_sha256": "c2606bb6baf83a17132866e6881cf47dda7f0ea197ddbd297b0fb8f21ba2712e",
    "owned": "main.gd",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/gdscript/codecontests-1103-d-professional-layer-gdscript",
@@ -6459,7 +6459,7 @@
    "base_files_sha256": "339bf02b6ea2cbdd451c3d29d452995c4a5bd0f245228cbebece2eb6d11afcdb",
    "owned": "main.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/codenet-p00740-go",
@@ -10723,7 +10723,7 @@
    "base_files_sha256": "f8d6a33e1250bd0f8e78bd0b70255627d53c117cf23d774ac97f37840dc17b5a",
    "owned": "main.js",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/js2/codecontests-1572-c-paint-js",
@@ -24178,7 +24178,7 @@
    "base_files_sha256": "f5d3c0977ad071d018c47dea2d20b95920bc9092560e43f9506c0e1552bf4c64",
    "owned": "main.star",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/starlark/codecontests-1221-g-graph-and-numbers-starlark",
@@ -28835,7 +28835,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-inky-v306-c78c334078ec",
-  "digest": "4f13df4403118d6bde574a2af4bfe70244bd905b5eaed4bd8c21a69d886f349c"
+  "panel": "sprint-bench-panel-inky-v306-63945fe15570",
+  "digest": "e125f55207f711dcef9e8051f703da3886dfb850db8b523656509b4670f706fd"
  }
 }

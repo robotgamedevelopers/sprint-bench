@@ -1,23 +1,3 @@
----
-family: corpus
-slot: codecontests-1091-a-new-year-and-the-christmas-ornament-gdscript
-language: gdscript
-corpus_language: gdscript
-revision: 1
-base: 69746b456bb14e726a0f9ce7a88cde0f39e85563
-base_files_sha256: c2606bb6baf83a17132866e6881cf47dda7f0ea197ddbd297b0fb8f21ba2712e
-cases_sha256: 8fa074584db454b9964a2a72c2dfce5ed78ce21438ded03e7f2993839947d536
-owned: main.gd
-licence: CC-BY-4.0
-notice: extra/pro/corpus/gdscript/codecontests-1091-a-new-year-and-the-christmas-ornament-gdscript.base/NOTICE.md
----
-tier: flash
-PATHS: main.gd
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=gdscript source=codecontests/1091-a-new-year-and-the-christmas-ornament kind=spec-impl
-
 # New Year and the Christmas Ornament (GDScript)
 
 ## The task
@@ -99,3 +79,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 1091_A. New Year and the Christmas Ornament` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1091/A), via codeforces-or-description2code.); see `NOTICE.md`.
+
+[Full card](../extra/flash/corpus/gdscript/codecontests-1091-a-new-year-and-the-christmas-ornament-gdscript.md) · [Starter files](../extra/flash/corpus/gdscript/codecontests-1091-a-new-year-and-the-christmas-ornament-gdscript.base/)

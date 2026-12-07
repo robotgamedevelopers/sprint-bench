@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codecontests-1216-f-wi-fi-starlark
+language: starlark
+corpus_language: starlark
+revision: 1
+base: 942562d74e21c1df891f7f7b8f133e72c15ee2c9
+base_files_sha256: f5d3c0977ad071d018c47dea2d20b95920bc9092560e43f9506c0e1552bf4c64
+cases_sha256: f5c1841c09e0ba0a6d5a27a878c436783abe7237684cd1a5817d3c4bd746ad73
+owned: main.star
+licence: CC-BY-4.0
+notice: extra/flash/corpus/starlark/codecontests-1216-f-wi-fi-starlark.base/NOTICE.md
+---
+tier: pro
+PATHS: main.star
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=starlark source=codecontests/1216-f-wi-fi kind=spec-impl
+
 # Wi-Fi (Starlark)
 
 ## The task
@@ -101,5 +121,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 1216_F. Wi-Fi` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1216/F), via codeforces-or-description2code.); see `NOTICE.md`.
-
-[Full card](../extra/pro/corpus/starlark/codecontests-1216-f-wi-fi-starlark.md) · [Starter files](../extra/pro/corpus/starlark/codecontests-1216-f-wi-fi-starlark.base/)

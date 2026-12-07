@@ -9,7 +9,7 @@ base_files_sha256: 6ae9ad85a4f1e2b7b5102a3c4c0fe450fdaed150f514b9dac31f6f64e8ea4
 cases_sha256: 5caabe596974d7404315da62bd37e623d04e7d8887255a31fdbb3128bad4f72e
 owned: main.cpp
 licence: CC-BY-4.0
-notice: extra/pro/corpus/cpp2/codecontests-1101-e-polycarp-s-new-job-cpp.base/NOTICE.md
+notice: extra/flash/corpus/cpp2/codecontests-1101-e-polycarp-s-new-job-cpp.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.cpp
