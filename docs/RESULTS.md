@@ -1,6 +1,6 @@
 # Results
 
-Each table tracks candidates for its current tier. Models get the brief, starter files and public tests. We check each solution against both public and held-back tests.
+Each table tracks model performance for that tier. Models get the brief, starter files and public tests. We check each solution against both public and held-back tests.
 
 ✅ Pass · ❌ Fail · Blank means no checked result.
 
