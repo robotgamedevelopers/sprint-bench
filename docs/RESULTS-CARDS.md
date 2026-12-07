@@ -15,7 +15,7 @@ No Frontier cards have been selected yet.
 
 # Heavy
 
-| Language | Card | DeepSeek<br>v4.1 Flash | DeepSeek<br>v4.0 Pro | Opus<br>5.5 | Luna | Terra | Sol<br>6.2 | Hydrogen | Neon | MiniMax<br>M4 | Grok | Spark | Astra<br>6.2 | Muse Wonder |
+| Language | Card | DeepSeek<br>v4.1 Flash | DeepSeek<br>v4.0 Pro | Opus<br>5.5 | Luna<br>6.0 | Terra<br>6.1 | Sol<br>6.2 | Hydrogen | Neon | MiniMax<br>M4 | Grok | Muse<br>Spark 1.3 | Astra<br>6.2 | Muse Wonder |
 | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | cpp | bapc-2020-c-cpp | ❌ | ❌ |  | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ |  |
 | cpp | codecontests-1260-d-a-game-with-traps-cpp | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
@@ -40,7 +40,7 @@ No Frontier cards have been selected yet.
 
 # Pro
 
-| Language | Card | inky | DeepSeek<br>v4.1 Flash | DeepSeek<br>v4.0 Pro | Sonnet | Luna | Terra | Sol<br>6.2 | Hydrogen | Grok | Spark | M4 | Haiku |
+| Language | Card | inky | DeepSeek<br>v4.1 Flash | DeepSeek<br>v4.0 Pro | Sonnet | Luna<br>6.0 | Terra<br>6.1 | Sol<br>6.2 | Hydrogen | Grok | Muse<br>Spark 1.3 | M4 | Haiku |
 | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | c | codecontests-1054-g-new-road-network-c | ❌ | ✅ | ✅ |  | ❌ |  |  | ✅ | ✅ |  | ✅ |  |
 | c | codecontests-1103-d-professional-layer-c | ❌ | ✅ |  |  | ❌ |  |  | ✅ | ✅ | ✅ | ✅ |  |
@@ -145,7 +145,7 @@ No Frontier cards have been selected yet.
 
 # Flash
 
-| Language | Card | inky | DeepSeek<br>v4.1 Flash | Haiku | Luna | Hydrogen | Grok | Spark | Sonnet | Terra |
+| Language | Card | inky | DeepSeek<br>v4.1 Flash | Haiku | Luna<br>6.0 | Hydrogen | Grok | Muse<br>Spark 1.3 | Sonnet | Terra<br>6.1 |
 | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | c | codecontests-10-a-power-consumption-calculation-c | ✅ |  |  | ✅ |  |  |  |  | ✅ |
 | c | codecontests-1028-a-find-square-c | ✅ |  |  | ✅ |  | ✅ |  |  | ✅ |

@@ -21,6 +21,8 @@ def verify(docs):
         fields = reader.fieldnames
         if fields[:3] != ['Tier', 'Language', 'Card'] or len(fields) != len(set(fields)):
             raise ValueError('Invalid CSV header')
+        if {'Luna', 'Terra', 'Spark'}.intersection(fields):
+            raise ValueError('Unversioned model in CSV header')
         models = {aliases.get(c, c) for c in fields[3:]}
         for row in reader:
             tier = row['Tier']
@@ -50,10 +52,6 @@ def verify(docs):
         if not line.startswith('| ') or line == '| Model | Successful | Failed | Not Attempted |':
             continue
         model, *values = (cell.strip() for cell in line.strip('|').split('|'))
-        display_names = {'Luna': 'Luna 6.0', 'Terra': 'Terra 6.1', 'Spark': 'Muse Spark 1.3'}
-        if model in display_names:
-            raise ValueError(f'Missing model version in {tier} / {model}')
-        model = {label: name for name, label in display_names.items()}.get(model, model)
         key = tier, model
         actual = tuple(map(int, values))
         solves = counts[tier, model, 'pass']

@@ -4,11 +4,11 @@
     "DeepSeek v4.1 Flash",
     "Hydrogen",
     "Grok",
-    "Spark",
+    "Muse Spark 1.3",
     "Haiku",
-    "Luna",
+    "Luna 6.0",
     "Sonnet",
-    "Terra"
+    "Terra 6.1"
   ],
   "Pro": [
     "Hydrogen",
@@ -16,12 +16,12 @@
     "Grok",
     "DeepSeek v4.0 Pro",
     "MiniMax M4",
-    "Spark",
-    "Terra",
+    "Muse Spark 1.3",
+    "Terra 6.1",
     "Sol 6.2",
     "Haiku",
     "inky",
-    "Luna",
+    "Luna 6.0",
     "Sonnet"
   ],
   "Frontier": [
@@ -39,13 +39,13 @@
     "Grok",
     "Astra 6.2",
     "Sol 6.2",
-    "Terra",
-    "Luna",
+    "Terra 6.1",
+    "Luna 6.0",
     "DeepSeek v4.1 Flash",
     "Haiku",
     "Opus 5.5",
     "Sonnet",
-    "Spark",
+    "Muse Spark 1.3",
     "Muse Wonder"
   ]
 }
