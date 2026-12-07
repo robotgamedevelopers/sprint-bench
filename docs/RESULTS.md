@@ -10,7 +10,7 @@ Inky has verified **100/100** cards for the language-balanced Easy 100. Each has
 
 DeepSeek v4.1 Flash has run on **1,920/1,920** current Flash and Pro card revisions. The tables show the first attempt on each exact revision. Four Heavy cards passed their first DeepSeek attempt and failed a later run.
 
-Hydrogen has submitted **832/1,000** cards from the frozen Pro panel. The referee has confirmed **829 passes and 3 misses**. 0 submissions await a definitive grade. The submitting runner reported that the first 660 passed the public checks. It used the Antigravity harness with the Flash model setting.
+Hydrogen has submitted **871/1,000** cards from the frozen Pro panel. The referee has confirmed **868 passes and 3 misses**. 0 submissions await a definitive grade. The submitting runner reported that the first 660 passed the public checks. It used the Antigravity harness with the Flash model setting.
 
 Tables follow the [card catalog at a015e385](https://github.com/robotgamedevelopers/sprint-bench/tree/a015e385dc6ef0e206c1515d9ebcb0ec54840298).
 
@@ -1768,7 +1768,7 @@ Tables follow the [card catalog at a015e385](https://github.com/robotgamedevelop
 | rust | codecontests-1491-h-yuezheng-ling-and-dynamic-tree-rust |  |  | ✅ |  | ✅ |  |  |
 | rust | codenet-p00357-rust |  |  | ✅ |  | ✅ |  |  |
 | rust | codenet-p00378-rust |  |  | ✅ |  | ✅ |  |  |
-| rust | codenet-p00740-rust |  |  | ✅ |  |  |  |  |
+| rust | codenet-p00740-rust |  |  | ✅ |  | ✅ |  |  |
 | rust | codenet-p00753-rust |  |  | ✅ |  | ✅ |  |  |
 | rust | codenet-p00754-rust |  |  | ✅ |  | ✅ |  |  |
 | rust | codenet-p00777-rust |  |  | ✅ |  | ✅ |  |  |
@@ -1778,47 +1778,47 @@ Tables follow the [card catalog at a015e385](https://github.com/robotgamedevelop
 | rust | codenet-p01101-rust |  |  | ✅ |  | ✅ |  |  |
 | rust | codenet-p01109-rust |  |  | ✅ |  | ✅ |  |  |
 | rust | codenet-p02004-rust |  |  | ✅ |  | ✅ |  |  |
-| scala | codecontests-1037-g-a-game-on-strings-scala |  |  | ✅ |  |  |  |  |
-| scala | codecontests-1108-f-mst-unification-scala |  |  | ✅ |  |  |  |  |
+| scala | codecontests-1037-g-a-game-on-strings-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | codecontests-1108-f-mst-unification-scala |  |  | ✅ |  | ✅ |  |  |
 | scala | codecontests-1129-d-isolation-scala |  |  | ✅ |  |  |  |  |
 | scala | codecontests-1149-b-three-religions-scala |  |  | ✅ |  |  |  |  |
-| scala | codecontests-1149-d-abandoning-roads-scala |  |  | ✅ |  |  |  |  |
-| scala | codecontests-1182-f-maximum-sine-scala |  |  | ✅ |  |  |  |  |
-| scala | codecontests-1197-f-coloring-game-scala |  |  | ✅ |  |  |  |  |
-| scala | codecontests-1202-f-you-are-given-some-letters-scala |  |  | ✅ |  |  |  |  |
-| scala | codecontests-1208-h-red-blue-tree-scala |  |  | ✅ |  |  |  |  |
-| scala | codecontests-1210-g-mateusz-and-escape-room-scala |  |  | ✅ |  |  |  |  |
+| scala | codecontests-1149-d-abandoning-roads-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | codecontests-1182-f-maximum-sine-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | codecontests-1197-f-coloring-game-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | codecontests-1202-f-you-are-given-some-letters-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | codecontests-1208-h-red-blue-tree-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | codecontests-1210-g-mateusz-and-escape-room-scala |  |  | ✅ |  | ✅ |  |  |
 | scala | codecontests-1216-f-wi-fi-scala |  |  | ✅ |  |  |  |  |
 | scala | codecontests-1221-g-graph-and-numbers-scala |  |  | ✅ |  |  |  |  |
-| scala | codecontests-1238-g-adilbek-and-the-watering-system-scala |  |  | ✅ |  |  |  |  |
-| scala | codecontests-1279-f-new-year-and-handle-change-scala |  |  | ✅ |  |  |  |  |
-| scala | codecontests-1307-f-cow-and-vacation-scala |  |  | ✅ |  |  |  |  |
-| scala | codecontests-1313-e-concatenation-with-intersection-scala |  |  | ✅ |  |  |  |  |
-| scala | codecontests-1326-f2-wise-men-hard-version-scala |  |  |  |  |  |  |  |
-| scala | codecontests-1334-g-substring-search-scala |  |  |  |  |  |  |  |
-| scala | codecontests-1353-f-decreasing-heights-scala |  |  | ✅ |  |  |  |  |
-| scala | codecontests-1361-e-james-and-the-chase-scala |  |  |  |  |  |  |  |
-| scala | codecontests-1366-f-jog-around-the-graph-scala |  |  | ✅ |  |  |  |  |
-| scala | codecontests-1366-g-construct-the-string-scala |  |  |  |  |  |  |  |
-| scala | codecontests-1370-e-binary-subsequence-rotation-scala |  |  | ✅ |  |  |  |  |
-| scala | codecontests-1379-f2-chess-strikes-back-hard-version-scala |  |  | ✅ |  |  |  |  |
-| scala | codecontests-1392-i-kevin-and-grid-scala |  |  | ✅ |  |  |  |  |
-| scala | codecontests-1425-c-captain-of-knights-scala |  |  | ✅ |  |  |  |  |
-| scala | codecontests-1453-f-even-harder-scala |  |  | ✅ |  |  |  |  |
-| scala | codecontests-1455-f-string-and-operations-scala |  |  | ✅ |  |  |  |  |
-| scala | codecontests-1455-g-forbidden-value-scala |  |  | ✅ |  |  |  |  |
-| scala | codecontests-1458-d-flip-and-reverse-scala |  |  | ✅ |  |  |  |  |
-| scala | codecontests-1464-f-my-beautiful-madness-scala |  |  | ✅ |  |  |  |  |
-| scala | codecontests-1491-h-yuezheng-ling-and-dynamic-tree-scala |  |  | ✅ |  |  |  |  |
+| scala | codecontests-1238-g-adilbek-and-the-watering-system-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | codecontests-1279-f-new-year-and-handle-change-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | codecontests-1307-f-cow-and-vacation-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | codecontests-1313-e-concatenation-with-intersection-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | codecontests-1326-f2-wise-men-hard-version-scala |  |  |  |  | ✅ |  |  |
+| scala | codecontests-1334-g-substring-search-scala |  |  |  |  | ✅ |  |  |
+| scala | codecontests-1353-f-decreasing-heights-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | codecontests-1361-e-james-and-the-chase-scala |  |  |  |  | ✅ |  |  |
+| scala | codecontests-1366-f-jog-around-the-graph-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | codecontests-1366-g-construct-the-string-scala |  |  |  |  | ✅ |  |  |
+| scala | codecontests-1370-e-binary-subsequence-rotation-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | codecontests-1379-f2-chess-strikes-back-hard-version-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | codecontests-1392-i-kevin-and-grid-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | codecontests-1425-c-captain-of-knights-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | codecontests-1453-f-even-harder-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | codecontests-1455-f-string-and-operations-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | codecontests-1455-g-forbidden-value-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | codecontests-1458-d-flip-and-reverse-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | codecontests-1464-f-my-beautiful-madness-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | codecontests-1491-h-yuezheng-ling-and-dynamic-tree-scala |  |  | ✅ |  | ✅ |  |  |
 | scala | codecontests-1508-f-optimal-encoding-scala |  |  | ✅ |  |  |  |  |
-| scala | codecontests-1513-e-cost-equilibrium-scala |  |  | ✅ |  |  |  |  |
-| scala | codecontests-1519-f-chests-and-keys-scala |  |  | ✅ |  |  |  |  |
-| scala | codecontests-1534-g-a-new-beginning-scala |  |  | ✅ |  |  |  |  |
-| scala | codecontests-1566-g-four-vertices-scala |  |  | ✅ |  |  |  |  |
-| scala | codecontests-1575-c-cyclic-sum-scala |  |  | ✅ |  |  |  |  |
+| scala | codecontests-1513-e-cost-equilibrium-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | codecontests-1519-f-chests-and-keys-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | codecontests-1534-g-a-new-beginning-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | codecontests-1566-g-four-vertices-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | codecontests-1575-c-cyclic-sum-scala |  |  | ✅ |  | ✅ |  |  |
 | scala | codecontests-1586-i-omkar-and-mosaic-scala |  |  | ✅ |  |  |  |  |
-| scala | codecontests-578-d-lcs-again-scala |  |  | ✅ |  |  |  |  |
-| scala | humaneval-108-scala |  |  | ✅ |  |  |  |  |
+| scala | codecontests-578-d-lcs-again-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | humaneval-108-scala |  |  | ✅ |  | ✅ |  |  |
 | scala | humaneval-115-scala |  |  | ✅ |  |  |  |  |
 | scala | humaneval-126-scala |  |  | ✅ |  |  |  |  |
 | scala | humaneval-134-scala |  |  | ✅ |  |  |  |  |
@@ -1828,7 +1828,7 @@ Tables follow the [card catalog at a015e385](https://github.com/robotgamedevelop
 | scala | humaneval-26-scala |  |  | ✅ |  |  |  |  |
 | scala | humaneval-35-scala |  |  | ✅ |  |  |  |  |
 | scala | humaneval-82-scala |  |  | ✅ |  |  |  |  |
-| scala | mbpp-139-scala |  |  | ✅ |  |  |  |  |
+| scala | mbpp-139-scala |  |  | ✅ |  | ✅ |  |  |
 | scala | mbpp-414-scala |  |  | ✅ |  |  |  |  |
 | scala | mbpp-557-scala |  |  | ✅ |  |  |  |  |
 | scala | mbpp-586-scala |  |  | ✅ |  |  |  |  |
@@ -1976,7 +1976,7 @@ Tables follow the [card catalog at a015e385](https://github.com/robotgamedevelop
 | lua | codecontests-1081-h-palindromic-magic-lua |  | ❌ |  |  |  |  | ✅ |
 | moo | codecontests-1515-g-phoenix-and-odometers-moo |  | ❌ |  |  |  |  | ✅ |
 | odin | codecontests-230-c-shifts-odin |  | ❌ |  |  |  |  | ✅ |
-| scala | codecontests-1172-e-nauuo-and-odt-scala |  | ❌ |  |  |  |  |  |
-| scala | codecontests-13-e-holes-scala |  | ❌ |  |  |  |  |  |
+| scala | codecontests-1172-e-nauuo-and-odt-scala |  | ❌ |  |  |  |  | ✅ |
+| scala | codecontests-13-e-holes-scala |  | ❌ |  |  |  |  | ✅ |
 | scala | codecontests-21-c-stripe-2-scala |  | ✅ |  |  |  |  |  |
 | zig | codecontests-1142-d-foreigner-zig |  | ❌ |  |  |  |  |  |
