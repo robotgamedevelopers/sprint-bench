@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-inky-v306-b5b8ac73fae8",
- "digest": "48a809a54bfc31902bf8999bf8243b8f69e528f81a1ab3117b76241e1699d39f",
- "version": "inky-v306-b5b8ac73fae8",
+ "panel": "sprint-bench-panel-inky-v306-f3361438a6dd",
+ "digest": "b6975c89a5b0120d48bd2d4bcabba5fa26a0cb72f0ed637ccc0272ac386149bc",
+ "version": "inky-v306-f3361438a6dd",
  "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
  "cards": [
   {
@@ -1129,7 +1129,7 @@
    "base_files_sha256": "4ef60a864161d342194f2c86db199c0735b398c0dc1b2172ff2497679f7e2a21",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/c2/codenet-p00836-c",
@@ -1142,7 +1142,7 @@
    "base_files_sha256": "6021472d6332acf1c54acca3130bf72ac71f7c10b2957e16a03f3a3705b28433",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/c2/codenet-p01093-c",
@@ -1155,7 +1155,7 @@
    "base_files_sha256": "c4a0f80850d50726ea1da3a67740cb8b7c877b3782709be179db3ee86e11275f",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/c2/codenet-p01094-c",
@@ -1480,7 +1480,7 @@
    "base_files_sha256": "62ff780682a203ca89eea7ce317db743eb18ab77ab2556a5479b6a216bcbb4ae",
    "owned": "cyclic_spectrum_identifiability.c",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/c2/sprint-math-matching-barrier-c",
@@ -1493,7 +1493,7 @@
    "base_files_sha256": "0a68283bc1e863fb23ec0073ba0543f6ff057fa65c7ffcc646d814ddc03f503e",
    "owned": "matching_barrier.c",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/c2/sprint-math-one-lie-identification-c",
@@ -1506,7 +1506,7 @@
    "base_files_sha256": "698c3359b115ecdb4cdf48d8ab967ab617355bc76a9384fe5d8760abadf703ca",
    "owned": "one_lie_identification.c",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/c2/sprint-original-coupled-lift-c",
@@ -1870,7 +1870,7 @@
    "base_files_sha256": "1fc46e2b6fc26342656c219bb2649664ebf87c5206903bf3d7a591f7ba021646",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/cpp2/codecontests-1136-d-nastya-is-buying-lunch-cpp",
@@ -2962,7 +2962,7 @@
    "base_files_sha256": "d4d78032134aba6442d00167ef9abae605b0e8a5e52ee12da52312143c2dd646",
    "owned": "solution.cpp",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/cpp2/sprint-math-one-lie-identification-cpp",
@@ -3209,7 +3209,7 @@
    "base_files_sha256": "e9a013e303990ec8ccbc884890bf4980a890fc34d68249fda966b9b1ddd14514",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/csharp2/codecontests-1137-e-train-car-selection-csharp",
@@ -4119,7 +4119,7 @@
    "base_files_sha256": "2785b3dba7b3c30ae91cce07110c543ecb595ff268048e17036f0b403eb52133",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/csharp2/codenet-p00357-csharp",
@@ -4132,7 +4132,7 @@
    "base_files_sha256": "e7236d4771f2e47e922f443468f5919f5962b0ce4506f7e2ff364233fa51521a",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/csharp2/codenet-p00378-csharp",
@@ -4392,7 +4392,7 @@
    "base_files_sha256": "055e959a5c6b2b159be3fe27999a8d889d1879371130d564a004af28b7048c93",
    "owned": "Solution.cs",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/csharp2/sprint-math-one-lie-identification-csharp",
@@ -4405,7 +4405,7 @@
    "base_files_sha256": "19714d47fe3953d46860d3deb9d07f0844c03d84944521a343f51a51323b97d5",
    "owned": "Solution.cs",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/csharp2/sprint-original-coupled-lift-csharp",
@@ -4418,7 +4418,7 @@
    "base_files_sha256": "cc0d5f4da488e039c8b57e83de0174e79019b765e6d599006122ee5bb9f26fa3",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/csharp2/sprint-original-orientation-prefix-csharp",
@@ -4938,7 +4938,7 @@
    "base_files_sha256": "48080f604e2d056bc0355414154c692a0f4697be030943f6531a4e1b3d500dd2",
    "owned": "main.gd",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/gdscript/codecontests-1562-a-the-miracle-and-the-sleeper-gdscript",
@@ -5185,7 +5185,7 @@
    "base_files_sha256": "7c2b3e2884e8a3a24fee0b30ccad79c02133ac305e4567d9b3a8e9f6b3eb27b7",
    "owned": "main.gd",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/gdscript/ex-hamming-gdscript",
@@ -5848,7 +5848,7 @@
    "base_files_sha256": "1ef329e4745e46048b5e3b5731c9e3d6ac46087241119fd9468150404606a727",
    "owned": "solution.gd",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/gdscript/sprint-math-one-lie-identification-gdscript",
@@ -5861,7 +5861,7 @@
    "base_files_sha256": "b09173fbe262180cb094f54b60a070070998244e39a1cfc66dd80b8340946ac6",
    "owned": "solution.gd",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/gdscript/sprint-original-coupled-lift-gdscript",
@@ -6914,7 +6914,7 @@
    "base_files_sha256": "1870d222760ba37baa12abe2af62259002aae11eaecfa747b070463dd4df9f6a",
    "owned": "task73.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/go2/humaneval-82-go",
@@ -7395,7 +7395,7 @@
    "base_files_sha256": "d66243cf51b477db914d58508f4c691032d002f66ac9250f258550ccf798cdc9",
    "owned": "matchingbarrier.go",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/go2/sprint-math-one-lie-identification-go",
@@ -7564,7 +7564,7 @@
    "base_files_sha256": "ac10d8c7d012255aab6818536fb7afdf5702a2b2966471abf66146a334ffa51c",
    "owned": "main.goose",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/goose2/codecontests-1081-h-palindromic-magic-goose",
@@ -7811,7 +7811,7 @@
    "base_files_sha256": "66456b44491dec18cf76f93f33ad2369f5db1c29b299ac8e05f67d38fc905002",
    "owned": "main.goose",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/goose2/codecontests-13-e-holes-goose",
@@ -7837,7 +7837,7 @@
    "base_files_sha256": "3f7da17505898d8148fbb5bedf0e8d4650c21df339819bd1c23b0d1f4abfbf6a",
    "owned": "main.goose",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/goose2/codecontests-1313-e-concatenation-with-intersection-goose",
@@ -8877,7 +8877,7 @@
    "base_files_sha256": "fd8a68d24b0abc885742197fe187deeea699555094a4692f6d8034b0cb056f77",
    "owned": "solution.goose",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/goose2/sprint-math-matching-barrier-goose",
@@ -8890,7 +8890,7 @@
    "base_files_sha256": "fcceab89c89d738eb556542ed24ae12de78245b37c79ffc725641cb3fce457d5",
    "owned": "solution.goose",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/goose2/sprint-math-one-lie-identification-goose",
@@ -8903,7 +8903,7 @@
    "base_files_sha256": "e9061139f58e047f3e41899ec29550758b69ba1f1e816042f65df2aa3196a909",
    "owned": "solution.goose",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/goose2/sprint-original-coupled-lift-goose",
@@ -9826,7 +9826,7 @@
    "base_files_sha256": "bea2b6afaaa9dbfe0614c62662014c358eddce44b9a2d9dd9244ad39034499c2",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/java2/codecontests-500-b-new-year-permutation-java",
@@ -10372,7 +10372,7 @@
    "base_files_sha256": "5cc7560e5a3de08b686c8deecc80324f96830a6ef68c3d7bece94dd45c404859",
    "owned": "Solution.java",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/java2/sprint-math-one-lie-identification-java",
@@ -10814,7 +10814,7 @@
    "base_files_sha256": "6dae21daad18b4036a010d9ff263847e7ce0ab4353d6fe04ce6e3e169166c5c1",
    "owned": "main.js",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/js2/codecontests-714-e-sonya-and-problem-wihtout-a-legend-js",
@@ -11919,7 +11919,7 @@
    "base_files_sha256": "2d17b3acf550170e08693a66801adb1f10ea6f1e057c2c3341c96a328d05893e",
    "owned": "solution.js",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/js2/sprint-math-one-lie-identification-js",
@@ -12127,7 +12127,7 @@
    "base_files_sha256": "aa5a1e752a7ae0e3efd55c92290317ace8c3a3a24514b3ae170301916e108d79",
    "owned": "main.kt",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/kotlin/codecontests-1137-e-train-car-selection-kotlin",
@@ -12790,7 +12790,7 @@
    "base_files_sha256": "783f872c2415afbea284bfeec7037e49c0c9767f108d759e1cd4c20200c68fd8",
    "owned": "Solution.kt",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/kotlin/humaneval-131-kotlin",
@@ -12907,7 +12907,7 @@
    "base_files_sha256": "8dcc1976ba7e6da8e1da5226d65fc074301b8f6597a5298ed2eb638402fdc755",
    "owned": "Solution.kt",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/kotlin/humaneval-35-kotlin",
@@ -12920,7 +12920,7 @@
    "base_files_sha256": "a27cda21b7c946211d3f8a371117b5b8728426c801075e0a3aff3002f200b1a7",
    "owned": "Solution.kt",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/kotlin/humaneval-43-kotlin",
@@ -13362,7 +13362,7 @@
    "base_files_sha256": "54df49ccf58b215f0a46dd33ff50b83b5352150c37d6ba213272ba722b3365c5",
    "owned": "Solution.kt",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/kotlin/sprint-math-matching-barrier-kotlin",
@@ -13375,7 +13375,7 @@
    "base_files_sha256": "6e5f9f0c44ccea541d9b2c4b5306150ebc680ce799e5460246e1632c337f2794",
    "owned": "Solution.kt",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/kotlin/sprint-math-one-lie-identification-kotlin",
@@ -13388,7 +13388,7 @@
    "base_files_sha256": "3bc58ffc5c6609769206cf575557e30b59017d8cf2e0797d731c1bec52eb8557",
    "owned": "Solution.kt",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/kotlin/sprint-original-coupled-lift-kotlin",
@@ -13401,7 +13401,7 @@
    "base_files_sha256": "d686521a1b6e2863c2fc808973094aa994aa24fc4f28f5c4eb50c8582e1278ed",
    "owned": "main.kt",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/kotlin/sprint-original-orientation-prefix-kotlin",
@@ -13778,7 +13778,7 @@
    "base_files_sha256": "544be0be234239959e825159b318a96960fceb886ac197a1f24346ffb536608d",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lobster2/codecontests-1216-f-wi-fi-lobster",
@@ -13869,7 +13869,7 @@
    "base_files_sha256": "20e2b438e374a57c225d8f3bfe2313f834b613e26d430c533befdf873e2388a2",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lobster2/codecontests-1313-e-concatenation-with-intersection-lobster",
@@ -13895,7 +13895,7 @@
    "base_files_sha256": "975656aa9adb0d3447d6c4a2ac776fc5e91c2ab5dc36078ca95ab2510138995b",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lobster2/codecontests-1328-a-divisibility-problem-lobster",
@@ -14077,7 +14077,7 @@
    "base_files_sha256": "3a653f9e9a1f51f80b30a914922cd6450a71ca0160ce5c3ea6c7d4881073481f",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/lobster2/codecontests-145-a-lucky-conversion-lobster",
@@ -14792,7 +14792,7 @@
    "base_files_sha256": "bbc413aa0be209f575f144d8c31a214844c2d1e72958d6adf0e013a3e0347540",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/ex-hamming-lobster",
@@ -14870,7 +14870,7 @@
    "base_files_sha256": "e8d9389ca8e7e02d385264045be67077e1de7e0e2bd584f065ee53048e0da708",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/sprint-math-matching-barrier-lobster",
@@ -14883,7 +14883,7 @@
    "base_files_sha256": "b3c855434bf57ca43d09c2ee619416abfaa7b80dd6aa35ab0181dd9110c406db",
    "owned": "solution.lobster",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/sprint-math-one-lie-identification-lobster",
@@ -14896,7 +14896,7 @@
    "base_files_sha256": "4e7c89ce241af1297949b91f422ab36abd639e290401bc023d60fe26fcc0ed9d",
    "owned": "solution.lobster",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/sprint-original-coupled-lift-lobster",
@@ -15624,7 +15624,7 @@
    "base_files_sha256": "b3190f6071d8d8175c367930c9f9469170fa643d5edf5b3a2ce54e3039ff1ace",
    "owned": "main.lua",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lua2/codecontests-1455-f-string-and-operations-lua",
@@ -15650,7 +15650,7 @@
    "base_files_sha256": "2729cab842714d5bd6bf6dc2e6f65c7b197af01974d51dab8cb9b8ebc2672762",
    "owned": "main.lua",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lua2/codecontests-1458-d-flip-and-reverse-lua",
@@ -16365,7 +16365,7 @@
    "base_files_sha256": "41373b952b59f7fcfda7bb98bab322e2e6d2fcf7007b8e6cbd0e48cf14c438b9",
    "owned": "cyclic_spectrum_identifiability.lua",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lua2/sprint-math-matching-barrier-lua",
@@ -16378,7 +16378,7 @@
    "base_files_sha256": "ea89e0f8f35413ff8db7b2668acbcca51c9a19921d555373fb61a9f5d2fcea01",
    "owned": "matching_barrier.lua",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lua2/sprint-math-one-lie-identification-lua",
@@ -16794,7 +16794,7 @@
    "base_files_sha256": "ee5b637a5d2803056057c8ddb96a2b97e2a1ad681f51aa85476d76f6233807e8",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/moo2/codecontests-1263-e-editor-moo",
@@ -16820,7 +16820,7 @@
    "base_files_sha256": "4f5f3cdd5248f9e676482e31eb469e15dc98cef236545702b2a81ad971c45544",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/moo2/codecontests-13-e-holes-moo",
@@ -16859,7 +16859,7 @@
    "base_files_sha256": "ab9e529a963e5d939518893ef38843a7e743a6792ec028c0de10f88223ef7ac4",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/moo2/codecontests-1326-f2-wise-men-hard-version-moo",
@@ -17769,7 +17769,7 @@
    "base_files_sha256": "1cedb7d810baa4d4e2efc8fc67100343393da978a957c3cbb47ff4cb6499e937",
    "owned": "solution.moo",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/moo2/sprint-math-clock-ledger-gaps-moo",
@@ -17782,7 +17782,7 @@
    "base_files_sha256": "e71248b1c1b394f5b24eab02205c2bc5d3905ea3eca6a78dccd0ca794f4dbb32",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/sprint-math-cyclic-spectrum-identifiability-moo",
@@ -17795,7 +17795,7 @@
    "base_files_sha256": "e85b5deb14af59bf6acf73c1e82dfb877821b2dfeb6f6c8e30cd55759d420941",
    "owned": "solution.moo",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/sprint-math-matching-barrier-moo",
@@ -17808,7 +17808,7 @@
    "base_files_sha256": "bc1458c0d6aaa072fe20fd59c85969032cf9f16d698b96ce7bd50604488d6114",
    "owned": "solution.moo",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/sprint-math-one-lie-identification-moo",
@@ -17821,7 +17821,7 @@
    "base_files_sha256": "497e874564a0ce7cd100f133b9483df7d82b41a0c6021e45ae597b58048fea4b",
    "owned": "solution.moo",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/sprint-original-coupled-lift-moo",
@@ -18055,7 +18055,7 @@
    "base_files_sha256": "bd7bd07ad3e4926954395ea71e48cf5945d5bbb20caa2df246cfa5f5f2c70699",
    "owned": "main/main.odin",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/odin/codecontests-1137-e-train-car-selection-odin",
@@ -18380,7 +18380,7 @@
    "base_files_sha256": "22e2519cbb715f5658ab2fe275cbf01f8ebc612b274ff05086615e4bf0fe7d56",
    "owned": "main/main.odin",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/odin/codecontests-1366-f-jog-around-the-graph-odin",
@@ -19251,7 +19251,7 @@
    "base_files_sha256": "956c5ad2dfa194c82a754dcbff6e699bed55745f06c218a307cb934ec16de9bc",
    "owned": "solution/solution.odin",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/odin/sprint-math-one-lie-identification-odin",
@@ -20135,7 +20135,7 @@
    "base_files_sha256": "ca5730adc4eed21d222386b759e474049db6692ab594a8d141ebc347190001d9",
    "owned": "main.py",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/python2/codecontests-883-a-automatic-door-python",
@@ -21019,7 +21019,7 @@
    "base_files_sha256": "c81b6b87afa8ec51984a8764aee58f1ae4d2f4ec280ffe6db727e33742088a40",
    "owned": "matching_barrier.py",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/python2/sprint-math-one-lie-identification-python",
@@ -21292,7 +21292,7 @@
    "base_files_sha256": "e865fb15b6ea539e8677836d8edd5611efcf65846206871d90eeab9e95d91447",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/rust2/codecontests-1137-e-train-car-selection-rust",
@@ -22475,7 +22475,7 @@
    "base_files_sha256": "71520469933267ea4bd5b4e02ea3146b494bf8968626204676248c97a3a63fbd",
    "owned": "solution.rs",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/rust2/sprint-math-matching-barrier-rust",
@@ -23645,7 +23645,7 @@
    "base_files_sha256": "1f2167b776952e7b8ffaea0b877ef568c388b6e1b106dfc25012d48696b46cb6",
    "owned": "Solution.scala",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/scala/mbpp-251-scala",
@@ -23957,7 +23957,7 @@
    "base_files_sha256": "c1ae6ced80f33cc6c1b86660a9c1d74004e50c3a11fabc4f4e8f4cb2d10d4ac8",
    "owned": "Solution.scala",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/scala/sprint-math-one-lie-identification-scala",
@@ -24854,7 +24854,7 @@
    "base_files_sha256": "16b846e07d435bb10e5b81291a62a6db19c8f11b837b6b92d133b4c59305033a",
    "owned": "solution.star",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/starlark/humaneval-134-starlark",
@@ -25400,7 +25400,7 @@
    "base_files_sha256": "51b793abd776f6d011dcb52baeab41dda89dfd77ce21f787dd7db1546540f1aa",
    "owned": "solution.star",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/starlark/sprint-math-one-lie-identification-starlark",
@@ -28835,7 +28835,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-inky-v306-899c99b156d7",
-  "digest": "d6daf54eafe1de494c5cbb5af3433fbfb9da9de54fd1d4d504a24a69a0a9cc25"
+  "panel": "sprint-bench-panel-inky-v306-b5b8ac73fae8",
+  "digest": "48a809a54bfc31902bf8999bf8243b8f69e528f81a1ab3117b76241e1699d39f"
  }
 }
