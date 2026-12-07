@@ -10,7 +10,7 @@ Inky has verified **100/100** cards for the language-balanced Easy 100. Each has
 
 DeepSeek v4.1 Flash has run on **1,920/1,920** current Flash and Pro card revisions. The tables show the first attempt on each exact revision. Four Heavy cards passed their first DeepSeek attempt and failed a later run.
 
-Hydrogen has submitted **985/1,000** cards from the frozen Pro panel. The referee has confirmed **963 passes and 3 misses**. 19 submissions await a definitive grade. The submitting runner reported that the first 660 passed the public checks. It used the Antigravity harness with the Flash model setting.
+Hydrogen has submitted **1,000/1,000** cards from the frozen Pro panel. The referee has confirmed **997 passes and 3 misses**. 0 submissions await a definitive grade. The submitting runner reported that the first 660 passed the public checks. It used the Antigravity harness with the Flash model setting.
 
 Tables follow the [card catalog at a015e385](https://github.com/robotgamedevelopers/sprint-bench/tree/a015e385dc6ef0e206c1515d9ebcb0ec54840298).
 
@@ -1913,38 +1913,38 @@ Tables follow the [card catalog at a015e385](https://github.com/robotgamedevelop
 | zig | codecontests-1307-f-cow-and-vacation-zig |  |  |  |  | ✅ |  |  |
 | zig | codecontests-1313-e-concatenation-with-intersection-zig |  |  | ✅ |  | ✅ |  |  |
 | zig | codecontests-1326-f2-wise-men-hard-version-zig |  |  | ✅ |  | ✅ |  |  |
-| zig | codecontests-1334-g-substring-search-zig |  |  |  |  |  |  |  |
-| zig | codecontests-1361-e-james-and-the-chase-zig |  |  |  |  |  |  |  |
-| zig | codecontests-1366-f-jog-around-the-graph-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1366-g-construct-the-string-zig |  |  |  |  |  |  |  |
-| zig | codecontests-1371-f-raging-thunder-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1379-f2-chess-strikes-back-hard-version-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1392-i-kevin-and-grid-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1425-c-captain-of-knights-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1433-g-reducing-delivery-cost-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1439-e-cheat-and-win-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1453-f-even-harder-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1455-f-string-and-operations-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1455-g-forbidden-value-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1458-d-flip-and-reverse-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1464-f-my-beautiful-madness-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1470-e-strange-permutation-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1491-h-yuezheng-ling-and-dynamic-tree-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1508-f-optimal-encoding-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1517-g-starry-night-camping-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1519-f-chests-and-keys-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1525-e-assimilation-iv-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1534-g-a-new-beginning-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1540-e-tasty-dishes-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1553-g-common-divisor-graph-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1566-g-four-vertices-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1575-c-cyclic-sum-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1586-i-omkar-and-mosaic-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1608-e-the-cells-on-the-paper-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-191-d-metro-scheme-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-407-d-largest-submatrix-3-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-555-e-case-of-computer-network-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-576-e-painting-edges-zig |  |  | ✅ |  |  |  |  |
+| zig | codecontests-1334-g-substring-search-zig |  |  |  |  | ✅ |  |  |
+| zig | codecontests-1361-e-james-and-the-chase-zig |  |  |  |  | ✅ |  |  |
+| zig | codecontests-1366-f-jog-around-the-graph-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1366-g-construct-the-string-zig |  |  |  |  | ✅ |  |  |
+| zig | codecontests-1371-f-raging-thunder-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1379-f2-chess-strikes-back-hard-version-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1392-i-kevin-and-grid-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1425-c-captain-of-knights-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1433-g-reducing-delivery-cost-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1439-e-cheat-and-win-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1453-f-even-harder-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1455-f-string-and-operations-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1455-g-forbidden-value-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1458-d-flip-and-reverse-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1464-f-my-beautiful-madness-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1470-e-strange-permutation-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1491-h-yuezheng-ling-and-dynamic-tree-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1508-f-optimal-encoding-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1517-g-starry-night-camping-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1519-f-chests-and-keys-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1525-e-assimilation-iv-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1534-g-a-new-beginning-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1540-e-tasty-dishes-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1553-g-common-divisor-graph-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1566-g-four-vertices-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1575-c-cyclic-sum-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1586-i-omkar-and-mosaic-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1608-e-the-cells-on-the-paper-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-191-d-metro-scheme-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-407-d-largest-submatrix-3-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-555-e-case-of-computer-network-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-576-e-painting-edges-zig |  |  | ✅ |  | ✅ |  |  |
 
 ## Heavy
 
