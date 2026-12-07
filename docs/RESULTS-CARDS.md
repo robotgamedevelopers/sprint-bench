@@ -92,7 +92,7 @@ No Frontier cards have been selected yet.
 | kotlin | humaneval-134-kotlin | ❌ | ✅ | ✅ |  |  | ✅ |  | ✅ | ✅ |  | ✅ |  |
 | lobster | codecontests-1010-e-store-lobster | ❌ | ✅ | ✅ |  |  | ❌ |  | ✅ | ✅ | ✅ | ✅ |  |
 | lobster | codecontests-1019-e-raining-season-lobster | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  |  | ✅ |  |
-| lobster | codecontests-1366-f-jog-around-the-graph-lobster | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  |  |  |
+| lobster | codecontests-1366-f-jog-around-the-graph-lobster | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
 | lobster | codecontests-1439-e-cheat-and-win-lobster | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
 | lobster | codecontests-1517-g-starry-night-camping-lobster | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
 | lobster | codecontests-677-a-vanya-and-fence-lobster | ❌ | ✅ | ✅ |  |  | ❌ |  | ✅ | ✅ |  | ✅ |  |
@@ -126,7 +126,7 @@ No Frontier cards have been selected yet.
 | rust | codecontests-1464-f-my-beautiful-madness-rust | ❌ | ✅ | ❌ |  |  |  |  | ✅ | ✅ |  | ❌ |  |
 | scala | codecontests-1210-g-mateusz-and-escape-room-scala | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
 | scala | codecontests-1334-g-substring-search-scala | ❌ |  | ✅ |  |  |  |  | ✅ | ✅ |  |  |  |
-| scala | codecontests-1455-f-string-and-operations-scala | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  |  |  |  |
+| scala | codecontests-1455-f-string-and-operations-scala | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  |  | ✅ |  |
 | scala | codecontests-1491-h-yuezheng-ling-and-dynamic-tree-scala | ❌ | ✅ | ✅ |  |  |  | ✅ | ✅ |  |  | ✅ |  |
 | scala | codecontests-1513-e-cost-equilibrium-scala | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
 | scala | codecontests-578-d-lcs-again-scala | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
