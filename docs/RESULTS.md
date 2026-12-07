@@ -1,6 +1,6 @@
 # Results
 
-Successful and Failed count graded cards. Not Attempted counts selected cards without a recorded completed attempt. Medium effort unless otherwise specified.
+Successful and Failed count graded cards. Not Attempted counts selected cards without a recorded attempt. Medium effort unless otherwise specified.
 
 [Download results as csv](https://github.com/robotgamedevelopers/sprint-bench/raw/refs/heads/main/docs/RESULTS.csv)
 
