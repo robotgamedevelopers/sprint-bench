@@ -10,7 +10,7 @@ Inky has verified **100/100** cards for the language-balanced Easy 100. Each has
 
 DeepSeek v4.1 Flash has run on **1,920/1,920** current Flash and Pro card revisions. The tables show the first attempt on each exact revision. Four Heavy cards passed their first DeepSeek attempt and failed a later run.
 
-Hydrogen has submitted **871/1,000** cards from the frozen Pro panel. The referee has confirmed **868 passes and 3 misses**. 0 submissions await a definitive grade. The submitting runner reported that the first 660 passed the public checks. It used the Antigravity harness with the Flash model setting.
+Hydrogen has submitted **943/1,000** cards from the frozen Pro panel. The referee has confirmed **929 passes and 3 misses**. 11 submissions await a definitive grade. The submitting runner reported that the first 660 passed the public checks. It used the Antigravity harness with the Flash model setting.
 
 Tables follow the [card catalog at a015e385](https://github.com/robotgamedevelopers/sprint-bench/tree/a015e385dc6ef0e206c1515d9ebcb0ec54840298).
 
@@ -1816,75 +1816,75 @@ Tables follow the [card catalog at a015e385](https://github.com/robotgamedevelop
 | scala | codecontests-1534-g-a-new-beginning-scala |  |  | ✅ |  | ✅ |  |  |
 | scala | codecontests-1566-g-four-vertices-scala |  |  | ✅ |  | ✅ |  |  |
 | scala | codecontests-1575-c-cyclic-sum-scala |  |  | ✅ |  | ✅ |  |  |
-| scala | codecontests-1586-i-omkar-and-mosaic-scala |  |  | ✅ |  |  |  |  |
+| scala | codecontests-1586-i-omkar-and-mosaic-scala |  |  | ✅ |  | ✅ |  |  |
 | scala | codecontests-578-d-lcs-again-scala |  |  | ✅ |  | ✅ |  |  |
 | scala | humaneval-108-scala |  |  | ✅ |  | ✅ |  |  |
-| scala | humaneval-115-scala |  |  | ✅ |  |  |  |  |
-| scala | humaneval-126-scala |  |  | ✅ |  |  |  |  |
-| scala | humaneval-134-scala |  |  | ✅ |  |  |  |  |
-| scala | humaneval-140-scala |  |  | ✅ |  |  |  |  |
-| scala | humaneval-157-scala |  |  | ✅ |  |  |  |  |
-| scala | humaneval-158-scala |  |  | ✅ |  |  |  |  |
-| scala | humaneval-26-scala |  |  | ✅ |  |  |  |  |
-| scala | humaneval-35-scala |  |  | ✅ |  |  |  |  |
-| scala | humaneval-82-scala |  |  | ✅ |  |  |  |  |
+| scala | humaneval-115-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | humaneval-126-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | humaneval-134-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | humaneval-140-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | humaneval-157-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | humaneval-158-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | humaneval-26-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | humaneval-35-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | humaneval-82-scala |  |  | ✅ |  | ✅ |  |  |
 | scala | mbpp-139-scala |  |  | ✅ |  | ✅ |  |  |
-| scala | mbpp-414-scala |  |  | ✅ |  |  |  |  |
-| scala | mbpp-557-scala |  |  | ✅ |  |  |  |  |
-| scala | mbpp-586-scala |  |  | ✅ |  |  |  |  |
-| scala | mbpp-606-scala |  |  | ✅ |  |  |  |  |
-| scala | mbpp-614-scala |  |  | ✅ |  |  |  |  |
+| scala | mbpp-414-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | mbpp-557-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | mbpp-586-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | mbpp-606-scala |  |  | ✅ |  | ✅ |  |  |
+| scala | mbpp-614-scala |  |  | ✅ |  | ✅ |  |  |
 | starlark | cf-1154f-starlark |  |  | ✅ |  |  |  |  |
 | starlark | cf-1371f-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-1029-e-tree-with-small-distances-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-1055-e-segments-on-the-line-starlark |  |  |  |  |  |  |  |
-| starlark | codecontests-1065-e-side-transmutations-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-1096-f-inversion-expectation-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-1108-f-mst-unification-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-1149-b-three-religions-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-1149-d-abandoning-roads-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-1181-d-irrigation-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-1187-f-expected-square-beauty-starlark |  |  | ✅ |  |  |  |  |
+| starlark | codecontests-1029-e-tree-with-small-distances-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | codecontests-1055-e-segments-on-the-line-starlark |  |  |  |  | ✅ |  |  |
+| starlark | codecontests-1065-e-side-transmutations-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | codecontests-1096-f-inversion-expectation-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | codecontests-1108-f-mst-unification-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | codecontests-1149-b-three-religions-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | codecontests-1149-d-abandoning-roads-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | codecontests-1181-d-irrigation-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | codecontests-1187-f-expected-square-beauty-starlark |  |  | ✅ |  | ✅ |  |  |
 | starlark | codecontests-1202-f-you-are-given-some-letters-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-1216-f-wi-fi-starlark |  |  | ✅ |  |  |  |  |
+| starlark | codecontests-1216-f-wi-fi-starlark |  |  | ✅ |  | ✅ |  |  |
 | starlark | codecontests-1221-g-graph-and-numbers-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-1237-e-balanced-binary-search-trees-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-1263-e-editor-starlark |  |  | ✅ |  |  |  |  |
+| starlark | codecontests-1237-e-balanced-binary-search-trees-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | codecontests-1263-e-editor-starlark |  |  | ✅ |  | ✅ |  |  |
 | starlark | codecontests-13-e-holes-starlark |  |  | ✅ |  |  |  |  |
 | starlark | codecontests-1458-a-row-gcd-starlark | ✅ |  | ✅ |  |  |  |  |
 | starlark | codecontests-1486-e-paired-payment-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-1513-e-cost-equilibrium-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-1515-g-phoenix-and-odometers-starlark |  |  |  |  |  |  |  |
-| starlark | codecontests-1517-g-starry-night-camping-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-1525-e-assimilation-iv-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-1538-f-interesting-function-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-1552-f-telepanting-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-1572-c-paint-starlark |  |  |  |  |  |  |  |
-| starlark | codecontests-1575-l-longest-array-deconstruction-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-1580-d-subsequence-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-1582-f2-korney-korneevich-and-xor-hard-version-starlark |  |  |  |  |  |  |  |
-| starlark | codecontests-204-d-little-elephant-and-retro-strings-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-21-c-stripe-2-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-23-b-party-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-306-c-white-black-and-white-again-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-317-d-game-with-powers-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-429-d-tricky-function-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-712-d-memory-and-scores-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-774-e-big-number-and-remainder-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-794-e-choosing-carrot-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-813-d-two-melodies-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-852-e-casinos-and-travel-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-865-d-buy-low-sell-high-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-868-d-huge-strings-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-883-a-automatic-door-starlark |  |  | ✅ |  |  |  |  |
-| starlark | humaneval-126-starlark |  |  | ✅ |  |  |  |  |
-| starlark | humaneval-128-starlark |  |  | ✅ |  |  |  |  |
-| starlark | humaneval-131-starlark |  |  | ✅ |  |  |  |  |
-| starlark | humaneval-134-starlark |  |  | ✅ |  |  |  |  |
-| starlark | humaneval-140-starlark |  |  | ✅ |  |  |  |  |
-| starlark | humaneval-157-starlark |  |  | ✅ |  |  |  |  |
-| starlark | humaneval-158-starlark |  |  | ✅ |  |  |  |  |
-| starlark | humaneval-26-starlark |  |  | ✅ |  |  |  |  |
+| starlark | codecontests-1513-e-cost-equilibrium-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | codecontests-1515-g-phoenix-and-odometers-starlark |  |  |  |  | ✅ |  |  |
+| starlark | codecontests-1517-g-starry-night-camping-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | codecontests-1525-e-assimilation-iv-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | codecontests-1538-f-interesting-function-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | codecontests-1552-f-telepanting-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | codecontests-1572-c-paint-starlark |  |  |  |  | ✅ |  |  |
+| starlark | codecontests-1575-l-longest-array-deconstruction-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | codecontests-1580-d-subsequence-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | codecontests-1582-f2-korney-korneevich-and-xor-hard-version-starlark |  |  |  |  | ✅ |  |  |
+| starlark | codecontests-204-d-little-elephant-and-retro-strings-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | codecontests-21-c-stripe-2-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | codecontests-23-b-party-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | codecontests-306-c-white-black-and-white-again-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | codecontests-317-d-game-with-powers-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | codecontests-429-d-tricky-function-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | codecontests-712-d-memory-and-scores-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | codecontests-774-e-big-number-and-remainder-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | codecontests-794-e-choosing-carrot-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | codecontests-813-d-two-melodies-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | codecontests-852-e-casinos-and-travel-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | codecontests-865-d-buy-low-sell-high-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | codecontests-868-d-huge-strings-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | codecontests-883-a-automatic-door-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | humaneval-126-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | humaneval-128-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | humaneval-131-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | humaneval-134-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | humaneval-140-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | humaneval-157-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | humaneval-158-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | humaneval-26-starlark |  |  | ✅ |  | ✅ |  |  |
 | starlark | humaneval-35-starlark |  |  | ✅ |  |  |  |  |
 | starlark | humaneval-43-starlark |  |  | ✅ |  |  |  |  |
 | starlark | humaneval-52-starlark |  |  | ✅ |  |  |  |  |
