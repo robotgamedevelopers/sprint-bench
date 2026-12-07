@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-heavy-diverse-20",
- "digest": "df88252bc5a0f366909fc865fddd70ed7786cd0c94e3c096bde363ce00a33964",
- "version": "heavy-diverse-20",
+ "panel": "sprint-bench-panel-inky-v306-899c99b156d7",
+ "digest": "d6daf54eafe1de494c5cbb5af3433fbfb9da9de54fd1d4d504a24a69a0a9cc25",
+ "version": "inky-v306-899c99b156d7",
  "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
  "cards": [
   {
@@ -895,7 +895,7 @@
    "base_files_sha256": "5400f45258f0e48e06c91c17bbaf30715fb7b54ac5f4cd4ca5c3b3d6e81fbcd3",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/c2/codecontests-610-a-pasha-and-stick-c",
@@ -934,7 +934,7 @@
    "base_files_sha256": "23bd35f70df94ec05b1ebfd9c2907ea799c58929f127bead4b80d11c5f5f460f",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/c2/codecontests-931-a-friends-meeting-c",
@@ -1168,7 +1168,7 @@
    "base_files_sha256": "0b609b612df25b33a6bc956fc0c679525f0591b5bb97b617133efd339e1a9438",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/c2/codenet-p01101-c",
@@ -1181,7 +1181,7 @@
    "base_files_sha256": "c692b9174d2c776d834bcdce1ad7f6298987ae538f7e143203a22d7824a66529",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/c2/codenet-p01109-c",
@@ -1194,7 +1194,7 @@
    "base_files_sha256": "b507e149c3e049e3055ecb26688320d79190eadc300503d9363fa644b96e4cbd",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/c2/codenet-p01880-c",
@@ -1298,7 +1298,7 @@
    "base_files_sha256": "4e4818072ca6a33253072dc46809d1152661f8e44369faf01b1e2ca91c86b0d6",
    "owned": "knapsack.c",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/c2/ex-parallel-letter-frequency-c",
@@ -2377,7 +2377,7 @@
    "base_files_sha256": "649266da26e80385acd51803132dcab902f6a63c3198ab283bd8784e7a18a105",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/cpp2/codecontests-158-a-next-round-cpp",
@@ -2403,7 +2403,7 @@
    "base_files_sha256": "8bfcd49595cce6e86bef96660c42781507853ad1f7613dd32b51faa8f090e7a2",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/cpp2/codecontests-1580-d-subsequence-cpp",
@@ -2416,7 +2416,7 @@
    "base_files_sha256": "73889153b1301722bbf50252643513fdc27520f05695ecf68de0275928999447",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/cpp2/codecontests-161-d-distance-in-tree-cpp",
@@ -2442,7 +2442,7 @@
    "base_files_sha256": "af6eabb376f31e99b9fe2d0a4eeb2cb65230e9b58a209208fea528372956c1ad",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/cpp2/codecontests-1619-b-squares-and-cubes-cpp",
@@ -2468,7 +2468,7 @@
    "base_files_sha256": "2ceacaf4e9a34fbe3e61a07f4258a00442db754330dd50d5f04fc09a24cf8766",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/cpp2/codecontests-21-c-stripe-2-cpp",
@@ -2494,7 +2494,7 @@
    "base_files_sha256": "87903c0149733ef948b6f85608679ae15caadc79415e08b63766c62a10120978",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/cpp2/codecontests-214-b-hometask-cpp",
@@ -2507,7 +2507,7 @@
    "base_files_sha256": "4327bec0ee43aa435fd21e14873a8dd51a9ccf66ec9940b8e57ac7c0feea0c01",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/cpp2/codecontests-216-b-forming-teams-cpp",
@@ -2533,7 +2533,7 @@
    "base_files_sha256": "3c616ed0ca3593dd2609fefcaa8aac8f44d9d1039559d794362d4f38f3c4e9c3",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/cpp2/codecontests-219-d-choosing-capital-for-treeland-cpp",
@@ -2546,7 +2546,7 @@
    "base_files_sha256": "2eab6f35060b5ad477fdc7dee120acc366e7305e06f470a118d40a2fae8facfd",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/cpp2/codecontests-22-b-bargaining-table-cpp",
@@ -2585,7 +2585,7 @@
    "base_files_sha256": "c10780e4e8ba0695c5caf750081ce39ca76aa4c3483496de7e9c92c37b438954",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/cpp2/codecontests-244-b-undoubtedly-lucky-numbers-cpp",
@@ -2819,7 +2819,7 @@
    "base_files_sha256": "08be974b834d3c204bbbffa38c0e408be7ad5d607fb1bae238c2b58c8580cced",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/cpp2/codecontests-492-d-vanya-and-computer-game-cpp",
@@ -2910,7 +2910,7 @@
    "base_files_sha256": "d2cd12948052d8ef2940ef2f6abefd234a0964002d658c4463172f29de1f6e80",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/cpp2/codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-cpp",
@@ -3937,7 +3937,7 @@
    "base_files_sha256": "9e1650f44c820f5d292200f43107c84f88a40dec3987a143e22c4b6d93de9eb6",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/csharp2/codecontests-476-a-dreamoon-and-stairs-csharp",
@@ -3989,7 +3989,7 @@
    "base_files_sha256": "1a59f193e19b771f80ca38349e471d79ce7aa7e03ea84d0c1d29d0d86b2160d7",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/csharp2/codecontests-610-a-pasha-and-stick-csharp",
@@ -4028,7 +4028,7 @@
    "base_files_sha256": "6da695565a4a802644e92c49389918a81b6c0cb4feb7e92d9bdc567422861e95",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/csharp2/codecontests-799-a-carrot-cakes-csharp",
@@ -4054,7 +4054,7 @@
    "base_files_sha256": "5a388ca0cd8ffe08401bdd3e87a370be41f7dc3e19c1e17b59062610af787536",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/csharp2/codecontests-876-a-trip-for-meal-csharp",
@@ -4158,7 +4158,7 @@
    "base_files_sha256": "38762acaa53a353dd636c4f9d59dba1b72d95c6abb8fdef94282d7261c50f048",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/csharp2/codenet-p00590-csharp",
@@ -4171,7 +4171,7 @@
    "base_files_sha256": "5292451edfecc78a9ee8757ef3f37f4f72c6130db4a27a4cb3043459fefac6b5",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/csharp2/codenet-p00591-csharp",
@@ -4197,7 +4197,7 @@
    "base_files_sha256": "a48c76dfc007e2c38db4cbc40bb6c18a0ecd23240245caa0049f1ae5cf5e05a8",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/csharp2/codenet-p00637-csharp",
@@ -4210,7 +4210,7 @@
    "base_files_sha256": "4cebdfd604f420b198021632054f4c4eed046c0070af66f6ff5b0bdeef550444",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/csharp2/codenet-p00740-csharp",
@@ -4223,7 +4223,7 @@
    "base_files_sha256": "af4df48ea7c2269f48867d84e73914c7b487827c6c93a83b47e2797aa5a60379",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/csharp2/codenet-p01093-csharp",
@@ -4314,7 +4314,7 @@
    "base_files_sha256": "f2fb5bede4a6f97b0def4c134885035bc885cb41b3fe58d6f3e7e705486c8fa2",
    "owned": "Solution.cs",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/csharp2/ex-hamming-csharp",
@@ -7928,7 +7928,7 @@
    "base_files_sha256": "0d40374889a46402ff619d0a8b4957fae58692c7278271baf5b1d732d577a5e2",
    "owned": "main.goose",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/goose2/codecontests-1451-a-subtract-or-divide-goose",
@@ -7980,7 +7980,7 @@
    "base_files_sha256": "c480f35994765ff23b89a0fac47991e09d0c135c7606150d87aa258ab39633ad",
    "owned": "main.goose",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/goose2/codecontests-1515-g-phoenix-and-odometers-goose",
@@ -8240,7 +8240,7 @@
    "base_files_sha256": "26af410b7821fce25c5995adf5b6917c240c41cc76c78cea5a4f0bb4c0ef76a5",
    "owned": "main.goose",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/goose2/codecontests-990-a-commentary-boxes-goose",
@@ -8279,7 +8279,7 @@
    "base_files_sha256": "b7181d9574188047eeebc33062682b362dc954f8ec868a9329cbadd1af6de0d9",
    "owned": "solution.goose",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/goose2/humaneval-115-goose",
@@ -8344,7 +8344,7 @@
    "base_files_sha256": "3c352bc85b5a731478ba9d0f70d9ec60674896480ad3fd3514b66df8f9d4a1a8",
    "owned": "solution.goose",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/goose2/humaneval-140-goose",
@@ -8370,7 +8370,7 @@
    "base_files_sha256": "a2767b6a69aa8cacee2c1965c5ffe73fdf9d785153de7ffa44717dc6fa3e82f3",
    "owned": "solution.goose",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/goose2/humaneval-159-goose",
@@ -9839,7 +9839,7 @@
    "base_files_sha256": "dcf418646c8107479449cf68e78dcc71aa6c95050b7790f292eaf3481ecc6f93",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/java2/codecontests-525-c-ilya-and-sticks-java",
@@ -9852,7 +9852,7 @@
    "base_files_sha256": "3cff705c92269efcb8c3683f1ee7230b97de7fa76b80eee6196b8759d5e0705a",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/java2/codecontests-555-e-case-of-computer-network-java",
@@ -10073,7 +10073,7 @@
    "base_files_sha256": "f2ca74b1bb7ba31fe079107b2f4c280b0256e0f2b6a438eb14c54ce429e33eec",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/java2/codecontests-879-a-borya-s-diagnosis-java",
@@ -10242,7 +10242,7 @@
    "base_files_sha256": "ee29fffda0fd02bf33ec5c261cbc9244ad41c48562fcb46c7e5dd941b35a908e",
    "owned": "Solution.java",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/java2/humaneval-14-java",
@@ -13921,7 +13921,7 @@
    "base_files_sha256": "914e70dec5a9aa5b02e7eac3df672df1b320a7e04a8ffbf04036ccb2d5bd7705",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lobster2/codecontests-1361-e-james-and-the-chase-lobster",
@@ -13934,7 +13934,7 @@
    "base_files_sha256": "622b39fb1cb5c19a8186b890d1b1ccd0d1c2a72437d46a7a7c6f8bb6a587fc1e",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lobster2/codecontests-1366-f-jog-around-the-graph-lobster",
@@ -13960,7 +13960,7 @@
    "base_files_sha256": "b937eedcfa539aae740afa8d69b3890a5090d7ed11694bad3844a19b3f50ddbb",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lobster2/codecontests-1370-e-binary-subsequence-rotation-lobster",
@@ -13999,7 +13999,7 @@
    "base_files_sha256": "a6a74f3b1ea5f0af4e0b4d3bd0f636c4f1280d3b32bce04757077afcee69758a",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lobster2/codecontests-1389-c-good-string-lobster",
@@ -14155,7 +14155,7 @@
    "base_files_sha256": "b2ca31f439b957850475e2860b3e9889b921c3a020a4d1d22f0e7d95d9d813c2",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lobster2/codecontests-1459-b-move-and-turn-lobster",
@@ -14220,7 +14220,7 @@
    "base_files_sha256": "6a80523473229242453d7492c95ada5a79d57517df0aa7708f6adc1f5b5f73bf",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lobster2/codecontests-1508-f-optimal-encoding-lobster",
@@ -14272,7 +14272,7 @@
    "base_files_sha256": "6b0b9a94c1303dd584c0e3eac93764446ae281cbb879aa6c513fe2a784100aff",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lobster2/codecontests-1525-a-potion-making-lobster",
@@ -14467,7 +14467,7 @@
    "base_files_sha256": "b063af39f602a4e81b4565164714027e7083a13d3559bf9d9c72f853a435831c",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lobster2/codecontests-432-a-choosing-teams-lobster",
@@ -14519,7 +14519,7 @@
    "base_files_sha256": "4170729c16d2785fa4e615a44d8972b2513b6818fef12d4a295a5ecfe1e16d7c",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/codecontests-476-a-dreamoon-and-stairs-lobster",
@@ -14532,7 +14532,7 @@
    "base_files_sha256": "0a086652015baafa1a52ae75ecde1235cd8d71a24a1f137fbd7eb3d44354b72e",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/codecontests-478-c-table-decorations-lobster",
@@ -14545,7 +14545,7 @@
    "base_files_sha256": "84c2f0eed4085255b157bb98c88c2b3e9621b17a61c40eebfa15b9ff5a798f66",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/codecontests-479-a-expression-lobster",
@@ -14584,7 +14584,7 @@
    "base_files_sha256": "99c386ad4e6e3cbb471aae814fde419ba597e5e9da99dd1127ce06380de3e804",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/codecontests-578-d-lcs-again-lobster",
@@ -14597,7 +14597,7 @@
    "base_files_sha256": "2cc7f13e0179b4027a51a6141a77eb595157bf34a6795f900210e7153a46c65c",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/codecontests-610-a-pasha-and-stick-lobster",
@@ -14610,7 +14610,7 @@
    "base_files_sha256": "f7acf266e4038689eab4b961f67d740fef519a4605bcd12a16d4361df878f589",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/codecontests-617-a-elephant-lobster",
@@ -14623,7 +14623,7 @@
    "base_files_sha256": "a7190083d3600b92f20117fae76477ad54590badef61c45678e9ce5207abec84",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/codecontests-675-c-money-transfers-lobster",
@@ -14636,7 +14636,7 @@
    "base_files_sha256": "8a8b8b6c47bd260a4d84842db6636cd11c87fd8683ea54900f7244d92d929289",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/codecontests-677-a-vanya-and-fence-lobster",
@@ -14662,7 +14662,7 @@
    "base_files_sha256": "b3d5feadf58670eb3ca4893d960bda002d8b408b6d4e32220c0dc6335e7b2760",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/codecontests-743-a-vladik-and-flights-lobster",
@@ -14675,7 +14675,7 @@
    "base_files_sha256": "1b3f0ac3918de60560b9aa035fd8d0491d9e8135ce3036baf6201d5818e14d84",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/codecontests-789-a-anastasia-and-pebbles-lobster",
@@ -14688,7 +14688,7 @@
    "base_files_sha256": "1e495a0a2081d218c25011a15f0ab8acfab8dc843ca910069ce0bccbd9d53db5",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/codecontests-799-a-carrot-cakes-lobster",
@@ -14701,7 +14701,7 @@
    "base_files_sha256": "b957afd9529a0d4e197622c22c83d8b1583085a5d710e892fe97b1b1d98af97e",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/codecontests-859-a-declined-finalists-lobster",
@@ -14714,7 +14714,7 @@
    "base_files_sha256": "05e2af8a5331c8e997cb516c0401c8fc13b84cd700e5614919c8168af0d98e11",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/codecontests-865-d-buy-low-sell-high-lobster",
@@ -14779,7 +14779,7 @@
    "base_files_sha256": "736136b32a178c62e0ba9e046097554074f4eb681066023b9c04d282c70f7ff9",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/codecontests-990-a-commentary-boxes-lobster",
@@ -14844,7 +14844,7 @@
    "base_files_sha256": "6fc7eb8ba1c4a20b594b2857ac6b7a062e07344633941b2ac7a9d44bc6134527",
    "owned": "solution.lobster",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lobster2/mbpp-572-lobster",
@@ -15689,7 +15689,7 @@
    "base_files_sha256": "152378055f71646c9e3745da3e01c1742bef167096f10238de3d7afc6ccd0c9d",
    "owned": "main.lua",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lua2/codecontests-1470-e-strange-permutation-lua",
@@ -15702,7 +15702,7 @@
    "base_files_sha256": "d485c1bd6ab46966a692c0e358c8714e7fcc622c066812a44f4a077b669d50a0",
    "owned": "main.lua",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lua2/codecontests-1491-h-yuezheng-ling-and-dynamic-tree-lua",
@@ -15715,7 +15715,7 @@
    "base_files_sha256": "0efbaa58db991cb73c18b31a968598a91c88de58efe433985efc6e9416f9186a",
    "owned": "main.lua",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lua2/codecontests-1508-f-optimal-encoding-lua",
@@ -15728,7 +15728,7 @@
    "base_files_sha256": "37fc3f732b64fa7392040e756e4ce9296ad6fb787fa7cf058c34101a74076c59",
    "owned": "main.lua",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lua2/codecontests-1515-g-phoenix-and-odometers-lua",
@@ -16079,7 +16079,7 @@
    "base_files_sha256": "79755aa8d65325d29db76678dd6fe05a9ad29b2e2b9ff2a045955e94f6c7ea9f",
    "owned": "main.lua",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lua2/codecontests-479-a-expression-lua",
@@ -16157,7 +16157,7 @@
    "base_files_sha256": "df33f49c2204f9da39db607225407c050b62d6aea72d84ba92fe8c9fc35f7b1f",
    "owned": "main.lua",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lua2/codecontests-677-a-vanya-and-fence-lua",
@@ -16196,7 +16196,7 @@
    "base_files_sha256": "df0a0c3a3ba7b191f4cc707b9a6072ee6993fbeea9a537b0e22565843d0e0932",
    "owned": "main.lua",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lua2/codecontests-799-a-carrot-cakes-lua",
@@ -16222,7 +16222,7 @@
    "base_files_sha256": "22db4d2342010434a8964d713dd7cca266c3663b2e625597483d4f84892fbd92",
    "owned": "main.lua",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lua2/codecontests-911-c-three-garlands-lua",
@@ -16872,7 +16872,7 @@
    "base_files_sha256": "afb35775876a37e4c466772f199958d0173746962668db55838ce4aeef8a91cd",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/moo2/codecontests-1328-a-divisibility-problem-moo",
@@ -16885,7 +16885,7 @@
    "base_files_sha256": "727c5757d3042963709dc823ab24f9e4ec60dc6d1c58c74a9b85382e553a57f8",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/moo2/codecontests-1334-g-substring-search-moo",
@@ -16911,7 +16911,7 @@
    "base_files_sha256": "4001b763c7b7226263ca3194c097764f05c9585e16c8a4ca30fcf55f4b9d7728",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/moo2/codecontests-1366-f-jog-around-the-graph-moo",
@@ -16963,7 +16963,7 @@
    "base_files_sha256": "eac6fbf759b8b220caaae0e165860ce64ee4522bd5627e80726089226abceda0",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/moo2/codecontests-1379-f2-chess-strikes-back-hard-version-moo",
@@ -16976,7 +16976,7 @@
    "base_files_sha256": "940ad9970c27ad41d652d6e01cba6b04fc55345c3be9b4e3bc4377c5391cef10",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/moo2/codecontests-1389-c-good-string-moo",
@@ -16989,7 +16989,7 @@
    "base_files_sha256": "4243b9a57c894e8db8815ddce173e690dcc6c86e4ef287c0c7b746ffd91256b0",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/moo2/codecontests-1392-a-omkar-and-password-moo",
@@ -17028,7 +17028,7 @@
    "base_files_sha256": "cbd5ce2a806ded7d6f23fa6107e5edfafb9e802569112f38d74865e31b8e202a",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/moo2/codecontests-1439-e-cheat-and-win-moo",
@@ -17041,7 +17041,7 @@
    "base_files_sha256": "e92b583142266ce759cacc7cd72b96f5a1bdbdbbc5b5cf1a55cfe6f5b48fdde7",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/moo2/codecontests-1445-b-elimination-moo",
@@ -17106,7 +17106,7 @@
    "base_files_sha256": "c0e4aef2d8199a541b97342c3591c8a4990662b26e39462973d73914aca3b0b9",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/moo2/codecontests-1455-g-forbidden-value-moo",
@@ -17119,7 +17119,7 @@
    "base_files_sha256": "1c94e12121a48d01b31f9afbda1df0dbfce7338cab71e6b42a3d4b73a6d217b5",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/moo2/codecontests-1458-d-flip-and-reverse-moo",
@@ -17496,7 +17496,7 @@
    "base_files_sha256": "e30e37ab7040f8ea692919ae0dd06eaa24db549e5424f313dee148f905142612",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/codecontests-479-a-expression-moo",
@@ -17522,7 +17522,7 @@
    "base_files_sha256": "b7bd5cdd4dafd6869bd63924426d23a8ac9f7ef8f17e9bba52dd205efc9d6dfd",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/codecontests-520-a-pangram-moo",
@@ -17548,7 +17548,7 @@
    "base_files_sha256": "38148db2027ad8cfedec7aa729651de32a0f454b858c65243a220f65c1261ca0",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/codecontests-610-a-pasha-and-stick-moo",
@@ -17587,7 +17587,7 @@
    "base_files_sha256": "7b2dbeee1b3200958f1ed151f642a2bbcb093f4c68b40f46d10fa9b72b158f3f",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/codecontests-677-a-vanya-and-fence-moo",
@@ -17626,7 +17626,7 @@
    "base_files_sha256": "5edab597833a26169b1e8801acbb40287572b6845e6f138b71bf5ddd20cf7003",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/codecontests-789-a-anastasia-and-pebbles-moo",
@@ -17639,7 +17639,7 @@
    "base_files_sha256": "85cb16b4faaca34c6c4c8bb7304dd042cef883c0003b06dbd17c4a5e6f0f5705",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/codecontests-859-a-declined-finalists-moo",
@@ -17652,7 +17652,7 @@
    "base_files_sha256": "1cb915e2d2191a736178792a52f106feab4691bb2a61a79cd4baa2f759a6ec64",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/codecontests-865-d-buy-low-sell-high-moo",
@@ -17665,7 +17665,7 @@
    "base_files_sha256": "2979c1d53a7278aed686a9ac7411b3c4a12be27634bd227c3298d110c8f39ed7",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/codecontests-888-b-buggy-robot-moo",
@@ -17704,7 +17704,7 @@
    "base_files_sha256": "4c0a904d737ea6fe2ac09cab14b265b7f8fa02c2180a59169745cb403d044fdc",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/codecontests-984-a-game-moo",
@@ -17769,7 +17769,7 @@
    "base_files_sha256": "1cedb7d810baa4d4e2efc8fc67100343393da978a957c3cbb47ff4cb6499e937",
    "owned": "solution.moo",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/sprint-math-clock-ledger-gaps-moo",
@@ -18315,7 +18315,7 @@
    "base_files_sha256": "cb673cba21d0c24b5f1f7dd4103883189e704b9fdf40a2f5e0422d5767997972",
    "owned": "main/main.odin",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/odin/codecontests-1334-g-substring-search-odin",
@@ -18328,7 +18328,7 @@
    "base_files_sha256": "1bf91e31d1add5ca95350887a703eb30c37fb6f698ad5a9355d145b715055572",
    "owned": "main/main.odin",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/odin/codecontests-1335-a-candies-and-two-sisters-odin",
@@ -18406,7 +18406,7 @@
    "base_files_sha256": "49ddb6bdafd4ec36aef13c3d977824ebb05e7183098275846581d60f9d9d5c7a",
    "owned": "main/main.odin",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/odin/codecontests-1371-f-raging-thunder-odin",
@@ -18419,7 +18419,7 @@
    "base_files_sha256": "9203ae88f05c4241980c4cb8774a03be960e78ead927de522441eaef726666f9",
    "owned": "main/main.odin",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/odin/codecontests-1379-f2-chess-strikes-back-hard-version-odin",
@@ -18432,7 +18432,7 @@
    "base_files_sha256": "0b2482b88e30d9f8f21b7cfd72ffbcb6787724bc8c782f6d3780ef74836fd612",
    "owned": "main/main.odin",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/odin/codecontests-1389-c-good-string-odin",
@@ -18484,7 +18484,7 @@
    "base_files_sha256": "3c97fbc3596777104f83813b1588da618316283aad031d5de7b29a92b577b7cf",
    "owned": "main/main.odin",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/odin/codecontests-1445-b-elimination-odin",
@@ -18510,7 +18510,7 @@
    "base_files_sha256": "53687372c76cbf04e6c0e3d8854e22aff6c8492a65c60cc2fd8c8c9cb021da21",
    "owned": "main/main.odin",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/odin/codecontests-1455-f-string-and-operations-odin",
@@ -18952,7 +18952,7 @@
    "base_files_sha256": "aa4211522bd25ea4f11e5f5013dfd02c0816af683830a4bb266d0fb649d6fb2f",
    "owned": "main/main.odin",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/odin/codecontests-476-a-dreamoon-and-stairs-odin",
@@ -18978,7 +18978,7 @@
    "base_files_sha256": "c9524ed1f58d0110cdd2cd776fdc3de0aa6a9cc245d3197e02509fc7915115ee",
    "owned": "main/main.odin",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/odin/codecontests-479-a-expression-odin",
@@ -19017,7 +19017,7 @@
    "base_files_sha256": "906ebc5a2fea6b7d001c085d68c62987cbb34a49d670d39b4531b77e009bf32c",
    "owned": "main/main.odin",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/odin/codecontests-610-a-pasha-and-stick-odin",
@@ -19056,7 +19056,7 @@
    "base_files_sha256": "80197d37464ed884c1a2fc61a15f9670305b4c2fb48d5878aa4332296ad7d544",
    "owned": "main/main.odin",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/odin/codecontests-794-e-choosing-carrot-odin",
@@ -19095,7 +19095,7 @@
    "base_files_sha256": "d10e942823212a99e5b8e9e682fe95d3309dafb0f5d60191825dcfcd70853a6f",
    "owned": "main/main.odin",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/odin/codecontests-876-a-trip-for-meal-odin",
@@ -19108,7 +19108,7 @@
    "base_files_sha256": "14e24f511e91198747bab7308bd1cb1aa2f2c7ebca853621012561bdbc40c0be",
    "owned": "main/main.odin",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/odin/codecontests-931-a-friends-meeting-odin",
@@ -19147,7 +19147,7 @@
    "base_files_sha256": "5ce6e480c01989ae58c52c49f809439c7db97ae6378da18d6c8c0fa65ca845a9",
    "owned": "main/main.odin",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/odin/codecontests-990-a-commentary-boxes-odin",
@@ -22059,7 +22059,7 @@
    "base_files_sha256": "cc87e94cb7c7c329d0e33598d73299eaede6ea3d0196ffb54ea9f22a6316681a",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/rust2/codecontests-50-a-domino-piling-rust",
@@ -22085,7 +22085,7 @@
    "base_files_sha256": "7a4c301c5a2f523f9b0adff42650ff51b216bb3ac3a9936843ecd241a80946b6",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/rust2/codecontests-576-e-painting-edges-rust",
@@ -22098,7 +22098,7 @@
    "base_files_sha256": "de161f5e6cce10849d3f7993992219456ed1c6d3f56a7a6043c82955b54d8ba5",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/rust2/codecontests-677-a-vanya-and-fence-rust",
@@ -22124,7 +22124,7 @@
    "base_files_sha256": "a784995e655544444ebe458c83a69d4cd42216a1f68701c3e0f01f11a393bae0",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/rust2/codenet-p00357-rust",
@@ -22176,7 +22176,7 @@
    "base_files_sha256": "b9948706b3d32544bcacd620fd36fbed71c3cde3d8dd6d4ece3db3257d34cdf4",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/rust2/codenet-p00754-rust",
@@ -22189,7 +22189,7 @@
    "base_files_sha256": "c467585b4c8687ac59de3959e48f637137f524fbae5fc5aa97be1467eb1b160c",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/rust2/codenet-p00777-rust",
@@ -22202,7 +22202,7 @@
    "base_files_sha256": "360e85c84f9d465523f06429870ca963d143b0690afa362cf1b0b5f6d420f15c",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/rust2/codenet-p00836-rust",
@@ -22215,7 +22215,7 @@
    "base_files_sha256": "c8af170e1014232430a82dfbada0449af52c6fca89d490b3ea5981d52deab420",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/rust2/codenet-p01093-rust",
@@ -25946,7 +25946,7 @@
    "base_files_sha256": "ed019459c92cf3c1a5b1216573f54f066b566a1b9d1b0774571af75d425ad65d",
    "owned": "main.zig",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/zig/codecontests-1371-f-raging-thunder-zig",
@@ -25972,7 +25972,7 @@
    "base_files_sha256": "4f190749cabda7be0a7f1559d129d21c8ee2a57bf2e053179fadcd0a9fb7916f",
    "owned": "main.zig",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/zig/codecontests-1389-c-good-string-zig",
@@ -25998,7 +25998,7 @@
    "base_files_sha256": "1279a654c3438c91baeea054a3c1393196895a77e721bcda2efbaf8751eae525",
    "owned": "main.zig",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/zig/codecontests-1425-c-captain-of-knights-zig",
@@ -26063,7 +26063,7 @@
    "base_files_sha256": "dbb071d3d528dfcc6e14eeacfd7355f033f31d1de8f4888dec3c7639f9dace87",
    "owned": "main.zig",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/zig/codecontests-1455-f-string-and-operations-zig",
@@ -26076,7 +26076,7 @@
    "base_files_sha256": "c2138c4c38a997cf64a0a76491af033071d135f1983e4dc03d3798a28168e132",
    "owned": "main.zig",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/zig/codecontests-1455-g-forbidden-value-zig",
@@ -26089,7 +26089,7 @@
    "base_files_sha256": "a8415d267eb156677dd752027c3cc40e0a4ffae247f1267bdcb92b1da2ded949",
    "owned": "main.zig",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/zig/codecontests-1458-d-flip-and-reverse-zig",
@@ -26518,7 +26518,7 @@
    "base_files_sha256": "1c7c1d2f72b739a8ee41f57adbbf7ef2305d8a777618986c53933f7f7e65a9df",
    "owned": "main.zig",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/zig/codecontests-465-a-inc-arg-zig",
@@ -26544,7 +26544,7 @@
    "base_files_sha256": "ec7f7dbfb7e24f04e7570488656db09fdb3526e3f6bd8a3d8b8a27fd1f778bb7",
    "owned": "main.zig",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/zig/codecontests-476-a-dreamoon-and-stairs-zig",
@@ -26635,7 +26635,7 @@
    "base_files_sha256": "69059f786c2d4e3f61dfdc45e07106b46486b0a746673d293b07ca3774b77ce3",
    "owned": "main.zig",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/zig/codecontests-610-a-pasha-and-stick-zig",
@@ -26674,7 +26674,7 @@
    "base_files_sha256": "a0dba37e0976e48cfa0841485ee39059cf326057f8252f48cc05c8ba51a9c361",
    "owned": "main.zig",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/zig/codecontests-743-a-vladik-and-flights-zig",
@@ -26687,7 +26687,7 @@
    "base_files_sha256": "1da91d402a4a4e324c34665b38cb3ff695a8df6e8059b25bd8e44d123dde8bb3",
    "owned": "main.zig",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/zig/codecontests-789-a-anastasia-and-pebbles-zig",
@@ -26700,7 +26700,7 @@
    "base_files_sha256": "f90b0d8bc01640f7ceef13f89f69e1b5c8777183e498ff8b3de9cc2b870766d3",
    "owned": "main.zig",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/zig/codecontests-793-f-julia-the-snail-zig",
@@ -28835,7 +28835,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-inky-v306-c0e631bfebea",
-  "digest": "3efe80e04513b457530e658c555053c59dddb7891d8bd7de681bd1a1d39fb009"
+  "panel": "sprint-bench-panel-heavy-diverse-20",
+  "digest": "df88252bc5a0f366909fc865fddd70ed7786cd0c94e3c096bde363ce00a33964"
  }
 }
