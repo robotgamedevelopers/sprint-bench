@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codenet-p01093-go
+language: go2
+corpus_language: go
+revision: 1
+base: f3351a6ae2c1d87f527bf41ecea3ddbc6b2b247c
+base_files_sha256: fddb9e49c8467b21e04553ac2af0f4b3127d9a4b5d93a1ba2bcf1f7153701335
+cases_sha256: 5329d9111a04ae6fae11edf99ce8b735f353d9d36b2f570c56c587ad8e13f35e
+owned: main.go
+licence: CDLA-Permissive-2.0
+notice: extra/flash/corpus/go2/codenet-p01093-go.base/NOTICE.md
+---
+tier: pro
+PATHS: main.go
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=go2 source=codenet/p01093 kind=spec-impl
+
 # Selection of Participants of an Experiment (Go)
 
 ## The task
@@ -59,5 +79,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from IBM/Project_CodeNet `Project_CodeNet/problem_descriptions/p01093.html` at `Project_Code` (CDLA-Permissive-2.0, Project CodeNet 1.0.0, IBM Research (Puri et al., "CodeNet: A Large-Scale AI for Code Dataset for Learning a Diversity of Coding Tasks", arXiv:2105.12655, 2021), CDLA-Permissive-2.0, https://github.com/IBM/Project_CodeNet. Problem originally from AIZU Online Judge; solutions submitted to that judge by their authors.); see `NOTICE.md`.
-
-[Full card](../extra/pro/corpus/go2/codenet-p01093-go.md) · [Starter files](../extra/pro/corpus/go2/codenet-p01093-go.base/)
