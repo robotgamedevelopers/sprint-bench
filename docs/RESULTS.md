@@ -17,9 +17,6 @@ Failed includes card timeouts. Not Attempted includes every card without a recor
 | Haiku | 0 | 0 | 1000 |
 | Luna | 0 | 0 | 1000 |
 | MiniMax M4 | 0 | 0 | 1000 |
-| Neon | 0 | 0 | 1000 |
-| Opus 5.5 | 0 | 0 | 1000 |
-| Sol 6.2 | 0 | 0 | 1000 |
 | Sonnet | 0 | 0 | 1000 |
 | Terra | 0 | 0 | 1000 |
 
