@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codecontests-1096-f-inversion-expectation-python
+language: python2
+corpus_language: python
+revision: 1
+base: 81201d3ba5511ce92a23db6b5c2eb7b2ef707461
+base_files_sha256: 769c6f10f766c78de3735bd523db05a9ee36f8da73f361c331385e98b66dd7da
+cases_sha256: 0813f7ccb3af99cdefacbda32d91af70f6ff4f01a1009c7372f1428034aa6168
+owned: main.py
+licence: CC-BY-4.0
+notice: extra/flash/corpus/python2/codecontests-1096-f-inversion-expectation-python.base/NOTICE.md
+---
+tier: heavy
+PATHS: main.py
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=python2 source=codecontests/1096-f-inversion-expectation kind=spec-impl
+
 # Inversion Expectation (Python)
 
 ## The task
@@ -97,5 +117,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 1096_F. Inversion Expectation` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1096/F), via codeforces-or-description2code.); see `NOTICE.md`.
-
-[Full card](../extra/pro/corpus/python2/codecontests-1096-f-inversion-expectation-python.md) · [Starter files](../extra/pro/corpus/python2/codecontests-1096-f-inversion-expectation-python.base/)

@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-inky-v306-89dac8792848",
- "digest": "7ca029c9816f28c8904b56a44e32d191f529090061e027cb6cc8afcd9f5bf422",
- "version": "inky-v306-89dac8792848",
+ "panel": "sprint-bench-panel-inky-v306-15caba341542",
+ "digest": "828e6c9b7bbdc86d60261e2a11cade866ae9a91cabf6e38236d1b5b955a0aa5e",
+ "version": "inky-v306-15caba341542",
  "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
  "cards": [
   {
@@ -6810,7 +6810,7 @@
    "base_files_sha256": "415623e107c6c87ca05500a32b7af42fa9cfaac0f6af12562cf59f9832759d0c",
    "owned": "main.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/codecontests-1572-c-paint-go",
@@ -6862,7 +6862,7 @@
    "base_files_sha256": "44e2cbabf5098b50d48a283f2ecfa4ab8edbfced16b97cc30f5202e67bfce092",
    "owned": "main.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/codecontests-23-b-party-go",
@@ -9865,7 +9865,7 @@
    "base_files_sha256": "e15919dd37430f7836896f06e6f84a271d0d4af97514798d53a0cd3885535bf0",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/java2/codecontests-1389-c-good-string-java",
@@ -20681,7 +20681,7 @@
    "base_files_sha256": "769c6f10f766c78de3735bd523db05a9ee36f8da73f361c331385e98b66dd7da",
    "owned": "main.py",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/python2/codecontests-1108-f-mst-unification-python",
@@ -30512,7 +30512,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-inky-v306-80f82c3c1bf2",
-  "digest": "831f71b3cb646ffe94e9d4c918df0fa340766164c06fbd7dcee6155eaffdd629"
+  "panel": "sprint-bench-panel-inky-v306-89dac8792848",
+  "digest": "7ca029c9816f28c8904b56a44e32d191f529090061e027cb6cc8afcd9f5bf422"
  }
 }

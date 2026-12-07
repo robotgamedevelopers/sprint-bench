@@ -9,7 +9,7 @@ base_files_sha256: e15919dd37430f7836896f06e6f84a271d0d4af97514798d53a0cd3885535
 cases_sha256: 3c725a554488800ede644b59ae6d5ffda798545c5f0a91ed0a0ec8ee40732a23
 owned: Main.java
 licence: CC-BY-4.0
-notice: extra/pro/corpus/java2/codecontests-1353-d-constructing-the-array-java.base/NOTICE.md
+notice: extra/flash/corpus/java2/codecontests-1353-d-constructing-the-array-java.base/NOTICE.md
 ---
 tier: pro
 PATHS: Main.java

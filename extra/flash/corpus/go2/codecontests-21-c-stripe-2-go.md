@@ -9,7 +9,7 @@ base_files_sha256: 44e2cbabf5098b50d48a283f2ecfa4ab8edbfced16b97cc30f5202e67bfce
 cases_sha256: c0403e27da1337a762b3cc85968b264030959d078b4c22f5051297adda148dc9
 owned: main.go
 licence: CC-BY-4.0
-notice: extra/pro/corpus/go2/codecontests-21-c-stripe-2-go.base/NOTICE.md
+notice: extra/flash/corpus/go2/codecontests-21-c-stripe-2-go.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.go

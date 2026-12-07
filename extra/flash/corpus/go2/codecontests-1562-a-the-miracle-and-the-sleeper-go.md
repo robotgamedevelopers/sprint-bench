@@ -9,7 +9,7 @@ base_files_sha256: 415623e107c6c87ca05500a32b7af42fa9cfaac0f6af12562cf59f9832759
 cases_sha256: 258034c619210e838180b62d1a6f6f91475634b156891380dea93135401f29d4
 owned: main.go
 licence: CC-BY-4.0
-notice: extra/pro/corpus/go2/codecontests-1562-a-the-miracle-and-the-sleeper-go.base/NOTICE.md
+notice: extra/flash/corpus/go2/codecontests-1562-a-the-miracle-and-the-sleeper-go.base/NOTICE.md
 ---
 tier: flash
 PATHS: main.go
