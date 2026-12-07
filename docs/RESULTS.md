@@ -4,7 +4,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 
 ✅ Pass · ❌ Fail · Blank means no checked result. For each Inky mode, a verified pass on the same card revision counts across versions.
 
-Hydrogen Flash has 146 held-out passes and 0 confirmed misses from 245 submissions.
+Hydrogen Flash has 242 held-out passes and 0 confirmed misses from 345 submissions.
 
 ## Flash
 
@@ -21,37 +21,38 @@ Hydrogen Flash has 146 held-out passes and 0 confirmed misses from 245 submissio
 | c | codecontests-1458-a-row-gcd-c | ✅ | ✅ |  | ✅ |  |  |
 | c | codecontests-1463-a-dungeon-c | ✅ | ✅ |  | ✅ |  |  |
 | c | codecontests-1475-a-odd-divisor-c | ✅ | ✅ |  | ✅ |  |  |
-| c | codecontests-1490-a-dense-array-c | ✅ | ✅ |  |  |  |  |
+| c | codecontests-1490-a-dense-array-c | ✅ | ✅ |  | ✅ |  |  |
 | c | codecontests-1515-g-phoenix-and-odometers-c |  | ✅ |  |  |  |  |
 | c | codecontests-1562-a-the-miracle-and-the-sleeper-c |  | ✅ |  |  |  |  |
 | c | codecontests-158-a-next-round-c | ✅ | ✅ |  | ✅ |  |  |
 | c | codecontests-1619-b-squares-and-cubes-c | ✅ | ✅ |  | ✅ |  |  |
 | c | codecontests-23-b-party-c | ✅ | ✅ |  | ✅ |  |  |
-| c | codecontests-386-a-second-price-auction-c | ✅ | ✅ |  |  |  |  |
-| c | codecontests-4-a-watermelon-c | ✅ | ✅ |  |  |  |  |
-| c | codecontests-401-a-vanya-and-cards-c | ✅ | ✅ |  |  |  |  |
-| c | codecontests-443-a-anton-and-letters-c | ✅ | ✅ |  |  |  |  |
+| c | codecontests-386-a-second-price-auction-c | ✅ | ✅ |  | ✅ |  |  |
+| c | codecontests-4-a-watermelon-c | ✅ | ✅ |  | ✅ |  |  |
+| c | codecontests-401-a-vanya-and-cards-c | ✅ | ✅ |  | ✅ |  |  |
+| c | codecontests-443-a-anton-and-letters-c | ✅ | ✅ |  | ✅ |  |  |
 | c | codecontests-465-a-inc-arg-c | ✅ | ✅ |  | ✅ |  |  |
 | c | codecontests-487-e-tourists-c |  | ✅ |  |  |  |  |
-| c | codecontests-50-a-domino-piling-c | ✅ | ✅ |  |  |  |  |
-| c | codecontests-610-a-pasha-and-stick-c | ✅ | ✅ |  |  |  |  |
-| c | ex-baffling-birthdays-c | ✅ | ✅ |  |  |  |  |
-| c | ex-binary-search-c | ✅ | ✅ |  |  |  |  |
-| c | ex-binary-search-tree-c | ✅ | ✅ |  |  |  |  |
-| c | ex-custom-set-c | ✅ | ✅ |  |  |  |  |
-| c | ex-parallel-letter-frequency-c | ✅ | ✅ |  |  |  |  |
-| c | ex-queen-attack-c | ✅ | ✅ |  |  |  |  |
-| c | humaneval-108-c | ✅ | ✅ |  |  |  |  |
-| c | humaneval-115-c | ✅ | ✅ |  |  |  |  |
-| c | humaneval-126-c | ✅ | ✅ |  |  |  |  |
-| c | mbpp-103-c | ✅ | ✅ |  |  |  |  |
-| c | mbpp-292-c | ✅ | ✅ |  |  |  |  |
+| c | codecontests-50-a-domino-piling-c | ✅ | ✅ |  | ✅ |  |  |
+| c | codecontests-610-a-pasha-and-stick-c | ✅ | ✅ |  | ✅ |  |  |
+| c | ex-baffling-birthdays-c | ✅ | ✅ |  | ✅ |  |  |
+| c | ex-binary-search-c | ✅ | ✅ |  | ✅ |  |  |
+| c | ex-binary-search-tree-c | ✅ | ✅ |  | ✅ |  |  |
+| c | ex-custom-set-c | ✅ | ✅ |  | ✅ |  |  |
+| c | ex-parallel-letter-frequency-c | ✅ | ✅ |  | ✅ |  |  |
+| c | ex-queen-attack-c | ✅ | ✅ |  | ✅ |  |  |
+| c | humaneval-108-c | ✅ | ✅ |  | ✅ |  |  |
+| c | humaneval-115-c | ✅ | ✅ |  | ✅ |  |  |
+| c | humaneval-126-c | ✅ | ✅ |  | ✅ |  |  |
+| c | mbpp-103-c | ✅ | ✅ |  | ✅ |  |  |
+| c | mbpp-292-c | ✅ | ✅ |  | ✅ |  |  |
 | c | mbpp-293-c | ✅ | ✅ |  | ✅ |  |  |
 | c | mbpp-606-c | ✅ | ✅ |  | ✅ |  |  |
-| c | mbpp-92-c | ✅ | ✅ |  |  |  |  |
+| c | mbpp-92-c | ✅ | ✅ |  | ✅ |  |  |
 | c | sprint-original-orientation-prefix-c |  | ✅ |  |  |  |  |
 | c | stella-bottleneck-shipment-c |  | ✅ |  |  |  |  |
 | cpp | bapc-2021-lopsidedlineup-cpp | ✅ | ✅ |  | ✅ |  | ✅ |
+| cpp | codecontests-1003-d-coins-and-queries-cpp | ✅ | ✅ |  | ✅ |  |  |
 | cpp | codecontests-1011-a-stages-cpp | ✅ | ✅ |  | ✅ |  | ✅ |
 | cpp | codecontests-1023-a-single-wildcard-pattern-matching-cpp | ✅ | ✅ |  | ✅ |  |  |
 | cpp | codecontests-1037-b-reach-median-cpp | ✅ | ✅ |  | ✅ |  |  |
@@ -62,34 +63,34 @@ Hydrogen Flash has 146 held-out passes and 0 confirmed misses from 245 submissio
 | cpp | codecontests-1107-b-digital-root-cpp | ✅ | ✅ |  | ✅ |  |  |
 | cpp | codecontests-1118-b-tanya-and-candies-cpp | ✅ | ✅ |  | ✅ |  |  |
 | cpp | codecontests-1131-a-sea-battle-cpp | ✅ | ✅ |  |  |  |  |
-| cpp | codecontests-1216-d-swords-cpp | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-1216-d-swords-cpp | ✅ | ✅ |  | ✅ |  |  |
 | cpp | codecontests-1300-a-non-zero-cpp |  | ✅ |  |  |  |  |
 | cpp | codecontests-1335-a-candies-and-two-sisters-cpp |  | ✅ |  |  |  |  |
 | cpp | codecontests-1353-f-decreasing-heights-cpp |  | ✅ |  |  |  |  |
-| cpp | codecontests-1433-g-reducing-delivery-cost-cpp | ✅ | ✅ |  |  |  |  |
-| cpp | codecontests-1455-a-strange-functions-cpp | ✅ | ✅ |  |  |  |  |
-| cpp | codecontests-1458-a-row-gcd-cpp | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-1433-g-reducing-delivery-cost-cpp | ✅ | ✅ |  | ✅ |  |  |
+| cpp | codecontests-1455-a-strange-functions-cpp | ✅ | ✅ |  | ✅ |  |  |
+| cpp | codecontests-1458-a-row-gcd-cpp | ✅ | ✅ |  | ✅ |  |  |
 | cpp | codecontests-1463-a-dungeon-cpp |  | ✅ |  |  |  |  |
-| cpp | codecontests-1475-a-odd-divisor-cpp | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-1475-a-odd-divisor-cpp | ✅ | ✅ |  | ✅ |  |  |
 | cpp | codecontests-1490-a-dense-array-cpp |  | ✅ |  |  |  |  |
 | cpp | codecontests-1515-g-phoenix-and-odometers-cpp |  | ✅ |  |  |  |  |
-| cpp | codecontests-1525-a-potion-making-cpp | ✅ | ✅ |  |  |  |  |
-| cpp | codecontests-1562-a-the-miracle-and-the-sleeper-cpp | ✅ | ✅ |  |  |  |  |
-| cpp | codecontests-158-a-next-round-cpp | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-1525-a-potion-making-cpp | ✅ | ✅ |  | ✅ |  |  |
+| cpp | codecontests-1562-a-the-miracle-and-the-sleeper-cpp | ✅ | ✅ |  | ✅ |  |  |
+| cpp | codecontests-158-a-next-round-cpp | ✅ | ✅ |  | ✅ |  |  |
 | cpp | codecontests-1619-b-squares-and-cubes-cpp | ✅ | ✅ |  | ✅ |  |  |
-| cpp | codecontests-227-b-effective-approach-cpp | ✅ | ✅ |  |  |  |  |
-| cpp | codecontests-337-a-puzzles-cpp | ✅ | ✅ |  |  |  |  |
-| cpp | codecontests-4-a-watermelon-cpp | ✅ | ✅ |  |  |  |  |
-| cpp | codecontests-401-a-vanya-and-cards-cpp | ✅ | ✅ |  |  |  |  |
-| cpp | codecontests-43-a-football-cpp | ✅ | ✅ |  |  |  |  |
-| cpp | codecontests-443-a-anton-and-letters-cpp | ✅ | ✅ |  |  |  |  |
-| cpp | codecontests-476-a-dreamoon-and-stairs-cpp | ✅ | ✅ |  |  |  |  |
-| cpp | codecontests-50-a-domino-piling-cpp | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-227-b-effective-approach-cpp | ✅ | ✅ |  | ✅ |  |  |
+| cpp | codecontests-337-a-puzzles-cpp | ✅ | ✅ |  | ✅ |  |  |
+| cpp | codecontests-4-a-watermelon-cpp | ✅ | ✅ |  | ✅ |  |  |
+| cpp | codecontests-401-a-vanya-and-cards-cpp | ✅ | ✅ |  | ✅ |  |  |
+| cpp | codecontests-43-a-football-cpp | ✅ | ✅ |  | ✅ |  |  |
+| cpp | codecontests-443-a-anton-and-letters-cpp | ✅ | ✅ |  | ✅ |  |  |
+| cpp | codecontests-476-a-dreamoon-and-stairs-cpp | ✅ | ✅ |  | ✅ |  |  |
+| cpp | codecontests-50-a-domino-piling-cpp | ✅ | ✅ |  | ✅ |  |  |
 | cpp | codecontests-576-e-painting-edges-cpp |  | ✅ |  |  |  |  |
-| cpp | codecontests-677-a-vanya-and-fence-cpp | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-677-a-vanya-and-fence-cpp | ✅ | ✅ |  | ✅ |  |  |
 | cpp | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-cpp | ✅ | ✅ |  | ✅ |  |  |
 | cpp | humaneval-159-cpp | ✅ | ✅ |  | ✅ |  |  |
-| cpp | reliable-packet-header-cpp | ✅ | ✅ |  |  |  |  |
+| cpp | reliable-packet-header-cpp | ✅ | ✅ |  | ✅ |  |  |
 | cpp | sprint-original-coupled-lift-cpp |  | ✅ |  |  |  |  |
 | cpp | sprint-original-orientation-prefix-cpp |  | ✅ |  |  |  |  |
 | csharp | codecontests-1054-a-elevator-or-stairs-csharp | ✅ | ✅ |  | ✅ |  | ✅ |
@@ -102,32 +103,32 @@ Hydrogen Flash has 146 held-out passes and 0 confirmed misses from 245 submissio
 | csharp | codecontests-1335-a-candies-and-two-sisters-csharp |  | ✅ |  |  |  |  |
 | csharp | codecontests-1353-f-decreasing-heights-csharp | ❌ | ✅ |  |  |  |  |
 | csharp | codecontests-1366-a-shovels-and-swords-csharp | ✅ | ✅ |  | ✅ |  |  |
-| csharp | codecontests-1445-b-elimination-csharp | ✅ | ✅ |  |  |  |  |
-| csharp | codecontests-1475-a-odd-divisor-csharp | ✅ | ✅ |  |  |  |  |
+| csharp | codecontests-1445-b-elimination-csharp | ✅ | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1475-a-odd-divisor-csharp | ✅ | ✅ |  | ✅ |  |  |
 | csharp | codecontests-1486-e-paired-payment-csharp |  | ✅ |  |  |  |  |
 | csharp | codecontests-1515-g-phoenix-and-odometers-csharp |  | ✅ |  |  |  |  |
 | csharp | codecontests-1525-b-permutation-sort-csharp |  | ✅ |  |  |  |  |
-| csharp | codecontests-1619-b-squares-and-cubes-csharp | ✅ | ✅ |  |  |  |  |
-| csharp | codecontests-168-a-wizards-and-demonstration-csharp | ✅ | ✅ |  |  |  |  |
+| csharp | codecontests-1619-b-squares-and-cubes-csharp | ✅ | ✅ |  | ✅ |  |  |
+| csharp | codecontests-168-a-wizards-and-demonstration-csharp | ✅ | ✅ |  | ✅ |  |  |
 | csharp | codecontests-21-c-stripe-2-csharp |  | ✅ |  |  |  |  |
-| csharp | codecontests-4-a-watermelon-csharp | ✅ | ✅ |  |  |  |  |
-| csharp | codecontests-448-d-multiplication-table-csharp | ✅ | ✅ |  |  |  |  |
+| csharp | codecontests-4-a-watermelon-csharp | ✅ | ✅ |  | ✅ |  |  |
+| csharp | codecontests-448-d-multiplication-table-csharp | ✅ | ✅ |  | ✅ |  |  |
 | csharp | codecontests-463-b-caisa-and-pylons-csharp |  | ✅ |  |  |  |  |
-| csharp | codecontests-465-a-inc-arg-csharp | ✅ | ✅ |  |  |  |  |
-| csharp | codecontests-476-a-dreamoon-and-stairs-csharp | ✅ | ✅ |  |  |  |  |
-| csharp | codecontests-479-a-expression-csharp | ✅ | ✅ |  |  |  |  |
-| csharp | codecontests-50-a-domino-piling-csharp | ✅ | ✅ |  |  |  |  |
-| csharp | codecontests-610-a-pasha-and-stick-csharp | ✅ | ✅ |  |  |  |  |
-| csharp | codecontests-617-a-elephant-csharp | ✅ | ✅ |  |  |  |  |
-| csharp | codecontests-799-a-carrot-cakes-csharp | ✅ | ✅ |  |  |  |  |
-| csharp | codecontests-876-a-trip-for-meal-csharp | ✅ | ✅ |  |  |  |  |
-| csharp | codecontests-931-a-friends-meeting-csharp | ✅ | ✅ |  |  |  |  |
-| csharp | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-csharp | ✅ | ✅ |  |  |  |  |
-| csharp | codecontests-990-a-commentary-boxes-csharp | ✅ | ✅ |  |  |  |  |
+| csharp | codecontests-465-a-inc-arg-csharp | ✅ | ✅ |  | ✅ |  |  |
+| csharp | codecontests-476-a-dreamoon-and-stairs-csharp | ✅ | ✅ |  | ✅ |  |  |
+| csharp | codecontests-479-a-expression-csharp | ✅ | ✅ |  | ✅ |  |  |
+| csharp | codecontests-50-a-domino-piling-csharp | ✅ | ✅ |  | ✅ |  |  |
+| csharp | codecontests-610-a-pasha-and-stick-csharp | ✅ | ✅ |  | ✅ |  |  |
+| csharp | codecontests-617-a-elephant-csharp | ✅ | ✅ |  | ✅ |  |  |
+| csharp | codecontests-799-a-carrot-cakes-csharp | ✅ | ✅ |  | ✅ |  |  |
+| csharp | codecontests-876-a-trip-for-meal-csharp | ✅ | ✅ |  | ✅ |  |  |
+| csharp | codecontests-931-a-friends-meeting-csharp | ✅ | ✅ |  | ✅ |  |  |
+| csharp | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-csharp | ✅ | ✅ |  | ✅ |  |  |
+| csharp | codecontests-990-a-commentary-boxes-csharp | ✅ | ✅ |  | ✅ |  |  |
 | csharp | ex-hamming-csharp | ✅ | ✅ |  | ✅ |  |  |
-| csharp | humaneval-115-csharp | ✅ | ✅ |  |  |  |  |
+| csharp | humaneval-115-csharp | ✅ | ✅ |  | ✅ |  |  |
 | csharp | humaneval-117-csharp | ✅ | ✅ |  | ✅ |  |  |
-| csharp | humaneval-26-csharp | ✅ | ✅ |  |  |  |  |
+| csharp | humaneval-26-csharp | ✅ | ✅ |  | ✅ |  |  |
 | csharp | port-reliable-sequence | ✅ | ✅ |  | ✅ |  |  |
 | csharp | serialize-bit-writer-csharp | ✅ | ✅ |  | ✅ |  |  |
 | csharp | stella-bottleneck-shipment-csharp |  | ✅ |  |  |  |  |
@@ -145,31 +146,31 @@ Hydrogen Flash has 146 held-out passes and 0 confirmed misses from 245 submissio
 | gdscript | ex-majority-element-gdscript | ✅ | ✅ |  | ✅ |  |  |
 | gdscript | ex-scrabble-score-gdscript | ✅ | ✅ |  | ✅ |  |  |
 | gdscript | ex-series-gdscript | ✅ | ✅ |  | ✅ |  |  |
-| gdscript | humaneval-108-gdscript | ✅ | ✅ |  |  |  |  |
+| gdscript | humaneval-108-gdscript | ✅ | ✅ |  | ✅ |  |  |
 | gdscript | humaneval-115-gdscript |  | ✅ |  |  |  |  |
-| gdscript | humaneval-126-gdscript | ✅ | ✅ |  |  |  |  |
+| gdscript | humaneval-126-gdscript | ✅ | ✅ |  | ✅ |  |  |
 | gdscript | humaneval-131-gdscript | ✅ | ✅ |  | ✅ |  |  |
-| gdscript | humaneval-132-gdscript | ✅ | ✅ |  |  |  |  |
-| gdscript | humaneval-134-gdscript | ✅ | ✅ |  |  |  |  |
-| gdscript | humaneval-157-gdscript | ✅ | ✅ |  |  |  |  |
-| gdscript | humaneval-82-gdscript | ✅ | ✅ |  |  |  |  |
-| gdscript | humaneval-89-gdscript | ✅ | ✅ |  |  |  |  |
-| gdscript | mbpp-264-gdscript | ✅ | ✅ |  |  |  |  |
-| gdscript | mbpp-293-gdscript | ✅ | ✅ |  |  |  |  |
-| gdscript | mbpp-414-gdscript | ✅ | ✅ |  |  |  |  |
-| gdscript | mbpp-439-gdscript | ✅ | ✅ |  |  |  |  |
-| gdscript | mbpp-454-gdscript | ✅ | ✅ |  |  |  |  |
-| gdscript | mbpp-56-gdscript | ✅ | ✅ |  |  |  |  |
-| gdscript | mbpp-572-gdscript | ✅ | ✅ |  |  |  |  |
-| gdscript | mbpp-71-gdscript | ✅ | ✅ |  |  |  |  |
-| gdscript | mbpp-754-gdscript | ✅ | ✅ |  |  |  |  |
-| gdscript | mbpp-770-gdscript | ✅ | ✅ |  |  |  |  |
-| gdscript | mbpp-782-gdscript | ✅ | ✅ |  |  |  |  |
-| gdscript | mbpp-787-gdscript | ✅ | ✅ |  |  |  |  |
+| gdscript | humaneval-132-gdscript | ✅ | ✅ |  | ✅ |  |  |
+| gdscript | humaneval-134-gdscript | ✅ | ✅ |  | ✅ |  |  |
+| gdscript | humaneval-157-gdscript | ✅ | ✅ |  | ✅ |  |  |
+| gdscript | humaneval-82-gdscript | ✅ | ✅ |  | ✅ |  |  |
+| gdscript | humaneval-89-gdscript | ✅ | ✅ |  | ✅ |  |  |
+| gdscript | mbpp-264-gdscript | ✅ | ✅ |  | ✅ |  |  |
+| gdscript | mbpp-293-gdscript | ✅ | ✅ |  | ✅ |  |  |
+| gdscript | mbpp-414-gdscript | ✅ | ✅ |  | ✅ |  |  |
+| gdscript | mbpp-439-gdscript | ✅ | ✅ |  | ✅ |  |  |
+| gdscript | mbpp-454-gdscript | ✅ | ✅ |  | ✅ |  |  |
+| gdscript | mbpp-56-gdscript | ✅ | ✅ |  | ✅ |  |  |
+| gdscript | mbpp-572-gdscript | ✅ | ✅ |  | ✅ |  |  |
+| gdscript | mbpp-71-gdscript | ✅ | ✅ |  | ✅ |  |  |
+| gdscript | mbpp-754-gdscript | ✅ | ✅ |  | ✅ |  |  |
+| gdscript | mbpp-770-gdscript | ✅ | ✅ |  | ✅ |  |  |
+| gdscript | mbpp-782-gdscript | ✅ | ✅ |  | ✅ |  |  |
+| gdscript | mbpp-787-gdscript | ✅ | ✅ |  | ✅ |  |  |
 | gdscript | mbpp-803-gdscript |  | ✅ |  |  |  |  |
-| gdscript | mbpp-809-gdscript | ✅ | ✅ |  |  |  |  |
-| gdscript | mbpp-90-gdscript | ✅ | ✅ |  |  |  |  |
-| gdscript | mbpp-99-gdscript | ✅ | ✅ |  |  |  |  |
+| gdscript | mbpp-809-gdscript | ✅ | ✅ |  | ✅ |  |  |
+| gdscript | mbpp-90-gdscript | ✅ | ✅ |  | ✅ |  |  |
+| gdscript | mbpp-99-gdscript | ✅ | ✅ |  | ✅ |  |  |
 | gdscript | port-reliable-packet-header | ✅ | ✅ |  | ✅ |  |  |
 | gdscript | sprint-original-orientation-prefix-gdscript |  | ✅ |  |  |  |  |
 | gdscript | stella-bottleneck-shipment-gdscript |  | ✅ |  |  |  |  |
@@ -183,29 +184,29 @@ Hydrogen Flash has 146 held-out passes and 0 confirmed misses from 245 submissio
 | go | codecontests-1459-b-move-and-turn-go | ✅ | ✅ |  | ✅ |  |  |
 | go | codecontests-1525-a-potion-making-go | ✅ | ✅ |  | ✅ |  |  |
 | go | codecontests-23-b-party-go |  | ✅ |  |  |  |  |
-| go | codecontests-476-a-dreamoon-and-stairs-go | ✅ | ✅ |  |  |  |  |
+| go | codecontests-476-a-dreamoon-and-stairs-go | ✅ | ✅ |  | ✅ |  |  |
 | go | codecontests-479-a-expression-go |  | ✅ |  |  |  |  |
-| go | codecontests-617-a-elephant-go | ✅ | ✅ |  |  |  |  |
+| go | codecontests-617-a-elephant-go | ✅ | ✅ |  | ✅ |  |  |
 | go | codecontests-714-e-sonya-and-problem-wihtout-a-legend-go |  | ✅ |  |  |  |  |
 | go | codecontests-799-a-carrot-cakes-go |  | ✅ |  |  |  |  |
-| go | codecontests-990-a-commentary-boxes-go | ✅ | ✅ |  |  |  |  |
-| go | ex-baffling-birthdays-go | ✅ | ✅ |  |  |  |  |
+| go | codecontests-990-a-commentary-boxes-go | ✅ | ✅ |  | ✅ |  |  |
+| go | ex-baffling-birthdays-go | ✅ | ✅ |  | ✅ |  |  |
 | go | ex-basics-monitor-rush-go | ✅ | ✅ |  | ✅ |  |  |
 | go | ex-binary-search-tree-go |  | ✅ |  |  |  |  |
-| go | ex-custom-set-go | ✅ | ✅ |  |  |  |  |
-| go | ex-ledger-go | ✅ | ✅ |  |  |  |  |
-| go | ex-palindrome-products-go | ✅ | ✅ |  |  |  |  |
-| go | ex-protein-translation-go | ✅ | ✅ |  |  |  |  |
-| go | ex-queen-attack-go | ✅ | ✅ |  |  |  |  |
-| go | ex-rail-fence-cipher-go | ✅ | ✅ |  |  |  |  |
-| go | ex-rational-numbers-go | ✅ | ✅ |  |  |  |  |
-| go | humaneval-132-go | ✅ | ✅ |  |  |  |  |
-| go | humaneval-157-go | ✅ | ✅ |  |  |  |  |
-| go | humaneval-82-go | ✅ | ✅ |  |  |  |  |
-| go | mbpp-264-go | ✅ | ✅ |  |  |  |  |
-| go | mbpp-439-go | ✅ | ✅ |  |  |  |  |
-| go | mbpp-454-go | ✅ | ✅ |  |  |  |  |
-| go | mbpp-572-go | ✅ | ✅ |  |  |  |  |
+| go | ex-custom-set-go | ✅ | ✅ |  | ✅ |  |  |
+| go | ex-ledger-go | ✅ | ✅ |  | ✅ |  |  |
+| go | ex-palindrome-products-go | ✅ | ✅ |  | ✅ |  |  |
+| go | ex-protein-translation-go | ✅ | ✅ |  | ✅ |  |  |
+| go | ex-queen-attack-go | ✅ | ✅ |  | ✅ |  |  |
+| go | ex-rail-fence-cipher-go | ✅ | ✅ |  | ✅ |  |  |
+| go | ex-rational-numbers-go | ✅ | ✅ |  | ✅ |  |  |
+| go | humaneval-132-go | ✅ | ✅ |  | ✅ |  |  |
+| go | humaneval-157-go | ✅ | ✅ |  | ✅ |  |  |
+| go | humaneval-82-go | ✅ | ✅ |  | ✅ |  |  |
+| go | mbpp-264-go | ✅ | ✅ |  | ✅ |  |  |
+| go | mbpp-439-go | ✅ | ✅ |  | ✅ |  |  |
+| go | mbpp-454-go | ✅ | ✅ |  | ✅ |  |  |
+| go | mbpp-572-go | ✅ | ✅ |  | ✅ |  |  |
 | go | mbpp-71-go | ✅ | ✅ |  |  |  |  |
 | go | mbpp-754-go | ✅ | ✅ |  |  |  |  |
 | go | mbpp-770-go | ✅ | ✅ |  |  |  |  |
@@ -784,7 +785,6 @@ Hydrogen Flash has 146 held-out passes and 0 confirmed misses from 245 submissio
 | cpp | bapc-2023-examstudyplanning-cpp |  |  | ✅ |  | ✅ |  |  |
 | cpp | bapc-2023-lockingdoors-cpp |  |  | ✅ |  | ✅ |  |  |
 | cpp | bapc-2025-accidentalarithmetic-cpp |  |  | ✅ |  | ✅ |  |  |
-| cpp | codecontests-1003-d-coins-and-queries-cpp |  |  | ✅ |  | ✅ |  |  |
 | cpp | codecontests-1016-a-death-note-cpp | ✅ |  | ✅ |  |  |  |  |
 | cpp | codecontests-1043-d-mysterious-crime-cpp |  |  | ✅ |  | ✅ |  |  |
 | cpp | codecontests-1061-c-multiplicity-cpp |  |  | ✅ |  | ✅ |  |  |
@@ -839,7 +839,7 @@ Hydrogen Flash has 146 held-out passes and 0 confirmed misses from 245 submissio
 | csharp | codecontests-1019-e-raining-season-csharp | ❌ |  | ✅ |  | ✅ |  |  |
 | csharp | codecontests-1023-g-pisces-csharp |  |  |  |  | ✅ |  |  |
 | csharp | codecontests-1036-g-sources-and-sinks-csharp |  |  | ✅ |  | ✅ |  |  |
-| csharp | codecontests-1037-g-a-game-on-strings-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1037-g-a-game-on-strings-csharp | ❌ |  | ✅ |  | ✅ |  |  |
 | csharp | codecontests-1054-g-new-road-network-csharp |  |  | ✅ |  | ✅ |  |  |
 | csharp | codecontests-1054-h-epic-convolution-csharp |  |  | ✅ |  | ✅ |  |  |
 | csharp | codecontests-1081-h-palindromic-magic-csharp |  |  | ✅ |  | ✅ |  |  |
@@ -896,7 +896,7 @@ Hydrogen Flash has 146 held-out passes and 0 confirmed misses from 245 submissio
 | gdscript | codecontests-1023-g-pisces-gdscript |  |  |  |  | ✅ |  |  |
 | gdscript | codecontests-1036-g-sources-and-sinks-gdscript |  |  | ✅ |  | ✅ |  |  |
 | gdscript | codecontests-1037-g-a-game-on-strings-gdscript |  |  | ✅ |  | ✅ |  |  |
-| gdscript | codecontests-1054-g-new-road-network-gdscript |  |  | ✅ |  | ✅ |  |  |
+| gdscript | codecontests-1054-g-new-road-network-gdscript | ❌ |  | ✅ |  | ✅ |  |  |
 | gdscript | codecontests-1054-h-epic-convolution-gdscript |  |  | ✅ |  | ✅ |  |  |
 | gdscript | codecontests-1056-h-detect-robots-gdscript |  |  | ✅ |  | ✅ |  |  |
 | gdscript | codecontests-1081-h-palindromic-magic-gdscript |  |  |  |  | ✅ |  |  |
@@ -1004,7 +1004,7 @@ Hydrogen Flash has 146 held-out passes and 0 confirmed misses from 245 submissio
 | goose | codecontests-1010-e-store-goose | ❌ |  | ✅ |  | ✅ |  |  |
 | goose | codecontests-1023-g-pisces-goose |  |  |  |  | ✅ |  |  |
 | goose | codecontests-1036-g-sources-and-sinks-goose |  |  | ✅ |  | ✅ |  |  |
-| goose | codecontests-1037-g-a-game-on-strings-goose |  |  | ✅ |  | ✅ |  |  |
+| goose | codecontests-1037-g-a-game-on-strings-goose | ❌ |  | ✅ |  | ✅ |  |  |
 | goose | codecontests-1054-g-new-road-network-goose |  |  | ✅ |  | ✅ |  |  |
 | goose | codecontests-1054-h-epic-convolution-goose |  |  | ✅ |  | ✅ |  |  |
 | goose | codecontests-1056-h-detect-robots-goose |  |  | ✅ |  | ✅ |  |  |
@@ -1066,7 +1066,7 @@ Hydrogen Flash has 146 held-out passes and 0 confirmed misses from 245 submissio
 | java | codecontests-1221-g-graph-and-numbers-java |  |  | ✅ |  |  |  |  |
 | java | codecontests-1234-e-special-permutations-java | ❌ |  | ✅ |  | ✅ |  |  |
 | java | codecontests-1353-d-constructing-the-array-java |  |  | ✅ |  | ✅ |  |  |
-| java | codecontests-1462-e1-close-tuples-easy-version-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-1462-e1-close-tuples-easy-version-java | ❌ |  | ✅ |  | ✅ |  |  |
 | java | codecontests-1486-e-paired-payment-java | ❌ |  | ✅ |  |  |  |  |
 | java | codecontests-1512-f-education-java |  |  | ✅ |  | ✅ |  |  |
 | java | codecontests-1513-e-cost-equilibrium-java |  |  | ✅ |  | ✅ |  |  |
@@ -1227,7 +1227,7 @@ Hydrogen Flash has 146 held-out passes and 0 confirmed misses from 245 submissio
 | lobster | codecontests-1019-e-raining-season-lobster | ❌ |  | ✅ |  | ✅ |  |  |
 | lobster | codecontests-1023-g-pisces-lobster |  |  |  |  | ✅ |  |  |
 | lobster | codecontests-1036-g-sources-and-sinks-lobster | ❌ |  | ✅ |  | ✅ |  |  |
-| lobster | codecontests-1037-g-a-game-on-strings-lobster |  |  | ✅ |  | ✅ |  |  |
+| lobster | codecontests-1037-g-a-game-on-strings-lobster | ❌ |  | ✅ |  | ✅ |  |  |
 | lobster | codecontests-1054-g-new-road-network-lobster |  |  | ✅ |  | ✅ |  |  |
 | lobster | codecontests-1056-h-detect-robots-lobster |  |  | ✅ |  | ✅ |  |  |
 | lobster | codecontests-1081-h-palindromic-magic-lobster |  |  |  |  | ✅ |  |  |
@@ -1283,7 +1283,7 @@ Hydrogen Flash has 146 held-out passes and 0 confirmed misses from 245 submissio
 | lua | codecontests-1019-e-raining-season-lua |  |  | ✅ |  | ✅ |  |  |
 | lua | codecontests-1023-g-pisces-lua |  |  |  |  | ✅ |  |  |
 | lua | codecontests-1036-g-sources-and-sinks-lua | ❌ |  | ✅ |  | ✅ |  |  |
-| lua | codecontests-1037-g-a-game-on-strings-lua |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1037-g-a-game-on-strings-lua | ❌ |  | ✅ |  | ✅ |  |  |
 | lua | codecontests-1054-g-new-road-network-lua |  |  | ✅ |  | ✅ |  |  |
 | lua | codecontests-1054-h-epic-convolution-lua |  |  | ✅ |  | ✅ |  |  |
 | lua | codecontests-1056-h-detect-robots-lua |  |  | ✅ |  | ✅ |  |  |
@@ -1338,7 +1338,7 @@ Hydrogen Flash has 146 held-out passes and 0 confirmed misses from 245 submissio
 | moo | codecontests-1019-e-raining-season-moo |  |  | ✅ |  | ✅ |  |  |
 | moo | codecontests-1023-g-pisces-moo | ❌ |  | ✅ |  | ✅ |  |  |
 | moo | codecontests-1036-g-sources-and-sinks-moo |  |  | ✅ |  | ✅ |  |  |
-| moo | codecontests-1037-g-a-game-on-strings-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1037-g-a-game-on-strings-moo | ❌ |  | ✅ |  | ✅ |  |  |
 | moo | codecontests-1054-g-new-road-network-moo |  |  | ✅ |  | ✅ |  |  |
 | moo | codecontests-1054-h-epic-convolution-moo |  |  | ✅ |  | ✅ |  |  |
 | moo | codecontests-1056-h-detect-robots-moo |  |  | ❌ |  | ✅ |  |  |
@@ -1393,7 +1393,7 @@ Hydrogen Flash has 146 held-out passes and 0 confirmed misses from 245 submissio
 | odin | codecontests-1019-e-raining-season-odin | ❌ |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1023-g-pisces-odin |  |  |  |  | ✅ |  |  |
 | odin | codecontests-1036-g-sources-and-sinks-odin | ❌ |  | ✅ |  | ✅ |  |  |
-| odin | codecontests-1037-g-a-game-on-strings-odin |  |  | ✅ |  | ✅ |  |  |
+| odin | codecontests-1037-g-a-game-on-strings-odin | ❌ |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1054-g-new-road-network-odin |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1054-h-epic-convolution-odin |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1056-h-detect-robots-odin |  |  | ✅ |  | ✅ |  |  |
@@ -1448,7 +1448,7 @@ Hydrogen Flash has 146 held-out passes and 0 confirmed misses from 245 submissio
 | python | cf-1371f-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-1029-e-tree-with-small-distances-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-1055-e-segments-on-the-line-python |  |  | ✅ |  | ✅ |  |  |
-| python | codecontests-1065-e-side-transmutations-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-1065-e-side-transmutations-python | ❌ |  | ✅ |  | ✅ |  |  |
 | python | codecontests-1096-f-inversion-expectation-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-1108-f-mst-unification-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-1149-d-abandoning-roads-python |  |  |  |  | ✅ |  |  |
@@ -1504,7 +1504,7 @@ Hydrogen Flash has 146 held-out passes and 0 confirmed misses from 245 submissio
 | rust | codecontests-1019-e-raining-season-rust |  |  | ✅ |  | ✅ |  |  |
 | rust | codecontests-1023-g-pisces-rust |  |  |  |  | ✅ |  |  |
 | rust | codecontests-1036-g-sources-and-sinks-rust |  |  | ✅ |  | ✅ |  |  |
-| rust | codecontests-1037-g-a-game-on-strings-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1037-g-a-game-on-strings-rust | ❌ |  | ✅ |  | ✅ |  |  |
 | rust | codecontests-1054-g-new-road-network-rust |  |  | ✅ |  | ✅ |  |  |
 | rust | codecontests-1054-h-epic-convolution-rust |  |  | ✅ |  | ✅ |  |  |
 | rust | codecontests-1056-h-detect-robots-rust |  |  | ✅ |  | ✅ |  |  |
@@ -1616,8 +1616,8 @@ Hydrogen Flash has 146 held-out passes and 0 confirmed misses from 245 submissio
 | starlark | codecontests-1029-e-tree-with-small-distances-starlark |  |  | ✅ |  | ✅ |  |  |
 | starlark | codecontests-1055-e-segments-on-the-line-starlark |  |  |  |  | ✅ |  |  |
 | starlark | codecontests-1065-e-side-transmutations-starlark |  |  | ✅ |  | ✅ |  |  |
-| starlark | codecontests-1096-f-inversion-expectation-starlark |  |  | ✅ |  | ✅ |  |  |
-| starlark | codecontests-1108-f-mst-unification-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | codecontests-1096-f-inversion-expectation-starlark | ❌ |  | ✅ |  | ✅ |  |  |
+| starlark | codecontests-1108-f-mst-unification-starlark | ❌ |  | ✅ |  | ✅ |  |  |
 | starlark | codecontests-1149-b-three-religions-starlark |  |  | ✅ |  | ✅ |  |  |
 | starlark | codecontests-1149-d-abandoning-roads-starlark |  |  | ✅ |  | ✅ |  |  |
 | starlark | codecontests-1181-d-irrigation-starlark |  |  | ✅ |  | ✅ |  |  |
