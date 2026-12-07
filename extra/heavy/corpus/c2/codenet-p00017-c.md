@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codenet-p00017-c
+language: c2
+corpus_language: c
+revision: 1
+base: 650a9c3d116d67e8abcea6634ed6f61ca41a704b
+base_files_sha256: f2e7ab4820df05f5b031ae61e42669d32e49c80cd7109a49e765953671b77b3f
+cases_sha256: a1318f9dc7f9cb9853b4d555622eacf59986805e2d6c3fdbcc82a32927e6ef5d
+owned: main.c
+licence: CDLA-Permissive-2.0
+notice: extra/heavy/corpus/c2/codenet-p00017-c.base/NOTICE.md
+---
+tier: pro
+PATHS: main.c
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=c2 source=codenet/p00017 kind=spec-impl
+
 # Caesar Cipher (C)
 
 ## The task
@@ -58,5 +78,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from IBM/Project_CodeNet `Project_CodeNet/problem_descriptions/p00017.html` at `Project_Code` (CDLA-Permissive-2.0, Project CodeNet 1.0.0, IBM Research (Puri et al., "CodeNet: A Large-Scale AI for Code Dataset for Learning a Diversity of Coding Tasks", arXiv:2105.12655, 2021), CDLA-Permissive-2.0, https://github.com/IBM/Project_CodeNet. Problem originally from AIZU Online Judge; solutions submitted to that judge by their authors.); see `NOTICE.md`.
-
-[Full card](../extra/pro/corpus/c2/codenet-p00017-c.md) · [Starter files](../extra/pro/corpus/c2/codenet-p00017-c.base/)

@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-inky-first-flash-deadlines",
- "digest": "93d09f3c546ac81620220982ab976a0de6f04a31c9d236398ea8ddf4f139c03a",
- "version": "inky-first-flash-deadlines",
+ "panel": "sprint-bench-panel-hydrogen-pro-final-misses-heavy",
+ "digest": "ce2c2ab889b028367a7d6d4acf9e8f53d5bd6c0d664055f103e3319c7841393e",
+ "version": "hydrogen-pro-final-misses-heavy",
  "scoring_sha256": "db227b4ed603a0948ba5c4f0c0955045dd2f1b54607f1d298379cae126c81bd8",
  "cards": [
   {
@@ -973,7 +973,7 @@
    "base_files_sha256": "f2e7ab4820df05f5b031ae61e42669d32e49c80cd7109a49e765953671b77b3f",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "heavy"
   },
   {
    "card": "corpus/c2/codenet-p00018-c",
@@ -13765,7 +13765,7 @@
    "base_files_sha256": "e71f826254db41a4e2451aed540ec95a0489727c549c3ffa22d2c54c9b71abbe",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "heavy"
   },
   {
    "card": "corpus/lobster2/codecontests-1210-g-mateusz-and-escape-room-lobster",
@@ -14181,7 +14181,7 @@
    "base_files_sha256": "4903cbc87222d5276c14a2a8f033563bb552218cd6b7bd015c8ab1c209fe27b6",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "heavy"
   },
   {
    "card": "corpus/lobster2/codecontests-1470-e-strange-permutation-lobster",
@@ -28835,7 +28835,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-first-attempt-routing",
-  "digest": "e290e1791acfae66d3f87871e4742f637883101936eac6b2f97aeafc1d4ce628"
+  "panel": "sprint-bench-panel-inky-first-flash-deadlines",
+  "digest": "93d09f3c546ac81620220982ab976a0de6f04a31c9d236398ea8ddf4f139c03a"
  }
 }
