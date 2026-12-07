@@ -1,5 +1,7 @@
 # Results
 
+[Download the horizontally scrollable viewer](https://github.com/robotgamedevelopers/sprint-bench/raw/refs/heads/main/docs/results-scroll.html) and open it in your browser for live results.
+
 Each table tracks model performance for that tier. Models get the brief, starter files and public tests. We check each solution against both public and held-back tests.
 
 ✅ Pass · ❌ Fail · Blank means no checked result.

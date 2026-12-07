@@ -1,0 +1,64 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sprint benchmark results</title><style>:root{color-scheme:light dark}body{font:16px system-ui;margin:1rem}div{overflow:auto;max-height:65vh;max-width:100%;border:1px solid GrayText}table{border-spacing:0;width:max-content}td,th{padding:.4rem .65rem;border-bottom:1px solid GrayText;text-align:center;white-space:nowrap}td:nth-child(-n+2){text-align:left}th{position:sticky;top:0;background:Canvas}</style><style>label.scroll{display:flex;align-items:center;gap:.75rem;margin:.5rem 0;font-weight:600}label.scroll[hidden]{display:none}input[type=range]{flex:1;min-width:3rem;height:1.75rem;accent-color:#476cc9}</style><main><h1>Results</h1><p>✅ Pass · ❌ Fail · Blank means unknown.</p><p id="status">Loading results…</p></main><script>
+function enableScrolling() {
+  for (const box of document.querySelectorAll('[role="region"]')) {
+    const control = document.createElement('label');
+    control.className = 'scroll';
+    control.append('Scroll columns');
+    const slider = document.createElement('input');
+    slider.type = 'range';
+    slider.min = 0;
+    slider.value = 0;
+    slider.setAttribute('aria-label', box.getAttribute('aria-label') + ' horizontal scroll');
+    control.append(slider);
+    box.before(control);
+    function sync() {
+      slider.max = Math.max(0, box.scrollWidth - box.clientWidth);
+      control.hidden = Number(slider.max) === 0;
+      slider.value = box.scrollLeft;
+    }
+    slider.addEventListener('input', () => { box.scrollLeft = Number(slider.value); });
+    box.addEventListener('scroll', sync, {passive:true});
+    new ResizeObserver(sync).observe(box);
+    sync();
+  }
+}
+</script><script>
+async function load() {
+  const response = await fetch('https://raw.githubusercontent.com/robotgamedevelopers/sprint-bench/main/docs/RESULTS.md', {cache:'no-store'});
+  if (!response.ok) throw Error('HTTP ' + response.status);
+  const main = document.querySelector('main');
+  let tier, table;
+  for (const line of (await response.text()).split(/\r?\n/)) {
+    const heading = line.match(/^#{1,2} (Frontier|Heavy|Pro|Flash)$/);
+    if (heading) {
+      tier = heading[1];
+      main.append(document.createElement('h2')).textContent = tier;
+      table = null;
+    } else if (tier && line.startsWith('| ')) {
+      const cells = line.slice(1,-1).split('|').map(x => x.trim());
+      const header = cells[0] === 'Language';
+      if (header) {
+        const box = document.createElement('div');
+        box.tabIndex = 0;
+        box.setAttribute('role','region');
+        box.setAttribute('aria-label', tier + ' results');
+        table = document.createElement('table');
+        box.append(table);
+        main.append(box);
+      }
+      const group = header ? table.createTHead() : table.tBodies[0] || table.createTBody();
+      const row = group.insertRow();
+      for (const cell of cells) {
+        const element = document.createElement(header ? 'th' : 'td');
+        element.textContent = cell;
+        row.append(element);
+      }
+    } else if (tier && line.startsWith('No Frontier cards')) {
+      main.append(document.createElement('p')).textContent = line;
+    }
+  }
+  enableScrolling();
+  document.querySelector('#status').remove();
+}
+load().catch(() => document.querySelector('#status').textContent = 'Could not load the public results. Check your connection and reload.');
+</script></html>
