@@ -9,7 +9,7 @@ base_files_sha256: 8854b452f782960fb300e2bac37651a3795880512f8fe2805cb626996854c
 cases_sha256: 72b7cecb698f6812135b61c63b3b5fffb10a3b59b90a748d7ec004a0fb5d9021
 owned: main.cpp
 licence: CC-BY-4.0
-notice: extra/pro/corpus/cpp2/codecontests-1353-d-constructing-the-array-cpp.base/NOTICE.md
+notice: extra/flash/corpus/cpp2/codecontests-1353-d-constructing-the-array-cpp.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.cpp

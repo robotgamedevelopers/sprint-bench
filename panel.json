@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-inky-v306-fdc15ddc01cc",
- "digest": "373f9dcfad7fe68f4be440d783a4648ed4c15644ca81704d3f124db974e050f7",
- "version": "inky-v306-fdc15ddc01cc",
+ "panel": "sprint-bench-panel-inky-v306-f7a36a36361c",
+ "digest": "4a6ef478869140a0cd84f321d144190bd6695d98237147c2e66de5dee6b4e1a9",
+ "version": "inky-v306-f7a36a36361c",
  "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
  "cards": [
   {
@@ -2377,7 +2377,7 @@
    "base_files_sha256": "8854b452f782960fb300e2bac37651a3795880512f8fe2805cb626996854c68a",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/cpp2/codecontests-1353-f-decreasing-heights-cpp",
@@ -7421,7 +7421,7 @@
    "base_files_sha256": "19c6e16088b3fe3c5b599ebb2a52b4ff523cd10d1e69449d38a2dcea16fbfe24",
    "owned": "task126.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/humaneval-131-go",
@@ -11724,7 +11724,7 @@
    "base_files_sha256": "fa2dcda20b1f755f3417a73be7afd184d70ae12a20fac3254f8ef55f8c01f281",
    "owned": "main.js",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/js2/codenet-p00387-js",
@@ -30512,7 +30512,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-inky-v306-3d705e27b7d3",
-  "digest": "64134aba44a23fb4d9dfd194396afff4966f6938bf0a8753a412931939efe74c"
+  "panel": "sprint-bench-panel-inky-v306-fdc15ddc01cc",
+  "digest": "373f9dcfad7fe68f4be440d783a4648ed4c15644ca81704d3f124db974e050f7"
  }
 }
