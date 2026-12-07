@@ -36,7 +36,7 @@ No Frontier cards have been selected yet.
 | odin | codecontests-230-c-shifts-odin | ❌ |  |  |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | scala | codecontests-1172-e-nauuo-and-odt-scala | ❌ |  |  |  |  |  | ✅ | ✅ |  | ✅ |  |
 | scala | codecontests-13-e-holes-scala | ❌ |  |  |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| zig | codecontests-1142-d-foreigner-zig | ❌ |  |  |  | ❌ | ❌ | ✅ | ✅ |  | ✅ |  |
+| zig | codecontests-1142-d-foreigner-zig | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  | ✅ |  |
 
 # Pro
 
@@ -90,7 +90,7 @@ No Frontier cards have been selected yet.
 | kotlin | codecontests-1370-e-binary-subsequence-rotation-kotlin | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | kotlin | humaneval-115-kotlin | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | kotlin | humaneval-134-kotlin | ❌ |  | ✅ | ✅ |  |  | ✅ | ✅ |  | ✅ |  |
-| lobster | codecontests-1010-e-store-lobster | ❌ |  | ✅ |  |  |  | ❌ | ✅ |  | ✅ |  |
+| lobster | codecontests-1010-e-store-lobster | ❌ |  | ✅ | ✅ |  |  | ❌ | ✅ |  | ✅ |  |
 | lobster | codecontests-1019-e-raining-season-lobster | ❌ |  | ✅ |  |  |  |  | ✅ |  |  |  |
 | lobster | codecontests-1366-f-jog-around-the-graph-lobster | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | lobster | codecontests-1439-e-cheat-and-win-lobster | ❌ |  | ✅ |  |  |  |  | ✅ |  |  |  |
@@ -115,7 +115,7 @@ No Frontier cards have been selected yet.
 | odin | codecontests-1586-i-omkar-and-mosaic-odin | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | python | codecontests-1582-f2-korney-korneevich-and-xor-hard-version-python | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | python | codecontests-238-d-tape-programming-python | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
-| python | codecontests-429-d-tricky-function-python | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
+| python | codecontests-429-d-tricky-function-python | ❌ |  | ✅ | ✅ |  |  |  | ✅ |  | ✅ |  |
 | python | codecontests-712-d-memory-and-scores-python | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | python | codecontests-794-e-choosing-carrot-python | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | python | codecontests-859-g-circle-of-numbers-python | ❌ |  | ✅ |  |  |  | ❌ | ✅ |  | ✅ |  |
