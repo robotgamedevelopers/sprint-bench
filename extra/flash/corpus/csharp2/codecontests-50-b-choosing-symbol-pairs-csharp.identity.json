@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:50-b-choosing-symbol-pairs"
+ ],
+ "identity": "card-identity/1",
+ "language": "csharp",
+ "port_of": null,
+ "problem_key": "codeforces:50B",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/50-b-choosing-symbol-pairs"
+ ]
+}

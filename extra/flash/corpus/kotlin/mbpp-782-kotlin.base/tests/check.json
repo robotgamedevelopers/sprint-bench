@@ -1,0 +1,545 @@
+{
+ "canary": "sprint-corpus-ba0b3cb8-335c-4a55-9593-fbcb73fbe69c",
+ "language": "kotlin",
+ "toolchain": [
+  {
+   "cmd": [
+    "kotlinc",
+    "-version"
+   ],
+   "min": "2.4",
+   "pattern": "kotlinc-jvm\\s+(\\d+\\.\\d+(?:\\.\\d+)?)"
+  },
+  {
+   "cmd": [
+    "java",
+    "-version"
+   ],
+   "min": "21",
+   "pattern": "version \"(\\d+(?:\\.\\d+){0,2})"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "kotlinc",
+   "Solution.kt",
+   "tests/gate.kt",
+   "-jvm-target",
+   "21",
+   "-include-runtime",
+   "-d",
+   "tests/gate.jar"
+  ]
+ ],
+ "run": [
+  "java",
+  "-cp",
+  "tests/gate.jar",
+  "carddriver.GateKt",
+  "tests/gate.calls"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "odd_length_sum",
+    "params": [
+     {
+      "name": "arr",
+      "type": "list<int>"
+     }
+    ],
+    "returns": "int",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "odd_length_sum",
+   "args": [
+    [
+     1,
+     2,
+     4
+    ]
+   ],
+   "expected": {
+    "value": 14
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "odd_length_sum",
+   "args": [
+    [
+     1,
+     2,
+     1,
+     2
+    ]
+   ],
+   "expected": {
+    "value": 15
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "odd_length_sum",
+   "args": [
+    [
+     1,
+     7
+    ]
+   ],
+   "expected": {
+    "value": 8
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "odd_length_sum",
+   "args": [
+    []
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "odd_length_sum",
+   "args": [
+    [
+     4,
+     3,
+     1,
+     9,
+     7,
+     3
+    ]
+   ],
+   "expected": {
+    "value": 131
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "odd_length_sum",
+   "args": [
+    [
+     4,
+     3,
+     2,
+     1,
+     9,
+     10,
+     7
+    ]
+   ],
+   "expected": {
+    "value": 218
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "odd_length_sum",
+   "args": [
+    [
+     4,
+     3,
+     2,
+     9,
+     10,
+     7,
+     3
+    ]
+   ],
+   "expected": {
+    "value": 256
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "odd_length_sum",
+   "args": [
+    [
+     8,
+     4,
+     3,
+     2,
+     1,
+     9,
+     7,
+     -60
+    ]
+   ],
+   "expected": {
+    "value": 7
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "odd_length_sum",
+   "args": [
+    [
+     4,
+     3,
+     2,
+     1,
+     9,
+     10,
+     7,
+     3
+    ]
+   ],
+   "expected": {
+    "value": 306
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "odd_length_sum",
+   "args": [
+    [
+     4,
+     3,
+     2,
+     1,
+     9,
+     10,
+     7,
+     4
+    ]
+   ],
+   "expected": {
+    "value": 310
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "odd_length_sum",
+   "args": [
+    [
+     0,
+     9,
+     5,
+     10,
+     9,
+     4,
+     2,
+     2
+    ]
+   ],
+   "expected": {
+    "value": 356
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "odd_length_sum",
+   "args": [
+    [
+     -60,
+     3,
+     2,
+     1,
+     9,
+     10,
+     7,
+     3
+    ]
+   ],
+   "expected": {
+    "value": 50
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "odd_length_sum",
+   "args": [
+    [
+     4,
+     3,
+     2,
+     1,
+     9,
+     10,
+     -2,
+     3
+    ]
+   ],
+   "expected": {
+    "value": 243
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "odd_length_sum",
+   "args": [
+    [
+     -2,
+     0,
+     21,
+     -9,
+     -7,
+     -60
+    ]
+   ],
+   "expected": {
+    "value": -149
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "odd_length_sum",
+   "args": [
+    [
+     8,
+     4,
+     3,
+     2,
+     1,
+     9,
+     10,
+     7,
+     4
+    ]
+   ],
+   "expected": {
+    "value": 436
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "odd_length_sum",
+   "args": [
+    [
+     8,
+     4,
+     3,
+     2,
+     1,
+     8,
+     10,
+     7,
+     3
+    ]
+   ],
+   "expected": {
+    "value": 419
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "odd_length_sum",
+   "args": [
+    [
+     4,
+     3,
+     2,
+     5,
+     9,
+     10,
+     -20,
+     4
+    ]
+   ],
+   "expected": {
+    "value": 161
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "odd_length_sum",
+   "args": [
+    [
+     0,
+     9,
+     5,
+     9,
+     4,
+     2,
+     3,
+     -3,
+     2
+    ]
+   ],
+   "expected": {
+    "value": 330
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "odd_length_sum",
+   "args": [
+    [
+     4,
+     -50,
+     2,
+     1,
+     9,
+     9,
+     7,
+     9,
+     7
+    ]
+   ],
+   "expected": {
+    "value": 63
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "odd_length_sum",
+   "args": [
+    [
+     4,
+     3,
+     2,
+     1,
+     9,
+     10,
+     10,
+     7,
+     2
+    ]
+   ],
+   "expected": {
+    "value": 491
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "odd_length_sum",
+   "args": [
+    [
+     0,
+     -1,
+     5,
+     10,
+     -3,
+     2,
+     8,
+     -6
+    ]
+   ],
+   "expected": {
+    "value": 158
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "odd_length_sum",
+   "args": [
+    [
+     -20,
+     -3,
+     -40,
+     -50,
+     -60
+    ]
+   ],
+   "expected": {
+    "value": -652
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "odd_length_sum",
+   "args": [
+    [
+     4,
+     3,
+     -2,
+     2,
+     1,
+     9,
+     10,
+     7,
+     3
+    ]
+   ],
+   "expected": {
+    "value": 348
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "odd_length_sum",
+   "args": [
+    [
+     -60,
+     3,
+     2,
+     1,
+     9,
+     10,
+     -2,
+     3
+    ]
+   ],
+   "expected": {
+    "value": -13
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "odd_length_sum",
+   "args": [
+    [
+     4,
+     -50,
+     2,
+     1,
+     9,
+     10,
+     7,
+     9,
+     7
+    ]
+   ],
+   "expected": {
+    "value": 75
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "odd_length_sum",
+   "args": [
+    [
+     -20,
+     -4,
+     -40,
+     -50,
+     -60
+    ]
+   ],
+   "expected": {
+    "value": -656
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "odd_length_sum",
+   "args": [
+    [
+     0,
+     5,
+     10,
+     -3,
+     2,
+     8,
+     9,
+     -6,
+     4
+    ]
+   ],
+   "expected": {
+    "value": 307
+   }
+  }
+ ]
+}

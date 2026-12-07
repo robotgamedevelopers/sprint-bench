@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1081-a-definite-game"
+ ],
+ "identity": "card-identity/1",
+ "language": "lua",
+ "port_of": null,
+ "problem_key": "codeforces:1081A",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1081-a-definite-game"
+ ]
+}

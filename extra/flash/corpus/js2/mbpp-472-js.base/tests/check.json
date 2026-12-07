@@ -1,0 +1,445 @@
+{
+ "canary": "sprint-corpus-ab49520c-a5f0-4242-9df1-354d4fd750a0",
+ "language": "js",
+ "toolchain": [
+  {
+   "cmd": [
+    "node",
+    "--version"
+   ],
+   "min": "26"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "node",
+   "--check",
+   "solution.js"
+  ]
+ ],
+ "run": [
+  "node",
+  "tests/gate_driver.cjs"
+ ],
+ "interface": {
+  "functions": [
+   {
+    "ascii": true,
+    "name": "check_consecutive",
+    "params": [
+     {
+      "name": "l",
+      "type": "list<int>"
+     }
+    ],
+    "returns": "bool"
+   }
+  ],
+  "kind": "function"
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "check_consecutive",
+   "args": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "check_consecutive",
+   "args": [
+    [
+     1,
+     2,
+     3,
+     5,
+     6
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "check_consecutive",
+   "args": [
+    [
+     1,
+     2,
+     1
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "check_consecutive",
+   "args": [
+    [
+     4
+    ]
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "check_consecutive",
+   "args": [
+    [
+     4,
+     9,
+     5
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "check_consecutive",
+   "args": [
+    [
+     1,
+     4,
+     2
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "check_consecutive",
+   "args": [
+    [
+     1,
+     5,
+     2
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "check_consecutive",
+   "args": [
+    [
+     1,
+     4,
+     5
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "check_consecutive",
+   "args": [
+    [
+     0,
+     4,
+     9
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "check_consecutive",
+   "args": [
+    [
+     4,
+     1,
+     1
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "check_consecutive",
+   "args": [
+    [
+     4,
+     9,
+     5,
+     2
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "check_consecutive",
+   "args": [
+    [
+     4,
+     9,
+     5,
+     3
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "check_consecutive",
+   "args": [
+    [
+     0,
+     9,
+     2,
+     9
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "check_consecutive",
+   "args": [
+    [
+     1,
+     4,
+     5,
+     2
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "check_consecutive",
+   "args": [
+    [
+     0,
+     4,
+     2,
+     9
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "check_consecutive",
+   "args": [
+    [
+     4,
+     9,
+     1,
+     5
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "check_consecutive",
+   "args": [
+    [
+     1,
+     4,
+     9,
+     2
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "check_consecutive",
+   "args": [
+    [
+     4,
+     1,
+     9,
+     5
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "check_consecutive",
+   "args": [
+    [
+     5,
+     1,
+     5,
+     2
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "check_consecutive",
+   "args": [
+    [
+     5,
+     1,
+     9,
+     2
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "check_consecutive",
+   "args": [
+    [
+     4,
+     5,
+     1,
+     1
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "check_consecutive",
+   "args": [
+    [
+     4,
+     1,
+     9,
+     10
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "check_consecutive",
+   "args": [
+    [
+     4,
+     1,
+     9,
+     5,
+     2
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "check_consecutive",
+   "args": [
+    [
+     4,
+     4,
+     9,
+     5,
+     2
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "check_consecutive",
+   "args": [
+    [
+     5,
+     1,
+     9,
+     5,
+     2
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "check_consecutive",
+   "args": [
+    [
+     5,
+     1,
+     9,
+     1,
+     2
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "check_consecutive",
+   "args": [
+    [
+     4,
+     1,
+     5,
+     2,
+     9
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  }
+ ]
+}

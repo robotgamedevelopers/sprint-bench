@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:681-a-a-good-contest"
+ ],
+ "identity": "card-identity/1",
+ "language": "c",
+ "port_of": null,
+ "problem_key": "codeforces:681A",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/681-a-a-good-contest"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:479A",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:479-a-expression"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/479-a-expression"
+ ]
+}

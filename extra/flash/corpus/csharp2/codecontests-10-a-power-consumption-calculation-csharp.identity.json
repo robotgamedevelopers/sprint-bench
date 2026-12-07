@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:10-a-power-consumption-calculation"
+ ],
+ "identity": "card-identity/1",
+ "language": "csharp",
+ "port_of": null,
+ "problem_key": "codeforces:10A",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/10-a-power-consumption-calculation"
+ ]
+}
