@@ -2,7 +2,7 @@
 
 Each score uses the first attempt on that card. A completed attempt without a solution or a card timeout counts as a failure. Only the benchmark manager may authorize a redo after a documented external interruption. Not Attempted includes cards awaiting a verified grade. Medium effort unless otherwise specified.
 
-[Download results as csv](https://github.com/robotgamedevelopers/sprint-bench/raw/refs/heads/main/docs/RESULTS.csv)
+[Per-card results](RESULTS-CARDS.md) · [Download CSV](https://github.com/robotgamedevelopers/sprint-bench/raw/refs/heads/main/docs/RESULTS.csv) · [First-attempt rulings](../scoring/first-attempt-rulings.csv)
 
 ## Flash
 
@@ -12,8 +12,8 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Luna 6.0 | 842 | 158 | 0 |
 | DeepSeek v4.1 Flash | 788 | 0 | 212 |
 | Hydrogen | 767 | 0 | 233 |
-| Grok | 660 | 59 | 281 |
-| Muse Spark 1.3 | 82 | 2 | 916 |
+| Grok | 652 | 58 | 290 |
+| Muse Spark 1.3 | 84 | 2 | 914 |
 | Terra 6.1 | 63 | 1 | 936 |
 | Haiku | 0 | 0 | 1000 |
 | Sonnet | 0 | 0 | 1000 |
@@ -28,7 +28,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Grok | 90 | 2 | 8 |
 | DeepSeek v4.0 Pro | 86 | 6 | 8 |
 | Luna 6.0 | 31 | 67 | 2 |
-| Muse Spark 1.3 | 20 | 0 | 80 |
+| Muse Spark 1.3 | 21 | 0 | 79 |
 | Terra 6.1 | 13 | 3 | 84 |
 | Sol 6.2 | 2 | 0 | 98 |
 | Haiku | 0 | 0 | 100 |
@@ -50,7 +50,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Luna 6.0 | 2 | 18 | 0 |
 | DeepSeek v4.1 Flash | 0 | 20 | 0 |
 | Haiku | 0 | 0 | 20 |
-| Muse Spark 1.3 | 0 | 0 | 20 |
+| Muse Spark 1.3 | 0 | 1 | 19 |
 | Muse Wonder | 0 | 0 | 20 |
 | Opus 5.5 | 0 | 0 | 20 |
 | Sonnet | 0 | 0 | 20 |
