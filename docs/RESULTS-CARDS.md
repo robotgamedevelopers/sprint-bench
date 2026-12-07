@@ -218,7 +218,7 @@ No Frontier cards have been selected yet.
 | c | mbpp-92-c | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | cpp | bapc-2019-g-cpp | ✅ | ✅ |  |  | ✅ |  |  |
 | cpp | bapc-2021-lopsidedlineup-cpp | ✅ | ✅ |  |  | ✅ |  | ✅ |
-| cpp | codecontests-1003-d-coins-and-queries-cpp | ✅ | ✅ |  |  | ✅ |  |  |
+| cpp | codecontests-1003-d-coins-and-queries-cpp | ✅ | ✅ |  |  | ✅ |  | ✅ |
 | cpp | codecontests-1011-a-stages-cpp | ✅ | ✅ |  |  | ✅ |  | ✅ |
 | cpp | codecontests-1016-a-death-note-cpp | ✅ | ✅ |  |  |  |  | ✅ |
 | cpp | codecontests-1023-a-single-wildcard-pattern-matching-cpp | ✅ | ✅ |  |  | ✅ |  |  |
@@ -240,7 +240,7 @@ No Frontier cards have been selected yet.
 | cpp | codecontests-1353-d-constructing-the-array-cpp | ✅ | ✅ |  |  | ✅ |  |  |
 | cpp | codecontests-14-e-camels-cpp | ✅ | ✅ |  |  | ✅ |  |  |
 | cpp | codecontests-1400-d-zigzags-cpp | ✅ | ✅ |  |  | ✅ |  |  |
-| cpp | codecontests-1433-g-reducing-delivery-cost-cpp | ✅ | ✅ |  |  | ✅ | ✅ |  |
+| cpp | codecontests-1433-g-reducing-delivery-cost-cpp | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |
 | cpp | codecontests-1451-a-subtract-or-divide-cpp | ✅ |  |  |  |  |  |  |
 | cpp | codecontests-1455-a-strange-functions-cpp | ✅ | ✅ |  |  | ✅ |  |  |
 | cpp | codecontests-1458-a-row-gcd-cpp | ✅ | ✅ |  |  | ✅ |  |  |
@@ -681,7 +681,7 @@ No Frontier cards have been selected yet.
 | kotlin | mbpp-293-kotlin | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | kotlin | mbpp-308-kotlin | ✅ | ✅ |  |  | ✅ |  |  |
 | kotlin | mbpp-388-kotlin | ✅ |  |  |  | ✅ |  |  |
-| kotlin | mbpp-414-kotlin | ✅ | ✅ |  |  | ✅ | ✅ |  |
+| kotlin | mbpp-414-kotlin | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |
 | kotlin | mbpp-420-kotlin | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | kotlin | mbpp-439-kotlin | ✅ | ✅ |  |  | ✅ |  |  |
 | kotlin | mbpp-454-kotlin | ✅ | ✅ |  |  | ✅ |  |  |
@@ -988,7 +988,7 @@ No Frontier cards have been selected yet.
 | rust | mbpp-420-rust | ✅ |  |  |  |  | ✅ |  |
 | rust | mbpp-458-rust | ✅ |  |  |  |  | ✅ |  |
 | rust | mbpp-614-rust | ✅ | ✅ |  |  | ✅ |  |  |
-| rust | mbpp-644-rust | ✅ |  |  |  |  | ✅ |  |
+| rust | mbpp-644-rust | ✅ |  |  |  |  | ✅ | ✅ |
 | rust | mbpp-71-rust | ✅ |  |  |  |  | ✅ |  |
 | rust | mbpp-770-rust | ✅ | ✅ |  |  | ✅ |  |  |
 | rust | mbpp-782-rust | ✅ |  |  |  |  | ✅ | ✅ |

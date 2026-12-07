@@ -12,7 +12,7 @@ Failed includes card timeouts. Not Attempted includes every card without a recor
 | DeepSeek v4.1 Flash | 788 | 0 | 212 |
 | Hydrogen | 767 | 0 | 233 |
 | Grok | 339 | 0 | 661 |
-| Spark | 53 | 2 | 945 |
+| Spark | 57 | 2 | 941 |
 | Astra 6.2 | 0 | 0 | 1000 |
 | DeepSeek v4.0 Pro | 0 | 0 | 1000 |
 | Haiku | 0 | 0 | 1000 |
