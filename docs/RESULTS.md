@@ -33,7 +33,7 @@ Failed includes card timeouts. Not Attempted includes every card without a recor
 | Grok | 90 | 2 | 8 |
 | DeepSeek v4.0 Pro | 17 | 0 | 83 |
 | Terra | 10 | 5 | 85 |
-| inky pro | 3 | 0 | 97 |
+| inky pro | 3 | 3 | 94 |
 | Haiku | 0 | 0 | 100 |
 | inky flash | 0 | 95 | 5 |
 | Luna | 0 | 0 | 100 |

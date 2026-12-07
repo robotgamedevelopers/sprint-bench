@@ -65,7 +65,7 @@ No Frontier cards have been selected yet.
 | gdscript | codecontests-988-f-rain-and-umbrellas-gdscript | ❌ |  | ✅ |  |  |  |  | ✅ |  |  |  |
 | go | codecontests-1149-d-abandoning-roads-go |  |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | go | codecontests-1313-e-concatenation-with-intersection-go | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
-| go | codecontests-1371-f-raging-thunder-go | ❌ |  | ✅ | ✅ |  |  | ✅ | ✅ |  | ✅ |  |
+| go | codecontests-1371-f-raging-thunder-go | ❌ | ❌ | ✅ | ✅ |  |  | ✅ | ✅ |  | ✅ |  |
 | goose | codecontests-1129-d-isolation-goose | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | goose | codecontests-1137-e-train-car-selection-goose | ❌ |  | ✅ |  |  |  |  | ✅ |  |  |  |
 | goose | codecontests-1197-f-coloring-game-goose | ❌ |  |  |  |  |  |  | ✅ |  | ✅ |  |
@@ -78,7 +78,7 @@ No Frontier cards have been selected yet.
 | java | codecontests-382-b-number-busters-java | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | java | codecontests-39-e-what-has-dirichlet-got-to-do-with-that-java | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | java | codecontests-630-g-challenge-pennants-java | ❌ |  | ✅ | ✅ |  |  | ❌ | ✅ |  | ✅ |  |
-| js | codecontests-1149-b-three-religions-js | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
+| js | codecontests-1149-b-three-religions-js | ❌ | ❌ | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | js | codecontests-1181-d-irrigation-js | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | js | codecontests-1263-e-editor-js | ❌ |  | ✅ | ✅ |  |  |  | ✅ |  | ✅ |  |
 | js | codecontests-1572-c-paint-js | ❌ |  | ✅ |  |  |  | ✅ | ✅ |  | ✅ |  |
@@ -93,7 +93,7 @@ No Frontier cards have been selected yet.
 | lobster | codecontests-1010-e-store-lobster | ❌ |  | ✅ | ✅ |  |  | ❌ | ✅ |  | ✅ |  |
 | lobster | codecontests-1019-e-raining-season-lobster | ❌ |  | ✅ |  |  |  |  | ✅ |  |  |  |
 | lobster | codecontests-1366-f-jog-around-the-graph-lobster | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
-| lobster | codecontests-1439-e-cheat-and-win-lobster | ❌ |  | ✅ |  |  |  |  | ✅ |  |  |  |
+| lobster | codecontests-1439-e-cheat-and-win-lobster | ❌ | ❌ | ✅ |  |  |  |  | ✅ |  |  |  |
 | lobster | codecontests-1517-g-starry-night-camping-lobster | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | lobster | codecontests-677-a-vanya-and-fence-lobster | ❌ |  | ✅ |  |  |  | ❌ | ✅ |  | ✅ |  |
 | lua | codecontests-1023-g-pisces-lua | ❌ |  |  |  |  |  |  | ✅ |  | ✅ |  |
