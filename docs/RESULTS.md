@@ -68,7 +68,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | cpp | codecontests-1054-a-elevator-or-stairs-cpp | ✅ | ✅ | ✅ |  |  |  |
 | cpp | codecontests-1057-b-ddos-cpp | ✅ | ✅ | ✅ |  |  |  |
 | cpp | codecontests-1070-d-garbage-disposal-cpp | ❌ |  | ✅ |  |  |  |
-| cpp | codecontests-1107-b-digital-root-cpp | ✅ |  | ✅ |  |  |  |
+| cpp | codecontests-1107-b-digital-root-cpp | ✅ | ✅ | ✅ |  |  |  |
 | cpp | codecontests-1108-f-mst-unification-cpp |  |  | ✅ |  |  |  |
 | cpp | codecontests-1118-b-tanya-and-candies-cpp |  |  | ✅ |  |  |  |
 | cpp | codecontests-1131-a-sea-battle-cpp | ✅ |  | ✅ |  |  |  |
@@ -272,7 +272,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | go | stella-bottleneck-shipment-go |  |  | ✅ |  |  |  |
 | goose | codecontests-1091-a-new-year-and-the-christmas-ornament-goose | ✅ | ✅ | ✅ |  |  |  |
 | goose | codecontests-1114-a-got-any-grapes-goose |  | ✅ | ✅ |  |  |  |
-| goose | codecontests-1328-a-divisibility-problem-goose | ✅ |  | ✅ |  |  |  |
+| goose | codecontests-1328-a-divisibility-problem-goose | ✅ | ✅ | ✅ |  |  |  |
 | goose | codecontests-1353-f-decreasing-heights-goose | ❌ |  | ✅ |  |  |  |
 | goose | codecontests-1370-e-binary-subsequence-rotation-goose | ❌ |  | ✅ |  |  |  |
 | goose | codecontests-1389-c-good-string-goose |  |  | ✅ |  |  |  |
@@ -321,10 +321,10 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | goose | sprint-original-orientation-prefix-goose |  |  | ✅ |  |  |  |
 | goose | stella-bottleneck-shipment-goose |  |  | ✅ |  |  |  |
 | java | codecontests-1097-a-gennady-and-a-card-game-java | ✅ | ✅ | ✅ |  |  |  |
-| java | codecontests-1263-e-editor-java |  |  | ✅ |  |  |  |
+| java | codecontests-1263-e-editor-java |  | ✅ | ✅ |  |  |  |
 | java | codecontests-13-e-holes-java |  |  | ✅ |  |  |  |
 | java | codecontests-131-a-caps-lock-java | ✅ | ✅ | ✅ |  |  |  |
-| java | codecontests-1389-c-good-string-java | ✅ |  | ✅ |  |  |  |
+| java | codecontests-1389-c-good-string-java | ✅ | ✅ | ✅ |  |  |  |
 | java | codecontests-1486-e-paired-payment-java |  |  | ✅ |  |  |  |
 | java | codecontests-1515-g-phoenix-and-odometers-java |  |  | ✅ |  |  |  |
 | java | codecontests-1525-a-potion-making-java |  |  | ✅ |  |  |  |
@@ -522,7 +522,6 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | lua | codecontests-1114-a-got-any-grapes-lua | ✅ | ✅ | ✅ |  |  |  |
 | lua | codecontests-112-a-petya-and-strings-lua | ✅ | ✅ | ✅ |  |  |  |
 | lua | codecontests-1167-a-telephone-number-lua | ✅ | ✅ | ✅ |  |  |  |
-| lua | codecontests-1202-f-you-are-given-some-letters-lua |  |  | ✅ |  |  |  |
 | lua | codecontests-1216-f-wi-fi-lua | ❌ |  | ✅ |  |  |  |
 | lua | codecontests-1221-g-graph-and-numbers-lua | ❌ |  | ✅ |  |  |  |
 | lua | codecontests-1263-e-editor-lua |  |  | ✅ |  |  |  |
@@ -576,7 +575,6 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | moo | codecontests-112-a-petya-and-strings-moo | ✅ | ✅ | ✅ |  |  |  |
 | moo | codecontests-1131-a-sea-battle-moo | ✅ |  | ✅ |  |  |  |
 | moo | codecontests-1167-a-telephone-number-moo | ✅ | ✅ | ✅ |  |  |  |
-| moo | codecontests-1216-f-wi-fi-moo |  |  | ✅ |  |  |  |
 | moo | codecontests-1221-g-graph-and-numbers-moo |  |  | ✅ |  |  |  |
 | moo | codecontests-1263-e-editor-moo | ❌ |  | ✅ |  |  |  |
 | moo | codecontests-13-e-holes-moo |  |  | ✅ |  |  |  |
@@ -733,7 +731,6 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | rust | codecontests-1047-b-cover-points-rust | ✅ | ✅ | ✅ |  |  |  |
 | rust | codecontests-1054-a-elevator-or-stairs-rust | ✅ | ✅ | ✅ |  |  |  |
 | rust | codecontests-1107-b-digital-root-rust | ✅ | ✅ | ✅ |  |  |  |
-| rust | codecontests-1131-a-sea-battle-rust | ✅ |  | ✅ |  |  |  |
 | rust | codecontests-1300-a-non-zero-rust | ✅ | ✅ | ✅ |  |  |  |
 | rust | codecontests-1328-a-divisibility-problem-rust | ✅ | ✅ | ✅ |  |  |  |
 | rust | codecontests-1335-a-candies-and-two-sisters-rust | ✅ | ✅ | ✅ |  |  |  |
@@ -786,7 +783,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | rust | sprint-original-orientation-prefix-rust |  |  | ✅ |  |  |  |
 | rust | stella-bottleneck-shipment-rust |  |  | ✅ |  |  |  |
 | scala | codecontests-1131-a-sea-battle-scala | ✅ | ✅ | ✅ |  |  |  |
-| scala | codecontests-1263-e-editor-scala |  |  | ✅ |  |  |  |
+| scala | codecontests-1263-e-editor-scala |  | ✅ | ✅ |  |  |  |
 | scala | codecontests-1389-c-good-string-scala | ❌ |  | ✅ |  |  |  |
 | scala | codecontests-1486-e-paired-payment-scala | ❌ |  | ✅ |  |  |  |
 | scala | codecontests-1515-g-phoenix-and-odometers-scala |  |  | ✅ |  |  |  |
@@ -1501,6 +1498,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | lua | codecontests-1172-e-nauuo-and-odt-lua |  |  |  |  |  | ✅ |  |  |
 | lua | codecontests-1182-f-maximum-sine-lua |  |  |  | ✅ |  | ✅ |  |  |
 | lua | codecontests-1197-f-coloring-game-lua |  |  |  | ✅ |  | ✅ |  |  |
+| lua | codecontests-1202-f-you-are-given-some-letters-lua |  | ❌ |  | ✅ |  |  |  |  |
 | lua | codecontests-1208-h-red-blue-tree-lua |  |  |  | ✅ |  | ✅ |  |  |
 | lua | codecontests-1210-g-mateusz-and-escape-room-lua |  |  |  |  |  | ✅ |  |  |
 | lua | codecontests-1238-g-adilbek-and-the-watering-system-lua |  |  |  | ✅ |  | ✅ |  |  |
@@ -1536,7 +1534,6 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | lua | codecontests-158-a-next-round-lua |  |  |  | ✅ |  | ✅ |  |  |
 | lua | codecontests-230-c-shifts-lua |  |  |  | ✅ |  | ✅ |  |  |
 | lua | codecontests-401-a-vanya-and-cards-lua |  |  |  | ✅ |  | ✅ |  |  |
-| lua | codecontests-677-a-vanya-and-fence-lua |  |  |  | ✅ |  | ✅ |  |  |
 | lua | humaneval-35-lua |  |  |  | ✅ |  | ✅ |  |  |
 | moo | codecontests-1010-e-store-moo |  |  |  | ✅ |  | ✅ |  |  |
 | moo | codecontests-1019-e-raining-season-moo |  |  |  | ✅ |  | ✅ |  |  |
@@ -1560,6 +1557,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | moo | codecontests-1202-f-you-are-given-some-letters-moo |  |  |  | ✅ |  |  |  |  |
 | moo | codecontests-1208-h-red-blue-tree-moo |  |  |  |  |  | ✅ |  |  |
 | moo | codecontests-1210-g-mateusz-and-escape-room-moo |  |  |  |  |  | ✅ |  |  |
+| moo | codecontests-1216-f-wi-fi-moo |  | ❌ |  | ✅ |  |  |  |  |
 | moo | codecontests-1238-g-adilbek-and-the-watering-system-moo |  |  |  | ✅ |  | ✅ |  |  |
 | moo | codecontests-1279-f-new-year-and-handle-change-moo |  |  |  | ✅ |  | ✅ |  |  |
 | moo | codecontests-1307-f-cow-and-vacation-moo |  |  |  | ✅ |  | ✅ |  |  |
@@ -1589,7 +1587,6 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | moo | codecontests-1519-f-chests-and-keys-moo |  |  |  | ✅ |  | ✅ |  |  |
 | moo | codecontests-1525-a-potion-making-moo |  |  |  | ✅ |  | ✅ |  |  |
 | moo | codecontests-21-c-stripe-2-moo |  |  |  | ✅ |  | ✅ |  |  |
-| moo | codecontests-230-c-shifts-moo |  |  |  | ✅ |  | ✅ |  |  |
 | moo | codecontests-476-a-dreamoon-and-stairs-moo |  |  |  | ✅ |  | ✅ |  |  |
 | moo | codecontests-479-a-expression-moo |  |  |  | ✅ |  | ✅ |  |  |
 | moo | codecontests-617-a-elephant-moo |  |  |  | ✅ |  | ✅ |  |  |
@@ -1717,6 +1714,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | rust | codecontests-1108-f-mst-unification-rust |  |  |  | ✅ |  |  |  |  |
 | rust | codecontests-1119-f-niyaz-and-small-degrees-rust |  |  |  | ✅ |  | ✅ |  |  |
 | rust | codecontests-1129-d-isolation-rust |  |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1131-a-sea-battle-rust | ✅ | ❌ |  | ✅ |  |  |  |  |
 | rust | codecontests-1137-e-train-car-selection-rust |  |  |  | ✅ |  | ✅ |  |  |
 | rust | codecontests-1142-d-foreigner-rust |  |  |  |  |  | ✅ |  |  |
 | rust | codecontests-1149-d-abandoning-roads-rust |  |  |  |  |  | ✅ |  |  |
@@ -1758,7 +1756,6 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | rust | codenet-p01094-rust |  |  |  | ✅ |  | ✅ |  |  |
 | rust | codenet-p01101-rust |  |  |  | ✅ |  | ✅ |  |  |
 | rust | codenet-p01109-rust |  |  |  | ✅ |  | ✅ |  |  |
-| rust | codenet-p02004-rust |  |  |  | ✅ |  | ✅ |  |  |
 | scala | codecontests-1037-g-a-game-on-strings-scala |  |  |  | ✅ |  | ✅ |  |  |
 | scala | codecontests-1108-f-mst-unification-scala |  |  |  | ✅ |  | ✅ |  |  |
 | scala | codecontests-1129-d-isolation-scala |  |  |  | ✅ |  |  |  |  |
