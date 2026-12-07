@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-inky-v306-a677e55e9f9b",
- "digest": "61c3edef851e939e982aadaba37ad95f795a6128363f6b17d374f2035a1f5b40",
- "version": "inky-v306-a677e55e9f9b",
+ "panel": "sprint-bench-panel-inky-v306-0911ec44110d",
+ "digest": "c2e35dd2ffc67da6556336661a0478099722b235c4e45bacad405a922710321c",
+ "version": "inky-v306-0911ec44110d",
  "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
  "cards": [
   {
@@ -1324,7 +1324,7 @@
    "base_files_sha256": "b863b7caa27d3b2f00e958279a97387c1de9c50141812476f75f64e123a1c533",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/c2/codenet-p00591-c",
@@ -1337,7 +1337,7 @@
    "base_files_sha256": "fb737286b81ff5eb1bf33c4af6039b64503790a992fd7ecf4dd1d6c3c3cdfcb0",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/c2/codenet-p00603-c",
@@ -1350,7 +1350,7 @@
    "base_files_sha256": "42ff75c54642397f21844c19df4e8a4fad5208995d0bd459c9f3ec676bef32d9",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/c2/codenet-p00637-c",
@@ -1363,7 +1363,7 @@
    "base_files_sha256": "6fb05bb83eccdb4ef0a6fbba49ad14fd3825cbb0a47a33b49864f59c447f28f3",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/c2/codenet-p00740-c",
@@ -1376,7 +1376,7 @@
    "base_files_sha256": "cdfe2906d784b2f756dafcbf43ec7ceec96f4cfa294b68b178024eab98a356aa",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/c2/codenet-p00753-c",
@@ -1389,7 +1389,7 @@
    "base_files_sha256": "26672d9a28c23588039b50fa882557b5fd70044b1a68629e3cc2c05769af555f",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/c2/codenet-p00754-c",
@@ -2858,7 +2858,7 @@
    "base_files_sha256": "3c616ed0ca3593dd2609fefcaa8aac8f44d9d1039559d794362d4f38f3c4e9c3",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/cpp2/codecontests-219-d-choosing-capital-for-treeland-cpp",
@@ -2871,7 +2871,7 @@
    "base_files_sha256": "2eab6f35060b5ad477fdc7dee120acc366e7305e06f470a118d40a2fae8facfd",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/cpp2/codecontests-22-b-bargaining-table-cpp",
@@ -4717,7 +4717,7 @@
    "base_files_sha256": "2785b3dba7b3c30ae91cce07110c543ecb595ff268048e17036f0b403eb52133",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/csharp2/codenet-p00357-csharp",
@@ -4756,7 +4756,7 @@
    "base_files_sha256": "38762acaa53a353dd636c4f9d59dba1b72d95c6abb8fdef94282d7261c50f048",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/csharp2/codenet-p00590-csharp",
@@ -6030,7 +6030,7 @@
    "base_files_sha256": "b1b22efa4a3d255f20275d7f2320e7c20fd0a113180e07207d875ffadddc4457",
    "owned": "solution.gd",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/gdscript/humaneval-73-gdscript",
@@ -6043,7 +6043,7 @@
    "base_files_sha256": "eed2c93596296cfe051bc8b57bc392ecea484a931213c6726e414a27bf6f7ead",
    "owned": "solution.gd",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/gdscript/humaneval-82-gdscript",
@@ -6082,7 +6082,7 @@
    "base_files_sha256": "d610880d463bbc7efe13aa2f09dde2e86c5b09e84624de23b7d94a6031c1f1ab",
    "owned": "solution.gd",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/gdscript/mbpp-264-gdscript",
@@ -7720,7 +7720,7 @@
    "base_files_sha256": "b88b5520c89dac6927528d16eac0666a39b48d0a8cce3eeeb6975a6ee0294158",
    "owned": "task420.go",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/mbpp-432-go",
@@ -7772,7 +7772,7 @@
    "base_files_sha256": "fc4d8075e830b61716e8830c8e9fa8556ff021f88e9ce905584d4264c8dcfd93",
    "owned": "task458.go",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/mbpp-477-go",
@@ -9397,7 +9397,7 @@
    "base_files_sha256": "01a85c50f4e3e331b6639d16ae4c06a903adb5ae15e771bd73461ee544a2e7d0",
    "owned": "solution.goose",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/goose2/mbpp-614-goose",
@@ -10554,7 +10554,7 @@
    "base_files_sha256": "fb8bb2a8f0e622d6be0df4c5784ada7d38c7404e956f027013e812ec2064f310",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/java2/codecontests-493-c-vasya-and-basketball-java",
@@ -10593,7 +10593,7 @@
    "base_files_sha256": "bea2b6afaaa9dbfe0614c62662014c358eddce44b9a2d9dd9244ad39034499c2",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/java2/codecontests-500-b-new-year-permutation-java",
@@ -11945,7 +11945,7 @@
    "base_files_sha256": "a218660350b116cbc508393b68214fffac9b6ca98d8368acc095501fca3fedcc",
    "owned": "main.js",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/js2/cyclic-spectrum-identifiability-js",
@@ -12257,7 +12257,7 @@
    "base_files_sha256": "bcb24da60f1a48b460badc91fdf5a5677eb82a5aafd57186007afd963a35047c",
    "owned": "solution.js",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/js2/humaneval-73-js",
@@ -12283,7 +12283,7 @@
    "base_files_sha256": "7a129a51eff674bf3140d3754256a7fd7a8970edb99e092a516db362cee22bc2",
    "owned": "solution.js",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/js2/mbpp-103-js",
@@ -13778,7 +13778,7 @@
    "base_files_sha256": "8dcc1976ba7e6da8e1da5226d65fc074301b8f6597a5298ed2eb638402fdc755",
    "owned": "Solution.kt",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/kotlin/humaneval-35-kotlin",
@@ -21344,7 +21344,7 @@
    "base_files_sha256": "d7c423ce0ff3fb4a442090d7e23e5d5da414623f03c362ff4d932508832f6ef9",
    "owned": "main.py",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/python2/codecontests-794-e-choosing-carrot-python",
@@ -23528,7 +23528,7 @@
    "base_files_sha256": "19a83de9af694fae0476aad63512b4a680ce34a580767b36d67e5fa4b3b0d130",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/rust2/codenet-p00740-rust",
@@ -25036,7 +25036,7 @@
    "base_files_sha256": "86809582beabfad90e8a2a161d2a4a22dcfe986041c90196b3a789bb244ce283",
    "owned": "Solution.scala",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/scala/humaneval-158-scala",
@@ -26427,7 +26427,7 @@
    "base_files_sha256": "16b846e07d435bb10e5b81291a62a6db19c8f11b837b6b92d133b4c59305033a",
    "owned": "solution.star",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/starlark/humaneval-134-starlark",
@@ -26466,7 +26466,7 @@
    "base_files_sha256": "771131253d5b5b2bab22e6ae6beb304a77853ee4d0d4ac4da9aa947411fb4e65",
    "owned": "solution.star",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/starlark/humaneval-155-starlark",
@@ -26492,7 +26492,7 @@
    "base_files_sha256": "556403dc1cd03774449775c03ef9e2d7c899185498d0888e74aa90d6d4cad912",
    "owned": "solution.star",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/starlark/humaneval-158-starlark",
@@ -30512,7 +30512,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-inky-v306-a60166b84749",
-  "digest": "3399a51131a5054773dfd8175da1327261a171db5cc7bd0e5f84f596283a69c0"
+  "panel": "sprint-bench-panel-inky-v306-a677e55e9f9b",
+  "digest": "61c3edef851e939e982aadaba37ad95f795a6128363f6b17d374f2035a1f5b40"
  }
 }
