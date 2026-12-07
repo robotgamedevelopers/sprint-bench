@@ -46,11 +46,11 @@ No Frontier cards have been selected yet.
 | c | codecontests-1103-d-professional-layer-c | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
 | c | codecontests-1142-d-foreigner-c | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | c | codecontests-1202-f-you-are-given-some-letters-c | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ |  |
-| c | codecontests-1451-a-subtract-or-divide-c | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ |  |
+| c | codecontests-1451-a-subtract-or-divide-c | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ |  |
 | cpp | bapc-2018-hamster-cpp | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | cpp | bapc-2023-examstudyplanning-cpp | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | cpp | bapc-2023-lockingdoors-cpp | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
-| cpp | bapc-2025-accidentalarithmetic-cpp | ❌ | ✅ | ✅ |  |  | ✅ |  | ✅ |  | ✅ | ✅ |
+| cpp | bapc-2025-accidentalarithmetic-cpp | ❌ | ✅ | ✅ |  |  | ✅ |  | ✅ | ✅ | ✅ | ✅ |
 | cpp | codecontests-1136-d-nastya-is-buying-lunch-cpp | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | cpp | codecontests-1237-d-balanced-playlist-cpp | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | csharp | codecontests-1036-g-sources-and-sinks-csharp | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ |  |
@@ -71,25 +71,25 @@ No Frontier cards have been selected yet.
 | goose | codecontests-1197-f-coloring-game-goose | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | goose | codecontests-1515-g-phoenix-and-odometers-goose | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
 | goose | codecontests-1562-a-the-miracle-and-the-sleeper-goose | ❌ | ✅ | ✅ |  |  | ❌ |  | ✅ |  | ✅ |  |
-| goose | mbpp-572-goose | ❌ | ✅ | ✅ |  |  | ✅ |  | ✅ |  | ✅ |  |
+| goose | mbpp-572-goose | ❌ | ✅ | ✅ |  |  | ✅ |  | ✅ | ✅ | ✅ |  |
 | java | codecontests-199-b-special-olympics-java | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | java | codecontests-216-b-forming-teams-java | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | java | codecontests-358-d-dima-and-hares-java | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
 | java | codecontests-382-b-number-busters-java | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | java | codecontests-39-e-what-has-dirichlet-got-to-do-with-that-java | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ | ✅ |
-| java | codecontests-630-g-challenge-pennants-java | ❌ | ✅ | ✅ |  |  | ❌ |  | ✅ |  | ✅ |  |
+| java | codecontests-630-g-challenge-pennants-java | ❌ | ✅ | ✅ |  |  | ❌ |  | ✅ | ✅ | ✅ |  |
 | js | codecontests-1149-b-three-religions-js | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | js | codecontests-1181-d-irrigation-js | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
 | js | codecontests-1263-e-editor-js | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | js | codecontests-1572-c-paint-js | ❌ | ✅ | ✅ |  |  | ✅ |  | ✅ |  | ✅ |  |
 | js | codecontests-865-d-buy-low-sell-high-js | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ |  |
-| js | codenet-p00357-js | ❌ | ✅ | ✅ |  |  | ✅ |  | ✅ |  | ✅ |  |
+| js | codenet-p00357-js | ❌ | ✅ | ✅ |  |  | ✅ |  | ✅ | ✅ | ✅ |  |
 | kotlin | codecontests-1238-g-adilbek-and-the-watering-system-kotlin | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | kotlin | codecontests-1353-f-decreasing-heights-kotlin | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
 | kotlin | codecontests-1361-e-james-and-the-chase-kotlin | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | kotlin | codecontests-1370-e-binary-subsequence-rotation-kotlin | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | kotlin | humaneval-115-kotlin | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ | ✅ |
-| kotlin | humaneval-134-kotlin | ❌ | ✅ | ✅ |  |  | ✅ |  | ✅ |  | ✅ |  |
+| kotlin | humaneval-134-kotlin | ❌ | ✅ | ✅ |  |  | ✅ |  | ✅ | ✅ | ✅ |  |
 | lobster | codecontests-1010-e-store-lobster | ❌ | ✅ | ✅ |  |  | ❌ |  | ✅ |  | ✅ | ✅ |
 | lobster | codecontests-1019-e-raining-season-lobster | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  |  |  |
 | lobster | codecontests-1366-f-jog-around-the-graph-lobster | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ |  |
@@ -134,7 +134,7 @@ No Frontier cards have been selected yet.
 | starlark | codecontests-1538-f-interesting-function-starlark | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
 | starlark | codecontests-1552-f-telepanting-starlark | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ | ✅ |
 | starlark | codecontests-1575-l-longest-array-deconstruction-starlark | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ |  |
-| starlark | codecontests-23-b-party-starlark | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  | ✅ |  |
+| starlark | codecontests-23-b-party-starlark | ❌ | ✅ |  |  |  | ✅ |  | ✅ | ✅ | ✅ |  |
 | starlark | codecontests-813-d-two-melodies-starlark | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
 | zig | codecontests-1237-e-balanced-binary-search-trees-zig | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | zig | codecontests-1425-c-captain-of-knights-zig | ❌ | ✅ | ✅ |  |  | ✅ |  | ✅ |  | ✅ |  |
