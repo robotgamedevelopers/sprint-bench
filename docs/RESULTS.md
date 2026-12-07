@@ -4,14 +4,14 @@ Each table tracks model performance for that tier. Models get the brief, starter
 
 ✅ Pass · ❌ Fail · Blank means no checked result.
 
-## Frontier
+# Frontier
 
 No Frontier cards have been selected yet.
 
 | Language | Card |
 |---|---|
 
-## Heavy
+# Heavy
 
 | Language | Card | DeepSeek | MiniMax M4 | Opus 5.5 | Sol 6.2 | Neon | Hydrogen | DeepSeek v4.0 Pro | Terra | Luna | Grok | Spark |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -36,7 +36,7 @@ No Frontier cards have been selected yet.
 | scala | codecontests-13-e-holes-scala | ❌ |  |  |  | ✅ | ✅ |  |  |  | ✅ |  |
 | zig | codecontests-1142-d-foreigner-zig | ❌ |  |  |  | ✅ | ✅ |  |  |  | ✅ |  |
 
-## Pro
+# Pro
 
 | Language | Card | inky flash | inky pro | DeepSeek | Terra | Hydrogen | Sonnet | M4 | Luna | Grok | Spark |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -141,7 +141,7 @@ No Frontier cards have been selected yet.
 | zig | codecontests-191-d-metro-scheme-zig | ❌ |  | ✅ |  | ✅ |  |  |  | ✅ |  |
 | zig | codecontests-407-d-largest-submatrix-3-zig | ❌ |  | ✅ |  | ✅ |  |  |  | ✅ |  |
 
-## Flash
+# Flash
 
 | Language | Card | inky flash | DeepSeek | Luna | Hydrogen | Haiku | Spark |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|
