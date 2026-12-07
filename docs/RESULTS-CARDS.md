@@ -29,7 +29,7 @@ No Frontier cards have been selected yet.
 | lobster | codecontests-1392-i-kevin-and-grid-lobster | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  |
 | lobster | codecontests-1470-e-strange-permutation-lobster | ❌ |  |  |  | ❌ | ❌ | ✅ | ✅ |  | ❌ |  |  |
 | lobster | codecontests-1486-e-paired-payment-lobster | ❌ | ✅ |  |  | ❌ | ✅ | ✅ | ✅ |  | ✅ |  |  |
-| lobster | codecontests-1508-f-optimal-encoding-lobster | ❌ | ❌ |  |  | ❌ |  | ✅ | ✅ |  | ❌ |  |  |
+| lobster | codecontests-1508-f-optimal-encoding-lobster | ❌ | ❌ |  |  | ❌ | ❌ | ✅ | ✅ |  | ❌ |  |  |
 | lobster | codecontests-865-d-buy-low-sell-high-lobster | ❌ | ❌ |  |  | ❌ | ❌ | ✅ | ✅ |  | ❌ |  |  |
 | lua | codecontests-1081-h-palindromic-magic-lua | ❌ | ✅ |  |  |  |  | ✅ | ✅ |  |  |  |  |
 | moo | codecontests-1515-g-phoenix-and-odometers-moo | ❌ | ❌ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  |

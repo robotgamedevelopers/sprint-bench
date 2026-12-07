@@ -11,7 +11,7 @@ Heavy,lobster,codecontests-1370-e-binary-subsequence-rotation-lobster,,fail,fail
 Heavy,lobster,codecontests-1392-i-kevin-and-grid-lobster,,fail,pass,,,,,fail,fail,pass,pass,,,,,
 Heavy,lobster,codecontests-1470-e-strange-permutation-lobster,,fail,,,,,,fail,fail,pass,pass,,,fail,,
 Heavy,lobster,codecontests-1486-e-paired-payment-lobster,,fail,pass,,,,,fail,pass,pass,pass,,,pass,,
-Heavy,lobster,codecontests-1508-f-optimal-encoding-lobster,,fail,fail,,,,,fail,,pass,pass,,,fail,,
+Heavy,lobster,codecontests-1508-f-optimal-encoding-lobster,,fail,fail,,,,,fail,fail,pass,pass,,,fail,,
 Heavy,lobster,codecontests-865-d-buy-low-sell-high-lobster,,fail,fail,,,,,fail,fail,pass,pass,,,fail,,
 Heavy,lua,codecontests-1081-h-palindromic-magic-lua,,fail,pass,,,,,,,pass,pass,,,,,
 Heavy,moo,codecontests-1515-g-phoenix-and-odometers-moo,,fail,fail,,,,,fail,fail,pass,pass,,,,,
