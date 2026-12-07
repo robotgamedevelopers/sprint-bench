@@ -25,8 +25,8 @@ Failed includes card timeouts. Not Attempted includes every card without a recor
 | Hydrogen | 100 | 0 | 0 |
 | DeepSeek v4.1 Flash | 90 | 0 | 10 |
 | Grok | 90 | 2 | 8 |
+| MiniMax M4 | 88 | 9 | 3 |
 | DeepSeek v4.0 Pro | 77 | 6 | 17 |
-| MiniMax M4 | 77 | 6 | 17 |
 | Spark | 20 | 0 | 80 |
 | Terra | 12 | 5 | 83 |
 | Sol 6.2 | 2 | 0 | 98 |
@@ -48,23 +48,16 @@ Failed includes card timeouts. Not Attempted includes every card without a recor
 | Terra | 6 | 13 | 1 |
 | DeepSeek v4.1 Flash | 0 | 20 | 0 |
 | Haiku | 0 | 0 | 20 |
+| inky | 0 | 0 | 20 |
 | Luna | 0 | 0 | 20 |
-| MiniMax M4 | 0 | 0 | 20 |
+| MiniMax M4 | 0 | 1 | 19 |
 | Opus 5.5 | 0 | 0 | 20 |
 | Sonnet | 0 | 0 | 20 |
 | Spark | 0 | 0 | 20 |
 
 ## Frontier
 
-| Model | Successful | Failed | Not Attempted |
-|---|---:|---:|---:|
-| Astra 6.2 | 0 | 0 | 0 |
-| Carbon | 0 | 0 | 0 |
-| Fable 5.2 | 0 | 0 | 0 |
-| Neon | 0 | 0 | 0 |
-| Opus 5.5 | 0 | 0 | 0 |
-
-## Beyond
+No Frontier cards have been selected yet.
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
