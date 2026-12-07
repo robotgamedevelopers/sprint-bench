@@ -240,7 +240,7 @@ No Frontier cards have been selected yet.
 | cpp | codecontests-1353-d-constructing-the-array-cpp | ✅ | ✅ |  |  | ✅ |  |  |
 | cpp | codecontests-14-e-camels-cpp | ✅ | ✅ |  |  | ✅ |  |  |
 | cpp | codecontests-1400-d-zigzags-cpp | ✅ | ✅ |  |  | ✅ |  |  |
-| cpp | codecontests-1433-g-reducing-delivery-cost-cpp | ✅ | ✅ |  |  | ✅ |  |  |
+| cpp | codecontests-1433-g-reducing-delivery-cost-cpp | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | cpp | codecontests-1451-a-subtract-or-divide-cpp | ✅ |  |  |  |  |  |  |
 | cpp | codecontests-1455-a-strange-functions-cpp | ✅ | ✅ |  |  | ✅ |  |  |
 | cpp | codecontests-1458-a-row-gcd-cpp | ✅ | ✅ |  |  | ✅ |  |  |
@@ -315,7 +315,7 @@ No Frontier cards have been selected yet.
 | csharp | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-csharp | ✅ | ✅ |  |  | ✅ |  |  |
 | csharp | codenet-p00018-csharp | ✅ | ✅ |  |  | ✅ |  |  |
 | csharp | codenet-p00357-csharp | ✅ | ✅ |  |  | ✅ |  |  |
-| csharp | codenet-p00378-csharp | ✅ | ✅ |  |  | ✅ |  |  |
+| csharp | codenet-p00378-csharp | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | csharp | codenet-p00387-csharp | ✅ | ✅ |  |  | ✅ |  |  |
 | csharp | codenet-p00590-csharp | ✅ | ✅ |  |  | ✅ |  |  |
 | csharp | codenet-p00591-csharp | ✅ | ✅ |  |  | ✅ |  |  |
@@ -888,7 +888,7 @@ No Frontier cards have been selected yet.
 | python | ex-knapsack-python | ✅ | ✅ |  |  | ✅ |  |  |
 | python | ex-ledger-python | ✅ | ✅ |  |  | ✅ |  |  |
 | python | ex-rectangles-python | ✅ | ✅ |  |  | ✅ |  |  |
-| python | humaneval-101-python | ✅ |  |  |  |  |  |  |
+| python | humaneval-101-python | ✅ |  |  |  |  | ✅ |  |
 | python | humaneval-120-python | ✅ | ✅ |  |  | ✅ |  |  |
 | python | humaneval-126 | ✅ | ✅ |  |  | ✅ |  |  |
 | python | humaneval-128-python | ✅ | ✅ |  |  | ✅ |  |  |
@@ -1028,7 +1028,7 @@ No Frontier cards have been selected yet.
 | scala | mbpp-251-scala | ✅ | ✅ |  |  | ✅ |  |  |
 | scala | mbpp-259-scala | ✅ | ✅ |  |  | ✅ |  |  |
 | scala | mbpp-292-scala | ✅ | ✅ |  |  | ✅ |  |  |
-| scala | mbpp-293-scala | ✅ | ✅ |  |  | ✅ |  |  |
+| scala | mbpp-293-scala | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | scala | mbpp-308-scala | ✅ | ✅ |  |  | ✅ |  |  |
 | scala | mbpp-388-scala | ✅ | ✅ |  |  | ✅ |  |  |
 | scala | mbpp-414-scala | ✅ | ✅ |  |  | ✅ |  |  |
@@ -1040,7 +1040,7 @@ No Frontier cards have been selected yet.
 | scala | mbpp-606-scala | ✅ | ✅ |  |  | ✅ |  |  |
 | scala | mbpp-614-scala | ✅ | ✅ |  |  | ✅ |  |  |
 | scala | mbpp-622-scala | ✅ | ✅ |  |  | ✅ |  |  |
-| scala | mbpp-623-scala | ✅ |  |  |  | ✅ |  |  |
+| scala | mbpp-623-scala | ✅ |  |  |  | ✅ | ✅ |  |
 | scala | mbpp-644-scala | ✅ | ✅ |  |  | ✅ |  |  |
 | scala | mbpp-71-scala | ✅ | ✅ |  |  | ✅ |  |  |
 | scala | mbpp-732-scala | ✅ | ✅ |  |  | ✅ |  |  |
@@ -1122,7 +1122,7 @@ No Frontier cards have been selected yet.
 | zig | codecontests-1131-a-sea-battle-zig | ✅ | ✅ |  |  |  |  |  |
 | zig | codecontests-1167-a-telephone-number-zig | ✅ | ✅ |  |  | ✅ |  |  |
 | zig | codecontests-1236-a-stones-zig | ✅ |  |  |  |  |  |  |
-| zig | codecontests-1271-a-suits-zig | ✅ | ✅ |  |  | ✅ |  |  |
+| zig | codecontests-1271-a-suits-zig | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | zig | codecontests-1300-a-non-zero-zig | ✅ |  |  |  |  |  |  |
 | zig | codecontests-1445-b-elimination-zig | ✅ | ✅ |  |  | ✅ |  |  |
 | zig | codecontests-1475-a-odd-divisor-zig | ✅ |  |  |  |  |  |  |
