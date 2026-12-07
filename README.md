@@ -9,7 +9,7 @@ Originally built to help optimize [inky](https://github.com/robotgamedevelopers/
 | [Flash](https://github.com/robotgamedevelopers/sprint-bench/tree/stella/flash-pro-1000/flash/) | Fast, easy tasks that inky solves. |
 | [Pro](https://github.com/robotgamedevelopers/sprint-bench/tree/stella/flash-pro-1000/pro/) | Tasks that inky fails, but DeepSeek v4.1 Flash solves. |
 | [Heavy](https://github.com/robotgamedevelopers/sprint-bench/tree/stella/flash-pro-1000/heavy/) | Tasks that DeepSeek v4.1 Flash fails, but most of the other models solve. |
-| [Frontier](https://github.com/robotgamedevelopers/sprint-bench/tree/stella/flash-pro-1000/frontier/) | Tasks DeepSeek v4 Pro fails, but Fable, Astra and Carbon all solve. |
+| [Frontier](https://github.com/robotgamedevelopers/sprint-bench/tree/stella/flash-pro-1000/frontier/) | Tasks DeepSeek v4 Pro fails, but Opus, Fable, Astra, Neon and Carbon solve. |
 
 Rules: First attempt only. Medium effort unless otherwise specified.
 
