@@ -64,6 +64,9 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | c | codecontests-879-a-borya-s-diagnosis-c | ✅ |  |  |  |  |  |
 | c | codecontests-931-a-friends-meeting-c | ✅ | ✅ |  | ✅ |  |  |
 | c | codecontests-990-a-commentary-boxes-c | ✅ | ✅ |  | ✅ |  |  |
+| c | codenet-p00018-c | ✅ | ✅ |  | ✅ |  |  |
+| c | codenet-p00378-c | ✅ | ✅ |  | ✅ |  |  |
+| c | codenet-p00387-c | ✅ | ✅ |  | ✅ |  |  |
 | c | ex-baffling-birthdays-c | ✅ | ✅ |  | ✅ |  |  |
 | c | ex-binary-search-c | ✅ | ✅ |  | ✅ |  |  |
 | c | ex-binary-search-tree-c | ✅ | ✅ |  | ✅ |  |  |
@@ -223,6 +226,7 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | gdscript | ex-matrix-gdscript | ✅ |  |  |  |  |  |
 | gdscript | ex-scrabble-score-gdscript | ✅ | ✅ |  | ✅ |  |  |
 | gdscript | ex-series-gdscript | ✅ | ✅ |  | ✅ |  |  |
+| gdscript | exercism-knapsack-gdscript | ✅ | ✅ |  | ✅ |  |  |
 | gdscript | humaneval-108-gdscript | ✅ | ✅ |  | ✅ |  |  |
 | gdscript | humaneval-115-gdscript |  | ✅ |  |  |  |  |
 | gdscript | humaneval-126-gdscript | ✅ | ✅ |  | ✅ |  |  |
@@ -325,7 +329,10 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | go | humaneval-35-go | ✅ | ✅ |  | ✅ |  |  |
 | go | humaneval-42-go | ✅ | ✅ |  | ✅ |  |  |
 | go | humaneval-43-go | ✅ | ✅ |  | ✅ |  |  |
+| go | humaneval-52-go | ✅ | ✅ |  | ✅ |  |  |
+| go | humaneval-73-go | ✅ | ✅ |  | ✅ |  |  |
 | go | humaneval-82-go | ✅ | ✅ |  | ✅ |  |  |
+| go | humaneval-89-go | ✅ | ✅ |  | ✅ |  |  |
 | go | mbpp-139-go | ✅ | ✅ |  | ✅ |  |  |
 | go | mbpp-264-go | ✅ | ✅ |  | ✅ |  |  |
 | go | mbpp-292-go | ✅ | ✅ |  | ✅ |  |  |
@@ -395,6 +402,7 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | goose | mbpp-420-goose | ✅ |  |  |  |  |  |
 | goose | mbpp-432-goose | ✅ |  |  |  |  |  |
 | goose | mbpp-439-goose | ✅ |  |  |  |  |  |
+| goose | mbpp-458-goose | ✅ | ✅ |  | ✅ |  |  |
 | goose | mbpp-477-goose | ✅ | ✅ |  | ✅ |  |  |
 | goose | mbpp-557-goose | ✅ | ✅ |  | ✅ |  |  |
 | goose | mbpp-614-goose | ✅ | ✅ |  | ✅ |  |  |
@@ -490,6 +498,11 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | js | codenet-p00753-js | ✅ | ✅ |  | ✅ |  |  |
 | js | codenet-p00754-js | ✅ | ✅ |  | ✅ |  |  |
 | js | codenet-p00780-js | ✅ | ✅ |  | ✅ |  |  |
+| js | codenet-p00836-js | ✅ | ✅ |  | ✅ |  |  |
+| js | codenet-p01093-js | ✅ | ✅ |  | ✅ |  |  |
+| js | codenet-p01094-js | ✅ | ✅ |  | ✅ |  |  |
+| js | codenet-p01101-js | ✅ | ✅ |  | ✅ |  |  |
+| js | codenet-p01109-js | ✅ | ✅ |  | ✅ |  |  |
 | js | codenet-p01880-js | ✅ | ✅ |  | ✅ |  |  |
 | js | ex-basics-monitor-rush-js | ✅ |  |  |  |  |  |
 | js | ex-hamming-js | ✅ |  |  |  |  |  |
@@ -569,6 +582,7 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | kotlin | ex-hamming-kotlin | ✅ | ✅ |  | ✅ |  |  |
 | kotlin | humaneval-108-kotlin | ✅ | ✅ |  | ✅ |  |  |
 | kotlin | humaneval-117-kotlin | ✅ | ✅ |  | ✅ |  |  |
+| kotlin | humaneval-126-kotlin | ✅ | ✅ |  | ✅ |  |  |
 | kotlin | humaneval-131-kotlin | ✅ | ✅ |  | ✅ |  |  |
 | kotlin | humaneval-14-kotlin | ✅ | ✅ |  | ✅ |  |  |
 | kotlin | humaneval-140-kotlin | ✅ | ✅ |  | ✅ |  |  |
@@ -791,6 +805,7 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | python | codecontests-1527-c-sequence-pair-weight-python | ✅ | ✅ |  | ✅ |  |  |
 | python | codecontests-1538-f-interesting-function-python | ✅ | ✅ |  | ✅ |  |  |
 | python | codecontests-1619-b-squares-and-cubes-python | ✅ |  |  |  |  |  |
+| python | codecontests-264-b-good-sequences-python | ✅ | ✅ |  | ✅ |  |  |
 | python | codecontests-465-a-inc-arg-python | ✅ |  |  |  |  |  |
 | python | codecontests-610-a-pasha-and-stick-python | ✅ | ✅ |  | ✅ |  |  |
 | python | codecontests-675-c-money-transfers-python | ✅ | ✅ |  | ✅ |  |  |
@@ -1107,10 +1122,7 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | c | codecontests-1580-d-subsequence-c | ❌ |  | ✅ |  |  |  |  |
 | c | codecontests-576-e-painting-edges-c | ❌ |  | ✅ |  |  |  |  |
 | c | codecontests-865-d-buy-low-sell-high-c | ❌ |  | ✅ |  |  |  |  |
-| c | codenet-p00018-c |  |  | ✅ |  | ✅ |  |  |
 | c | codenet-p00357-c |  |  | ✅ |  | ✅ |  |  |
-| c | codenet-p00378-c |  |  | ✅ |  | ✅ |  |  |
-| c | codenet-p00387-c |  |  | ✅ |  | ✅ |  |  |
 | c | codenet-p00590-c |  |  | ✅ |  | ✅ |  |  |
 | c | codenet-p00591-c |  |  | ✅ |  | ✅ |  |  |
 | c | codenet-p00603-c |  |  | ✅ |  | ✅ |  |  |
@@ -1194,10 +1206,10 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | csharp | codecontests-1366-f-jog-around-the-graph-csharp | ❌ |  | ✅ |  | ✅ |  |  |
 | csharp | codecontests-1366-g-construct-the-string-csharp | ❌ |  |  |  | ✅ |  |  |
 | csharp | codecontests-1371-f-raging-thunder-csharp | ❌ |  | ✅ |  | ✅ |  |  |
-| csharp | codecontests-1379-f2-chess-strikes-back-hard-version-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1379-f2-chess-strikes-back-hard-version-csharp | ❌ |  | ✅ |  | ✅ |  |  |
 | csharp | codecontests-1389-c-good-string-csharp | ❌ |  | ✅ |  |  |  |  |
-| csharp | codecontests-1392-i-kevin-and-grid-csharp |  |  | ✅ |  | ✅ |  |  |
-| csharp | codecontests-1425-c-captain-of-knights-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1392-i-kevin-and-grid-csharp | ❌ |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1425-c-captain-of-knights-csharp | ❌ |  | ✅ |  | ✅ |  |  |
 | csharp | codecontests-1439-e-cheat-and-win-csharp |  |  | ✅ |  | ✅ |  |  |
 | csharp | codecontests-1453-f-even-harder-csharp | ❌ |  | ✅ |  | ✅ |  |  |
 | csharp | codecontests-1455-f-string-and-operations-csharp |  |  | ✅ |  | ✅ |  |  |
@@ -1352,7 +1364,7 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | java | codecontests-305-c-ivan-and-powers-of-two-java | ❌ |  | ✅ |  | ✅ |  |  |
 | java | codecontests-358-d-dima-and-hares-java | ❌ |  | ✅ |  | ✅ |  |  |
 | java | codecontests-374-c-inna-and-dima-java |  |  | ✅ |  | ✅ |  |  |
-| java | codecontests-382-b-number-busters-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-382-b-number-busters-java | ❌ |  | ✅ |  | ✅ |  |  |
 | java | codecontests-39-e-what-has-dirichlet-got-to-do-with-that-java |  |  | ✅ |  | ✅ |  |  |
 | java | codecontests-396-d-on-sum-of-number-of-inversions-in-permutations-java | ❌ |  | ✅ |  | ✅ |  |  |
 | java | codecontests-45-e-director-java | ❌ |  | ✅ |  | ✅ |  |  |
@@ -1393,9 +1405,6 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | js | codecontests-865-d-buy-low-sell-high-js |  |  | ✅ |  | ✅ |  |  |
 | js | codecontests-988-f-rain-and-umbrellas-js | ❌ |  | ✅ |  |  |  |  |
 | js | codenet-p00357-js | ❌ |  | ✅ |  | ✅ |  |  |
-| js | codenet-p00836-js |  |  | ✅ |  | ✅ |  |  |
-| js | codenet-p01093-js |  |  | ✅ |  | ✅ |  |  |
-| js | codenet-p01094-js |  |  | ✅ |  | ✅ |  |  |
 | js | cyclic-spectrum-identifiability-js | ❌ |  | ✅ |  |  |  |  |
 | js | humaneval-157-js |  |  | ✅ |  | ✅ |  |  |
 | js | sprint-math-matching-barrier-js | ❌ |  | ✅ |  |  |  |  |
@@ -1694,12 +1703,11 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | python | codecontests-1552-f-telepanting-python | ❌ |  | ✅ |  | ✅ |  |  |
 | python | codecontests-1575-l-longest-array-deconstruction-python | ❌ |  |  |  | ✅ |  |  |
 | python | codecontests-1582-f2-korney-korneevich-and-xor-hard-version-python | ❌ |  | ✅ |  | ✅ |  |  |
-| python | codecontests-1598-f-rbs-python |  |  | ✅ |  | ✅ |  |  |
+| python | codecontests-1598-f-rbs-python | ❌ |  | ✅ |  | ✅ |  |  |
 | python | codecontests-204-d-little-elephant-and-retro-strings-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-216-b-forming-teams-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-23-b-party-python | ❌ |  | ✅ |  |  |  |  |
 | python | codecontests-238-d-tape-programming-python | ❌ |  | ✅ |  | ✅ |  |  |
-| python | codecontests-264-b-good-sequences-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-306-c-white-black-and-white-again-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-317-d-game-with-powers-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-429-d-tricky-function-python |  |  | ✅ |  | ✅ |  |  |
