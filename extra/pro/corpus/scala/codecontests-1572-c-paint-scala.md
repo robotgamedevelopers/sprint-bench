@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codecontests-1572-c-paint-scala
+language: scala
+corpus_language: scala
+revision: 1
+base: a07c740d45d6b947ce1a5487f4e716a62d9b775d
+base_files_sha256: 26dc5e33332c3093e1f63a7c1cf8e54df3ea0d925b44312d5f2f656bfcea64ef
+cases_sha256: 969731ee2c43cdd452921342c1d3f87a8a97ffead36f56ab614339e5f8e06747
+owned: main.scala
+licence: CC-BY-4.0
+notice: extra/pro/corpus/scala/codecontests-1572-c-paint-scala.base/NOTICE.md
+---
+tier: frontier
+PATHS: main.scala
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=scala source=codecontests/1572-c-paint kind=spec-impl
+
 # Paint (Scala)
 
 ## The task
@@ -75,5 +95,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `valid split, problem 1572_C. Paint` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1572/C), via codeforces-or-description2code.); see `NOTICE.md`.
-
-[Full card](../extra/flash/corpus/scala/codecontests-1572-c-paint-scala.md) · [Starter files](../extra/flash/corpus/scala/codecontests-1572-c-paint-scala.base/)

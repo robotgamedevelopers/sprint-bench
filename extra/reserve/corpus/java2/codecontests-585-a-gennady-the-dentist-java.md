@@ -9,7 +9,7 @@ base_files_sha256: 405134fc069f965f7a6a12fc828795896cdb8e3feb0cac728b8af8f564607
 cases_sha256: 5f13e21e0bcddeb6c3df9fd370039f834e008f321357a4688823cabbf6b1514f
 owned: Main.java
 licence: CC-BY-4.0
-notice: extra/pro/corpus/java2/codecontests-585-a-gennady-the-dentist-java.base/NOTICE.md
+notice: extra/reserve/corpus/java2/codecontests-585-a-gennady-the-dentist-java.base/NOTICE.md
 ---
 tier: pro
 PATHS: Main.java

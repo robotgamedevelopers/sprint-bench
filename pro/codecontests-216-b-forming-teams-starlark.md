@@ -1,23 +1,3 @@
----
-family: corpus
-slot: codecontests-216-b-forming-teams-starlark
-language: starlark
-corpus_language: starlark
-revision: 1
-base: 19c8655f855b2195233924693762a455e94819b9
-base_files_sha256: a95dd8c61befd1ea6cbe05a228a180602205a918d04d945ee5af4881673b3092
-cases_sha256: e0a86dddb8f5b4853f623b8dc769b8617b90dd5bbd7e8b4720ffb3267734da26
-owned: main.star
-licence: CC-BY-4.0
-notice: extra/flash/corpus/starlark/codecontests-216-b-forming-teams-starlark.base/NOTICE.md
----
-tier: pro
-PATHS: main.star
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=starlark source=codecontests/216-b-forming-teams kind=spec-impl
-
 # Forming Teams (Starlark)
 
 ## The task
@@ -99,3 +79,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 216_B. Forming Teams` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/216/B), via codeforces-or-description2code.); see `NOTICE.md`.
+
+[Full card](../extra/pro/corpus/starlark/codecontests-216-b-forming-teams-starlark.md) · [Starter files](../extra/pro/corpus/starlark/codecontests-216-b-forming-teams-starlark.base/)

@@ -9,7 +9,7 @@ base_files_sha256: 6bb11856fd48b4876547cb006ca25d61f554c03ff4db4d8fc752746d0c23f
 cases_sha256: b9e92bb14477b1d607a589d9404eb247e83cd42121f81a6cf578a9e745bafd01
 owned: main.rs
 licence: CC-BY-4.0
-notice: extra/flash/corpus/rust2/codecontests-1370-e-binary-subsequence-rotation-rust.base/NOTICE.md
+notice: extra/pro/corpus/rust2/codecontests-1370-e-binary-subsequence-rotation-rust.base/NOTICE.md
 ---
 tier: heavy
 PATHS: main.rs

@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codecontests-1451-a-subtract-or-divide-goose
+language: goose2
+corpus_language: goose
+revision: 1
+base: f9e237f04a897b8c34e939a912b198005ab1db0d
+base_files_sha256: fcd2e453ead555cfc93eed798153647fe95c43bbad1aef1910550a5753226550
+cases_sha256: fec1c1c04733a14c3f6b2d7633f0ce0cc8e27210a128c6c91ef327095c7b586d
+owned: main.goose
+licence: CC-BY-4.0
+notice: extra/pro/corpus/goose2/codecontests-1451-a-subtract-or-divide-goose.base/NOTICE.md
+---
+tier: flash
+PATHS: main.goose
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=goose2 source=codecontests/1451-a-subtract-or-divide kind=spec-impl
+
 # Subtract or Divide (Goose)
 
 ## The task
@@ -81,5 +101,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 1451_A. Subtract or Divide` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1451/A), via codeforces-or-description2code.); see `NOTICE.md`.
-
-[Full card](../extra/flash/corpus/goose2/codecontests-1451-a-subtract-or-divide-goose.md) · [Starter files](../extra/flash/corpus/goose2/codecontests-1451-a-subtract-or-divide-goose.base/)

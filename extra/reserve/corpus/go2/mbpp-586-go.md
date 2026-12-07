@@ -9,7 +9,7 @@ base_files_sha256: 2beed67693d9f1be3f4532faecee93faee0ce6c5f19dfe6bae49d086e7082
 cases_sha256: e94ada845213c18c3a2f02070a9cea94cfab540c69ac619f98bed6507e2d72f8
 owned: task586.go
 licence: Apache-2.0 AND CC-BY-4.0
-notice: extra/pro/corpus/go2/mbpp-586-go.base/NOTICE.md
+notice: extra/reserve/corpus/go2/mbpp-586-go.base/NOTICE.md
 ---
 tier: flash
 PATHS: task586.go

@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-inky-v306-9aaf17c2909a",
- "digest": "8b328628dba9c5f7ed3ee292f8a735e0700ff3983dd5d22a163b2350070f200b",
- "version": "inky-v306-9aaf17c2909a",
+ "panel": "sprint-bench-panel-inky-v306-113c2dcb15d3",
+ "digest": "e02dc25b93b3b7e5ad343aee1228e6f65b5fdc94f4992ae31eb100f7d014ac15",
+ "version": "inky-v306-113c2dcb15d3",
  "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
  "cards": [
   {
@@ -1844,7 +1844,7 @@
    "base_files_sha256": "c73cd69f7407a1853f8fe06e9f513e2d63fa7c42a8793b260bc4f179664ad1be",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/cpp2/codecontests-1118-b-tanya-and-candies-cpp",
@@ -6121,7 +6121,7 @@
    "base_files_sha256": "f93b0bc73e245345dbe14d7997f6af986c9363f638f3cde27ae5c274f9c6a56e",
    "owned": "main.go",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/go2/codecontests-1459-b-move-and-turn-go",
@@ -7161,7 +7161,7 @@
    "base_files_sha256": "2beed67693d9f1be3f4532faecee93faee0ce6c5f19dfe6bae49d086e7082137",
    "owned": "task586.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/go2/mbpp-606-go",
@@ -7941,7 +7941,7 @@
    "base_files_sha256": "fcd2e453ead555cfc93eed798153647fe95c43bbad1aef1910550a5753226550",
    "owned": "main.goose",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/goose2/codecontests-1458-d-flip-and-reverse-goose",
@@ -8734,7 +8734,7 @@
    "base_files_sha256": "90d66ed0918b747cbbafe63b5be1e0362b31f8066c7147b88d9b36a92a3c3820",
    "owned": "solution.goose",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/goose2/mbpp-737-goose",
@@ -9189,7 +9189,7 @@
    "base_files_sha256": "0d4dbf6c3f8e5ffeb4338da451d00881e0acfcf6f2670c0347eac65fa07b7d0b",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/java2/codecontests-1525-a-potion-making-java",
@@ -9904,7 +9904,7 @@
    "base_files_sha256": "405134fc069f965f7a6a12fc828795896cdb8e3feb0cac728b8af8f564607785",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/java2/codecontests-599-b-spongebob-and-joke-java",
@@ -10762,7 +10762,7 @@
    "base_files_sha256": "a885f5d5fee20f02ca67a54956db568464bbc932bb582d01647f75780bc8d1b3",
    "owned": "main.js",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/js2/codecontests-264-b-good-sequences-js",
@@ -11451,7 +11451,7 @@
    "base_files_sha256": "7a129a51eff674bf3140d3754256a7fd7a8970edb99e092a516db362cee22bc2",
    "owned": "solution.js",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/js2/mbpp-103-js",
@@ -21591,7 +21591,7 @@
    "base_files_sha256": "6bb11856fd48b4876547cb006ca25d61f554c03ff4db4d8fc752746d0c23f1ea",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/rust2/codecontests-1371-f-raging-thunder-rust",
@@ -22267,7 +22267,7 @@
    "base_files_sha256": "73434185025c2d8c145336f095765d981bbdde798bd1857b01d880af276b2265",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/rust2/codenet-p02004-rust",
@@ -23125,7 +23125,7 @@
    "base_files_sha256": "26dc5e33332c3093e1f63a7c1cf8e54df3ea0d925b44312d5f2f656bfcea64ef",
    "owned": "main.scala",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/scala/codecontests-1575-c-cyclic-sum-scala",
@@ -23788,7 +23788,7 @@
    "base_files_sha256": "d4fc956d2bf33f9613ac725524457edc11bfeb5882c3e94069d4adb4b0160b9d",
    "owned": "Solution.scala",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/scala/mbpp-614-scala",
@@ -24477,7 +24477,7 @@
    "base_files_sha256": "a95dd8c61befd1ea6cbe05a228a180602205a918d04d945ee5af4881673b3092",
    "owned": "main.star",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/starlark/codecontests-23-b-party-starlark",
@@ -25049,7 +25049,7 @@
    "base_files_sha256": "89af741a118a35cdd5b34c684ea69ce8f92ebed9f7daa03116a1d2422a889ff1",
    "owned": "solution.star",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/starlark/mbpp-103-starlark",
@@ -28835,7 +28835,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-inky-v306-a815565b1244",
-  "digest": "f9b7bb5232dec51084a34bfecf903083131a316672c25eb419e3c7a05e4a7b3f"
+  "panel": "sprint-bench-panel-inky-v306-9aaf17c2909a",
+  "digest": "8b328628dba9c5f7ed3ee292f8a735e0700ff3983dd5d22a163b2350070f200b"
  }
 }

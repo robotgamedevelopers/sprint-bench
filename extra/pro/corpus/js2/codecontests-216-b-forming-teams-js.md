@@ -9,7 +9,7 @@ base_files_sha256: a885f5d5fee20f02ca67a54956db568464bbc932bb582d01647f75780bc8d
 cases_sha256: 81cf5f1066ce93fb687e372f3a7b4fdee9089829f3472cbd638929e340687d32
 owned: main.js
 licence: CC-BY-4.0
-notice: extra/flash/corpus/js2/codecontests-216-b-forming-teams-js.base/NOTICE.md
+notice: extra/pro/corpus/js2/codecontests-216-b-forming-teams-js.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.js

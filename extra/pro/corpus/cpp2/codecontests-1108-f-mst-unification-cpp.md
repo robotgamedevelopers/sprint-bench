@@ -9,7 +9,7 @@ base_files_sha256: c73cd69f7407a1853f8fe06e9f513e2d63fa7c42a8793b260bc4f179664ad
 cases_sha256: ec7fbdc24c14da3e9bcbedb71e8587a63856005bd665dd1622797a4bc3586f53
 owned: main.cpp
 licence: CC-BY-4.0
-notice: extra/flash/corpus/cpp2/codecontests-1108-f-mst-unification-cpp.base/NOTICE.md
+notice: extra/pro/corpus/cpp2/codecontests-1108-f-mst-unification-cpp.base/NOTICE.md
 ---
 tier: heavy
 PATHS: main.cpp

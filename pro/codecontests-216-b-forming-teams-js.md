@@ -1,4 +1,4 @@
-# Forming Teams (Starlark)
+# Forming Teams (JavaScript)
 
 ## The task
 
@@ -65,7 +65,7 @@ Output
 
 ## Interface
 
-Write the whole program in `main.star` (Starlark (go.starlark.net, pinned), standard library only). It reads the input from standard input and writes the answer to standard output.
+Write the whole program in `main.js` (JavaScript (Node 26, CommonJS, no packages), standard library only). It reads the input from standard input and writes the answer to standard output.
 The output is compared as whitespace-separated tokens.
 The source's time limit is 2000 ms per test (C speed); the check allows more and reports an overrun as a timeout. Use an algorithm that fits the limits in the statement.
 Exit with status 0. Print nothing but the answer.
@@ -80,4 +80,4 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 
 Adapted from deepmind/code_contests `train split, problem 216_B. Forming Teams` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/216/B), via codeforces-or-description2code.); see `NOTICE.md`.
 
-[Full card](../extra/flash/corpus/starlark/codecontests-216-b-forming-teams-starlark.md) · [Starter files](../extra/flash/corpus/starlark/codecontests-216-b-forming-teams-starlark.base/)
+[Full card](../extra/pro/corpus/js2/codecontests-216-b-forming-teams-js.md) · [Starter files](../extra/pro/corpus/js2/codecontests-216-b-forming-teams-js.base/)

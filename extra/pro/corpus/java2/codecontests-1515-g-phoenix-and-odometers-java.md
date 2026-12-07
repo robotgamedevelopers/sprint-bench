@@ -9,7 +9,7 @@ base_files_sha256: 0d4dbf6c3f8e5ffeb4338da451d00881e0acfcf6f2670c0347eac65fa07b7
 cases_sha256: 1982c4ef0d4d1527567a234f6aeef5bf89f80533dc3f36faf681419b9346df2f
 owned: Main.java
 licence: CC-BY-4.0
-notice: extra/flash/corpus/java2/codecontests-1515-g-phoenix-and-odometers-java.base/NOTICE.md
+notice: extra/pro/corpus/java2/codecontests-1515-g-phoenix-and-odometers-java.base/NOTICE.md
 ---
 tier: frontier
 PATHS: Main.java

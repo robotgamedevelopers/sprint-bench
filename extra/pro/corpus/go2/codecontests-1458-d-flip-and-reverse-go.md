@@ -9,7 +9,7 @@ base_files_sha256: f93b0bc73e245345dbe14d7997f6af986c9363f638f3cde27ae5c274f9c6a
 cases_sha256: 0e49f6c00320b6d3e8656446901f1e6e938bc8c5b9756d5d21602db6358a93a8
 owned: main.go
 licence: CC-BY-4.0
-notice: extra/flash/corpus/go2/codecontests-1458-d-flip-and-reverse-go.base/NOTICE.md
+notice: extra/pro/corpus/go2/codecontests-1458-d-flip-and-reverse-go.base/NOTICE.md
 ---
 tier: frontier
 PATHS: main.go

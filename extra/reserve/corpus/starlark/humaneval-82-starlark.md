@@ -9,7 +9,7 @@ base_files_sha256: 89af741a118a35cdd5b34c684ea69ce8f92ebed9f7daa03116a1d2422a889
 cases_sha256: d57698840e3455939ba1cf82b19303b38b46b2e23add02a9147f7ed4111d94d0
 owned: solution.star
 licence: Apache-2.0 AND MIT
-notice: extra/pro/corpus/starlark/humaneval-82-starlark.base/NOTICE.md
+notice: extra/reserve/corpus/starlark/humaneval-82-starlark.base/NOTICE.md
 ---
 tier: flash
 PATHS: solution.star

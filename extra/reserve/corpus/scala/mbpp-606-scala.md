@@ -9,7 +9,7 @@ base_files_sha256: d4fc956d2bf33f9613ac725524457edc11bfeb5882c3e94069d4adb4b0160
 cases_sha256: c63cd6f709f6ffca394e85058f5f9a46a95bb2d8cdc9de75974de0336b419631
 owned: Solution.scala
 licence: Apache-2.0 AND CC-BY-4.0
-notice: extra/pro/corpus/scala/mbpp-606-scala.base/NOTICE.md
+notice: extra/reserve/corpus/scala/mbpp-606-scala.base/NOTICE.md
 ---
 tier: flash
 PATHS: Solution.scala

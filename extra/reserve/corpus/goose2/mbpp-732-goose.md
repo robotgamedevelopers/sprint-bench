@@ -9,7 +9,7 @@ base_files_sha256: 90d66ed0918b747cbbafe63b5be1e0362b31f8066c7147b88d9b36a92a3c3
 cases_sha256: 246fbbadca087f0e299f062614e75dbc724567f9c3d14fb012bf8d11b70afbc0
 owned: solution.goose
 licence: Apache-2.0 AND CC-BY-4.0
-notice: extra/pro/corpus/goose2/mbpp-732-goose.base/NOTICE.md
+notice: extra/reserve/corpus/goose2/mbpp-732-goose.base/NOTICE.md
 ---
 tier: flash
 PATHS: solution.goose
