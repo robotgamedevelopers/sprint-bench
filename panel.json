@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-inky-v306-3d705e27b7d3",
- "digest": "64134aba44a23fb4d9dfd194396afff4966f6938bf0a8753a412931939efe74c",
- "version": "inky-v306-3d705e27b7d3",
+ "panel": "sprint-bench-panel-inky-v306-fdc15ddc01cc",
+ "digest": "373f9dcfad7fe68f4be440d783a4648ed4c15644ca81704d3f124db974e050f7",
+ "version": "inky-v306-fdc15ddc01cc",
  "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
  "cards": [
   {
@@ -2273,7 +2273,7 @@
    "base_files_sha256": "645b6ce34b2c972a65725ebba1215fac21c9b59db742a9066f0fd2acc6ece731",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/cpp2/codecontests-1257-d-yet-another-monster-killing-problem-cpp",
@@ -7174,7 +7174,7 @@
    "base_files_sha256": "fc360d97b85a1828f35e1135a0f0ab6abeb5c3fa1fdf921866b058a9eff09fbe",
    "owned": "main.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/codenet-p01946-go",
@@ -7187,7 +7187,7 @@
    "base_files_sha256": "60a66838534056ea039d8c0b759121b57b07ca3b78b9fb5a244221129b2ea924",
    "owned": "main.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/codenet-p02260-go",
@@ -11698,7 +11698,7 @@
    "base_files_sha256": "7dfa92875e63e8a44cb3eda4587cfa22b32a5e1e4011d0d86a635b8d8f267c26",
    "owned": "main.js",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/js2/codenet-p00357-js",
@@ -30512,7 +30512,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-inky-v306-014a3e116337",
-  "digest": "6b3f28fb3ef574f3b8f0d20d04ceacd051743e1e1597e84da5ddd1cdbadba30f"
+  "panel": "sprint-bench-panel-inky-v306-3d705e27b7d3",
+  "digest": "64134aba44a23fb4d9dfd194396afff4966f6938bf0a8753a412931939efe74c"
  }
 }

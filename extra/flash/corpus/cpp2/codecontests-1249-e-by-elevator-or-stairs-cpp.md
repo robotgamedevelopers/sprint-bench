@@ -9,7 +9,7 @@ base_files_sha256: 645b6ce34b2c972a65725ebba1215fac21c9b59db742a9066f0fd2acc6ece
 cases_sha256: 4e96ccbd265e359fc9054bd63f906d6c75309e061b5aac6d8d5ca01cd1ce8740
 owned: main.cpp
 licence: CC-BY-4.0
-notice: extra/pro/corpus/cpp2/codecontests-1249-e-by-elevator-or-stairs-cpp.base/NOTICE.md
+notice: extra/flash/corpus/cpp2/codecontests-1249-e-by-elevator-or-stairs-cpp.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.cpp

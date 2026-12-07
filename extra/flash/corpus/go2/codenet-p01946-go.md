@@ -9,7 +9,7 @@ base_files_sha256: 60a66838534056ea039d8c0b759121b57b07ca3b78b9fb5a244221129b2ea
 cases_sha256: 019877cbd96236721808eed3c324de1f7a3909a58617f3b0dc9bf36f05631e94
 owned: main.go
 licence: CDLA-Permissive-2.0
-notice: extra/pro/corpus/go2/codenet-p01946-go.base/NOTICE.md
+notice: extra/flash/corpus/go2/codenet-p01946-go.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.go
