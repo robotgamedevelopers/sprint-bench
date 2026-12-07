@@ -182,14 +182,14 @@ No Frontier cards have been selected yet.
 | c | codecontests-677-a-vanya-and-fence-c | ✅ |  |  |  |  |  |  |
 | c | codecontests-681-a-a-good-contest-c | ✅ |  |  |  |  |  |  |
 | c | codecontests-686-a-free-ice-cream-c | ✅ |  |  |  |  |  |  |
-| c | codecontests-735-a-ostap-and-grasshopper-c | ✅ |  |  |  |  | ✅ |  |
+| c | codecontests-735-a-ostap-and-grasshopper-c | ✅ |  |  |  |  | ✅ | ✅ |
 | c | codecontests-876-a-trip-for-meal-c | ✅ |  |  |  |  |  |  |
 | c | codecontests-879-a-borya-s-diagnosis-c | ✅ |  |  |  |  |  |  |
 | c | codenet-p00018-c | ✅ | ✅ |  |  | ✅ |  |  |
 | c | codenet-p00357-c | ✅ | ✅ |  |  | ✅ |  |  |
 | c | codenet-p00378-c | ✅ | ✅ |  |  | ✅ |  |  |
 | c | codenet-p00387-c | ✅ | ✅ |  |  | ✅ |  |  |
-| c | codenet-p00590-c | ✅ | ✅ |  |  | ✅ |  |  |
+| c | codenet-p00590-c | ✅ | ✅ |  |  | ✅ |  | ✅ |
 | c | codenet-p00591-c | ✅ | ✅ |  |  | ✅ |  |  |
 | c | codenet-p00603-c | ✅ | ✅ |  |  | ✅ |  |  |
 | c | codenet-p00637-c | ✅ | ✅ |  |  | ✅ |  |  |
@@ -510,7 +510,7 @@ No Frontier cards have been selected yet.
 | goose | mbpp-732-goose | ✅ | ✅ |  |  | ✅ |  |  |
 | goose | mbpp-737-goose | ✅ | ✅ |  |  | ✅ |  |  |
 | goose | mbpp-754-goose | ✅ | ✅ |  |  | ✅ |  |  |
-| goose | mbpp-770-goose | ✅ | ✅ |  |  | ✅ |  |  |
+| goose | mbpp-770-goose | ✅ | ✅ |  |  | ✅ |  | ✅ |
 | goose | mbpp-782-goose | ✅ | ✅ |  |  | ✅ |  |  |
 | goose | mbpp-787-goose | ✅ | ✅ |  |  | ✅ |  |  |
 | goose | mbpp-803-goose | ✅ | ✅ |  |  | ✅ |  |  |
@@ -871,7 +871,7 @@ No Frontier cards have been selected yet.
 | odin | mbpp-606-odin | ✅ | ✅ |  |  | ✅ |  |  |
 | python | codecontests-1096-f-inversion-expectation-python | ✅ | ✅ |  |  | ✅ |  |  |
 | python | codecontests-1185-g1-playlist-for-polycarp-easy-version-python | ✅ | ✅ |  |  | ✅ |  |  |
-| python | codecontests-1433-g-reducing-delivery-cost-python | ✅ | ✅ |  |  | ✅ |  |  |
+| python | codecontests-1433-g-reducing-delivery-cost-python | ✅ | ✅ |  |  | ✅ |  | ✅ |
 | python | codecontests-1455-e-four-points-python | ✅ | ✅ |  |  | ✅ |  |  |
 | python | codecontests-1458-a-row-gcd-python | ✅ | ✅ |  |  | ✅ |  |  |
 | python | codecontests-1527-c-sequence-pair-weight-python | ✅ | ✅ |  |  | ✅ |  |  |
@@ -929,7 +929,7 @@ No Frontier cards have been selected yet.
 | python | mbpp-732-python | ✅ |  |  |  |  |  |  |
 | python | mbpp-753-python | ✅ |  |  |  |  |  |  |
 | python | mbpp-759-python | ✅ |  |  |  |  |  |  |
-| python | mbpp-769-python | ✅ |  |  |  | ✅ | ✅ |  |
+| python | mbpp-769-python | ✅ |  |  |  | ✅ | ✅ | ✅ |
 | python | mbpp-770-python | ✅ |  |  |  | ✅ |  |  |
 | python | mbpp-788-python | ✅ |  |  |  | ✅ |  |  |
 | rust | codecontests-1047-b-cover-points-rust | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |
