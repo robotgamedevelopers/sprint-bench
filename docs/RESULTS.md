@@ -13,7 +13,7 @@ Failed includes card timeouts. Not Attempted includes every card without a recor
 | DeepSeek v4.1 Flash | 788 | 0 | 212 |
 | Hydrogen | 767 | 0 | 233 |
 | Grok | 645 | 59 | 296 |
-| Spark | 82 | 2 | 916 |
+| Muse Spark 1.3 | 82 | 2 | 916 |
 | Terra 6.1 | 63 | 1 | 936 |
 | Haiku | 0 | 0 | 1000 |
 | Sonnet | 0 | 0 | 1000 |
@@ -28,7 +28,7 @@ Failed includes card timeouts. Not Attempted includes every card without a recor
 | Grok | 90 | 2 | 8 |
 | DeepSeek v4.0 Pro | 77 | 6 | 17 |
 | Luna 6.0 | 30 | 64 | 6 |
-| Spark | 20 | 0 | 80 |
+| Muse Spark 1.3 | 20 | 0 | 80 |
 | Terra 6.1 | 12 | 5 | 83 |
 | Sol 6.2 | 2 | 0 | 98 |
 | Haiku | 0 | 0 | 100 |
@@ -52,7 +52,7 @@ Failed includes card timeouts. Not Attempted includes every card without a recor
 | Haiku | 0 | 0 | 20 |
 | Opus 5.5 | 0 | 0 | 20 |
 | Sonnet | 0 | 0 | 20 |
-| Spark | 0 | 0 | 20 |
+| Muse Spark 1.3 | 0 | 0 | 20 |
 
 ## Frontier
 
