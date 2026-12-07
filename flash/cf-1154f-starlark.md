@@ -1,23 +1,3 @@
----
-family: corpus
-slot: cf-1154f-starlark
-language: starlark
-corpus_language: starlark
-revision: 1
-base: a444d44af45f2daccabd999b3c9ef424d34b21c0
-base_files_sha256: a78c1173acaf894909a505cfe7bef175c54ea3ca377f02362b6059be6121dc7f
-cases_sha256: 58890ab829e56a14a165546db8c924774a2ac7c8669fde5b866b3fd16c2096ce
-owned: solution.star
-licence: AGPL-3.0-or-later
-notice: extra/pro/corpus/starlark/cf-1154f-starlark.base/NOTICE.md
----
-tier: heavy
-PATHS: solution.star
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=starlark source=codeforces/1154F kind=spec-impl
-
 # Shovels Shop (Starlark)
 
 ## The task
@@ -43,3 +23,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Algorithmic source: Codeforces 1154F, https://codeforces.com/problemset/problem/1154/F (published problem rating 2100).
+
+[Full card](../extra/flash/corpus/starlark/cf-1154f-starlark.md) · [Starter files](../extra/flash/corpus/starlark/cf-1154f-starlark.base/)

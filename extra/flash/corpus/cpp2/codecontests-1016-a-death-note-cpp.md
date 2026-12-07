@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codecontests-1016-a-death-note-cpp
+language: cpp2
+corpus_language: cpp
+revision: 1
+base: 4e9010753bd4d7911880d38b804a23aeee46b57b
+base_files_sha256: cc2f754a7a1075b28313d121a70df58b0f0aef560a4041e9983444ef82156f1d
+cases_sha256: c9dfe5cfe421d5769925fa447a0683704d6a5610395879ae2a603bd75ee92c71
+owned: main.cpp
+licence: CC-BY-4.0
+notice: extra/flash/corpus/cpp2/codecontests-1016-a-death-note-cpp.base/NOTICE.md
+---
+tier: flash
+PATHS: main.cpp
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=cpp2 source=codecontests/1016-a-death-note kind=spec-impl
+
 # Death Note (C++)
 
 ## The task
@@ -72,5 +92,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 1016_A. Death Note` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1016/A), via codeforces-or-description2code.); see `NOTICE.md`.
-
-[Full card](../extra/pro/corpus/cpp2/codecontests-1016-a-death-note-cpp.md) · [Starter files](../extra/pro/corpus/cpp2/codecontests-1016-a-death-note-cpp.base/)

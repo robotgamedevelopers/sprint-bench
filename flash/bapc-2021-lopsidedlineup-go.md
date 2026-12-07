@@ -51,4 +51,4 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 
 Adapted from BAPC `lopsidedlineup` at `sha256:b888c` (CC-BY-SA-4.0, "Lopsided Lineup" by Jorke de Vlas, BAPC 2021; rights holder: Jorke de Vlas; licence CC-BY-SA-4.0 (problem.yaml license: 'cc by-sa')); see `NOTICE.md`.
 
-[Full card](../extra/pro/corpus/go2/bapc-2021-lopsidedlineup-go.md) · [Starter files](../extra/pro/corpus/go2/bapc-2021-lopsidedlineup-go.base/)
+[Full card](../extra/flash/corpus/go2/bapc-2021-lopsidedlineup-go.md) · [Starter files](../extra/flash/corpus/go2/bapc-2021-lopsidedlineup-go.base/)
