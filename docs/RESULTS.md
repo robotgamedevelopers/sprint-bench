@@ -10,10 +10,10 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | c | codecontests-1047-b-cover-points-c | ✅ | ✅ | ✅ |  |  |  |
 | c | codecontests-1107-b-digital-root-c | ✅ | ✅ | ✅ |  |  |  |
-| c | codecontests-1300-a-non-zero-c | ✅ |  | ✅ |  |  |  |
+| c | codecontests-1300-a-non-zero-c | ✅ | ✅ | ✅ |  |  |  |
 | c | codecontests-1335-a-candies-and-two-sisters-c | ✅ | ✅ | ✅ |  |  |  |
 | c | codecontests-1370-e-binary-subsequence-rotation-c |  |  | ✅ |  |  |  |
-| c | codecontests-1392-a-omkar-and-password-c | ✅ |  | ✅ |  |  |  |
+| c | codecontests-1392-a-omkar-and-password-c | ✅ | ✅ | ✅ |  |  |  |
 | c | codecontests-1433-g-reducing-delivery-cost-c | ❌ |  | ✅ |  |  |  |
 | c | codecontests-1455-a-strange-functions-c |  |  | ✅ |  |  |  |
 | c | codecontests-1458-a-row-gcd-c |  |  | ✅ |  |  |  |
@@ -66,7 +66,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | cpp | codecontests-1037-b-reach-median-cpp | ✅ | ✅ | ✅ |  |  |  |
 | cpp | codecontests-1047-b-cover-points-cpp | ✅ | ✅ | ✅ |  |  |  |
 | cpp | codecontests-1054-a-elevator-or-stairs-cpp | ✅ | ✅ | ✅ |  |  |  |
-| cpp | codecontests-1057-b-ddos-cpp | ✅ |  | ✅ |  |  |  |
+| cpp | codecontests-1057-b-ddos-cpp | ✅ | ✅ | ✅ |  |  |  |
 | cpp | codecontests-1070-d-garbage-disposal-cpp | ❌ |  | ✅ |  |  |  |
 | cpp | codecontests-1107-b-digital-root-cpp | ✅ |  | ✅ |  |  |  |
 | cpp | codecontests-1108-f-mst-unification-cpp |  |  | ✅ |  |  |  |
@@ -323,7 +323,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | java | codecontests-1097-a-gennady-and-a-card-game-java | ✅ | ✅ | ✅ |  |  |  |
 | java | codecontests-1263-e-editor-java |  |  | ✅ |  |  |  |
 | java | codecontests-13-e-holes-java |  |  | ✅ |  |  |  |
-| java | codecontests-131-a-caps-lock-java | ✅ |  | ✅ |  |  |  |
+| java | codecontests-131-a-caps-lock-java | ✅ | ✅ | ✅ |  |  |  |
 | java | codecontests-1389-c-good-string-java | ✅ |  | ✅ |  |  |  |
 | java | codecontests-1486-e-paired-payment-java |  |  | ✅ |  |  |  |
 | java | codecontests-1515-g-phoenix-and-odometers-java |  |  | ✅ |  |  |  |
@@ -372,7 +372,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | java | sprint-original-orientation-prefix-java |  |  | ✅ |  |  |  |
 | java | stella-bottleneck-shipment-java |  |  | ✅ |  |  |  |
 | js | codecontests-1370-e-binary-subsequence-rotation-js |  |  | ✅ |  |  |  |
-| js | codecontests-1458-a-row-gcd-js | ✅ |  | ✅ |  |  |  |
+| js | codecontests-1458-a-row-gcd-js | ✅ | ✅ | ✅ |  |  |  |
 | js | codecontests-1458-d-flip-and-reverse-js | ❌ |  | ✅ |  |  |  |
 | js | codecontests-216-b-forming-teams-js |  |  | ✅ |  |  |  |
 | js | codecontests-578-d-lcs-again-js |  |  | ✅ |  |  |  |
@@ -417,7 +417,6 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | js | sprint-original-coupled-lift-js |  |  | ✅ |  |  |  |
 | js | sprint-original-orientation-prefix-js |  |  | ✅ |  |  |  |
 | js | stella-bottleneck-shipment-js |  |  | ✅ |  |  |  |
-| kotlin | codecontests-1131-a-sea-battle-kotlin | ✅ |  | ✅ |  |  |  |
 | kotlin | codecontests-1263-e-editor-kotlin |  |  | ✅ |  |  |  |
 | kotlin | codecontests-13-e-holes-kotlin |  |  | ✅ |  |  |  |
 | kotlin | codecontests-1389-c-good-string-kotlin |  |  | ✅ |  |  |  |
@@ -470,7 +469,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | lobster | codecontests-1091-a-new-year-and-the-christmas-ornament-lobster | ✅ | ✅ | ✅ |  |  |  |
 | lobster | codecontests-1114-a-got-any-grapes-lobster |  | ✅ | ✅ |  |  |  |
 | lobster | codecontests-112-a-petya-and-strings-lobster | ✅ | ✅ | ✅ |  |  |  |
-| lobster | codecontests-1167-a-telephone-number-lobster | ✅ |  | ✅ |  |  |  |
+| lobster | codecontests-1167-a-telephone-number-lobster | ✅ | ✅ | ✅ |  |  |  |
 | lobster | codecontests-1221-g-graph-and-numbers-lobster |  |  | ✅ |  |  |  |
 | lobster | codecontests-1263-e-editor-lobster | ❌ |  | ✅ |  |  |  |
 | lobster | codecontests-1328-a-divisibility-problem-lobster | ✅ |  | ✅ |  |  |  |
@@ -522,7 +521,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | lua | codecontests-1091-a-new-year-and-the-christmas-ornament-lua | ✅ | ✅ | ✅ |  |  |  |
 | lua | codecontests-1114-a-got-any-grapes-lua | ✅ | ✅ | ✅ |  |  |  |
 | lua | codecontests-112-a-petya-and-strings-lua | ✅ | ✅ | ✅ |  |  |  |
-| lua | codecontests-1167-a-telephone-number-lua | ✅ |  | ✅ |  |  |  |
+| lua | codecontests-1167-a-telephone-number-lua | ✅ | ✅ | ✅ |  |  |  |
 | lua | codecontests-1202-f-you-are-given-some-letters-lua |  |  | ✅ |  |  |  |
 | lua | codecontests-1216-f-wi-fi-lua | ❌ |  | ✅ |  |  |  |
 | lua | codecontests-1221-g-graph-and-numbers-lua | ❌ |  | ✅ |  |  |  |
@@ -576,7 +575,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | lua | stella-bottleneck-shipment-lua |  |  | ✅ |  |  |  |
 | moo | codecontests-112-a-petya-and-strings-moo | ✅ | ✅ | ✅ |  |  |  |
 | moo | codecontests-1131-a-sea-battle-moo | ✅ |  | ✅ |  |  |  |
-| moo | codecontests-1167-a-telephone-number-moo | ✅ |  | ✅ |  |  |  |
+| moo | codecontests-1167-a-telephone-number-moo | ✅ | ✅ | ✅ |  |  |  |
 | moo | codecontests-1216-f-wi-fi-moo |  |  | ✅ |  |  |  |
 | moo | codecontests-1221-g-graph-and-numbers-moo |  |  | ✅ |  |  |  |
 | moo | codecontests-1263-e-editor-moo | ❌ |  | ✅ |  |  |  |
@@ -630,8 +629,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | moo | stella-bottleneck-shipment-moo |  |  | ✅ |  |  |  |
 | odin | codecontests-1091-a-new-year-and-the-christmas-ornament-odin | ✅ | ✅ | ✅ |  |  |  |
 | odin | codecontests-1114-a-got-any-grapes-odin | ✅ | ✅ | ✅ |  |  |  |
-| odin | codecontests-1131-a-sea-battle-odin | ✅ |  | ✅ |  |  |  |
-| odin | codecontests-1167-a-telephone-number-odin | ✅ |  | ✅ |  |  |  |
+| odin | codecontests-1167-a-telephone-number-odin | ✅ | ✅ | ✅ |  |  |  |
 | odin | codecontests-1202-f-you-are-given-some-letters-odin |  |  | ✅ |  |  |  |
 | odin | codecontests-1216-f-wi-fi-odin |  |  | ✅ |  |  |  |
 | odin | codecontests-1263-e-editor-odin |  |  | ✅ |  |  |  |
@@ -684,7 +682,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | odin | sprint-original-orientation-prefix-odin |  |  | ✅ |  |  |  |
 | odin | stella-bottleneck-shipment-odin |  |  | ✅ |  |  |  |
 | python | codecontests-1370-e-binary-subsequence-rotation-python |  |  | ✅ |  |  |  |
-| python | codecontests-1458-a-row-gcd-python | ✅ |  | ✅ |  |  |  |
+| python | codecontests-1458-a-row-gcd-python | ✅ | ✅ | ✅ |  |  |  |
 | python | codecontests-1458-d-flip-and-reverse-python | ❌ |  | ✅ |  |  |  |
 | python | codecontests-1515-g-phoenix-and-odometers-python |  |  | ✅ |  |  |  |
 | python | codecontests-23-b-party-python |  |  | ✅ |  |  |  |
@@ -737,8 +735,8 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | rust | codecontests-1107-b-digital-root-rust | ✅ | ✅ | ✅ |  |  |  |
 | rust | codecontests-1131-a-sea-battle-rust | ✅ |  | ✅ |  |  |  |
 | rust | codecontests-1300-a-non-zero-rust | ✅ | ✅ | ✅ |  |  |  |
-| rust | codecontests-1328-a-divisibility-problem-rust | ✅ |  | ✅ |  |  |  |
-| rust | codecontests-1335-a-candies-and-two-sisters-rust | ✅ |  | ✅ |  |  |  |
+| rust | codecontests-1328-a-divisibility-problem-rust | ✅ | ✅ | ✅ |  |  |  |
+| rust | codecontests-1335-a-candies-and-two-sisters-rust | ✅ | ✅ | ✅ |  |  |  |
 | rust | codecontests-1353-f-decreasing-heights-rust |  |  | ✅ |  |  |  |
 | rust | codecontests-1370-e-binary-subsequence-rotation-rust |  |  | ✅ |  |  |  |
 | rust | codecontests-1392-a-omkar-and-password-rust |  |  | ✅ |  |  |  |
@@ -890,7 +888,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | zig | codecontests-1054-a-elevator-or-stairs-zig | ✅ | ✅ | ✅ |  |  |  |
 | zig | codecontests-1091-a-new-year-and-the-christmas-ornament-zig | ✅ | ✅ | ✅ |  |  |  |
 | zig | codecontests-112-a-petya-and-strings-zig |  | ✅ | ✅ |  |  |  |
-| zig | codecontests-1167-a-telephone-number-zig | ✅ |  | ✅ |  |  |  |
+| zig | codecontests-1167-a-telephone-number-zig | ✅ | ✅ | ✅ |  |  |  |
 | zig | codecontests-1216-f-wi-fi-zig |  |  | ✅ |  |  |  |
 | zig | codecontests-1263-e-editor-zig | ❌ |  | ✅ |  |  |  |
 | zig | codecontests-1271-a-suits-zig |  |  | ✅ |  |  |  |
@@ -1398,6 +1396,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | kotlin | codecontests-1108-f-mst-unification-kotlin |  |  |  | ✅ |  | ✅ |  |  |
 | kotlin | codecontests-1119-f-niyaz-and-small-degrees-kotlin |  |  |  | ✅ |  | ✅ |  |  |
 | kotlin | codecontests-1129-d-isolation-kotlin |  |  |  | ✅ |  |  |  |  |
+| kotlin | codecontests-1131-a-sea-battle-kotlin | ✅ | ❌ |  | ✅ |  |  |  |  |
 | kotlin | codecontests-1137-e-train-car-selection-kotlin |  |  |  | ✅ |  | ✅ |  |  |
 | kotlin | codecontests-1142-d-foreigner-kotlin |  |  |  | ✅ |  | ✅ |  |  |
 | kotlin | codecontests-1149-b-three-religions-kotlin |  |  |  | ✅ |  |  |  |  |
@@ -1442,7 +1441,6 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | kotlin | humaneval-52-kotlin |  |  |  | ✅ |  | ✅ |  |  |
 | kotlin | humaneval-82-kotlin |  |  |  | ✅ |  | ✅ |  |  |
 | kotlin | mbpp-139-kotlin |  |  |  | ✅ |  | ✅ |  |  |
-| kotlin | mbpp-292-kotlin |  |  |  | ✅ |  | ✅ |  |  |
 | lobster | codecontests-1010-e-store-lobster |  |  |  | ✅ |  | ✅ |  |  |
 | lobster | codecontests-1019-e-raining-season-lobster |  |  |  | ✅ |  | ✅ |  |  |
 | lobster | codecontests-1023-g-pisces-lobster |  |  |  |  |  | ✅ |  |  |
@@ -1607,6 +1605,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | odin | codecontests-1103-d-professional-layer-odin |  |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1119-f-niyaz-and-small-degrees-odin |  |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1129-d-isolation-odin |  |  |  | ✅ |  | ✅ |  |  |
+| odin | codecontests-1131-a-sea-battle-odin | ✅ | ❌ |  | ✅ |  |  |  |  |
 | odin | codecontests-1137-e-train-car-selection-odin |  |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1142-d-foreigner-odin |  |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1149-b-three-religions-odin |  |  |  | ✅ |  |  |  |  |
@@ -1647,7 +1646,6 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | odin | codecontests-1575-c-cyclic-sum-odin |  |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1586-i-omkar-and-mosaic-odin |  |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-1608-e-the-cells-on-the-paper-odin |  |  |  | ✅ |  | ✅ |  |  |
-| odin | codecontests-191-d-metro-scheme-odin |  |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-407-d-largest-submatrix-3-odin |  |  |  | ✅ |  | ✅ |  |  |
 | odin | codecontests-794-e-choosing-carrot-odin |  |  |  | ✅ |  | ✅ |  |  |
 | python | cf-1154f-python |  |  |  | ✅ |  |  |  |  |
