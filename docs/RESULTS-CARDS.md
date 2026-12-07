@@ -20,8 +20,8 @@ No Frontier cards have been selected yet.
 | cpp | bapc-2020-c-cpp | ❌ | ❌ |  |  | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ |
 | cpp | codecontests-1260-d-a-game-with-traps-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |
 | csharp | codecontests-1056-h-detect-robots-csharp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |
-| goose | codecontests-1019-e-raining-season-goose | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  | ✅ |  | ✅ |
-| lobster | codecontests-1054-h-epic-convolution-lobster | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  |
+| goose | codecontests-1019-e-raining-season-goose | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
+| lobster | codecontests-1054-h-epic-convolution-lobster | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ | ✅ |  |  |  |
 | lobster | codecontests-1129-d-isolation-lobster | ❌ | ❌ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  |
 | lobster | codecontests-1216-f-wi-fi-lobster | ❌ | ❌ |  |  | ❌ | ❌ | ✅ | ✅ |  | ❌ |  |  |
 | lobster | codecontests-1238-g-adilbek-and-the-watering-system-lobster | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  | ❌ |  |  |
@@ -36,7 +36,7 @@ No Frontier cards have been selected yet.
 | odin | codecontests-230-c-shifts-odin | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |
 | scala | codecontests-1172-e-nauuo-and-odt-scala | ❌ | ✅ |  |  | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |
 | scala | codecontests-13-e-holes-scala | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |
-| zig | codecontests-1142-d-foreigner-zig | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  | ✅ |  |  |
+| zig | codecontests-1142-d-foreigner-zig | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ |  |  |
 
 # Pro
 
@@ -99,7 +99,7 @@ No Frontier cards have been selected yet.
 | lua | codecontests-1023-g-pisces-lua | ❌ |  | ❌ |  |  |  |  | ✅ | ✅ |  | ❌ |  |
 | lua | codecontests-1054-h-epic-convolution-lua | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
 | lua | codecontests-1119-f-niyaz-and-small-degrees-lua | ❌ | ✅ | ❌ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
-| lua | codecontests-1366-g-construct-the-string-lua | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  |  |  |
+| lua | codecontests-1366-g-construct-the-string-lua | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
 | lua | codecontests-1458-d-flip-and-reverse-lua | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
 | lua | codecontests-230-c-shifts-lua | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ❌ |  |
 | moo | codecontests-1037-g-a-game-on-strings-moo | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  |  |  |
