@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-inky-v306-28076eb3116c",
- "digest": "a192cca472303f13b69de89e1d979c99469f6a1e67a2cc0f4a3bc80abe3e1651",
- "version": "inky-v306-28076eb3116c",
+ "panel": "sprint-bench-panel-inky-v306-a60166b84749",
+ "digest": "3399a51131a5054773dfd8175da1327261a171db5cc7bd0e5f84f596283a69c0",
+ "version": "inky-v306-a60166b84749",
  "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
  "cards": [
   {
@@ -1038,7 +1038,7 @@
    "base_files_sha256": "e892bb64ba6e56c5b04a969fc3c2669768e6ab19c0942dd7be886b7cc95d0a95",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/c2/codecontests-478-c-table-decorations-c",
@@ -1064,7 +1064,7 @@
    "base_files_sha256": "7a773fc4659b868c64f0d86586ed25cf53cbc9375dc125dd73eedae943153712",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/c2/codecontests-487-e-tourists-c",
@@ -1129,7 +1129,7 @@
    "base_files_sha256": "9781507b490152a0aaf04f0dc991054fbf520f4247662d1a2dc43c0f1e4c37f7",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/c2/codecontests-677-a-vanya-and-fence-c",
@@ -1233,7 +1233,7 @@
    "base_files_sha256": "1cec4ced9c0a15f92709ce6c6bb45a2d751c7a6253c486327966801aad94d07d",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/c2/codecontests-990-a-commentary-boxes-c",
@@ -1246,7 +1246,7 @@
    "base_files_sha256": "2013d6c5980590516480017253d64a713c612e7e4627fb0b4589b8a7d1b5efd1",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/c2/codenet-p00017-c",
@@ -2468,7 +2468,7 @@
    "base_files_sha256": "669091c743032052564eb39ccc4f88434277151c7f077e4dabecc142e640d699",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/cpp2/codecontests-1433-g-reducing-delivery-cost-cpp",
@@ -2663,7 +2663,7 @@
    "base_files_sha256": "d2b09ab118b7894f48b38c5a9af317b71f73ef72cc707820b0716514c85d53c4",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/cpp2/codecontests-1527-c-sequence-pair-weight-cpp",
@@ -7499,7 +7499,7 @@
    "base_files_sha256": "6d70f9e1c863df55189f06fd73b23cbfe2f110ab8d83d4da2380d657993ec576",
    "owned": "task159.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/humaneval-18-go",
@@ -7512,7 +7512,7 @@
    "base_files_sha256": "bf31b0a14d5762c547ee7527fe180489718b549781680d67eecd9d6be14c15d5",
    "owned": "task18.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/humaneval-26-go",
@@ -7551,7 +7551,7 @@
    "base_files_sha256": "fcfd1dcacbf7de175456897dc49b45c26628f3e82a812d55abdfb8eda37244fe",
    "owned": "task42.go",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/humaneval-43-go",
@@ -10294,7 +10294,7 @@
    "base_files_sha256": "8baf581c0d96061c2f6e4d11856699f4e6d323d515ebfe2ebc0a6bdfdf9b5d87",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/java2/codecontests-332-a-down-the-hatch-java",
@@ -10372,7 +10372,7 @@
    "base_files_sha256": "6fdf367120fa86588507cb99a13c1779ecaa19f756ab12c6bc8d86e1714a744a",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/java2/codecontests-381-a-sereja-and-dima-java",
@@ -11815,7 +11815,7 @@
    "base_files_sha256": "5cee04c0312ba10aac050b1e29b1c55a75e5f7d3041b19c205cbf35f89ee06df",
    "owned": "main.js",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/js2/codenet-p00754-js",
@@ -11828,7 +11828,7 @@
    "base_files_sha256": "1b34b4954ea88aa888dccba58e5fa7263d1828d425ee9d10c167554342601c22",
    "owned": "main.js",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/js2/codenet-p00780-js",
@@ -11841,7 +11841,7 @@
    "base_files_sha256": "92890eb60480e17367343dcec25ba3bd81e0c1b7218add0b4ba49059472607dd",
    "owned": "main.js",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/js2/codenet-p00836-js",
@@ -16534,7 +16534,7 @@
    "base_files_sha256": "4f005e25e8e466d1aed2d513cf37d630a1a22b3ac25f5b490e06fd132292c0f9",
    "owned": "main.lua",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/lua2/codecontests-1392-i-kevin-and-grid-lua",
@@ -26219,7 +26219,7 @@
    "base_files_sha256": "ba10a2822672865318b50024c5de6fbb15f8744dcdb15e75d6a6cd8a00d3fb3e",
    "owned": "main.star",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/starlark/codecontests-794-e-choosing-carrot-starlark",
@@ -30512,7 +30512,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-inky-v306-f7a36a36361c",
-  "digest": "4a6ef478869140a0cd84f321d144190bd6695d98237147c2e66de5dee6b4e1a9"
+  "panel": "sprint-bench-panel-inky-v306-28076eb3116c",
+  "digest": "a192cca472303f13b69de89e1d979c99469f6a1e67a2cc0f4a3bc80abe3e1651"
  }
 }
