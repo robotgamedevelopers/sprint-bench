@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codecontests-677-a-vanya-and-fence-lua
+language: lua2
+corpus_language: lua
+revision: 1
+base: 319c175c447722b774a73995353023691b26529f
+base_files_sha256: 32c935a503c17ed5126c8aa43661156247d50dcb38b7419906aa8ad5195706ad
+cases_sha256: 9c00b3c2517a5cb25a6e6cfa8752daf298cd8cf1ad2552d95fb2cfaede454d02
+owned: main.lua
+licence: CC-BY-4.0
+notice: extra/reserve/corpus/lua2/codecontests-677-a-vanya-and-fence-lua.base/NOTICE.md
+---
+tier: flash
+PATHS: main.lua
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=lua2 source=codecontests/677-a-vanya-and-fence kind=spec-impl
+
 # Vanya and Fence (Lua)
 
 Vanya and his friends are walking along the fence of height h and they do not want the guard to notice them. In order to achieve this the height of each of the friends should not exceed h. If the height of some person is greater than h he can bend down and then he surely won't be noticed by the guard. The height of the i-th person is equal to ai.
@@ -70,5 +90,3 @@ Run `python3 tests/check.py`. Edit only `main.lua`.
 ## Source
 
 CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/677/A), via codeforces-or-description2code. See `NOTICE.md`.
-
-[Full card](../extra/pro/corpus/lua2/codecontests-677-a-vanya-and-fence-lua.md) · [Starter files](../extra/pro/corpus/lua2/codecontests-677-a-vanya-and-fence-lua.base/)

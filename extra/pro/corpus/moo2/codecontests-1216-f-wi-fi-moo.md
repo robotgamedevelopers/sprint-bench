@@ -9,7 +9,7 @@ base_files_sha256: e9909ae5c424e8f1a8c42e79c6f22dae298bdfc50da95aa47059105f6cb83
 cases_sha256: fb2fac8c64a0f1a4aa915aaeb90628431c66b0bf5690b329e2104cd0be056c68
 owned: main.moo
 licence: CC-BY-4.0
-notice: extra/flash/corpus/moo2/codecontests-1216-f-wi-fi-moo.base/NOTICE.md
+notice: extra/pro/corpus/moo2/codecontests-1216-f-wi-fi-moo.base/NOTICE.md
 ---
 tier: heavy
 PATHS: main.moo

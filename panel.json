@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-inky-v306-f80f48a356cd",
- "digest": "089acb22dc7edf1b2139a2736a00c6b9413f38f1741c95220d713a00d5cefb08",
- "version": "inky-v306-f80f48a356cd",
+ "panel": "sprint-bench-panel-inky-v306-a815565b1244",
+ "digest": "f9b7bb5232dec51084a34bfecf903083131a316672c25eb419e3c7a05e4a7b3f",
+ "version": "inky-v306-a815565b1244",
  "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
  "cards": [
   {
@@ -15260,7 +15260,7 @@
    "base_files_sha256": "fd14a5d778ca9587b7b4bdc4863a72a5db9f0a473c196fe15f55dcd81f741860",
    "owned": "main.lua",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lua2/codecontests-1208-h-red-blue-tree-lua",
@@ -16170,7 +16170,7 @@
    "base_files_sha256": "32c935a503c17ed5126c8aa43661156247d50dcb38b7419906aa8ad5195706ad",
    "owned": "main.lua",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lua2/codecontests-735-a-ostap-and-grasshopper-lua",
@@ -16768,7 +16768,7 @@
    "base_files_sha256": "e9909ae5c424e8f1a8c42e79c6f22dae298bdfc50da95aa47059105f6cb83b0d",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/codecontests-1221-g-graph-and-numbers-moo",
@@ -17379,7 +17379,7 @@
    "base_files_sha256": "a1e479bb436b6baf7080fd48f3d89601a23289a5c5d6c40eebd06a119c4cf457",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/moo2/codecontests-235-c-cyclical-quest-moo",
@@ -21292,7 +21292,7 @@
    "base_files_sha256": "e865fb15b6ea539e8677836d8edd5611efcf65846206871d90eeab9e95d91447",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/rust2/codecontests-1137-e-train-car-selection-rust",
@@ -22280,7 +22280,7 @@
    "base_files_sha256": "828a193815feaffc43d82e2fa328b8c96cbd236a594384e3eb18edd59b0d2cf0",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/rust2/codenet-p02260-rust",
@@ -28835,7 +28835,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-inky-v306-5f909028eb7b",
-  "digest": "405f0566782d643e8037806f0b198f98330a72b0c0c2bfbd94aece34241b44ff"
+  "panel": "sprint-bench-panel-inky-v306-f80f48a356cd",
+  "digest": "089acb22dc7edf1b2139a2736a00c6b9413f38f1741c95220d713a00d5cefb08"
  }
 }

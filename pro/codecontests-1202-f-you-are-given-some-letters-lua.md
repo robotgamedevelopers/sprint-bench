@@ -76,4 +76,4 @@ Run `python3 tests/check.py` to check the published examples.
 
 CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1202/F), via codeforces-or-description2code. See `NOTICE.md`.
 
-[Full card](../extra/flash/corpus/lua2/codecontests-1202-f-you-are-given-some-letters-lua.md) · [Starter files](../extra/flash/corpus/lua2/codecontests-1202-f-you-are-given-some-letters-lua.base/)
+[Full card](../extra/pro/corpus/lua2/codecontests-1202-f-you-are-given-some-letters-lua.md) · [Starter files](../extra/pro/corpus/lua2/codecontests-1202-f-you-are-given-some-letters-lua.base/)

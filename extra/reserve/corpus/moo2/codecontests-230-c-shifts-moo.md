@@ -9,7 +9,7 @@ base_files_sha256: a1e479bb436b6baf7080fd48f3d89601a23289a5c5d6c40eebd06a119c4cf
 cases_sha256: 1307c0f35c56304b3beca041fac657cac6f0571246cb61ba626a3ceae8ca9b3b
 owned: main.moo
 licence: CC-BY-4.0
-notice: extra/pro/corpus/moo2/codecontests-230-c-shifts-moo.base/NOTICE.md
+notice: extra/reserve/corpus/moo2/codecontests-230-c-shifts-moo.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.moo

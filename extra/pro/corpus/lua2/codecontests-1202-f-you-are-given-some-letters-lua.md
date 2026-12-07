@@ -9,7 +9,7 @@ base_files_sha256: fd14a5d778ca9587b7b4bdc4863a72a5db9f0a473c196fe15f55dcd81f741
 cases_sha256: 3cb1ec17c11623523651fd4e022a3f84d31deceb81c44e609cfc18f4a993403a
 owned: main.lua
 licence: CC-BY-4.0
-notice: extra/flash/corpus/lua2/codecontests-1202-f-you-are-given-some-letters-lua.base/NOTICE.md
+notice: extra/pro/corpus/lua2/codecontests-1202-f-you-are-given-some-letters-lua.base/NOTICE.md
 ---
 tier: frontier
 PATHS: main.lua

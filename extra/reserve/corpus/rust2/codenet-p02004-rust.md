@@ -9,7 +9,7 @@ base_files_sha256: 828a193815feaffc43d82e2fa328b8c96cbd236a594384e3eb18edd59b0d2
 cases_sha256: 737aa8f2586873a6d1e8cfa173c1e6291cad2472e69a47096a94cc706177e146
 owned: main.rs
 licence: CDLA-Permissive-2.0
-notice: extra/pro/corpus/rust2/codenet-p02004-rust.base/NOTICE.md
+notice: extra/reserve/corpus/rust2/codenet-p02004-rust.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.rs

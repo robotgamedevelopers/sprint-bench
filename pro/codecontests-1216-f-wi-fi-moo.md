@@ -95,4 +95,4 @@ Run `python3 tests/check.py` to check the published examples.
 
 CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1216/F), via codeforces-or-description2code. See `NOTICE.md`.
 
-[Full card](../extra/flash/corpus/moo2/codecontests-1216-f-wi-fi-moo.md) · [Starter files](../extra/flash/corpus/moo2/codecontests-1216-f-wi-fi-moo.base/)
+[Full card](../extra/pro/corpus/moo2/codecontests-1216-f-wi-fi-moo.md) · [Starter files](../extra/pro/corpus/moo2/codecontests-1216-f-wi-fi-moo.base/)

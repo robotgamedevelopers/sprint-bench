@@ -1,23 +1,3 @@
----
-family: corpus
-slot: codecontests-1131-a-sea-battle-rust
-language: rust2
-corpus_language: rust
-revision: 1
-base: f1eca4e0c627a3e17a90fa7d4c22fedd94e2fbad
-base_files_sha256: e865fb15b6ea539e8677836d8edd5611efcf65846206871d90eeab9e95d91447
-cases_sha256: f36dd9b10135bcba87262fe1f9bd0e1dededfb3fbcb63e121d2a60acb8923eff
-owned: main.rs
-licence: CC-BY-4.0
-notice: extra/flash/corpus/rust2/codecontests-1131-a-sea-battle-rust.base/NOTICE.md
----
-tier: flash
-PATHS: main.rs
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=rust2 source=codecontests/1131-a-sea-battle kind=spec-impl
-
 # Sea Battle (Rust)
 
 ## The task
@@ -105,3 +85,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 1131_A. Sea Battle` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1131/A), via codeforces-or-description2code.); see `NOTICE.md`.
+
+[Full card](../extra/pro/corpus/rust2/codecontests-1131-a-sea-battle-rust.md) · [Starter files](../extra/pro/corpus/rust2/codecontests-1131-a-sea-battle-rust.base/)
