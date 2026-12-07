@@ -190,7 +190,7 @@ No Frontier cards have been selected yet.
 | c | codenet-p00378-c | ✅ | ✅ |  |  | ✅ |  |  |
 | c | codenet-p00387-c | ✅ | ✅ |  |  | ✅ |  |  |
 | c | codenet-p00590-c | ✅ | ✅ |  |  | ✅ |  | ✅ |
-| c | codenet-p00591-c | ✅ | ✅ |  |  | ✅ | ✅ |  |
+| c | codenet-p00591-c | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |
 | c | codenet-p00603-c | ✅ | ✅ |  |  | ✅ |  |  |
 | c | codenet-p00637-c | ✅ | ✅ |  |  | ✅ |  |  |
 | c | codenet-p00740-c | ✅ | ✅ |  |  | ✅ | ✅ |  |
@@ -245,7 +245,7 @@ No Frontier cards have been selected yet.
 | cpp | codecontests-1455-a-strange-functions-cpp | ✅ | ✅ |  |  | ✅ |  |  |
 | cpp | codecontests-1458-a-row-gcd-cpp | ✅ | ✅ |  |  | ✅ |  |  |
 | cpp | codecontests-1462-e1-close-tuples-easy-version-cpp | ✅ | ✅ |  |  | ✅ |  |  |
-| cpp | codecontests-1463-a-dungeon-cpp | ✅ | ✅ |  |  |  | ✅ |  |
+| cpp | codecontests-1463-a-dungeon-cpp | ✅ | ✅ |  |  |  | ✅ | ✅ |
 | cpp | codecontests-1475-a-odd-divisor-cpp | ✅ | ✅ |  |  | ✅ |  |  |
 | cpp | codecontests-1490-a-dense-array-cpp | ✅ | ✅ |  |  |  |  |  |
 | cpp | codecontests-1525-a-potion-making-cpp | ✅ | ✅ |  |  | ✅ |  |  |
@@ -393,7 +393,7 @@ No Frontier cards have been selected yet.
 | gdscript | port-reliable-packet-header | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | go | bapc-2021-lopsidedlineup-go | ✅ | ✅ |  |  |  |  | ✅ |
 | go | codecontests-1081-a-definite-game-go | ✅ | ✅ |  |  | ✅ | ✅ |  |
-| go | codecontests-1389-c-good-string-go | ✅ | ✅ |  |  | ✅ | ✅ |  |
+| go | codecontests-1389-c-good-string-go | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |
 | go | codecontests-1459-b-move-and-turn-go | ✅ | ✅ |  |  | ✅ |  |  |
 | go | codecontests-1562-a-the-miracle-and-the-sleeper-go | ✅ | ✅ |  |  | ✅ |  |  |
 | go | codecontests-21-c-stripe-2-go | ✅ | ✅ |  |  | ✅ |  |  |
@@ -490,7 +490,7 @@ No Frontier cards have been selected yet.
 | goose | humaneval-73-goose | ✅ | ✅ |  |  | ✅ |  |  |
 | goose | humaneval-82-goose | ✅ | ✅ |  |  | ✅ |  |  |
 | goose | humaneval-89-goose | ✅ | ✅ |  |  | ✅ |  |  |
-| goose | mbpp-139-goose | ✅ | ✅ |  |  | ✅ | ✅ |  |
+| goose | mbpp-139-goose | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |
 | goose | mbpp-264-goose | ✅ | ✅ |  |  | ✅ |  |  |
 | goose | mbpp-292-goose | ✅ | ✅ |  |  | ✅ |  |  |
 | goose | mbpp-311-goose | ✅ | ✅ |  |  |  |  |  |
@@ -829,7 +829,7 @@ No Frontier cards have been selected yet.
 | moo | codecontests-931-a-friends-meeting-moo | ✅ |  |  |  |  |  |  |
 | moo | codecontests-984-a-game-moo | ✅ | ✅ |  |  | ✅ |  |  |
 | moo | codecontests-990-a-commentary-boxes-moo | ✅ |  |  |  | ✅ |  |  |
-| moo | ex-basics-monitor-rush-moo | ✅ | ✅ |  |  | ✅ | ✅ |  |
+| moo | ex-basics-monitor-rush-moo | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |
 | moo | humaneval-108-moo | ✅ | ✅ |  |  | ✅ |  |  |
 | moo | humaneval-131-moo | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | moo | port-fixed-sqrt | ✅ | ✅ |  |  | ✅ |  |  |
@@ -904,7 +904,7 @@ No Frontier cards have been selected yet.
 | python | humaneval-99-python | ✅ | ✅ |  |  | ✅ |  |  |
 | python | mbpp-103-python | ✅ | ✅ |  |  | ✅ |  |  |
 | python | mbpp-118-python | ✅ | ✅ |  |  | ✅ |  |  |
-| python | mbpp-170-python | ✅ | ✅ |  |  | ✅ | ✅ |  |
+| python | mbpp-170-python | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |
 | python | mbpp-251-python | ✅ | ✅ |  |  | ✅ |  |  |
 | python | mbpp-259-python | ✅ | ✅ |  |  | ✅ |  |  |
 | python | mbpp-264-python | ✅ |  |  |  | ✅ | ✅ |  |
@@ -1028,7 +1028,7 @@ No Frontier cards have been selected yet.
 | scala | mbpp-251-scala | ✅ | ✅ |  |  | ✅ |  |  |
 | scala | mbpp-259-scala | ✅ | ✅ |  |  | ✅ |  |  |
 | scala | mbpp-292-scala | ✅ | ✅ |  |  | ✅ |  |  |
-| scala | mbpp-293-scala | ✅ | ✅ |  |  | ✅ | ✅ |  |
+| scala | mbpp-293-scala | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |
 | scala | mbpp-308-scala | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | scala | mbpp-388-scala | ✅ | ✅ |  |  | ✅ |  |  |
 | scala | mbpp-414-scala | ✅ | ✅ |  |  | ✅ |  |  |
@@ -1040,7 +1040,7 @@ No Frontier cards have been selected yet.
 | scala | mbpp-606-scala | ✅ | ✅ |  |  | ✅ |  |  |
 | scala | mbpp-614-scala | ✅ | ✅ |  |  | ✅ |  |  |
 | scala | mbpp-622-scala | ✅ | ✅ |  |  | ✅ |  |  |
-| scala | mbpp-623-scala | ✅ |  |  |  | ✅ | ✅ |  |
+| scala | mbpp-623-scala | ✅ |  |  |  | ✅ | ✅ | ✅ |
 | scala | mbpp-644-scala | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | scala | mbpp-71-scala | ✅ | ✅ |  |  | ✅ |  |  |
 | scala | mbpp-732-scala | ✅ | ✅ |  |  | ✅ |  |  |
