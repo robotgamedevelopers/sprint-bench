@@ -78,6 +78,8 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | c | codenet-p01101-c | ✅ | ✅ |  | ✅ |  |  |
 | c | codenet-p01109-c | ✅ | ✅ |  | ✅ |  |  |
 | c | codenet-p01880-c | ✅ | ✅ |  | ✅ |  |  |
+| c | codenet-p02004-c | ✅ | ✅ |  | ✅ |  |  |
+| c | codenet-p02260-c | ✅ | ✅ |  | ✅ |  |  |
 | c | ex-baffling-birthdays-c | ✅ | ✅ |  | ✅ |  |  |
 | c | ex-binary-search-c | ✅ | ✅ |  | ✅ |  |  |
 | c | ex-binary-search-tree-c | ✅ | ✅ |  | ✅ |  |  |
@@ -146,6 +148,8 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | cpp | codecontests-401-a-vanya-and-cards-cpp | ✅ | ✅ |  | ✅ |  |  |
 | cpp | codecontests-43-a-football-cpp | ✅ | ✅ |  | ✅ |  |  |
 | cpp | codecontests-443-a-anton-and-letters-cpp | ✅ | ✅ |  | ✅ |  |  |
+| cpp | codecontests-45-e-director-cpp | ✅ | ✅ |  | ✅ |  |  |
+| cpp | codecontests-451-d-count-good-substrings-cpp | ✅ |  |  | ✅ |  |  |
 | cpp | codecontests-465-a-inc-arg-cpp | ✅ |  |  |  |  |  |
 | cpp | codecontests-474-c-captain-marmot-cpp | ✅ | ✅ |  | ✅ |  |  |
 | cpp | codecontests-476-a-dreamoon-and-stairs-cpp | ✅ | ✅ |  | ✅ |  |  |
@@ -216,7 +220,12 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | csharp | codenet-p00591-csharp | ✅ | ✅ |  | ✅ |  |  |
 | csharp | codenet-p00603-csharp | ✅ | ✅ |  | ✅ |  |  |
 | csharp | codenet-p00637-csharp | ✅ | ✅ |  | ✅ |  |  |
+| csharp | codenet-p00740-csharp | ✅ | ✅ |  | ✅ |  |  |
 | csharp | codenet-p01093-csharp | ✅ | ✅ |  | ✅ |  |  |
+| csharp | codenet-p01094-csharp | ✅ | ✅ |  | ✅ |  |  |
+| csharp | codenet-p01101-csharp | ✅ | ✅ |  | ✅ |  |  |
+| csharp | codenet-p01109-csharp | ✅ | ✅ |  | ✅ |  |  |
+| csharp | codenet-p01880-csharp | ✅ | ✅ |  | ✅ |  |  |
 | csharp | ex-hamming-csharp | ✅ | ✅ |  | ✅ |  |  |
 | csharp | humaneval-115-csharp | ✅ | ✅ |  | ✅ |  |  |
 | csharp | humaneval-117-csharp | ✅ | ✅ |  | ✅ |  |  |
@@ -682,6 +691,7 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | lobster | codecontests-1604-a-era-lobster |  | ✅ |  |  |  |  |
 | lobster | codecontests-1619-b-squares-and-cubes-lobster | ✅ | ✅ |  | ✅ |  |  |
 | lobster | codecontests-381-a-sereja-and-dima-lobster |  | ✅ |  |  |  |  |
+| lobster | codecontests-401-a-vanya-and-cards-lobster | ✅ | ✅ |  | ✅ |  |  |
 | lobster | codecontests-432-a-choosing-teams-lobster |  | ✅ |  |  |  |  |
 | lobster | codecontests-463-b-caisa-and-pylons-lobster |  | ✅ |  |  |  |  |
 | lobster | codecontests-465-a-inc-arg-lobster |  | ✅ |  |  |  |  |
@@ -721,6 +731,7 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | lua | codecontests-235-c-cyclical-quest-lua |  | ✅ |  |  |  |  |
 | lua | codecontests-381-a-sereja-and-dima-lua |  | ✅ |  |  |  |  |
 | lua | codecontests-386-a-second-price-auction-lua |  | ✅ |  |  |  |  |
+| lua | codecontests-401-a-vanya-and-cards-lua | ✅ | ✅ |  | ✅ |  |  |
 | lua | codecontests-432-a-choosing-teams-lua | ✅ | ✅ |  | ✅ |  |  |
 | lua | codecontests-463-b-caisa-and-pylons-lua | ✅ | ✅ |  | ✅ |  |  |
 | lua | codecontests-471-a-muh-and-sticks-lua | ✅ | ✅ |  | ✅ |  |  |
@@ -731,6 +742,7 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | lua | codecontests-520-a-pangram-lua | ✅ | ✅ |  | ✅ |  |  |
 | lua | codecontests-610-a-pasha-and-stick-lua | ✅ | ✅ |  | ✅ |  |  |
 | lua | codecontests-617-a-elephant-lua | ✅ | ✅ |  | ✅ |  |  |
+| lua | codecontests-677-a-vanya-and-fence-lua | ✅ | ✅ |  | ✅ |  |  |
 | lua | codecontests-735-a-ostap-and-grasshopper-lua | ✅ | ✅ |  | ✅ |  |  |
 | lua | codecontests-789-a-anastasia-and-pebbles-lua | ✅ |  |  |  |  |  |
 | lua | codecontests-799-a-carrot-cakes-lua | ✅ | ✅ |  | ✅ |  |  |
@@ -771,7 +783,9 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | moo | codecontests-1619-b-squares-and-cubes-moo | ✅ | ✅ |  | ✅ |  |  |
 | moo | codecontests-1620-a-equal-or-not-equal-moo |  | ✅ |  |  |  |  |
 | moo | codecontests-168-a-wizards-and-demonstration-moo | ✅ |  |  |  |  |  |
+| moo | codecontests-21-c-stripe-2-moo | ✅ | ✅ |  | ✅ |  |  |
 | moo | codecontests-23-b-party-moo |  | ✅ |  |  |  |  |
+| moo | codecontests-230-c-shifts-moo | ✅ | ✅ |  | ✅ |  |  |
 | moo | codecontests-381-a-sereja-and-dima-moo | ✅ | ✅ |  | ✅ |  |  |
 | moo | codecontests-386-a-second-price-auction-moo | ✅ | ✅ |  | ✅ |  |  |
 | moo | codecontests-401-a-vanya-and-cards-moo | ✅ | ✅ |  | ✅ |  |  |
@@ -947,6 +961,10 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | rust | codenet-p00753-rust | ✅ | ✅ |  | ✅ |  |  |
 | rust | codenet-p00754-rust | ✅ | ✅ |  | ✅ |  |  |
 | rust | codenet-p01093-rust | ✅ | ✅ |  | ✅ |  |  |
+| rust | codenet-p01094-rust | ✅ | ✅ |  | ✅ |  |  |
+| rust | codenet-p01101-rust | ✅ | ✅ |  | ✅ |  |  |
+| rust | codenet-p01109-rust | ✅ | ✅ |  | ✅ |  |  |
+| rust | codenet-p02004-rust | ✅ | ✅ |  | ✅ |  |  |
 | rust | codenet-p02260-rust | ✅ |  |  | ✅ |  |  |
 | rust | ex-basics-monitor-rush-rust | ✅ | ✅ |  | ✅ |  |  |
 | rust | ex-hamming-rust | ✅ | ✅ |  | ✅ |  |  |
@@ -1019,6 +1037,8 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | scala | mbpp-439-scala | ✅ |  |  |  |  |  |
 | scala | mbpp-458-scala | ✅ |  |  |  |  |  |
 | scala | mbpp-557-scala | ✅ | ✅ |  | ✅ |  |  |
+| scala | mbpp-586-scala | ✅ | ✅ |  | ✅ |  |  |
+| scala | mbpp-606-scala | ✅ | ✅ |  | ✅ |  |  |
 | scala | mbpp-614-scala | ✅ | ✅ |  | ✅ |  |  |
 | scala | mbpp-622-scala | ✅ | ✅ |  | ✅ |  |  |
 | scala | mbpp-623-scala | ✅ |  |  | ✅ |  |  |
