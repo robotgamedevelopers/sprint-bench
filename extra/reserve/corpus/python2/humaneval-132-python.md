@@ -9,7 +9,7 @@ base_files_sha256: 4aed250f8d7ceca1ab394deddc4fa6091ad863943d7923b5a6c99a48aed60
 cases_sha256: 494a6c2aa617e9cfd5569e8ce8cb2c87b41ef0134b05132b4cb1599650ab0a05
 owned: 132.py
 licence: Apache-2.0 AND MIT
-notice: extra/pro/corpus/python2/humaneval-132-python.base/NOTICE.md
+notice: extra/reserve/corpus/python2/humaneval-132-python.base/NOTICE.md
 ---
 tier: flash
 PATHS: 132.py

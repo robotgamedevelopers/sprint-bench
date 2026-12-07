@@ -9,7 +9,7 @@ base_files_sha256: f07821685335d42b785bca50e7b569b25b87fb83b265ecb96917e749fc26a
 cases_sha256: d485e46eeec2b18c167d5bfc43c133c1f1c30630eca5d0a26a7f806b75b90090
 owned: main.moo
 licence: CC-BY-4.0
-notice: extra/flash/corpus/moo2/codecontests-1370-e-binary-subsequence-rotation-moo.base/NOTICE.md
+notice: extra/pro/corpus/moo2/codecontests-1370-e-binary-subsequence-rotation-moo.base/NOTICE.md
 ---
 tier: heavy
 PATHS: main.moo

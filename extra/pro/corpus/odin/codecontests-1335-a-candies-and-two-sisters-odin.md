@@ -9,7 +9,7 @@ base_files_sha256: 1d9f662f2eaaf6fdb3f3b1d8c93bad242b00a6c15cffcd3f8471f298661cf
 cases_sha256: 2f24830dc29bcfa5023365c0985ae28e83163bf7ab17eeffe8e58cd04556b240
 owned: main/main.odin
 licence: CC-BY-4.0
-notice: extra/flash/corpus/odin/codecontests-1335-a-candies-and-two-sisters-odin.base/NOTICE.md
+notice: extra/pro/corpus/odin/codecontests-1335-a-candies-and-two-sisters-odin.base/NOTICE.md
 ---
 tier: flash
 PATHS: main/main.odin

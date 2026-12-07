@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codecontests-61-d-eternal-victory-java
+language: java2
+corpus_language: java
+revision: 1
+base: 01b8d19e0c63e6cfe5dda11fffe45e00fd42f9ab
+base_files_sha256: 4160e57670742d15fb8fe9f545c7bd4f1b909e1f065bf46cd422f373575598f2
+cases_sha256: 3b2f902f73ef434a59c78e1ef49f060673c34d29b968037efb6ed01177ede053
+owned: Main.java
+licence: CC-BY-4.0
+notice: extra/reserve/corpus/java2/codecontests-61-d-eternal-victory-java.base/NOTICE.md
+---
+tier: pro
+PATHS: Main.java
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=java2 source=codecontests/61-d-eternal-victory kind=spec-impl
+
 # Eternal Victory (Java)
 
 ## The task
@@ -63,5 +83,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 61_D. Eternal Victory` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/61/D), via codeforces-or-description2code.); see `NOTICE.md`.
-
-[Full card](../extra/pro/corpus/java2/codecontests-61-d-eternal-victory-java.md) · [Starter files](../extra/pro/corpus/java2/codecontests-61-d-eternal-victory-java.base/)

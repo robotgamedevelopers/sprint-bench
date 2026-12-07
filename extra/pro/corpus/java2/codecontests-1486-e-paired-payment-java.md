@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codecontests-1486-e-paired-payment-java
+language: java2
+corpus_language: java
+revision: 1
+base: 54f9860ba8948ef7294ffa3a80f2fd01fb321627
+base_files_sha256: 0a0d17832190da289595d5a8f512ca84c808eb24cd5bf035754896586a0c084b
+cases_sha256: b7c2bb53f44f291b871186d605c0e0217cd99d309e09ecff76b5b6a0a665d378
+owned: Main.java
+licence: CC-BY-4.0
+notice: extra/pro/corpus/java2/codecontests-1486-e-paired-payment-java.base/NOTICE.md
+---
+tier: heavy
+PATHS: Main.java
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=java2 source=codecontests/1486-e-paired-payment kind=spec-impl
+
 # Paired Payment (Java)
 
 ## The task
@@ -72,5 +92,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 1486_E. Paired Payment` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1486/E), via codeforces-or-description2code.); see `NOTICE.md`.
-
-[Full card](../extra/flash/corpus/java2/codecontests-1486-e-paired-payment-java.md) · [Starter files](../extra/flash/corpus/java2/codecontests-1486-e-paired-payment-java.base/)

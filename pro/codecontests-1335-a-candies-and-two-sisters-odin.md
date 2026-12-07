@@ -77,4 +77,4 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 
 Adapted from deepmind/code_contests `train split, problem 1335_A. Candies and Two Sisters` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1335/A), via codeforces-or-description2code.); see `NOTICE.md`.
 
-[Full card](../extra/flash/corpus/odin/codecontests-1335-a-candies-and-two-sisters-odin.md) · [Starter files](../extra/flash/corpus/odin/codecontests-1335-a-candies-and-two-sisters-odin.base/)
+[Full card](../extra/pro/corpus/odin/codecontests-1335-a-candies-and-two-sisters-odin.md) · [Starter files](../extra/pro/corpus/odin/codecontests-1335-a-candies-and-two-sisters-odin.base/)

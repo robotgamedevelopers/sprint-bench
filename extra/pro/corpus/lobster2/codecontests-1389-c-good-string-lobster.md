@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codecontests-1389-c-good-string-lobster
+language: lobster2
+corpus_language: lobster
+revision: 1
+base: 293b668a6d12164da8528100d2fc52f705f66129
+base_files_sha256: 322d82193fb27d36eb814a9d859f89c965db4f4695049ef7fce9c346e44d0b72
+cases_sha256: 2d9e0c8f4129cbf56828564d141542b253a1f1ebad3956b974685390d4a0d6ae
+owned: main.lobster
+licence: CC-BY-4.0
+notice: extra/pro/corpus/lobster2/codecontests-1389-c-good-string-lobster.base/NOTICE.md
+---
+tier: pro
+PATHS: main.lobster
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=lobster2 source=codecontests/1389-c-good-string kind=spec-impl
+
 # Good String (Lobster)
 
 Let's call left cyclic shift of some string t_1 t_2 t_3 ... t_{n - 1} t_n as string t_2 t_3 ... t_{n - 1} t_n t_1.
@@ -59,5 +79,3 @@ Run `python3 tests/check.py` to check the published examples.
 ## Source
 
 CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1389/C), via codeforces-or-description2code. See `NOTICE.md`.
-
-[Full card](../extra/flash/corpus/lobster2/codecontests-1389-c-good-string-lobster.md) · [Starter files](../extra/flash/corpus/lobster2/codecontests-1389-c-good-string-lobster.base/)

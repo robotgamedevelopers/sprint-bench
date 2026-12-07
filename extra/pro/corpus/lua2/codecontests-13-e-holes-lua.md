@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codecontests-13-e-holes-lua
+language: lua2
+corpus_language: lua
+revision: 1
+base: 10e8501b9929318aca9ce6017a92b99f0f9e8dda
+base_files_sha256: 559ab0d5b3df62ad79561b987c70c28e1989aaa72caf7061cd3446b765741735
+cases_sha256: 32a3b949457167cb62847c934172035e74e454a913f0040a916e8468b734b1a3
+owned: main.lua
+licence: CC-BY-4.0
+notice: extra/pro/corpus/lua2/codecontests-13-e-holes-lua.base/NOTICE.md
+---
+tier: frontier
+PATHS: main.lua
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=lua2 source=codecontests/13-e-holes kind=spec-impl
+
 # Holes (Lua)
 
 Little Petya likes to play a lot. Most of all he likes to play a game «Holes». This is a game for one person with following rules:
@@ -54,5 +74,3 @@ Run `python3 tests/check.py` to check the published examples.
 ## Source
 
 CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/13/E), via codeforces-or-description2code. See `NOTICE.md`.
-
-[Full card](../extra/flash/corpus/lua2/codecontests-13-e-holes-lua.md) · [Starter files](../extra/flash/corpus/lua2/codecontests-13-e-holes-lua.base/)

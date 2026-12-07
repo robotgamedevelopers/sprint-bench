@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codecontests-401-a-vanya-and-cards-lua
+language: lua2
+corpus_language: lua
+revision: 1
+base: 8aca82cf31d0b81786ba571531f12584085ed746
+base_files_sha256: 4e785a94b98393cd4dc3f7f0006ebaa159bbcbec0d4aa391b4e37e856c81b15a
+cases_sha256: 833f0d320e953369736bc1ad0e0eec62c87bbec8ddc8637add768813de99fe92
+owned: main.lua
+licence: CC-BY-4.0
+notice: extra/reserve/corpus/lua2/codecontests-401-a-vanya-and-cards-lua.base/NOTICE.md
+---
+tier: flash
+PATHS: main.lua
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=lua2 source=codecontests/401-a-vanya-and-cards kind=spec-impl
+
 # Vanya and Cards (Lua)
 
 Vanya loves playing. He even has a special set of cards to play with. Each card has a single integer. The number on the card can be positive, negative and can even be equal to zero. The only limit is, the number on each card doesn't exceed x in the absolute value.
@@ -57,5 +77,3 @@ Run `python3 tests/check.py`. Edit only `main.lua`.
 ## Source
 
 CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/401/A), via codeforces-or-description2code. See `NOTICE.md`.
-
-[Full card](../extra/pro/corpus/lua2/codecontests-401-a-vanya-and-cards-lua.md) · [Starter files](../extra/pro/corpus/lua2/codecontests-401-a-vanya-and-cards-lua.base/)

@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codecontests-1608-e-the-cells-on-the-paper-odin
+language: odin
+corpus_language: odin
+revision: 1
+base: be3e79b215ac46e7e7100e54e1c95ead0343635f
+base_files_sha256: 0697898029c17110957433b87daacc2fbe9167a582d01cf2429304c05d81ec88
+cases_sha256: c4aab5ccf724c6a6141459bec721ca4e03be855ea9001d041c5c108eafb2ebb4
+owned: main/main.odin
+licence: CC-BY-4.0
+notice: extra/reserve/corpus/odin/codecontests-1608-e-the-cells-on-the-paper-odin.base/NOTICE.md
+---
+tier: pro
+PATHS: main/main.odin
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=odin source=codecontests/1608-e-the-cells-on-the-paper kind=spec-impl
+
 # The Cells on the Paper (Odin)
 
 ## The task
@@ -80,5 +100,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `test split, problem 1608_E. The Cells on the Paper` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1608/E), via codeforces-or-description2code.); see `NOTICE.md`.
-
-[Full card](../extra/pro/corpus/odin/codecontests-1608-e-the-cells-on-the-paper-odin.md) · [Starter files](../extra/pro/corpus/odin/codecontests-1608-e-the-cells-on-the-paper-odin.base/)

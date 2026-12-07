@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-inky-v306-a815565b1244",
- "digest": "f9b7bb5232dec51084a34bfecf903083131a316672c25eb419e3c7a05e4a7b3f",
- "version": "inky-v306-a815565b1244",
+ "panel": "sprint-bench-panel-inky-v306-9aaf17c2909a",
+ "digest": "8b328628dba9c5f7ed3ee292f8a735e0700ff3983dd5d22a163b2350070f200b",
+ "version": "inky-v306-9aaf17c2909a",
  "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
  "cards": [
   {
@@ -9150,7 +9150,7 @@
    "base_files_sha256": "0a0d17832190da289595d5a8f512ca84c808eb24cd5bf035754896586a0c084b",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/java2/codecontests-1512-f-education-java",
@@ -9930,7 +9930,7 @@
    "base_files_sha256": "4160e57670742d15fb8fe9f545c7bd4f1b909e1f065bf46cd422f373575598f2",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/java2/codecontests-610-a-pasha-and-stick-java",
@@ -14012,7 +14012,7 @@
    "base_files_sha256": "322d82193fb27d36eb814a9d859f89c965db4f4695049ef7fce9c346e44d0b72",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/codecontests-1392-i-kevin-and-grid-lobster",
@@ -15364,7 +15364,7 @@
    "base_files_sha256": "559ab0d5b3df62ad79561b987c70c28e1989aaa72caf7061cd3446b765741735",
    "owned": "main.lua",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lua2/codecontests-1307-f-cow-and-vacation-lua",
@@ -16014,7 +16014,7 @@
    "base_files_sha256": "4e785a94b98393cd4dc3f7f0006ebaa159bbcbec0d4aa391b4e37e856c81b15a",
    "owned": "main.lua",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lua2/codecontests-432-a-choosing-teams-lua",
@@ -16950,7 +16950,7 @@
    "base_files_sha256": "f07821685335d42b785bca50e7b569b25b87fb83b265ecb96917e749fc26af60",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/codecontests-1371-f-raging-thunder-moo",
@@ -17353,7 +17353,7 @@
    "base_files_sha256": "d38e84ace72e011614377cfa26a6bf0fb4938e315d1a0dfa8dc0fa0fcbcae7d3",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/moo2/codecontests-23-b-party-moo",
@@ -18341,7 +18341,7 @@
    "base_files_sha256": "1d9f662f2eaaf6fdb3f3b1d8c93bad242b00a6c15cffcd3f8471f298661cfead",
    "owned": "main/main.odin",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/odin/codecontests-1353-f-decreasing-heights-odin",
@@ -18796,7 +18796,7 @@
    "base_files_sha256": "0697898029c17110957433b87daacc2fbe9167a582d01cf2429304c05d81ec88",
    "owned": "main/main.odin",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/odin/codecontests-1619-b-squares-and-cubes-odin",
@@ -19888,7 +19888,7 @@
    "base_files_sha256": "5144e24a772b49abbeb669e140408235027e4b2df9a80d19f6216874cbd52e7d",
    "owned": "main.py",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/python2/codecontests-238-d-tape-programming-python",
@@ -20408,7 +20408,7 @@
    "base_files_sha256": "4aed250f8d7ceca1ab394deddc4fa6091ad863943d7923b5a6c99a48aed60316",
    "owned": "132.py",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/python2/humaneval-134-python",
@@ -28835,7 +28835,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-inky-v306-f80f48a356cd",
-  "digest": "089acb22dc7edf1b2139a2736a00c6b9413f38f1741c95220d713a00d5cefb08"
+  "panel": "sprint-bench-panel-inky-v306-a815565b1244",
+  "digest": "f9b7bb5232dec51084a34bfecf903083131a316672c25eb419e3c7a05e4a7b3f"
  }
 }

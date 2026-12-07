@@ -9,7 +9,7 @@ base_files_sha256: d38e84ace72e011614377cfa26a6bf0fb4938e315d1a0dfa8dc0fa0fcbcae
 cases_sha256: a072d28dee08b5d57cdbca1bc2da3fbe1f04b2551e34ef2389b97dfd0022d287
 owned: main.moo
 licence: CC-BY-4.0
-notice: extra/pro/corpus/moo2/codecontests-21-c-stripe-2-moo.base/NOTICE.md
+notice: extra/reserve/corpus/moo2/codecontests-21-c-stripe-2-moo.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.moo

@@ -1,23 +1,3 @@
----
-family: corpus
-slot: codecontests-23-b-party-python
-language: python2
-corpus_language: python
-revision: 1
-base: 3d68685484d96511752be8429e4ea81622e8651b
-base_files_sha256: 5144e24a772b49abbeb669e140408235027e4b2df9a80d19f6216874cbd52e7d
-cases_sha256: 07418d407a3bd345559a6ef0e521356630f36102ba03cf8a0f83c2a07a6f6b21
-owned: main.py
-licence: CC-BY-4.0
-notice: extra/flash/corpus/python2/codecontests-23-b-party-python.base/NOTICE.md
----
-tier: pro
-PATHS: main.py
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=python2 source=codecontests/23-b-party kind=spec-impl
-
 # Party (Python)
 
 ## The task
@@ -62,3 +42,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 23_B. Party` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/23/B), via codeforces-or-description2code.); see `NOTICE.md`.
+
+[Full card](../extra/pro/corpus/python2/codecontests-23-b-party-python.md) · [Starter files](../extra/pro/corpus/python2/codecontests-23-b-party-python.base/)
