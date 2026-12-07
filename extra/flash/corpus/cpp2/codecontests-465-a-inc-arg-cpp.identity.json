@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:465A",
+ "language": "cpp",
+ "revision": 1,
+ "aliases": [
+  "codecontests:465-a-inc-arg"
+ ],
+ "source_ids": [
+  "codecontests/465-a-inc-arg"
+ ],
+ "port_of": null
+}

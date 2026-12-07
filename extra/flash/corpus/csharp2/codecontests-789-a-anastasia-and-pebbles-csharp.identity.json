@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:789-a-anastasia-and-pebbles"
+ ],
+ "identity": "card-identity/1",
+ "language": "csharp",
+ "port_of": null,
+ "problem_key": "codeforces:789A",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/789-a-anastasia-and-pebbles"
+ ]
+}
