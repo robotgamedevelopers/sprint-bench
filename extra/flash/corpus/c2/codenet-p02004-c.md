@@ -9,7 +9,7 @@ base_files_sha256: 4d297497b6828270d0daaa0eebd131b2140d8b0fe6e6c13db170a0422b133
 cases_sha256: ff161cabf1153d208b46201c3e61dd7555f024c40603ff5b789d9a97f7b49977
 owned: main.c
 licence: CDLA-Permissive-2.0
-notice: extra/reserve/corpus/c2/codenet-p02004-c.base/NOTICE.md
+notice: extra/flash/corpus/c2/codenet-p02004-c.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.c

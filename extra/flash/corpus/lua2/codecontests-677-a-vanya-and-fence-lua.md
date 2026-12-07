@@ -9,7 +9,7 @@ base_files_sha256: 32c935a503c17ed5126c8aa43661156247d50dcb38b7419906aa8ad519570
 cases_sha256: 9c00b3c2517a5cb25a6e6cfa8752daf298cd8cf1ad2552d95fb2cfaede454d02
 owned: main.lua
 licence: CC-BY-4.0
-notice: extra/reserve/corpus/lua2/codecontests-677-a-vanya-and-fence-lua.base/NOTICE.md
+notice: extra/flash/corpus/lua2/codecontests-677-a-vanya-and-fence-lua.base/NOTICE.md
 ---
 tier: flash
 PATHS: main.lua

@@ -1,24 +1,4 @@
----
-family: corpus
-slot: codenet-p01094-rust
-language: rust2
-corpus_language: rust
-revision: 1
-base: 4bcbbf0d530adb428d351b5a8a21584df75fe53d
-base_files_sha256: 6d9c455fe162e714dcfc1accb6b97deb6eac142c5588e8a893d4366c387a2e4d
-cases_sha256: 72a0d53d4e3b79e9a268a5098b07b513d82756d1c1501f8db1390fa05d66b2e3
-owned: main.rs
-licence: CDLA-Permissive-2.0
-notice: extra/reserve/corpus/rust2/codenet-p01094-rust.base/NOTICE.md
----
-tier: pro
-PATHS: main.rs
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=rust2 source=codenet/p01094 kind=spec-impl
-
-# Look for the Winner! (Rust)
+# Look for the Winner! (C#)
 
 ## The task
 
@@ -81,7 +61,7 @@ U 8
 
 ## Interface
 
-Write the whole program in `main.rs` (Rust 1.98, edition 2021 (rustc, no crates), standard library only). It reads the input from standard input and writes the answer to standard output.
+Write the whole program in `Program.cs` (C# (.NET SDK 10, console app, no packages), standard library only). It reads the input from standard input and writes the answer to standard output.
 The output is compared as whitespace-separated tokens.
 The source's time limit is 8000 ms per test (C speed); the check allows more and reports an overrun as a timeout. Use an algorithm that fits the limits in the statement.
 Exit with status 0. Print nothing but the answer.
@@ -95,3 +75,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from IBM/Project_CodeNet `Project_CodeNet/problem_descriptions/p01094.html` at `Project_Code` (CDLA-Permissive-2.0, Project CodeNet 1.0.0, IBM Research (Puri et al., "CodeNet: A Large-Scale AI for Code Dataset for Learning a Diversity of Coding Tasks", arXiv:2105.12655, 2021), CDLA-Permissive-2.0, https://github.com/IBM/Project_CodeNet. Problem originally from AIZU Online Judge; solutions submitted to that judge by their authors.); see `NOTICE.md`.
+
+[Full card](../extra/flash/corpus/csharp2/codenet-p01094-csharp.md) · [Starter files](../extra/flash/corpus/csharp2/codenet-p01094-csharp.base/)

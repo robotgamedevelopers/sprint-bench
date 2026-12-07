@@ -1,23 +1,3 @@
----
-family: corpus
-slot: codenet-p00740-csharp
-language: csharp2
-corpus_language: csharp
-revision: 1
-base: 00e21acb021d4f5740f3ee81c984b615dee7a4dc
-base_files_sha256: af4df48ea7c2269f48867d84e73914c7b487827c6c93a83b47e2797aa5a60379
-cases_sha256: f2731b32c89160c3156513ab9997b9a861622646b6fe3a73dfeed1bd49b866cf
-owned: Program.cs
-licence: CDLA-Permissive-2.0
-notice: extra/reserve/corpus/csharp2/codenet-p00740-csharp.base/NOTICE.md
----
-tier: pro
-PATHS: Program.cs
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=csharp2 source=codenet/p00740 kind=spec-impl
-
 # Next Mayor (C#)
 
 ## The task
@@ -85,3 +65,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from IBM/Project_CodeNet `Project_CodeNet/problem_descriptions/p00740.html` at `Project_Code` (CDLA-Permissive-2.0, Project CodeNet 1.0.0, IBM Research (Puri et al., "CodeNet: A Large-Scale AI for Code Dataset for Learning a Diversity of Coding Tasks", arXiv:2105.12655, 2021), CDLA-Permissive-2.0, https://github.com/IBM/Project_CodeNet. Problem originally from AIZU Online Judge; solutions submitted to that judge by their authors.); see `NOTICE.md`.
+
+[Full card](../extra/flash/corpus/csharp2/codenet-p00740-csharp.md) · [Starter files](../extra/flash/corpus/csharp2/codenet-p00740-csharp.base/)

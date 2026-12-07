@@ -9,7 +9,7 @@ base_files_sha256: 9d5716594369ad689a1c9e5c15d44da837b6ef37a6931466f9df3799a428f
 cases_sha256: aa9f7f267927954ce994d3893e794b2731f27ab625b18c6b357a3053368ad303
 owned: main.cpp
 licence: CC-BY-4.0
-notice: extra/reserve/corpus/cpp2/codecontests-45-e-director-cpp.base/NOTICE.md
+notice: extra/flash/corpus/cpp2/codecontests-45-e-director-cpp.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.cpp

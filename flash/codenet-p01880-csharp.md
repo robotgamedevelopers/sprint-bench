@@ -1,23 +1,3 @@
----
-family: corpus
-slot: codenet-p01880-csharp
-language: csharp2
-corpus_language: csharp
-revision: 1
-base: 86b103231ede56c83b81d7e85eb0330c8eb16c5d
-base_files_sha256: 1a46eda0eb0a0851225028beac60cc1be70cc333328ba2375d3eb9de2cbc691f
-cases_sha256: 73bd164fccfd0d5b97772275606e636abc507b8ede335eee626663a82f59467e
-owned: Program.cs
-licence: CDLA-Permissive-2.0
-notice: extra/reserve/corpus/csharp2/codenet-p01880-csharp.base/NOTICE.md
----
-tier: pro
-PATHS: Program.cs
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=csharp2 source=codenet/p01880 kind=spec-impl
-
 # Best Matched Pair (C#)
 
 ## The task
@@ -148,3 +128,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from IBM/Project_CodeNet `Project_CodeNet/problem_descriptions/p01880.html` at `Project_Code` (CDLA-Permissive-2.0, Project CodeNet 1.0.0, IBM Research (Puri et al., "CodeNet: A Large-Scale AI for Code Dataset for Learning a Diversity of Coding Tasks", arXiv:2105.12655, 2021), CDLA-Permissive-2.0, https://github.com/IBM/Project_CodeNet. Problem originally from AIZU Online Judge; solutions submitted to that judge by their authors.); see `NOTICE.md`.
+
+[Full card](../extra/flash/corpus/csharp2/codenet-p01880-csharp.md) · [Starter files](../extra/flash/corpus/csharp2/codenet-p01880-csharp.base/)

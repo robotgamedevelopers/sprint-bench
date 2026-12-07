@@ -1,24 +1,4 @@
----
-family: corpus
-slot: codenet-p01109-rust
-language: rust2
-corpus_language: rust
-revision: 1
-base: 7777f2326eda225d691f8302de7b16a3ded3b998
-base_files_sha256: 73434185025c2d8c145336f095765d981bbdde798bd1857b01d880af276b2265
-cases_sha256: b8d5e666df81955bda412fe3e9d5770c8cd3a95f6d9a110c9b81bec47969c97d
-owned: main.rs
-licence: CDLA-Permissive-2.0
-notice: extra/reserve/corpus/rust2/codenet-p01109-rust.base/NOTICE.md
----
-tier: pro
-PATHS: main.rs
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=rust2 source=codenet/p01109 kind=spec-impl
-
-# Income Inequality (Rust)
+# Income Inequality (C#)
 
 ## The task
 
@@ -73,7 +53,7 @@ For each dataset, output the number of people whose incomes are less than or equ
 
 ## Interface
 
-Write the whole program in `main.rs` (Rust 1.98, edition 2021 (rustc, no crates), standard library only). It reads the input from standard input and writes the answer to standard output.
+Write the whole program in `Program.cs` (C# (.NET SDK 10, console app, no packages), standard library only). It reads the input from standard input and writes the answer to standard output.
 The output is compared as whitespace-separated tokens.
 The source's time limit is 8000 ms per test (C speed); the check allows more and reports an overrun as a timeout. Use an algorithm that fits the limits in the statement.
 Exit with status 0. Print nothing but the answer.
@@ -87,3 +67,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from IBM/Project_CodeNet `Project_CodeNet/problem_descriptions/p01109.html` at `Project_Code` (CDLA-Permissive-2.0, Project CodeNet 1.0.0, IBM Research (Puri et al., "CodeNet: A Large-Scale AI for Code Dataset for Learning a Diversity of Coding Tasks", arXiv:2105.12655, 2021), CDLA-Permissive-2.0, https://github.com/IBM/Project_CodeNet. Problem originally from AIZU Online Judge; solutions submitted to that judge by their authors.); see `NOTICE.md`.
+
+[Full card](../extra/flash/corpus/csharp2/codenet-p01109-csharp.md) · [Starter files](../extra/flash/corpus/csharp2/codenet-p01109-csharp.base/)

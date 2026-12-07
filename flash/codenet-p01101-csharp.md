@@ -1,23 +1,3 @@
----
-family: corpus
-slot: codenet-p01101-csharp
-language: csharp2
-corpus_language: csharp
-revision: 1
-base: 51ccd23d8e9f627e9853ec399baf5947f2dca3d6
-base_files_sha256: 46ddb1e1a31f40bfc4af4941c0c22ddeac289f499520ee3c41e27759c71f0337
-cases_sha256: 9baa01e0947fa3da2b1fe72c1d7a12b24ae9307a7a6366abeccbb667b9c8b8e0
-owned: Program.cs
-licence: CDLA-Permissive-2.0
-notice: extra/reserve/corpus/csharp2/codenet-p01101-csharp.base/NOTICE.md
----
-tier: pro
-PATHS: Program.cs
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=csharp2 source=codenet/p01101 kind=spec-impl
-
 # Taro's Shopping (C#)
 
 ## The task
@@ -87,3 +67,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from IBM/Project_CodeNet `Project_CodeNet/problem_descriptions/p01101.html` at `Project_Code` (CDLA-Permissive-2.0, Project CodeNet 1.0.0, IBM Research (Puri et al., "CodeNet: A Large-Scale AI for Code Dataset for Learning a Diversity of Coding Tasks", arXiv:2105.12655, 2021), CDLA-Permissive-2.0, https://github.com/IBM/Project_CodeNet. Problem originally from AIZU Online Judge; solutions submitted to that judge by their authors.); see `NOTICE.md`.
+
+[Full card](../extra/flash/corpus/csharp2/codenet-p01101-csharp.md) · [Starter files](../extra/flash/corpus/csharp2/codenet-p01101-csharp.base/)

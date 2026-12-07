@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-inky-v306-c2f8d4b3f254",
- "digest": "f65ee75fd361e511dbd3e279700e5edc33efc7a889fa6fe76f2cf6aedbabcdde",
- "version": "inky-v306-c2f8d4b3f254",
+ "panel": "sprint-bench-panel-inky-v306-b817a5adeedc",
+ "digest": "f01d4ec2b68ea45dfcb589d498f987259f492085163beba195c03760b87fd72e",
+ "version": "inky-v306-b817a5adeedc",
  "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
  "cards": [
   {
@@ -1506,7 +1506,7 @@
    "base_files_sha256": "4d297497b6828270d0daaa0eebd131b2140d8b0fe6e6c13db170a0422b133d13",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/c2/codenet-p02260-c",
@@ -1519,7 +1519,7 @@
    "base_files_sha256": "27f8e6d5be046f9932ee4fc8f507fbf90f7c563d36a58d31491b1e1aa92b95e7",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/c2/ex-baffling-birthdays-c",
@@ -3079,7 +3079,7 @@
    "base_files_sha256": "9d5716594369ad689a1c9e5c15d44da837b6ef37a6931466f9df3799a428f0ec",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/cpp2/codecontests-451-d-count-good-substrings-cpp",
@@ -3092,7 +3092,7 @@
    "base_files_sha256": "54e9cb6ba02828aef07ac2ebc4da79eda9c6d515df39a4eeab8523535ff8318b",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/cpp2/codecontests-455-b-a-lot-of-games-cpp",
@@ -4821,7 +4821,7 @@
    "base_files_sha256": "af4df48ea7c2269f48867d84e73914c7b487827c6c93a83b47e2797aa5a60379",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/csharp2/codenet-p01093-csharp",
@@ -4847,7 +4847,7 @@
    "base_files_sha256": "23d5cd415a31b68ffe941ed042feb5f0c0180849c805fa26bf1f8f35c7b57cc8",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/csharp2/codenet-p01101-csharp",
@@ -4860,7 +4860,7 @@
    "base_files_sha256": "46ddb1e1a31f40bfc4af4941c0c22ddeac289f499520ee3c41e27759c71f0337",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/csharp2/codenet-p01109-csharp",
@@ -4873,7 +4873,7 @@
    "base_files_sha256": "0a8a4700d525befa15793257c5c7b560dce5afd0a72a769d4c9a7abd3a41892f",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/csharp2/codenet-p01880-csharp",
@@ -4886,7 +4886,7 @@
    "base_files_sha256": "1a46eda0eb0a0851225028beac60cc1be70cc333328ba2375d3eb9de2cbc691f",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/csharp2/codenet-p02004-csharp",
@@ -15403,7 +15403,7 @@
    "base_files_sha256": "b063af39f602a4e81b4565164714027e7083a13d3559bf9d9c72f853a435831c",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/lobster2/codecontests-432-a-choosing-teams-lobster",
@@ -17028,7 +17028,7 @@
    "base_files_sha256": "4e785a94b98393cd4dc3f7f0006ebaa159bbcbec0d4aa391b4e37e856c81b15a",
    "owned": "main.lua",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/lua2/codecontests-432-a-choosing-teams-lua",
@@ -17197,7 +17197,7 @@
    "base_files_sha256": "32c935a503c17ed5126c8aa43661156247d50dcb38b7419906aa8ad5195706ad",
    "owned": "main.lua",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/lua2/codecontests-735-a-ostap-and-grasshopper-lua",
@@ -18523,7 +18523,7 @@
    "base_files_sha256": "d38e84ace72e011614377cfa26a6bf0fb4938e315d1a0dfa8dc0fa0fcbcae7d3",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/moo2/codecontests-23-b-party-moo",
@@ -18549,7 +18549,7 @@
    "base_files_sha256": "a1e479bb436b6baf7080fd48f3d89601a23289a5c5d6c40eebd06a119c4cf457",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/moo2/codecontests-235-c-cyclical-quest-moo",
@@ -23619,7 +23619,7 @@
    "base_files_sha256": "6d9c455fe162e714dcfc1accb6b97deb6eac142c5588e8a893d4366c387a2e4d",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/rust2/codenet-p01101-rust",
@@ -23632,7 +23632,7 @@
    "base_files_sha256": "1dcd984121a296c14e266b296474290a1bd3495a8a3cd7650e82ff8b59e81e0f",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/rust2/codenet-p01109-rust",
@@ -23645,7 +23645,7 @@
    "base_files_sha256": "73434185025c2d8c145336f095765d981bbdde798bd1857b01d880af276b2265",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/rust2/codenet-p02004-rust",
@@ -23658,7 +23658,7 @@
    "base_files_sha256": "828a193815feaffc43d82e2fa328b8c96cbd236a594384e3eb18edd59b0d2cf0",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/rust2/codenet-p02260-rust",
@@ -25348,7 +25348,7 @@
    "base_files_sha256": "4263d2768910aad8d3bd9e69b98e326aef51ebcf3dd73198d7334d44cf0f3f9b",
    "owned": "Solution.scala",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/scala/mbpp-606-scala",
@@ -25361,7 +25361,7 @@
    "base_files_sha256": "d4fc956d2bf33f9613ac725524457edc11bfeb5882c3e94069d4adb4b0160b9d",
    "owned": "Solution.scala",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/scala/mbpp-614-scala",
@@ -30512,7 +30512,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-inky-v306-0911ec44110d",
-  "digest": "c2e35dd2ffc67da6556336661a0478099722b235c4e45bacad405a922710321c"
+  "panel": "sprint-bench-panel-inky-v306-c2f8d4b3f254",
+  "digest": "f65ee75fd361e511dbd3e279700e5edc33efc7a889fa6fe76f2cf6aedbabcdde"
  }
 }

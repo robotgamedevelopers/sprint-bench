@@ -1,23 +1,3 @@
----
-family: corpus
-slot: codenet-p02260-c
-language: c2
-corpus_language: c
-revision: 1
-base: 2d42a0ddcc54ef533417e8123b1e3196a1044823
-base_files_sha256: 27f8e6d5be046f9932ee4fc8f507fbf90f7c563d36a58d31491b1e1aa92b95e7
-cases_sha256: 0b551fcc367b24196f8e9c7ba79106286d3aa1f044892ba912053abc72cbca83
-owned: main.c
-licence: CDLA-Permissive-2.0
-notice: extra/reserve/corpus/c2/codenet-p02260-c.base/NOTICE.md
----
-tier: pro
-PATHS: main.c
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=c2 source=codenet/p02260 kind=spec-impl
-
 # Selection Sort (C)
 
 ## The task
@@ -102,3 +82,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from IBM/Project_CodeNet `Project_CodeNet/problem_descriptions/p02260.html` at `Project_Code` (CDLA-Permissive-2.0, Project CodeNet 1.0.0, IBM Research (Puri et al., "CodeNet: A Large-Scale AI for Code Dataset for Learning a Diversity of Coding Tasks", arXiv:2105.12655, 2021), CDLA-Permissive-2.0, https://github.com/IBM/Project_CodeNet. Problem originally from AIZU Online Judge; solutions submitted to that judge by their authors.); see `NOTICE.md`.
+
+[Full card](../extra/flash/corpus/c2/codenet-p02260-c.md) · [Starter files](../extra/flash/corpus/c2/codenet-p02260-c.base/)

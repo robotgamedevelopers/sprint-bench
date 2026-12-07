@@ -1,23 +1,3 @@
----
-family: corpus
-slot: codecontests-451-d-count-good-substrings-cpp
-language: cpp2
-corpus_language: cpp
-revision: 1
-base: c55f46e1159b18db1dabfda8a753f67a29a674e2
-base_files_sha256: 54e9cb6ba02828aef07ac2ebc4da79eda9c6d515df39a4eeab8523535ff8318b
-cases_sha256: d4f52ecea3a1f1bdf1192503308655267be000e68dfac298a886109dc03d7427
-owned: main.cpp
-licence: CC-BY-4.0
-notice: extra/reserve/corpus/cpp2/codecontests-451-d-count-good-substrings-cpp.base/NOTICE.md
----
-tier: pro
-PATHS: main.cpp
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=cpp2 source=codecontests/451-d-count-good-substrings kind=spec-impl
-
 # Count Good Substrings (C++)
 
 ## The task
@@ -108,3 +88,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 451_D. Count Good Substrings` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/451/D), via codeforces-or-description2code.); see `NOTICE.md`.
+
+[Full card](../extra/flash/corpus/cpp2/codecontests-451-d-count-good-substrings-cpp.md) · [Starter files](../extra/flash/corpus/cpp2/codecontests-451-d-count-good-substrings-cpp.base/)

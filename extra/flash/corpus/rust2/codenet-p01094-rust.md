@@ -1,24 +1,24 @@
 ---
 family: corpus
-slot: codenet-p01094-csharp
-language: csharp2
-corpus_language: csharp
+slot: codenet-p01094-rust
+language: rust2
+corpus_language: rust
 revision: 1
-base: 13abd9bb3bec9b1a2061724181a9cb4d8ac7c2c7
-base_files_sha256: 23d5cd415a31b68ffe941ed042feb5f0c0180849c805fa26bf1f8f35c7b57cc8
-cases_sha256: 41e98c462ed4f54276132f842beb458964dbb6a8fc180f0c27eea6a9ebb320c1
-owned: Program.cs
+base: 4bcbbf0d530adb428d351b5a8a21584df75fe53d
+base_files_sha256: 6d9c455fe162e714dcfc1accb6b97deb6eac142c5588e8a893d4366c387a2e4d
+cases_sha256: 72a0d53d4e3b79e9a268a5098b07b513d82756d1c1501f8db1390fa05d66b2e3
+owned: main.rs
 licence: CDLA-Permissive-2.0
-notice: extra/reserve/corpus/csharp2/codenet-p01094-csharp.base/NOTICE.md
+notice: extra/flash/corpus/rust2/codenet-p01094-rust.base/NOTICE.md
 ---
 tier: pro
-PATHS: Program.cs
+PATHS: main.rs
 NEEDS: none
 TEST: python3 tests/check.py
 DONE-WHEN: python3 tests/check.py
-TAGS: lang=csharp2 source=codenet/p01094 kind=spec-impl
+TAGS: lang=rust2 source=codenet/p01094 kind=spec-impl
 
-# Look for the Winner! (C#)
+# Look for the Winner! (Rust)
 
 ## The task
 
@@ -81,7 +81,7 @@ U 8
 
 ## Interface
 
-Write the whole program in `Program.cs` (C# (.NET SDK 10, console app, no packages), standard library only). It reads the input from standard input and writes the answer to standard output.
+Write the whole program in `main.rs` (Rust 1.98, edition 2021 (rustc, no crates), standard library only). It reads the input from standard input and writes the answer to standard output.
 The output is compared as whitespace-separated tokens.
 The source's time limit is 8000 ms per test (C speed); the check allows more and reports an overrun as a timeout. Use an algorithm that fits the limits in the statement.
 Exit with status 0. Print nothing but the answer.
