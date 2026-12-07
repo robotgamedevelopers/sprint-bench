@@ -626,7 +626,7 @@ No Frontier cards have been selected yet.
 | js | mbpp-293-js | ✅ |  |  | ✅ |  |  |  |  |  |
 | js | mbpp-308-js | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | js | mbpp-310-js | ✅ |  |  | ✅ |  | ✅ |  |  |  |
-| js | mbpp-311-js | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+| js | mbpp-311-js | ✅ | ✅ |  | ❌ | ✅ | ✅ |  |  |  |
 | js | mbpp-414-js | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | js | mbpp-420-js | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
 | js | mbpp-432-js | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |

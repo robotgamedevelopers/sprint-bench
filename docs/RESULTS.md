@@ -9,7 +9,7 @@ Failed includes card timeouts. Not Attempted includes every card without a recor
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
 | inky | 1000 | 0 | 0 |
-| Luna | 842 | 157 | 1 |
+| Luna | 842 | 158 | 0 |
 | DeepSeek v4.1 Flash | 788 | 0 | 212 |
 | Hydrogen | 767 | 0 | 233 |
 | Grok | 645 | 59 | 296 |
