@@ -43,8 +43,8 @@ Failed includes card timeouts. Not Attempted includes every card without a recor
 | Neon | 20 | 0 | 0 |
 | DeepSeek v4.0 Pro | 13 | 7 | 0 |
 | Grok | 9 | 6 | 5 |
+| MiniMax M4 | 9 | 6 | 5 |
 | Astra 6.2 | 8 | 3 | 9 |
-| MiniMax M4 | 7 | 3 | 10 |
 | Sol 6.2 | 6 | 12 | 2 |
 | Terra | 6 | 13 | 1 |
 | Luna | 2 | 18 | 0 |

@@ -25,15 +25,15 @@ No Frontier cards have been selected yet.
 | lobster | codecontests-1129-d-isolation-lobster | ❌ | ❌ |  | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  |  |
 | lobster | codecontests-1216-f-wi-fi-lobster | ❌ | ❌ |  | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  |  |
 | lobster | codecontests-1238-g-adilbek-and-the-watering-system-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ | ✅ | ✅ |  | ❌ |  |  |
-| lobster | codecontests-1370-e-binary-subsequence-rotation-lobster | ❌ | ❌ |  | ❌ | ❌ | ❌ | ✅ | ✅ |  | ❌ |  | ❌ |
+| lobster | codecontests-1370-e-binary-subsequence-rotation-lobster | ❌ | ❌ |  | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ❌ |
 | lobster | codecontests-1392-i-kevin-and-grid-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ | ✅ | ✅ |  |  |  | ❌ |
 | lobster | codecontests-1470-e-strange-permutation-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ | ✅ | ✅ |  | ❌ |  |  |
-| lobster | codecontests-1486-e-paired-payment-lobster | ❌ | ✅ |  | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ |  |  |
+| lobster | codecontests-1486-e-paired-payment-lobster | ❌ | ✅ |  | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  |  |
 | lobster | codecontests-1508-f-optimal-encoding-lobster | ❌ | ❌ |  | ❌ | ❌ | ❌ | ✅ | ✅ |  | ❌ |  |  |
-| lobster | codecontests-865-d-buy-low-sell-high-lobster | ❌ | ❌ |  | ❌ | ❌ | ❌ | ✅ | ✅ |  | ❌ |  |  |
+| lobster | codecontests-865-d-buy-low-sell-high-lobster | ❌ | ❌ |  | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ |  |  |
 | lua | codecontests-1081-h-palindromic-magic-lua | ❌ | ✅ |  | ❌ |  |  | ✅ | ✅ | ❌ |  |  | ✅ |
-| moo | codecontests-1515-g-phoenix-and-odometers-moo | ❌ | ❌ |  | ❌ | ❌ | ❌ | ✅ | ✅ |  |  |  | ❌ |
-| odin | codecontests-230-c-shifts-odin | ❌ | ✅ |  | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |
+| moo | codecontests-1515-g-phoenix-and-odometers-moo | ❌ | ❌ |  | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ |  |  | ❌ |
+| odin | codecontests-230-c-shifts-odin | ❌ | ✅ |  | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
 | scala | codecontests-1172-e-nauuo-and-odt-scala | ❌ | ✅ |  | ❌ | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |
 | scala | codecontests-13-e-holes-scala | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
 | zig | codecontests-1142-d-foreigner-zig | ❌ | ✅ |  | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ |  |  |
