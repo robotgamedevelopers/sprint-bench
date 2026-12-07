@@ -80,7 +80,7 @@ No Frontier cards have been selected yet.
 | java | codecontests-630-g-challenge-pennants-java | ❌ |  | ✅ | ✅ |  |  | ❌ | ✅ |  | ✅ |  |
 | js | codecontests-1149-b-three-religions-js | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | js | codecontests-1181-d-irrigation-js | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
-| js | codecontests-1263-e-editor-js | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
+| js | codecontests-1263-e-editor-js | ❌ |  | ✅ | ✅ |  |  |  | ✅ |  | ✅ |  |
 | js | codecontests-1572-c-paint-js | ❌ |  | ✅ |  |  |  | ✅ | ✅ |  | ✅ |  |
 | js | codecontests-865-d-buy-low-sell-high-js | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | js | codenet-p00357-js | ❌ |  | ✅ | ✅ |  |  | ✅ | ✅ |  | ✅ |  |
@@ -116,7 +116,7 @@ No Frontier cards have been selected yet.
 | python | codecontests-1582-f2-korney-korneevich-and-xor-hard-version-python | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | python | codecontests-238-d-tape-programming-python | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | python | codecontests-429-d-tricky-function-python | ❌ |  | ✅ | ✅ |  |  |  | ✅ |  | ✅ |  |
-| python | codecontests-712-d-memory-and-scores-python | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
+| python | codecontests-712-d-memory-and-scores-python | ❌ |  | ✅ | ✅ |  |  |  | ✅ |  | ✅ |  |
 | python | codecontests-794-e-choosing-carrot-python | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | python | codecontests-859-g-circle-of-numbers-python | ❌ |  | ✅ |  |  |  | ❌ | ✅ |  | ✅ |  |
 | rust | codecontests-1208-h-red-blue-tree-rust | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
