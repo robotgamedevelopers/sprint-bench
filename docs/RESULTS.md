@@ -52,7 +52,7 @@ Failed includes card timeouts. Not Attempted includes every card without a recor
 | Neon | 20 | 0 | 0 |
 | Grok | 9 | 6 | 5 |
 | Sol 6.2 | 6 | 11 | 3 |
-| Terra | 5 | 13 | 2 |
+| Terra | 6 | 13 | 1 |
 | DeepSeek v4.0 Pro | 4 | 5 | 11 |
 | DeepSeek v4.1 Flash | 0 | 20 | 0 |
 | Haiku | 0 | 0 | 20 |

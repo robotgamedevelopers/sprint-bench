@@ -34,7 +34,7 @@ No Frontier cards have been selected yet.
 | lua | codecontests-1081-h-palindromic-magic-lua | ❌ |  |  |  |  |  | ✅ | ✅ |  |  |  |
 | moo | codecontests-1515-g-phoenix-and-odometers-moo | ❌ |  |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |
 | odin | codecontests-230-c-shifts-odin | ❌ |  |  |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| scala | codecontests-1172-e-nauuo-and-odt-scala | ❌ |  |  |  |  |  | ✅ | ✅ |  | ✅ |  |
+| scala | codecontests-1172-e-nauuo-and-odt-scala | ❌ |  |  |  | ✅ |  | ✅ | ✅ |  | ✅ |  |
 | scala | codecontests-13-e-holes-scala | ❌ |  |  |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | zig | codecontests-1142-d-foreigner-zig | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  | ✅ |  |
 
