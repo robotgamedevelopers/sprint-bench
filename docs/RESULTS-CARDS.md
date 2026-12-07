@@ -862,7 +862,7 @@ No Frontier cards have been selected yet.
 | odin | codecontests-888-b-buggy-robot-odin | ✅ |  |  |  |  | ✅ | ✅ |
 | odin | codecontests-92-a-chips-odin | ✅ |  |  |  |  |  |  |
 | odin | codecontests-931-a-friends-meeting-odin | ✅ | ✅ |  |  | ✅ |  |  |
-| odin | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-odin | ✅ | ✅ |  |  | ✅ | ✅ |  |
+| odin | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-odin | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |
 | odin | codecontests-990-a-commentary-boxes-odin | ✅ | ✅ |  |  | ✅ |  |  |
 | odin | ex-basics-monitor-rush-odin | ✅ | ✅ |  |  | ✅ |  |  |
 | odin | ex-hamming-odin | ✅ | ✅ |  |  | ✅ |  |  |
@@ -928,7 +928,7 @@ No Frontier cards have been selected yet.
 | python | mbpp-644-python | ✅ |  |  |  |  |  |  |
 | python | mbpp-732-python | ✅ |  |  |  |  |  |  |
 | python | mbpp-753-python | ✅ |  |  |  |  |  |  |
-| python | mbpp-759-python | ✅ |  |  |  |  |  |  |
+| python | mbpp-759-python | ✅ |  |  |  |  |  | ✅ |
 | python | mbpp-769-python | ✅ |  |  |  | ✅ | ✅ | ✅ |
 | python | mbpp-770-python | ✅ |  |  |  | ✅ |  |  |
 | python | mbpp-788-python | ✅ |  |  |  | ✅ |  |  |
@@ -991,7 +991,7 @@ No Frontier cards have been selected yet.
 | rust | mbpp-644-rust | ✅ |  |  |  |  |  |  |
 | rust | mbpp-71-rust | ✅ |  |  |  |  |  |  |
 | rust | mbpp-770-rust | ✅ | ✅ |  |  | ✅ |  |  |
-| rust | mbpp-782-rust | ✅ |  |  |  |  | ✅ |  |
+| rust | mbpp-782-rust | ✅ |  |  |  |  | ✅ | ✅ |
 | rust | mbpp-99-rust | ✅ | ✅ |  |  | ✅ |  |  |
 | scala | codecontests-1131-a-sea-battle-scala | ✅ | ✅ |  |  | ✅ |  |  |
 | scala | codecontests-1263-e-editor-scala | ✅ | ✅ |  |  | ✅ |  |  |
@@ -1122,7 +1122,7 @@ No Frontier cards have been selected yet.
 | zig | codecontests-1131-a-sea-battle-zig | ✅ | ✅ |  |  |  |  |  |
 | zig | codecontests-1167-a-telephone-number-zig | ✅ | ✅ |  |  | ✅ |  |  |
 | zig | codecontests-1236-a-stones-zig | ✅ |  |  |  |  |  |  |
-| zig | codecontests-1271-a-suits-zig | ✅ | ✅ |  |  | ✅ | ✅ |  |
+| zig | codecontests-1271-a-suits-zig | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |
 | zig | codecontests-1300-a-non-zero-zig | ✅ |  |  |  |  |  |  |
 | zig | codecontests-1445-b-elimination-zig | ✅ | ✅ |  |  | ✅ |  |  |
 | zig | codecontests-1475-a-odd-divisor-zig | ✅ |  |  |  |  |  |  |
