@@ -2,7 +2,7 @@ Tier,Language,Card,inky flash,inky pro,DeepSeek v4.1 Flash,DeepSeek v4.0 Pro,Hai
 Heavy,cpp,bapc-2020-c-cpp,,,fail,fail,,,,,pass,pass,pass,pass,,,pass,
 Heavy,cpp,codecontests-1260-d-a-game-with-traps-cpp,,,fail,,,,,,pass,pass,pass,pass,,,pass,
 Heavy,csharp,codecontests-1056-h-detect-robots-csharp,,,fail,,,,,,pass,pass,pass,pass,,,pass,
-Heavy,goose,codecontests-1019-e-raining-season-goose,,,fail,,,,,,fail,fail,pass,pass,,,pass,
+Heavy,goose,codecontests-1019-e-raining-season-goose,,,fail,pass,,,,,fail,fail,pass,pass,,,pass,
 Heavy,lobster,codecontests-1054-h-epic-convolution-lobster,,,fail,,,,,,fail,fail,pass,pass,,,,
 Heavy,lobster,codecontests-1129-d-isolation-lobster,,,fail,fail,,,,,fail,fail,pass,pass,,,,
 Heavy,lobster,codecontests-1216-f-wi-fi-lobster,,,fail,,,,,,fail,fail,pass,pass,,,fail,

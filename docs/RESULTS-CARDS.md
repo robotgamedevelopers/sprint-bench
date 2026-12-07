@@ -20,7 +20,7 @@ No Frontier cards have been selected yet.
 | cpp | bapc-2020-c-cpp | ❌ | ❌ |  |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | cpp | codecontests-1260-d-a-game-with-traps-cpp | ❌ |  |  |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | csharp | codecontests-1056-h-detect-robots-csharp | ❌ |  |  |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| goose | codecontests-1019-e-raining-season-goose | ❌ |  |  |  | ❌ | ❌ | ✅ | ✅ |  | ✅ |  |
+| goose | codecontests-1019-e-raining-season-goose | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  | ✅ |  |
 | lobster | codecontests-1054-h-epic-convolution-lobster | ❌ |  |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |
 | lobster | codecontests-1129-d-isolation-lobster | ❌ | ❌ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |
 | lobster | codecontests-1216-f-wi-fi-lobster | ❌ |  |  |  | ❌ | ❌ | ✅ | ✅ |  | ❌ |  |
