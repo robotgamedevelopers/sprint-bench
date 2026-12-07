@@ -32,7 +32,7 @@ Failed includes card timeouts. Not Attempted includes every card without a recor
 | DeepSeek v4.1 Flash | 90 | 0 | 10 |
 | Grok | 90 | 2 | 8 |
 | DeepSeek v4.0 Pro | 77 | 6 | 17 |
-| MiniMax M4 | 41 | 2 | 57 |
+| MiniMax M4 | 56 | 4 | 40 |
 | Spark | 14 | 0 | 86 |
 | Terra | 12 | 5 | 83 |
 | Sol 6.2 | 2 | 0 | 98 |
