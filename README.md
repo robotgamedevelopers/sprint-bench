@@ -6,8 +6,8 @@ Originally built to help optimize [inky](https://github.com/robotgamedevelopers/
 
 | Browse cards | Difficulty target |
 | --- | --- |
-| [Flash](https://github.com/robotgamedevelopers/sprint-bench/tree/stella/flash-pro-1000/flash/) | Fast, easy tasks that `inky`, DeepSeek v4.1 Flash, Haiku, Luna and Hydrogen all solve. |
-| [Pro](https://github.com/robotgamedevelopers/sprint-bench/tree/stella/flash-pro-1000/pro/) | Tasks that `inky` fails, but Sonnet, Terra, Hydrogen all solve. |
+| [Flash](https://github.com/robotgamedevelopers/sprint-bench/tree/stella/flash-pro-1000/flash/) | Fast, easy tasks that inky, DeepSeek v4.1 Flash, Haiku, Luna and Hydrogen all solve. |
+| [Pro](https://github.com/robotgamedevelopers/sprint-bench/tree/stella/flash-pro-1000/pro/) | Tasks that inky fails, but Sonnet, Terra, Hydrogen all solve. |
 | [Heavy](https://github.com/robotgamedevelopers/sprint-bench/tree/stella/flash-pro-1000/heavy/) | Tasks that DeepSeek v4.1 Flash fails and most of the other models solve. |
 | [Frontier](https://github.com/robotgamedevelopers/sprint-bench/tree/stella/flash-pro-1000/frontier/) | Tasks that Fable, Astra and Carbon all solve. |
 
