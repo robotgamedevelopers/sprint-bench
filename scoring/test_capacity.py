@@ -1,4 +1,4 @@
-"""Boundary cases for the 1,000-card Flash panel and qualified overflow."""
+"""Live admission, immutable panel composition and qualified routing."""
 from collections import Counter
 import json
 import subprocess
@@ -67,16 +67,16 @@ class CapacityTest(unittest.TestCase):
         self.assertEqual(Counter(catalog.RELEASE_100_LIMITS.values()), {6: 10, 5: 8})
         for tier in catalog.TIERS:
             limits = catalog.TIER_LIMITS[tier]
-            if tier == "heavy":
+            if tier in ("flash", "heavy"):
                 catalog.check_capacity(["go"] * 2000, tier)
                 continue
             full = [lang for lang, limit in limits.items() for _ in range(limit)]
-            capacity = 1000 if tier in ("flash", "pro") else 0
+            capacity = 1000 if tier == "pro" else 0
             self.assertEqual(len(full), capacity)
             catalog.check_capacity(full, tier)
             with self.assertRaisesRegex(ValueError, f"more than {capacity}"):
                 catalog.check_capacity(full + ["go"], tier)
-            if tier in ("flash", "pro"):
+            if tier == "pro":
                 for lang, limit in limits.items():
                     with self.assertRaisesRegex(ValueError, f"maximum {limit}"):
                         catalog.check_capacity([lang] * (limit + 1), tier)
@@ -104,20 +104,21 @@ class CapacityTest(unittest.TestCase):
                 identity.sidecar(p).write_text(json.dumps(identity.derive(p, root)))
                 rows.append(dict(card="go2/" + p.stem, language="go", directory="cards",
                                  brief_sha256=route.brief_sha256(p), proof=f"packet-{i}"))
-            with self.assertRaisesRegex(ValueError, "maximum 56"):
-                route.plan(rows, root)
+            self.assertEqual(len(route.plan(rows, root)), 3)
             ordered = rows[55:] + rows[:55]
             balanced = route.balance_qualified(ordered, root)
-            self.assertEqual([r["directory"] for r in balanced], ["flash", "extra", "extra"] + ["flash"] * 55)
+            self.assertEqual([r["directory"] for r in balanced], ["flash"] * 58)
             self.assertEqual([r["proof"] for r in balanced], [r["proof"] for r in ordered])
             self.assertEqual({(p.stem, w) for p, w in route.plan(balanced, root)},
-                             {("p55", catalog.READY), ("p56", catalog.EXTRA), ("p57", catalog.EXTRA)})
+                             {("p55", catalog.READY), ("p56", catalog.READY), ("p57", catalog.READY)})
             with self.assertRaisesRegex(ValueError, "omits installed"):
                 route.balance_qualified(ordered[:-1], root)
             with self.assertRaisesRegex(ValueError, "demote"):
                 route.balance_qualified([dict(rows[0], directory="extra")] + rows[1:], root)
             with self.assertRaisesRegex(ValueError, "repeated"):
                 route.balance_qualified(ordered + [ordered[0]], root)
+            curated = [dict(r, directory="extra") if r["card"] == "go2/p57" else r for r in ordered]
+            self.assertEqual(route.balance_qualified(curated, root)[2]["directory"], "extra")
             pro = [dict(r, directory="pro") if r["card"] == "go2/p57" else r for r in ordered]
             routed = route.balance_qualified(pro, root)
             self.assertEqual(routed[2]["directory"], "pro")

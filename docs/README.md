@@ -48,7 +48,7 @@ the Flash and Pro directories contain the briefs and starter files for those pan
 
 Flash is the default. `--extra` selects qualified surplus and `--incoming` selects cards awaiting qualification. To repeat a historical run, `--legacy-100` selects the [v0.1.0 roster](../panels/v0.1.0.json) and `--legacy-500` selects the [original five-tier roster](../panels/five-tier-500.json), both with the current scorer.
 
-`python3 scoring/route.py ROUTING.tsv --balance-qualified` applies a complete approved table, with columns `card`, `language`, `directory` and `brief_sha256`. Route current candidates to `flash/` or `pro/`. Approved cards above their tier's language quota go into `extra/reserve/`. Add `--check` to inspect the planned moves. After applying a table, run `python3 scoring/panel.py write VERSION` and `python3 scoring/panel.py check`.
+`python3 scoring/route.py ROUTING.tsv --balance-qualified` applies a complete approved table, with columns `card`, `language`, `directory` and `brief_sha256`. Route current candidates to `flash/` or `pro/`. Flash accepts every independently verified qualifying card, including when a language already meets its representation target. An explicit diversity review can place closely related examples in `extra/reserve/` while retaining their qualification evidence. Pro still routes overflow above its language quota to `extra/reserve/`. Add `--check` to inspect the planned moves. After applying a table, run `python3 scoring/panel.py write VERSION` and `python3 scoring/panel.py check`.
 
 
 ## Card identity

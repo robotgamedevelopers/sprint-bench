@@ -14,11 +14,14 @@ LANGUAGES = frozenset("c cpp csharp gdscript go goose java js kotlin lobster lua
 SIX_PLACES = frozenset("js starlark cpp gdscript java lua go rust moo odin".split())
 RELEASE_100_LIMITS = {lang: 6 if lang in SIX_PLACES else 5 for lang in LANGUAGES}
 TARGET = 1000
+# Historical frozen panel composition. Live Flash admission uses verified difficulty.
 READY_LIMITS = {lang: count + 50 for lang, count in RELEASE_100_LIMITS.items()}
 PRO_56 = frozenset("c cpp csharp gdscript goose kotlin lobster python scala zig".split())
 PRO_LIMITS = {lang: 56 if lang in PRO_56 else 55 for lang in LANGUAGES}
 TIER_LIMITS = {tier: dict.fromkeys(LANGUAGES, 0) for tier in TIERS}
-TIER_LIMITS.update(flash=READY_LIMITS, pro=PRO_LIMITS, heavy=dict.fromkeys(LANGUAGES, float("inf")))
+for tier in ("flash", "heavy"):
+    TIER_LIMITS[tier] = dict.fromkeys(LANGUAGES, float("inf"))
+TIER_LIMITS["pro"] = PRO_LIMITS
 
 
 def check_capacity(languages, tier=READY) -> None:

@@ -1,8 +1,8 @@
 {
- "panel": "sprint-bench-panel-hydrogen-pro-final-misses-heavy",
- "digest": "ce2c2ab889b028367a7d6d4acf9e8f53d5bd6c0d664055f103e3319c7841393e",
- "version": "hydrogen-pro-final-misses-heavy",
- "scoring_sha256": "db227b4ed603a0948ba5c4f0c0955045dd2f1b54607f1d298379cae126c81bd8",
+ "panel": "sprint-bench-panel-flash-uncapped-admission",
+ "digest": "cc3ccf01d00592ea6a99733b1fef8984a187cdc7a7429937f439b9c622518007",
+ "version": "flash-uncapped-admission",
+ "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
  "cards": [
   {
    "card": "c2/128-bit-integers-and-fixed-point",
@@ -28835,7 +28835,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-inky-first-flash-deadlines",
-  "digest": "93d09f3c546ac81620220982ab976a0de6f04a31c9d236398ea8ddf4f139c03a"
+  "panel": "sprint-bench-panel-hydrogen-pro-final-misses-heavy",
+  "digest": "ce2c2ab889b028367a7d6d4acf9e8f53d5bd6c0d664055f103e3319c7841393e"
  }
 }

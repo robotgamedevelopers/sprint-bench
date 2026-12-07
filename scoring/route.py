@@ -7,7 +7,8 @@
 The TSV names each approved card, language, directory and brief_sha256. The complete
 table determines the destination of every qualified card. Unlisted cards move to
 incoming/. With --balance-qualified the table must include every installed qualified
-card; new assignments over their tier's language limit move to extra/. Existing tier
+card; new assignments over a capped tier's language limit move to extra/. Flash
+has no total or per-language cap. Existing tier
 assignments retain priority. A legacy directory named cards maps to flash.
 """
 from __future__ import annotations
@@ -44,7 +45,7 @@ def locate(card: str, root: Path = ROOT) -> Path | None:
 
 
 def balance_qualified(rows: list[dict], root: Path = ROOT) -> list[dict]:
-    """Keep current assignments. Fit newly approved READY requests into their language quotas.
+    """Keep current assignments. Apply language quotas only to capped tiers.
 
     The caller supplies the complete approved routing table, in admission priority order.
     Every proof and identity field remains attached to its input row. An explicit extra row
