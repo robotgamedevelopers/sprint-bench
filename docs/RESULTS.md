@@ -391,7 +391,9 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | goose | codecontests-1353-f-decreasing-heights-goose | ❌ | ✅ |  |  |  |  |
 | goose | codecontests-1370-e-binary-subsequence-rotation-goose | ❌ | ✅ |  |  |  |  |
 | goose | codecontests-1459-b-move-and-turn-goose | ✅ | ✅ |  | ✅ |  |  |
+| goose | codecontests-1475-a-odd-divisor-goose | ✅ |  |  |  |  |  |
 | goose | codecontests-1525-a-potion-making-goose | ✅ | ✅ |  | ✅ |  |  |
+| goose | codecontests-4-a-watermelon-goose | ✅ |  |  |  |  |  |
 | goose | codecontests-476-a-dreamoon-and-stairs-goose | ✅ | ✅ |  | ✅ |  |  |
 | goose | codecontests-479-a-expression-goose | ✅ | ✅ |  |  |  |  |
 | goose | codecontests-50-a-domino-piling-goose | ✅ | ✅ |  | ✅ |  |  |
@@ -668,6 +670,7 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | lobster | codecontests-479-a-expression-lobster | ✅ | ✅ |  | ✅ |  |  |
 | lobster | codecontests-50-a-domino-piling-lobster | ✅ |  |  |  |  |  |
 | lobster | codecontests-50-b-choosing-symbol-pairs-lobster | ✅ | ✅ |  | ✅ |  |  |
+| lobster | codecontests-92-a-chips-lobster | ✅ |  |  |  |  |  |
 | lobster | codecontests-931-a-friends-meeting-lobster | ✅ |  |  |  |  |  |
 | lobster | codecontests-984-a-game-lobster | ✅ |  |  |  |  |  |
 | lobster | mbpp-572-lobster | ✅ |  |  |  |  |  |
@@ -678,11 +681,14 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | lua | codecontests-1167-a-telephone-number-lua | ✅ | ✅ |  | ✅ |  |  |
 | lua | codecontests-1216-f-wi-fi-lua | ❌ | ✅ |  |  |  |  |
 | lua | codecontests-1221-g-graph-and-numbers-lua | ❌ | ✅ |  |  |  |  |
+| lua | codecontests-1236-a-stones-lua | ✅ |  |  |  |  |  |
 | lua | codecontests-1263-e-editor-lua | ✅ | ✅ |  |  |  |  |
 | lua | codecontests-1271-a-suits-lua | ✅ |  |  |  |  |  |
+| lua | codecontests-1300-a-non-zero-lua | ✅ |  |  |  |  |  |
 | lua | codecontests-1328-a-divisibility-problem-lua | ✅ | ✅ |  | ✅ |  |  |
 | lua | codecontests-1392-a-omkar-and-password-lua | ✅ | ✅ |  | ✅ |  |  |
 | lua | codecontests-145-a-lucky-conversion-lua | ✅ | ✅ |  | ✅ |  |  |
+| lua | codecontests-1475-a-odd-divisor-lua | ✅ |  |  |  |  |  |
 | lua | codecontests-1525-a-potion-making-lua | ✅ | ✅ |  | ✅ |  |  |
 | lua | codecontests-1535-a-fair-playoff-lua | ✅ | ✅ |  | ✅ |  |  |
 | lua | codecontests-1562-a-the-miracle-and-the-sleeper-lua | ✅ | ✅ |  | ✅ |  |  |
@@ -695,6 +701,7 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | lua | codecontests-21-c-stripe-2-lua | ✅ | ✅ |  | ✅ |  |  |
 | lua | codecontests-381-a-sereja-and-dima-lua | ✅ | ✅ |  |  |  |  |
 | lua | codecontests-386-a-second-price-auction-lua | ✅ | ✅ |  |  |  |  |
+| lua | codecontests-4-a-watermelon-lua | ✅ |  |  |  |  |  |
 | lua | codecontests-401-a-vanya-and-cards-lua | ✅ | ✅ |  | ✅ |  |  |
 | lua | codecontests-432-a-choosing-teams-lua | ✅ | ✅ |  | ✅ |  |  |
 | lua | codecontests-463-b-caisa-and-pylons-lua | ✅ | ✅ |  | ✅ |  |  |
@@ -713,6 +720,7 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | lua | codecontests-876-a-trip-for-meal-lua | ✅ |  |  |  |  |  |
 | lua | codecontests-888-b-buggy-robot-lua | ✅ |  |  |  |  |  |
 | lua | codecontests-899-a-splitting-in-teams-lua | ✅ |  |  |  |  |  |
+| lua | codecontests-92-a-chips-lua | ✅ |  |  |  |  |  |
 | lua | codecontests-931-a-friends-meeting-lua | ✅ |  |  |  |  |  |
 | lua | codecontests-984-a-game-lua | ✅ | ✅ |  |  |  |  |
 | lua | codecontests-990-a-commentary-boxes-lua | ✅ | ✅ |  |  |  |  |
@@ -728,6 +736,7 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | moo | codecontests-112-a-petya-and-strings-moo | ✅ | ✅ |  | ✅ |  |  |
 | moo | codecontests-1131-a-sea-battle-moo | ✅ | ✅ |  | ✅ |  |  |
 | moo | codecontests-1167-a-telephone-number-moo | ✅ | ✅ |  | ✅ |  |  |
+| moo | codecontests-1236-a-stones-moo | ✅ |  |  |  |  |  |
 | moo | codecontests-1263-e-editor-moo | ❌ | ✅ |  |  |  |  |
 | moo | codecontests-1271-a-suits-moo | ✅ |  |  |  |  |  |
 | moo | codecontests-13-e-holes-moo |  | ✅ |  |  |  |  |
@@ -747,6 +756,7 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | moo | codecontests-230-c-shifts-moo | ✅ | ✅ |  | ✅ |  |  |
 | moo | codecontests-381-a-sereja-and-dima-moo | ✅ | ✅ |  | ✅ |  |  |
 | moo | codecontests-386-a-second-price-auction-moo | ✅ | ✅ |  | ✅ |  |  |
+| moo | codecontests-4-a-watermelon-moo | ✅ |  |  |  |  |  |
 | moo | codecontests-401-a-vanya-and-cards-moo | ✅ | ✅ |  | ✅ |  |  |
 | moo | codecontests-432-a-choosing-teams-moo | ✅ | ✅ |  | ✅ |  |  |
 | moo | codecontests-463-b-caisa-and-pylons-moo | ✅ | ✅ |  |  |  |  |
@@ -762,6 +772,7 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | moo | codecontests-876-a-trip-for-meal-moo | ✅ |  |  |  |  |  |
 | moo | codecontests-888-b-buggy-robot-moo | ✅ | ✅ |  | ✅ |  |  |
 | moo | codecontests-899-a-splitting-in-teams-moo | ✅ | ✅ |  | ✅ |  |  |
+| moo | codecontests-92-a-chips-moo | ✅ |  |  |  |  |  |
 | moo | codecontests-931-a-friends-meeting-moo | ✅ |  |  |  |  |  |
 | moo | codecontests-984-a-game-moo | ✅ | ✅ |  | ✅ |  |  |
 | moo | codecontests-990-a-commentary-boxes-moo | ✅ |  |  | ✅ |  |  |
@@ -775,10 +786,12 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | odin | codecontests-1167-a-telephone-number-odin | ✅ | ✅ |  | ✅ |  |  |
 | odin | codecontests-1202-f-you-are-given-some-letters-odin |  | ✅ |  |  |  |  |
 | odin | codecontests-1216-f-wi-fi-odin |  | ✅ |  |  |  |  |
+| odin | codecontests-1236-a-stones-odin | ✅ |  |  |  |  |  |
 | odin | codecontests-1271-a-suits-odin | ✅ | ✅ |  |  |  |  |
 | odin | codecontests-13-e-holes-odin |  | ✅ |  |  |  |  |
 | odin | codecontests-1353-f-decreasing-heights-odin | ❌ | ✅ |  |  |  |  |
 | odin | codecontests-1366-a-shovels-and-swords-odin | ✅ | ✅ |  | ✅ |  |  |
+| odin | codecontests-1604-a-era-odin | ✅ |  |  |  |  |  |
 | odin | codecontests-1619-b-squares-and-cubes-odin | ✅ | ✅ |  |  |  |  |
 | odin | codecontests-168-a-wizards-and-demonstration-odin | ✅ | ✅ |  | ✅ |  |  |
 | odin | codecontests-381-a-sereja-and-dima-odin | ✅ |  |  |  |  |  |
@@ -790,11 +803,13 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | odin | codecontests-479-a-expression-odin | ✅ | ✅ |  | ✅ |  |  |
 | odin | codecontests-50-a-domino-piling-odin | ✅ | ✅ |  | ✅ |  |  |
 | odin | codecontests-50-b-choosing-symbol-pairs-odin | ✅ |  |  |  |  |  |
+| odin | codecontests-520-a-pangram-odin | ✅ |  |  |  |  |  |
 | odin | codecontests-610-a-pasha-and-stick-odin | ✅ | ✅ |  | ✅ |  |  |
 | odin | codecontests-617-a-elephant-odin | ✅ | ✅ |  | ✅ |  |  |
 | odin | codecontests-735-a-ostap-and-grasshopper-odin | ✅ |  |  |  |  |  |
 | odin | codecontests-799-a-carrot-cakes-odin |  | ✅ |  |  |  |  |
 | odin | codecontests-888-b-buggy-robot-odin | ✅ |  |  |  |  |  |
+| odin | codecontests-92-a-chips-odin | ✅ |  |  |  |  |  |
 | odin | codecontests-931-a-friends-meeting-odin | ✅ | ✅ |  | ✅ |  |  |
 | odin | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-odin | ✅ | ✅ |  | ✅ |  |  |
 | odin | codecontests-990-a-commentary-boxes-odin | ✅ | ✅ |  | ✅ |  |  |
@@ -1073,6 +1088,7 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | zig | codecontests-112-a-petya-and-strings-zig | ✅ | ✅ |  | ✅ |  |  |
 | zig | codecontests-1131-a-sea-battle-zig | ✅ | ✅ |  |  |  |  |
 | zig | codecontests-1167-a-telephone-number-zig | ✅ | ✅ |  | ✅ |  |  |
+| zig | codecontests-1236-a-stones-zig | ✅ |  |  |  |  |  |
 | zig | codecontests-1263-e-editor-zig | ❌ | ✅ |  |  |  |  |
 | zig | codecontests-1271-a-suits-zig | ✅ | ✅ |  | ✅ |  |  |
 | zig | codecontests-13-e-holes-zig | ❌ | ✅ |  |  |  |  |
