@@ -13,6 +13,6 @@ Originally built to help optimize [inky](https://github.com/robotgamedevelopers/
 
 Rules: First attempt only. Medium effort unless otherwise specified.
 
-We are working hard to verify all cards. Here are [results so far](docs/RESULTS.md).
+We are working hard to verify all cards. Here are the [results so far](docs/RESULTS.md).
 
 If you find this useful, please [support our work](https://patreon.com/masbandwidth).
