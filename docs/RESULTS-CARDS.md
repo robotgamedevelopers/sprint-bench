@@ -22,7 +22,7 @@ No Frontier cards have been selected yet.
 | csharp | codecontests-1056-h-detect-robots-csharp | ❌ |  |  |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | goose | codecontests-1019-e-raining-season-goose | ❌ |  |  |  | ❌ | ❌ | ✅ | ✅ |  | ✅ |  |
 | lobster | codecontests-1054-h-epic-convolution-lobster | ❌ |  |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |
-| lobster | codecontests-1129-d-isolation-lobster | ❌ |  |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |
+| lobster | codecontests-1129-d-isolation-lobster | ❌ | ❌ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |
 | lobster | codecontests-1216-f-wi-fi-lobster | ❌ |  |  |  | ❌ | ❌ | ✅ | ✅ |  | ❌ |  |
 | lobster | codecontests-1238-g-adilbek-and-the-watering-system-lobster | ❌ |  |  |  | ❌ | ❌ | ✅ | ✅ |  | ❌ |  |
 | lobster | codecontests-1370-e-binary-subsequence-rotation-lobster | ❌ | ❌ |  |  | ❌ | ❌ | ✅ | ✅ |  | ❌ |  |
@@ -49,7 +49,7 @@ No Frontier cards have been selected yet.
 | c | codecontests-1451-a-subtract-or-divide-c | ❌ |  | ✅ | ✅ |  |  |  | ✅ |  | ✅ |  |
 | cpp | bapc-2018-hamster-cpp | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | cpp | bapc-2023-examstudyplanning-cpp | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
-| cpp | bapc-2023-lockingdoors-cpp | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
+| cpp | bapc-2023-lockingdoors-cpp | ❌ |  | ✅ | ✅ |  |  |  | ✅ |  | ✅ |  |
 | cpp | bapc-2025-accidentalarithmetic-cpp | ❌ |  | ✅ | ✅ |  |  | ✅ | ✅ |  | ✅ |  |
 | cpp | codecontests-1136-d-nastya-is-buying-lunch-cpp | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | cpp | codecontests-1237-d-balanced-playlist-cpp | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
@@ -104,7 +104,7 @@ No Frontier cards have been selected yet.
 | lua | codecontests-230-c-shifts-lua | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | moo | codecontests-1037-g-a-game-on-strings-moo | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | moo | codecontests-1081-h-palindromic-magic-moo | ❌ |  |  |  |  |  |  | ✅ |  | ✅ |  |
-| moo | codecontests-1182-f-maximum-sine-moo | ❌ |  |  |  |  |  | ✅ | ✅ |  | ❌ |  |
+| moo | codecontests-1182-f-maximum-sine-moo | ❌ |  |  | ✅ |  |  | ✅ | ✅ |  | ❌ |  |
 | moo | codecontests-1453-f-even-harder-moo | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | moo | codecontests-1519-f-chests-and-keys-moo | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | odin | codecontests-1056-h-detect-robots-odin | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |

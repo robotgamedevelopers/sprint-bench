@@ -32,7 +32,7 @@ Successful and Failed count graded cards. Not Attempted counts selected cards wi
 | DeepSeek v4.1 Flash | 90 | 0 | 10 |
 | Grok | 90 | 2 | 0 |
 | Terra | 10 | 5 | 85 |
-| DeepSeek v4.0 Pro | 7 | 0 | 93 |
+| DeepSeek v4.0 Pro | 9 | 0 | 91 |
 | inky pro | 3 | 0 | 94 |
 | Haiku | 0 | 0 | 100 |
 | inky flash | 0 | 95 | 5 |
@@ -53,7 +53,7 @@ Successful and Failed count graded cards. Not Attempted counts selected cards wi
 | Grok | 9 | 6 | 0 |
 | Sol 6.2 | 6 | 11 | 3 |
 | Terra | 5 | 13 | 2 |
-| DeepSeek v4.0 Pro | 0 | 2 | 17 |
+| DeepSeek v4.0 Pro | 0 | 3 | 15 |
 | DeepSeek v4.1 Flash | 0 | 20 | 0 |
 | Haiku | 0 | 0 | 20 |
 | inky flash | 0 | 0 | 20 |
