@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-inky-v306-ba7b95023329",
- "digest": "5709fac6ecf4e5c9182f59b694ab88f62e2bd7b69db210ea7d8d01a08fc83000",
- "version": "inky-v306-ba7b95023329",
+ "panel": "sprint-bench-panel-inky-v306-8732168c3ab3",
+ "digest": "102dde3230613fb0d4a07b2a44c7b3d095d17d42d9826b1740f69dbf1ad1726e",
+ "version": "inky-v306-8732168c3ab3",
  "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
  "cards": [
   {
@@ -6095,7 +6095,7 @@
    "base_files_sha256": "6669fbf8a92d2c9c14017cab795000e78b6f255a939d285773d56175a6759d2c",
    "owned": "main.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/codecontests-1451-a-subtract-or-divide-go",
@@ -28835,7 +28835,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-inky-v306-8ceeea9e44f9",
-  "digest": "6a9b8f615fe1c100ea88bf99a4c14aa00da75e4dbaee2bc0950b91ee217e015d"
+  "panel": "sprint-bench-panel-inky-v306-ba7b95023329",
+  "digest": "5709fac6ecf4e5c9182f59b694ab88f62e2bd7b69db210ea7d8d01a08fc83000"
  }
 }

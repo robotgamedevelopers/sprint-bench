@@ -9,7 +9,7 @@ base_files_sha256: 6669fbf8a92d2c9c14017cab795000e78b6f255a939d285773d56175a6759
 cases_sha256: ca8c44110edf436dd642e8d34f782335fbd78c0e9004463e0c868b934100cc70
 owned: main.go
 licence: CC-BY-4.0
-notice: extra/pro/corpus/go2/codecontests-1389-c-good-string-go.base/NOTICE.md
+notice: extra/flash/corpus/go2/codecontests-1389-c-good-string-go.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.go
