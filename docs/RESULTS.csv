@@ -111,7 +111,7 @@ Pro,starlark,codecontests-1096-f-inversion-expectation-starlark,fail,pass,,,,,,p
 Pro,starlark,codecontests-1538-f-interesting-function-starlark,fail,pass,,,,,,,,pass,,,,pass,,
 Pro,starlark,codecontests-1552-f-telepanting-starlark,fail,pass,,,,,,,,pass,,,,pass,,
 Pro,starlark,codecontests-1575-l-longest-array-deconstruction-starlark,fail,pass,,,,,,,,pass,,,,pass,,
-Pro,starlark,codecontests-23-b-party-starlark,fail,pass,,,,,,,,pass,,,,pass,,
+Pro,starlark,codecontests-23-b-party-starlark,fail,pass,,,,,,pass,,pass,,,,pass,,
 Pro,starlark,codecontests-813-d-two-melodies-starlark,fail,pass,,,,,,,,pass,,,,pass,,
 Pro,zig,codecontests-1237-e-balanced-binary-search-trees-zig,fail,,,,,,,,,pass,,,,pass,,
 Pro,zig,codecontests-1425-c-captain-of-knights-zig,fail,pass,pass,,,,,pass,,pass,,,,pass,,
