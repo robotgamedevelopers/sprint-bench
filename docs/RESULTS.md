@@ -10,7 +10,7 @@ Inky has verified **100/100** cards for the language-balanced Easy 100. Each has
 
 DeepSeek v4.1 Flash has run on **1,920/1,920** current Flash and Pro card revisions. The tables show the first attempt on each exact revision. Four Heavy cards passed their first DeepSeek attempt and failed a later run.
 
-Hydrogen has submitted **943/1,000** cards from the frozen Pro panel. The referee has confirmed **929 passes and 3 misses**. 11 submissions await a definitive grade. The submitting runner reported that the first 660 passed the public checks. It used the Antigravity harness with the Flash model setting.
+Hydrogen has submitted **985/1,000** cards from the frozen Pro panel. The referee has confirmed **963 passes and 3 misses**. 19 submissions await a definitive grade. The submitting runner reported that the first 660 passed the public checks. It used the Antigravity harness with the Flash model setting.
 
 Tables follow the [card catalog at a015e385](https://github.com/robotgamedevelopers/sprint-bench/tree/a015e385dc6ef0e206c1515d9ebcb0ec54840298).
 
@@ -1810,7 +1810,7 @@ Tables follow the [card catalog at a015e385](https://github.com/robotgamedevelop
 | scala | codecontests-1458-d-flip-and-reverse-scala |  |  | ✅ |  | ✅ |  |  |
 | scala | codecontests-1464-f-my-beautiful-madness-scala |  |  | ✅ |  | ✅ |  |  |
 | scala | codecontests-1491-h-yuezheng-ling-and-dynamic-tree-scala |  |  | ✅ |  | ✅ |  |  |
-| scala | codecontests-1508-f-optimal-encoding-scala |  |  | ✅ |  |  |  |  |
+| scala | codecontests-1508-f-optimal-encoding-scala |  |  | ✅ |  | ✅ |  |  |
 | scala | codecontests-1513-e-cost-equilibrium-scala |  |  | ✅ |  | ✅ |  |  |
 | scala | codecontests-1519-f-chests-and-keys-scala |  |  | ✅ |  | ✅ |  |  |
 | scala | codecontests-1534-g-a-new-beginning-scala |  |  | ✅ |  | ✅ |  |  |
@@ -1852,7 +1852,7 @@ Tables follow the [card catalog at a015e385](https://github.com/robotgamedevelop
 | starlark | codecontests-1263-e-editor-starlark |  |  | ✅ |  | ✅ |  |  |
 | starlark | codecontests-13-e-holes-starlark |  |  | ✅ |  |  |  |  |
 | starlark | codecontests-1458-a-row-gcd-starlark | ✅ |  | ✅ |  |  |  |  |
-| starlark | codecontests-1486-e-paired-payment-starlark |  |  | ✅ |  |  |  |  |
+| starlark | codecontests-1486-e-paired-payment-starlark |  |  | ✅ |  | ✅ |  |  |
 | starlark | codecontests-1513-e-cost-equilibrium-starlark |  |  | ✅ |  | ✅ |  |  |
 | starlark | codecontests-1515-g-phoenix-and-odometers-starlark |  |  |  |  | ✅ |  |  |
 | starlark | codecontests-1517-g-starry-night-camping-starlark |  |  | ✅ |  | ✅ |  |  |
@@ -1885,34 +1885,34 @@ Tables follow the [card catalog at a015e385](https://github.com/robotgamedevelop
 | starlark | humaneval-157-starlark |  |  | ✅ |  | ✅ |  |  |
 | starlark | humaneval-158-starlark |  |  | ✅ |  | ✅ |  |  |
 | starlark | humaneval-26-starlark |  |  | ✅ |  | ✅ |  |  |
-| starlark | humaneval-35-starlark |  |  | ✅ |  |  |  |  |
-| starlark | humaneval-43-starlark |  |  | ✅ |  |  |  |  |
-| starlark | humaneval-52-starlark |  |  | ✅ |  |  |  |  |
-| starlark | humaneval-82-starlark |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1010-e-store-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1036-g-sources-and-sinks-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1037-g-a-game-on-strings-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1056-h-detect-robots-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1081-h-palindromic-magic-zig |  |  |  |  |  |  |  |
-| zig | codecontests-1103-d-professional-layer-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1108-f-mst-unification-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1129-d-isolation-zig |  |  | ✅ |  |  |  |  |
+| starlark | humaneval-35-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | humaneval-43-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | humaneval-52-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | humaneval-82-starlark |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1010-e-store-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1036-g-sources-and-sinks-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1037-g-a-game-on-strings-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1056-h-detect-robots-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1081-h-palindromic-magic-zig |  |  |  |  | ✅ |  |  |
+| zig | codecontests-1103-d-professional-layer-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1108-f-mst-unification-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1129-d-isolation-zig |  |  | ✅ |  | ✅ |  |  |
 | zig | codecontests-1131-a-sea-battle-zig | ✅ |  | ✅ |  |  |  |  |
-| zig | codecontests-1137-e-train-car-selection-zig |  |  | ✅ |  |  |  |  |
+| zig | codecontests-1137-e-train-car-selection-zig |  |  | ✅ |  | ✅ |  |  |
 | zig | codecontests-1149-b-three-religions-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1149-d-abandoning-roads-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1182-f-maximum-sine-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1187-f-expected-square-beauty-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1197-f-coloring-game-zig |  |  | ✅ |  |  |  |  |
+| zig | codecontests-1149-d-abandoning-roads-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1182-f-maximum-sine-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1187-f-expected-square-beauty-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1197-f-coloring-game-zig |  |  | ✅ |  | ✅ |  |  |
 | zig | codecontests-1202-f-you-are-given-some-letters-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1210-g-mateusz-and-escape-room-zig |  |  |  |  |  |  |  |
-| zig | codecontests-1221-g-graph-and-numbers-zig |  |  |  |  |  |  |  |
-| zig | codecontests-1237-e-balanced-binary-search-trees-zig |  |  |  |  |  |  |  |
-| zig | codecontests-1238-g-adilbek-and-the-watering-system-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1279-f-new-year-and-handle-change-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1307-f-cow-and-vacation-zig |  |  |  |  |  |  |  |
-| zig | codecontests-1313-e-concatenation-with-intersection-zig |  |  | ✅ |  |  |  |  |
-| zig | codecontests-1326-f2-wise-men-hard-version-zig |  |  | ✅ |  |  |  |  |
+| zig | codecontests-1210-g-mateusz-and-escape-room-zig |  |  |  |  | ✅ |  |  |
+| zig | codecontests-1221-g-graph-and-numbers-zig |  |  |  |  | ✅ |  |  |
+| zig | codecontests-1237-e-balanced-binary-search-trees-zig |  |  |  |  | ✅ |  |  |
+| zig | codecontests-1238-g-adilbek-and-the-watering-system-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1279-f-new-year-and-handle-change-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1307-f-cow-and-vacation-zig |  |  |  |  | ✅ |  |  |
+| zig | codecontests-1313-e-concatenation-with-intersection-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1326-f2-wise-men-hard-version-zig |  |  | ✅ |  | ✅ |  |  |
 | zig | codecontests-1334-g-substring-search-zig |  |  |  |  |  |  |  |
 | zig | codecontests-1361-e-james-and-the-chase-zig |  |  |  |  |  |  |  |
 | zig | codecontests-1366-f-jog-around-the-graph-zig |  |  | ✅ |  |  |  |  |
@@ -1979,4 +1979,4 @@ Tables follow the [card catalog at a015e385](https://github.com/robotgamedevelop
 | scala | codecontests-1172-e-nauuo-and-odt-scala |  | ❌ |  |  |  |  | ✅ |
 | scala | codecontests-13-e-holes-scala |  | ❌ |  |  |  |  | ✅ |
 | scala | codecontests-21-c-stripe-2-scala |  | ✅ |  |  |  |  |  |
-| zig | codecontests-1142-d-foreigner-zig |  | ❌ |  |  |  |  |  |
+| zig | codecontests-1142-d-foreigner-zig |  | ❌ |  |  |  |  | ✅ |
