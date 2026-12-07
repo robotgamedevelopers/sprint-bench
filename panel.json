@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-inky-v306-b128291c7a4b",
- "digest": "d6ac985f745deedb00ac403858bf0384bbbacd429b6f69edb9412692bf7c4949",
- "version": "inky-v306-b128291c7a4b",
+ "panel": "sprint-bench-panel-heavy-diverse-20",
+ "digest": "a243cc400404ddb85e1ed6314a8add145e92d8259821ebba6152b3c0e61a8625",
+ "version": "heavy-diverse-20",
  "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
  "cards": [
   {
@@ -1259,7 +1259,7 @@
    "base_files_sha256": "f2e7ab4820df05f5b031ae61e42669d32e49c80cd7109a49e765953671b77b3f",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "heavy"
+   "catalog": "extra"
   },
   {
    "card": "corpus/c2/codenet-p00018-c",
@@ -1740,7 +1740,7 @@
    "base_files_sha256": "0d1dd673fe164944ce3a07e240b02c74278269d10886db4f934551b49a845343",
    "owned": "432.c",
    "family": "corpus",
-   "catalog": "heavy"
+   "catalog": "extra"
   },
   {
    "card": "corpus/c2/mbpp-606-c",
@@ -10177,7 +10177,7 @@
    "base_files_sha256": "48f260b10ab1b2a2bc48f52e8652de55db405fa724d3943ec4223da5ceac7c8b",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "heavy"
+   "catalog": "extra"
   },
   {
    "card": "corpus/java2/codecontests-235-c-cyclical-quest-java",
@@ -14558,7 +14558,7 @@
    "base_files_sha256": "28fbbeb454075c23262e8d90146a0a0bcfe2ed8a921d072d03b564df3f83af6a",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "heavy"
   },
   {
    "card": "corpus/lobster2/codecontests-1131-a-sea-battle-lobster",
@@ -14740,7 +14740,7 @@
    "base_files_sha256": "47f6a1cf34f5320cd8a50cde5ca23daec797cb277ee46315368ac23929abf348",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "heavy"
   },
   {
    "card": "corpus/lobster2/codecontests-1263-e-editor-lobster",
@@ -14961,7 +14961,7 @@
    "base_files_sha256": "24600adb937ed5c54755d83466d592622647f22a11d5bb2cc92dd8db110b4b0a",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "heavy"
   },
   {
    "card": "corpus/lobster2/codecontests-1425-c-captain-of-knights-lobster",
@@ -15130,7 +15130,7 @@
    "base_files_sha256": "319893b8574c7915584ae04cdaaf3818d2931c1864d31c8cccd3f5a61e58ffd2",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "heavy"
   },
   {
    "card": "corpus/lobster2/codecontests-1486-e-paired-payment-lobster",
@@ -24711,7 +24711,7 @@
    "base_files_sha256": "cb8635db74958cce9ea11b2d51c02b85779707a0b59fdea069f6fd3fe8d3508f",
    "owned": "main.scala",
    "family": "corpus",
-   "catalog": "heavy"
+   "catalog": "extra"
   },
   {
    "card": "corpus/scala/codecontests-23-b-party-scala",
@@ -30512,7 +30512,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-inky-v306-7b9860a520b1",
-  "digest": "1f8046a49d0a3805e9f81103e2aba38e3f01223ca6b6cb76d161c50254ac0fce"
+  "panel": "sprint-bench-panel-inky-v306-b128291c7a4b",
+  "digest": "d6ac985f745deedb00ac403858bf0384bbbacd429b6f69edb9412692bf7c4949"
  }
 }

@@ -9,7 +9,7 @@ base_files_sha256: 0d1dd673fe164944ce3a07e240b02c74278269d10886db4f934551b49a845
 cases_sha256: 3610f78a86c8e19b89cbc6d86390d1e900a8012da1a15e8e6d7577df2fb5519b
 owned: 432.c
 licence: Apache-2.0 AND CC-BY-4.0
-notice: extra/heavy/corpus/c2/mbpp-432-c.base/NOTICE.md
+notice: extra/reserve/corpus/c2/mbpp-432-c.base/NOTICE.md
 ---
 tier: flash
 PATHS: 432.c

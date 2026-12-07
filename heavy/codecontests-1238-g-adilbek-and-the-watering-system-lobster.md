@@ -1,23 +1,3 @@
----
-family: corpus
-slot: codecontests-1238-g-adilbek-and-the-watering-system-lobster
-language: lobster2
-corpus_language: lobster
-revision: 1
-base: 5117b1c35e02c48b0699b9bc76e5aca65834234f
-base_files_sha256: 47f6a1cf34f5320cd8a50cde5ca23daec797cb277ee46315368ac23929abf348
-cases_sha256: 5ec4aa8f7be5e791ddd896e9e92530d40c827aa3dd9cd5076a9184de9ee0c66f
-owned: main.lobster
-licence: CC-BY-4.0
-notice: extra/reserve/corpus/lobster2/codecontests-1238-g-adilbek-and-the-watering-system-lobster.base/NOTICE.md
----
-tier: pro
-PATHS: main.lobster
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=lobster2 source=codecontests/1238-g-adilbek-and-the-watering-system kind=spec-impl
-
 # Adilbek and the Watering System (Lobster)
 
 Adilbek has to water his garden. He is going to do it with the help of a complex watering system: he only has to deliver water to it, and the mechanisms will do all the remaining job.
@@ -87,3 +67,5 @@ Run `python3 tests/check.py` to check the published examples.
 ## Source
 
 CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1238/G), via codeforces-or-description2code. See `NOTICE.md`.
+
+[Full card](../extra/heavy/corpus/lobster2/codecontests-1238-g-adilbek-and-the-watering-system-lobster.md) · [Starter files](../extra/heavy/corpus/lobster2/codecontests-1238-g-adilbek-and-the-watering-system-lobster.base/)

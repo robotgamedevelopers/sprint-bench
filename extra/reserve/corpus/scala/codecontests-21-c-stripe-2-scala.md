@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codecontests-21-c-stripe-2-scala
+language: scala
+corpus_language: scala
+revision: 1
+base: b3afd69db358f47df8af412c684faab1ee555b24
+base_files_sha256: cb8635db74958cce9ea11b2d51c02b85779707a0b59fdea069f6fd3fe8d3508f
+cases_sha256: ef5fe7bda54deec7cf2344e30a10eb4bd3d1effc3ffa1914d90c52d699275598
+owned: main.scala
+licence: CC-BY-4.0
+notice: extra/reserve/corpus/scala/codecontests-21-c-stripe-2-scala.base/NOTICE.md
+---
+tier: pro
+PATHS: main.scala
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=scala source=codecontests/21-c-stripe-2 kind=spec-impl
+
 # Stripe 2 (Scala)
 
 ## The task
@@ -51,5 +71,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 21_C. Stripe 2` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/21/C), via codeforces-or-description2code.); see `NOTICE.md`.
-
-[Full card](../extra/heavy/corpus/scala/codecontests-21-c-stripe-2-scala.md) · [Starter files](../extra/heavy/corpus/scala/codecontests-21-c-stripe-2-scala.base/)
