@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-inky-v306-5f909028eb7b",
- "digest": "405f0566782d643e8037806f0b198f98330a72b0c0c2bfbd94aece34241b44ff",
- "version": "inky-v306-5f909028eb7b",
+ "panel": "sprint-bench-panel-inky-v306-f80f48a356cd",
+ "digest": "089acb22dc7edf1b2139a2736a00c6b9413f38f1741c95220d713a00d5cefb08",
+ "version": "inky-v306-f80f48a356cd",
  "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
  "cards": [
   {
@@ -12127,7 +12127,7 @@
    "base_files_sha256": "aa5a1e752a7ae0e3efd55c92290317ace8c3a3a24514b3ae170301916e108d79",
    "owned": "main.kt",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/kotlin/codecontests-1137-e-train-car-selection-kotlin",
@@ -13050,7 +13050,7 @@
    "base_files_sha256": "6bafbb6b1d1930e5b4497ba3dd6eeeceb2c48d625dadfb07a3a6510f71fe9a09",
    "owned": "Solution.kt",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/kotlin/mbpp-293-kotlin",
@@ -18055,7 +18055,7 @@
    "base_files_sha256": "bd7bd07ad3e4926954395ea71e48cf5945d5bbb20caa2df246cfa5f5f2c70699",
    "owned": "main/main.odin",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/odin/codecontests-1137-e-train-car-selection-odin",
@@ -18835,7 +18835,7 @@
    "base_files_sha256": "3d78001367a7d47fc2b7bc7857f17c2cfe7d272cdc6010250a5f9bc5c00321bb",
    "owned": "main/main.odin",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/odin/codecontests-21-c-stripe-2-odin",
@@ -28835,7 +28835,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-flash-uncapped-admission",
-  "digest": "cc3ccf01d00592ea6a99733b1fef8984a187cdc7a7429937f439b9c622518007"
+  "panel": "sprint-bench-panel-inky-v306-5f909028eb7b",
+  "digest": "405f0566782d643e8037806f0b198f98330a72b0c0c2bfbd94aece34241b44ff"
  }
 }

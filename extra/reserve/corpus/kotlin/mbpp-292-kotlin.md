@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: mbpp-292-kotlin
+language: kotlin
+corpus_language: kotlin
+revision: 1
+base: aaeac9cf78ed44d401ce4dd31441cdf3f54ed468
+base_files_sha256: 6bafbb6b1d1930e5b4497ba3dd6eeeceb2c48d625dadfb07a3a6510f71fe9a09
+cases_sha256: 1967283c6dee4ff488a3fcd77850a7ff48adae89372bc533f19218e86b41e085
+owned: Solution.kt
+licence: Apache-2.0 AND CC-BY-4.0
+notice: extra/reserve/corpus/kotlin/mbpp-292-kotlin.base/NOTICE.md
+---
+tier: flash
+PATHS: Solution.kt
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=kotlin source=mbpp/292 kind=spec-impl
+
 # find (Kotlin)
 
 ## The task
@@ -23,5 +43,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from evalplus/mbppplus `Mbpp/292` at `MBPP+ v0.2.0` (Apache-2.0 AND CC-BY-4.0, MBPP+ (EvalPlus), Copyright the EvalPlus Team (Jiawei Liu, Chunqiu Steven Xia, Yuyao Wang, Lingming Zhang), Apache-2.0; built on MBPP (Austin et al. 2021), Copyright Google LLC, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changed by EvalPlus and by sprint-corpus: recast as a language-neutral record with fresh referee cases.); see `NOTICE.md`.
-
-[Full card](../extra/pro/corpus/kotlin/mbpp-292-kotlin.md) · [Starter files](../extra/pro/corpus/kotlin/mbpp-292-kotlin.base/)

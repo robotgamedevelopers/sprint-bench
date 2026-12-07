@@ -1,24 +1,24 @@
 ---
 family: corpus
-slot: codecontests-1131-a-sea-battle-odin
-language: odin
-corpus_language: odin
+slot: codecontests-1131-a-sea-battle-kotlin
+language: kotlin
+corpus_language: kotlin
 revision: 1
-base: 86e36e66abdd23a1d57ab874b19c2946f4e2cfdd
-base_files_sha256: bd7bd07ad3e4926954395ea71e48cf5945d5bbb20caa2df246cfa5f5f2c70699
-cases_sha256: a5e468c64794942353bcdd1d84b34d73ded7bbe233c676699c74368e8f7327dc
-owned: main/main.odin
+base: 8677bdff1a71271467f5f7d3559d57a64822b2ba
+base_files_sha256: aa5a1e752a7ae0e3efd55c92290317ace8c3a3a24514b3ae170301916e108d79
+cases_sha256: 8b0494a67538ffde5c1d4ccba7adf1c5f2e683b4441123fd954ae624ccbaf69f
+owned: main.kt
 licence: CC-BY-4.0
-notice: extra/flash/corpus/odin/codecontests-1131-a-sea-battle-odin.base/NOTICE.md
+notice: extra/pro/corpus/kotlin/codecontests-1131-a-sea-battle-kotlin.base/NOTICE.md
 ---
 tier: flash
-PATHS: main/main.odin
+PATHS: main.kt
 NEEDS: none
 TEST: python3 tests/check.py
 DONE-WHEN: python3 tests/check.py
-TAGS: lang=odin source=codecontests/1131-a-sea-battle kind=spec-impl
+TAGS: lang=kotlin source=codecontests/1131-a-sea-battle kind=spec-impl
 
-# Sea Battle (Odin)
+# Sea Battle (Kotlin)
 
 ## The task
 
@@ -91,7 +91,7 @@ In the second example the field looks as:
 
 ## Interface
 
-Write the whole program in `main/main.odin` (Odin dev-2026-11a, standard library only). It reads the input from standard input and writes the answer to standard output.
+Write the whole program in `main.kt` (Kotlin 2.4 (JVM 21), standard library only). It reads the input from standard input and writes the answer to standard output.
 The output is compared as whitespace-separated tokens.
 The source's time limit is 1000 ms per test (C speed); the check allows more and reports an overrun as a timeout. Use an algorithm that fits the limits in the statement.
 Exit with status 0. Print nothing but the answer.

@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codecontests-1131-a-sea-battle-odin
+language: odin
+corpus_language: odin
+revision: 1
+base: 86e36e66abdd23a1d57ab874b19c2946f4e2cfdd
+base_files_sha256: bd7bd07ad3e4926954395ea71e48cf5945d5bbb20caa2df246cfa5f5f2c70699
+cases_sha256: a5e468c64794942353bcdd1d84b34d73ded7bbe233c676699c74368e8f7327dc
+owned: main/main.odin
+licence: CC-BY-4.0
+notice: extra/pro/corpus/odin/codecontests-1131-a-sea-battle-odin.base/NOTICE.md
+---
+tier: flash
+PATHS: main/main.odin
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=odin source=codecontests/1131-a-sea-battle kind=spec-impl
+
 # Sea Battle (Odin)
 
 ## The task
@@ -85,5 +105,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 1131_A. Sea Battle` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1131/A), via codeforces-or-description2code.); see `NOTICE.md`.
-
-[Full card](../extra/flash/corpus/odin/codecontests-1131-a-sea-battle-odin.md) · [Starter files](../extra/flash/corpus/odin/codecontests-1131-a-sea-battle-odin.base/)

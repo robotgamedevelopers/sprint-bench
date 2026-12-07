@@ -9,7 +9,7 @@ base_files_sha256: 3d78001367a7d47fc2b7bc7857f17c2cfe7d272cdc6010250a5f9bc5c0032
 cases_sha256: 2abfdd00f0533d7b41d8bc51209f61ccfb68b457261a98c5e75b078dedb5ae85
 owned: main/main.odin
 licence: CC-BY-4.0
-notice: extra/pro/corpus/odin/codecontests-191-d-metro-scheme-odin.base/NOTICE.md
+notice: extra/reserve/corpus/odin/codecontests-191-d-metro-scheme-odin.base/NOTICE.md
 ---
 tier: pro
 PATHS: main/main.odin
