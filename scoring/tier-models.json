@@ -30,5 +30,21 @@
     "Astra 6.2",
     "Carbon",
     "Neon"
+  ],
+  "Heavy": [
+    "Hydrogen",
+    "Neon",
+    "DeepSeek v4.0 Pro",
+    "MiniMax M4",
+    "Grok",
+    "Astra 6.2",
+    "Sol 6.2",
+    "Terra",
+    "Luna",
+    "DeepSeek v4.1 Flash",
+    "Haiku",
+    "Opus 5.5",
+    "Sonnet",
+    "Spark"
   ]
 }

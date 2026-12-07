@@ -9,7 +9,7 @@ def verify(docs):
     tiers = ('Flash', 'Pro', 'Heavy', 'Frontier')
     aliases = {'M4': 'MiniMax M4'}
     rosters = json.loads((docs.parent / 'scoring/tier-models.json').read_text())
-    if set(rosters) != {'Flash', 'Pro', 'Frontier'} or any(
+    if set(rosters) != set(tiers) or any(
         not names or len(names) != len(set(names)) for names in rosters.values()
     ):
         raise ValueError('Invalid tier model roster')
@@ -50,6 +50,10 @@ def verify(docs):
         if not line.startswith('| ') or line == '| Model | Successful | Failed | Not Attempted |':
             continue
         model, *values = (cell.strip() for cell in line.strip('|').split('|'))
+        display_names = {'Luna': 'Luna 6.0', 'Terra': 'Terra 6.1'}
+        if model in display_names:
+            raise ValueError(f'Missing model version in {tier} / {model}')
+        model = {label: name for name, label in display_names.items()}.get(model, model)
         key = tier, model
         actual = tuple(map(int, values))
         solves = counts[tier, model, 'pass']
