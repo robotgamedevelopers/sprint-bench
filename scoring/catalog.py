@@ -19,7 +19,7 @@ READY_LIMITS = {lang: count + 50 for lang, count in RELEASE_100_LIMITS.items()}
 PRO_56 = frozenset("c cpp csharp gdscript goose kotlin lobster python scala zig".split())
 PRO_LIMITS = {lang: 56 if lang in PRO_56 else 55 for lang in LANGUAGES}
 TIER_LIMITS = {tier: dict.fromkeys(LANGUAGES, 0) for tier in TIERS}
-for tier in ("flash", "heavy"):
+for tier in ("flash", "heavy", "beyond"):
     TIER_LIMITS[tier] = dict.fromkeys(LANGUAGES, float("inf"))
 TIER_LIMITS["pro"] = PRO_LIMITS
 
