@@ -4,6 +4,8 @@ Each table tracks model performance for that tier. Models get the brief, starter
 
 ✅ Pass · ❌ Fail · Blank means no checked result.
 
+[Download results as csv](https://github.com/robotgamedevelopers/sprint-bench/raw/refs/heads/main/docs/RESULTS.csv)
+
 # Frontier
 
 No Frontier cards have been selected yet.
