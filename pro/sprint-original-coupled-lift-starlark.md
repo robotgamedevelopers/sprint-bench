@@ -1,24 +1,4 @@
----
-family: corpus
-slot: sprint-original-coupled-lift-scala
-language: scala
-corpus_language: scala
-revision: 1
-base: 0eef75835b7dcf8d19881eaa79882392cce19e7d
-base_files_sha256: da3a165fb72b7559f122617aa3142d50f5494b2b312ff8cf0acf23e8bb6ea693
-cases_sha256: 32bd55d129069f06d73d5411af31e4cb8646c721244e8e0795ac82cc2bad3421
-owned: main.scala
-licence: AGPL-3.0-or-later
-notice: extra/flash/corpus/scala/sprint-original-coupled-lift-scala.base/NOTICE.md
----
-tier: beyond
-PATHS: main.scala
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=scala source=sprint-original/coupled-lift kind=spec-impl
-
-# Coupled Precision (Scala)
+# Coupled Precision (Starlark)
 
 ## The task
 
@@ -36,17 +16,19 @@ Print P and E as two decimal integers separated by a space. Count ordered vector
 
 ## Interface
 
-Write the whole program in `main.scala` (Scala 3.10 (scala-cli 1.19, offline), standard library only). It reads the input from standard input and writes the answer to standard output.
+Write the whole program in `main.star` (Starlark (go.starlark.net, pinned), standard library only). It reads the input from standard input and writes the answer to standard output.
 The output is compared as whitespace-separated tokens.
 The source's time limit is 3000 ms per test (C speed); the check allows more and reports an overrun as a timeout. Use an algorithm that fits the limits in the statement.
 Exit with status 0. Print nothing but the answer.
 
 ## Checking
 
-`python3 tests/check.py` (Python 3.11 or newer) builds and runs the public driver () on every case in `tests/check.json` and prints `RESULT pass <n>/<n>` when every case is right. A referee with further cases of the same functions, not in this tree, also scores the work, so implement everything the description promises, not only what the public cases pin down.
+`python3 tests/check.py` (Python 3.11 or newer) runs your program on every case in `tests/check.json` and prints `RESULT pass <n>/<n>` when every case is right. A referee with further cases of the same functions, not in this tree, also scores the work, so implement everything the description promises, not only what the public cases pin down.
 
 Edit only the files in PATHS. Do not edit `tests/`, the other files, or the toolchain. Use the standard library only; nothing may use the network, the clock, or files outside the tree.
 
 ## Source
 
 Adapted from Sprint Bench original `original problem: Coupled Precision` at `aa3c20e877b6` (AGPL-3.0-or-later, Sprint Bench contributors); see `NOTICE.md`.
+
+[Full card](../extra/pro/corpus/starlark/sprint-original-coupled-lift-starlark.md) · [Starter files](../extra/pro/corpus/starlark/sprint-original-coupled-lift-starlark.base/)

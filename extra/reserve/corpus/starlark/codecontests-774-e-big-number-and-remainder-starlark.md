@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codecontests-774-e-big-number-and-remainder-starlark
+language: starlark
+corpus_language: starlark
+revision: 1
+base: 7549239ceaefacc2743192329ed16185ac8794b1
+base_files_sha256: ba10a2822672865318b50024c5de6fbb15f8744dcdb15e75d6a6cd8a00d3fb3e
+cases_sha256: 84980d340feab5953b657d1afdc2ed7f9d8c3fcbe195bcaa74aad00e098242bc
+owned: main.star
+licence: CC-BY-4.0
+notice: extra/reserve/corpus/starlark/codecontests-774-e-big-number-and-remainder-starlark.base/NOTICE.md
+---
+tier: pro
+PATHS: main.star
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=starlark source=codecontests/774-e-big-number-and-remainder kind=spec-impl
+
 # Big Number and Remainder (Starlark)
 
 ## The task
@@ -74,5 +94,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 774_E. Big Number and Remainder` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/774/E), via codeforces-or-description2code.); see `NOTICE.md`.
-
-[Full card](../extra/pro/corpus/starlark/codecontests-774-e-big-number-and-remainder-starlark.md) · [Starter files](../extra/pro/corpus/starlark/codecontests-774-e-big-number-and-remainder-starlark.base/)

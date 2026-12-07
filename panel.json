@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-inky-v306-b713d9f75f12",
- "digest": "b63ade1714ef967c0cca88b7282b4300767ef4d72fc8dd581c0abfe48f93da48",
- "version": "inky-v306-b713d9f75f12",
+ "panel": "sprint-bench-panel-inky-v306-8ceeea9e44f9",
+ "digest": "6a9b8f615fe1c100ea88bf99a4c14aa00da75e4dbaee2bc0950b91ee217e015d",
+ "version": "inky-v306-8ceeea9e44f9",
  "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
  "cards": [
   {
@@ -23502,7 +23502,7 @@
    "base_files_sha256": "86809582beabfad90e8a2a161d2a4a22dcfe986041c90196b3a789bb244ce283",
    "owned": "Solution.scala",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/scala/humaneval-158-scala",
@@ -23983,7 +23983,7 @@
    "base_files_sha256": "da3a165fb72b7559f122617aa3142d50f5494b2b312ff8cf0acf23e8bb6ea693",
    "owned": "main.scala",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/scala/sprint-original-orientation-prefix-scala",
@@ -24646,7 +24646,7 @@
    "base_files_sha256": "ba10a2822672865318b50024c5de6fbb15f8744dcdb15e75d6a6cd8a00d3fb3e",
    "owned": "main.star",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "extra"
   },
   {
    "card": "corpus/starlark/codecontests-794-e-choosing-carrot-starlark",
@@ -25426,7 +25426,7 @@
    "base_files_sha256": "f1973b7a55b80d63e35cad0e05d8d3706f0ebb295e62f7821426a41e885c8721",
    "owned": "main.star",
    "family": "corpus",
-   "catalog": "flash"
+   "catalog": "pro"
   },
   {
    "card": "corpus/starlark/sprint-original-orientation-prefix-starlark",
@@ -28835,7 +28835,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-inky-v306-f3361438a6dd",
-  "digest": "b6975c89a5b0120d48bd2d4bcabba5fa26a0cb72f0ed637ccc0272ac386149bc"
+  "panel": "sprint-bench-panel-inky-v306-b713d9f75f12",
+  "digest": "b63ade1714ef967c0cca88b7282b4300767ef4d72fc8dd581c0abfe48f93da48"
  }
 }
