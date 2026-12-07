@@ -9,7 +9,7 @@ base_files_sha256: e6b7522ee95b43e5f0d1d504407e7f07ca1a02548db54fcedc0515ef17030
 cases_sha256: 018f56fda02e887daf4f65466906ca9758cd861f66ef8541d9c597d97c091c77
 owned: hamming.go
 licence: MIT
-notice: extra/pro/corpus/go2/ex-hamming-go.base/NOTICE.md
+notice: extra/flash/corpus/go2/ex-hamming-go.base/NOTICE.md
 ---
 tier: flash
 PATHS: hamming.go

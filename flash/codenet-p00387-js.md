@@ -1,23 +1,3 @@
----
-family: corpus
-slot: codenet-p00387-js
-language: js2
-corpus_language: js
-revision: 1
-base: 7a5df302ba1fd20e645b5dd817a51bc6786f2124
-base_files_sha256: 89a4e507fad97eee32c1260ffbf751a24467655fa2712bbc725a359d5a31aa6d
-cases_sha256: 92665f4dbfba86c8f248071dc9a283cc364329c32bb7d99ef63b4836e38c434e
-owned: main.js
-licence: CDLA-Permissive-2.0
-notice: extra/pro/corpus/js2/codenet-p00387-js.base/NOTICE.md
----
-tier: pro
-PATHS: main.js
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=js2 source=codenet/p00387 kind=spec-impl
-
 # Party Dress (JavaScript)
 
 ## The task
@@ -84,3 +64,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from IBM/Project_CodeNet `Project_CodeNet/problem_descriptions/p00387.html` at `Project_Code` (CDLA-Permissive-2.0, Project CodeNet 1.0.0, IBM Research (Puri et al., "CodeNet: A Large-Scale AI for Code Dataset for Learning a Diversity of Coding Tasks", arXiv:2105.12655, 2021), CDLA-Permissive-2.0, https://github.com/IBM/Project_CodeNet. Problem originally from AIZU Online Judge; solutions submitted to that judge by their authors.); see `NOTICE.md`.
+
+[Full card](../extra/flash/corpus/js2/codenet-p00387-js.md) · [Starter files](../extra/flash/corpus/js2/codenet-p00387-js.base/)

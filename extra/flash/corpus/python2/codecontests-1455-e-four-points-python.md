@@ -9,7 +9,7 @@ base_files_sha256: 55f01db3354cf3184bb0031f4f3c579ac2d5060061a6a7b2866cb88e5a6a0
 cases_sha256: 0abefef24b2ae63d21eb99b430704a7789a37fa5a1d64c7507f3c4716f66e8c8
 owned: main.py
 licence: CC-BY-4.0
-notice: extra/pro/corpus/python2/codecontests-1455-e-four-points-python.base/NOTICE.md
+notice: extra/flash/corpus/python2/codecontests-1455-e-four-points-python.base/NOTICE.md
 ---
 tier: heavy
 PATHS: main.py

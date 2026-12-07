@@ -55,4 +55,4 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 
 Adapted from exercism/problem-specifications `exercises/hamming` at `81954f930265` (MIT, Copyright (c) 2014, 2019, 2021 Exercism); see `NOTICE.md`.
 
-[Full card](../extra/pro/corpus/go2/ex-hamming-go.md) · [Starter files](../extra/pro/corpus/go2/ex-hamming-go.base/)
+[Full card](../extra/flash/corpus/go2/ex-hamming-go.md) · [Starter files](../extra/flash/corpus/go2/ex-hamming-go.base/)

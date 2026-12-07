@@ -1,23 +1,3 @@
----
-family: corpus
-slot: codenet-p00017-js
-language: js2
-corpus_language: js
-revision: 1
-base: a39e11c3f2ac536888d7e487464177d9e391b9af
-base_files_sha256: 3f2931bae1c84ddcdba67eaf61291a7e55adbdc1448d3f10c827b1d508c63ba3
-cases_sha256: eb78b8d602c5a89006726cc056866b039352ff33be6d09411a79c2392c674547
-owned: main.js
-licence: CDLA-Permissive-2.0
-notice: extra/pro/corpus/js2/codenet-p00017-js.base/NOTICE.md
----
-tier: pro
-PATHS: main.js
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=js2 source=codenet/p00017 kind=spec-impl
-
 # Caesar Cipher (JavaScript)
 
 ## The task
@@ -78,3 +58,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from IBM/Project_CodeNet `Project_CodeNet/problem_descriptions/p00017.html` at `Project_Code` (CDLA-Permissive-2.0, Project CodeNet 1.0.0, IBM Research (Puri et al., "CodeNet: A Large-Scale AI for Code Dataset for Learning a Diversity of Coding Tasks", arXiv:2105.12655, 2021), CDLA-Permissive-2.0, https://github.com/IBM/Project_CodeNet. Problem originally from AIZU Online Judge; solutions submitted to that judge by their authors.); see `NOTICE.md`.
+
+[Full card](../extra/flash/corpus/js2/codenet-p00017-js.md) · [Starter files](../extra/flash/corpus/js2/codenet-p00017-js.base/)

@@ -9,7 +9,7 @@ base_files_sha256: b5e28753c469a9233b66a370e14309cd616d23e52c4563cc5baac64bdcee7
 cases_sha256: a53289bd08c5f2a730b577706d1d867ca87c94305177fb8055a996665ebd9cbb
 owned: Main.java
 licence: CC-BY-4.0
-notice: extra/pro/corpus/java2/codecontests-296-b-yaroslav-and-two-strings-java.base/NOTICE.md
+notice: extra/flash/corpus/java2/codecontests-296-b-yaroslav-and-two-strings-java.base/NOTICE.md
 ---
 tier: pro
 PATHS: Main.java

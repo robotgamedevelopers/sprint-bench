@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codecontests-244-b-undoubtedly-lucky-numbers-java
+language: java2
+corpus_language: java
+revision: 1
+base: 52cf5252e952d4da29d925c75ef074c9172267e3
+base_files_sha256: dc9b1a8833ae3de5834b9af27724803b74b0c89ca614fdfa834c82a344af6c3f
+cases_sha256: 0aef354381c27702bc2999d9f985002e1cceea244da2a93a8fa4391e0e5f64da
+owned: Main.java
+licence: CC-BY-4.0
+notice: extra/flash/corpus/java2/codecontests-244-b-undoubtedly-lucky-numbers-java.base/NOTICE.md
+---
+tier: pro
+PATHS: Main.java
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=java2 source=codecontests/244-b-undoubtedly-lucky-numbers kind=spec-impl
+
 # Undoubtedly Lucky Numbers (Java)
 
 ## The task
@@ -59,5 +79,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 244_B. Undoubtedly Lucky Numbers` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/244/B), via codeforces-or-description2code.); see `NOTICE.md`.
-
-[Full card](../extra/pro/corpus/java2/codecontests-244-b-undoubtedly-lucky-numbers-java.md) · [Starter files](../extra/pro/corpus/java2/codecontests-244-b-undoubtedly-lucky-numbers-java.base/)

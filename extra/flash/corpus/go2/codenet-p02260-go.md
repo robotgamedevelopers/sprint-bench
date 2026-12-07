@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codenet-p02260-go
+language: go2
+corpus_language: go
+revision: 1
+base: ea7fa393f8dbe41d3a1a60205c5d05b65858a2a6
+base_files_sha256: 8907b1f86478e6cdc705de590b02d712e24a9c614683fee78e9d1772891699a5
+cases_sha256: 80dc8ec13f5b5fdcbc2ab28ad053e18a215f28f8f86c3a9ef0c172a6d713217c
+owned: main.go
+licence: CDLA-Permissive-2.0
+notice: extra/flash/corpus/go2/codenet-p02260-go.base/NOTICE.md
+---
+tier: pro
+PATHS: main.go
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=go2 source=codenet/p02260 kind=spec-impl
+
 # Selection Sort (Go)
 
 ## The task
@@ -82,5 +102,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from IBM/Project_CodeNet `Project_CodeNet/problem_descriptions/p02260.html` at `Project_Code` (CDLA-Permissive-2.0, Project CodeNet 1.0.0, IBM Research (Puri et al., "CodeNet: A Large-Scale AI for Code Dataset for Learning a Diversity of Coding Tasks", arXiv:2105.12655, 2021), CDLA-Permissive-2.0, https://github.com/IBM/Project_CodeNet. Problem originally from AIZU Online Judge; solutions submitted to that judge by their authors.); see `NOTICE.md`.
-
-[Full card](../extra/pro/corpus/go2/codenet-p02260-go.md) · [Starter files](../extra/pro/corpus/go2/codenet-p02260-go.base/)
