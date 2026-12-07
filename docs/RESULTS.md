@@ -11,9 +11,9 @@ Failed includes card timeouts. Not Attempted includes every card without a recor
 | inky | 1000 | 0 | 0 |
 | DeepSeek v4.1 Flash | 788 | 0 | 212 |
 | Hydrogen | 767 | 0 | 233 |
-| Luna | 612 | 79 | 309 |
-| Grok | 548 | 0 | 452 |
-| Spark | 77 | 2 | 921 |
+| Luna | 634 | 80 | 286 |
+| Grok | 551 | 0 | 449 |
+| Spark | 79 | 2 | 919 |
 | Terra | 63 | 1 | 936 |
 | Haiku | 0 | 0 | 1000 |
 | Sonnet | 0 | 0 | 1000 |
@@ -44,13 +44,13 @@ Failed includes card timeouts. Not Attempted includes every card without a recor
 | DeepSeek v4.0 Pro | 13 | 7 | 0 |
 | Grok | 9 | 6 | 5 |
 | Astra 6.2 | 8 | 3 | 9 |
-| MiniMax M4 | 6 | 3 | 11 |
+| MiniMax M4 | 7 | 3 | 10 |
 | Sol 6.2 | 6 | 12 | 2 |
 | Terra | 6 | 13 | 1 |
+| Luna | 2 | 18 | 0 |
 | DeepSeek v4.1 Flash | 0 | 20 | 0 |
 | Haiku | 0 | 0 | 20 |
 | inky | 0 | 0 | 20 |
-| Luna | 0 | 0 | 20 |
 | Opus 5.5 | 0 | 0 | 20 |
 | Sonnet | 0 | 0 | 20 |
 | Spark | 0 | 0 | 20 |
