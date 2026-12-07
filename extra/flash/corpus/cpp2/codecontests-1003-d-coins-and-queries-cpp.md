@@ -9,7 +9,7 @@ base_files_sha256: 4f624af1822c689f0b9ff168c80242372a82c6c1705be17f240dbaf779f25
 cases_sha256: a75695a011a0ec0bc01171aac97dad738f3384fef30223a9d2fdc0117f290e52
 owned: main.cpp
 licence: CC-BY-4.0
-notice: extra/pro/corpus/cpp2/codecontests-1003-d-coins-and-queries-cpp.base/NOTICE.md
+notice: extra/flash/corpus/cpp2/codecontests-1003-d-coins-and-queries-cpp.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.cpp

@@ -56,4 +56,4 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 
 Adapted from deepmind/code_contests `train split, problem 1003_D. Coins and Queries` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1003/D), via codeforces-or-description2code.); see `NOTICE.md`.
 
-[Full card](../extra/pro/corpus/cpp2/codecontests-1003-d-coins-and-queries-cpp.md) · [Starter files](../extra/pro/corpus/cpp2/codecontests-1003-d-coins-and-queries-cpp.base/)
+[Full card](../extra/flash/corpus/cpp2/codecontests-1003-d-coins-and-queries-cpp.md) · [Starter files](../extra/flash/corpus/cpp2/codecontests-1003-d-coins-and-queries-cpp.base/)

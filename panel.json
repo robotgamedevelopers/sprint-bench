@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-inky-v306-8732168c3ab3",
- "digest": "102dde3230613fb0d4a07b2a44c7b3d095d17d42d9826b1740f69dbf1ad1726e",
- "version": "inky-v306-8732168c3ab3",
+ "panel": "sprint-bench-panel-inky-v306-c78c334078ec",
+ "digest": "4f13df4403118d6bde574a2af4bfe70244bd905b5eaed4bd8c21a69d886f349c",
+ "version": "inky-v306-c78c334078ec",
  "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
  "cards": [
   {
@@ -1649,7 +1649,7 @@
    "base_files_sha256": "4f624af1822c689f0b9ff168c80242372a82c6c1705be17f240dbaf779f25b1d",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/cpp2/codecontests-1011-a-stages-cpp",
@@ -28835,7 +28835,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-inky-v306-ba7b95023329",
-  "digest": "5709fac6ecf4e5c9182f59b694ab88f62e2bd7b69db210ea7d8d01a08fc83000"
+  "panel": "sprint-bench-panel-inky-v306-8732168c3ab3",
+  "digest": "102dde3230613fb0d4a07b2a44c7b3d095d17d42d9826b1740f69dbf1ad1726e"
  }
 }
