@@ -4,18 +4,6 @@ Each table tracks candidates for its current tier. See the [tier definitions and
 
 ✅ Pass · ❌ Fail · Blank means no checked result.
 
-<!-- live-results:start -->
-
-Inky has verified **100/100** cards for the language-balanced Easy 100. Each has a correct vanilla v3.0.3 low-effort submission in under ten minutes. Referee time is outside the solve clock. The Fast 24 is the fixed subset for quick comparisons.
-
-DeepSeek v4.1 Flash has run on **1,917/1,917** current Flash and Pro card revisions. The tables show the first attempt on each exact revision. Four Heavy cards passed their first DeepSeek attempt and failed a later run.
-
-Hydrogen has submitted **1,000/1,000** cards from the frozen Pro panel. The referee has confirmed **997 passes and 3 misses**. 0 submissions await a definitive grade. The submitting runner reported that all 1,000 passed the public checks. It used the Antigravity harness with the Flash model setting.
-
-Tables follow the [card catalog at 461049f3](https://github.com/robotgamedevelopers/sprint-bench/tree/461049f309b5fad2f762220bed815d2df2b6f546).
-
-<!-- live-results:end -->
-
 ## Flash
 
 | Language | Card | inky flash | DeepSeek | Luna | Hydrogen | Haiku |
