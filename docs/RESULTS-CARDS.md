@@ -19,23 +19,23 @@ No Frontier cards have been selected yet.
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | cpp | bapc-2020-c-cpp | ❌ | ❌ |  |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |
 | cpp | codecontests-1260-d-a-game-with-traps-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  |
-| csharp | codecontests-1056-h-detect-robots-csharp | ❌ |  |  |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1056-h-detect-robots-csharp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  |
 | goose | codecontests-1019-e-raining-season-goose | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  | ✅ |  |  |
 | lobster | codecontests-1054-h-epic-convolution-lobster | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  |
 | lobster | codecontests-1129-d-isolation-lobster | ❌ | ❌ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  |
 | lobster | codecontests-1216-f-wi-fi-lobster | ❌ | ❌ |  |  | ❌ | ❌ | ✅ | ✅ |  | ❌ |  |  |
-| lobster | codecontests-1238-g-adilbek-and-the-watering-system-lobster | ❌ |  |  |  | ❌ | ❌ | ✅ | ✅ |  | ❌ |  |  |
+| lobster | codecontests-1238-g-adilbek-and-the-watering-system-lobster | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  | ❌ |  |  |
 | lobster | codecontests-1370-e-binary-subsequence-rotation-lobster | ❌ | ❌ |  |  | ❌ | ❌ | ✅ | ✅ |  | ❌ |  |  |
-| lobster | codecontests-1392-i-kevin-and-grid-lobster | ❌ |  |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  |
+| lobster | codecontests-1392-i-kevin-and-grid-lobster | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  |
 | lobster | codecontests-1470-e-strange-permutation-lobster | ❌ |  |  |  | ❌ | ❌ | ✅ | ✅ |  | ❌ |  |  |
-| lobster | codecontests-1486-e-paired-payment-lobster | ❌ |  |  |  | ❌ | ✅ | ✅ | ✅ |  | ✅ |  |  |
+| lobster | codecontests-1486-e-paired-payment-lobster | ❌ | ✅ |  |  | ❌ | ✅ | ✅ | ✅ |  | ✅ |  |  |
 | lobster | codecontests-1508-f-optimal-encoding-lobster | ❌ | ❌ |  |  | ❌ |  | ✅ | ✅ |  | ❌ |  |  |
-| lobster | codecontests-865-d-buy-low-sell-high-lobster | ❌ |  |  |  | ❌ | ❌ | ✅ | ✅ |  | ❌ |  |  |
-| lua | codecontests-1081-h-palindromic-magic-lua | ❌ |  |  |  |  |  | ✅ | ✅ |  |  |  |  |
-| moo | codecontests-1515-g-phoenix-and-odometers-moo | ❌ |  |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  |
-| odin | codecontests-230-c-shifts-odin | ❌ |  |  |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  |
-| scala | codecontests-1172-e-nauuo-and-odt-scala | ❌ |  |  |  | ✅ |  | ✅ | ✅ |  | ✅ |  |  |
-| scala | codecontests-13-e-holes-scala | ❌ |  |  |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  |
+| lobster | codecontests-865-d-buy-low-sell-high-lobster | ❌ | ❌ |  |  | ❌ | ❌ | ✅ | ✅ |  | ❌ |  |  |
+| lua | codecontests-1081-h-palindromic-magic-lua | ❌ | ✅ |  |  |  |  | ✅ | ✅ |  |  |  |  |
+| moo | codecontests-1515-g-phoenix-and-odometers-moo | ❌ | ❌ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  |
+| odin | codecontests-230-c-shifts-odin | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  |
+| scala | codecontests-1172-e-nauuo-and-odt-scala | ❌ | ✅ |  |  | ✅ |  | ✅ | ✅ |  | ✅ |  |  |
+| scala | codecontests-13-e-holes-scala | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  |
 | zig | codecontests-1142-d-foreigner-zig | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  | ✅ |  |  |
 
 # Pro
@@ -64,7 +64,7 @@ No Frontier cards have been selected yet.
 | gdscript | codecontests-799-a-carrot-cakes-gdscript | ❌ | ✅ |  |  |  |  |  | ✅ |  | ❌ |  |
 | gdscript | codecontests-988-f-rain-and-umbrellas-gdscript | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |
 | go | codecontests-1149-d-abandoning-roads-go | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
-| go | codecontests-1313-e-concatenation-with-intersection-go | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
+| go | codecontests-1313-e-concatenation-with-intersection-go | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | go | codecontests-1371-f-raging-thunder-go | ❌ | ✅ | ✅ |  |  | ✅ |  | ✅ |  | ✅ |  |
 | goose | codecontests-1129-d-isolation-goose | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
 | goose | codecontests-1137-e-train-car-selection-goose | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |
@@ -100,7 +100,7 @@ No Frontier cards have been selected yet.
 | lua | codecontests-1054-h-epic-convolution-lua | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
 | lua | codecontests-1119-f-niyaz-and-small-degrees-lua | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
 | lua | codecontests-1366-g-construct-the-string-lua | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ |  |
-| lua | codecontests-1458-d-flip-and-reverse-lua | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
+| lua | codecontests-1458-d-flip-and-reverse-lua | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | lua | codecontests-230-c-shifts-lua | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
 | moo | codecontests-1037-g-a-game-on-strings-moo | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
 | moo | codecontests-1081-h-palindromic-magic-moo | ❌ |  |  |  |  |  |  | ✅ |  | ✅ |  |
@@ -118,7 +118,7 @@ No Frontier cards have been selected yet.
 | python | codecontests-429-d-tricky-function-python | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | python | codecontests-712-d-memory-and-scores-python | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | python | codecontests-794-e-choosing-carrot-python | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
-| python | codecontests-859-g-circle-of-numbers-python | ❌ | ✅ |  |  |  | ❌ |  | ✅ |  | ✅ |  |
+| python | codecontests-859-g-circle-of-numbers-python | ❌ | ✅ | ✅ |  |  | ❌ |  | ✅ |  | ✅ |  |
 | rust | codecontests-1208-h-red-blue-tree-rust | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
 | rust | codecontests-1307-f-cow-and-vacation-rust | ❌ |  |  |  |  |  |  | ✅ |  | ✅ |  |
 | rust | codecontests-1326-f2-wise-men-hard-version-rust | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
@@ -129,7 +129,7 @@ No Frontier cards have been selected yet.
 | scala | codecontests-1455-f-string-and-operations-scala | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |
 | scala | codecontests-1491-h-yuezheng-ling-and-dynamic-tree-scala | ❌ | ✅ |  |  |  |  | ✅ | ✅ |  |  |  |
 | scala | codecontests-1513-e-cost-equilibrium-scala | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
-| scala | codecontests-578-d-lcs-again-scala | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
+| scala | codecontests-578-d-lcs-again-scala | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | starlark | codecontests-1096-f-inversion-expectation-starlark | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  | ✅ |  |
 | starlark | codecontests-1538-f-interesting-function-starlark | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
 | starlark | codecontests-1552-f-telepanting-starlark | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
