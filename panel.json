@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-inky-v306-76983a82664e",
- "digest": "84f3a59c77235fc02ec4fb2835c969074ab48d0d63b2533acf152674ac2c973d",
- "version": "inky-v306-76983a82664e",
+ "panel": "sprint-bench-panel-inky-v306-96e700c60fdd",
+ "digest": "a342e636d8d4a1e3514c0677ab1d7a7d42c4cbe2056c7f0cdaf87501853478fc",
+ "version": "inky-v306-96e700c60fdd",
  "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
  "cards": [
   {
@@ -2598,7 +2598,7 @@
    "base_files_sha256": "deed17a37b2cc088e3be9f42f4298cd704e10a0a2bc66237ce8d89623564442c",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/cpp2/codecontests-296-b-yaroslav-and-two-strings-cpp",
@@ -4145,7 +4145,7 @@
    "base_files_sha256": "0eb06c1288a95a681c14b6149de18397539649da3f5050b41e0b73b18524d398",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/csharp2/codenet-p00387-csharp",
@@ -4184,7 +4184,7 @@
    "base_files_sha256": "3ae08a96252ba31567ac6b141af784c39b77ce7018d10f7f00e005752b4c582b",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/csharp2/codenet-p00603-csharp",
@@ -5458,7 +5458,7 @@
    "base_files_sha256": "9b04afca530065744c38120703942c85c1f396039c7d7902064b6997ff219dd1",
    "owned": "solution.gd",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/gdscript/mbpp-293-gdscript",
@@ -5484,7 +5484,7 @@
    "base_files_sha256": "567451db5d65d0f73efde0328bd562e25dfb3e1567eedb22035c15a817a8db04",
    "owned": "solution.gd",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/gdscript/mbpp-388-gdscript",
@@ -5497,7 +5497,7 @@
    "base_files_sha256": "abc846b97486f116dbf8c6d0731ecd56e17a8ce42163caed4182de18e89c64c7",
    "owned": "solution.gd",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/gdscript/mbpp-414-gdscript",
@@ -5575,7 +5575,7 @@
    "base_files_sha256": "56ccf499ac9cab7fdad957d9bb9c246cfb0dc3958ab1d418ccdc21943c959059",
    "owned": "solution.gd",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/gdscript/mbpp-557-gdscript",
@@ -5627,7 +5627,7 @@
    "base_files_sha256": "29fd189b269fede466d3cf83cc36c202fcca12da9a384ffea12458ce934cbc73",
    "owned": "solution.gd",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/gdscript/mbpp-606-gdscript",
@@ -5640,7 +5640,7 @@
    "base_files_sha256": "ccaf01abb4995f573625a360819ca10ca396ee267077537a1ab7fd6e86077abd",
    "owned": "solution.gd",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/gdscript/mbpp-614-gdscript",
@@ -5653,7 +5653,7 @@
    "base_files_sha256": "fba22192eac81c4fe4d87596a5c59e455cffc460889f6fac9d49559d917c6324",
    "owned": "solution.gd",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/gdscript/mbpp-616-gdscript",
@@ -7057,7 +7057,7 @@
    "base_files_sha256": "b0b5c52caba377e493ad12e195a88ec2bc560ff5073f11b3bd5b165fcfd4ab9d",
    "owned": "task432.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/mbpp-439-go",
@@ -7174,7 +7174,7 @@
    "base_files_sha256": "f56a5f91b083204aa89f624a62a4dfcde8a8733e76bc612b185cf8103688bc1f",
    "owned": "task606.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/mbpp-614-go",
@@ -7187,7 +7187,7 @@
    "base_files_sha256": "41deb58695aa3da7bf0a42fa0e06787d2fcc9ea4bf332c4a492dae8beb1d621c",
    "owned": "task614.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/mbpp-616-go",
@@ -8669,7 +8669,7 @@
    "base_files_sha256": "eb6aa68bc64414f2566aef07b3cff2a46e083e55243fe33b46d37286cb875ece",
    "owned": "solution.goose",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/goose2/mbpp-616-goose",
@@ -8695,7 +8695,7 @@
    "base_files_sha256": "b31f153bc8b14fef52f18e085f90453a06bbf74fda6a2840f61c73f210140219",
    "owned": "solution.goose",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/goose2/mbpp-644-goose",
@@ -8773,7 +8773,7 @@
    "base_files_sha256": "bc570d54b9dd3f622c735514c74cf38dace29aa6fd16d57e1a32e213f226997a",
    "owned": "solution.goose",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/goose2/mbpp-782-goose",
@@ -9891,7 +9891,7 @@
    "base_files_sha256": "308bcab51216b584b2c3c5e3f6a0d1af42412993a339a12535a6f581464caaf1",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/java2/codecontests-585-a-gennady-the-dentist-java",
@@ -9917,7 +9917,7 @@
    "base_files_sha256": "00ea7009e913bd0b0df68b4400da2cd232e05a3ce01fdb2998f4b136525cf551",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/java2/codecontests-61-d-eternal-victory-java",
@@ -11542,7 +11542,7 @@
    "base_files_sha256": "18004d28fa48f5602e0946438689f5ee81716441975ac5ccac0bb1750f27f738",
    "owned": "solution.js",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/js2/mbpp-283-js",
@@ -11672,7 +11672,7 @@
    "base_files_sha256": "293ac8a478b47b3525ab18c6766623490cf256ba83e7d1ad77f8d635563844e7",
    "owned": "solution.js",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/js2/mbpp-458-js",
@@ -11724,7 +11724,7 @@
    "base_files_sha256": "066f5d96f074b7e4510c690fa86eab54bc75a7d8cca2ff08ea961d093e54cf07",
    "owned": "solution.js",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/js2/mbpp-586-js",
@@ -11750,7 +11750,7 @@
    "base_files_sha256": "9166d78bc2fa3bdf5031ad0eeada6122984ed9f5a5a3ed432d8400a573d24ab1",
    "owned": "solution.js",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/js2/mbpp-614-js",
@@ -11763,7 +11763,7 @@
    "base_files_sha256": "52ef8c8eda2df74b46bdc45610bedca2e644ed16ec52818162c274ff2a662079",
    "owned": "solution.js",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/js2/mbpp-616-js",
@@ -11776,7 +11776,7 @@
    "base_files_sha256": "c5d23c1e56f2e9aff7a473495d9ef2269eb706c44579306ead230e03b458bfad",
    "owned": "solution.js",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/js2/mbpp-623-js",
@@ -12868,7 +12868,7 @@
    "base_files_sha256": "14044244b5b3a2bd51bf0f2c824b8ba7789242860e90a5c4c7aa61cf1eee60ca",
    "owned": "Solution.kt",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/kotlin/humaneval-158-kotlin",
@@ -12881,7 +12881,7 @@
    "base_files_sha256": "9ef7a8633965e53773fa3d727d78fc84b31ca777f9074a84a27e786c39763b37",
    "owned": "Solution.kt",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/kotlin/humaneval-162-kotlin",
@@ -12933,7 +12933,7 @@
    "base_files_sha256": "f971b9cf27dd397f4b2c9c32971a61bf402a899cca04d9c3ec6649a2d2eebe1b",
    "owned": "Solution.kt",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/kotlin/humaneval-52-kotlin",
@@ -12946,7 +12946,7 @@
    "base_files_sha256": "b4d2fcb3612eb4448eb0981504b2bde4e2c63671b1449549842bea39979b9b52",
    "owned": "Solution.kt",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/kotlin/humaneval-82-kotlin",
@@ -12959,7 +12959,7 @@
    "base_files_sha256": "c1574c03fb413363cd1b071f3ab5a25046ee22a0898a1f3a5e55d2b54fa70f0d",
    "owned": "Solution.kt",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/kotlin/humaneval-99-kotlin",
@@ -17249,7 +17249,7 @@
    "base_files_sha256": "9eba66299bf24f243b353010fb4d347f29bebb9e0d49ebed6dc96812cb3fe94e",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/moo2/codecontests-1525-b-permutation-sort-moo",
@@ -20096,7 +20096,7 @@
    "base_files_sha256": "84798ae3b3f3461645491d79cd11cf5ab9015415e563ed3493eda7514d9ca06a",
    "owned": "main.py",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/python2/codecontests-859-g-circle-of-numbers-python",
@@ -20720,7 +20720,7 @@
    "base_files_sha256": "c24e69ed2c26cf0879ed412998dc3b671fb0214dd5c158df1f590ded2e93e97a",
    "owned": "264.py",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/python2/mbpp-283-python",
@@ -20785,7 +20785,7 @@
    "base_files_sha256": "dc5d2faf97e3f8cf920a8f74e79cd23899c65f39eff1ac66bf4ef0a5cb51a7b7",
    "owned": "310.py",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/python2/mbpp-311-python",
@@ -22163,7 +22163,7 @@
    "base_files_sha256": "24d54aeeb3782aad944386b0684d009151fc646f69f5269ef1192331a7258318",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/rust2/codenet-p00753-rust",
@@ -23515,7 +23515,7 @@
    "base_files_sha256": "42fb8d6f0f4f8b25f6533edd6763bdd6292dc2711756ab47bee1e36dfb178b58",
    "owned": "Solution.scala",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/scala/humaneval-159-scala",
@@ -23567,7 +23567,7 @@
    "base_files_sha256": "6c622b7717ac2b96501b004da9c40bd0fc46e2e74076fd56ea2cca5a8231730c",
    "owned": "Solution.scala",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/scala/humaneval-43-scala",
@@ -23606,7 +23606,7 @@
    "base_files_sha256": "cd4cd8c76d7ac0afcee21ae6dffe24b88fb75b3960358f25b7d12de88c73fc87",
    "owned": "Solution.scala",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/scala/humaneval-99-scala",
@@ -23762,7 +23762,7 @@
    "base_files_sha256": "f0beedfe674c469f9430f5a27bc7e11504d23aaa13c56b4d6809c5a24bc4e189",
    "owned": "Solution.scala",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/scala/mbpp-586-scala",
@@ -24932,7 +24932,7 @@
    "base_files_sha256": "7673cda8a06eb90dac3f9d0deb8a9eabdf8fdc73c8e98da51a13e5eb7a6abbac",
    "owned": "solution.star",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/starlark/humaneval-159-starlark",
@@ -24984,7 +24984,7 @@
    "base_files_sha256": "e59a8a67dc3880f3cfe1706fd894fc8150723b5448570e10d1b93c117093a915",
    "owned": "solution.star",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/starlark/humaneval-42-starlark",
@@ -25010,7 +25010,7 @@
    "base_files_sha256": "e54a89f42df971ef751c59513ee4ae94aafdd02972adbb6ec02a3bc4d5a2bd6b",
    "owned": "solution.star",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/starlark/humaneval-52-starlark",
@@ -25023,7 +25023,7 @@
    "base_files_sha256": "c171064097b54bf9a3f0f74e2aaf3a90444ee2e952fbf8624b31a2b913bad846",
    "owned": "solution.star",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/starlark/humaneval-73-starlark",
@@ -25075,7 +25075,7 @@
    "base_files_sha256": "4f269b48789671c7c67af72ea67148ce7c1ef73ddee4ea61d8b22920a67d7b67",
    "owned": "solution.star",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/starlark/mbpp-132-starlark",
@@ -25101,7 +25101,7 @@
    "base_files_sha256": "beca0aec593994dc659be81df1306eba0153f996b4017a24c4352702fb70ad01",
    "owned": "solution.star",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/starlark/mbpp-170-starlark",
@@ -25127,7 +25127,7 @@
    "base_files_sha256": "51032895bb4ad5078e2c6d068c737d3535cc50785da4bfef9f0a2407f96bbfa8",
    "owned": "solution.star",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/starlark/mbpp-259-starlark",
@@ -28835,7 +28835,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-inky-v306-28f33ef098f0",
-  "digest": "eeaa0b86bc1f300042fdaf588e59a09758f39c7dc3b6d26d5754e0cb72692722"
+  "panel": "sprint-bench-panel-inky-v306-76983a82664e",
+  "digest": "84f3a59c77235fc02ec4fb2835c969074ab48d0d63b2533acf152674ac2c973d"
  }
 }
