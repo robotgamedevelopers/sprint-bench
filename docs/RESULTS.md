@@ -76,6 +76,7 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | c | mbpp-92-c | ✅ | ✅ |  | ✅ |  |  |
 | c | sprint-original-orientation-prefix-c |  | ✅ |  |  |  |  |
 | c | stella-bottleneck-shipment-c |  | ✅ |  |  |  |  |
+| cpp | bapc-2019-g-cpp | ✅ | ✅ |  | ✅ |  |  |
 | cpp | bapc-2021-lopsidedlineup-cpp | ✅ | ✅ |  | ✅ |  | ✅ |
 | cpp | codecontests-1003-d-coins-and-queries-cpp | ✅ | ✅ |  | ✅ |  |  |
 | cpp | codecontests-1011-a-stages-cpp | ✅ | ✅ |  | ✅ |  | ✅ |
@@ -920,6 +921,7 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | starlark | codecontests-1216-f-wi-fi-starlark | ✅ | ✅ |  | ✅ |  |  |
 | starlark | codecontests-1353-f-decreasing-heights-starlark | ❌ | ✅ |  |  |  |  |
 | starlark | codecontests-1370-e-binary-subsequence-rotation-starlark | ❌ | ✅ |  |  |  |  |
+| starlark | codecontests-1458-a-row-gcd-starlark | ✅ | ✅ |  |  |  |  |
 | starlark | codecontests-1458-d-flip-and-reverse-starlark |  | ✅ |  |  |  |  |
 | starlark | codecontests-1527-c-sequence-pair-weight-starlark | ✅ | ✅ |  | ✅ |  |  |
 | starlark | codecontests-21-c-stripe-2-starlark | ✅ | ✅ |  | ✅ |  |  |
@@ -1023,8 +1025,8 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 
 | Language | Card | inky flash | inky pro | DeepSeek | Terra | Hydrogen | Sonnet | M4 |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| c | codecontests-1010-e-store-c |  |  | ✅ |  | ✅ |  |  |
-| c | codecontests-1019-e-raining-season-c |  |  | ✅ |  | ✅ |  |  |
+| c | codecontests-1010-e-store-c | ❌ |  | ✅ |  | ✅ |  |  |
+| c | codecontests-1019-e-raining-season-c | ❌ |  | ✅ |  | ✅ |  |  |
 | c | codecontests-1023-g-pisces-c |  |  |  |  | ✅ |  |  |
 | c | codecontests-1036-g-sources-and-sinks-c |  |  | ✅ |  | ✅ |  |  |
 | c | codecontests-1037-g-a-game-on-strings-c |  |  | ✅ |  | ✅ |  |  |
@@ -1079,8 +1081,7 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | c | sprint-math-matching-barrier-c | ❌ |  | ✅ |  |  |  |  |
 | c | sprint-math-one-lie-identification-c | ❌ |  | ✅ |  |  |  |  |
 | c | sprint-original-coupled-lift-c | ❌ |  | ✅ |  |  |  |  |
-| cpp | bapc-2018-hamster-cpp |  |  | ✅ |  | ✅ |  |  |
-| cpp | bapc-2019-g-cpp |  |  | ✅ |  | ✅ |  |  |
+| cpp | bapc-2018-hamster-cpp | ❌ |  | ✅ |  | ✅ |  |  |
 | cpp | bapc-2023-examstudyplanning-cpp |  |  | ✅ |  | ✅ |  |  |
 | cpp | bapc-2023-lockingdoors-cpp |  |  | ✅ |  | ✅ |  |  |
 | cpp | bapc-2025-accidentalarithmetic-cpp |  |  | ✅ |  | ✅ |  |  |
@@ -1127,7 +1128,7 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | cpp | sprint-math-matching-barrier-cpp | ❌ |  | ✅ |  |  |  |  |
 | cpp | sprint-math-one-lie-identification-cpp | ❌ |  | ✅ |  |  |  |  |
 | cpp | stella-bottleneck-shipment-cpp | ❌ |  | ✅ |  |  |  |  |
-| csharp | codecontests-1010-e-store-csharp |  |  | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1010-e-store-csharp | ❌ |  | ✅ |  | ✅ |  |  |
 | csharp | codecontests-1019-e-raining-season-csharp | ❌ |  | ✅ |  | ✅ |  |  |
 | csharp | codecontests-1023-g-pisces-csharp |  |  |  |  | ✅ |  |  |
 | csharp | codecontests-1036-g-sources-and-sinks-csharp |  |  | ✅ |  | ✅ |  |  |
@@ -1225,7 +1226,7 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | gdscript | sprint-original-coupled-lift-gdscript | ❌ |  | ✅ |  |  |  |  |
 | go | codecontests-1149-d-abandoning-roads-go |  |  | ✅ |  | ✅ |  |  |
 | go | codecontests-1202-f-you-are-given-some-letters-go |  |  | ✅ |  |  |  |  |
-| go | codecontests-13-e-holes-go |  |  | ✅ |  |  |  |  |
+| go | codecontests-13-e-holes-go | ❌ |  | ✅ |  |  |  |  |
 | go | codecontests-1313-e-concatenation-with-intersection-go | ❌ |  | ✅ |  | ✅ |  |  |
 | go | codecontests-1371-f-raging-thunder-go | ❌ |  | ✅ |  | ✅ |  |  |
 | go | codecontests-1458-d-flip-and-reverse-go | ❌ |  | ✅ |  |  |  |  |
@@ -1276,7 +1277,7 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | goose | codecontests-1208-h-red-blue-tree-goose |  |  |  |  | ✅ |  |  |
 | goose | codecontests-1210-g-mateusz-and-escape-room-goose | ❌ |  | ✅ |  | ✅ |  |  |
 | goose | codecontests-1238-g-adilbek-and-the-watering-system-goose | ❌ |  | ✅ |  | ✅ |  |  |
-| goose | codecontests-13-e-holes-goose |  |  | ✅ |  |  |  |  |
+| goose | codecontests-13-e-holes-goose | ❌ |  | ✅ |  |  |  |  |
 | goose | codecontests-1371-f-raging-thunder-goose |  |  | ✅ |  | ✅ |  |  |
 | goose | codecontests-1451-a-subtract-or-divide-goose | ❌ |  | ✅ |  |  |  |  |
 | goose | codecontests-1458-d-flip-and-reverse-goose | ❌ |  | ✅ |  |  |  |  |
@@ -1300,11 +1301,11 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | goose | sprint-math-matching-barrier-goose | ❌ |  | ✅ |  |  |  |  |
 | goose | sprint-math-one-lie-identification-goose | ❌ |  | ✅ |  |  |  |  |
 | goose | sprint-original-coupled-lift-goose | ❌ |  | ✅ |  |  |  |  |
-| java | bapc-2025-accidentalarithmetic-java |  |  | ✅ |  | ✅ |  |  |
+| java | bapc-2025-accidentalarithmetic-java | ❌ |  | ✅ |  | ✅ |  |  |
 | java | codecontests-1129-d-isolation-java | ❌ |  | ✅ |  |  |  |  |
-| java | codecontests-1131-a-sea-battle-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-1131-a-sea-battle-java | ❌ |  | ✅ |  | ✅ |  |  |
 | java | codecontests-1149-b-three-religions-java | ❌ |  | ✅ |  |  |  |  |
-| java | codecontests-1165-e-two-arrays-and-sum-of-functions-java |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-1165-e-two-arrays-and-sum-of-functions-java | ❌ |  | ✅ |  | ✅ |  |  |
 | java | codecontests-1216-f-wi-fi-java |  |  | ✅ |  |  |  |  |
 | java | codecontests-1221-g-graph-and-numbers-java |  |  | ✅ |  |  |  |  |
 | java | codecontests-1234-e-special-permutations-java | ❌ |  | ✅ |  | ✅ |  |  |
@@ -1362,7 +1363,7 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | js | codecontests-1237-e-balanced-binary-search-trees-js | ❌ |  | ✅ |  | ✅ |  |  |
 | js | codecontests-1263-e-editor-js | ❌ |  | ✅ |  | ✅ |  |  |
 | js | codecontests-13-e-holes-js |  |  | ✅ |  |  |  |  |
-| js | codecontests-1353-f-decreasing-heights-js |  |  | ✅ |  |  |  |  |
+| js | codecontests-1353-f-decreasing-heights-js | ❌ |  | ✅ |  |  |  |  |
 | js | codecontests-1486-e-paired-payment-js |  |  |  |  | ✅ |  |  |
 | js | codecontests-1513-e-cost-equilibrium-js |  |  | ✅ |  | ✅ |  |  |
 | js | codecontests-1515-g-phoenix-and-odometers-js |  |  | ✅ |  | ✅ |  |  |
@@ -1414,7 +1415,7 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | kotlin | codecontests-1208-h-red-blue-tree-kotlin |  |  |  |  | ✅ |  |  |
 | kotlin | codecontests-1210-g-mateusz-and-escape-room-kotlin |  |  | ✅ |  | ✅ |  |  |
 | kotlin | codecontests-1216-f-wi-fi-kotlin |  |  | ✅ |  |  |  |  |
-| kotlin | codecontests-1221-g-graph-and-numbers-kotlin |  |  | ✅ |  |  |  |  |
+| kotlin | codecontests-1221-g-graph-and-numbers-kotlin | ❌ |  | ✅ |  |  |  |  |
 | kotlin | codecontests-1238-g-adilbek-and-the-watering-system-kotlin |  |  | ✅ |  | ✅ |  |  |
 | kotlin | codecontests-1279-f-new-year-and-handle-change-kotlin |  |  | ✅ |  | ✅ |  |  |
 | kotlin | codecontests-1307-f-cow-and-vacation-kotlin |  |  | ✅ |  | ✅ |  |  |
@@ -1452,7 +1453,7 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | lobster | codecontests-1149-d-abandoning-roads-lobster |  |  | ✅ |  | ✅ |  |  |
 | lobster | codecontests-1172-e-nauuo-and-odt-lobster |  |  | ✅ |  | ✅ |  |  |
 | lobster | codecontests-1197-f-coloring-game-lobster |  |  | ✅ |  | ✅ |  |  |
-| lobster | codecontests-1202-f-you-are-given-some-letters-lobster |  |  | ✅ |  |  |  |  |
+| lobster | codecontests-1202-f-you-are-given-some-letters-lobster | ❌ |  | ✅ |  |  |  |  |
 | lobster | codecontests-1279-f-new-year-and-handle-change-lobster | ❌ |  | ✅ |  | ✅ |  |  |
 | lobster | codecontests-1313-e-concatenation-with-intersection-lobster |  |  | ✅ |  | ✅ |  |  |
 | lobster | codecontests-1366-f-jog-around-the-graph-lobster |  |  | ✅ |  | ✅ |  |  |
@@ -1548,7 +1549,7 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | lua | sprint-math-one-lie-identification-lua | ❌ |  | ✅ |  |  |  |  |
 | lua | sprint-original-orientation-prefix-lua | ❌ |  | ✅ |  |  |  |  |
 | lua | stella-bottleneck-shipment-lua | ❌ |  | ✅ |  |  |  |  |
-| moo | codecontests-1010-e-store-moo |  |  | ✅ |  | ✅ |  |  |
+| moo | codecontests-1010-e-store-moo | ❌ |  | ✅ |  | ✅ |  |  |
 | moo | codecontests-1019-e-raining-season-moo |  |  | ✅ |  | ✅ |  |  |
 | moo | codecontests-1023-g-pisces-moo | ❌ |  | ✅ |  | ✅ |  |  |
 | moo | codecontests-1036-g-sources-and-sinks-moo |  |  | ✅ |  | ✅ |  |  |
@@ -1656,7 +1657,7 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | odin | sprint-original-orientation-prefix-odin | ❌ |  | ✅ |  |  |  |  |
 | odin | stella-bottleneck-shipment-odin | ❌ |  | ✅ |  |  |  |  |
 | python | cf-1154f-python | ❌ |  | ✅ |  |  |  |  |
-| python | cf-1371f-python |  |  | ✅ |  | ✅ |  |  |
+| python | cf-1371f-python | ❌ |  | ✅ |  | ✅ |  |  |
 | python | codecontests-1029-e-tree-with-small-distances-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-1055-e-segments-on-the-line-python |  |  | ✅ |  | ✅ |  |  |
 | python | codecontests-1065-e-side-transmutations-python | ❌ |  | ✅ |  | ✅ |  |  |
@@ -1709,7 +1710,7 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | python | sprint-math-matching-barrier-python | ❌ |  | ✅ |  |  |  |  |
 | python | sprint-math-one-lie-identification-python | ❌ |  | ✅ |  |  |  |  |
 | python | stella-bottleneck-shipment-python | ❌ |  | ✅ |  |  |  |  |
-| rust | codecontests-1010-e-store-rust |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1010-e-store-rust | ❌ |  | ✅ |  | ✅ |  |  |
 | rust | codecontests-1019-e-raining-season-rust |  |  | ✅ |  | ✅ |  |  |
 | rust | codecontests-1023-g-pisces-rust |  |  |  |  | ✅ |  |  |
 | rust | codecontests-1036-g-sources-and-sinks-rust |  |  | ✅ |  | ✅ |  |  |
@@ -1813,7 +1814,7 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | scala | sprint-original-coupled-lift-scala | ❌ |  | ✅ |  |  |  |  |
 | scala | stella-bottleneck-shipment-scala | ❌ |  | ✅ |  |  |  |  |
 | starlark | cf-1371f-starlark | ❌ |  | ✅ |  |  |  |  |
-| starlark | codecontests-1029-e-tree-with-small-distances-starlark |  |  | ✅ |  | ✅ |  |  |
+| starlark | codecontests-1029-e-tree-with-small-distances-starlark | ❌ |  | ✅ |  | ✅ |  |  |
 | starlark | codecontests-1055-e-segments-on-the-line-starlark |  |  |  |  | ✅ |  |  |
 | starlark | codecontests-1065-e-side-transmutations-starlark |  |  | ✅ |  | ✅ |  |  |
 | starlark | codecontests-1096-f-inversion-expectation-starlark | ❌ |  | ✅ |  | ✅ |  |  |
@@ -1827,7 +1828,6 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | starlark | codecontests-1237-e-balanced-binary-search-trees-starlark |  |  | ✅ |  | ✅ |  |  |
 | starlark | codecontests-1263-e-editor-starlark |  |  | ✅ |  | ✅ |  |  |
 | starlark | codecontests-13-e-holes-starlark |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-1458-a-row-gcd-starlark | ✅ |  | ✅ |  |  |  |  |
 | starlark | codecontests-1486-e-paired-payment-starlark |  |  | ✅ |  | ✅ |  |  |
 | starlark | codecontests-1513-e-cost-equilibrium-starlark |  |  | ✅ |  | ✅ |  |  |
 | starlark | codecontests-1515-g-phoenix-and-odometers-starlark |  |  |  |  | ✅ |  |  |
@@ -1857,7 +1857,7 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | starlark | sprint-math-one-lie-identification-starlark | ❌ |  | ✅ |  |  |  |  |
 | starlark | sprint-original-coupled-lift-starlark | ❌ |  | ✅ |  |  |  |  |
 | starlark | stella-bottleneck-shipment-starlark | ❌ |  | ✅ |  |  |  |  |
-| zig | codecontests-1010-e-store-zig |  |  | ✅ |  | ✅ |  |  |
+| zig | codecontests-1010-e-store-zig | ❌ |  | ✅ |  | ✅ |  |  |
 | zig | codecontests-1036-g-sources-and-sinks-zig | ❌ |  | ✅ |  | ✅ |  |  |
 | zig | codecontests-1037-g-a-game-on-strings-zig |  |  | ✅ |  | ✅ |  |  |
 | zig | codecontests-1056-h-detect-robots-zig |  |  | ✅ |  | ✅ |  |  |
@@ -1872,7 +1872,7 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | zig | codecontests-1182-f-maximum-sine-zig |  |  | ✅ |  | ✅ |  |  |
 | zig | codecontests-1187-f-expected-square-beauty-zig |  |  | ✅ |  | ✅ |  |  |
 | zig | codecontests-1197-f-coloring-game-zig |  |  | ✅ |  | ✅ |  |  |
-| zig | codecontests-1202-f-you-are-given-some-letters-zig |  |  | ✅ |  |  |  |  |
+| zig | codecontests-1202-f-you-are-given-some-letters-zig | ❌ |  | ✅ |  |  |  |  |
 | zig | codecontests-1210-g-mateusz-and-escape-room-zig |  |  |  |  | ✅ |  |  |
 | zig | codecontests-1221-g-graph-and-numbers-zig |  |  |  |  | ✅ |  |  |
 | zig | codecontests-1237-e-balanced-binary-search-trees-zig |  |  |  |  | ✅ |  |  |
