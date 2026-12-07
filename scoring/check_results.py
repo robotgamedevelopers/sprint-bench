@@ -9,7 +9,7 @@ def verify(docs):
     tiers = ('Flash', 'Pro', 'Heavy', 'Frontier')
     aliases = {'M4': 'MiniMax M4'}
     rosters = json.loads((docs.parent / 'scoring/tier-models.json').read_text())
-    if set(rosters) != {'Flash', 'Pro'} or any(
+    if set(rosters) != {'Flash', 'Pro', 'Frontier'} or any(
         not names or len(names) != len(set(names)) for names in rosters.values()
     ):
         raise ValueError('Invalid tier model roster')

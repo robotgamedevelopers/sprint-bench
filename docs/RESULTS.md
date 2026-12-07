@@ -62,17 +62,7 @@ No Frontier cards have been selected yet.
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
 | Astra 6.2 | 0 | 0 | 0 |
-| DeepSeek v4.0 Pro | 0 | 0 | 0 |
-| DeepSeek v4.1 Flash | 0 | 0 | 0 |
-| Grok | 0 | 0 | 0 |
-| Haiku | 0 | 0 | 0 |
-| Hydrogen | 0 | 0 | 0 |
-| inky | 0 | 0 | 0 |
-| Luna | 0 | 0 | 0 |
-| MiniMax M4 | 0 | 0 | 0 |
+| Carbon | 0 | 0 | 0 |
+| Fable 5.2 | 0 | 0 | 0 |
 | Neon | 0 | 0 | 0 |
 | Opus 5.5 | 0 | 0 | 0 |
-| Sol 6.2 | 0 | 0 | 0 |
-| Sonnet | 0 | 0 | 0 |
-| Spark | 0 | 0 | 0 |
-| Terra | 0 | 0 | 0 |
