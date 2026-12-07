@@ -30,4 +30,4 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 
 Adapted from evalplus/humanevalplus `HumanEval/131` at `HumanEval+ v` (Apache-2.0 AND MIT, HumanEval+ (EvalPlus), Copyright the EvalPlus Team (Jiawei Liu, Chunqiu Steven Xia, Yuyao Wang, Lingming Zhang), Apache-2.0; built on HumanEval, Copyright (c) OpenAI, MIT. Changed by sprint-corpus: recast as a language-neutral record with fresh referee cases.); see `NOTICE.md`.
 
-[Full card](../extra/pro/corpus/go2/humaneval-131-go.md) · [Starter files](../extra/pro/corpus/go2/humaneval-131-go.base/)
+[Full card](../extra/flash/corpus/go2/humaneval-131-go.md) · [Starter files](../extra/flash/corpus/go2/humaneval-131-go.base/)

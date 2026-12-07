@@ -9,7 +9,7 @@ base_files_sha256: 679368bcefd796d0c02f437918a276e89f71652d43e3d7d4f606d21b2b1d5
 cases_sha256: 3ae282481e78ba594c10288e801bc4acde9aeea145adeff0d8e3a1cecfa1ab64
 owned: main.c
 licence: CC-BY-4.0
-notice: extra/pro/corpus/c2/codecontests-1328-a-divisibility-problem-c.base/NOTICE.md
+notice: extra/flash/corpus/c2/codecontests-1328-a-divisibility-problem-c.base/NOTICE.md
 ---
 tier: flash
 PATHS: main.c

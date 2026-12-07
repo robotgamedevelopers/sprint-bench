@@ -9,7 +9,7 @@ base_files_sha256: 9558defbcaadeb93566a131017dd676265f5c95c679b5bb80f48e19ab795f
 cases_sha256: 2198fadf479910d87301c7ce8f62f0efeee3fbaa78d14344ec1bc2ede5a03ed5
 owned: task131.go
 licence: Apache-2.0 AND MIT
-notice: extra/pro/corpus/go2/humaneval-131-go.base/NOTICE.md
+notice: extra/flash/corpus/go2/humaneval-131-go.base/NOTICE.md
 ---
 tier: flash
 PATHS: task131.go

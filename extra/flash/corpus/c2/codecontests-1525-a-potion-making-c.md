@@ -9,7 +9,7 @@ base_files_sha256: 34570f8080ab033d67ce74d61133f475d0368db2cdb94e3dd7de51a146b94
 cases_sha256: 99570bc6beb4d3de7db8d51c82091f6a398e8510219523ee9e7f9d3fab574024
 owned: main.c
 licence: CC-BY-4.0
-notice: extra/pro/corpus/c2/codecontests-1525-a-potion-making-c.base/NOTICE.md
+notice: extra/flash/corpus/c2/codecontests-1525-a-potion-making-c.base/NOTICE.md
 ---
 tier: flash
 PATHS: main.c

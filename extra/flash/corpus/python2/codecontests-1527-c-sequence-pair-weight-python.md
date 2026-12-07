@@ -9,7 +9,7 @@ base_files_sha256: 8472826299967d7f6f8a02b6b27f59d8ea305ea382a9d4641a1905c28be50
 cases_sha256: 95cd8076fc02a30c25d2396e1b898ae90cdd3e57fc0520825d427635c3610a2f
 owned: main.py
 licence: CC-BY-4.0
-notice: extra/pro/corpus/python2/codecontests-1527-c-sequence-pair-weight-python.base/NOTICE.md
+notice: extra/flash/corpus/python2/codecontests-1527-c-sequence-pair-weight-python.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.py

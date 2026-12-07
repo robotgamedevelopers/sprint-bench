@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-inky-v306-f7a36a36361c",
- "digest": "4a6ef478869140a0cd84f321d144190bd6695d98237147c2e66de5dee6b4e1a9",
- "version": "inky-v306-f7a36a36361c",
+ "panel": "sprint-bench-panel-inky-v306-28076eb3116c",
+ "digest": "a192cca472303f13b69de89e1d979c99469f6a1e67a2cc0f4a3bc80abe3e1651",
+ "version": "inky-v306-28076eb3116c",
  "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
  "cards": [
   {
@@ -583,7 +583,7 @@
    "base_files_sha256": "679368bcefd796d0c02f437918a276e89f71652d43e3d7d4f606d21b2b1d53c7",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/c2/codecontests-1335-a-candies-and-two-sisters-c",
@@ -830,7 +830,7 @@
    "base_files_sha256": "34570f8080ab033d67ce74d61133f475d0368db2cdb94e3dd7de51a146b94ed8",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/c2/codecontests-1562-a-the-miracle-and-the-sleeper-c",
@@ -2442,7 +2442,7 @@
    "base_files_sha256": "bc466deed5586c9d53220fd67597e5527d5892ff929e4cbcd6c0022ec1136eaf",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/cpp2/codecontests-140-a-new-year-table-cpp",
@@ -7434,7 +7434,7 @@
    "base_files_sha256": "9558defbcaadeb93566a131017dd676265f5c95c679b5bb80f48e19ab795f449",
    "owned": "task131.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/humaneval-132-go",
@@ -11750,7 +11750,7 @@
    "base_files_sha256": "385819d5c31af9058b5f8f09d650fb0c6353fbed3f3bc8a25e62d82364b89af1",
    "owned": "main.js",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/js2/codenet-p00591-js",
@@ -18029,7 +18029,7 @@
    "base_files_sha256": "727c5757d3042963709dc823ab24f9e4ec60dc6d1c58c74a9b85382e553a57f8",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/moo2/codecontests-1334-g-substring-search-moo",
@@ -21045,7 +21045,7 @@
    "base_files_sha256": "8472826299967d7f6f8a02b6b27f59d8ea305ea382a9d4641a1905c28be506e5",
    "owned": "main.py",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/python2/codecontests-1538-f-interesting-function-python",
@@ -21058,7 +21058,7 @@
    "base_files_sha256": "4c11638eb889462222f62f9f71d0a938c6f947f02323bd7466918cdde766a05c",
    "owned": "main.py",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/python2/codecontests-1550-d-excellent-arrays-python",
@@ -30512,7 +30512,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-inky-v306-fdc15ddc01cc",
-  "digest": "373f9dcfad7fe68f4be440d783a4648ed4c15644ca81704d3f124db974e050f7"
+  "panel": "sprint-bench-panel-inky-v306-f7a36a36361c",
+  "digest": "4a6ef478869140a0cd84f321d144190bd6695d98237147c2e66de5dee6b4e1a9"
  }
 }

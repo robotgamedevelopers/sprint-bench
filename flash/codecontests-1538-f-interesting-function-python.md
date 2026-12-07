@@ -1,23 +1,3 @@
----
-family: corpus
-slot: codecontests-1538-f-interesting-function-python
-language: python2
-corpus_language: python
-revision: 1
-base: b921f292d107becf66178871ba87491feaa9c76d
-base_files_sha256: 4c11638eb889462222f62f9f71d0a938c6f947f02323bd7466918cdde766a05c
-cases_sha256: 4f740f8a244b0b493d807387280920204faea0ce727f2bd029db8dabd5d6b7c6
-owned: main.py
-licence: CC-BY-4.0
-notice: extra/pro/corpus/python2/codecontests-1538-f-interesting-function-python.base/NOTICE.md
----
-tier: pro
-PATHS: main.py
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=python2 source=codecontests/1538-f-interesting-function kind=spec-impl
-
 # Interesting Function (Python)
 
 ## The task
@@ -82,3 +62,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 1538_F. Interesting Function` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1538/F), via codeforces-or-description2code.); see `NOTICE.md`.
+
+[Full card](../extra/flash/corpus/python2/codecontests-1538-f-interesting-function-python.md) · [Starter files](../extra/flash/corpus/python2/codecontests-1538-f-interesting-function-python.base/)

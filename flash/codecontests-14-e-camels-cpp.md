@@ -1,23 +1,3 @@
----
-family: corpus
-slot: codecontests-14-e-camels-cpp
-language: cpp2
-corpus_language: cpp
-revision: 1
-base: 702e85729b0d1ba964095f7dd0032d035c37e698
-base_files_sha256: bc466deed5586c9d53220fd67597e5527d5892ff929e4cbcd6c0022ec1136eaf
-cases_sha256: f4938d6ec8f9436ea3acd618436b82f77c97022eeab9a7619745610ccf33a97e
-owned: main.cpp
-licence: CC-BY-4.0
-notice: extra/pro/corpus/cpp2/codecontests-14-e-camels-cpp.base/NOTICE.md
----
-tier: pro
-PATHS: main.cpp
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=cpp2 source=codecontests/14-e-camels kind=spec-impl
-
 # Camels (C++)
 
 ## The task
@@ -82,3 +62,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 14_E. Camels` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/14/E), via codeforces-or-description2code.); see `NOTICE.md`.
+
+[Full card](../extra/flash/corpus/cpp2/codecontests-14-e-camels-cpp.md) · [Starter files](../extra/flash/corpus/cpp2/codecontests-14-e-camels-cpp.base/)
