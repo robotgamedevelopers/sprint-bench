@@ -6,10 +6,6 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 
 Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissions.
 
-Grok results use the Nexus Grok harness at its default model setting. The receipts do not identify a specific model version. Infrastructure holds remain blank.
-
-Inky Pro has three held-out passes from the frozen panel’s 24-lane run awaiting telemetry verification. The four-lane comparison is in progress.
-
 ## Frontier
 
 No Frontier cards have been selected yet.
@@ -27,20 +23,20 @@ No Frontier cards have been selected yet.
 | goose | codecontests-1019-e-raining-season-goose | ❌ |  |  | ❌ | ✅ | ✅ |  | ❌ |  | ✅ |  |
 | lobster | codecontests-1054-h-epic-convolution-lobster | ❌ |  |  | ❌ | ✅ | ✅ |  | ❌ |  |  |  |
 | lobster | codecontests-1129-d-isolation-lobster | ❌ |  |  | ❌ | ✅ | ✅ |  | ❌ |  |  |  |
-| lobster | codecontests-1216-f-wi-fi-lobster | ❌ |  |  | ❌ | ✅ | ✅ |  | ❌ |  |  |  |
-| lobster | codecontests-1238-g-adilbek-and-the-watering-system-lobster | ❌ |  |  | ❌ | ✅ | ✅ |  | ❌ |  |  |  |
+| lobster | codecontests-1216-f-wi-fi-lobster | ❌ |  |  | ❌ | ✅ | ✅ |  | ❌ |  | ❌ |  |
+| lobster | codecontests-1238-g-adilbek-and-the-watering-system-lobster | ❌ |  |  | ❌ | ✅ | ✅ |  | ❌ |  | ❌ |  |
 | lobster | codecontests-1370-e-binary-subsequence-rotation-lobster | ❌ |  |  | ❌ | ✅ | ✅ |  | ❌ |  | ❌ |  |
 | lobster | codecontests-1392-i-kevin-and-grid-lobster | ❌ |  |  | ❌ | ✅ | ✅ |  |  |  |  |  |
 | lobster | codecontests-1470-e-strange-permutation-lobster | ❌ |  |  | ❌ | ✅ | ✅ |  |  |  | ❌ |  |
-| lobster | codecontests-1486-e-paired-payment-lobster | ❌ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
-| lobster | codecontests-1508-f-optimal-encoding-lobster | ❌ |  |  |  | ✅ | ✅ |  |  |  |  |  |
+| lobster | codecontests-1486-e-paired-payment-lobster | ❌ |  |  | ✅ | ✅ | ✅ |  |  |  | ✅ |  |
+| lobster | codecontests-1508-f-optimal-encoding-lobster | ❌ |  |  |  | ✅ | ✅ |  |  |  | ❌ |  |
 | lobster | codecontests-865-d-buy-low-sell-high-lobster | ❌ |  |  | ❌ | ✅ | ✅ |  |  |  | ❌ |  |
 | lua | codecontests-1081-h-palindromic-magic-lua | ❌ |  |  |  | ✅ | ✅ |  |  |  |  |  |
 | moo | codecontests-1515-g-phoenix-and-odometers-moo | ❌ |  |  |  | ✅ | ✅ |  |  |  |  |  |
 | odin | codecontests-230-c-shifts-odin | ❌ |  |  |  | ✅ | ✅ |  |  |  | ✅ |  |
 | scala | codecontests-1172-e-nauuo-and-odt-scala | ❌ |  |  |  | ✅ | ✅ |  |  |  | ✅ |  |
 | scala | codecontests-13-e-holes-scala | ❌ |  |  |  | ✅ | ✅ |  |  |  | ✅ |  |
-| zig | codecontests-1142-d-foreigner-zig | ❌ |  |  |  | ✅ | ✅ |  |  |  |  |  |
+| zig | codecontests-1142-d-foreigner-zig | ❌ |  |  |  | ✅ | ✅ |  |  |  | ✅ |  |
 
 ## Pro
 
@@ -63,9 +59,9 @@ No Frontier cards have been selected yet.
 | csharp | codecontests-1470-e-strange-permutation-csharp | ❌ |  | ✅ |  | ✅ |  |  |  |  |  |
 | csharp | codecontests-1508-f-optimal-encoding-csharp | ❌ |  | ✅ |  | ✅ |  |  |  | ✅ |  |
 | gdscript | codecontests-1172-e-nauuo-and-odt-gdscript | ❌ |  |  |  | ✅ |  |  |  | ✅ |  |
-| gdscript | codecontests-474-d-flowers-gdscript | ❌ |  | ✅ | ✅ | ✅ |  |  |  |  |  |
+| gdscript | codecontests-474-d-flowers-gdscript | ❌ | ✅ | ✅ | ✅ | ✅ |  |  |  |  |  |
 | gdscript | codecontests-479-a-expression-gdscript |  |  | ✅ |  | ✅ |  |  |  | ✅ |  |
-| gdscript | codecontests-799-a-carrot-cakes-gdscript |  |  | ✅ |  | ✅ |  |  |  |  |  |
+| gdscript | codecontests-799-a-carrot-cakes-gdscript |  | ✅ | ✅ |  | ✅ |  |  |  | ❌ |  |
 | gdscript | codecontests-988-f-rain-and-umbrellas-gdscript | ❌ |  | ✅ |  | ✅ |  |  |  |  |  |
 | go | codecontests-1149-d-abandoning-roads-go |  |  | ✅ |  | ✅ |  |  |  | ✅ |  |
 | go | codecontests-1313-e-concatenation-with-intersection-go | ❌ |  | ✅ |  | ✅ |  |  |  | ✅ |  |
@@ -75,7 +71,7 @@ No Frontier cards have been selected yet.
 | goose | codecontests-1197-f-coloring-game-goose | ❌ |  |  |  | ✅ |  |  |  |  |  |
 | goose | codecontests-1515-g-phoenix-and-odometers-goose | ❌ |  | ✅ |  | ✅ |  |  |  | ✅ |  |
 | goose | codecontests-1562-a-the-miracle-and-the-sleeper-goose | ❌ |  | ✅ |  | ✅ |  |  |  | ✅ |  |
-| goose | mbpp-572-goose |  |  | ✅ | ✅ | ✅ |  |  |  | ✅ |  |
+| goose | mbpp-572-goose |  | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |  |
 | java | codecontests-199-b-special-olympics-java | ❌ |  |  |  | ✅ |  |  |  | ✅ |  |
 | java | codecontests-216-b-forming-teams-java | ❌ |  | ✅ |  | ✅ |  |  |  | ✅ |  |
 | java | codecontests-358-d-dima-and-hares-java | ❌ |  | ✅ |  | ✅ |  |  |  | ✅ |  |
