@@ -9,7 +9,7 @@ base_files_sha256: 350012a6ff209f3e2c21dbbe04ce020d6df11ce39aa1dbb1af64a547698ef
 cases_sha256: 89a77fcf1f7620714c2249ce5876e80554fdc274c2955757a8e3347d7a8d6fc4
 owned: main.goose
 licence: CC-BY-4.0
-notice: extra/heavy/corpus/goose2/codecontests-1081-h-palindromic-magic-goose.base/NOTICE.md
+notice: extra/reserve/corpus/goose2/codecontests-1081-h-palindromic-magic-goose.base/NOTICE.md
 ---
 tier: frontier
 PATHS: main.goose

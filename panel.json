@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-inky-v306-c0e631bfebea",
- "digest": "3efe80e04513b457530e658c555053c59dddb7891d8bd7de681bd1a1d39fb009",
- "version": "inky-v306-c0e631bfebea",
+ "panel": "sprint-bench-panel-heavy-diverse-20",
+ "digest": "df88252bc5a0f366909fc865fddd70ed7786cd0c94e3c096bde363ce00a33964",
+ "version": "heavy-diverse-20",
  "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
  "cards": [
   {
@@ -3872,7 +3872,7 @@
    "base_files_sha256": "a57132876b697ed3a5b40a56d7ec8e6f61b4cbe430847070177b1cf94063cd56",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "heavy"
+   "catalog": "extra"
   },
   {
    "card": "corpus/csharp2/codecontests-4-a-watermelon-csharp",
@@ -7577,7 +7577,7 @@
    "base_files_sha256": "350012a6ff209f3e2c21dbbe04ce020d6df11ce39aa1dbb1af64a547698ef840",
    "owned": "main.goose",
    "family": "corpus",
-   "catalog": "heavy"
+   "catalog": "extra"
   },
   {
    "card": "corpus/goose2/codecontests-1091-a-new-year-and-the-christmas-ornament-goose",
@@ -13635,7 +13635,7 @@
    "base_files_sha256": "28fbbeb454075c23262e8d90146a0a0bcfe2ed8a921d072d03b564df3f83af6a",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "heavy"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lobster2/codecontests-1131-a-sea-battle-lobster",
@@ -13674,7 +13674,7 @@
    "base_files_sha256": "939cdc8fbac1586dbc1d3fc4fc17372c679bb40a5cabe67e7db9529bfc657ed1",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "heavy"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lobster2/codecontests-1149-d-abandoning-roads-lobster",
@@ -13765,7 +13765,7 @@
    "base_files_sha256": "e71f826254db41a4e2451aed540ec95a0489727c549c3ffa22d2c54c9b71abbe",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "heavy"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lobster2/codecontests-1210-g-mateusz-and-escape-room-lobster",
@@ -13817,7 +13817,7 @@
    "base_files_sha256": "47f6a1cf34f5320cd8a50cde5ca23daec797cb277ee46315368ac23929abf348",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "heavy"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lobster2/codecontests-1263-e-editor-lobster",
@@ -13856,7 +13856,7 @@
    "base_files_sha256": "b33626df8bc5666b0fcd97ded91cb6d029e964410276472e0de9e93b952590ac",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "heavy"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lobster2/codecontests-1307-f-cow-and-vacation-lobster",
@@ -14025,7 +14025,7 @@
    "base_files_sha256": "24600adb937ed5c54755d83466d592622647f22a11d5bb2cc92dd8db110b4b0a",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "heavy"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lobster2/codecontests-1425-c-captain-of-knights-lobster",
@@ -14116,7 +14116,7 @@
    "base_files_sha256": "ead78b877b28056748c532375c8b9eaabbaf4097ff883e8318ea9b2a1874fe66",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "heavy"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lobster2/codecontests-1455-f-string-and-operations-lobster",
@@ -14181,7 +14181,7 @@
    "base_files_sha256": "4903cbc87222d5276c14a2a8f033563bb552218cd6b7bd015c8ab1c209fe27b6",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "heavy"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lobster2/codecontests-1470-e-strange-permutation-lobster",
@@ -14194,7 +14194,7 @@
    "base_files_sha256": "319893b8574c7915584ae04cdaaf3818d2931c1864d31c8cccd3f5a61e58ffd2",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "heavy"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lobster2/codecontests-1486-e-paired-payment-lobster",
@@ -14389,7 +14389,7 @@
    "base_files_sha256": "51043944999eba6a0ab67f1aada97a06a05fb5a7192c270bca975743438cb9d8",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "heavy"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lobster2/codecontests-216-b-forming-teams-lobster",
@@ -14428,7 +14428,7 @@
    "base_files_sha256": "e4e2f18399041324755c2f40265d96e48e9d0fff6141b70df9bfe39da3c57419",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "heavy"
+   "catalog": "extra"
   },
   {
    "card": "corpus/lobster2/codecontests-235-c-cyclical-quest-lobster",
@@ -28835,7 +28835,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-inky-v306-d84a7d1e6001",
-  "digest": "c30e56861025f7ccdffe1b6d0f8678ad5cf31c312aa9fe99e1c55b4bebcc3ae5"
+  "panel": "sprint-bench-panel-inky-v306-c0e631bfebea",
+  "digest": "3efe80e04513b457530e658c555053c59dddb7891d8bd7de681bd1a1d39fb009"
  }
 }

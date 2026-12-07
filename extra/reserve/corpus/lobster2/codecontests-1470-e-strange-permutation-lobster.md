@@ -9,7 +9,7 @@ base_files_sha256: 319893b8574c7915584ae04cdaaf3818d2931c1864d31c8cccd3f5a61e58f
 cases_sha256: 87039bc0eceeac084ad31e4fee59f31e54da17a39ca5013673cdaf652e4a86b7
 owned: main.lobster
 licence: CC-BY-4.0
-notice: extra/heavy/corpus/lobster2/codecontests-1470-e-strange-permutation-lobster.base/NOTICE.md
+notice: extra/reserve/corpus/lobster2/codecontests-1470-e-strange-permutation-lobster.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.lobster

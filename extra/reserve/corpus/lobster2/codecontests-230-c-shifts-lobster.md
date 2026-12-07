@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codecontests-230-c-shifts-lobster
+language: lobster2
+corpus_language: lobster
+revision: 1
+base: 11463e0ef7295bcc9ab9fa614b1d423e5eff13e6
+base_files_sha256: e4e2f18399041324755c2f40265d96e48e9d0fff6141b70df9bfe39da3c57419
+cases_sha256: ca2cf981beb180241aa48490402e409a8aae15a044c3a23b6ffb66bad096d304
+owned: main.lobster
+licence: CC-BY-4.0
+notice: extra/reserve/corpus/lobster2/codecontests-230-c-shifts-lobster.base/NOTICE.md
+---
+tier: pro
+PATHS: main.lobster
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=lobster2 source=codecontests/230-c-shifts kind=spec-impl
+
 # Shifts (Lobster)
 
 You are given a table consisting of n rows and m columns. Each cell of the table contains a number, 0 or 1. In one move we can choose some row of the table and cyclically shift its values either one cell to the left, or one cell to the right.
@@ -59,5 +79,3 @@ Run `python3 tests/check.py` to check the published examples.
 ## Source
 
 CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/230/C), via codeforces-or-description2code. See `NOTICE.md`.
-
-[Full card](../extra/heavy/corpus/lobster2/codecontests-230-c-shifts-lobster.md) · [Starter files](../extra/heavy/corpus/lobster2/codecontests-230-c-shifts-lobster.base/)

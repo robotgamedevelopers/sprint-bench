@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codecontests-13-e-holes-lobster
+language: lobster2
+corpus_language: lobster
+revision: 1
+base: 16da30a35e86c4eb2ccb9bca6e0b1a2c65c74c34
+base_files_sha256: b33626df8bc5666b0fcd97ded91cb6d029e964410276472e0de9e93b952590ac
+cases_sha256: 22fa91c15e5239868dd67c4e78d2d7f7bf94dc8a8e6a76697b8ea6107a1e380a
+owned: main.lobster
+licence: CC-BY-4.0
+notice: extra/reserve/corpus/lobster2/codecontests-13-e-holes-lobster.base/NOTICE.md
+---
+tier: frontier
+PATHS: main.lobster
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=lobster2 source=codecontests/13-e-holes kind=spec-impl
+
 # Holes (Lobster)
 
 Little Petya likes to play a lot. Most of all he likes to play a game «Holes». This is a game for one person with following rules:
@@ -54,5 +74,3 @@ Run `python3 tests/check.py` to check the published examples.
 ## Source
 
 CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/13/E), via codeforces-or-description2code. See `NOTICE.md`.
-
-[Full card](../extra/heavy/corpus/lobster2/codecontests-13-e-holes-lobster.md) · [Starter files](../extra/heavy/corpus/lobster2/codecontests-13-e-holes-lobster.base/)

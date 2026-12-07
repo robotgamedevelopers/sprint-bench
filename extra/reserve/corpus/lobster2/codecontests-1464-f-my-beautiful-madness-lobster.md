@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codecontests-1464-f-my-beautiful-madness-lobster
+language: lobster2
+corpus_language: lobster
+revision: 1
+base: 0c515cfeb666685791476ff324a7d5a5094b4903
+base_files_sha256: 4903cbc87222d5276c14a2a8f033563bb552218cd6b7bd015c8ab1c209fe27b6
+cases_sha256: 93ceec45a016d7c77116349c766a2352a4b0a2ed341a35b985325f5ceb3e8dcf
+owned: main.lobster
+licence: CC-BY-4.0
+notice: extra/reserve/corpus/lobster2/codecontests-1464-f-my-beautiful-madness-lobster.base/NOTICE.md
+---
+tier: pro
+PATHS: main.lobster
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=lobster2 source=codecontests/1464-f-my-beautiful-madness kind=spec-impl
+
 # My Beautiful Madness (Lobster)
 
 You are given a tree. We will consider simple paths on it. Let's denote path between vertices a and b as (a, b). Let d-neighborhood of a path be a set of vertices of the tree located at a distance ≤ d from at least one vertex of the path (for example, 0-neighborhood of a path is a path itself). Let P be a multiset of the tree paths. Initially, it is empty. You are asked to maintain the following queries:
@@ -100,5 +120,3 @@ Run `python3 tests/check.py` to check the published examples.
 ## Source
 
 CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1464/F), via codeforces-or-description2code. See `NOTICE.md`.
-
-[Full card](../extra/heavy/corpus/lobster2/codecontests-1464-f-my-beautiful-madness-lobster.md) · [Starter files](../extra/heavy/corpus/lobster2/codecontests-1464-f-my-beautiful-madness-lobster.base/)

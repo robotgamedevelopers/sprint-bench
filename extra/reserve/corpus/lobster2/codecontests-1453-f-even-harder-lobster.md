@@ -9,7 +9,7 @@ base_files_sha256: ead78b877b28056748c532375c8b9eaabbaf4097ff883e8318ea9b2a1874f
 cases_sha256: d1f3bf44ce20a4976465c148ab472ccd6ad9755cde1b6f9e348dcf95ee0b773b
 owned: main.lobster
 licence: CC-BY-4.0
-notice: extra/heavy/corpus/lobster2/codecontests-1453-f-even-harder-lobster.base/NOTICE.md
+notice: extra/reserve/corpus/lobster2/codecontests-1453-f-even-harder-lobster.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.lobster

@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codecontests-230-c-shifts-csharp
+language: csharp2
+corpus_language: csharp
+revision: 1
+base: 461698b55ac1164b60c1a0c7f5f15e93b097392a
+base_files_sha256: a57132876b697ed3a5b40a56d7ec8e6f61b4cbe430847070177b1cf94063cd56
+cases_sha256: dc74d62c7e2bdb151a4a24b4b11ee92da7dc2370fc41459a8ef2b2177c1fce49
+owned: Program.cs
+licence: CC-BY-4.0
+notice: extra/reserve/corpus/csharp2/codecontests-230-c-shifts-csharp.base/NOTICE.md
+---
+tier: pro
+PATHS: Program.cs
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=csharp2 source=codecontests/230-c-shifts kind=spec-impl
+
 # Shifts (C#)
 
 ## The task
@@ -66,5 +86,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 230_C. Shifts` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/230/C), via codeforces-or-description2code.); see `NOTICE.md`.
-
-[Full card](../extra/heavy/corpus/csharp2/codecontests-230-c-shifts-csharp.md) · [Starter files](../extra/heavy/corpus/csharp2/codecontests-230-c-shifts-csharp.base/)

@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codecontests-1129-d-isolation-lobster
+language: lobster2
+corpus_language: lobster
+revision: 1
+base: b33696a0e4a40cf16aa94947ffede5eaf13818c0
+base_files_sha256: 28fbbeb454075c23262e8d90146a0a0bcfe2ed8a921d072d03b564df3f83af6a
+cases_sha256: 36dd8fa64294d55ae97f17e63cd619c6f9bbd6c4c26940c94d9f25d372e0de03
+owned: main.lobster
+licence: CC-BY-4.0
+notice: extra/reserve/corpus/lobster2/codecontests-1129-d-isolation-lobster.base/NOTICE.md
+---
+tier: pro
+PATHS: main.lobster
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=lobster2 source=codecontests/1129-d-isolation kind=spec-impl
+
 # Isolation (Lobster)
 
 Find the number of ways to divide an array a of n integers into any number of disjoint non-empty segments so that, in each segment, there exist at most k distinct integers that appear exactly once.
@@ -77,5 +97,3 @@ Run `python3 tests/check.py` to check the published examples.
 ## Source
 
 CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1129/D), via codeforces-or-description2code. See `NOTICE.md`.
-
-[Full card](../extra/heavy/corpus/lobster2/codecontests-1129-d-isolation-lobster.md) · [Starter files](../extra/heavy/corpus/lobster2/codecontests-1129-d-isolation-lobster.base/)

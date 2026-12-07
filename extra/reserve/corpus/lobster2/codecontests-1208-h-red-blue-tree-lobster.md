@@ -9,7 +9,7 @@ base_files_sha256: e71f826254db41a4e2451aed540ec95a0489727c549c3ffa22d2c54c9b71a
 cases_sha256: 87f7a7bbf2a60d0991ba4896443f217c1af5a36bb0064628009d852dcb8bc7fc
 owned: main.lobster
 licence: CC-BY-4.0
-notice: extra/heavy/corpus/lobster2/codecontests-1208-h-red-blue-tree-lobster.base/NOTICE.md
+notice: extra/reserve/corpus/lobster2/codecontests-1208-h-red-blue-tree-lobster.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.lobster

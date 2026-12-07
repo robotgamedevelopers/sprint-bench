@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codecontests-1392-i-kevin-and-grid-lobster
+language: lobster2
+corpus_language: lobster
+revision: 1
+base: 1a5a8da646095197b47647f6056de5b04dd23c8c
+base_files_sha256: 24600adb937ed5c54755d83466d592622647f22a11d5bb2cc92dd8db110b4b0a
+cases_sha256: 48676b2dba7ed0caa99649ac93cb698e4cec8676d563ff668ce91a03f5f7730f
+owned: main.lobster
+licence: CC-BY-4.0
+notice: extra/reserve/corpus/lobster2/codecontests-1392-i-kevin-and-grid-lobster.base/NOTICE.md
+---
+tier: pro
+PATHS: main.lobster
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=lobster2 source=codecontests/1392-i-kevin-and-grid kind=spec-impl
+
 # Kevin and Grid (Lobster)
 
 As Kevin is in BigMan's house, suddenly a trap sends him onto a grid with n rows and m columns.
@@ -95,5 +115,3 @@ Run `python3 tests/check.py` to check the published examples.
 ## Source
 
 CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1392/I), via codeforces-or-description2code. See `NOTICE.md`.
-
-[Full card](../extra/heavy/corpus/lobster2/codecontests-1392-i-kevin-and-grid-lobster.md) · [Starter files](../extra/heavy/corpus/lobster2/codecontests-1392-i-kevin-and-grid-lobster.base/)
