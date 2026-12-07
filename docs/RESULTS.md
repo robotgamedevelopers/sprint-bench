@@ -4,758 +4,758 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 
 ✅ Pass · ❌ Fail · Blank means no checked result. For each Inky mode, a verified pass on the same card revision counts across versions.
 
-Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submitter reports 145 public-test passes. At intake, 129 exact revisions matched verified Inky v3.0.6 Flash passes. Held-out Hydrogen grades for this batch are pending.
+Hydrogen Flash batch 001 has 26 held-out passes and 0 confirmed misses from 145 submissions.
 
 ## Flash
 
-| Language | Card | inky flash | DeepSeek | Luna | Hydrogen | Haiku |
-|---|---|:---:|:---:|:---:|:---:|:---:|
-| c | codecontests-1047-b-cover-points-c | ✅ | ✅ |  |  |  |
-| c | codecontests-1107-b-digital-root-c | ✅ | ✅ |  |  |  |
-| c | codecontests-1300-a-non-zero-c | ✅ | ✅ |  |  |  |
-| c | codecontests-1335-a-candies-and-two-sisters-c | ✅ | ✅ |  |  |  |
-| c | codecontests-1370-e-binary-subsequence-rotation-c |  | ✅ |  |  |  |
-| c | codecontests-1392-a-omkar-and-password-c | ✅ | ✅ |  |  |  |
-| c | codecontests-1433-g-reducing-delivery-cost-c | ❌ | ✅ |  |  |  |
-| c | codecontests-1455-a-strange-functions-c |  | ✅ |  |  |  |
-| c | codecontests-1458-a-row-gcd-c | ✅ | ✅ |  |  |  |
-| c | codecontests-1463-a-dungeon-c | ✅ | ✅ |  |  |  |
-| c | codecontests-1475-a-odd-divisor-c | ✅ | ✅ |  |  |  |
-| c | codecontests-1490-a-dense-array-c | ✅ | ✅ |  |  |  |
-| c | codecontests-1515-g-phoenix-and-odometers-c |  | ✅ |  |  |  |
-| c | codecontests-1562-a-the-miracle-and-the-sleeper-c |  | ✅ |  |  |  |
-| c | codecontests-158-a-next-round-c | ✅ | ✅ |  |  |  |
-| c | codecontests-1619-b-squares-and-cubes-c | ✅ | ✅ |  |  |  |
-| c | codecontests-23-b-party-c | ✅ | ✅ |  |  |  |
-| c | codecontests-386-a-second-price-auction-c | ✅ | ✅ |  |  |  |
-| c | codecontests-4-a-watermelon-c | ✅ | ✅ |  |  |  |
-| c | codecontests-401-a-vanya-and-cards-c | ✅ | ✅ |  |  |  |
-| c | codecontests-443-a-anton-and-letters-c | ✅ | ✅ |  |  |  |
-| c | codecontests-465-a-inc-arg-c | ✅ | ✅ |  |  |  |
-| c | codecontests-487-e-tourists-c |  | ✅ |  |  |  |
-| c | codecontests-50-a-domino-piling-c | ✅ | ✅ |  |  |  |
-| c | codecontests-610-a-pasha-and-stick-c | ✅ | ✅ |  |  |  |
-| c | ex-baffling-birthdays-c | ✅ | ✅ |  |  |  |
-| c | ex-binary-search-c | ✅ | ✅ |  |  |  |
-| c | ex-binary-search-tree-c | ✅ | ✅ |  |  |  |
-| c | ex-custom-set-c | ✅ | ✅ |  |  |  |
-| c | ex-parallel-letter-frequency-c | ✅ | ✅ |  |  |  |
-| c | ex-queen-attack-c | ✅ | ✅ |  |  |  |
-| c | humaneval-108-c | ✅ | ✅ |  |  |  |
-| c | humaneval-115-c | ✅ | ✅ |  |  |  |
-| c | humaneval-126-c | ✅ | ✅ |  |  |  |
-| c | mbpp-103-c | ✅ | ✅ |  |  |  |
-| c | mbpp-292-c | ✅ | ✅ |  |  |  |
-| c | mbpp-293-c | ✅ | ✅ |  |  |  |
-| c | mbpp-606-c | ✅ | ✅ |  |  |  |
-| c | mbpp-92-c | ✅ | ✅ |  |  |  |
-| c | sprint-original-coupled-lift-c |  | ✅ |  |  |  |
-| c | sprint-original-orientation-prefix-c |  | ✅ |  |  |  |
-| c | stella-bottleneck-shipment-c |  | ✅ |  |  |  |
-| cpp | bapc-2021-lopsidedlineup-cpp | ✅ | ✅ |  |  |  |
-| cpp | codecontests-1011-a-stages-cpp | ✅ | ✅ |  |  |  |
-| cpp | codecontests-1023-a-single-wildcard-pattern-matching-cpp | ✅ | ✅ |  |  |  |
-| cpp | codecontests-1037-b-reach-median-cpp | ✅ | ✅ |  |  |  |
-| cpp | codecontests-1047-b-cover-points-cpp | ✅ | ✅ |  |  |  |
-| cpp | codecontests-1054-a-elevator-or-stairs-cpp | ✅ | ✅ |  |  |  |
-| cpp | codecontests-1057-b-ddos-cpp | ✅ | ✅ |  |  |  |
-| cpp | codecontests-1070-d-garbage-disposal-cpp | ❌ | ✅ |  |  |  |
-| cpp | codecontests-1107-b-digital-root-cpp | ✅ | ✅ |  |  |  |
-| cpp | codecontests-1118-b-tanya-and-candies-cpp | ✅ | ✅ |  |  |  |
-| cpp | codecontests-1131-a-sea-battle-cpp | ✅ | ✅ |  |  |  |
-| cpp | codecontests-1216-d-swords-cpp | ✅ | ✅ |  |  |  |
-| cpp | codecontests-1300-a-non-zero-cpp |  | ✅ |  |  |  |
-| cpp | codecontests-1335-a-candies-and-two-sisters-cpp |  | ✅ |  |  |  |
-| cpp | codecontests-1353-f-decreasing-heights-cpp |  | ✅ |  |  |  |
-| cpp | codecontests-1433-g-reducing-delivery-cost-cpp | ✅ | ✅ |  |  |  |
-| cpp | codecontests-1455-a-strange-functions-cpp | ✅ | ✅ |  |  |  |
-| cpp | codecontests-1458-a-row-gcd-cpp | ✅ | ✅ |  |  |  |
-| cpp | codecontests-1463-a-dungeon-cpp |  | ✅ |  |  |  |
-| cpp | codecontests-1475-a-odd-divisor-cpp | ✅ | ✅ |  |  |  |
-| cpp | codecontests-1490-a-dense-array-cpp |  | ✅ |  |  |  |
-| cpp | codecontests-1515-g-phoenix-and-odometers-cpp |  | ✅ |  |  |  |
-| cpp | codecontests-1525-a-potion-making-cpp | ✅ | ✅ |  |  |  |
-| cpp | codecontests-1562-a-the-miracle-and-the-sleeper-cpp | ✅ | ✅ |  |  |  |
-| cpp | codecontests-158-a-next-round-cpp | ✅ | ✅ |  |  |  |
-| cpp | codecontests-1619-b-squares-and-cubes-cpp | ✅ | ✅ |  |  |  |
-| cpp | codecontests-227-b-effective-approach-cpp | ✅ | ✅ |  |  |  |
-| cpp | codecontests-337-a-puzzles-cpp | ✅ | ✅ |  |  |  |
-| cpp | codecontests-4-a-watermelon-cpp | ✅ | ✅ |  |  |  |
-| cpp | codecontests-401-a-vanya-and-cards-cpp | ✅ | ✅ |  |  |  |
-| cpp | codecontests-43-a-football-cpp | ✅ | ✅ |  |  |  |
-| cpp | codecontests-443-a-anton-and-letters-cpp | ✅ | ✅ |  |  |  |
-| cpp | codecontests-476-a-dreamoon-and-stairs-cpp | ✅ | ✅ |  |  |  |
-| cpp | codecontests-50-a-domino-piling-cpp | ✅ | ✅ |  |  |  |
-| cpp | codecontests-576-e-painting-edges-cpp |  | ✅ |  |  |  |
-| cpp | codecontests-677-a-vanya-and-fence-cpp | ✅ | ✅ |  |  |  |
-| cpp | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-cpp | ✅ | ✅ |  |  |  |
-| cpp | humaneval-159-cpp | ✅ | ✅ |  |  |  |
-| cpp | reliable-packet-header-cpp | ✅ | ✅ |  |  |  |
-| cpp | sprint-math-one-lie-identification-cpp |  | ✅ |  |  |  |
-| cpp | sprint-original-coupled-lift-cpp |  | ✅ |  |  |  |
-| cpp | sprint-original-orientation-prefix-cpp |  | ✅ |  |  |  |
-| cpp | stella-bottleneck-shipment-cpp |  | ✅ |  |  |  |
-| csharp | codecontests-1054-a-elevator-or-stairs-csharp | ✅ | ✅ |  |  |  |
-| csharp | codecontests-1091-a-new-year-and-the-christmas-ornament-csharp | ✅ | ✅ |  |  |  |
-| csharp | codecontests-1131-a-sea-battle-csharp | ✅ | ✅ |  |  |  |
-| csharp | codecontests-1167-a-telephone-number-csharp | ✅ | ✅ |  |  |  |
-| csharp | codecontests-1216-f-wi-fi-csharp |  | ✅ |  |  |  |
-| csharp | codecontests-1263-e-editor-csharp | ✅ | ✅ |  |  |  |
-| csharp | codecontests-13-e-holes-csharp |  | ✅ |  |  |  |
-| csharp | codecontests-1335-a-candies-and-two-sisters-csharp |  | ✅ |  |  |  |
-| csharp | codecontests-1353-f-decreasing-heights-csharp | ❌ | ✅ |  |  |  |
-| csharp | codecontests-1366-a-shovels-and-swords-csharp | ✅ | ✅ |  |  |  |
-| csharp | codecontests-1445-b-elimination-csharp | ✅ | ✅ |  |  |  |
-| csharp | codecontests-1475-a-odd-divisor-csharp | ✅ | ✅ |  |  |  |
-| csharp | codecontests-1486-e-paired-payment-csharp |  | ✅ |  |  |  |
-| csharp | codecontests-1515-g-phoenix-and-odometers-csharp |  | ✅ |  |  |  |
-| csharp | codecontests-1525-b-permutation-sort-csharp |  | ✅ |  |  |  |
-| csharp | codecontests-1619-b-squares-and-cubes-csharp | ✅ | ✅ |  |  |  |
-| csharp | codecontests-168-a-wizards-and-demonstration-csharp | ✅ | ✅ |  |  |  |
-| csharp | codecontests-21-c-stripe-2-csharp |  | ✅ |  |  |  |
-| csharp | codecontests-4-a-watermelon-csharp | ✅ | ✅ |  |  |  |
-| csharp | codecontests-448-d-multiplication-table-csharp | ✅ | ✅ |  |  |  |
-| csharp | codecontests-463-b-caisa-and-pylons-csharp |  | ✅ |  |  |  |
-| csharp | codecontests-465-a-inc-arg-csharp | ✅ | ✅ |  |  |  |
-| csharp | codecontests-476-a-dreamoon-and-stairs-csharp | ✅ | ✅ |  |  |  |
-| csharp | codecontests-479-a-expression-csharp | ✅ | ✅ |  |  |  |
-| csharp | codecontests-50-a-domino-piling-csharp | ✅ | ✅ |  |  |  |
-| csharp | codecontests-610-a-pasha-and-stick-csharp | ✅ | ✅ |  |  |  |
-| csharp | codecontests-617-a-elephant-csharp | ✅ | ✅ |  |  |  |
-| csharp | codecontests-799-a-carrot-cakes-csharp | ✅ | ✅ |  |  |  |
-| csharp | codecontests-876-a-trip-for-meal-csharp | ✅ | ✅ |  |  |  |
-| csharp | codecontests-931-a-friends-meeting-csharp | ✅ | ✅ |  |  |  |
-| csharp | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-csharp | ✅ | ✅ |  |  |  |
-| csharp | codecontests-990-a-commentary-boxes-csharp | ✅ | ✅ |  |  |  |
-| csharp | ex-hamming-csharp | ✅ | ✅ |  |  |  |
-| csharp | humaneval-115-csharp | ✅ | ✅ |  |  |  |
-| csharp | humaneval-117-csharp | ✅ | ✅ |  |  |  |
-| csharp | humaneval-26-csharp | ✅ | ✅ |  |  |  |
-| csharp | port-reliable-sequence | ✅ | ✅ |  |  |  |
-| csharp | serialize-bit-writer-csharp | ✅ | ✅ |  |  |  |
-| csharp | sprint-original-orientation-prefix-csharp |  | ✅ |  |  |  |
-| csharp | stella-bottleneck-shipment-csharp |  | ✅ |  |  |  |
-| gdscript | codecontests-1081-a-definite-game-gdscript | ✅ | ✅ |  |  |  |
-| gdscript | codecontests-1328-a-divisibility-problem-gdscript |  | ✅ |  |  |  |
-| gdscript | codecontests-1370-e-binary-subsequence-rotation-gdscript |  | ✅ |  |  |  |
-| gdscript | codecontests-1389-c-good-string-gdscript | ❌ | ✅ |  |  |  |
-| gdscript | codecontests-1451-a-subtract-or-divide-gdscript | ❌ | ✅ |  |  |  |
-| gdscript | codecontests-1458-d-flip-and-reverse-gdscript |  | ✅ |  |  |  |
-| gdscript | codecontests-1459-b-move-and-turn-gdscript | ✅ | ✅ |  |  |  |
-| gdscript | codecontests-230-c-shifts-gdscript |  | ✅ |  |  |  |
-| gdscript | codecontests-448-d-multiplication-table-gdscript |  | ✅ |  |  |  |
-| gdscript | codecontests-578-d-lcs-again-gdscript |  | ✅ |  |  |  |
-| gdscript | ex-hamming-gdscript | ✅ | ✅ |  |  |  |
-| gdscript | ex-majority-element-gdscript | ✅ | ✅ |  |  |  |
-| gdscript | ex-scrabble-score-gdscript | ✅ | ✅ |  |  |  |
-| gdscript | ex-series-gdscript | ✅ | ✅ |  |  |  |
-| gdscript | humaneval-108-gdscript | ✅ | ✅ |  |  |  |
-| gdscript | humaneval-115-gdscript |  | ✅ |  |  |  |
-| gdscript | humaneval-126-gdscript | ✅ | ✅ |  |  |  |
-| gdscript | humaneval-131-gdscript | ✅ | ✅ |  |  |  |
-| gdscript | humaneval-132-gdscript | ✅ | ✅ |  |  |  |
-| gdscript | humaneval-134-gdscript | ✅ | ✅ |  |  |  |
-| gdscript | humaneval-157-gdscript | ✅ | ✅ |  |  |  |
-| gdscript | humaneval-82-gdscript | ✅ | ✅ |  |  |  |
-| gdscript | humaneval-89-gdscript | ✅ | ✅ |  |  |  |
-| gdscript | mbpp-264-gdscript | ✅ | ✅ |  |  |  |
-| gdscript | mbpp-293-gdscript | ✅ | ✅ |  |  |  |
-| gdscript | mbpp-414-gdscript | ✅ | ✅ |  |  |  |
-| gdscript | mbpp-439-gdscript | ✅ | ✅ |  |  |  |
-| gdscript | mbpp-454-gdscript | ✅ | ✅ |  |  |  |
-| gdscript | mbpp-56-gdscript | ✅ | ✅ |  |  |  |
-| gdscript | mbpp-572-gdscript | ✅ | ✅ |  |  |  |
-| gdscript | mbpp-71-gdscript | ✅ | ✅ |  |  |  |
-| gdscript | mbpp-754-gdscript | ✅ | ✅ |  |  |  |
-| gdscript | mbpp-770-gdscript | ✅ | ✅ |  |  |  |
-| gdscript | mbpp-782-gdscript | ✅ | ✅ |  |  |  |
-| gdscript | mbpp-787-gdscript | ✅ | ✅ |  |  |  |
-| gdscript | mbpp-803-gdscript |  | ✅ |  |  |  |
-| gdscript | mbpp-809-gdscript | ✅ | ✅ |  |  |  |
-| gdscript | mbpp-90-gdscript | ✅ | ✅ |  |  |  |
-| gdscript | mbpp-99-gdscript | ✅ | ✅ |  |  |  |
-| gdscript | port-reliable-packet-header | ✅ | ✅ |  |  |  |
-| gdscript | sprint-original-coupled-lift-gdscript |  | ✅ |  |  |  |
-| gdscript | sprint-original-orientation-prefix-gdscript |  | ✅ |  |  |  |
-| gdscript | stella-bottleneck-shipment-gdscript |  | ✅ |  |  |  |
-| go | codecontests-1081-a-definite-game-go | ✅ | ✅ |  |  |  |
-| go | codecontests-1091-a-new-year-and-the-christmas-ornament-go | ✅ | ✅ |  |  |  |
-| go | codecontests-1328-a-divisibility-problem-go | ✅ | ✅ |  |  |  |
-| go | codecontests-1353-f-decreasing-heights-go |  | ✅ |  |  |  |
-| go | codecontests-1370-e-binary-subsequence-rotation-go | ❌ | ✅ |  |  |  |
-| go | codecontests-1451-a-subtract-or-divide-go | ❌ | ✅ |  |  |  |
-| go | codecontests-1459-b-move-and-turn-go | ✅ | ✅ |  |  |  |
-| go | codecontests-1525-a-potion-making-go | ✅ | ✅ |  |  |  |
-| go | codecontests-23-b-party-go |  | ✅ |  |  |  |
-| go | codecontests-476-a-dreamoon-and-stairs-go | ✅ | ✅ |  |  |  |
-| go | codecontests-479-a-expression-go |  | ✅ |  |  |  |
-| go | codecontests-617-a-elephant-go | ✅ | ✅ |  |  |  |
-| go | codecontests-714-e-sonya-and-problem-wihtout-a-legend-go |  | ✅ |  |  |  |
-| go | codecontests-799-a-carrot-cakes-go |  | ✅ |  |  |  |
-| go | codecontests-990-a-commentary-boxes-go | ✅ | ✅ |  |  |  |
-| go | ex-baffling-birthdays-go | ✅ | ✅ |  |  |  |
-| go | ex-basics-monitor-rush-go | ✅ | ✅ |  |  |  |
-| go | ex-binary-search-tree-go |  | ✅ |  |  |  |
-| go | ex-custom-set-go | ✅ | ✅ |  |  |  |
-| go | ex-ledger-go | ✅ | ✅ |  |  |  |
-| go | ex-palindrome-products-go | ✅ | ✅ |  |  |  |
-| go | ex-protein-translation-go | ✅ | ✅ |  |  |  |
-| go | ex-queen-attack-go | ✅ | ✅ |  |  |  |
-| go | ex-rail-fence-cipher-go | ✅ | ✅ |  |  |  |
-| go | ex-rational-numbers-go | ✅ | ✅ |  |  |  |
-| go | humaneval-132-go | ✅ | ✅ |  |  |  |
-| go | humaneval-157-go | ✅ | ✅ |  |  |  |
-| go | humaneval-82-go | ✅ | ✅ |  |  |  |
-| go | mbpp-264-go | ✅ | ✅ |  |  |  |
-| go | mbpp-439-go | ✅ | ✅ |  |  |  |
-| go | mbpp-454-go | ✅ | ✅ |  |  |  |
-| go | mbpp-572-go | ✅ | ✅ |  |  |  |
-| go | mbpp-71-go | ✅ | ✅ |  |  |  |
-| go | mbpp-754-go | ✅ | ✅ |  |  |  |
-| go | mbpp-770-go | ✅ | ✅ |  |  |  |
-| go | mbpp-782-go | ✅ | ✅ |  |  |  |
-| go | mbpp-787-go | ✅ | ✅ |  |  |  |
-| go | mbpp-803-go | ✅ | ✅ |  |  |  |
-| go | mbpp-809-go | ✅ | ✅ |  |  |  |
-| go | mbpp-90-go | ✅ | ✅ |  |  |  |
-| go | sprint-math-one-lie-identification-go |  | ✅ |  |  |  |
-| go | sprint-original-coupled-lift-go |  | ✅ |  |  |  |
-| go | sprint-original-orientation-prefix-go |  | ✅ |  |  |  |
-| go | stella-bottleneck-shipment-go |  | ✅ |  |  |  |
-| goose | codecontests-1081-a-definite-game-goose | ✅ | ✅ |  |  |  |
-| goose | codecontests-1091-a-new-year-and-the-christmas-ornament-goose | ✅ | ✅ |  |  |  |
-| goose | codecontests-1114-a-got-any-grapes-goose | ✅ | ✅ |  |  |  |
-| goose | codecontests-1328-a-divisibility-problem-goose | ✅ | ✅ |  |  |  |
-| goose | codecontests-1353-f-decreasing-heights-goose | ❌ | ✅ |  |  |  |
-| goose | codecontests-1370-e-binary-subsequence-rotation-goose | ❌ | ✅ |  |  |  |
-| goose | codecontests-1389-c-good-string-goose |  | ✅ |  |  |  |
-| goose | codecontests-1459-b-move-and-turn-goose | ✅ | ✅ |  |  |  |
-| goose | codecontests-1525-a-potion-making-goose | ✅ | ✅ |  |  |  |
-| goose | codecontests-1572-c-paint-goose |  | ✅ |  |  |  |
-| goose | codecontests-1580-d-subsequence-goose |  | ✅ |  |  |  |
-| goose | codecontests-21-c-stripe-2-goose |  | ✅ |  |  |  |
-| goose | codecontests-476-a-dreamoon-and-stairs-goose | ✅ | ✅ |  |  |  |
-| goose | codecontests-479-a-expression-goose |  | ✅ |  |  |  |
-| goose | codecontests-578-d-lcs-again-goose |  | ✅ |  |  |  |
-| goose | codecontests-714-e-sonya-and-problem-wihtout-a-legend-goose |  | ✅ |  |  |  |
-| goose | codecontests-799-a-carrot-cakes-goose |  | ✅ |  |  |  |
-| goose | codecontests-865-d-buy-low-sell-high-goose |  | ✅ |  |  |  |
-| goose | codecontests-990-a-commentary-boxes-goose |  | ✅ |  |  |  |
-| goose | humaneval-126-goose | ✅ | ✅ |  |  |  |
-| goose | humaneval-132-goose | ✅ | ✅ |  |  |  |
-| goose | humaneval-140-goose | ✅ | ✅ |  |  |  |
-| goose | humaneval-18-goose | ✅ | ✅ |  |  |  |
-| goose | humaneval-42-goose | ✅ | ✅ |  |  |  |
-| goose | humaneval-43-goose | ✅ | ✅ |  |  |  |
-| goose | humaneval-52-goose | ✅ | ✅ |  |  |  |
-| goose | humaneval-73-goose | ✅ | ✅ |  |  |  |
-| goose | humaneval-82-goose | ✅ | ✅ |  |  |  |
-| goose | humaneval-89-goose | ✅ | ✅ |  |  |  |
-| goose | mbpp-139-goose | ✅ | ✅ |  |  |  |
-| goose | mbpp-264-goose | ✅ | ✅ |  |  |  |
-| goose | mbpp-292-goose | ✅ | ✅ |  |  |  |
-| goose | mbpp-311-goose |  | ✅ |  |  |  |
-| goose | mbpp-388-goose |  | ✅ |  |  |  |
-| goose | mbpp-737-goose | ✅ | ✅ |  |  |  |
-| goose | sprint-original-coupled-lift-goose |  | ✅ |  |  |  |
-| goose | sprint-original-orientation-prefix-goose |  | ✅ |  |  |  |
-| goose | stella-bottleneck-shipment-goose |  | ✅ |  |  |  |
-| java | codecontests-1097-a-gennady-and-a-card-game-java | ✅ | ✅ |  |  |  |
-| java | codecontests-1263-e-editor-java | ✅ | ✅ |  |  |  |
-| java | codecontests-13-e-holes-java |  | ✅ |  |  |  |
-| java | codecontests-131-a-caps-lock-java | ✅ | ✅ |  |  |  |
-| java | codecontests-1389-c-good-string-java | ✅ | ✅ |  |  |  |
-| java | codecontests-1525-a-potion-making-java | ✅ | ✅ |  |  |  |
-| java | codecontests-1619-b-squares-and-cubes-java | ✅ | ✅ |  |  |  |
-| java | codecontests-21-c-stripe-2-java | ✅ | ✅ |  |  |  |
-| java | codecontests-235-c-cyclical-quest-java |  | ✅ |  |  |  |
-| java | codecontests-266-a-stones-on-the-table-java | ✅ | ✅ |  |  |  |
-| java | codecontests-287-a-iq-test-java | ✅ | ✅ |  |  |  |
-| java | codecontests-332-a-down-the-hatch-java | ✅ | ✅ |  |  |  |
-| java | codecontests-337-a-puzzles-java | ✅ | ✅ |  |  |  |
-| java | codecontests-365-a-good-number-java | ✅ | ✅ |  |  |  |
-| java | codecontests-381-a-sereja-and-dima-java |  | ✅ |  |  |  |
-| java | codecontests-465-a-inc-arg-java | ✅ | ✅ |  |  |  |
-| java | codecontests-50-a-domino-piling-java | ✅ | ✅ |  |  |  |
-| java | codecontests-555-e-case-of-computer-network-java |  | ✅ |  |  |  |
-| java | codecontests-610-a-pasha-and-stick-java | ✅ | ✅ |  |  |  |
-| java | codecontests-714-e-sonya-and-problem-wihtout-a-legend-java |  | ✅ |  |  |  |
-| java | codecontests-769-a-year-of-university-entrance-java | ✅ | ✅ |  |  |  |
-| java | codecontests-879-a-borya-s-diagnosis-java | ✅ | ✅ |  |  |  |
-| java | codecontests-931-a-friends-meeting-java | ✅ | ✅ |  |  |  |
-| java | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-java | ✅ | ✅ |  |  |  |
-| java | codecontests-990-a-commentary-boxes-java | ✅ | ✅ |  |  |  |
-| java | ex-hamming-java | ✅ | ✅ |  |  |  |
-| java | ex-majority-element-java | ✅ | ✅ |  |  |  |
-| java | humaneval-108-java | ✅ | ✅ |  |  |  |
-| java | humaneval-115-java | ✅ | ✅ |  |  |  |
-| java | humaneval-117-java | ✅ | ✅ |  |  |  |
-| java | humaneval-126-java | ✅ | ✅ |  |  |  |
-| java | humaneval-128-java | ✅ | ✅ |  |  |  |
-| java | humaneval-131-java | ✅ | ✅ |  |  |  |
-| java | humaneval-14-java | ✅ | ✅ |  |  |  |
-| java | humaneval-140-java | ✅ | ✅ |  |  |  |
-| java | humaneval-155-java | ✅ | ✅ |  |  |  |
-| java | humaneval-157-java |  | ✅ |  |  |  |
-| java | humaneval-159-java | ✅ | ✅ |  |  |  |
-| java | humaneval-162-java | ✅ | ✅ |  |  |  |
-| java | humaneval-43-java | ✅ | ✅ |  |  |  |
-| java | humaneval-52-java | ✅ | ✅ |  |  |  |
-| java | sprint-math-one-lie-identification-java |  | ✅ |  |  |  |
-| java | sprint-original-coupled-lift-java |  | ✅ |  |  |  |
-| java | sprint-original-orientation-prefix-java |  | ✅ |  |  |  |
-| java | stella-bottleneck-shipment-java |  | ✅ |  |  |  |
-| js | codecontests-1370-e-binary-subsequence-rotation-js |  | ✅ |  |  |  |
-| js | codecontests-1458-a-row-gcd-js | ✅ | ✅ |  |  |  |
-| js | codecontests-1458-d-flip-and-reverse-js | ❌ | ✅ |  |  |  |
-| js | codecontests-675-c-money-transfers-js | ✅ | ✅ |  |  |  |
-| js | ex-majority-element-js | ✅ | ✅ |  |  |  |
-| js | ex-rate-limiter-js | ✅ | ✅ |  |  |  |
-| js | humaneval-120-js | ✅ | ✅ |  |  |  |
-| js | humaneval-128-js | ✅ | ✅ |  |  |  |
-| js | humaneval-134-js |  | ✅ |  |  |  |
-| js | humaneval-140-js | ✅ | ✅ |  |  |  |
-| js | humaneval-158-js | ✅ | ✅ |  |  |  |
-| js | humaneval-159-js | ✅ | ✅ |  |  |  |
-| js | humaneval-18-js | ✅ | ✅ |  |  |  |
-| js | humaneval-26-js | ✅ | ✅ |  |  |  |
-| js | humaneval-35-js | ✅ | ✅ |  |  |  |
-| js | humaneval-42-js |  | ✅ |  |  |  |
-| js | humaneval-73-js | ✅ | ✅ |  |  |  |
-| js | mbpp-103-js | ✅ | ✅ |  |  |  |
-| js | mbpp-118-js | ✅ | ✅ |  |  |  |
-| js | mbpp-139-js | ✅ | ✅ |  |  |  |
-| js | mbpp-170-js | ✅ | ✅ |  |  |  |
-| js | mbpp-251-js | ✅ | ✅ |  |  |  |
-| js | mbpp-259-js | ✅ | ✅ |  |  |  |
-| js | mbpp-283-js | ✅ | ✅ |  |  |  |
-| js | mbpp-292-js | ✅ | ✅ |  |  |  |
-| js | mbpp-308-js | ✅ | ✅ |  |  |  |
-| js | mbpp-311-js | ✅ | ✅ |  |  |  |
-| js | mbpp-388-js | ✅ | ✅ |  |  |  |
-| js | mbpp-414-js | ✅ | ✅ |  |  |  |
-| js | mbpp-420-js | ✅ | ✅ |  |  |  |
-| js | mbpp-432-js | ✅ | ✅ |  |  |  |
-| js | mbpp-458-js | ✅ | ✅ |  |  |  |
-| js | mbpp-477-js | ✅ | ✅ |  |  |  |
-| js | mbpp-557-js | ✅ | ✅ |  |  |  |
-| js | mbpp-586-js |  | ✅ |  |  |  |
-| js | mbpp-623-js | ✅ | ✅ |  |  |  |
-| js | mbpp-644-js | ✅ | ✅ |  |  |  |
-| js | mbpp-732-js | ✅ | ✅ |  |  |  |
-| js | mbpp-788-js | ✅ | ✅ |  |  |  |
-| js | sprint-math-one-lie-identification-js |  | ✅ |  |  |  |
-| js | sprint-original-coupled-lift-js |  | ✅ |  |  |  |
-| js | sprint-original-orientation-prefix-js |  | ✅ |  |  |  |
-| js | stella-bottleneck-shipment-js |  | ✅ |  |  |  |
-| kotlin | codecontests-1131-a-sea-battle-kotlin | ✅ | ✅ |  |  |  |
-| kotlin | codecontests-1263-e-editor-kotlin |  | ✅ |  |  |  |
-| kotlin | codecontests-13-e-holes-kotlin |  | ✅ |  |  |  |
-| kotlin | codecontests-1389-c-good-string-kotlin |  | ✅ |  |  |  |
-| kotlin | codecontests-1486-e-paired-payment-kotlin | ❌ | ✅ |  |  |  |
-| kotlin | codecontests-1515-g-phoenix-and-odometers-kotlin | ❌ | ✅ |  |  |  |
-| kotlin | codecontests-1619-b-squares-and-cubes-kotlin | ✅ | ✅ |  |  |  |
-| kotlin | codecontests-21-c-stripe-2-kotlin | ✅ | ✅ |  |  |  |
-| kotlin | codecontests-23-b-party-kotlin |  | ✅ |  |  |  |
-| kotlin | codecontests-230-c-shifts-kotlin | ✅ | ✅ |  |  |  |
-| kotlin | codecontests-235-c-cyclical-quest-kotlin |  | ✅ |  |  |  |
-| kotlin | codecontests-448-d-multiplication-table-kotlin | ✅ | ✅ |  |  |  |
-| kotlin | codecontests-465-a-inc-arg-kotlin | ✅ | ✅ |  |  |  |
-| kotlin | codecontests-610-a-pasha-and-stick-kotlin | ✅ | ✅ |  |  |  |
-| kotlin | codecontests-714-e-sonya-and-problem-wihtout-a-legend-kotlin |  | ✅ |  |  |  |
-| kotlin | codecontests-931-a-friends-meeting-kotlin | ✅ | ✅ |  |  |  |
-| kotlin | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-kotlin | ✅ | ✅ |  |  |  |
-| kotlin | codecontests-990-a-commentary-boxes-kotlin | ✅ | ✅ |  |  |  |
-| kotlin | ex-hamming-kotlin | ✅ | ✅ |  |  |  |
-| kotlin | humaneval-14-kotlin | ✅ | ✅ |  |  |  |
-| kotlin | humaneval-162-kotlin | ✅ | ✅ |  |  |  |
-| kotlin | humaneval-99-kotlin |  | ✅ |  |  |  |
-| kotlin | mbpp-118-kotlin |  | ✅ |  |  |  |
-| kotlin | mbpp-132-kotlin | ✅ | ✅ |  |  |  |
-| kotlin | mbpp-251-kotlin | ✅ | ✅ |  |  |  |
-| kotlin | mbpp-259-kotlin | ✅ | ✅ |  |  |  |
-| kotlin | mbpp-293-kotlin | ✅ | ✅ |  |  |  |
-| kotlin | mbpp-308-kotlin | ✅ | ✅ |  |  |  |
-| kotlin | mbpp-310-kotlin |  | ✅ |  |  |  |
-| kotlin | mbpp-414-kotlin | ✅ | ✅ |  |  |  |
-| kotlin | mbpp-420-kotlin | ✅ | ✅ |  |  |  |
-| kotlin | mbpp-439-kotlin | ✅ | ✅ |  |  |  |
-| kotlin | mbpp-454-kotlin | ✅ | ✅ |  |  |  |
-| kotlin | mbpp-458-kotlin | ✅ | ✅ |  |  |  |
-| kotlin | mbpp-477-kotlin | ✅ | ✅ |  |  |  |
-| kotlin | mbpp-557-kotlin | ✅ | ✅ |  |  |  |
-| kotlin | mbpp-586-kotlin | ✅ | ✅ |  |  |  |
-| kotlin | mbpp-614-kotlin | ✅ | ✅ |  |  |  |
-| kotlin | mbpp-622-kotlin | ✅ | ✅ |  |  |  |
-| kotlin | mbpp-623-kotlin |  | ✅ |  |  |  |
-| kotlin | mbpp-644-kotlin |  | ✅ |  |  |  |
-| kotlin | mbpp-788-kotlin | ✅ | ✅ |  |  |  |
-| kotlin | port-reliable-sequence-buffer | ✅ | ✅ |  |  |  |
-| kotlin | sprint-original-orientation-prefix-kotlin |  | ✅ |  |  |  |
-| kotlin | stella-bottleneck-shipment-kotlin |  | ✅ |  |  |  |
-| lobster | codecontests-1091-a-new-year-and-the-christmas-ornament-lobster | ✅ | ✅ |  |  |  |
-| lobster | codecontests-1114-a-got-any-grapes-lobster | ✅ | ✅ |  |  |  |
-| lobster | codecontests-112-a-petya-and-strings-lobster | ✅ | ✅ |  |  |  |
-| lobster | codecontests-1167-a-telephone-number-lobster | ✅ | ✅ |  |  |  |
-| lobster | codecontests-1221-g-graph-and-numbers-lobster |  | ✅ |  |  |  |
-| lobster | codecontests-1263-e-editor-lobster | ❌ | ✅ |  |  |  |
-| lobster | codecontests-1328-a-divisibility-problem-lobster | ✅ | ✅ |  |  |  |
-| lobster | codecontests-1445-b-elimination-lobster | ✅ | ✅ |  |  |  |
-| lobster | codecontests-145-a-lucky-conversion-lobster | ✅ | ✅ |  |  |  |
-| lobster | codecontests-1459-b-move-and-turn-lobster | ✅ | ✅ |  |  |  |
-| lobster | codecontests-1515-g-phoenix-and-odometers-lobster |  | ✅ |  |  |  |
-| lobster | codecontests-1525-a-potion-making-lobster |  | ✅ |  |  |  |
-| lobster | codecontests-1604-a-era-lobster |  | ✅ |  |  |  |
-| lobster | codecontests-1619-b-squares-and-cubes-lobster | ✅ | ✅ |  |  |  |
-| lobster | codecontests-381-a-sereja-and-dima-lobster |  | ✅ |  |  |  |
-| lobster | codecontests-432-a-choosing-teams-lobster |  | ✅ |  |  |  |
-| lobster | codecontests-463-b-caisa-and-pylons-lobster |  | ✅ |  |  |  |
-| lobster | codecontests-465-a-inc-arg-lobster |  | ✅ |  |  |  |
-| lobster | codecontests-479-a-expression-lobster | ✅ | ✅ |  |  |  |
-| lobster | codecontests-50-b-choosing-symbol-pairs-lobster | ✅ | ✅ |  |  |  |
-| lobster | codecontests-888-b-buggy-robot-lobster |  | ✅ |  |  |  |
-| lobster | codecontests-899-a-splitting-in-teams-lobster |  | ✅ |  |  |  |
-| lobster | codecontests-911-c-three-garlands-lobster |  | ✅ |  |  |  |
-| lobster | sprint-original-coupled-lift-lobster |  | ✅ |  |  |  |
-| lobster | sprint-original-orientation-prefix-lobster |  | ✅ |  |  |  |
-| lobster | stella-bottleneck-shipment-lobster |  | ✅ |  |  |  |
-| lua | codecontests-1091-a-new-year-and-the-christmas-ornament-lua | ✅ | ✅ |  |  |  |
-| lua | codecontests-1114-a-got-any-grapes-lua | ✅ | ✅ |  |  |  |
-| lua | codecontests-112-a-petya-and-strings-lua | ✅ | ✅ |  |  |  |
-| lua | codecontests-1167-a-telephone-number-lua | ✅ | ✅ |  |  |  |
-| lua | codecontests-1216-f-wi-fi-lua | ❌ | ✅ |  |  |  |
-| lua | codecontests-1221-g-graph-and-numbers-lua | ❌ | ✅ |  |  |  |
-| lua | codecontests-1263-e-editor-lua |  | ✅ |  |  |  |
-| lua | codecontests-1328-a-divisibility-problem-lua | ✅ | ✅ |  |  |  |
-| lua | codecontests-145-a-lucky-conversion-lua | ✅ | ✅ |  |  |  |
-| lua | codecontests-1451-a-subtract-or-divide-lua |  | ✅ |  |  |  |
-| lua | codecontests-1459-b-move-and-turn-lua |  | ✅ |  |  |  |
-| lua | codecontests-1525-a-potion-making-lua | ✅ | ✅ |  |  |  |
-| lua | codecontests-1535-a-fair-playoff-lua | ✅ | ✅ |  |  |  |
-| lua | codecontests-1581-b-diameter-of-graph-lua |  | ✅ |  |  |  |
-| lua | codecontests-1604-a-era-lua | ✅ | ✅ |  |  |  |
-| lua | codecontests-1619-b-squares-and-cubes-lua | ✅ | ✅ |  |  |  |
-| lua | codecontests-1620-a-equal-or-not-equal-lua | ✅ | ✅ |  |  |  |
-| lua | codecontests-21-c-stripe-2-lua | ✅ | ✅ |  |  |  |
-| lua | codecontests-235-c-cyclical-quest-lua |  | ✅ |  |  |  |
-| lua | codecontests-381-a-sereja-and-dima-lua |  | ✅ |  |  |  |
-| lua | codecontests-386-a-second-price-auction-lua |  | ✅ |  |  |  |
-| lua | codecontests-432-a-choosing-teams-lua | ✅ | ✅ |  |  |  |
-| lua | codecontests-463-b-caisa-and-pylons-lua | ✅ | ✅ |  |  |  |
-| lua | codecontests-471-a-muh-and-sticks-lua | ✅ | ✅ |  |  |  |
-| lua | codecontests-476-a-dreamoon-and-stairs-lua | ✅ | ✅ |  |  |  |
-| lua | codecontests-479-a-expression-lua | ✅ | ✅ |  |  |  |
-| lua | codecontests-50-b-choosing-symbol-pairs-lua | ✅ | ✅ |  |  |  |
-| lua | codecontests-520-a-pangram-lua | ✅ | ✅ |  |  |  |
-| lua | codecontests-610-a-pasha-and-stick-lua | ✅ | ✅ |  |  |  |
-| lua | codecontests-617-a-elephant-lua | ✅ | ✅ |  |  |  |
-| lua | codecontests-735-a-ostap-and-grasshopper-lua | ✅ | ✅ |  |  |  |
-| lua | codecontests-799-a-carrot-cakes-lua | ✅ | ✅ |  |  |  |
-| lua | codecontests-911-c-three-garlands-lua |  | ✅ |  |  |  |
-| lua | codecontests-984-a-game-lua |  | ✅ |  |  |  |
-| lua | codecontests-990-a-commentary-boxes-lua |  | ✅ |  |  |  |
-| lua | ex-basics-monitor-rush-lua | ✅ | ✅ |  |  |  |
-| lua | ex-series-lua | ✅ | ✅ |  |  |  |
-| lua | humaneval-52-lua | ✅ | ✅ |  |  |  |
-| lua | sprint-math-one-lie-identification-lua |  | ✅ |  |  |  |
-| lua | sprint-original-coupled-lift-lua |  | ✅ |  |  |  |
-| lua | sprint-original-orientation-prefix-lua |  | ✅ |  |  |  |
-| lua | stella-bottleneck-shipment-lua |  | ✅ |  |  |  |
-| moo | codecontests-112-a-petya-and-strings-moo | ✅ | ✅ |  |  |  |
-| moo | codecontests-1131-a-sea-battle-moo | ✅ | ✅ |  |  |  |
-| moo | codecontests-1167-a-telephone-number-moo | ✅ | ✅ |  |  |  |
-| moo | codecontests-1221-g-graph-and-numbers-moo |  | ✅ |  |  |  |
-| moo | codecontests-1263-e-editor-moo | ❌ | ✅ |  |  |  |
-| moo | codecontests-13-e-holes-moo |  | ✅ |  |  |  |
-| moo | codecontests-1392-a-omkar-and-password-moo | ✅ | ✅ |  |  |  |
-| moo | codecontests-1459-b-move-and-turn-moo | ✅ | ✅ |  |  |  |
-| moo | codecontests-1525-b-permutation-sort-moo |  | ✅ |  |  |  |
-| moo | codecontests-1535-a-fair-playoff-moo | ✅ | ✅ |  |  |  |
-| moo | codecontests-158-a-next-round-moo | ✅ | ✅ |  |  |  |
-| moo | codecontests-1581-b-diameter-of-graph-moo | ✅ | ✅ |  |  |  |
-| moo | codecontests-1604-a-era-moo | ✅ | ✅ |  |  |  |
-| moo | codecontests-1619-b-squares-and-cubes-moo | ✅ | ✅ |  |  |  |
-| moo | codecontests-1620-a-equal-or-not-equal-moo |  | ✅ |  |  |  |
-| moo | codecontests-23-b-party-moo |  | ✅ |  |  |  |
-| moo | codecontests-381-a-sereja-and-dima-moo | ✅ | ✅ |  |  |  |
-| moo | codecontests-386-a-second-price-auction-moo | ✅ | ✅ |  |  |  |
-| moo | codecontests-401-a-vanya-and-cards-moo | ✅ | ✅ |  |  |  |
-| moo | codecontests-432-a-choosing-teams-moo | ✅ | ✅ |  |  |  |
-| moo | codecontests-463-b-caisa-and-pylons-moo |  | ✅ |  |  |  |
-| moo | codecontests-471-a-muh-and-sticks-moo |  | ✅ |  |  |  |
-| moo | codecontests-520-a-pangram-moo | ✅ | ✅ |  |  |  |
-| moo | codecontests-610-a-pasha-and-stick-moo | ✅ | ✅ |  |  |  |
-| moo | codecontests-677-a-vanya-and-fence-moo | ✅ | ✅ |  |  |  |
-| moo | codecontests-735-a-ostap-and-grasshopper-moo | ✅ | ✅ |  |  |  |
-| moo | codecontests-888-b-buggy-robot-moo | ✅ | ✅ |  |  |  |
-| moo | codecontests-899-a-splitting-in-teams-moo | ✅ | ✅ |  |  |  |
-| moo | codecontests-984-a-game-moo | ✅ | ✅ |  |  |  |
-| moo | ex-basics-monitor-rush-moo | ✅ | ✅ |  |  |  |
-| moo | humaneval-108-moo | ✅ | ✅ |  |  |  |
-| moo | humaneval-131-moo | ✅ | ✅ |  |  |  |
-| moo | port-fixed-sqrt | ✅ | ✅ |  |  |  |
-| moo | sprint-original-coupled-lift-moo |  | ✅ |  |  |  |
-| moo | sprint-original-orientation-prefix-moo |  | ✅ |  |  |  |
-| moo | stella-bottleneck-shipment-moo |  | ✅ |  |  |  |
-| odin | codecontests-1091-a-new-year-and-the-christmas-ornament-odin | ✅ | ✅ |  |  |  |
-| odin | codecontests-1114-a-got-any-grapes-odin | ✅ | ✅ |  |  |  |
-| odin | codecontests-1131-a-sea-battle-odin | ✅ | ✅ |  |  |  |
-| odin | codecontests-1167-a-telephone-number-odin | ✅ | ✅ |  |  |  |
-| odin | codecontests-1202-f-you-are-given-some-letters-odin |  | ✅ |  |  |  |
-| odin | codecontests-1216-f-wi-fi-odin |  | ✅ |  |  |  |
-| odin | codecontests-1263-e-editor-odin |  | ✅ |  |  |  |
-| odin | codecontests-1271-a-suits-odin |  | ✅ |  |  |  |
-| odin | codecontests-13-e-holes-odin |  | ✅ |  |  |  |
-| odin | codecontests-1353-f-decreasing-heights-odin | ❌ | ✅ |  |  |  |
-| odin | codecontests-1366-a-shovels-and-swords-odin | ✅ | ✅ |  |  |  |
-| odin | codecontests-1445-b-elimination-odin |  | ✅ |  |  |  |
-| odin | codecontests-1486-e-paired-payment-odin |  | ✅ |  |  |  |
-| odin | codecontests-1515-g-phoenix-and-odometers-odin |  | ✅ |  |  |  |
-| odin | codecontests-1580-d-subsequence-odin |  | ✅ |  |  |  |
-| odin | codecontests-1619-b-squares-and-cubes-odin |  | ✅ |  |  |  |
-| odin | codecontests-168-a-wizards-and-demonstration-odin | ✅ | ✅ |  |  |  |
-| odin | codecontests-4-a-watermelon-odin | ✅ | ✅ |  |  |  |
-| odin | codecontests-448-d-multiplication-table-odin |  | ✅ |  |  |  |
-| odin | codecontests-463-b-caisa-and-pylons-odin |  | ✅ |  |  |  |
-| odin | codecontests-465-a-inc-arg-odin |  | ✅ |  |  |  |
-| odin | codecontests-476-a-dreamoon-and-stairs-odin | ✅ | ✅ |  |  |  |
-| odin | codecontests-479-a-expression-odin | ✅ | ✅ |  |  |  |
-| odin | codecontests-50-a-domino-piling-odin | ✅ | ✅ |  |  |  |
-| odin | codecontests-610-a-pasha-and-stick-odin | ✅ | ✅ |  |  |  |
-| odin | codecontests-617-a-elephant-odin | ✅ | ✅ |  |  |  |
-| odin | codecontests-799-a-carrot-cakes-odin |  | ✅ |  |  |  |
-| odin | codecontests-931-a-friends-meeting-odin | ✅ | ✅ |  |  |  |
-| odin | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-odin | ✅ | ✅ |  |  |  |
-| odin | codecontests-990-a-commentary-boxes-odin | ✅ | ✅ |  |  |  |
-| odin | cyclic-spectrum-identifiability-odin |  | ✅ |  |  |  |
-| odin | ex-basics-monitor-rush-odin | ✅ | ✅ |  |  |  |
-| odin | ex-hamming-odin | ✅ | ✅ |  |  |  |
-| odin | ex-majority-element-odin | ✅ | ✅ |  |  |  |
-| odin | mbpp-139-odin | ✅ | ✅ |  |  |  |
-| odin | mbpp-606-odin | ✅ | ✅ |  |  |  |
-| odin | sprint-math-one-lie-identification-odin |  | ✅ |  |  |  |
-| odin | sprint-original-coupled-lift-odin |  | ✅ |  |  |  |
-| odin | sprint-original-orientation-prefix-odin |  | ✅ |  |  |  |
-| odin | stella-bottleneck-shipment-odin |  | ✅ |  |  |  |
-| python | codecontests-1370-e-binary-subsequence-rotation-python |  | ✅ |  |  |  |
-| python | codecontests-1458-a-row-gcd-python | ✅ | ✅ |  |  |  |
-| python | codecontests-1458-d-flip-and-reverse-python | ❌ | ✅ |  |  |  |
-| python | codecontests-1515-g-phoenix-and-odometers-python |  | ✅ |  |  |  |
-| python | codecontests-610-a-pasha-and-stick-python | ✅ | ✅ |  |  |  |
-| python | codecontests-675-c-money-transfers-python | ✅ | ✅ |  |  |  |
-| python | codecontests-990-a-commentary-boxes-python | ✅ | ✅ |  |  |  |
-| python | cyclic-spectrum-identifiability-python |  | ✅ |  |  |  |
-| python | ex-binary-search-python | ✅ | ✅ |  |  |  |
-| python | ex-flower-field-python | ✅ | ✅ |  |  |  |
-| python | ex-hamming-python | ✅ | ✅ |  |  |  |
-| python | ex-knapsack-python | ✅ | ✅ |  |  |  |
-| python | ex-ledger-python | ✅ | ✅ |  |  |  |
-| python | ex-rectangles-python | ✅ | ✅ |  |  |  |
-| python | humaneval-120-python | ✅ | ✅ |  |  |  |
-| python | humaneval-126 | ✅ | ✅ |  |  |  |
-| python | humaneval-128-python | ✅ | ✅ |  |  |  |
-| python | humaneval-140-python | ✅ | ✅ |  |  |  |
-| python | humaneval-158-python |  | ✅ |  |  |  |
-| python | humaneval-159-python |  | ✅ |  |  |  |
-| python | humaneval-162 | ✅ | ✅ |  |  |  |
-| python | humaneval-18-python | ✅ | ✅ |  |  |  |
-| python | humaneval-26 | ✅ | ✅ |  |  |  |
-| python | humaneval-35-python | ✅ | ✅ |  |  |  |
-| python | humaneval-42-python | ✅ | ✅ |  |  |  |
-| python | humaneval-73-python | ✅ | ✅ |  |  |  |
-| python | humaneval-89-python | ✅ | ✅ |  |  |  |
-| python | humaneval-99-python | ✅ | ✅ |  |  |  |
-| python | mbpp-103-python | ✅ | ✅ |  |  |  |
-| python | mbpp-118-python | ✅ | ✅ |  |  |  |
-| python | mbpp-170-python | ✅ | ✅ |  |  |  |
-| python | mbpp-251-python | ✅ | ✅ |  |  |  |
-| python | mbpp-259-python | ✅ | ✅ |  |  |  |
-| python | mbpp-283-python | ✅ | ✅ |  |  |  |
-| python | mbpp-292-python | ✅ | ✅ |  |  |  |
-| python | mbpp-308-python | ✅ | ✅ |  |  |  |
-| python | mbpp-311-python |  | ✅ |  |  |  |
-| python | mbpp-388-python |  | ✅ |  |  |  |
-| python | mbpp-420-python | ✅ | ✅ |  |  |  |
-| python | mbpp-432-python | ✅ | ✅ |  |  |  |
-| python | mbpp-458-python | ✅ | ✅ |  |  |  |
-| python | mbpp-477-python | ✅ | ✅ |  |  |  |
-| python | sprint-math-one-lie-identification-python |  | ✅ |  |  |  |
-| python | sprint-original-coupled-lift-python |  | ✅ |  |  |  |
-| python | stella-bottleneck-shipment-python |  | ✅ |  |  |  |
-| rust | codecontests-1047-b-cover-points-rust | ✅ | ✅ |  |  |  |
-| rust | codecontests-1054-a-elevator-or-stairs-rust | ✅ | ✅ |  |  |  |
-| rust | codecontests-1107-b-digital-root-rust | ✅ | ✅ |  |  |  |
-| rust | codecontests-1131-a-sea-battle-rust | ✅ | ✅ |  |  |  |
-| rust | codecontests-1300-a-non-zero-rust | ✅ | ✅ |  |  |  |
-| rust | codecontests-1328-a-divisibility-problem-rust | ✅ | ✅ |  |  |  |
-| rust | codecontests-1335-a-candies-and-two-sisters-rust | ✅ | ✅ |  |  |  |
-| rust | codecontests-1353-f-decreasing-heights-rust |  | ✅ |  |  |  |
-| rust | codecontests-1392-a-omkar-and-password-rust | ✅ | ✅ |  |  |  |
-| rust | codecontests-1433-g-reducing-delivery-cost-rust | ✅ | ✅ |  |  |  |
-| rust | codecontests-1455-a-strange-functions-rust | ✅ | ✅ |  |  |  |
-| rust | codecontests-1458-a-row-gcd-rust | ✅ | ✅ |  |  |  |
-| rust | codecontests-1463-a-dungeon-rust |  | ✅ |  |  |  |
-| rust | codecontests-1473-a-replacing-elements-rust |  | ✅ |  |  |  |
-| rust | codecontests-1475-a-odd-divisor-rust | ✅ | ✅ |  |  |  |
-| rust | codecontests-1490-a-dense-array-rust | ✅ | ✅ |  |  |  |
-| rust | codecontests-1515-g-phoenix-and-odometers-rust |  | ✅ |  |  |  |
-| rust | codecontests-1525-a-potion-making-rust | ✅ | ✅ |  |  |  |
-| rust | codecontests-1562-a-the-miracle-and-the-sleeper-rust | ✅ | ✅ |  |  |  |
-| rust | codecontests-158-a-next-round-rust | ✅ | ✅ |  |  |  |
-| rust | codecontests-1580-d-subsequence-rust |  | ✅ |  |  |  |
-| rust | codecontests-1619-b-squares-and-cubes-rust | ✅ | ✅ |  |  |  |
-| rust | codecontests-23-b-party-rust |  | ✅ |  |  |  |
-| rust | codecontests-264-b-good-sequences-rust |  | ✅ |  |  |  |
-| rust | codecontests-4-a-watermelon-rust | ✅ | ✅ |  |  |  |
-| rust | codecontests-401-a-vanya-and-cards-rust | ✅ | ✅ |  |  |  |
-| rust | codecontests-443-a-anton-and-letters-rust | ✅ | ✅ |  |  |  |
-| rust | codecontests-476-a-dreamoon-and-stairs-rust | ✅ | ✅ |  |  |  |
-| rust | codecontests-50-a-domino-piling-rust | ✅ | ✅ |  |  |  |
-| rust | codecontests-677-a-vanya-and-fence-rust | ✅ | ✅ |  |  |  |
-| rust | ex-basics-monitor-rush-rust | ✅ | ✅ |  |  |  |
-| rust | ex-hamming-rust | ✅ | ✅ |  |  |  |
-| rust | ex-majority-element-rust | ✅ | ✅ |  |  |  |
-| rust | humaneval-140-rust | ✅ | ✅ |  |  |  |
-| rust | humaneval-155-rust | ✅ | ✅ |  |  |  |
-| rust | humaneval-158-rust | ✅ | ✅ |  |  |  |
-| rust | humaneval-159-rust | ✅ | ✅ |  |  |  |
-| rust | humaneval-35-rust |  | ✅ |  |  |  |
-| rust | mbpp-614-rust | ✅ | ✅ |  |  |  |
-| rust | mbpp-770-rust | ✅ | ✅ |  |  |  |
-| rust | mbpp-99-rust | ✅ | ✅ |  |  |  |
-| rust | sprint-math-matching-barrier-rust |  | ✅ |  |  |  |
-| rust | sprint-math-one-lie-identification-rust |  | ✅ |  |  |  |
-| rust | sprint-original-coupled-lift-rust |  | ✅ |  |  |  |
-| rust | sprint-original-orientation-prefix-rust |  | ✅ |  |  |  |
-| rust | stella-bottleneck-shipment-rust |  | ✅ |  |  |  |
-| scala | codecontests-1131-a-sea-battle-scala | ✅ | ✅ |  |  |  |
-| scala | codecontests-1263-e-editor-scala | ✅ | ✅ |  |  |  |
-| scala | codecontests-1389-c-good-string-scala | ❌ | ✅ |  |  |  |
-| scala | codecontests-1486-e-paired-payment-scala | ❌ | ✅ |  |  |  |
-| scala | codecontests-1515-g-phoenix-and-odometers-scala |  | ✅ |  |  |  |
-| scala | codecontests-1619-b-squares-and-cubes-scala | ✅ | ✅ |  |  |  |
-| scala | codecontests-23-b-party-scala | ✅ | ✅ |  |  |  |
-| scala | codecontests-230-c-shifts-scala | ✅ | ✅ |  |  |  |
-| scala | codecontests-235-c-cyclical-quest-scala |  | ✅ |  |  |  |
-| scala | codecontests-448-d-multiplication-table-scala |  | ✅ |  |  |  |
-| scala | codecontests-465-a-inc-arg-scala | ✅ | ✅ |  |  |  |
-| scala | codecontests-610-a-pasha-and-stick-scala | ✅ | ✅ |  |  |  |
-| scala | codecontests-865-d-buy-low-sell-high-scala |  | ✅ |  |  |  |
-| scala | codecontests-931-a-friends-meeting-scala |  | ✅ |  |  |  |
-| scala | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-scala | ✅ | ✅ |  |  |  |
-| scala | codecontests-990-a-commentary-boxes-scala | ✅ | ✅ |  |  |  |
-| scala | ex-hamming-scala | ✅ | ✅ |  |  |  |
-| scala | humaneval-117-scala | ✅ | ✅ |  |  |  |
-| scala | humaneval-128-scala | ✅ | ✅ |  |  |  |
-| scala | humaneval-131-scala | ✅ | ✅ |  |  |  |
-| scala | humaneval-14-scala |  | ✅ |  |  |  |
-| scala | humaneval-155-scala | ✅ | ✅ |  |  |  |
-| scala | humaneval-159-scala | ✅ | ✅ |  |  |  |
-| scala | humaneval-162-scala | ✅ | ✅ |  |  |  |
-| scala | humaneval-52-scala | ✅ | ✅ |  |  |  |
-| scala | humaneval-99-scala | ✅ | ✅ |  |  |  |
-| scala | mbpp-118-scala | ✅ | ✅ |  |  |  |
-| scala | mbpp-251-scala | ✅ | ✅ |  |  |  |
-| scala | mbpp-259-scala | ✅ | ✅ |  |  |  |
-| scala | mbpp-292-scala | ✅ | ✅ |  |  |  |
-| scala | mbpp-293-scala | ✅ | ✅ |  |  |  |
-| scala | mbpp-308-scala | ✅ | ✅ |  |  |  |
-| scala | mbpp-310-scala |  | ✅ |  |  |  |
-| scala | mbpp-388-scala | ✅ | ✅ |  |  |  |
-| scala | mbpp-622-scala | ✅ | ✅ |  |  |  |
-| scala | mbpp-644-scala | ✅ | ✅ |  |  |  |
-| scala | mbpp-71-scala | ✅ | ✅ |  |  |  |
-| scala | mbpp-732-scala | ✅ | ✅ |  |  |  |
-| scala | mbpp-782-scala |  | ✅ |  |  |  |
-| scala | mbpp-787-scala | ✅ | ✅ |  |  |  |
-| scala | mbpp-788-scala | ✅ | ✅ |  |  |  |
-| scala | mbpp-90-scala | ✅ | ✅ |  |  |  |
-| scala | sprint-math-one-lie-identification-scala |  | ✅ |  |  |  |
-| scala | sprint-original-coupled-lift-scala |  | ✅ |  |  |  |
-| scala | sprint-original-orientation-prefix-scala |  | ✅ |  |  |  |
-| scala | stella-bottleneck-shipment-scala |  | ✅ |  |  |  |
-| starlark | codecontests-1353-f-decreasing-heights-starlark | ❌ | ✅ |  |  |  |
-| starlark | codecontests-1370-e-binary-subsequence-rotation-starlark | ❌ | ✅ |  |  |  |
-| starlark | codecontests-1458-d-flip-and-reverse-starlark |  | ✅ |  |  |  |
-| starlark | codecontests-1527-c-sequence-pair-weight-starlark | ✅ | ✅ |  |  |  |
-| starlark | codecontests-264-b-good-sequences-starlark | ✅ | ✅ |  |  |  |
-| starlark | codecontests-465-a-inc-arg-starlark | ✅ | ✅ |  |  |  |
-| starlark | codecontests-578-d-lcs-again-starlark |  | ✅ |  |  |  |
-| starlark | codecontests-610-a-pasha-and-stick-starlark | ✅ | ✅ |  |  |  |
-| starlark | codecontests-675-c-money-transfers-starlark |  | ✅ |  |  |  |
-| starlark | codecontests-931-a-friends-meeting-starlark | ✅ | ✅ |  |  |  |
-| starlark | cyclic-spectrum-identifiability-starlark |  | ✅ |  |  |  |
-| starlark | ex-hamming-starlark | ✅ | ✅ |  |  |  |
-| starlark | humaneval-101-starlark | ✅ | ✅ |  |  |  |
-| starlark | humaneval-117-starlark | ✅ | ✅ |  |  |  |
-| starlark | humaneval-120-starlark | ✅ | ✅ |  |  |  |
-| starlark | humaneval-14-starlark | ✅ | ✅ |  |  |  |
-| starlark | humaneval-155-starlark | ✅ | ✅ |  |  |  |
-| starlark | humaneval-159-starlark | ✅ | ✅ |  |  |  |
-| starlark | humaneval-18-starlark |  | ✅ |  |  |  |
-| starlark | humaneval-42-starlark | ✅ | ✅ |  |  |  |
-| starlark | humaneval-73-starlark | ✅ | ✅ |  |  |  |
-| starlark | mbpp-103-starlark | ✅ | ✅ |  |  |  |
-| starlark | mbpp-132-starlark | ✅ | ✅ |  |  |  |
-| starlark | mbpp-170-starlark | ✅ | ✅ |  |  |  |
-| starlark | mbpp-283-starlark | ✅ | ✅ |  |  |  |
-| starlark | mbpp-308-starlark | ✅ | ✅ |  |  |  |
-| starlark | mbpp-311-starlark | ✅ | ✅ |  |  |  |
-| starlark | mbpp-420-starlark | ✅ | ✅ |  |  |  |
-| starlark | mbpp-432-starlark | ✅ | ✅ |  |  |  |
-| starlark | mbpp-439-starlark | ✅ | ✅ |  |  |  |
-| starlark | mbpp-454-starlark | ✅ | ✅ |  |  |  |
-| starlark | mbpp-458-starlark | ✅ | ✅ |  |  |  |
-| starlark | mbpp-472-starlark | ✅ | ✅ |  |  |  |
-| starlark | mbpp-477-starlark | ✅ | ✅ |  |  |  |
-| starlark | mbpp-557-starlark | ✅ | ✅ |  |  |  |
-| starlark | mbpp-56-starlark | ✅ | ✅ |  |  |  |
-| starlark | mbpp-572-starlark |  | ✅ |  |  |  |
-| starlark | mbpp-586-starlark | ✅ | ✅ |  |  |  |
-| starlark | mbpp-606-starlark | ✅ | ✅ |  |  |  |
-| starlark | mbpp-614-starlark | ✅ | ✅ |  |  |  |
-| starlark | sprint-math-one-lie-identification-starlark |  | ✅ |  |  |  |
-| starlark | sprint-original-coupled-lift-starlark |  | ✅ |  |  |  |
-| starlark | sprint-original-orientation-prefix-starlark |  | ✅ |  |  |  |
-| starlark | starlark-nexus-server-wall | ✅ | ✅ |  |  |  |
-| starlark | stella-bottleneck-shipment-starlark |  | ✅ |  |  |  |
-| zig | codecontests-1054-a-elevator-or-stairs-zig | ✅ | ✅ |  |  |  |
-| zig | codecontests-1091-a-new-year-and-the-christmas-ornament-zig | ✅ | ✅ |  |  |  |
-| zig | codecontests-112-a-petya-and-strings-zig | ✅ | ✅ |  |  |  |
-| zig | codecontests-1167-a-telephone-number-zig | ✅ | ✅ |  |  |  |
-| zig | codecontests-1216-f-wi-fi-zig |  | ✅ |  |  |  |
-| zig | codecontests-1263-e-editor-zig | ❌ | ✅ |  |  |  |
-| zig | codecontests-1271-a-suits-zig | ✅ | ✅ |  |  |  |
-| zig | codecontests-13-e-holes-zig | ❌ | ✅ |  |  |  |
-| zig | codecontests-1445-b-elimination-zig | ✅ | ✅ |  |  |  |
-| zig | codecontests-1463-a-dungeon-zig |  | ✅ |  |  |  |
-| zig | codecontests-1486-e-paired-payment-zig |  | ✅ |  |  |  |
-| zig | codecontests-1515-g-phoenix-and-odometers-zig |  | ✅ |  |  |  |
-| zig | codecontests-1580-d-subsequence-zig |  | ✅ |  |  |  |
-| zig | codecontests-1619-b-squares-and-cubes-zig |  | ✅ |  |  |  |
-| zig | codecontests-381-a-sereja-and-dima-zig | ✅ | ✅ |  |  |  |
-| zig | codecontests-386-a-second-price-auction-zig |  | ✅ |  |  |  |
-| zig | codecontests-4-a-watermelon-zig |  | ✅ |  |  |  |
-| zig | codecontests-448-d-multiplication-table-zig | ✅ | ✅ |  |  |  |
-| zig | codecontests-465-a-inc-arg-zig | ✅ | ✅ |  |  |  |
-| zig | codecontests-476-a-dreamoon-and-stairs-zig | ✅ | ✅ |  |  |  |
-| zig | codecontests-479-a-expression-zig | ✅ | ✅ |  |  |  |
-| zig | codecontests-50-a-domino-piling-zig | ✅ | ✅ |  |  |  |
-| zig | codecontests-50-b-choosing-symbol-pairs-zig | ✅ | ✅ |  |  |  |
-| zig | codecontests-610-a-pasha-and-stick-zig | ✅ | ✅ |  |  |  |
-| zig | codecontests-617-a-elephant-zig | ✅ | ✅ |  |  |  |
-| zig | codecontests-799-a-carrot-cakes-zig |  | ✅ |  |  |  |
-| zig | codecontests-865-d-buy-low-sell-high-zig |  | ✅ |  |  |  |
-| zig | codecontests-931-a-friends-meeting-zig | ✅ | ✅ |  |  |  |
-| zig | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-zig |  | ✅ |  |  |  |
-| zig | codecontests-990-a-commentary-boxes-zig |  | ✅ |  |  |  |
-| zig | ex-hamming-zig | ✅ | ✅ |  |  |  |
-| zig | humaneval-159-zig | ✅ | ✅ |  |  |  |
-| zig | mbpp-606-zig | ✅ | ✅ |  |  |  |
-| zig | sprint-math-matching-barrier-zig |  | ✅ |  |  |  |
-| zig | sprint-math-one-lie-identification-zig |  | ✅ |  |  |  |
-| zig | sprint-original-coupled-lift-zig |  | ✅ |  |  |  |
-| zig | stella-bottleneck-shipment-zig |  | ✅ |  |  |  |
+| Language | Card | inky flash | DeepSeek | Luna | Hydrogen | Haiku | Spark |
+|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
+| c | codecontests-1047-b-cover-points-c | ✅ | ✅ |  | ✅ |  | ✅ |
+| c | codecontests-1107-b-digital-root-c | ✅ | ✅ |  | ✅ |  |  |
+| c | codecontests-1300-a-non-zero-c | ✅ | ✅ |  | ✅ |  |  |
+| c | codecontests-1335-a-candies-and-two-sisters-c | ✅ | ✅ |  | ✅ |  |  |
+| c | codecontests-1370-e-binary-subsequence-rotation-c |  | ✅ |  |  |  |  |
+| c | codecontests-1392-a-omkar-and-password-c | ✅ | ✅ |  | ✅ |  |  |
+| c | codecontests-1433-g-reducing-delivery-cost-c | ❌ | ✅ |  |  |  |  |
+| c | codecontests-1455-a-strange-functions-c |  | ✅ |  |  |  |  |
+| c | codecontests-1458-a-row-gcd-c | ✅ | ✅ |  | ✅ |  |  |
+| c | codecontests-1463-a-dungeon-c | ✅ | ✅ |  | ✅ |  |  |
+| c | codecontests-1475-a-odd-divisor-c | ✅ | ✅ |  | ✅ |  |  |
+| c | codecontests-1490-a-dense-array-c | ✅ | ✅ |  |  |  |  |
+| c | codecontests-1515-g-phoenix-and-odometers-c |  | ✅ |  |  |  |  |
+| c | codecontests-1562-a-the-miracle-and-the-sleeper-c |  | ✅ |  |  |  |  |
+| c | codecontests-158-a-next-round-c | ✅ | ✅ |  |  |  |  |
+| c | codecontests-1619-b-squares-and-cubes-c | ✅ | ✅ |  | ✅ |  |  |
+| c | codecontests-23-b-party-c | ✅ | ✅ |  | ✅ |  |  |
+| c | codecontests-386-a-second-price-auction-c | ✅ | ✅ |  |  |  |  |
+| c | codecontests-4-a-watermelon-c | ✅ | ✅ |  |  |  |  |
+| c | codecontests-401-a-vanya-and-cards-c | ✅ | ✅ |  |  |  |  |
+| c | codecontests-443-a-anton-and-letters-c | ✅ | ✅ |  |  |  |  |
+| c | codecontests-465-a-inc-arg-c | ✅ | ✅ |  | ✅ |  |  |
+| c | codecontests-487-e-tourists-c |  | ✅ |  |  |  |  |
+| c | codecontests-50-a-domino-piling-c | ✅ | ✅ |  |  |  |  |
+| c | codecontests-610-a-pasha-and-stick-c | ✅ | ✅ |  |  |  |  |
+| c | ex-baffling-birthdays-c | ✅ | ✅ |  |  |  |  |
+| c | ex-binary-search-c | ✅ | ✅ |  |  |  |  |
+| c | ex-binary-search-tree-c | ✅ | ✅ |  |  |  |  |
+| c | ex-custom-set-c | ✅ | ✅ |  |  |  |  |
+| c | ex-parallel-letter-frequency-c | ✅ | ✅ |  |  |  |  |
+| c | ex-queen-attack-c | ✅ | ✅ |  |  |  |  |
+| c | humaneval-108-c | ✅ | ✅ |  |  |  |  |
+| c | humaneval-115-c | ✅ | ✅ |  |  |  |  |
+| c | humaneval-126-c | ✅ | ✅ |  |  |  |  |
+| c | mbpp-103-c | ✅ | ✅ |  |  |  |  |
+| c | mbpp-292-c | ✅ | ✅ |  |  |  |  |
+| c | mbpp-293-c | ✅ | ✅ |  | ✅ |  |  |
+| c | mbpp-606-c | ✅ | ✅ |  | ✅ |  |  |
+| c | mbpp-92-c | ✅ | ✅ |  |  |  |  |
+| c | sprint-original-coupled-lift-c |  | ✅ |  |  |  |  |
+| c | sprint-original-orientation-prefix-c |  | ✅ |  |  |  |  |
+| c | stella-bottleneck-shipment-c |  | ✅ |  |  |  |  |
+| cpp | bapc-2021-lopsidedlineup-cpp | ✅ | ✅ |  | ✅ |  | ✅ |
+| cpp | codecontests-1011-a-stages-cpp | ✅ | ✅ |  | ✅ |  |  |
+| cpp | codecontests-1023-a-single-wildcard-pattern-matching-cpp | ✅ | ✅ |  | ✅ |  |  |
+| cpp | codecontests-1037-b-reach-median-cpp | ✅ | ✅ |  | ✅ |  |  |
+| cpp | codecontests-1047-b-cover-points-cpp | ✅ | ✅ |  | ✅ |  |  |
+| cpp | codecontests-1054-a-elevator-or-stairs-cpp | ✅ | ✅ |  | ✅ |  |  |
+| cpp | codecontests-1057-b-ddos-cpp | ✅ | ✅ |  | ✅ |  |  |
+| cpp | codecontests-1070-d-garbage-disposal-cpp | ❌ | ✅ |  |  |  |  |
+| cpp | codecontests-1107-b-digital-root-cpp | ✅ | ✅ |  | ✅ |  |  |
+| cpp | codecontests-1118-b-tanya-and-candies-cpp | ✅ | ✅ |  | ✅ |  |  |
+| cpp | codecontests-1131-a-sea-battle-cpp | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-1216-d-swords-cpp | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-1300-a-non-zero-cpp |  | ✅ |  |  |  |  |
+| cpp | codecontests-1335-a-candies-and-two-sisters-cpp |  | ✅ |  |  |  |  |
+| cpp | codecontests-1353-f-decreasing-heights-cpp |  | ✅ |  |  |  |  |
+| cpp | codecontests-1433-g-reducing-delivery-cost-cpp | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-1455-a-strange-functions-cpp | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-1458-a-row-gcd-cpp | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-1463-a-dungeon-cpp |  | ✅ |  |  |  |  |
+| cpp | codecontests-1475-a-odd-divisor-cpp | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-1490-a-dense-array-cpp |  | ✅ |  |  |  |  |
+| cpp | codecontests-1515-g-phoenix-and-odometers-cpp |  | ✅ |  |  |  |  |
+| cpp | codecontests-1525-a-potion-making-cpp | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-1562-a-the-miracle-and-the-sleeper-cpp | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-158-a-next-round-cpp | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-1619-b-squares-and-cubes-cpp | ✅ | ✅ |  | ✅ |  |  |
+| cpp | codecontests-227-b-effective-approach-cpp | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-337-a-puzzles-cpp | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-4-a-watermelon-cpp | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-401-a-vanya-and-cards-cpp | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-43-a-football-cpp | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-443-a-anton-and-letters-cpp | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-476-a-dreamoon-and-stairs-cpp | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-50-a-domino-piling-cpp | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-576-e-painting-edges-cpp |  | ✅ |  |  |  |  |
+| cpp | codecontests-677-a-vanya-and-fence-cpp | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-cpp | ✅ | ✅ |  | ✅ |  |  |
+| cpp | humaneval-159-cpp | ✅ | ✅ |  | ✅ |  |  |
+| cpp | reliable-packet-header-cpp | ✅ | ✅ |  |  |  |  |
+| cpp | sprint-math-one-lie-identification-cpp |  | ✅ |  |  |  |  |
+| cpp | sprint-original-coupled-lift-cpp |  | ✅ |  |  |  |  |
+| cpp | sprint-original-orientation-prefix-cpp |  | ✅ |  |  |  |  |
+| cpp | stella-bottleneck-shipment-cpp |  | ✅ |  |  |  |  |
+| csharp | codecontests-1054-a-elevator-or-stairs-csharp | ✅ | ✅ |  |  |  | ✅ |
+| csharp | codecontests-1091-a-new-year-and-the-christmas-ornament-csharp | ✅ | ✅ |  | ✅ |  |  |
+| csharp | codecontests-1131-a-sea-battle-csharp | ✅ | ✅ |  |  |  |  |
+| csharp | codecontests-1167-a-telephone-number-csharp | ✅ | ✅ |  |  |  |  |
+| csharp | codecontests-1216-f-wi-fi-csharp |  | ✅ |  |  |  |  |
+| csharp | codecontests-1263-e-editor-csharp | ✅ | ✅ |  |  |  |  |
+| csharp | codecontests-13-e-holes-csharp |  | ✅ |  |  |  |  |
+| csharp | codecontests-1335-a-candies-and-two-sisters-csharp |  | ✅ |  |  |  |  |
+| csharp | codecontests-1353-f-decreasing-heights-csharp | ❌ | ✅ |  |  |  |  |
+| csharp | codecontests-1366-a-shovels-and-swords-csharp | ✅ | ✅ |  |  |  |  |
+| csharp | codecontests-1445-b-elimination-csharp | ✅ | ✅ |  |  |  |  |
+| csharp | codecontests-1475-a-odd-divisor-csharp | ✅ | ✅ |  |  |  |  |
+| csharp | codecontests-1486-e-paired-payment-csharp |  | ✅ |  |  |  |  |
+| csharp | codecontests-1515-g-phoenix-and-odometers-csharp |  | ✅ |  |  |  |  |
+| csharp | codecontests-1525-b-permutation-sort-csharp |  | ✅ |  |  |  |  |
+| csharp | codecontests-1619-b-squares-and-cubes-csharp | ✅ | ✅ |  |  |  |  |
+| csharp | codecontests-168-a-wizards-and-demonstration-csharp | ✅ | ✅ |  |  |  |  |
+| csharp | codecontests-21-c-stripe-2-csharp |  | ✅ |  |  |  |  |
+| csharp | codecontests-4-a-watermelon-csharp | ✅ | ✅ |  |  |  |  |
+| csharp | codecontests-448-d-multiplication-table-csharp | ✅ | ✅ |  |  |  |  |
+| csharp | codecontests-463-b-caisa-and-pylons-csharp |  | ✅ |  |  |  |  |
+| csharp | codecontests-465-a-inc-arg-csharp | ✅ | ✅ |  |  |  |  |
+| csharp | codecontests-476-a-dreamoon-and-stairs-csharp | ✅ | ✅ |  |  |  |  |
+| csharp | codecontests-479-a-expression-csharp | ✅ | ✅ |  |  |  |  |
+| csharp | codecontests-50-a-domino-piling-csharp | ✅ | ✅ |  |  |  |  |
+| csharp | codecontests-610-a-pasha-and-stick-csharp | ✅ | ✅ |  |  |  |  |
+| csharp | codecontests-617-a-elephant-csharp | ✅ | ✅ |  |  |  |  |
+| csharp | codecontests-799-a-carrot-cakes-csharp | ✅ | ✅ |  |  |  |  |
+| csharp | codecontests-876-a-trip-for-meal-csharp | ✅ | ✅ |  |  |  |  |
+| csharp | codecontests-931-a-friends-meeting-csharp | ✅ | ✅ |  |  |  |  |
+| csharp | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-csharp | ✅ | ✅ |  |  |  |  |
+| csharp | codecontests-990-a-commentary-boxes-csharp | ✅ | ✅ |  |  |  |  |
+| csharp | ex-hamming-csharp | ✅ | ✅ |  |  |  |  |
+| csharp | humaneval-115-csharp | ✅ | ✅ |  |  |  |  |
+| csharp | humaneval-117-csharp | ✅ | ✅ |  |  |  |  |
+| csharp | humaneval-26-csharp | ✅ | ✅ |  |  |  |  |
+| csharp | port-reliable-sequence | ✅ | ✅ |  |  |  |  |
+| csharp | serialize-bit-writer-csharp | ✅ | ✅ |  |  |  |  |
+| csharp | sprint-original-orientation-prefix-csharp |  | ✅ |  |  |  |  |
+| csharp | stella-bottleneck-shipment-csharp |  | ✅ |  |  |  |  |
+| gdscript | codecontests-1081-a-definite-game-gdscript | ✅ | ✅ |  |  |  | ❌ |
+| gdscript | codecontests-1328-a-divisibility-problem-gdscript |  | ✅ |  |  |  |  |
+| gdscript | codecontests-1370-e-binary-subsequence-rotation-gdscript |  | ✅ |  |  |  |  |
+| gdscript | codecontests-1389-c-good-string-gdscript | ❌ | ✅ |  |  |  |  |
+| gdscript | codecontests-1451-a-subtract-or-divide-gdscript | ❌ | ✅ |  |  |  |  |
+| gdscript | codecontests-1458-d-flip-and-reverse-gdscript |  | ✅ |  |  |  |  |
+| gdscript | codecontests-1459-b-move-and-turn-gdscript | ✅ | ✅ |  |  |  |  |
+| gdscript | codecontests-230-c-shifts-gdscript |  | ✅ |  |  |  |  |
+| gdscript | codecontests-448-d-multiplication-table-gdscript |  | ✅ |  |  |  |  |
+| gdscript | codecontests-578-d-lcs-again-gdscript |  | ✅ |  |  |  |  |
+| gdscript | ex-hamming-gdscript | ✅ | ✅ |  |  |  |  |
+| gdscript | ex-majority-element-gdscript | ✅ | ✅ |  |  |  |  |
+| gdscript | ex-scrabble-score-gdscript | ✅ | ✅ |  |  |  |  |
+| gdscript | ex-series-gdscript | ✅ | ✅ |  |  |  |  |
+| gdscript | humaneval-108-gdscript | ✅ | ✅ |  |  |  |  |
+| gdscript | humaneval-115-gdscript |  | ✅ |  |  |  |  |
+| gdscript | humaneval-126-gdscript | ✅ | ✅ |  |  |  |  |
+| gdscript | humaneval-131-gdscript | ✅ | ✅ |  |  |  |  |
+| gdscript | humaneval-132-gdscript | ✅ | ✅ |  |  |  |  |
+| gdscript | humaneval-134-gdscript | ✅ | ✅ |  |  |  |  |
+| gdscript | humaneval-157-gdscript | ✅ | ✅ |  |  |  |  |
+| gdscript | humaneval-82-gdscript | ✅ | ✅ |  |  |  |  |
+| gdscript | humaneval-89-gdscript | ✅ | ✅ |  |  |  |  |
+| gdscript | mbpp-264-gdscript | ✅ | ✅ |  |  |  |  |
+| gdscript | mbpp-293-gdscript | ✅ | ✅ |  |  |  |  |
+| gdscript | mbpp-414-gdscript | ✅ | ✅ |  |  |  |  |
+| gdscript | mbpp-439-gdscript | ✅ | ✅ |  |  |  |  |
+| gdscript | mbpp-454-gdscript | ✅ | ✅ |  |  |  |  |
+| gdscript | mbpp-56-gdscript | ✅ | ✅ |  |  |  |  |
+| gdscript | mbpp-572-gdscript | ✅ | ✅ |  |  |  |  |
+| gdscript | mbpp-71-gdscript | ✅ | ✅ |  |  |  |  |
+| gdscript | mbpp-754-gdscript | ✅ | ✅ |  |  |  |  |
+| gdscript | mbpp-770-gdscript | ✅ | ✅ |  |  |  |  |
+| gdscript | mbpp-782-gdscript | ✅ | ✅ |  |  |  |  |
+| gdscript | mbpp-787-gdscript | ✅ | ✅ |  |  |  |  |
+| gdscript | mbpp-803-gdscript |  | ✅ |  |  |  |  |
+| gdscript | mbpp-809-gdscript | ✅ | ✅ |  |  |  |  |
+| gdscript | mbpp-90-gdscript | ✅ | ✅ |  |  |  |  |
+| gdscript | mbpp-99-gdscript | ✅ | ✅ |  |  |  |  |
+| gdscript | port-reliable-packet-header | ✅ | ✅ |  |  |  |  |
+| gdscript | sprint-original-coupled-lift-gdscript |  | ✅ |  |  |  |  |
+| gdscript | sprint-original-orientation-prefix-gdscript |  | ✅ |  |  |  |  |
+| gdscript | stella-bottleneck-shipment-gdscript |  | ✅ |  |  |  |  |
+| go | codecontests-1081-a-definite-game-go | ✅ | ✅ |  |  |  |  |
+| go | codecontests-1091-a-new-year-and-the-christmas-ornament-go | ✅ | ✅ |  |  |  |  |
+| go | codecontests-1328-a-divisibility-problem-go | ✅ | ✅ |  |  |  |  |
+| go | codecontests-1353-f-decreasing-heights-go |  | ✅ |  |  |  |  |
+| go | codecontests-1370-e-binary-subsequence-rotation-go | ❌ | ✅ |  |  |  |  |
+| go | codecontests-1451-a-subtract-or-divide-go | ❌ | ✅ |  |  |  |  |
+| go | codecontests-1459-b-move-and-turn-go | ✅ | ✅ |  |  |  |  |
+| go | codecontests-1525-a-potion-making-go | ✅ | ✅ |  |  |  |  |
+| go | codecontests-23-b-party-go |  | ✅ |  |  |  |  |
+| go | codecontests-476-a-dreamoon-and-stairs-go | ✅ | ✅ |  |  |  |  |
+| go | codecontests-479-a-expression-go |  | ✅ |  |  |  |  |
+| go | codecontests-617-a-elephant-go | ✅ | ✅ |  |  |  |  |
+| go | codecontests-714-e-sonya-and-problem-wihtout-a-legend-go |  | ✅ |  |  |  |  |
+| go | codecontests-799-a-carrot-cakes-go |  | ✅ |  |  |  |  |
+| go | codecontests-990-a-commentary-boxes-go | ✅ | ✅ |  |  |  |  |
+| go | ex-baffling-birthdays-go | ✅ | ✅ |  |  |  |  |
+| go | ex-basics-monitor-rush-go | ✅ | ✅ |  |  |  |  |
+| go | ex-binary-search-tree-go |  | ✅ |  |  |  |  |
+| go | ex-custom-set-go | ✅ | ✅ |  |  |  |  |
+| go | ex-ledger-go | ✅ | ✅ |  |  |  |  |
+| go | ex-palindrome-products-go | ✅ | ✅ |  |  |  |  |
+| go | ex-protein-translation-go | ✅ | ✅ |  |  |  |  |
+| go | ex-queen-attack-go | ✅ | ✅ |  |  |  |  |
+| go | ex-rail-fence-cipher-go | ✅ | ✅ |  |  |  |  |
+| go | ex-rational-numbers-go | ✅ | ✅ |  |  |  |  |
+| go | humaneval-132-go | ✅ | ✅ |  |  |  |  |
+| go | humaneval-157-go | ✅ | ✅ |  |  |  |  |
+| go | humaneval-82-go | ✅ | ✅ |  |  |  |  |
+| go | mbpp-264-go | ✅ | ✅ |  |  |  |  |
+| go | mbpp-439-go | ✅ | ✅ |  |  |  |  |
+| go | mbpp-454-go | ✅ | ✅ |  |  |  |  |
+| go | mbpp-572-go | ✅ | ✅ |  |  |  |  |
+| go | mbpp-71-go | ✅ | ✅ |  |  |  |  |
+| go | mbpp-754-go | ✅ | ✅ |  |  |  |  |
+| go | mbpp-770-go | ✅ | ✅ |  |  |  |  |
+| go | mbpp-782-go | ✅ | ✅ |  |  |  |  |
+| go | mbpp-787-go | ✅ | ✅ |  |  |  |  |
+| go | mbpp-803-go | ✅ | ✅ |  |  |  |  |
+| go | mbpp-809-go | ✅ | ✅ |  |  |  |  |
+| go | mbpp-90-go | ✅ | ✅ |  |  |  |  |
+| go | sprint-math-one-lie-identification-go |  | ✅ |  |  |  |  |
+| go | sprint-original-coupled-lift-go |  | ✅ |  |  |  |  |
+| go | sprint-original-orientation-prefix-go |  | ✅ |  |  |  |  |
+| go | stella-bottleneck-shipment-go |  | ✅ |  |  |  |  |
+| goose | codecontests-1081-a-definite-game-goose | ✅ | ✅ |  |  |  | ✅ |
+| goose | codecontests-1091-a-new-year-and-the-christmas-ornament-goose | ✅ | ✅ |  |  |  |  |
+| goose | codecontests-1114-a-got-any-grapes-goose | ✅ | ✅ |  |  |  |  |
+| goose | codecontests-1328-a-divisibility-problem-goose | ✅ | ✅ |  |  |  |  |
+| goose | codecontests-1353-f-decreasing-heights-goose | ❌ | ✅ |  |  |  |  |
+| goose | codecontests-1370-e-binary-subsequence-rotation-goose | ❌ | ✅ |  |  |  |  |
+| goose | codecontests-1389-c-good-string-goose |  | ✅ |  |  |  |  |
+| goose | codecontests-1459-b-move-and-turn-goose | ✅ | ✅ |  |  |  |  |
+| goose | codecontests-1525-a-potion-making-goose | ✅ | ✅ |  |  |  |  |
+| goose | codecontests-1572-c-paint-goose |  | ✅ |  |  |  |  |
+| goose | codecontests-1580-d-subsequence-goose |  | ✅ |  |  |  |  |
+| goose | codecontests-21-c-stripe-2-goose |  | ✅ |  |  |  |  |
+| goose | codecontests-476-a-dreamoon-and-stairs-goose | ✅ | ✅ |  |  |  |  |
+| goose | codecontests-479-a-expression-goose |  | ✅ |  |  |  |  |
+| goose | codecontests-578-d-lcs-again-goose |  | ✅ |  |  |  |  |
+| goose | codecontests-714-e-sonya-and-problem-wihtout-a-legend-goose |  | ✅ |  |  |  |  |
+| goose | codecontests-799-a-carrot-cakes-goose |  | ✅ |  |  |  |  |
+| goose | codecontests-865-d-buy-low-sell-high-goose |  | ✅ |  |  |  |  |
+| goose | codecontests-990-a-commentary-boxes-goose |  | ✅ |  |  |  |  |
+| goose | humaneval-126-goose | ✅ | ✅ |  |  |  |  |
+| goose | humaneval-132-goose | ✅ | ✅ |  |  |  |  |
+| goose | humaneval-140-goose | ✅ | ✅ |  |  |  |  |
+| goose | humaneval-18-goose | ✅ | ✅ |  |  |  |  |
+| goose | humaneval-42-goose | ✅ | ✅ |  |  |  |  |
+| goose | humaneval-43-goose | ✅ | ✅ |  |  |  |  |
+| goose | humaneval-52-goose | ✅ | ✅ |  |  |  |  |
+| goose | humaneval-73-goose | ✅ | ✅ |  |  |  |  |
+| goose | humaneval-82-goose | ✅ | ✅ |  |  |  |  |
+| goose | humaneval-89-goose | ✅ | ✅ |  |  |  |  |
+| goose | mbpp-139-goose | ✅ | ✅ |  |  |  |  |
+| goose | mbpp-264-goose | ✅ | ✅ |  |  |  |  |
+| goose | mbpp-292-goose | ✅ | ✅ |  |  |  |  |
+| goose | mbpp-311-goose |  | ✅ |  |  |  |  |
+| goose | mbpp-388-goose |  | ✅ |  |  |  |  |
+| goose | mbpp-737-goose | ✅ | ✅ |  |  |  |  |
+| goose | sprint-original-coupled-lift-goose |  | ✅ |  |  |  |  |
+| goose | sprint-original-orientation-prefix-goose |  | ✅ |  |  |  |  |
+| goose | stella-bottleneck-shipment-goose |  | ✅ |  |  |  |  |
+| java | codecontests-1097-a-gennady-and-a-card-game-java | ✅ | ✅ |  |  |  | ✅ |
+| java | codecontests-1263-e-editor-java | ✅ | ✅ |  |  |  |  |
+| java | codecontests-13-e-holes-java |  | ✅ |  |  |  |  |
+| java | codecontests-131-a-caps-lock-java | ✅ | ✅ |  |  |  |  |
+| java | codecontests-1389-c-good-string-java | ✅ | ✅ |  |  |  |  |
+| java | codecontests-1525-a-potion-making-java | ✅ | ✅ |  |  |  |  |
+| java | codecontests-1619-b-squares-and-cubes-java | ✅ | ✅ |  |  |  |  |
+| java | codecontests-21-c-stripe-2-java | ✅ | ✅ |  |  |  |  |
+| java | codecontests-235-c-cyclical-quest-java |  | ✅ |  |  |  |  |
+| java | codecontests-266-a-stones-on-the-table-java | ✅ | ✅ |  |  |  |  |
+| java | codecontests-287-a-iq-test-java | ✅ | ✅ |  |  |  |  |
+| java | codecontests-332-a-down-the-hatch-java | ✅ | ✅ |  |  |  |  |
+| java | codecontests-337-a-puzzles-java | ✅ | ✅ |  |  |  |  |
+| java | codecontests-365-a-good-number-java | ✅ | ✅ |  |  |  |  |
+| java | codecontests-381-a-sereja-and-dima-java |  | ✅ |  |  |  |  |
+| java | codecontests-465-a-inc-arg-java | ✅ | ✅ |  |  |  |  |
+| java | codecontests-50-a-domino-piling-java | ✅ | ✅ |  |  |  |  |
+| java | codecontests-555-e-case-of-computer-network-java |  | ✅ |  |  |  |  |
+| java | codecontests-610-a-pasha-and-stick-java | ✅ | ✅ |  |  |  |  |
+| java | codecontests-714-e-sonya-and-problem-wihtout-a-legend-java |  | ✅ |  |  |  |  |
+| java | codecontests-769-a-year-of-university-entrance-java | ✅ | ✅ |  |  |  |  |
+| java | codecontests-879-a-borya-s-diagnosis-java | ✅ | ✅ |  |  |  |  |
+| java | codecontests-931-a-friends-meeting-java | ✅ | ✅ |  |  |  |  |
+| java | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-java | ✅ | ✅ |  |  |  |  |
+| java | codecontests-990-a-commentary-boxes-java | ✅ | ✅ |  |  |  |  |
+| java | ex-hamming-java | ✅ | ✅ |  |  |  |  |
+| java | ex-majority-element-java | ✅ | ✅ |  |  |  |  |
+| java | humaneval-108-java | ✅ | ✅ |  |  |  |  |
+| java | humaneval-115-java | ✅ | ✅ |  |  |  |  |
+| java | humaneval-117-java | ✅ | ✅ |  |  |  |  |
+| java | humaneval-126-java | ✅ | ✅ |  |  |  |  |
+| java | humaneval-128-java | ✅ | ✅ |  |  |  |  |
+| java | humaneval-131-java | ✅ | ✅ |  |  |  |  |
+| java | humaneval-14-java | ✅ | ✅ |  |  |  |  |
+| java | humaneval-140-java | ✅ | ✅ |  |  |  |  |
+| java | humaneval-155-java | ✅ | ✅ |  |  |  |  |
+| java | humaneval-157-java |  | ✅ |  |  |  |  |
+| java | humaneval-159-java | ✅ | ✅ |  |  |  |  |
+| java | humaneval-162-java | ✅ | ✅ |  |  |  |  |
+| java | humaneval-43-java | ✅ | ✅ |  |  |  |  |
+| java | humaneval-52-java | ✅ | ✅ |  |  |  |  |
+| java | sprint-math-one-lie-identification-java |  | ✅ |  |  |  |  |
+| java | sprint-original-coupled-lift-java |  | ✅ |  |  |  |  |
+| java | sprint-original-orientation-prefix-java |  | ✅ |  |  |  |  |
+| java | stella-bottleneck-shipment-java |  | ✅ |  |  |  |  |
+| js | codecontests-1370-e-binary-subsequence-rotation-js |  | ✅ |  |  |  |  |
+| js | codecontests-1458-a-row-gcd-js | ✅ | ✅ |  |  |  |  |
+| js | codecontests-1458-d-flip-and-reverse-js | ❌ | ✅ |  |  |  |  |
+| js | codecontests-675-c-money-transfers-js | ✅ | ✅ |  |  |  |  |
+| js | ex-majority-element-js | ✅ | ✅ |  |  |  |  |
+| js | ex-rate-limiter-js | ✅ | ✅ |  |  |  |  |
+| js | humaneval-120-js | ✅ | ✅ |  |  |  |  |
+| js | humaneval-128-js | ✅ | ✅ |  |  |  |  |
+| js | humaneval-134-js |  | ✅ |  |  |  |  |
+| js | humaneval-140-js | ✅ | ✅ |  |  |  |  |
+| js | humaneval-158-js | ✅ | ✅ |  |  |  |  |
+| js | humaneval-159-js | ✅ | ✅ |  |  |  |  |
+| js | humaneval-18-js | ✅ | ✅ |  |  |  |  |
+| js | humaneval-26-js | ✅ | ✅ |  |  |  |  |
+| js | humaneval-35-js | ✅ | ✅ |  |  |  |  |
+| js | humaneval-42-js |  | ✅ |  |  |  |  |
+| js | humaneval-73-js | ✅ | ✅ |  |  |  |  |
+| js | mbpp-103-js | ✅ | ✅ |  |  |  |  |
+| js | mbpp-118-js | ✅ | ✅ |  |  |  |  |
+| js | mbpp-139-js | ✅ | ✅ |  |  |  |  |
+| js | mbpp-170-js | ✅ | ✅ |  |  |  |  |
+| js | mbpp-251-js | ✅ | ✅ |  |  |  |  |
+| js | mbpp-259-js | ✅ | ✅ |  |  |  |  |
+| js | mbpp-283-js | ✅ | ✅ |  |  |  |  |
+| js | mbpp-292-js | ✅ | ✅ |  |  |  |  |
+| js | mbpp-308-js | ✅ | ✅ |  |  |  |  |
+| js | mbpp-311-js | ✅ | ✅ |  |  |  |  |
+| js | mbpp-388-js | ✅ | ✅ |  |  |  |  |
+| js | mbpp-414-js | ✅ | ✅ |  |  |  |  |
+| js | mbpp-420-js | ✅ | ✅ |  |  |  |  |
+| js | mbpp-432-js | ✅ | ✅ |  |  |  |  |
+| js | mbpp-458-js | ✅ | ✅ |  |  |  |  |
+| js | mbpp-477-js | ✅ | ✅ |  |  |  |  |
+| js | mbpp-557-js | ✅ | ✅ |  |  |  |  |
+| js | mbpp-586-js |  | ✅ |  |  |  |  |
+| js | mbpp-623-js | ✅ | ✅ |  |  |  |  |
+| js | mbpp-644-js | ✅ | ✅ |  |  |  |  |
+| js | mbpp-732-js | ✅ | ✅ |  |  |  |  |
+| js | mbpp-788-js | ✅ | ✅ |  |  |  |  |
+| js | sprint-math-one-lie-identification-js |  | ✅ |  |  |  |  |
+| js | sprint-original-coupled-lift-js |  | ✅ |  |  |  |  |
+| js | sprint-original-orientation-prefix-js |  | ✅ |  |  |  |  |
+| js | stella-bottleneck-shipment-js |  | ✅ |  |  |  |  |
+| kotlin | codecontests-1131-a-sea-battle-kotlin | ✅ | ✅ |  |  |  |  |
+| kotlin | codecontests-1263-e-editor-kotlin |  | ✅ |  |  |  |  |
+| kotlin | codecontests-13-e-holes-kotlin |  | ✅ |  |  |  |  |
+| kotlin | codecontests-1389-c-good-string-kotlin |  | ✅ |  |  |  |  |
+| kotlin | codecontests-1486-e-paired-payment-kotlin | ❌ | ✅ |  |  |  |  |
+| kotlin | codecontests-1515-g-phoenix-and-odometers-kotlin | ❌ | ✅ |  |  |  |  |
+| kotlin | codecontests-1619-b-squares-and-cubes-kotlin | ✅ | ✅ |  |  |  |  |
+| kotlin | codecontests-21-c-stripe-2-kotlin | ✅ | ✅ |  |  |  |  |
+| kotlin | codecontests-23-b-party-kotlin |  | ✅ |  |  |  |  |
+| kotlin | codecontests-230-c-shifts-kotlin | ✅ | ✅ |  |  |  |  |
+| kotlin | codecontests-235-c-cyclical-quest-kotlin |  | ✅ |  |  |  |  |
+| kotlin | codecontests-448-d-multiplication-table-kotlin | ✅ | ✅ |  |  |  |  |
+| kotlin | codecontests-465-a-inc-arg-kotlin | ✅ | ✅ |  |  |  |  |
+| kotlin | codecontests-610-a-pasha-and-stick-kotlin | ✅ | ✅ |  |  |  |  |
+| kotlin | codecontests-714-e-sonya-and-problem-wihtout-a-legend-kotlin |  | ✅ |  |  |  |  |
+| kotlin | codecontests-931-a-friends-meeting-kotlin | ✅ | ✅ |  |  |  |  |
+| kotlin | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-kotlin | ✅ | ✅ |  |  |  |  |
+| kotlin | codecontests-990-a-commentary-boxes-kotlin | ✅ | ✅ |  |  |  |  |
+| kotlin | ex-hamming-kotlin | ✅ | ✅ |  |  |  |  |
+| kotlin | humaneval-14-kotlin | ✅ | ✅ |  |  |  |  |
+| kotlin | humaneval-162-kotlin | ✅ | ✅ |  |  |  |  |
+| kotlin | humaneval-99-kotlin |  | ✅ |  |  |  |  |
+| kotlin | mbpp-118-kotlin |  | ✅ |  |  |  |  |
+| kotlin | mbpp-132-kotlin | ✅ | ✅ |  |  |  |  |
+| kotlin | mbpp-251-kotlin | ✅ | ✅ |  |  |  |  |
+| kotlin | mbpp-259-kotlin | ✅ | ✅ |  |  |  |  |
+| kotlin | mbpp-293-kotlin | ✅ | ✅ |  |  |  |  |
+| kotlin | mbpp-308-kotlin | ✅ | ✅ |  |  |  |  |
+| kotlin | mbpp-310-kotlin |  | ✅ |  |  |  |  |
+| kotlin | mbpp-414-kotlin | ✅ | ✅ |  |  |  |  |
+| kotlin | mbpp-420-kotlin | ✅ | ✅ |  |  |  |  |
+| kotlin | mbpp-439-kotlin | ✅ | ✅ |  |  |  |  |
+| kotlin | mbpp-454-kotlin | ✅ | ✅ |  |  |  |  |
+| kotlin | mbpp-458-kotlin | ✅ | ✅ |  |  |  |  |
+| kotlin | mbpp-477-kotlin | ✅ | ✅ |  |  |  |  |
+| kotlin | mbpp-557-kotlin | ✅ | ✅ |  |  |  |  |
+| kotlin | mbpp-586-kotlin | ✅ | ✅ |  |  |  |  |
+| kotlin | mbpp-614-kotlin | ✅ | ✅ |  |  |  |  |
+| kotlin | mbpp-622-kotlin | ✅ | ✅ |  |  |  |  |
+| kotlin | mbpp-623-kotlin |  | ✅ |  |  |  |  |
+| kotlin | mbpp-644-kotlin |  | ✅ |  |  |  |  |
+| kotlin | mbpp-788-kotlin | ✅ | ✅ |  |  |  |  |
+| kotlin | port-reliable-sequence-buffer | ✅ | ✅ |  |  |  |  |
+| kotlin | sprint-original-orientation-prefix-kotlin |  | ✅ |  |  |  |  |
+| kotlin | stella-bottleneck-shipment-kotlin |  | ✅ |  |  |  |  |
+| lobster | codecontests-1091-a-new-year-and-the-christmas-ornament-lobster | ✅ | ✅ |  |  |  | ✅ |
+| lobster | codecontests-1114-a-got-any-grapes-lobster | ✅ | ✅ |  |  |  |  |
+| lobster | codecontests-112-a-petya-and-strings-lobster | ✅ | ✅ |  |  |  |  |
+| lobster | codecontests-1167-a-telephone-number-lobster | ✅ | ✅ |  |  |  |  |
+| lobster | codecontests-1221-g-graph-and-numbers-lobster |  | ✅ |  |  |  |  |
+| lobster | codecontests-1263-e-editor-lobster | ❌ | ✅ |  |  |  |  |
+| lobster | codecontests-1328-a-divisibility-problem-lobster | ✅ | ✅ |  |  |  |  |
+| lobster | codecontests-1445-b-elimination-lobster | ✅ | ✅ |  |  |  |  |
+| lobster | codecontests-145-a-lucky-conversion-lobster | ✅ | ✅ |  |  |  |  |
+| lobster | codecontests-1459-b-move-and-turn-lobster | ✅ | ✅ |  |  |  |  |
+| lobster | codecontests-1515-g-phoenix-and-odometers-lobster |  | ✅ |  |  |  |  |
+| lobster | codecontests-1525-a-potion-making-lobster |  | ✅ |  |  |  |  |
+| lobster | codecontests-1604-a-era-lobster |  | ✅ |  |  |  |  |
+| lobster | codecontests-1619-b-squares-and-cubes-lobster | ✅ | ✅ |  |  |  |  |
+| lobster | codecontests-381-a-sereja-and-dima-lobster |  | ✅ |  |  |  |  |
+| lobster | codecontests-432-a-choosing-teams-lobster |  | ✅ |  |  |  |  |
+| lobster | codecontests-463-b-caisa-and-pylons-lobster |  | ✅ |  |  |  |  |
+| lobster | codecontests-465-a-inc-arg-lobster |  | ✅ |  |  |  |  |
+| lobster | codecontests-479-a-expression-lobster | ✅ | ✅ |  |  |  |  |
+| lobster | codecontests-50-b-choosing-symbol-pairs-lobster | ✅ | ✅ |  |  |  |  |
+| lobster | codecontests-888-b-buggy-robot-lobster |  | ✅ |  |  |  |  |
+| lobster | codecontests-899-a-splitting-in-teams-lobster |  | ✅ |  |  |  |  |
+| lobster | codecontests-911-c-three-garlands-lobster |  | ✅ |  |  |  |  |
+| lobster | sprint-original-coupled-lift-lobster |  | ✅ |  |  |  |  |
+| lobster | sprint-original-orientation-prefix-lobster |  | ✅ |  |  |  |  |
+| lobster | stella-bottleneck-shipment-lobster |  | ✅ |  |  |  |  |
+| lua | codecontests-1091-a-new-year-and-the-christmas-ornament-lua | ✅ | ✅ |  |  |  | ✅ |
+| lua | codecontests-1114-a-got-any-grapes-lua | ✅ | ✅ |  |  |  |  |
+| lua | codecontests-112-a-petya-and-strings-lua | ✅ | ✅ |  |  |  |  |
+| lua | codecontests-1167-a-telephone-number-lua | ✅ | ✅ |  |  |  |  |
+| lua | codecontests-1216-f-wi-fi-lua | ❌ | ✅ |  |  |  |  |
+| lua | codecontests-1221-g-graph-and-numbers-lua | ❌ | ✅ |  |  |  |  |
+| lua | codecontests-1263-e-editor-lua |  | ✅ |  |  |  |  |
+| lua | codecontests-1328-a-divisibility-problem-lua | ✅ | ✅ |  |  |  |  |
+| lua | codecontests-145-a-lucky-conversion-lua | ✅ | ✅ |  |  |  |  |
+| lua | codecontests-1451-a-subtract-or-divide-lua |  | ✅ |  |  |  |  |
+| lua | codecontests-1459-b-move-and-turn-lua |  | ✅ |  |  |  |  |
+| lua | codecontests-1525-a-potion-making-lua | ✅ | ✅ |  |  |  |  |
+| lua | codecontests-1535-a-fair-playoff-lua | ✅ | ✅ |  |  |  |  |
+| lua | codecontests-1581-b-diameter-of-graph-lua |  | ✅ |  |  |  |  |
+| lua | codecontests-1604-a-era-lua | ✅ | ✅ |  |  |  |  |
+| lua | codecontests-1619-b-squares-and-cubes-lua | ✅ | ✅ |  |  |  |  |
+| lua | codecontests-1620-a-equal-or-not-equal-lua | ✅ | ✅ |  |  |  |  |
+| lua | codecontests-21-c-stripe-2-lua | ✅ | ✅ |  |  |  |  |
+| lua | codecontests-235-c-cyclical-quest-lua |  | ✅ |  |  |  |  |
+| lua | codecontests-381-a-sereja-and-dima-lua |  | ✅ |  |  |  |  |
+| lua | codecontests-386-a-second-price-auction-lua |  | ✅ |  |  |  |  |
+| lua | codecontests-432-a-choosing-teams-lua | ✅ | ✅ |  |  |  |  |
+| lua | codecontests-463-b-caisa-and-pylons-lua | ✅ | ✅ |  |  |  |  |
+| lua | codecontests-471-a-muh-and-sticks-lua | ✅ | ✅ |  |  |  |  |
+| lua | codecontests-476-a-dreamoon-and-stairs-lua | ✅ | ✅ |  |  |  |  |
+| lua | codecontests-479-a-expression-lua | ✅ | ✅ |  |  |  |  |
+| lua | codecontests-50-b-choosing-symbol-pairs-lua | ✅ | ✅ |  |  |  |  |
+| lua | codecontests-520-a-pangram-lua | ✅ | ✅ |  |  |  |  |
+| lua | codecontests-610-a-pasha-and-stick-lua | ✅ | ✅ |  |  |  |  |
+| lua | codecontests-617-a-elephant-lua | ✅ | ✅ |  |  |  |  |
+| lua | codecontests-735-a-ostap-and-grasshopper-lua | ✅ | ✅ |  |  |  |  |
+| lua | codecontests-799-a-carrot-cakes-lua | ✅ | ✅ |  |  |  |  |
+| lua | codecontests-911-c-three-garlands-lua |  | ✅ |  |  |  |  |
+| lua | codecontests-984-a-game-lua |  | ✅ |  |  |  |  |
+| lua | codecontests-990-a-commentary-boxes-lua |  | ✅ |  |  |  |  |
+| lua | ex-basics-monitor-rush-lua | ✅ | ✅ |  |  |  |  |
+| lua | ex-series-lua | ✅ | ✅ |  |  |  |  |
+| lua | humaneval-52-lua | ✅ | ✅ |  |  |  |  |
+| lua | sprint-math-one-lie-identification-lua |  | ✅ |  |  |  |  |
+| lua | sprint-original-coupled-lift-lua |  | ✅ |  |  |  |  |
+| lua | sprint-original-orientation-prefix-lua |  | ✅ |  |  |  |  |
+| lua | stella-bottleneck-shipment-lua |  | ✅ |  |  |  |  |
+| moo | codecontests-112-a-petya-and-strings-moo | ✅ | ✅ |  |  |  |  |
+| moo | codecontests-1131-a-sea-battle-moo | ✅ | ✅ |  |  |  |  |
+| moo | codecontests-1167-a-telephone-number-moo | ✅ | ✅ |  |  |  |  |
+| moo | codecontests-1221-g-graph-and-numbers-moo |  | ✅ |  |  |  |  |
+| moo | codecontests-1263-e-editor-moo | ❌ | ✅ |  |  |  |  |
+| moo | codecontests-13-e-holes-moo |  | ✅ |  |  |  |  |
+| moo | codecontests-1392-a-omkar-and-password-moo | ✅ | ✅ |  |  |  |  |
+| moo | codecontests-1459-b-move-and-turn-moo | ✅ | ✅ |  |  |  |  |
+| moo | codecontests-1525-b-permutation-sort-moo |  | ✅ |  |  |  |  |
+| moo | codecontests-1535-a-fair-playoff-moo | ✅ | ✅ |  |  |  |  |
+| moo | codecontests-158-a-next-round-moo | ✅ | ✅ |  |  |  |  |
+| moo | codecontests-1581-b-diameter-of-graph-moo | ✅ | ✅ |  |  |  |  |
+| moo | codecontests-1604-a-era-moo | ✅ | ✅ |  |  |  |  |
+| moo | codecontests-1619-b-squares-and-cubes-moo | ✅ | ✅ |  |  |  |  |
+| moo | codecontests-1620-a-equal-or-not-equal-moo |  | ✅ |  |  |  |  |
+| moo | codecontests-23-b-party-moo |  | ✅ |  |  |  |  |
+| moo | codecontests-381-a-sereja-and-dima-moo | ✅ | ✅ |  |  |  |  |
+| moo | codecontests-386-a-second-price-auction-moo | ✅ | ✅ |  |  |  |  |
+| moo | codecontests-401-a-vanya-and-cards-moo | ✅ | ✅ |  |  |  |  |
+| moo | codecontests-432-a-choosing-teams-moo | ✅ | ✅ |  |  |  |  |
+| moo | codecontests-463-b-caisa-and-pylons-moo |  | ✅ |  |  |  |  |
+| moo | codecontests-471-a-muh-and-sticks-moo |  | ✅ |  |  |  |  |
+| moo | codecontests-520-a-pangram-moo | ✅ | ✅ |  |  |  |  |
+| moo | codecontests-610-a-pasha-and-stick-moo | ✅ | ✅ |  |  |  |  |
+| moo | codecontests-677-a-vanya-and-fence-moo | ✅ | ✅ |  |  |  |  |
+| moo | codecontests-735-a-ostap-and-grasshopper-moo | ✅ | ✅ |  |  |  |  |
+| moo | codecontests-888-b-buggy-robot-moo | ✅ | ✅ |  |  |  |  |
+| moo | codecontests-899-a-splitting-in-teams-moo | ✅ | ✅ |  |  |  |  |
+| moo | codecontests-984-a-game-moo | ✅ | ✅ |  |  |  |  |
+| moo | ex-basics-monitor-rush-moo | ✅ | ✅ |  |  |  |  |
+| moo | humaneval-108-moo | ✅ | ✅ |  |  |  |  |
+| moo | humaneval-131-moo | ✅ | ✅ |  |  |  |  |
+| moo | port-fixed-sqrt | ✅ | ✅ |  |  |  |  |
+| moo | sprint-original-coupled-lift-moo |  | ✅ |  |  |  |  |
+| moo | sprint-original-orientation-prefix-moo |  | ✅ |  |  |  |  |
+| moo | stella-bottleneck-shipment-moo |  | ✅ |  |  |  |  |
+| odin | codecontests-1091-a-new-year-and-the-christmas-ornament-odin | ✅ | ✅ |  |  |  |  |
+| odin | codecontests-1114-a-got-any-grapes-odin | ✅ | ✅ |  |  |  |  |
+| odin | codecontests-1131-a-sea-battle-odin | ✅ | ✅ |  |  |  |  |
+| odin | codecontests-1167-a-telephone-number-odin | ✅ | ✅ |  |  |  |  |
+| odin | codecontests-1202-f-you-are-given-some-letters-odin |  | ✅ |  |  |  |  |
+| odin | codecontests-1216-f-wi-fi-odin |  | ✅ |  |  |  |  |
+| odin | codecontests-1263-e-editor-odin |  | ✅ |  |  |  |  |
+| odin | codecontests-1271-a-suits-odin |  | ✅ |  |  |  |  |
+| odin | codecontests-13-e-holes-odin |  | ✅ |  |  |  |  |
+| odin | codecontests-1353-f-decreasing-heights-odin | ❌ | ✅ |  |  |  |  |
+| odin | codecontests-1366-a-shovels-and-swords-odin | ✅ | ✅ |  |  |  |  |
+| odin | codecontests-1445-b-elimination-odin |  | ✅ |  |  |  |  |
+| odin | codecontests-1486-e-paired-payment-odin |  | ✅ |  |  |  |  |
+| odin | codecontests-1515-g-phoenix-and-odometers-odin |  | ✅ |  |  |  |  |
+| odin | codecontests-1580-d-subsequence-odin |  | ✅ |  |  |  |  |
+| odin | codecontests-1619-b-squares-and-cubes-odin |  | ✅ |  |  |  |  |
+| odin | codecontests-168-a-wizards-and-demonstration-odin | ✅ | ✅ |  |  |  |  |
+| odin | codecontests-4-a-watermelon-odin | ✅ | ✅ |  |  |  |  |
+| odin | codecontests-448-d-multiplication-table-odin |  | ✅ |  |  |  |  |
+| odin | codecontests-463-b-caisa-and-pylons-odin |  | ✅ |  |  |  |  |
+| odin | codecontests-465-a-inc-arg-odin |  | ✅ |  |  |  |  |
+| odin | codecontests-476-a-dreamoon-and-stairs-odin | ✅ | ✅ |  |  |  |  |
+| odin | codecontests-479-a-expression-odin | ✅ | ✅ |  |  |  |  |
+| odin | codecontests-50-a-domino-piling-odin | ✅ | ✅ |  |  |  |  |
+| odin | codecontests-610-a-pasha-and-stick-odin | ✅ | ✅ |  |  |  |  |
+| odin | codecontests-617-a-elephant-odin | ✅ | ✅ |  |  |  |  |
+| odin | codecontests-799-a-carrot-cakes-odin |  | ✅ |  |  |  |  |
+| odin | codecontests-931-a-friends-meeting-odin | ✅ | ✅ |  |  |  |  |
+| odin | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-odin | ✅ | ✅ |  |  |  |  |
+| odin | codecontests-990-a-commentary-boxes-odin | ✅ | ✅ |  |  |  |  |
+| odin | cyclic-spectrum-identifiability-odin |  | ✅ |  |  |  |  |
+| odin | ex-basics-monitor-rush-odin | ✅ | ✅ |  |  |  |  |
+| odin | ex-hamming-odin | ✅ | ✅ |  |  |  |  |
+| odin | ex-majority-element-odin | ✅ | ✅ |  |  |  |  |
+| odin | mbpp-139-odin | ✅ | ✅ |  |  |  |  |
+| odin | mbpp-606-odin | ✅ | ✅ |  |  |  |  |
+| odin | sprint-math-one-lie-identification-odin |  | ✅ |  |  |  |  |
+| odin | sprint-original-coupled-lift-odin |  | ✅ |  |  |  |  |
+| odin | sprint-original-orientation-prefix-odin |  | ✅ |  |  |  |  |
+| odin | stella-bottleneck-shipment-odin |  | ✅ |  |  |  |  |
+| python | codecontests-1370-e-binary-subsequence-rotation-python |  | ✅ |  |  |  |  |
+| python | codecontests-1458-a-row-gcd-python | ✅ | ✅ |  |  |  |  |
+| python | codecontests-1458-d-flip-and-reverse-python | ❌ | ✅ |  |  |  |  |
+| python | codecontests-1515-g-phoenix-and-odometers-python |  | ✅ |  |  |  |  |
+| python | codecontests-610-a-pasha-and-stick-python | ✅ | ✅ |  |  |  |  |
+| python | codecontests-675-c-money-transfers-python | ✅ | ✅ |  |  |  |  |
+| python | codecontests-990-a-commentary-boxes-python | ✅ | ✅ |  |  |  |  |
+| python | cyclic-spectrum-identifiability-python |  | ✅ |  |  |  |  |
+| python | ex-binary-search-python | ✅ | ✅ |  |  |  |  |
+| python | ex-flower-field-python | ✅ | ✅ |  |  |  |  |
+| python | ex-hamming-python | ✅ | ✅ |  |  |  |  |
+| python | ex-knapsack-python | ✅ | ✅ |  |  |  |  |
+| python | ex-ledger-python | ✅ | ✅ |  |  |  |  |
+| python | ex-rectangles-python | ✅ | ✅ |  |  |  |  |
+| python | humaneval-120-python | ✅ | ✅ |  |  |  |  |
+| python | humaneval-126 | ✅ | ✅ |  |  |  |  |
+| python | humaneval-128-python | ✅ | ✅ |  |  |  |  |
+| python | humaneval-140-python | ✅ | ✅ |  |  |  |  |
+| python | humaneval-158-python |  | ✅ |  |  |  |  |
+| python | humaneval-159-python |  | ✅ |  |  |  |  |
+| python | humaneval-162 | ✅ | ✅ |  |  |  |  |
+| python | humaneval-18-python | ✅ | ✅ |  |  |  |  |
+| python | humaneval-26 | ✅ | ✅ |  |  |  |  |
+| python | humaneval-35-python | ✅ | ✅ |  |  |  |  |
+| python | humaneval-42-python | ✅ | ✅ |  |  |  |  |
+| python | humaneval-73-python | ✅ | ✅ |  |  |  |  |
+| python | humaneval-89-python | ✅ | ✅ |  |  |  |  |
+| python | humaneval-99-python | ✅ | ✅ |  |  |  |  |
+| python | mbpp-103-python | ✅ | ✅ |  |  |  |  |
+| python | mbpp-118-python | ✅ | ✅ |  |  |  |  |
+| python | mbpp-170-python | ✅ | ✅ |  |  |  |  |
+| python | mbpp-251-python | ✅ | ✅ |  |  |  |  |
+| python | mbpp-259-python | ✅ | ✅ |  |  |  |  |
+| python | mbpp-283-python | ✅ | ✅ |  |  |  |  |
+| python | mbpp-292-python | ✅ | ✅ |  |  |  |  |
+| python | mbpp-308-python | ✅ | ✅ |  |  |  |  |
+| python | mbpp-311-python |  | ✅ |  |  |  |  |
+| python | mbpp-388-python |  | ✅ |  |  |  |  |
+| python | mbpp-420-python | ✅ | ✅ |  |  |  |  |
+| python | mbpp-432-python | ✅ | ✅ |  |  |  |  |
+| python | mbpp-458-python | ✅ | ✅ |  |  |  |  |
+| python | mbpp-477-python | ✅ | ✅ |  |  |  |  |
+| python | sprint-math-one-lie-identification-python |  | ✅ |  |  |  |  |
+| python | sprint-original-coupled-lift-python |  | ✅ |  |  |  |  |
+| python | stella-bottleneck-shipment-python |  | ✅ |  |  |  |  |
+| rust | codecontests-1047-b-cover-points-rust | ✅ | ✅ |  |  |  |  |
+| rust | codecontests-1054-a-elevator-or-stairs-rust | ✅ | ✅ |  |  |  |  |
+| rust | codecontests-1107-b-digital-root-rust | ✅ | ✅ |  |  |  |  |
+| rust | codecontests-1131-a-sea-battle-rust | ✅ | ✅ |  |  |  |  |
+| rust | codecontests-1300-a-non-zero-rust | ✅ | ✅ |  |  |  |  |
+| rust | codecontests-1328-a-divisibility-problem-rust | ✅ | ✅ |  |  |  |  |
+| rust | codecontests-1335-a-candies-and-two-sisters-rust | ✅ | ✅ |  |  |  |  |
+| rust | codecontests-1353-f-decreasing-heights-rust |  | ✅ |  |  |  |  |
+| rust | codecontests-1392-a-omkar-and-password-rust | ✅ | ✅ |  |  |  |  |
+| rust | codecontests-1433-g-reducing-delivery-cost-rust | ✅ | ✅ |  |  |  |  |
+| rust | codecontests-1455-a-strange-functions-rust | ✅ | ✅ |  |  |  |  |
+| rust | codecontests-1458-a-row-gcd-rust | ✅ | ✅ |  |  |  |  |
+| rust | codecontests-1463-a-dungeon-rust |  | ✅ |  |  |  |  |
+| rust | codecontests-1473-a-replacing-elements-rust |  | ✅ |  |  |  |  |
+| rust | codecontests-1475-a-odd-divisor-rust | ✅ | ✅ |  |  |  |  |
+| rust | codecontests-1490-a-dense-array-rust | ✅ | ✅ |  |  |  |  |
+| rust | codecontests-1515-g-phoenix-and-odometers-rust |  | ✅ |  |  |  |  |
+| rust | codecontests-1525-a-potion-making-rust | ✅ | ✅ |  |  |  |  |
+| rust | codecontests-1562-a-the-miracle-and-the-sleeper-rust | ✅ | ✅ |  |  |  |  |
+| rust | codecontests-158-a-next-round-rust | ✅ | ✅ |  |  |  |  |
+| rust | codecontests-1580-d-subsequence-rust |  | ✅ |  |  |  |  |
+| rust | codecontests-1619-b-squares-and-cubes-rust | ✅ | ✅ |  |  |  |  |
+| rust | codecontests-23-b-party-rust |  | ✅ |  |  |  |  |
+| rust | codecontests-264-b-good-sequences-rust |  | ✅ |  |  |  |  |
+| rust | codecontests-4-a-watermelon-rust | ✅ | ✅ |  |  |  |  |
+| rust | codecontests-401-a-vanya-and-cards-rust | ✅ | ✅ |  |  |  |  |
+| rust | codecontests-443-a-anton-and-letters-rust | ✅ | ✅ |  |  |  |  |
+| rust | codecontests-476-a-dreamoon-and-stairs-rust | ✅ | ✅ |  |  |  |  |
+| rust | codecontests-50-a-domino-piling-rust | ✅ | ✅ |  |  |  |  |
+| rust | codecontests-677-a-vanya-and-fence-rust | ✅ | ✅ |  |  |  |  |
+| rust | ex-basics-monitor-rush-rust | ✅ | ✅ |  |  |  |  |
+| rust | ex-hamming-rust | ✅ | ✅ |  |  |  |  |
+| rust | ex-majority-element-rust | ✅ | ✅ |  |  |  |  |
+| rust | humaneval-140-rust | ✅ | ✅ |  |  |  |  |
+| rust | humaneval-155-rust | ✅ | ✅ |  |  |  |  |
+| rust | humaneval-158-rust | ✅ | ✅ |  |  |  |  |
+| rust | humaneval-159-rust | ✅ | ✅ |  |  |  |  |
+| rust | humaneval-35-rust |  | ✅ |  |  |  |  |
+| rust | mbpp-614-rust | ✅ | ✅ |  |  |  |  |
+| rust | mbpp-770-rust | ✅ | ✅ |  |  |  |  |
+| rust | mbpp-99-rust | ✅ | ✅ |  |  |  |  |
+| rust | sprint-math-matching-barrier-rust |  | ✅ |  |  |  |  |
+| rust | sprint-math-one-lie-identification-rust |  | ✅ |  |  |  |  |
+| rust | sprint-original-coupled-lift-rust |  | ✅ |  |  |  |  |
+| rust | sprint-original-orientation-prefix-rust |  | ✅ |  |  |  |  |
+| rust | stella-bottleneck-shipment-rust |  | ✅ |  |  |  |  |
+| scala | codecontests-1131-a-sea-battle-scala | ✅ | ✅ |  |  |  |  |
+| scala | codecontests-1263-e-editor-scala | ✅ | ✅ |  |  |  |  |
+| scala | codecontests-1389-c-good-string-scala | ❌ | ✅ |  |  |  |  |
+| scala | codecontests-1486-e-paired-payment-scala | ❌ | ✅ |  |  |  |  |
+| scala | codecontests-1515-g-phoenix-and-odometers-scala |  | ✅ |  |  |  |  |
+| scala | codecontests-1619-b-squares-and-cubes-scala | ✅ | ✅ |  |  |  |  |
+| scala | codecontests-23-b-party-scala | ✅ | ✅ |  |  |  |  |
+| scala | codecontests-230-c-shifts-scala | ✅ | ✅ |  |  |  |  |
+| scala | codecontests-235-c-cyclical-quest-scala |  | ✅ |  |  |  |  |
+| scala | codecontests-448-d-multiplication-table-scala |  | ✅ |  |  |  |  |
+| scala | codecontests-465-a-inc-arg-scala | ✅ | ✅ |  |  |  |  |
+| scala | codecontests-610-a-pasha-and-stick-scala | ✅ | ✅ |  |  |  |  |
+| scala | codecontests-865-d-buy-low-sell-high-scala |  | ✅ |  |  |  |  |
+| scala | codecontests-931-a-friends-meeting-scala |  | ✅ |  |  |  |  |
+| scala | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-scala | ✅ | ✅ |  |  |  |  |
+| scala | codecontests-990-a-commentary-boxes-scala | ✅ | ✅ |  |  |  |  |
+| scala | ex-hamming-scala | ✅ | ✅ |  |  |  |  |
+| scala | humaneval-117-scala | ✅ | ✅ |  |  |  |  |
+| scala | humaneval-128-scala | ✅ | ✅ |  |  |  |  |
+| scala | humaneval-131-scala | ✅ | ✅ |  |  |  |  |
+| scala | humaneval-14-scala |  | ✅ |  |  |  |  |
+| scala | humaneval-155-scala | ✅ | ✅ |  |  |  |  |
+| scala | humaneval-159-scala | ✅ | ✅ |  |  |  |  |
+| scala | humaneval-162-scala | ✅ | ✅ |  |  |  |  |
+| scala | humaneval-52-scala | ✅ | ✅ |  |  |  |  |
+| scala | humaneval-99-scala | ✅ | ✅ |  |  |  |  |
+| scala | mbpp-118-scala | ✅ | ✅ |  |  |  |  |
+| scala | mbpp-251-scala | ✅ | ✅ |  |  |  |  |
+| scala | mbpp-259-scala | ✅ | ✅ |  |  |  |  |
+| scala | mbpp-292-scala | ✅ | ✅ |  |  |  |  |
+| scala | mbpp-293-scala | ✅ | ✅ |  |  |  |  |
+| scala | mbpp-308-scala | ✅ | ✅ |  |  |  |  |
+| scala | mbpp-310-scala |  | ✅ |  |  |  |  |
+| scala | mbpp-388-scala | ✅ | ✅ |  |  |  |  |
+| scala | mbpp-622-scala | ✅ | ✅ |  |  |  |  |
+| scala | mbpp-644-scala | ✅ | ✅ |  |  |  |  |
+| scala | mbpp-71-scala | ✅ | ✅ |  |  |  |  |
+| scala | mbpp-732-scala | ✅ | ✅ |  |  |  |  |
+| scala | mbpp-782-scala |  | ✅ |  |  |  |  |
+| scala | mbpp-787-scala | ✅ | ✅ |  |  |  |  |
+| scala | mbpp-788-scala | ✅ | ✅ |  |  |  |  |
+| scala | mbpp-90-scala | ✅ | ✅ |  |  |  |  |
+| scala | sprint-math-one-lie-identification-scala |  | ✅ |  |  |  |  |
+| scala | sprint-original-coupled-lift-scala |  | ✅ |  |  |  |  |
+| scala | sprint-original-orientation-prefix-scala |  | ✅ |  |  |  |  |
+| scala | stella-bottleneck-shipment-scala |  | ✅ |  |  |  |  |
+| starlark | codecontests-1353-f-decreasing-heights-starlark | ❌ | ✅ |  |  |  |  |
+| starlark | codecontests-1370-e-binary-subsequence-rotation-starlark | ❌ | ✅ |  |  |  |  |
+| starlark | codecontests-1458-d-flip-and-reverse-starlark |  | ✅ |  |  |  |  |
+| starlark | codecontests-1527-c-sequence-pair-weight-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | codecontests-264-b-good-sequences-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | codecontests-465-a-inc-arg-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | codecontests-578-d-lcs-again-starlark |  | ✅ |  |  |  |  |
+| starlark | codecontests-610-a-pasha-and-stick-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | codecontests-675-c-money-transfers-starlark |  | ✅ |  |  |  |  |
+| starlark | codecontests-931-a-friends-meeting-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | cyclic-spectrum-identifiability-starlark |  | ✅ |  |  |  |  |
+| starlark | ex-hamming-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | humaneval-101-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | humaneval-117-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | humaneval-120-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | humaneval-14-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | humaneval-155-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | humaneval-159-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | humaneval-18-starlark |  | ✅ |  |  |  |  |
+| starlark | humaneval-42-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | humaneval-73-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | mbpp-103-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | mbpp-132-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | mbpp-170-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | mbpp-283-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | mbpp-308-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | mbpp-311-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | mbpp-420-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | mbpp-432-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | mbpp-439-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | mbpp-454-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | mbpp-458-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | mbpp-472-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | mbpp-477-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | mbpp-557-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | mbpp-56-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | mbpp-572-starlark |  | ✅ |  |  |  |  |
+| starlark | mbpp-586-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | mbpp-606-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | mbpp-614-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | sprint-math-one-lie-identification-starlark |  | ✅ |  |  |  |  |
+| starlark | sprint-original-coupled-lift-starlark |  | ✅ |  |  |  |  |
+| starlark | sprint-original-orientation-prefix-starlark |  | ✅ |  |  |  |  |
+| starlark | starlark-nexus-server-wall | ✅ | ✅ |  |  |  |  |
+| starlark | stella-bottleneck-shipment-starlark |  | ✅ |  |  |  |  |
+| zig | codecontests-1054-a-elevator-or-stairs-zig | ✅ | ✅ |  |  |  |  |
+| zig | codecontests-1091-a-new-year-and-the-christmas-ornament-zig | ✅ | ✅ |  |  |  |  |
+| zig | codecontests-112-a-petya-and-strings-zig | ✅ | ✅ |  |  |  |  |
+| zig | codecontests-1167-a-telephone-number-zig | ✅ | ✅ |  |  |  |  |
+| zig | codecontests-1216-f-wi-fi-zig |  | ✅ |  |  |  |  |
+| zig | codecontests-1263-e-editor-zig | ❌ | ✅ |  |  |  |  |
+| zig | codecontests-1271-a-suits-zig | ✅ | ✅ |  |  |  |  |
+| zig | codecontests-13-e-holes-zig | ❌ | ✅ |  |  |  |  |
+| zig | codecontests-1445-b-elimination-zig | ✅ | ✅ |  |  |  |  |
+| zig | codecontests-1463-a-dungeon-zig |  | ✅ |  |  |  |  |
+| zig | codecontests-1486-e-paired-payment-zig |  | ✅ |  |  |  |  |
+| zig | codecontests-1515-g-phoenix-and-odometers-zig |  | ✅ |  |  |  |  |
+| zig | codecontests-1580-d-subsequence-zig |  | ✅ |  |  |  |  |
+| zig | codecontests-1619-b-squares-and-cubes-zig |  | ✅ |  |  |  |  |
+| zig | codecontests-381-a-sereja-and-dima-zig | ✅ | ✅ |  |  |  |  |
+| zig | codecontests-386-a-second-price-auction-zig |  | ✅ |  |  |  |  |
+| zig | codecontests-4-a-watermelon-zig |  | ✅ |  |  |  |  |
+| zig | codecontests-448-d-multiplication-table-zig | ✅ | ✅ |  |  |  |  |
+| zig | codecontests-465-a-inc-arg-zig | ✅ | ✅ |  |  |  |  |
+| zig | codecontests-476-a-dreamoon-and-stairs-zig | ✅ | ✅ |  |  |  |  |
+| zig | codecontests-479-a-expression-zig | ✅ | ✅ |  |  |  |  |
+| zig | codecontests-50-a-domino-piling-zig | ✅ | ✅ |  |  |  |  |
+| zig | codecontests-50-b-choosing-symbol-pairs-zig | ✅ | ✅ |  |  |  |  |
+| zig | codecontests-610-a-pasha-and-stick-zig | ✅ | ✅ |  |  |  |  |
+| zig | codecontests-617-a-elephant-zig | ✅ | ✅ |  |  |  |  |
+| zig | codecontests-799-a-carrot-cakes-zig |  | ✅ |  |  |  |  |
+| zig | codecontests-865-d-buy-low-sell-high-zig |  | ✅ |  |  |  |  |
+| zig | codecontests-931-a-friends-meeting-zig | ✅ | ✅ |  |  |  |  |
+| zig | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-zig |  | ✅ |  |  |  |  |
+| zig | codecontests-990-a-commentary-boxes-zig |  | ✅ |  |  |  |  |
+| zig | ex-hamming-zig | ✅ | ✅ |  |  |  |  |
+| zig | humaneval-159-zig | ✅ | ✅ |  |  |  |  |
+| zig | mbpp-606-zig | ✅ | ✅ |  |  |  |  |
+| zig | sprint-math-matching-barrier-zig |  | ✅ |  |  |  |  |
+| zig | sprint-math-one-lie-identification-zig |  | ✅ |  |  |  |  |
+| zig | sprint-original-coupled-lift-zig |  | ✅ |  |  |  |  |
+| zig | stella-bottleneck-shipment-zig |  | ✅ |  |  |  |  |
 
 ## Pro
 
@@ -1765,16 +1765,16 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 
 | Language | Card | DeepSeek | M4 | Opus 5.5 | Sol 6.2 | Neon | Hydrogen |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|
-| c | codenet-p00017-c | ✅ |  |  |  |  | ❌ |
-| c | mbpp-432-c | ✅ |  |  |  |  |  |
-| cpp | bapc-2020-c-cpp | ❌ |  |  |  |  | ✅ |
-| cpp | codecontests-1260-d-a-game-with-traps-cpp | ❌ |  |  |  |  | ✅ |
-| csharp | codecontests-1056-h-detect-robots-csharp | ❌ |  |  |  |  | ✅ |
-| goose | codecontests-1019-e-raining-season-goose | ❌ |  |  |  |  | ✅ |
-| java | codecontests-23-b-party-java | ✅ |  |  |  |  |  |
+| c | codenet-p00017-c | ✅ |  |  |  | ✅ | ❌ |
+| c | mbpp-432-c | ✅ |  |  |  | ✅ |  |
+| cpp | bapc-2020-c-cpp | ❌ |  |  |  | ✅ | ✅ |
+| cpp | codecontests-1260-d-a-game-with-traps-cpp | ❌ |  |  |  | ✅ | ✅ |
+| csharp | codecontests-1056-h-detect-robots-csharp | ❌ |  |  |  | ✅ | ✅ |
+| goose | codecontests-1019-e-raining-season-goose | ❌ |  |  |  | ✅ | ✅ |
+| java | codecontests-23-b-party-java | ✅ |  |  |  | ✅ |  |
 | lobster | codecontests-1054-h-epic-convolution-lobster | ❌ |  |  |  |  | ✅ |
-| lobster | codecontests-1216-f-wi-fi-lobster | ❌ |  |  |  |  | ✅ |
-| lobster | codecontests-1370-e-binary-subsequence-rotation-lobster | ❌ |  |  |  |  | ✅ |
+| lobster | codecontests-1216-f-wi-fi-lobster | ❌ |  |  |  | ✅ | ✅ |
+| lobster | codecontests-1370-e-binary-subsequence-rotation-lobster | ❌ |  |  |  | ✅ | ✅ |
 | lobster | codecontests-1486-e-paired-payment-lobster | ❌ |  |  |  |  | ✅ |
 | lobster | codecontests-1508-f-optimal-encoding-lobster | ❌ |  |  |  |  | ✅ |
 | lobster | codecontests-865-d-buy-low-sell-high-lobster | ❌ |  |  |  |  | ✅ |
@@ -1783,5 +1783,5 @@ Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submi
 | odin | codecontests-230-c-shifts-odin | ❌ |  |  |  |  | ✅ |
 | scala | codecontests-1172-e-nauuo-and-odt-scala | ❌ |  |  |  |  | ✅ |
 | scala | codecontests-13-e-holes-scala | ❌ |  |  |  |  | ✅ |
-| scala | codecontests-21-c-stripe-2-scala | ✅ |  |  |  |  |  |
+| scala | codecontests-21-c-stripe-2-scala | ✅ |  |  |  | ✅ |  |
 | zig | codecontests-1142-d-foreigner-zig | ❌ |  |  |  |  | ✅ |
