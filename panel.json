@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-inky-v306-113daae5bcc1",
- "digest": "005452cea014810117b9e9a6e161652cc1c04e4fd09b96bf1f289f8660eea3a1",
- "version": "inky-v306-113daae5bcc1",
+ "panel": "sprint-bench-panel-inky-v306-014a3e116337",
+ "digest": "6b3f28fb3ef574f3b8f0d20d04ceacd051743e1e1597e84da5ddd1cdbadba30f",
+ "version": "inky-v306-014a3e116337",
  "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
  "cards": [
   {
@@ -7083,7 +7083,7 @@
    "base_files_sha256": "64b8299f5b9b85be6913868f1f367ad657cbeeeb2bd322b88b3811e91905247f",
    "owned": "main.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/codenet-p00018-go",
@@ -7096,7 +7096,7 @@
    "base_files_sha256": "d56cebb13faee84db36f96babd3737a5ca32d86992a5ddf99e6e91a43c5bb3ab",
    "owned": "main.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/codenet-p00387-go",
@@ -30512,7 +30512,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-inky-v306-15caba341542",
-  "digest": "828e6c9b7bbdc86d60261e2a11cade866ae9a91cabf6e38236d1b5b955a0aa5e"
+  "panel": "sprint-bench-panel-inky-v306-113daae5bcc1",
+  "digest": "005452cea014810117b9e9a6e161652cc1c04e4fd09b96bf1f289f8660eea3a1"
  }
 }
