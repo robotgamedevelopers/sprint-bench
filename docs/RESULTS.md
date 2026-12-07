@@ -11,8 +11,8 @@ Successful and Failed count graded cards. Not Attempted counts selected cards wi
 | inky flash | 1000 | 0 | 0 |
 | DeepSeek v4.1 Flash | 788 | 0 | 212 |
 | Hydrogen | 767 | 0 | 233 |
+| Grok | 81 | 0 | 798 |
 | Spark | 38 | 2 | 960 |
-| Grok | 28 | 0 | 798 |
 | DeepSeek v4.0 Pro | 0 | 0 | 1000 |
 | Haiku | 0 | 0 | 1000 |
 | inky pro | 0 | 0 | 1000 |
