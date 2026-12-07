@@ -2,8 +2,6 @@
 
 **How many coding tasks can your AI solve per hour?** Give it a batch of cards to work on in parallel. Each card is a self-contained task with tests that check the solution. 
 
-Originally built to help optimize [inky](https://github.com/robotgamedevelopers/inky) and [nova-sprint](https://github.com/mas-bandwidth/nova-sprint).
-
 | Browse cards | Difficulty target |
 | --- | --- |
 | [Flash](https://github.com/robotgamedevelopers/sprint-bench/tree/stella/flash-pro-1000/flash/) | Fast, easy tasks that `inky --flash`, DeepSeek v4.1 Flash, Haiku, Luna and Hydrogen all solve. |
@@ -14,3 +12,7 @@ Originally built to help optimize [inky](https://github.com/robotgamedevelopers/
 Rules: First attempt only. Medium effort unless otherwise specified.
 
 We are working hard to verify all cards. Here are [results so far](docs/RESULTS.md).
+
+Originally built to help optimize [inky](https://github.com/robotgamedevelopers/inky) and [nova-sprint](https://github.com/mas-bandwidth/nova-sprint).
+
+If you find this useful, please [support our work](https://patreon.com/masbandwidth).
