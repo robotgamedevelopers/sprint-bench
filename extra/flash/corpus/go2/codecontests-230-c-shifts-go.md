@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codecontests-230-c-shifts-go
+language: go2
+corpus_language: go
+revision: 1
+base: b3b65e72670dca233e136fc13510fca603ec4d04
+base_files_sha256: a2e04f8f30a3e4f48c45b9e890e694fa1510bb7f941d7f7fe2f8495da7033257
+cases_sha256: bfbbcf1b8add5456f7279a505c9e01309ba765fbfed894774a43a3d9b1a3ea70
+owned: main.go
+licence: CC-BY-4.0
+notice: extra/flash/corpus/go2/codecontests-230-c-shifts-go.base/NOTICE.md
+---
+tier: pro
+PATHS: main.go
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=go2 source=codecontests/230-c-shifts kind=spec-impl
+
 # Shifts (Go)
 
 ## The task
@@ -66,5 +86,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 230_C. Shifts` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/230/C), via codeforces-or-description2code.); see `NOTICE.md`.
-
-[Full card](../extra/pro/corpus/go2/codecontests-230-c-shifts-go.md) · [Starter files](../extra/pro/corpus/go2/codecontests-230-c-shifts-go.base/)

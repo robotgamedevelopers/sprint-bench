@@ -9,7 +9,7 @@ base_files_sha256: b9eb573ac1df0d643a30393b2320400507e89cbd6be63ad47f59277906a54
 cases_sha256: 3fddb97393d860700353b902f486e0e00d93d125d8604e7517093db5d07d7ff5
 owned: Main.java
 licence: CC-BY-4.0
-notice: extra/pro/corpus/java2/codecontests-1527-c-sequence-pair-weight-java.base/NOTICE.md
+notice: extra/flash/corpus/java2/codecontests-1527-c-sequence-pair-weight-java.base/NOTICE.md
 ---
 tier: pro
 PATHS: Main.java

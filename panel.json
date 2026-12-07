@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-inky-v306-c78c334078ec",
- "digest": "4f13df4403118d6bde574a2af4bfe70244bd905b5eaed4bd8c21a69d886f349c",
- "version": "inky-v306-c78c334078ec",
+ "panel": "sprint-bench-panel-inky-v306-63945fe15570",
+ "digest": "e125f55207f711dcef9e8051f703da3886dfb850db8b523656509b4670f706fd",
+ "version": "inky-v306-63945fe15570",
  "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
  "cards": [
   {
@@ -6238,7 +6238,7 @@
    "base_files_sha256": "a2e04f8f30a3e4f48c45b9e890e694fa1510bb7f941d7f7fe2f8495da7033257",
    "owned": "main.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/codecontests-448-d-multiplication-table-go",
@@ -6303,7 +6303,7 @@
    "base_files_sha256": "65df350b38837772bcffd2ad8951544ba7ccaea146ac83c7d441e8f0e7741dfe",
    "owned": "main.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/codecontests-578-d-lcs-again-go",
@@ -9215,7 +9215,7 @@
    "base_files_sha256": "b9eb573ac1df0d643a30393b2320400507e89cbd6be63ad47f59277906a54d07",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/java2/codecontests-1550-c-manhattan-subarrays-java",
@@ -28835,7 +28835,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-inky-v306-8732168c3ab3",
-  "digest": "102dde3230613fb0d4a07b2a44c7b3d095d17d42d9826b1740f69dbf1ad1726e"
+  "panel": "sprint-bench-panel-inky-v306-c78c334078ec",
+  "digest": "4f13df4403118d6bde574a2af4bfe70244bd905b5eaed4bd8c21a69d886f349c"
  }
 }

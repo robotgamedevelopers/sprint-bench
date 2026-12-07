@@ -1,23 +1,3 @@
----
-family: corpus
-slot: codecontests-50-a-domino-piling-go
-language: go2
-corpus_language: go
-revision: 1
-base: 376bd0fe1f50bb74d3467e990addca326452cd93
-base_files_sha256: 65df350b38837772bcffd2ad8951544ba7ccaea146ac83c7d441e8f0e7741dfe
-cases_sha256: c52f8d4a35e1cb1ddb94ddb40c15499796e48805759ce2f0ca2ea2607d0d7efe
-owned: main.go
-licence: CC-BY-4.0
-notice: extra/pro/corpus/go2/codecontests-50-a-domino-piling-go.base/NOTICE.md
----
-tier: flash
-PATHS: main.go
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=go2 source=codecontests/50-a-domino-piling kind=spec-impl
-
 # Domino piling (Go)
 
 ## The task
@@ -77,3 +57,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 50_A. Domino piling` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/50/A), via codeforces-or-description2code.); see `NOTICE.md`.
+
+[Full card](../extra/flash/corpus/go2/codecontests-50-a-domino-piling-go.md) · [Starter files](../extra/flash/corpus/go2/codecontests-50-a-domino-piling-go.base/)
