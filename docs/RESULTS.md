@@ -4,7 +4,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 
 ✅ Pass · ❌ Fail · Blank means no checked result. For each Inky mode, a verified pass on the same card revision counts across versions.
 
-Hydrogen Flash batch 001 has 85 held-out passes and 0 confirmed misses from 145 submissions.
+Hydrogen Flash batch 001 has 145 held-out passes and 0 confirmed misses from 145 submissions.
 
 ## Flash
 
@@ -416,7 +416,7 @@ Hydrogen Flash batch 001 has 85 held-out passes and 0 confirmed misses from 145 
 | lua | codecontests-1216-f-wi-fi-lua | ❌ | ✅ |  |  |  |  |
 | lua | codecontests-1221-g-graph-and-numbers-lua | ❌ | ✅ |  |  |  |  |
 | lua | codecontests-1263-e-editor-lua |  | ✅ |  |  |  |  |
-| lua | codecontests-1328-a-divisibility-problem-lua | ✅ | ✅ |  |  |  |  |
+| lua | codecontests-1328-a-divisibility-problem-lua | ✅ | ✅ |  | ✅ |  |  |
 | lua | codecontests-145-a-lucky-conversion-lua | ✅ | ✅ |  |  |  |  |
 | lua | codecontests-1451-a-subtract-or-divide-lua |  | ✅ |  |  |  |  |
 | lua | codecontests-1459-b-move-and-turn-lua |  | ✅ |  |  |  |  |
@@ -444,26 +444,26 @@ Hydrogen Flash batch 001 has 85 held-out passes and 0 confirmed misses from 145 
 | lua | codecontests-911-c-three-garlands-lua |  | ✅ |  |  |  |  |
 | lua | codecontests-984-a-game-lua |  | ✅ |  |  |  |  |
 | lua | codecontests-990-a-commentary-boxes-lua |  | ✅ |  |  |  |  |
-| lua | ex-basics-monitor-rush-lua | ✅ | ✅ |  |  |  |  |
-| lua | ex-series-lua | ✅ | ✅ |  |  |  |  |
-| lua | humaneval-52-lua | ✅ | ✅ |  |  |  |  |
+| lua | ex-basics-monitor-rush-lua | ✅ | ✅ |  | ✅ |  |  |
+| lua | ex-series-lua | ✅ | ✅ |  | ✅ |  |  |
+| lua | humaneval-52-lua | ✅ | ✅ |  | ✅ |  |  |
 | lua | sprint-original-coupled-lift-lua |  | ✅ |  |  |  |  |
 | lua | sprint-original-orientation-prefix-lua |  | ✅ |  |  |  |  |
 | lua | stella-bottleneck-shipment-lua |  | ✅ |  |  |  |  |
-| moo | codecontests-112-a-petya-and-strings-moo | ✅ | ✅ |  |  |  |  |
-| moo | codecontests-1131-a-sea-battle-moo | ✅ | ✅ |  |  |  |  |
-| moo | codecontests-1167-a-telephone-number-moo | ✅ | ✅ |  |  |  |  |
+| moo | codecontests-112-a-petya-and-strings-moo | ✅ | ✅ |  | ✅ |  |  |
+| moo | codecontests-1131-a-sea-battle-moo | ✅ | ✅ |  | ✅ |  |  |
+| moo | codecontests-1167-a-telephone-number-moo | ✅ | ✅ |  | ✅ |  |  |
 | moo | codecontests-1221-g-graph-and-numbers-moo |  | ✅ |  |  |  |  |
 | moo | codecontests-1263-e-editor-moo | ❌ | ✅ |  |  |  |  |
 | moo | codecontests-13-e-holes-moo |  | ✅ |  |  |  |  |
-| moo | codecontests-1392-a-omkar-and-password-moo | ✅ | ✅ |  |  |  |  |
+| moo | codecontests-1392-a-omkar-and-password-moo | ✅ | ✅ |  | ✅ |  |  |
 | moo | codecontests-1459-b-move-and-turn-moo | ✅ | ✅ |  |  |  |  |
 | moo | codecontests-1525-b-permutation-sort-moo |  | ✅ |  |  |  |  |
 | moo | codecontests-1535-a-fair-playoff-moo | ✅ | ✅ |  |  |  |  |
 | moo | codecontests-158-a-next-round-moo | ✅ | ✅ |  |  |  |  |
 | moo | codecontests-1581-b-diameter-of-graph-moo | ✅ | ✅ |  |  |  |  |
 | moo | codecontests-1604-a-era-moo | ✅ | ✅ |  |  |  |  |
-| moo | codecontests-1619-b-squares-and-cubes-moo | ✅ | ✅ |  |  |  |  |
+| moo | codecontests-1619-b-squares-and-cubes-moo | ✅ | ✅ |  | ✅ |  |  |
 | moo | codecontests-1620-a-equal-or-not-equal-moo |  | ✅ |  |  |  |  |
 | moo | codecontests-23-b-party-moo |  | ✅ |  |  |  |  |
 | moo | codecontests-381-a-sereja-and-dima-moo | ✅ | ✅ |  |  |  |  |
@@ -479,16 +479,16 @@ Hydrogen Flash batch 001 has 85 held-out passes and 0 confirmed misses from 145 
 | moo | codecontests-888-b-buggy-robot-moo | ✅ | ✅ |  |  |  |  |
 | moo | codecontests-899-a-splitting-in-teams-moo | ✅ | ✅ |  |  |  |  |
 | moo | codecontests-984-a-game-moo | ✅ | ✅ |  |  |  |  |
-| moo | ex-basics-monitor-rush-moo | ✅ | ✅ |  |  |  |  |
-| moo | humaneval-108-moo | ✅ | ✅ |  |  |  |  |
-| moo | humaneval-131-moo | ✅ | ✅ |  |  |  |  |
-| moo | port-fixed-sqrt | ✅ | ✅ |  |  |  |  |
+| moo | ex-basics-monitor-rush-moo | ✅ | ✅ |  | ✅ |  |  |
+| moo | humaneval-108-moo | ✅ | ✅ |  | ✅ |  |  |
+| moo | humaneval-131-moo | ✅ | ✅ |  | ✅ |  |  |
+| moo | port-fixed-sqrt | ✅ | ✅ |  | ✅ |  |  |
 | moo | sprint-original-orientation-prefix-moo |  | ✅ |  |  |  |  |
 | moo | stella-bottleneck-shipment-moo |  | ✅ |  |  |  |  |
-| odin | codecontests-1091-a-new-year-and-the-christmas-ornament-odin | ✅ | ✅ |  |  |  | ✅ |
-| odin | codecontests-1114-a-got-any-grapes-odin | ✅ | ✅ |  |  |  |  |
+| odin | codecontests-1091-a-new-year-and-the-christmas-ornament-odin | ✅ | ✅ |  | ✅ |  | ✅ |
+| odin | codecontests-1114-a-got-any-grapes-odin | ✅ | ✅ |  | ✅ |  |  |
 | odin | codecontests-1131-a-sea-battle-odin | ✅ | ✅ |  |  |  |  |
-| odin | codecontests-1167-a-telephone-number-odin | ✅ | ✅ |  |  |  |  |
+| odin | codecontests-1167-a-telephone-number-odin | ✅ | ✅ |  | ✅ |  |  |
 | odin | codecontests-1202-f-you-are-given-some-letters-odin |  | ✅ |  |  |  |  |
 | odin | codecontests-1216-f-wi-fi-odin |  | ✅ |  |  |  |  |
 | odin | codecontests-1263-e-editor-odin |  | ✅ |  |  |  |  |
@@ -516,20 +516,20 @@ Hydrogen Flash batch 001 has 85 held-out passes and 0 confirmed misses from 145 
 | odin | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-odin | ✅ | ✅ |  |  |  |  |
 | odin | codecontests-990-a-commentary-boxes-odin | ✅ | ✅ |  |  |  |  |
 | odin | cyclic-spectrum-identifiability-odin |  | ✅ |  |  |  |  |
-| odin | ex-basics-monitor-rush-odin | ✅ | ✅ |  |  |  |  |
-| odin | ex-hamming-odin | ✅ | ✅ |  |  |  |  |
-| odin | ex-majority-element-odin | ✅ | ✅ |  |  |  |  |
-| odin | mbpp-139-odin | ✅ | ✅ |  |  |  |  |
-| odin | mbpp-606-odin | ✅ | ✅ |  |  |  |  |
+| odin | ex-basics-monitor-rush-odin | ✅ | ✅ |  | ✅ |  |  |
+| odin | ex-hamming-odin | ✅ | ✅ |  | ✅ |  |  |
+| odin | ex-majority-element-odin | ✅ | ✅ |  | ✅ |  |  |
+| odin | mbpp-139-odin | ✅ | ✅ |  | ✅ |  |  |
+| odin | mbpp-606-odin | ✅ | ✅ |  | ✅ |  |  |
 | odin | sprint-original-coupled-lift-odin |  | ✅ |  |  |  |  |
 | odin | sprint-original-orientation-prefix-odin |  | ✅ |  |  |  |  |
 | odin | stella-bottleneck-shipment-odin |  | ✅ |  |  |  |  |
 | python | codecontests-1370-e-binary-subsequence-rotation-python |  | ✅ |  |  |  |  |
-| python | codecontests-1458-a-row-gcd-python | ✅ | ✅ |  |  |  |  |
+| python | codecontests-1458-a-row-gcd-python | ✅ | ✅ |  | ✅ |  |  |
 | python | codecontests-1458-d-flip-and-reverse-python | ❌ | ✅ |  |  |  |  |
 | python | codecontests-1515-g-phoenix-and-odometers-python |  | ✅ |  |  |  |  |
-| python | codecontests-610-a-pasha-and-stick-python | ✅ | ✅ |  |  |  |  |
-| python | codecontests-675-c-money-transfers-python | ✅ | ✅ |  |  |  |  |
+| python | codecontests-610-a-pasha-and-stick-python | ✅ | ✅ |  | ✅ |  |  |
+| python | codecontests-675-c-money-transfers-python | ✅ | ✅ |  | ✅ |  |  |
 | python | codecontests-990-a-commentary-boxes-python | ✅ | ✅ |  |  |  |  |
 | python | cyclic-spectrum-identifiability-python |  | ✅ |  |  |  |  |
 | python | ex-binary-search-python | ✅ | ✅ |  |  |  |  |
@@ -539,12 +539,12 @@ Hydrogen Flash batch 001 has 85 held-out passes and 0 confirmed misses from 145 
 | python | ex-ledger-python | ✅ | ✅ |  |  |  |  |
 | python | ex-rectangles-python | ✅ | ✅ |  |  |  |  |
 | python | humaneval-120-python | ✅ | ✅ |  |  |  |  |
-| python | humaneval-126 | ✅ | ✅ |  |  |  |  |
+| python | humaneval-126 | ✅ | ✅ |  | ✅ |  |  |
 | python | humaneval-128-python | ✅ | ✅ |  |  |  |  |
 | python | humaneval-140-python | ✅ | ✅ |  |  |  |  |
 | python | humaneval-158-python |  | ✅ |  |  |  |  |
 | python | humaneval-159-python |  | ✅ |  |  |  |  |
-| python | humaneval-162 | ✅ | ✅ |  |  |  |  |
+| python | humaneval-162 | ✅ | ✅ |  | ✅ |  |  |
 | python | humaneval-18-python | ✅ | ✅ |  |  |  |  |
 | python | humaneval-26 | ✅ | ✅ |  |  |  |  |
 | python | humaneval-35-python | ✅ | ✅ |  |  |  |  |
@@ -568,16 +568,16 @@ Hydrogen Flash batch 001 has 85 held-out passes and 0 confirmed misses from 145 
 | python | mbpp-477-python | ✅ | ✅ |  |  |  |  |
 | python | sprint-original-coupled-lift-python |  | ✅ |  |  |  |  |
 | python | stella-bottleneck-shipment-python |  | ✅ |  |  |  |  |
-| rust | codecontests-1047-b-cover-points-rust | ✅ | ✅ |  |  |  | ✅ |
-| rust | codecontests-1054-a-elevator-or-stairs-rust | ✅ | ✅ |  |  |  |  |
-| rust | codecontests-1107-b-digital-root-rust | ✅ | ✅ |  |  |  |  |
+| rust | codecontests-1047-b-cover-points-rust | ✅ | ✅ |  | ✅ |  | ✅ |
+| rust | codecontests-1054-a-elevator-or-stairs-rust | ✅ | ✅ |  | ✅ |  |  |
+| rust | codecontests-1107-b-digital-root-rust | ✅ | ✅ |  | ✅ |  |  |
 | rust | codecontests-1131-a-sea-battle-rust | ✅ | ✅ |  |  |  |  |
-| rust | codecontests-1300-a-non-zero-rust | ✅ | ✅ |  |  |  |  |
-| rust | codecontests-1328-a-divisibility-problem-rust | ✅ | ✅ |  |  |  |  |
-| rust | codecontests-1335-a-candies-and-two-sisters-rust | ✅ | ✅ |  |  |  |  |
+| rust | codecontests-1300-a-non-zero-rust | ✅ | ✅ |  | ✅ |  |  |
+| rust | codecontests-1328-a-divisibility-problem-rust | ✅ | ✅ |  | ✅ |  |  |
+| rust | codecontests-1335-a-candies-and-two-sisters-rust | ✅ | ✅ |  | ✅ |  |  |
 | rust | codecontests-1353-f-decreasing-heights-rust |  | ✅ |  |  |  |  |
-| rust | codecontests-1392-a-omkar-and-password-rust | ✅ | ✅ |  |  |  |  |
-| rust | codecontests-1433-g-reducing-delivery-cost-rust | ✅ | ✅ |  |  |  |  |
+| rust | codecontests-1392-a-omkar-and-password-rust | ✅ | ✅ |  | ✅ |  |  |
+| rust | codecontests-1433-g-reducing-delivery-cost-rust | ✅ | ✅ |  | ✅ |  |  |
 | rust | codecontests-1455-a-strange-functions-rust | ✅ | ✅ |  |  |  |  |
 | rust | codecontests-1458-a-row-gcd-rust | ✅ | ✅ |  |  |  |  |
 | rust | codecontests-1463-a-dungeon-rust |  | ✅ |  |  |  |  |
@@ -589,7 +589,7 @@ Hydrogen Flash batch 001 has 85 held-out passes and 0 confirmed misses from 145 
 | rust | codecontests-1562-a-the-miracle-and-the-sleeper-rust | ✅ | ✅ |  |  |  |  |
 | rust | codecontests-158-a-next-round-rust | ✅ | ✅ |  |  |  |  |
 | rust | codecontests-1580-d-subsequence-rust |  | ✅ |  |  |  |  |
-| rust | codecontests-1619-b-squares-and-cubes-rust | ✅ | ✅ |  |  |  |  |
+| rust | codecontests-1619-b-squares-and-cubes-rust | ✅ | ✅ |  | ✅ |  |  |
 | rust | codecontests-23-b-party-rust |  | ✅ |  |  |  |  |
 | rust | codecontests-264-b-good-sequences-rust |  | ✅ |  |  |  |  |
 | rust | codecontests-4-a-watermelon-rust | ✅ | ✅ |  |  |  |  |
@@ -598,13 +598,13 @@ Hydrogen Flash batch 001 has 85 held-out passes and 0 confirmed misses from 145 
 | rust | codecontests-476-a-dreamoon-and-stairs-rust | ✅ | ✅ |  |  |  |  |
 | rust | codecontests-50-a-domino-piling-rust | ✅ | ✅ |  |  |  |  |
 | rust | codecontests-677-a-vanya-and-fence-rust | ✅ | ✅ |  |  |  |  |
-| rust | ex-basics-monitor-rush-rust | ✅ | ✅ |  |  |  |  |
-| rust | ex-hamming-rust | ✅ | ✅ |  |  |  |  |
-| rust | ex-majority-element-rust | ✅ | ✅ |  |  |  |  |
+| rust | ex-basics-monitor-rush-rust | ✅ | ✅ |  | ✅ |  |  |
+| rust | ex-hamming-rust | ✅ | ✅ |  | ✅ |  |  |
+| rust | ex-majority-element-rust | ✅ | ✅ |  | ✅ |  |  |
 | rust | humaneval-140-rust | ✅ | ✅ |  |  |  |  |
 | rust | humaneval-155-rust | ✅ | ✅ |  |  |  |  |
 | rust | humaneval-158-rust | ✅ | ✅ |  |  |  |  |
-| rust | humaneval-159-rust | ✅ | ✅ |  |  |  |  |
+| rust | humaneval-159-rust | ✅ | ✅ |  | ✅ |  |  |
 | rust | humaneval-35-rust |  | ✅ |  |  |  |  |
 | rust | mbpp-614-rust | ✅ | ✅ |  |  |  |  |
 | rust | mbpp-770-rust | ✅ | ✅ |  |  |  |  |
@@ -612,12 +612,12 @@ Hydrogen Flash batch 001 has 85 held-out passes and 0 confirmed misses from 145 
 | rust | sprint-original-coupled-lift-rust |  | ✅ |  |  |  |  |
 | rust | sprint-original-orientation-prefix-rust |  | ✅ |  |  |  |  |
 | rust | stella-bottleneck-shipment-rust |  | ✅ |  |  |  |  |
-| scala | codecontests-1131-a-sea-battle-scala | ✅ | ✅ |  |  |  |  |
-| scala | codecontests-1263-e-editor-scala | ✅ | ✅ |  |  |  |  |
+| scala | codecontests-1131-a-sea-battle-scala | ✅ | ✅ |  | ✅ |  |  |
+| scala | codecontests-1263-e-editor-scala | ✅ | ✅ |  | ✅ |  |  |
 | scala | codecontests-1389-c-good-string-scala | ❌ | ✅ |  |  |  |  |
 | scala | codecontests-1486-e-paired-payment-scala | ❌ | ✅ |  |  |  |  |
 | scala | codecontests-1515-g-phoenix-and-odometers-scala |  | ✅ |  |  |  |  |
-| scala | codecontests-1619-b-squares-and-cubes-scala | ✅ | ✅ |  |  |  |  |
+| scala | codecontests-1619-b-squares-and-cubes-scala | ✅ | ✅ |  | ✅ |  |  |
 | scala | codecontests-23-b-party-scala | ✅ | ✅ |  |  |  |  |
 | scala | codecontests-230-c-shifts-scala | ✅ | ✅ |  |  |  |  |
 | scala | codecontests-235-c-cyclical-quest-scala |  | ✅ |  |  |  |  |
@@ -628,13 +628,13 @@ Hydrogen Flash batch 001 has 85 held-out passes and 0 confirmed misses from 145 
 | scala | codecontests-931-a-friends-meeting-scala |  | ✅ |  |  |  |  |
 | scala | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-scala | ✅ | ✅ |  |  |  |  |
 | scala | codecontests-990-a-commentary-boxes-scala | ✅ | ✅ |  |  |  |  |
-| scala | ex-hamming-scala | ✅ | ✅ |  |  |  |  |
+| scala | ex-hamming-scala | ✅ | ✅ |  | ✅ |  |  |
 | scala | humaneval-117-scala | ✅ | ✅ |  |  |  |  |
 | scala | humaneval-128-scala | ✅ | ✅ |  |  |  |  |
 | scala | humaneval-131-scala | ✅ | ✅ |  |  |  |  |
 | scala | humaneval-14-scala |  | ✅ |  |  |  |  |
-| scala | humaneval-155-scala | ✅ | ✅ |  |  |  |  |
-| scala | humaneval-159-scala | ✅ | ✅ |  |  |  |  |
+| scala | humaneval-155-scala | ✅ | ✅ |  | ✅ |  |  |
+| scala | humaneval-159-scala | ✅ | ✅ |  | ✅ |  |  |
 | scala | humaneval-162-scala | ✅ | ✅ |  |  |  |  |
 | scala | humaneval-52-scala | ✅ | ✅ |  |  |  |  |
 | scala | humaneval-99-scala | ✅ | ✅ |  |  |  |  |
@@ -654,21 +654,20 @@ Hydrogen Flash batch 001 has 85 held-out passes and 0 confirmed misses from 145 
 | scala | mbpp-787-scala | ✅ | ✅ |  |  |  |  |
 | scala | mbpp-788-scala | ✅ | ✅ |  |  |  |  |
 | scala | mbpp-90-scala | ✅ | ✅ |  |  |  |  |
-| scala | sprint-original-coupled-lift-scala |  | ✅ |  |  |  |  |
 | scala | sprint-original-orientation-prefix-scala |  | ✅ |  |  |  |  |
 | scala | stella-bottleneck-shipment-scala |  | ✅ |  |  |  |  |
 | starlark | codecontests-1353-f-decreasing-heights-starlark | ❌ | ✅ |  |  |  |  |
 | starlark | codecontests-1370-e-binary-subsequence-rotation-starlark | ❌ | ✅ |  |  |  |  |
 | starlark | codecontests-1458-d-flip-and-reverse-starlark |  | ✅ |  |  |  |  |
-| starlark | codecontests-1527-c-sequence-pair-weight-starlark | ✅ | ✅ |  |  |  |  |
-| starlark | codecontests-264-b-good-sequences-starlark | ✅ | ✅ |  |  |  |  |
-| starlark | codecontests-465-a-inc-arg-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | codecontests-1527-c-sequence-pair-weight-starlark | ✅ | ✅ |  | ✅ |  |  |
+| starlark | codecontests-264-b-good-sequences-starlark | ✅ | ✅ |  | ✅ |  |  |
+| starlark | codecontests-465-a-inc-arg-starlark | ✅ | ✅ |  | ✅ |  |  |
 | starlark | codecontests-578-d-lcs-again-starlark |  | ✅ |  |  |  |  |
-| starlark | codecontests-610-a-pasha-and-stick-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | codecontests-610-a-pasha-and-stick-starlark | ✅ | ✅ |  | ✅ |  |  |
 | starlark | codecontests-675-c-money-transfers-starlark |  | ✅ |  |  |  |  |
-| starlark | codecontests-931-a-friends-meeting-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | codecontests-931-a-friends-meeting-starlark | ✅ | ✅ |  | ✅ |  |  |
 | starlark | cyclic-spectrum-identifiability-starlark |  | ✅ |  |  |  |  |
-| starlark | ex-hamming-starlark | ✅ | ✅ |  |  |  |  |
+| starlark | ex-hamming-starlark | ✅ | ✅ |  | ✅ |  |  |
 | starlark | humaneval-101-starlark | ✅ | ✅ |  |  |  |  |
 | starlark | humaneval-117-starlark | ✅ | ✅ |  |  |  |  |
 | starlark | humaneval-120-starlark | ✅ | ✅ |  |  |  |  |
@@ -697,17 +696,16 @@ Hydrogen Flash batch 001 has 85 held-out passes and 0 confirmed misses from 145 
 | starlark | mbpp-586-starlark | ✅ | ✅ |  |  |  |  |
 | starlark | mbpp-606-starlark | ✅ | ✅ |  |  |  |  |
 | starlark | mbpp-614-starlark | ✅ | ✅ |  |  |  |  |
-| starlark | sprint-original-coupled-lift-starlark |  | ✅ |  |  |  |  |
 | starlark | sprint-original-orientation-prefix-starlark |  | ✅ |  |  |  |  |
-| starlark | starlark-nexus-server-wall | ✅ | ✅ |  |  |  |  |
+| starlark | starlark-nexus-server-wall | ✅ | ✅ |  | ✅ |  |  |
 | starlark | stella-bottleneck-shipment-starlark |  | ✅ |  |  |  |  |
-| zig | codecontests-1054-a-elevator-or-stairs-zig | ✅ | ✅ |  |  |  | ✅ |
-| zig | codecontests-1091-a-new-year-and-the-christmas-ornament-zig | ✅ | ✅ |  |  |  |  |
-| zig | codecontests-112-a-petya-and-strings-zig | ✅ | ✅ |  |  |  |  |
-| zig | codecontests-1167-a-telephone-number-zig | ✅ | ✅ |  |  |  |  |
+| zig | codecontests-1054-a-elevator-or-stairs-zig | ✅ | ✅ |  | ✅ |  | ✅ |
+| zig | codecontests-1091-a-new-year-and-the-christmas-ornament-zig | ✅ | ✅ |  | ✅ |  |  |
+| zig | codecontests-112-a-petya-and-strings-zig | ✅ | ✅ |  | ✅ |  |  |
+| zig | codecontests-1167-a-telephone-number-zig | ✅ | ✅ |  | ✅ |  |  |
 | zig | codecontests-1216-f-wi-fi-zig |  | ✅ |  |  |  |  |
 | zig | codecontests-1263-e-editor-zig | ❌ | ✅ |  |  |  |  |
-| zig | codecontests-1271-a-suits-zig | ✅ | ✅ |  |  |  |  |
+| zig | codecontests-1271-a-suits-zig | ✅ | ✅ |  | ✅ |  |  |
 | zig | codecontests-13-e-holes-zig | ❌ | ✅ |  |  |  |  |
 | zig | codecontests-1445-b-elimination-zig | ✅ | ✅ |  |  |  |  |
 | zig | codecontests-1463-a-dungeon-zig |  | ✅ |  |  |  |  |
@@ -731,9 +729,9 @@ Hydrogen Flash batch 001 has 85 held-out passes and 0 confirmed misses from 145 
 | zig | codecontests-931-a-friends-meeting-zig | ✅ | ✅ |  |  |  |  |
 | zig | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-zig |  | ✅ |  |  |  |  |
 | zig | codecontests-990-a-commentary-boxes-zig |  | ✅ |  |  |  |  |
-| zig | ex-hamming-zig | ✅ | ✅ |  |  |  |  |
-| zig | humaneval-159-zig | ✅ | ✅ |  |  |  |  |
-| zig | mbpp-606-zig | ✅ | ✅ |  |  |  |  |
+| zig | ex-hamming-zig | ✅ | ✅ |  | ✅ |  |  |
+| zig | humaneval-159-zig | ✅ | ✅ |  | ✅ |  |  |
+| zig | mbpp-606-zig | ✅ | ✅ |  | ✅ |  |  |
 | zig | sprint-math-one-lie-identification-zig |  | ✅ |  |  |  |  |
 | zig | sprint-original-coupled-lift-zig |  | ✅ |  |  |  |  |
 | zig | stella-bottleneck-shipment-zig |  | ✅ |  |  |  |  |
@@ -1623,7 +1621,6 @@ Hydrogen Flash batch 001 has 85 held-out passes and 0 confirmed misses from 145 
 | scala | humaneval-126-scala |  |  | ✅ |  | ✅ |  |  |
 | scala | humaneval-134-scala |  |  | ✅ |  | ✅ |  |  |
 | scala | humaneval-140-scala |  |  | ✅ |  | ✅ |  |  |
-| scala | humaneval-157-scala |  |  | ✅ |  | ✅ |  |  |
 | scala | humaneval-158-scala |  |  | ✅ |  | ✅ |  |  |
 | scala | humaneval-35-scala |  |  | ✅ |  | ✅ |  |  |
 | scala | humaneval-82-scala |  |  | ✅ |  | ✅ |  |  |
@@ -1631,6 +1628,7 @@ Hydrogen Flash batch 001 has 85 held-out passes and 0 confirmed misses from 145 
 | scala | mbpp-614-scala |  |  | ✅ |  | ✅ |  |  |
 | scala | sprint-math-matching-barrier-scala | ❌ |  | ✅ |  |  |  |  |
 | scala | sprint-math-one-lie-identification-scala | ❌ |  | ✅ |  |  |  |  |
+| scala | sprint-original-coupled-lift-scala | ❌ |  | ✅ |  |  |  |  |
 | starlark | cf-1154f-starlark |  |  | ✅ |  |  |  |  |
 | starlark | cf-1371f-starlark |  |  | ✅ |  |  |  |  |
 | starlark | codecontests-1029-e-tree-with-small-distances-starlark |  |  | ✅ |  | ✅ |  |  |
@@ -1670,7 +1668,6 @@ Hydrogen Flash batch 001 has 85 held-out passes and 0 confirmed misses from 145 
 | starlark | codecontests-573-b-bear-and-blocks-starlark | ❌ |  | ✅ |  |  |  |  |
 | starlark | codecontests-712-d-memory-and-scores-starlark |  |  | ✅ |  | ✅ |  |  |
 | starlark | codecontests-714-e-sonya-and-problem-wihtout-a-legend-starlark | ❌ |  | ✅ |  |  |  |  |
-| starlark | codecontests-774-e-big-number-and-remainder-starlark |  |  | ✅ |  | ✅ |  |  |
 | starlark | codecontests-794-e-choosing-carrot-starlark |  |  | ✅ |  | ✅ |  |  |
 | starlark | codecontests-813-d-two-melodies-starlark |  |  | ✅ |  | ✅ |  |  |
 | starlark | codecontests-852-e-casinos-and-travel-starlark |  |  | ✅ |  | ✅ |  |  |
@@ -1686,6 +1683,7 @@ Hydrogen Flash batch 001 has 85 held-out passes and 0 confirmed misses from 145 
 | starlark | humaneval-52-starlark |  |  | ✅ |  | ✅ |  |  |
 | starlark | sprint-math-matching-barrier-starlark | ❌ |  | ✅ |  |  |  |  |
 | starlark | sprint-math-one-lie-identification-starlark | ❌ |  | ✅ |  |  |  |  |
+| starlark | sprint-original-coupled-lift-starlark | ❌ |  | ✅ |  |  |  |  |
 | zig | codecontests-1010-e-store-zig |  |  | ✅ |  | ✅ |  |  |
 | zig | codecontests-1036-g-sources-and-sinks-zig |  |  | ✅ |  | ✅ |  |  |
 | zig | codecontests-1037-g-a-game-on-strings-zig |  |  | ✅ |  | ✅ |  |  |
