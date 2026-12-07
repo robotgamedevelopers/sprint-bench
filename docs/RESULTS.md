@@ -1208,16 +1208,17 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 
 | Language | Card | DeepSeek | M4 | Opus 5.5 | Sol 6.2 | Neon | Hydrogen |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|
-| c | codenet-p00017-c | ✅ |  |  |  | ✅ | ❌ |
-| c | mbpp-432-c | ✅ |  |  |  | ✅ |  |
 | cpp | bapc-2020-c-cpp | ❌ |  |  |  | ✅ | ✅ |
 | cpp | codecontests-1260-d-a-game-with-traps-cpp | ❌ |  |  |  | ✅ | ✅ |
 | csharp | codecontests-1056-h-detect-robots-csharp | ❌ |  |  |  | ✅ | ✅ |
 | goose | codecontests-1019-e-raining-season-goose | ❌ |  |  |  | ✅ | ✅ |
-| java | codecontests-23-b-party-java | ✅ |  |  |  | ✅ |  |
 | lobster | codecontests-1054-h-epic-convolution-lobster | ❌ |  |  |  | ✅ | ✅ |
+| lobster | codecontests-1129-d-isolation-lobster | ❌ |  |  |  | ✅ | ✅ |
 | lobster | codecontests-1216-f-wi-fi-lobster | ❌ |  |  |  | ✅ | ✅ |
+| lobster | codecontests-1238-g-adilbek-and-the-watering-system-lobster | ❌ |  |  |  | ✅ | ✅ |
 | lobster | codecontests-1370-e-binary-subsequence-rotation-lobster | ❌ |  |  |  | ✅ | ✅ |
+| lobster | codecontests-1392-i-kevin-and-grid-lobster | ❌ |  |  |  | ✅ | ✅ |
+| lobster | codecontests-1470-e-strange-permutation-lobster | ❌ |  |  |  | ✅ | ✅ |
 | lobster | codecontests-1486-e-paired-payment-lobster | ❌ |  |  |  | ✅ | ✅ |
 | lobster | codecontests-1508-f-optimal-encoding-lobster | ❌ |  |  |  | ✅ | ✅ |
 | lobster | codecontests-865-d-buy-low-sell-high-lobster | ❌ |  |  |  | ✅ | ✅ |
@@ -1226,5 +1227,4 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 | odin | codecontests-230-c-shifts-odin | ❌ |  |  |  | ✅ | ✅ |
 | scala | codecontests-1172-e-nauuo-and-odt-scala | ❌ |  |  |  | ✅ | ✅ |
 | scala | codecontests-13-e-holes-scala | ❌ |  |  |  | ✅ | ✅ |
-| scala | codecontests-21-c-stripe-2-scala | ✅ |  |  |  | ✅ |  |
 | zig | codecontests-1142-d-foreigner-zig | ❌ |  |  |  | ✅ | ✅ |
