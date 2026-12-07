@@ -1,23 +1,3 @@
----
-family: corpus
-slot: codecontests-1216-f-wi-fi-js
-language: js2
-corpus_language: js
-revision: 1
-base: eea01c39ad09b3002ce598bac0d253dc304e4c09
-base_files_sha256: d2d2239bad07fdcd233cd8b3e599450571d0b37446d23ab54d09db52a8b3738e
-cases_sha256: d44e10ccc4bf6d3ea7d23e9c08212c374ba8bf9383663a3b7ad823460252a56a
-owned: main.js
-licence: CC-BY-4.0
-notice: extra/pro/corpus/js2/codecontests-1216-f-wi-fi-js.base/NOTICE.md
----
-tier: pro
-PATHS: main.js
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=js2 source=codecontests/1216-f-wi-fi kind=spec-impl
-
 # Wi-Fi (JavaScript)
 
 ## The task
@@ -121,3 +101,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 1216_F. Wi-Fi` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1216/F), via codeforces-or-description2code.); see `NOTICE.md`.
+
+[Full card](../extra/flash/corpus/js2/codecontests-1216-f-wi-fi-js.md) · [Starter files](../extra/flash/corpus/js2/codecontests-1216-f-wi-fi-js.base/)

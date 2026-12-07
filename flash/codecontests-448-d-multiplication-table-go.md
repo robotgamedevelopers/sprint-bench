@@ -1,23 +1,3 @@
----
-family: corpus
-slot: codecontests-448-d-multiplication-table-go
-language: go2
-corpus_language: go
-revision: 1
-base: 0f9db16e3aaa571c5e8a1ab6ec533802339358a8
-base_files_sha256: d6800270452d9db0d844162c6bcf0978b1e81ebc439bb7bfe402c72463510e04
-cases_sha256: 5ef3ffc1a192a0f4603720b7f7a8de96d1452ce09000f5081d507858f82c9ec8
-owned: main.go
-licence: CC-BY-4.0
-notice: extra/pro/corpus/go2/codecontests-448-d-multiplication-table-go.base/NOTICE.md
----
-tier: pro
-PATHS: main.go
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=go2 source=codecontests/448-d-multiplication-table kind=spec-impl
-
 # Multiplication Table (Go)
 
 ## The task
@@ -92,3 +72,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 448_D. Multiplication Table` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/448/D), via codeforces-or-description2code.); see `NOTICE.md`.
+
+[Full card](../extra/flash/corpus/go2/codecontests-448-d-multiplication-table-go.md) · [Starter files](../extra/flash/corpus/go2/codecontests-448-d-multiplication-table-go.base/)

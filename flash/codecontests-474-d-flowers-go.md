@@ -1,23 +1,3 @@
----
-family: corpus
-slot: codecontests-474-d-flowers-go
-language: go2
-corpus_language: go
-revision: 1
-base: 6fa110ed0b721dfa8ec421c0cb584fe0836ba2dd
-base_files_sha256: 92c233031758feb1f538a2c3db2ecb2ea4360847f4f9c3a8ebb756db70af350c
-cases_sha256: 544c42cd0fa43925909fe5bab09aa208c747b9c733d20983cd87d63d50ccf67b
-owned: main.go
-licence: CC-BY-4.0
-notice: extra/pro/corpus/go2/codecontests-474-d-flowers-go.base/NOTICE.md
----
-tier: pro
-PATHS: main.go
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=go2 source=codecontests/474-d-flowers kind=spec-impl
-
 # Flowers (Go)
 
 ## The task
@@ -79,3 +59,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 474_D. Flowers` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/474/D), via codeforces-or-description2code.); see `NOTICE.md`.
+
+[Full card](../extra/flash/corpus/go2/codecontests-474-d-flowers-go.md) · [Starter files](../extra/flash/corpus/go2/codecontests-474-d-flowers-go.base/)

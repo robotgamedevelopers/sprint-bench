@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-inky-v306-15caba341542",
- "digest": "828e6c9b7bbdc86d60261e2a11cade866ae9a91cabf6e38236d1b5b955a0aa5e",
- "version": "inky-v306-15caba341542",
+ "panel": "sprint-bench-panel-inky-v306-113daae5bcc1",
+ "digest": "005452cea014810117b9e9a6e161652cc1c04e4fd09b96bf1f289f8660eea3a1",
+ "version": "inky-v306-113daae5bcc1",
  "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
  "cards": [
   {
@@ -6901,7 +6901,7 @@
    "base_files_sha256": "d6800270452d9db0d844162c6bcf0978b1e81ebc439bb7bfe402c72463510e04",
    "owned": "main.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/codecontests-474-d-flowers-go",
@@ -6914,7 +6914,7 @@
    "base_files_sha256": "92c233031758feb1f538a2c3db2ecb2ea4360847f4f9c3a8ebb756db70af350c",
    "owned": "main.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/codecontests-476-a-dreamoon-and-stairs-go",
@@ -11360,7 +11360,7 @@
    "base_files_sha256": "d2d2239bad07fdcd233cd8b3e599450571d0b37446d23ab54d09db52a8b3738e",
    "owned": "main.js",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/js2/codecontests-1221-g-graph-and-numbers-js",
@@ -30512,7 +30512,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-inky-v306-89dac8792848",
-  "digest": "7ca029c9816f28c8904b56a44e32d191f529090061e027cb6cc8afcd9f5bf422"
+  "panel": "sprint-bench-panel-inky-v306-15caba341542",
+  "digest": "828e6c9b7bbdc86d60261e2a11cade866ae9a91cabf6e38236d1b5b955a0aa5e"
  }
 }
