@@ -19,7 +19,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | c | codecontests-1458-a-row-gcd-c |  | ✅ | ✅ |  |  |  |
 | c | codecontests-1463-a-dungeon-c |  | ✅ | ✅ |  |  |  |
 | c | codecontests-1473-a-replacing-elements-c |  |  | ✅ |  |  |  |
-| c | codecontests-1475-a-odd-divisor-c |  |  | ✅ |  |  |  |
+| c | codecontests-1475-a-odd-divisor-c |  | ✅ | ✅ |  |  |  |
 | c | codecontests-1486-e-paired-payment-c |  |  | ✅ |  |  |  |
 | c | codecontests-1490-a-dense-array-c |  |  | ✅ |  |  |  |
 | c | codecontests-1515-g-phoenix-and-odometers-c |  |  | ✅ |  |  |  |
@@ -69,7 +69,6 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | cpp | codecontests-1057-b-ddos-cpp | ✅ | ✅ | ✅ |  |  |  |
 | cpp | codecontests-1070-d-garbage-disposal-cpp | ❌ |  | ✅ |  |  |  |
 | cpp | codecontests-1107-b-digital-root-cpp | ✅ | ✅ | ✅ |  |  |  |
-| cpp | codecontests-1108-f-mst-unification-cpp |  |  | ✅ |  |  |  |
 | cpp | codecontests-1118-b-tanya-and-candies-cpp |  | ✅ | ✅ |  |  |  |
 | cpp | codecontests-1131-a-sea-battle-cpp | ✅ |  | ✅ |  |  |  |
 | cpp | codecontests-1216-d-swords-cpp |  |  | ✅ |  |  |  |
@@ -123,7 +122,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | csharp | codecontests-13-e-holes-csharp |  |  | ✅ |  |  |  |
 | csharp | codecontests-1335-a-candies-and-two-sisters-csharp |  |  | ✅ |  |  |  |
 | csharp | codecontests-1353-f-decreasing-heights-csharp | ❌ |  | ✅ |  |  |  |
-| csharp | codecontests-1366-a-shovels-and-swords-csharp | ✅ |  | ✅ |  |  |  |
+| csharp | codecontests-1366-a-shovels-and-swords-csharp | ✅ | ✅ | ✅ |  |  |  |
 | csharp | codecontests-1389-c-good-string-csharp |  |  | ✅ |  |  |  |
 | csharp | codecontests-1445-b-elimination-csharp |  |  | ✅ |  |  |  |
 | csharp | codecontests-1475-a-odd-divisor-csharp |  |  | ✅ |  |  |  |
@@ -224,9 +223,8 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | go | codecontests-1353-f-decreasing-heights-go |  |  | ✅ |  |  |  |
 | go | codecontests-1370-e-binary-subsequence-rotation-go | ❌ |  | ✅ |  |  |  |
 | go | codecontests-1451-a-subtract-or-divide-go | ❌ |  | ✅ |  |  |  |
-| go | codecontests-1458-d-flip-and-reverse-go |  |  | ✅ |  |  |  |
 | go | codecontests-1459-b-move-and-turn-go | ✅ | ✅ | ✅ |  |  |  |
-| go | codecontests-1525-a-potion-making-go | ✅ |  | ✅ |  |  |  |
+| go | codecontests-1525-a-potion-making-go | ✅ | ✅ | ✅ |  |  |  |
 | go | codecontests-1572-c-paint-go |  |  | ✅ |  |  |  |
 | go | codecontests-1580-d-subsequence-go |  |  | ✅ |  |  |  |
 | go | codecontests-23-b-party-go |  |  | ✅ |  |  |  |
@@ -276,7 +274,6 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | goose | codecontests-1353-f-decreasing-heights-goose | ❌ |  | ✅ |  |  |  |
 | goose | codecontests-1370-e-binary-subsequence-rotation-goose | ❌ |  | ✅ |  |  |  |
 | goose | codecontests-1389-c-good-string-goose |  |  | ✅ |  |  |  |
-| goose | codecontests-1451-a-subtract-or-divide-goose |  |  | ✅ |  |  |  |
 | goose | codecontests-1459-b-move-and-turn-goose | ✅ |  | ✅ |  |  |  |
 | goose | codecontests-1525-a-potion-making-goose | ✅ |  | ✅ |  |  |  |
 | goose | codecontests-1572-c-paint-goose |  |  | ✅ |  |  |  |
@@ -325,9 +322,8 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | java | codecontests-13-e-holes-java |  |  | ✅ |  |  |  |
 | java | codecontests-131-a-caps-lock-java | ✅ | ✅ | ✅ |  |  |  |
 | java | codecontests-1389-c-good-string-java | ✅ | ✅ | ✅ |  |  |  |
-| java | codecontests-1515-g-phoenix-and-odometers-java |  |  | ✅ |  |  |  |
 | java | codecontests-1525-a-potion-making-java |  | ✅ | ✅ |  |  |  |
-| java | codecontests-1619-b-squares-and-cubes-java | ✅ |  | ✅ |  |  |  |
+| java | codecontests-1619-b-squares-and-cubes-java | ✅ | ✅ | ✅ |  |  |  |
 | java | codecontests-21-c-stripe-2-java |  |  | ✅ |  |  |  |
 | java | codecontests-22-b-bargaining-table-java |  |  | ✅ |  |  |  |
 | java | codecontests-235-c-cyclical-quest-java |  |  | ✅ |  |  |  |
@@ -373,7 +369,6 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | js | codecontests-1370-e-binary-subsequence-rotation-js |  |  | ✅ |  |  |  |
 | js | codecontests-1458-a-row-gcd-js | ✅ | ✅ | ✅ |  |  |  |
 | js | codecontests-1458-d-flip-and-reverse-js | ❌ |  | ✅ |  |  |  |
-| js | codecontests-216-b-forming-teams-js |  |  | ✅ |  |  |  |
 | js | codecontests-578-d-lcs-again-js |  |  | ✅ |  |  |  |
 | js | codecontests-675-c-money-transfers-js | ✅ |  | ✅ |  |  |  |
 | js | ex-majority-element-js | ✅ |  | ✅ |  |  |  |
@@ -678,7 +673,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | python | codecontests-1458-a-row-gcd-python | ✅ | ✅ | ✅ |  |  |  |
 | python | codecontests-1458-d-flip-and-reverse-python | ❌ |  | ✅ |  |  |  |
 | python | codecontests-1515-g-phoenix-and-odometers-python |  |  | ✅ |  |  |  |
-| python | codecontests-610-a-pasha-and-stick-python | ✅ |  | ✅ |  |  |  |
+| python | codecontests-610-a-pasha-and-stick-python | ✅ | ✅ | ✅ |  |  |  |
 | python | codecontests-675-c-money-transfers-python | ✅ |  | ✅ |  |  |  |
 | python | codecontests-988-f-rain-and-umbrellas-python |  |  | ✅ |  |  |  |
 | python | codecontests-990-a-commentary-boxes-python |  |  | ✅ |  |  |  |
@@ -729,9 +724,8 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | rust | codecontests-1328-a-divisibility-problem-rust | ✅ | ✅ | ✅ |  |  |  |
 | rust | codecontests-1335-a-candies-and-two-sisters-rust | ✅ | ✅ | ✅ |  |  |  |
 | rust | codecontests-1353-f-decreasing-heights-rust |  |  | ✅ |  |  |  |
-| rust | codecontests-1370-e-binary-subsequence-rotation-rust |  |  | ✅ |  |  |  |
 | rust | codecontests-1392-a-omkar-and-password-rust |  | ✅ | ✅ |  |  |  |
-| rust | codecontests-1433-g-reducing-delivery-cost-rust |  |  | ✅ |  |  |  |
+| rust | codecontests-1433-g-reducing-delivery-cost-rust |  | ✅ | ✅ |  |  |  |
 | rust | codecontests-1451-a-subtract-or-divide-rust |  |  | ✅ |  |  |  |
 | rust | codecontests-1455-a-strange-functions-rust |  |  | ✅ |  |  |  |
 | rust | codecontests-1458-a-row-gcd-rust |  |  | ✅ |  |  |  |
@@ -781,7 +775,6 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | scala | codecontests-1389-c-good-string-scala | ❌ |  | ✅ |  |  |  |
 | scala | codecontests-1486-e-paired-payment-scala | ❌ |  | ✅ |  |  |  |
 | scala | codecontests-1515-g-phoenix-and-odometers-scala |  |  | ✅ |  |  |  |
-| scala | codecontests-1572-c-paint-scala |  |  | ✅ |  |  |  |
 | scala | codecontests-1619-b-squares-and-cubes-scala | ✅ | ✅ | ✅ |  |  |  |
 | scala | codecontests-23-b-party-scala |  |  | ✅ |  |  |  |
 | scala | codecontests-230-c-shifts-scala |  |  | ✅ |  |  |  |
@@ -830,9 +823,8 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | starlark | codecontests-1370-e-binary-subsequence-rotation-starlark | ❌ |  | ✅ |  |  |  |
 | starlark | codecontests-1458-d-flip-and-reverse-starlark |  |  | ✅ |  |  |  |
 | starlark | codecontests-1527-c-sequence-pair-weight-starlark |  | ✅ | ✅ |  |  |  |
-| starlark | codecontests-216-b-forming-teams-starlark |  |  | ✅ |  |  |  |
-| starlark | codecontests-264-b-good-sequences-starlark |  |  | ✅ |  |  |  |
-| starlark | codecontests-465-a-inc-arg-starlark | ✅ |  | ✅ |  |  |  |
+| starlark | codecontests-264-b-good-sequences-starlark |  | ✅ | ✅ |  |  |  |
+| starlark | codecontests-465-a-inc-arg-starlark | ✅ | ✅ | ✅ |  |  |  |
 | starlark | codecontests-573-b-bear-and-blocks-starlark |  |  | ✅ |  |  |  |
 | starlark | codecontests-578-d-lcs-again-starlark |  |  | ✅ |  |  |  |
 | starlark | codecontests-610-a-pasha-and-stick-starlark | ✅ |  | ✅ |  |  |  |
@@ -1000,6 +992,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | cpp | codecontests-1073-d-berland-fair-cpp |  |  |  | ✅ |  | ✅ |  |  |
 | cpp | codecontests-1095-f-make-it-connected-cpp |  |  |  | ✅ |  | ✅ |  |  |
 | cpp | codecontests-1101-e-polycarp-s-new-job-cpp |  |  |  | ✅ |  | ✅ |  |  |
+| cpp | codecontests-1108-f-mst-unification-cpp |  | ❌ |  | ✅ |  |  |  |  |
 | cpp | codecontests-1136-d-nastya-is-buying-lunch-cpp |  |  |  | ✅ |  | ✅ |  |  |
 | cpp | codecontests-1165-e-two-arrays-and-sum-of-functions-cpp |  |  |  | ✅ |  | ✅ |  |  |
 | cpp | codecontests-1183-h-subsequences-hard-version-cpp |  |  |  | ✅ |  | ✅ |  |  |
@@ -1163,6 +1156,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | go | codecontests-1313-e-concatenation-with-intersection-go |  |  |  | ✅ |  | ✅ |  |  |
 | go | codecontests-1371-f-raging-thunder-go |  |  |  | ✅ |  | ✅ |  |  |
 | go | codecontests-1389-c-good-string-go |  |  |  | ✅ |  | ✅ |  |  |
+| go | codecontests-1458-d-flip-and-reverse-go |  | ❌ |  | ✅ |  |  |  |  |
 | go | codecontests-1562-a-the-miracle-and-the-sleeper-go |  |  |  | ✅ |  | ✅ |  |  |
 | go | codecontests-21-c-stripe-2-go |  |  |  | ✅ |  | ✅ |  |  |
 | go | codecontests-230-c-shifts-go |  |  |  | ✅ |  | ✅ |  |  |
@@ -1207,7 +1201,6 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | go | mbpp-477-go |  |  |  | ✅ |  | ✅ |  |  |
 | go | mbpp-557-go |  |  |  | ✅ |  | ✅ |  |  |
 | go | mbpp-56-go |  |  |  | ✅ |  | ✅ |  |  |
-| go | mbpp-586-go |  |  |  | ✅ |  | ✅ |  |  |
 | go | mbpp-606-go |  |  |  | ✅ |  | ✅ |  |  |
 | go | mbpp-614-go |  |  |  | ✅ |  | ✅ |  |  |
 | goose | codecontests-1010-e-store-goose |  |  |  | ✅ |  | ✅ |  |  |
@@ -1239,6 +1232,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | goose | codecontests-1313-e-concatenation-with-intersection-goose |  |  |  | ✅ |  | ✅ |  |  |
 | goose | codecontests-1371-f-raging-thunder-goose |  |  |  | ✅ |  | ✅ |  |  |
 | goose | codecontests-1425-c-captain-of-knights-goose |  |  |  |  |  | ✅ |  |  |
+| goose | codecontests-1451-a-subtract-or-divide-goose |  | ❌ |  | ✅ |  |  |  |  |
 | goose | codecontests-1458-d-flip-and-reverse-goose | ❌ |  |  | ✅ |  |  |  |  |
 | goose | codecontests-1508-f-optimal-encoding-goose |  |  |  |  |  | ✅ |  |  |
 | goose | codecontests-1515-g-phoenix-and-odometers-goose |  |  |  | ✅ |  | ✅ |  |  |
@@ -1261,7 +1255,6 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | goose | mbpp-623-goose |  |  |  | ✅ |  | ✅ |  |  |
 | goose | mbpp-644-goose |  |  |  | ✅ |  | ✅ |  |  |
 | goose | mbpp-71-goose |  |  |  | ✅ |  | ✅ |  |  |
-| goose | mbpp-732-goose |  |  |  | ✅ |  | ✅ |  |  |
 | goose | mbpp-754-goose |  |  |  | ✅ |  | ✅ |  |  |
 | goose | mbpp-770-goose |  |  |  | ✅ |  | ✅ |  |  |
 | goose | mbpp-787-goose |  |  |  | ✅ |  | ✅ |  |  |
@@ -1279,6 +1272,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | java | codecontests-1486-e-paired-payment-java |  | ❌ |  | ✅ |  |  |  |  |
 | java | codecontests-1512-f-education-java |  |  |  | ✅ |  | ✅ |  |  |
 | java | codecontests-1513-e-cost-equilibrium-java |  |  |  | ✅ |  | ✅ |  |  |
+| java | codecontests-1515-g-phoenix-and-odometers-java |  | ❌ |  | ✅ |  |  |  |  |
 | java | codecontests-1527-c-sequence-pair-weight-java |  |  |  | ✅ |  | ✅ |  |  |
 | java | codecontests-1550-c-manhattan-subarrays-java |  |  |  | ✅ |  | ✅ |  |  |
 | java | codecontests-1572-c-paint-java |  |  |  | ✅ |  | ✅ |  |  |
@@ -1318,7 +1312,6 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | java | codecontests-525-c-ilya-and-sticks-java |  |  |  | ✅ |  | ✅ |  |  |
 | java | codecontests-557-c-arthur-and-table-java |  |  |  | ✅ |  | ✅ |  |  |
 | java | codecontests-584-b-kolya-and-tanya-java |  |  |  | ✅ |  | ✅ |  |  |
-| java | codecontests-585-a-gennady-the-dentist-java |  |  |  | ✅ |  | ✅ |  |  |
 | java | codecontests-599-b-spongebob-and-joke-java |  |  |  | ✅ |  | ✅ |  |  |
 | java | codecontests-630-g-challenge-pennants-java |  |  |  | ✅ |  | ✅ |  |  |
 | js | cf-1154f-js |  |  |  | ✅ |  |  |  |  |
@@ -1343,6 +1336,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | js | codecontests-1538-f-interesting-function-js |  |  |  | ✅ |  | ✅ |  |  |
 | js | codecontests-1572-c-paint-js |  |  |  | ✅ |  | ✅ |  |  |
 | js | codecontests-21-c-stripe-2-js |  |  |  | ✅ |  | ✅ |  |  |
+| js | codecontests-216-b-forming-teams-js |  | ❌ |  | ✅ |  |  |  |  |
 | js | codecontests-264-b-good-sequences-js |  |  |  | ✅ |  | ✅ |  |  |
 | js | codecontests-573-b-bear-and-blocks-js |  |  |  | ✅ |  | ✅ |  |  |
 | js | codecontests-714-e-sonya-and-problem-wihtout-a-legend-js | ❌ |  |  | ✅ |  |  |  |  |
@@ -1375,7 +1369,6 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | js | humaneval-157-js |  |  |  | ✅ |  | ✅ |  |  |
 | js | humaneval-43-js |  |  |  | ✅ |  | ✅ |  |  |
 | js | humaneval-52-js |  |  |  | ✅ |  | ✅ |  |  |
-| js | humaneval-82-js |  |  |  | ✅ |  | ✅ |  |  |
 | kotlin | bapc-2024-jumbledscoreboards-kotlin | ✅ |  |  | ✅ |  |  |  |  |
 | kotlin | codecontests-1010-e-store-kotlin |  |  |  | ✅ |  | ✅ |  |  |
 | kotlin | codecontests-1036-g-sources-and-sinks-kotlin |  |  |  | ✅ |  | ✅ |  |  |
@@ -1728,6 +1721,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | rust | codecontests-1361-e-james-and-the-chase-rust |  |  |  | ✅ |  | ✅ |  |  |
 | rust | codecontests-1366-f-jog-around-the-graph-rust |  |  |  | ✅ |  | ✅ |  |  |
 | rust | codecontests-1366-g-construct-the-string-rust |  |  |  | ✅ |  | ✅ |  |  |
+| rust | codecontests-1370-e-binary-subsequence-rotation-rust |  | ❌ |  | ✅ |  |  |  |  |
 | rust | codecontests-1371-f-raging-thunder-rust |  |  |  | ✅ |  | ✅ |  |  |
 | rust | codecontests-1379-f2-chess-strikes-back-hard-version-rust |  |  |  | ✅ |  | ✅ |  |  |
 | rust | codecontests-1392-i-kevin-and-grid-rust |  |  |  | ✅ |  | ✅ |  |  |
@@ -1750,7 +1744,6 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | rust | codenet-p01093-rust |  |  |  | ✅ |  | ✅ |  |  |
 | rust | codenet-p01094-rust |  |  |  | ✅ |  | ✅ |  |  |
 | rust | codenet-p01101-rust |  |  |  | ✅ |  | ✅ |  |  |
-| rust | codenet-p01109-rust |  |  |  | ✅ |  | ✅ |  |  |
 | scala | codecontests-1037-g-a-game-on-strings-scala |  |  |  | ✅ |  | ✅ |  |  |
 | scala | codecontests-1108-f-mst-unification-scala |  |  |  | ✅ |  | ✅ |  |  |
 | scala | codecontests-1129-d-isolation-scala |  |  |  | ✅ |  |  |  |  |
@@ -1788,6 +1781,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | scala | codecontests-1519-f-chests-and-keys-scala |  |  |  | ✅ |  | ✅ |  |  |
 | scala | codecontests-1534-g-a-new-beginning-scala |  |  |  | ✅ |  | ✅ |  |  |
 | scala | codecontests-1566-g-four-vertices-scala |  |  |  | ✅ |  | ✅ |  |  |
+| scala | codecontests-1572-c-paint-scala |  | ❌ |  | ✅ |  |  |  |  |
 | scala | codecontests-1575-c-cyclic-sum-scala |  |  |  | ✅ |  | ✅ |  |  |
 | scala | codecontests-1586-i-omkar-and-mosaic-scala |  |  |  | ✅ |  | ✅ |  |  |
 | scala | codecontests-578-d-lcs-again-scala |  |  |  | ✅ |  | ✅ |  |  |
@@ -1805,7 +1799,6 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | scala | mbpp-414-scala |  |  |  | ✅ |  | ✅ |  |  |
 | scala | mbpp-557-scala |  |  |  | ✅ |  | ✅ |  |  |
 | scala | mbpp-586-scala |  |  |  | ✅ |  | ✅ |  |  |
-| scala | mbpp-606-scala |  |  |  | ✅ |  | ✅ |  |  |
 | scala | mbpp-614-scala |  |  |  | ✅ |  | ✅ |  |  |
 | starlark | cf-1154f-starlark |  |  |  | ✅ |  |  |  |  |
 | starlark | cf-1371f-starlark |  |  |  | ✅ |  |  |  |  |
@@ -1838,6 +1831,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | starlark | codecontests-1582-f2-korney-korneevich-and-xor-hard-version-starlark |  |  |  |  |  | ✅ |  |  |
 | starlark | codecontests-204-d-little-elephant-and-retro-strings-starlark |  |  |  | ✅ |  | ✅ |  |  |
 | starlark | codecontests-21-c-stripe-2-starlark |  |  |  | ✅ |  | ✅ |  |  |
+| starlark | codecontests-216-b-forming-teams-starlark |  | ❌ |  | ✅ |  |  |  |  |
 | starlark | codecontests-23-b-party-starlark |  |  |  | ✅ |  | ✅ |  |  |
 | starlark | codecontests-306-c-white-black-and-white-again-starlark |  |  |  | ✅ |  | ✅ |  |  |
 | starlark | codecontests-317-d-game-with-powers-starlark |  |  |  | ✅ |  | ✅ |  |  |
@@ -1861,7 +1855,6 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | starlark | humaneval-35-starlark |  |  |  | ✅ |  | ✅ |  |  |
 | starlark | humaneval-43-starlark |  |  |  | ✅ |  | ✅ |  |  |
 | starlark | humaneval-52-starlark |  |  |  | ✅ |  | ✅ |  |  |
-| starlark | humaneval-82-starlark |  |  |  | ✅ |  | ✅ |  |  |
 | zig | codecontests-1010-e-store-zig |  |  |  | ✅ |  | ✅ |  |  |
 | zig | codecontests-1036-g-sources-and-sinks-zig |  |  |  | ✅ |  | ✅ |  |  |
 | zig | codecontests-1037-g-a-game-on-strings-zig |  |  |  | ✅ |  | ✅ |  |  |
