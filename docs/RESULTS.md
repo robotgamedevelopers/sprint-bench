@@ -28,7 +28,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Grok | 90 | 2 | 8 |
 | DeepSeek v4.0 Pro | 86 | 6 | 8 |
 | Luna 6.0 | 31 | 67 | 2 |
-| Muse Spark 1.3 | 21 | 0 | 79 |
+| Muse Spark 1.3 | 22 | 0 | 78 |
 | Terra 6.1 | 13 | 3 | 84 |
 | Sol 6.2 | 2 | 0 | 98 |
 | Haiku | 0 | 0 | 100 |
