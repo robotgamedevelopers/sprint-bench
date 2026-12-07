@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: mbpp-782-goose
+language: goose2
+corpus_language: goose
+revision: 1
+base: 8d8ee5cf49f384ec9497d5854a7a53d98ab818bd
+base_files_sha256: e7a53073da1842f21b9535113a852215493750f3f33a426d62de3205ef727efc
+cases_sha256: ee56888e44bae53c32d140aaec6dc586c72b5bce5f437dfeeb2670c6749c60ae
+owned: solution.goose
+licence: Apache-2.0 AND CC-BY-4.0
+notice: extra/reserve/corpus/goose2/mbpp-782-goose.base/NOTICE.md
+---
+tier: flash
+PATHS: solution.goose
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=goose2 source=mbpp/782 kind=spec-impl
+
 # odd length sum (Goose)
 
 ## The task
@@ -23,5 +43,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from evalplus/mbppplus `Mbpp/782` at `MBPP+ v0.2.0` (Apache-2.0 AND CC-BY-4.0, MBPP+ (EvalPlus), Copyright the EvalPlus Team (Jiawei Liu, Chunqiu Steven Xia, Yuyao Wang, Lingming Zhang), Apache-2.0; built on MBPP (Austin et al. 2021), Copyright Google LLC, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changed by EvalPlus and by sprint-corpus: recast as a language-neutral record with fresh referee cases.); see `NOTICE.md`.
-
-[Full card](../extra/pro/corpus/goose2/mbpp-782-goose.md) · [Starter files](../extra/pro/corpus/goose2/mbpp-782-goose.base/)

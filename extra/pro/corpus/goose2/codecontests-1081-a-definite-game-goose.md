@@ -9,7 +9,7 @@ base_files_sha256: ac10d8c7d012255aab6818536fb7afdf5702a2b2966471abf66146a334ffa
 cases_sha256: 639718227c48c43f92456334a3bfc39e53f1ca7ab96087e038359039b3ed69c1
 owned: main.goose
 licence: CC-BY-4.0
-notice: extra/flash/corpus/goose2/codecontests-1081-a-definite-game-goose.base/NOTICE.md
+notice: extra/pro/corpus/goose2/codecontests-1081-a-definite-game-goose.base/NOTICE.md
 ---
 tier: flash
 PATHS: main.goose

@@ -9,7 +9,7 @@ base_files_sha256: 1a46eda0eb0a0851225028beac60cc1be70cc333328ba2375d3eb9de2cbc6
 cases_sha256: 73bd164fccfd0d5b97772275606e636abc507b8ede335eee626663a82f59467e
 owned: Program.cs
 licence: CDLA-Permissive-2.0
-notice: extra/pro/corpus/csharp2/codenet-p01880-csharp.base/NOTICE.md
+notice: extra/reserve/corpus/csharp2/codenet-p01880-csharp.base/NOTICE.md
 ---
 tier: pro
 PATHS: Program.cs

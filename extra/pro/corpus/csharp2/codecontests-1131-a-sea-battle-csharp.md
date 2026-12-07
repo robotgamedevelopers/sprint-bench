@@ -9,7 +9,7 @@ base_files_sha256: e9a013e303990ec8ccbc884890bf4980a890fc34d68249fda966b9b1ddd14
 cases_sha256: 81c377383c8495432bd4d3def7833a8bc1f7b7bc7b044901b15dbd0cc92909a2
 owned: Program.cs
 licence: CC-BY-4.0
-notice: extra/flash/corpus/csharp2/codecontests-1131-a-sea-battle-csharp.base/NOTICE.md
+notice: extra/pro/corpus/csharp2/codecontests-1131-a-sea-battle-csharp.base/NOTICE.md
 ---
 tier: flash
 PATHS: Program.cs
