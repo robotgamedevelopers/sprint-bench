@@ -1,6 +1,6 @@
 # Results
 
-Successful and Failed count graded cards. Not Attempted counts selected cards without a recorded attempt. Medium effort unless otherwise specified.
+Successful and Failed count graded cards. Not Attempted counts selected cards without a recorded completed attempt. Medium effort unless otherwise specified.
 
 [Download results as csv](https://github.com/robotgamedevelopers/sprint-bench/raw/refs/heads/main/docs/RESULTS.csv)
 
@@ -11,7 +11,7 @@ Successful and Failed count graded cards. Not Attempted counts selected cards wi
 | inky flash | 1000 | 0 | 0 |
 | DeepSeek v4.1 Flash | 788 | 0 | 212 |
 | Hydrogen | 767 | 0 | 233 |
-| Grok | 28 | 0 | 844 |
+| Grok | 28 | 0 | 798 |
 | Spark | 27 | 2 | 969 |
 | DeepSeek v4.0 Pro | 0 | 0 | 1000 |
 | Haiku | 0 | 0 | 1000 |
@@ -31,7 +31,7 @@ Successful and Failed count graded cards. Not Attempted counts selected cards wi
 | Hydrogen | 100 | 0 | 0 |
 | DeepSeek v4.1 Flash | 90 | 0 | 10 |
 | Grok | 90 | 2 | 0 |
-| Terra | 8 | 3 | 89 |
+| Terra | 8 | 3 | 87 |
 | inky pro | 3 | 0 | 94 |
 | DeepSeek v4.0 Pro | 0 | 0 | 100 |
 | Haiku | 0 | 0 | 100 |
@@ -52,7 +52,7 @@ Successful and Failed count graded cards. Not Attempted counts selected cards wi
 | Neon | 20 | 0 | 0 |
 | Grok | 9 | 6 | 0 |
 | Sol 6.2 | 4 | 10 | 6 |
-| Terra | 3 | 9 | 8 |
+| Terra | 3 | 9 | 6 |
 | DeepSeek v4.0 Pro | 0 | 0 | 19 |
 | DeepSeek v4.1 Flash | 0 | 20 | 0 |
 | Haiku | 0 | 0 | 20 |
