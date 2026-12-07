@@ -361,7 +361,7 @@ No Frontier cards have been selected yet.
 | gdscript | humaneval-82-gdscript | ✅ | ✅ |  |  | ✅ |  |  |  |  |
 | gdscript | humaneval-89-gdscript | ✅ | ✅ |  |  | ✅ |  |  |  |  |
 | gdscript | mbpp-139-gdscript | ✅ | ✅ |  |  | ✅ |  |  |  |  |
-| gdscript | mbpp-264-gdscript | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+| gdscript | mbpp-264-gdscript | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  |
 | gdscript | mbpp-292-gdscript | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
 | gdscript | mbpp-293-gdscript | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
 | gdscript | mbpp-311-gdscript | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
@@ -617,7 +617,7 @@ No Frontier cards have been selected yet.
 | js | mbpp-103-js | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
 | js | mbpp-118-js | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | js | mbpp-132-js | ✅ |  |  | ✅ |  | ✅ |  |  |  |
-| js | mbpp-139-js | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+| js | mbpp-139-js | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  |
 | js | mbpp-170-js | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | js | mbpp-251-js | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
 | js | mbpp-259-js | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
@@ -911,7 +911,7 @@ No Frontier cards have been selected yet.
 | python | mbpp-283-python | ✅ | ✅ |  |  | ✅ |  |  |  |  |
 | python | mbpp-292-python | ✅ | ✅ |  |  | ✅ |  |  |  |  |
 | python | mbpp-308-python | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
-| python | mbpp-310-python | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |
+| python | mbpp-310-python | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |
 | python | mbpp-311-python | ✅ | ✅ |  | ✅ |  | ✅ |  |  |  |
 | python | mbpp-388-python | ✅ | ✅ |  | ✅ |  |  |  |  |  |
 | python | mbpp-420-python | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
@@ -979,7 +979,7 @@ No Frontier cards have been selected yet.
 | rust | humaneval-157-rust | ✅ |  |  |  |  | ✅ | ✅ |  |  |
 | rust | humaneval-158-rust | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
 | rust | humaneval-159-rust | ✅ | ✅ |  |  | ✅ |  |  |  |  |
-| rust | humaneval-35-rust | ✅ | ✅ |  |  |  | ✅ |  |  |  |
+| rust | humaneval-35-rust | ✅ | ✅ |  |  |  | ✅ | ✅ |  |  |
 | rust | humaneval-43-rust | ✅ |  |  |  |  |  |  |  |  |
 | rust | humaneval-52-rust | ✅ |  |  |  |  |  |  |  |  |
 | rust | humaneval-82-rust | ✅ |  |  |  |  | ✅ |  |  |  |

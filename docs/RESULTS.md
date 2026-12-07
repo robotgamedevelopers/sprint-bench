@@ -13,7 +13,7 @@ Failed includes card timeouts. Not Attempted includes every card without a recor
 | Hydrogen | 767 | 0 | 233 |
 | Grok | 456 | 0 | 544 |
 | Luna | 173 | 22 | 805 |
-| Spark | 69 | 2 | 929 |
+| Spark | 73 | 2 | 925 |
 | Terra | 63 | 1 | 936 |
 | Haiku | 0 | 0 | 1000 |
 | Sonnet | 0 | 0 | 1000 |
