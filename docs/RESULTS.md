@@ -31,7 +31,7 @@ Failed includes card timeouts. Not Attempted includes every card without a recor
 | Hydrogen | 100 | 0 | 0 |
 | DeepSeek v4.1 Flash | 90 | 0 | 10 |
 | Grok | 90 | 2 | 8 |
-| DeepSeek v4.0 Pro | 27 | 1 | 72 |
+| DeepSeek v4.0 Pro | 47 | 2 | 51 |
 | Terra | 11 | 5 | 84 |
 | Sol 6.2 | 1 | 0 | 99 |
 | Astra 6.2 | 0 | 0 | 100 |
@@ -50,7 +50,7 @@ Failed includes card timeouts. Not Attempted includes every card without a recor
 |---|---:|---:|---:|
 | Hydrogen | 20 | 0 | 0 |
 | Neon | 20 | 0 | 0 |
-| DeepSeek v4.0 Pro | 12 | 7 | 1 |
+| DeepSeek v4.0 Pro | 13 | 7 | 0 |
 | Grok | 9 | 6 | 5 |
 | Sol 6.2 | 6 | 12 | 2 |
 | Terra | 6 | 13 | 1 |
