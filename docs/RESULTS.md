@@ -32,6 +32,7 @@ Failed includes card timeouts. Not Attempted includes every card without a recor
 | DeepSeek v4.1 Flash | 90 | 0 | 10 |
 | Grok | 90 | 2 | 8 |
 | DeepSeek v4.0 Pro | 47 | 2 | 51 |
+| Spark | 14 | 0 | 86 |
 | Terra | 11 | 5 | 84 |
 | Sol 6.2 | 1 | 0 | 99 |
 | Astra 6.2 | 0 | 0 | 100 |
@@ -42,7 +43,6 @@ Failed includes card timeouts. Not Attempted includes every card without a recor
 | Neon | 0 | 0 | 100 |
 | Opus 5.5 | 0 | 0 | 100 |
 | Sonnet | 0 | 0 | 100 |
-| Spark | 0 | 0 | 100 |
 
 ## Heavy
 
