@@ -4,6 +4,8 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 
 ✅ Pass · ❌ Fail · Blank means no checked result.
 
+Hydrogen Flash batch 001 contains 145 submissions across 18 languages. The submitter reports 145 public-test passes. At intake, 129 exact revisions matched verified Inky v3.0.6 Flash passes. Held-out Hydrogen grades for this batch are pending.
+
 ## Flash
 
 | Language | Card | inky flash | inky flash v3.0.6 | DeepSeek | Luna | Hydrogen | Haiku |
