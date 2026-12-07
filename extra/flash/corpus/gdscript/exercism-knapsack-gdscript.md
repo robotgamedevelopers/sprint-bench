@@ -9,7 +9,7 @@ base_files_sha256: 47b3c07154cd849d41c5ac2e2ed7ad6e2684a7cd758dd97cc684c2b7b845b
 cases_sha256: c634a5680754b3f45ddb13dcd37c94eab3ba10f27616c4394f44db8a8b63f184
 owned: solution.gd
 licence: MIT
-notice: extra/reserve/corpus/gdscript/exercism-knapsack-gdscript.base/NOTICE.md
+notice: extra/flash/corpus/gdscript/exercism-knapsack-gdscript.base/NOTICE.md
 ---
 tier: flash
 PATHS: solution.gd

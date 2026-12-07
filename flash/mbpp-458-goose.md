@@ -1,23 +1,3 @@
----
-family: corpus
-slot: mbpp-458-goose
-language: goose2
-corpus_language: goose
-revision: 1
-base: d05941547dac6e129242fd2cfdef7d8cb38f9a93
-base_files_sha256: f3f48ddf5ef68b875cf07283d7f64aa3d7e72fde13c953934928e4a3b93dbd23
-cases_sha256: 1d96159278c4e443d4f76a98cdfebc153ec3219fa00e70375c06f8a71bb00212
-owned: solution.goose
-licence: Apache-2.0 AND CC-BY-4.0
-notice: extra/reserve/corpus/goose2/mbpp-458-goose.base/NOTICE.md
----
-tier: flash
-PATHS: solution.goose
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=goose2 source=mbpp/458 kind=spec-impl
-
 # rectangle area (Goose)
 
 ## The task
@@ -43,3 +23,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from evalplus/mbppplus `Mbpp/458` at `MBPP+ v0.2.0` (Apache-2.0 AND CC-BY-4.0, MBPP+ (EvalPlus), Copyright the EvalPlus Team (Jiawei Liu, Chunqiu Steven Xia, Yuyao Wang, Lingming Zhang), Apache-2.0; built on MBPP (Austin et al. 2021), Copyright Google LLC, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changed by EvalPlus and by sprint-corpus: recast as a language-neutral record with fresh referee cases.); see `NOTICE.md`.
+
+[Full card](../extra/flash/corpus/goose2/mbpp-458-goose.md) · [Starter files](../extra/flash/corpus/goose2/mbpp-458-goose.base/)

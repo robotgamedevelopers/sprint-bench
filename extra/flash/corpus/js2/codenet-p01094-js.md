@@ -9,7 +9,7 @@ base_files_sha256: 9157dea40b1167467d661c9dfa371aedcc02b769d85124432514276feff0c
 cases_sha256: a3cbda701c0d6b37b83e3b0637576756f7938f51624032f54dc8a24a873b5c0f
 owned: main.js
 licence: CDLA-Permissive-2.0
-notice: extra/pro/corpus/js2/codenet-p01094-js.base/NOTICE.md
+notice: extra/flash/corpus/js2/codenet-p01094-js.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.js

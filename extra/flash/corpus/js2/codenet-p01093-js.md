@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codenet-p01093-js
+language: js2
+corpus_language: js
+revision: 1
+base: 2a8759723d61fcf2b1f0a80d45c371e2fefbfcdb
+base_files_sha256: f00defc54a0cc64c41fde0ec13382cb793cc452cd15f021529b8c8b53330beb5
+cases_sha256: 9fd6d885082bea857ba569b8136edd1866e4b25596750e44b6115e45793ed13b
+owned: main.js
+licence: CDLA-Permissive-2.0
+notice: extra/flash/corpus/js2/codenet-p01093-js.base/NOTICE.md
+---
+tier: pro
+PATHS: main.js
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=js2 source=codenet/p01093 kind=spec-impl
+
 # Selection of Participants of an Experiment (JavaScript)
 
 ## The task
@@ -59,5 +79,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from IBM/Project_CodeNet `Project_CodeNet/problem_descriptions/p01093.html` at `Project_Code` (CDLA-Permissive-2.0, Project CodeNet 1.0.0, IBM Research (Puri et al., "CodeNet: A Large-Scale AI for Code Dataset for Learning a Diversity of Coding Tasks", arXiv:2105.12655, 2021), CDLA-Permissive-2.0, https://github.com/IBM/Project_CodeNet. Problem originally from AIZU Online Judge; solutions submitted to that judge by their authors.); see `NOTICE.md`.
-
-[Full card](../extra/pro/corpus/js2/codenet-p01093-js.md) · [Starter files](../extra/pro/corpus/js2/codenet-p01093-js.base/)

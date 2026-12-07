@@ -76,4 +76,4 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 
 Adapted from IBM/Project_CodeNet `Project_CodeNet/problem_descriptions/p01094.html` at `Project_Code` (CDLA-Permissive-2.0, Project CodeNet 1.0.0, IBM Research (Puri et al., "CodeNet: A Large-Scale AI for Code Dataset for Learning a Diversity of Coding Tasks", arXiv:2105.12655, 2021), CDLA-Permissive-2.0, https://github.com/IBM/Project_CodeNet. Problem originally from AIZU Online Judge; solutions submitted to that judge by their authors.); see `NOTICE.md`.
 
-[Full card](../extra/pro/corpus/js2/codenet-p01094-js.md) · [Starter files](../extra/pro/corpus/js2/codenet-p01094-js.base/)
+[Full card](../extra/flash/corpus/js2/codenet-p01094-js.md) · [Starter files](../extra/flash/corpus/js2/codenet-p01094-js.base/)

@@ -9,7 +9,7 @@ base_files_sha256: ed063d1889ae75e575466dd9cedd068482a0264bdec8c2688f66a819ab704
 cases_sha256: bdbb0a26bd48cd0d157ec56bb15a9fee41552e4404de4fe9d115053cf497e0d0
 owned: main.py
 licence: CC-BY-4.0
-notice: extra/pro/corpus/python2/codecontests-264-b-good-sequences-python.base/NOTICE.md
+notice: extra/flash/corpus/python2/codecontests-264-b-good-sequences-python.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.py

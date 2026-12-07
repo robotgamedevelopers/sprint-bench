@@ -1,23 +1,3 @@
----
-family: corpus
-slot: codenet-p01101-js
-language: js2
-corpus_language: js
-revision: 1
-base: d484ed147312bff0df2888441c43f0fee57e2d05
-base_files_sha256: 5eb6c7c428e7cc2d2c892c433acf37b2a02cab286e657faa4124749dd6b9f7d2
-cases_sha256: b4ccec7f8c012ae16af2808719d43562f77d089c16b37bd4c10b4e8b3160e178
-owned: main.js
-licence: CDLA-Permissive-2.0
-notice: extra/reserve/corpus/js2/codenet-p01101-js.base/NOTICE.md
----
-tier: pro
-PATHS: main.js
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=js2 source=codenet/p01101 kind=spec-impl
-
 # Taro's Shopping (JavaScript)
 
 ## The task
@@ -87,3 +67,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from IBM/Project_CodeNet `Project_CodeNet/problem_descriptions/p01101.html` at `Project_Code` (CDLA-Permissive-2.0, Project CodeNet 1.0.0, IBM Research (Puri et al., "CodeNet: A Large-Scale AI for Code Dataset for Learning a Diversity of Coding Tasks", arXiv:2105.12655, 2021), CDLA-Permissive-2.0, https://github.com/IBM/Project_CodeNet. Problem originally from AIZU Online Judge; solutions submitted to that judge by their authors.); see `NOTICE.md`.
+
+[Full card](../extra/flash/corpus/js2/codenet-p01101-js.md) · [Starter files](../extra/flash/corpus/js2/codenet-p01101-js.base/)

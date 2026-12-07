@@ -1,23 +1,3 @@
----
-family: corpus
-slot: humaneval-89-go
-language: go2
-corpus_language: go
-revision: 1
-base: dfd1b74c51fd794aa4800585301b88dba903d754
-base_files_sha256: 37bfe42624bffbb2ab56af2a277425ba87b6f9b324dc697a706226e4f3b22cf3
-cases_sha256: 3162a6c8e3025ec798a901d28faf2e9d4ba8b640b562c4671fad8c28b5d3db8a
-owned: task89.go
-licence: Apache-2.0 AND MIT
-notice: extra/reserve/corpus/go2/humaneval-89-go.base/NOTICE.md
----
-tier: flash
-PATHS: task89.go
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=go2 source=humaneval/89 kind=spec-impl
-
 # encrypt (Go)
 
 ## The task
@@ -52,3 +32,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from evalplus/humanevalplus `HumanEval/89` at `HumanEval+ v` (Apache-2.0 AND MIT, HumanEval+ (EvalPlus), Copyright the EvalPlus Team (Jiawei Liu, Chunqiu Steven Xia, Yuyao Wang, Lingming Zhang), Apache-2.0; built on HumanEval, Copyright (c) OpenAI, MIT. Changed by sprint-corpus: recast as a language-neutral record with fresh referee cases.); see `NOTICE.md`.
+
+[Full card](../extra/flash/corpus/go2/humaneval-89-go.md) · [Starter files](../extra/flash/corpus/go2/humaneval-89-go.base/)

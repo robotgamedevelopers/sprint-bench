@@ -9,7 +9,7 @@ base_files_sha256: f720d81d6bf1731498fe2484317cbfde59f925d7cd696186db1250eca3242
 cases_sha256: 7351f6864ddef07dc99b6e7f091a233a3a7652d1521136c7844833750f1f0401
 owned: task52.go
 licence: Apache-2.0 AND MIT
-notice: extra/reserve/corpus/go2/humaneval-52-go.base/NOTICE.md
+notice: extra/flash/corpus/go2/humaneval-52-go.base/NOTICE.md
 ---
 tier: flash
 PATHS: task52.go

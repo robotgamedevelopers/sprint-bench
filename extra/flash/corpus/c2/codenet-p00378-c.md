@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codenet-p00378-c
+language: c2
+corpus_language: c
+revision: 1
+base: 6f137f23d791e631d5b56c9d83cb10f643112244
+base_files_sha256: 0e3d5b9f444dd904408ec8e538b44037d4d956f49d232a934d1e1ff153c6e7ec
+cases_sha256: c7fb2d889327f8ca54dca12fcdc56bdf71d0a94b027fc3b3bca6fc4479cef4ef
+owned: main.c
+licence: CDLA-Permissive-2.0
+notice: extra/flash/corpus/c2/codenet-p00378-c.base/NOTICE.md
+---
+tier: pro
+PATHS: main.c
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=c2 source=codenet/p00378 kind=spec-impl
+
 # Heat Strokes (C)
 
 ## The task
@@ -62,5 +82,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from IBM/Project_CodeNet `Project_CodeNet/problem_descriptions/p00378.html` at `Project_Code` (CDLA-Permissive-2.0, Project CodeNet 1.0.0, IBM Research (Puri et al., "CodeNet: A Large-Scale AI for Code Dataset for Learning a Diversity of Coding Tasks", arXiv:2105.12655, 2021), CDLA-Permissive-2.0, https://github.com/IBM/Project_CodeNet. Problem originally from AIZU Online Judge; solutions submitted to that judge by their authors.); see `NOTICE.md`.
-
-[Full card](../extra/pro/corpus/c2/codenet-p00378-c.md) · [Starter files](../extra/pro/corpus/c2/codenet-p00378-c.base/)

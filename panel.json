@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-inky-v306-a60166b84749",
- "digest": "3399a51131a5054773dfd8175da1327261a171db5cc7bd0e5f84f596283a69c0",
- "version": "inky-v306-a60166b84749",
+ "panel": "sprint-bench-panel-inky-v306-a677e55e9f9b",
+ "digest": "61c3edef851e939e982aadaba37ad95f795a6128363f6b17d374f2035a1f5b40",
+ "version": "inky-v306-a677e55e9f9b",
  "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
  "cards": [
   {
@@ -1272,7 +1272,7 @@
    "base_files_sha256": "c6b345209cb3822998e1696f3079cbf61267aa01ce68853ff2bf0fc92ec260a0",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/c2/codenet-p00357-c",
@@ -1298,7 +1298,7 @@
    "base_files_sha256": "0e3d5b9f444dd904408ec8e538b44037d4d956f49d232a934d1e1ff153c6e7ec",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/c2/codenet-p00387-c",
@@ -1311,7 +1311,7 @@
    "base_files_sha256": "739d1201510ffc6f01d723e5d64761c44a38c0f2a510afe611e00eb8fbc0cc3a",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/c2/codenet-p00590-c",
@@ -5861,7 +5861,7 @@
    "base_files_sha256": "47b3c07154cd849d41c5ac2e2ed7ad6e2684a7cd758dd97cc684c2b7b845bb5e",
    "owned": "solution.gd",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/gdscript/humaneval-108-gdscript",
@@ -7577,7 +7577,7 @@
    "base_files_sha256": "f720d81d6bf1731498fe2484317cbfde59f925d7cd696186db1250eca3242e23",
    "owned": "task52.go",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/humaneval-73-go",
@@ -7590,7 +7590,7 @@
    "base_files_sha256": "1870d222760ba37baa12abe2af62259002aae11eaecfa747b070463dd4df9f6a",
    "owned": "task73.go",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/humaneval-82-go",
@@ -7616,7 +7616,7 @@
    "base_files_sha256": "37bfe42624bffbb2ab56af2a277425ba87b6f9b324dc697a706226e4f3b22cf3",
    "owned": "task89.go",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/mbpp-139-go",
@@ -9319,7 +9319,7 @@
    "base_files_sha256": "f3f48ddf5ef68b875cf07283d7f64aa3d7e72fde13c953934928e4a3b93dbd23",
    "owned": "solution.goose",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/goose2/mbpp-477-goose",
@@ -11854,7 +11854,7 @@
    "base_files_sha256": "cfa9a592f342096a0ff2e0ecb380b407d8869bfb6fd054039dcad3cf92bcb559",
    "owned": "main.js",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/js2/codenet-p01093-js",
@@ -11867,7 +11867,7 @@
    "base_files_sha256": "f00defc54a0cc64c41fde0ec13382cb793cc452cd15f021529b8c8b53330beb5",
    "owned": "main.js",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/js2/codenet-p01094-js",
@@ -11880,7 +11880,7 @@
    "base_files_sha256": "9157dea40b1167467d661c9dfa371aedcc02b769d85124432514276feff0ce31",
    "owned": "main.js",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/js2/codenet-p01101-js",
@@ -11893,7 +11893,7 @@
    "base_files_sha256": "5eb6c7c428e7cc2d2c892c433acf37b2a02cab286e657faa4124749dd6b9f7d2",
    "owned": "main.js",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/js2/codenet-p01109-js",
@@ -11906,7 +11906,7 @@
    "base_files_sha256": "821aaa0b89472b3823394a8caa78c53f60d40997996444334bc62365b8131903",
    "owned": "main.js",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/js2/codenet-p01880-js",
@@ -13648,7 +13648,7 @@
    "base_files_sha256": "ad2a20aaeecac6b13894a28118072868d24fd26e9ffbbdb28ca0a4bdda77199b",
    "owned": "Solution.kt",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/kotlin/humaneval-128-kotlin",
@@ -21201,7 +21201,7 @@
    "base_files_sha256": "ed063d1889ae75e575466dd9cedd068482a0264bdec8c2688f66a819ab704b09",
    "owned": "main.py",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/python2/codecontests-306-c-white-black-and-white-again-python",
@@ -30512,7 +30512,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-inky-v306-28076eb3116c",
-  "digest": "a192cca472303f13b69de89e1d979c99469f6a1e67a2cc0f4a3bc80abe3e1651"
+  "panel": "sprint-bench-panel-inky-v306-a60166b84749",
+  "digest": "3399a51131a5054773dfd8175da1327261a171db5cc7bd0e5f84f596283a69c0"
  }
 }

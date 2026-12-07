@@ -1,23 +1,3 @@
----
-family: corpus
-slot: humaneval-73-go
-language: go2
-corpus_language: go
-revision: 1
-base: e11f360f3b6d890b7c0b2c5a43ef957ba19289b1
-base_files_sha256: 1870d222760ba37baa12abe2af62259002aae11eaecfa747b070463dd4df9f6a
-cases_sha256: 27af384000b8f65711a0401c7df1652ebb356d92eddee13b5122c10dce72ffd3
-owned: task73.go
-licence: Apache-2.0 AND MIT
-notice: extra/reserve/corpus/go2/humaneval-73-go.base/NOTICE.md
----
-tier: flash
-PATHS: task73.go
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=go2 source=humaneval/73 kind=spec-impl
-
 # smallest change (Go)
 
 ## The task
@@ -51,3 +31,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from evalplus/humanevalplus `HumanEval/73` at `HumanEval+ v` (Apache-2.0 AND MIT, HumanEval+ (EvalPlus), Copyright the EvalPlus Team (Jiawei Liu, Chunqiu Steven Xia, Yuyao Wang, Lingming Zhang), Apache-2.0; built on HumanEval, Copyright (c) OpenAI, MIT. Changed by sprint-corpus: recast as a language-neutral record with fresh referee cases.); see `NOTICE.md`.
+
+[Full card](../extra/flash/corpus/go2/humaneval-73-go.md) · [Starter files](../extra/flash/corpus/go2/humaneval-73-go.base/)
