@@ -1,9 +1,3 @@
-# Results
-
-Each table tracks candidates for its current tier. See the [tier definitions and rules](../README.md). Models get the brief, starter files and public tests. We check each solution against both public and held-back tests.
-
-✅ Pass · ❌ Fail · Blank means no checked result.
-
 ## Flash
 
 | Language | Card | inky flash | DeepSeek | Luna | Hydrogen | Haiku |
