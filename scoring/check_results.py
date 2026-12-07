@@ -1,5 +1,6 @@
 """Verify the published summary against every selected card in RESULTS.csv."""
 import csv
+import json
 from collections import Counter
 from pathlib import Path
 
@@ -7,6 +8,11 @@ from pathlib import Path
 def verify(docs):
     tiers = ('Flash', 'Pro', 'Heavy', 'Frontier')
     aliases = {'M4': 'MiniMax M4'}
+    rosters = json.loads((docs.parent / 'scoring/tier-models.json').read_text())
+    if set(rosters) != {'Flash', 'Pro'} or any(
+        not names or len(names) != len(set(names)) for names in rosters.values()
+    ):
+        raise ValueError('Invalid tier model roster')
     counts = Counter()
     totals = Counter()
     cards = set()
@@ -29,6 +35,8 @@ def verify(docs):
                 mark = row[column]
                 if mark == '':
                     continue
+                if tier in rosters and model not in rosters[tier]:
+                    raise ValueError(f'Ineligible grade for {tier} / {model}')
                 if mark not in ('pass', 'fail') or model in graded:
                     raise ValueError(f'Invalid grade for {key} / {model}')
                 counts[tier, model, mark] += 1
@@ -50,7 +58,7 @@ def verify(docs):
         if key in seen or actual != expected or sum(actual) != totals[tier]:
             raise ValueError(f'{tier} / {model}: found {actual}, expected {expected}')
         seen.add(key)
-    if seen != {(tier, model) for tier in tiers for model in models}:
+    if seen != {(tier, model) for tier in tiers for model in rosters.get(tier, models)}:
         raise ValueError('Summary model rows differ from the CSV roster')
 
 

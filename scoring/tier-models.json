@@ -1,0 +1,27 @@
+{
+  "Flash": [
+    "inky",
+    "DeepSeek v4.1 Flash",
+    "Hydrogen",
+    "Grok",
+    "Spark",
+    "Haiku",
+    "Luna",
+    "Sonnet",
+    "Terra"
+  ],
+  "Pro": [
+    "Hydrogen",
+    "DeepSeek v4.1 Flash",
+    "Grok",
+    "DeepSeek v4.0 Pro",
+    "MiniMax M4",
+    "Spark",
+    "Terra",
+    "Sol 6.2",
+    "Haiku",
+    "inky",
+    "Luna",
+    "Sonnet"
+  ]
+}
