@@ -99,7 +99,7 @@ No Frontier cards have been selected yet.
 | lua | codecontests-1023-g-pisces-lua | ❌ |  |  |  |  |  |  | ✅ |  | ✅ |  |
 | lua | codecontests-1054-h-epic-convolution-lua | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | lua | codecontests-1119-f-niyaz-and-small-degrees-lua | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
-| lua | codecontests-1366-g-construct-the-string-lua | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
+| lua | codecontests-1366-g-construct-the-string-lua | ❌ |  | ✅ | ✅ |  |  |  | ✅ |  | ✅ |  |
 | lua | codecontests-1458-d-flip-and-reverse-lua | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | lua | codecontests-230-c-shifts-lua | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |
 | moo | codecontests-1037-g-a-game-on-strings-moo | ❌ |  | ✅ |  |  |  |  | ✅ |  | ✅ |  |

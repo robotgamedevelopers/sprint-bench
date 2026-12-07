@@ -76,7 +76,7 @@ Pro,lobster,codecontests-677-a-vanya-and-fence-lobster,fail,,pass,,,,,,fail,,pas
 Pro,lua,codecontests-1023-g-pisces-lua,fail,,,,,,,,,,pass,,,,pass,
 Pro,lua,codecontests-1054-h-epic-convolution-lua,fail,,pass,,,,,,,,pass,,,,pass,
 Pro,lua,codecontests-1119-f-niyaz-and-small-degrees-lua,fail,,pass,,,,,,,,pass,,,,pass,
-Pro,lua,codecontests-1366-g-construct-the-string-lua,fail,,pass,,,,,,,,pass,,,,pass,
+Pro,lua,codecontests-1366-g-construct-the-string-lua,fail,,pass,pass,,,,,,,pass,,,,pass,
 Pro,lua,codecontests-1458-d-flip-and-reverse-lua,fail,,pass,,,,,,,,pass,,,,pass,
 Pro,lua,codecontests-230-c-shifts-lua,fail,,pass,,,,,,,,pass,,,,pass,
 Pro,moo,codecontests-1037-g-a-game-on-strings-moo,fail,,pass,,,,,,,,pass,,,,pass,
