@@ -1,0 +1,1310 @@
+--- a/docs/RESULTS-CARDS.md
++++ b/docs/RESULTS-CARDS.md
+@@ -42,105 +42,105 @@
+ 
+ | Language | Card | inky | DeepSeek<br>v4.1 Flash | DeepSeek<br>v4.0 Pro | Sonnet | Luna | Terra | Sol<br>6.2 | Hydrogen | Grok | Spark | M4 | Haiku |
+ | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+-| c | codecontests-1054-g-new-road-network-c | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
++| c | codecontests-1054-g-new-road-network-c | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
+ | c | codecontests-1103-d-professional-layer-c | ❌ | ✅ |  |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
+-| c | codecontests-1142-d-foreigner-c | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
+-| c | codecontests-1202-f-you-are-given-some-letters-c | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ |  |  |
+-| c | codecontests-1451-a-subtract-or-divide-c | ❌ | ✅ | ✅ |  |  | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |
+-| cpp | bapc-2018-hamster-cpp | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
+-| cpp | bapc-2023-examstudyplanning-cpp | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
++| c | codecontests-1142-d-foreigner-c | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
++| c | codecontests-1202-f-you-are-given-some-letters-c | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  |  |  |
++| c | codecontests-1451-a-subtract-or-divide-c | ❌ | ✅ | ✅ |  |  | ✅ |  | ✅ | ✅ |  | ✅ |  |
++| cpp | bapc-2018-hamster-cpp | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
++| cpp | bapc-2023-examstudyplanning-cpp | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
+ | cpp | bapc-2023-lockingdoors-cpp | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
+ | cpp | bapc-2025-accidentalarithmetic-cpp | ❌ | ✅ | ✅ |  |  | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |
+-| cpp | codecontests-1136-d-nastya-is-buying-lunch-cpp | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ |  |  |
+-| cpp | codecontests-1237-d-balanced-playlist-cpp | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ |  |  |
+-| csharp | codecontests-1036-g-sources-and-sinks-csharp | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
+-| csharp | codecontests-1279-f-new-year-and-handle-change-csharp | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
+-| csharp | codecontests-1455-g-forbidden-value-csharp | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
+-| csharp | codecontests-1470-e-strange-permutation-csharp | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ |  |  |
+-| csharp | codecontests-1508-f-optimal-encoding-csharp | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ |  |  |
+-| gdscript | codecontests-1172-e-nauuo-and-odt-gdscript | ❌ |  | ❌ |  |  |  |  | ✅ | ✅ | ✅ |  |  |
+-| gdscript | codecontests-474-d-flowers-gdscript | ❌ | ✅ | ✅ |  |  | ✅ |  | ✅ | ✅ |  | ✅ |  |
+-| gdscript | codecontests-479-a-expression-gdscript | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
+-| gdscript | codecontests-799-a-carrot-cakes-gdscript | ❌ | ✅ |  |  |  |  |  | ✅ | ✅ | ❌ | ✅ |  |
+-| gdscript | codecontests-988-f-rain-and-umbrellas-gdscript | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
++| cpp | codecontests-1136-d-nastya-is-buying-lunch-cpp | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  |  |  |
++| cpp | codecontests-1237-d-balanced-playlist-cpp | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
++| csharp | codecontests-1036-g-sources-and-sinks-csharp | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
++| csharp | codecontests-1279-f-new-year-and-handle-change-csharp | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
++| csharp | codecontests-1455-g-forbidden-value-csharp | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
++| csharp | codecontests-1470-e-strange-permutation-csharp | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  |  |  |
++| csharp | codecontests-1508-f-optimal-encoding-csharp | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  |  |  |
++| gdscript | codecontests-1172-e-nauuo-and-odt-gdscript | ❌ |  | ❌ |  |  |  |  | ✅ | ✅ |  |  |  |
++| gdscript | codecontests-474-d-flowers-gdscript | ❌ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |  | ✅ |  |
++| gdscript | codecontests-479-a-expression-gdscript | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
++| gdscript | codecontests-799-a-carrot-cakes-gdscript | ❌ | ✅ |  |  |  |  |  | ✅ | ❌ |  | ✅ |  |
++| gdscript | codecontests-988-f-rain-and-umbrellas-gdscript | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  |  | ✅ |  |
+ | go | codecontests-1149-d-abandoning-roads-go | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
+ | go | codecontests-1313-e-concatenation-with-intersection-go | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
+ | go | codecontests-1371-f-raging-thunder-go | ❌ | ✅ | ✅ |  |  | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |
+-| goose | codecontests-1129-d-isolation-goose | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ |  |  |
+-| goose | codecontests-1137-e-train-car-selection-goose | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  |  |  |  |
+-| goose | codecontests-1197-f-coloring-game-goose | ❌ |  | ✅ |  |  |  |  | ✅ | ✅ | ✅ |  |  |
+-| goose | codecontests-1515-g-phoenix-and-odometers-goose | ❌ | ✅ |  |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
++| goose | codecontests-1129-d-isolation-goose | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  |  |  |
++| goose | codecontests-1137-e-train-car-selection-goose | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  |  | ✅ |  |
++| goose | codecontests-1197-f-coloring-game-goose | ❌ |  | ✅ |  |  |  |  | ✅ | ✅ |  |  |  |
++| goose | codecontests-1515-g-phoenix-and-odometers-goose | ❌ | ✅ |  |  |  |  |  | ✅ | ✅ |  | ✅ |  |
+ | goose | codecontests-1562-a-the-miracle-and-the-sleeper-goose | ❌ | ✅ | ✅ |  |  | ❌ |  | ✅ | ✅ | ✅ | ✅ |  |
+-| goose | mbpp-572-goose | ❌ | ✅ | ✅ |  |  | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |
+-| java | codecontests-199-b-special-olympics-java | ❌ |  | ✅ |  |  |  |  | ✅ | ✅ | ✅ |  |  |
+-| java | codecontests-216-b-forming-teams-java | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
+-| java | codecontests-358-d-dima-and-hares-java | ❌ | ✅ |  |  |  |  |  | ✅ | ✅ | ✅ |  |  |
++| goose | mbpp-572-goose | ❌ | ✅ | ✅ |  |  | ✅ |  | ✅ | ✅ |  | ✅ |  |
++| java | codecontests-199-b-special-olympics-java | ❌ |  | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
++| java | codecontests-216-b-forming-teams-java | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
++| java | codecontests-358-d-dima-and-hares-java | ❌ | ✅ |  |  |  |  |  | ✅ | ✅ |  |  |  |
+ | java | codecontests-382-b-number-busters-java | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
+ | java | codecontests-39-e-what-has-dirichlet-got-to-do-with-that-java | ❌ | ✅ |  |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
+-| java | codecontests-630-g-challenge-pennants-java | ❌ | ✅ | ✅ |  |  | ❌ |  | ✅ | ✅ | ✅ | ✅ |  |
+-| js | codecontests-1149-b-three-religions-js | ❌ | ✅ | ✅ |  |  |  | ✅ | ✅ | ✅ | ✅ |  |  |
+-| js | codecontests-1181-d-irrigation-js | ❌ | ✅ |  |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
+-| js | codecontests-1263-e-editor-js | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ |  |  |
++| java | codecontests-630-g-challenge-pennants-java | ❌ | ✅ | ✅ |  |  | ❌ |  | ✅ | ✅ |  | ✅ |  |
++| js | codecontests-1149-b-three-religions-js | ❌ | ✅ | ✅ |  |  |  | ✅ | ✅ | ✅ |  | ✅ |  |
++| js | codecontests-1181-d-irrigation-js | ❌ | ✅ |  |  |  |  |  | ✅ | ✅ |  | ✅ |  |
++| js | codecontests-1263-e-editor-js | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  |  |  |
+ | js | codecontests-1572-c-paint-js | ❌ | ✅ | ✅ |  |  | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |
+-| js | codecontests-865-d-buy-low-sell-high-js | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
+-| js | codenet-p00357-js | ❌ | ✅ | ✅ |  |  | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |
+-| kotlin | codecontests-1238-g-adilbek-and-the-watering-system-kotlin | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
+-| kotlin | codecontests-1353-f-decreasing-heights-kotlin | ❌ | ✅ |  |  |  |  |  | ✅ | ✅ | ✅ |  |  |
+-| kotlin | codecontests-1361-e-james-and-the-chase-kotlin | ❌ |  | ✅ |  |  |  |  | ✅ | ✅ | ✅ |  |  |
+-| kotlin | codecontests-1370-e-binary-subsequence-rotation-kotlin | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ |  |  |
++| js | codecontests-865-d-buy-low-sell-high-js | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
++| js | codenet-p00357-js | ❌ | ✅ | ✅ |  |  | ✅ |  | ✅ | ✅ |  | ✅ |  |
++| kotlin | codecontests-1238-g-adilbek-and-the-watering-system-kotlin | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
++| kotlin | codecontests-1353-f-decreasing-heights-kotlin | ❌ | ✅ |  |  |  |  |  | ✅ | ✅ |  |  |  |
++| kotlin | codecontests-1361-e-james-and-the-chase-kotlin | ❌ |  | ✅ |  |  |  |  | ✅ | ✅ |  |  |  |
++| kotlin | codecontests-1370-e-binary-subsequence-rotation-kotlin | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
+ | kotlin | humaneval-115-kotlin | ❌ | ✅ |  |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
+-| kotlin | humaneval-134-kotlin | ❌ | ✅ | ✅ |  |  | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |
++| kotlin | humaneval-134-kotlin | ❌ | ✅ | ✅ |  |  | ✅ |  | ✅ | ✅ |  | ✅ |  |
+ | lobster | codecontests-1010-e-store-lobster | ❌ | ✅ | ✅ |  |  | ❌ |  | ✅ | ✅ | ✅ | ✅ |  |
+-| lobster | codecontests-1019-e-raining-season-lobster | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  |  |  |  |
+-| lobster | codecontests-1366-f-jog-around-the-graph-lobster | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ |  |  |
++| lobster | codecontests-1019-e-raining-season-lobster | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  |  | ✅ |  |
++| lobster | codecontests-1366-f-jog-around-the-graph-lobster | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  |  |  |
+ | lobster | codecontests-1439-e-cheat-and-win-lobster | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
+-| lobster | codecontests-1517-g-starry-night-camping-lobster | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
+-| lobster | codecontests-677-a-vanya-and-fence-lobster | ❌ | ✅ | ✅ |  |  | ❌ |  | ✅ | ✅ | ✅ | ✅ |  |
+-| lua | codecontests-1023-g-pisces-lua | ❌ |  | ❌ |  |  |  |  | ✅ | ✅ | ✅ | ❌ |  |
+-| lua | codecontests-1054-h-epic-convolution-lua | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
+-| lua | codecontests-1119-f-niyaz-and-small-degrees-lua | ❌ | ✅ | ❌ |  |  |  |  | ✅ | ✅ | ✅ |  |  |
+-| lua | codecontests-1366-g-construct-the-string-lua | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ |  |  |
+-| lua | codecontests-1458-d-flip-and-reverse-lua | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
+-| lua | codecontests-230-c-shifts-lua | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ❌ |  |
+-| moo | codecontests-1037-g-a-game-on-strings-moo | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ |  |  |
+-| moo | codecontests-1081-h-palindromic-magic-moo | ❌ |  | ❌ |  |  |  |  | ✅ | ✅ | ✅ |  |  |
+-| moo | codecontests-1182-f-maximum-sine-moo | ❌ |  | ✅ |  |  | ✅ |  | ✅ | ✅ | ❌ | ✅ |  |
+-| moo | codecontests-1453-f-even-harder-moo | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
++| lobster | codecontests-1517-g-starry-night-camping-lobster | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
++| lobster | codecontests-677-a-vanya-and-fence-lobster | ❌ | ✅ | ✅ |  |  | ❌ |  | ✅ | ✅ |  | ✅ |  |
++| lua | codecontests-1023-g-pisces-lua | ❌ |  | ❌ |  |  |  |  | ✅ | ✅ |  | ❌ |  |
++| lua | codecontests-1054-h-epic-convolution-lua | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
++| lua | codecontests-1119-f-niyaz-and-small-degrees-lua | ❌ | ✅ | ❌ |  |  |  |  | ✅ | ✅ |  |  |  |
++| lua | codecontests-1366-g-construct-the-string-lua | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  |  |  |
++| lua | codecontests-1458-d-flip-and-reverse-lua | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
++| lua | codecontests-230-c-shifts-lua | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ❌ |  |
++| moo | codecontests-1037-g-a-game-on-strings-moo | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  |  |  |
++| moo | codecontests-1081-h-palindromic-magic-moo | ❌ |  | ❌ |  |  |  |  | ✅ | ✅ |  |  |  |
++| moo | codecontests-1182-f-maximum-sine-moo | ❌ |  | ✅ |  |  | ✅ |  | ✅ | ❌ |  | ✅ |  |
++| moo | codecontests-1453-f-even-harder-moo | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
+ | moo | codecontests-1519-f-chests-and-keys-moo | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
+-| odin | codecontests-1056-h-detect-robots-odin | ❌ | ✅ | ❌ |  |  |  |  | ✅ | ✅ | ✅ |  |  |
+-| odin | codecontests-1221-g-graph-and-numbers-odin | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ |  |  |
+-| odin | codecontests-1392-i-kevin-and-grid-odin | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
++| odin | codecontests-1056-h-detect-robots-odin | ❌ | ✅ | ❌ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
++| odin | codecontests-1221-g-graph-and-numbers-odin | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  |  |  |
++| odin | codecontests-1392-i-kevin-and-grid-odin | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
+ | odin | codecontests-1534-g-a-new-beginning-odin | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
+-| odin | codecontests-1566-g-four-vertices-odin | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ |  |  |
+-| odin | codecontests-1586-i-omkar-and-mosaic-odin | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
+-| python | codecontests-1582-f2-korney-korneevich-and-xor-hard-version-python | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
+-| python | codecontests-238-d-tape-programming-python | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ |  |  |
++| odin | codecontests-1566-g-four-vertices-odin | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  |  |  |
++| odin | codecontests-1586-i-omkar-and-mosaic-odin | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
++| python | codecontests-1582-f2-korney-korneevich-and-xor-hard-version-python | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
++| python | codecontests-238-d-tape-programming-python | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  |  |  |
+ | python | codecontests-429-d-tricky-function-python | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
+-| python | codecontests-712-d-memory-and-scores-python | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ |  |  |
+-| python | codecontests-794-e-choosing-carrot-python | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
++| python | codecontests-712-d-memory-and-scores-python | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  |  |  |
++| python | codecontests-794-e-choosing-carrot-python | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
+ | python | codecontests-859-g-circle-of-numbers-python | ❌ | ✅ | ✅ |  |  | ❌ |  | ✅ | ✅ | ✅ | ✅ |  |
+-| rust | codecontests-1208-h-red-blue-tree-rust | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ |  |  |
+-| rust | codecontests-1307-f-cow-and-vacation-rust | ❌ |  |  |  |  |  |  | ✅ | ✅ | ✅ | ❌ |  |
++| rust | codecontests-1208-h-red-blue-tree-rust | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  |  |  |
++| rust | codecontests-1307-f-cow-and-vacation-rust | ❌ |  |  |  |  |  |  | ✅ | ✅ |  | ❌ |  |
+ | rust | codecontests-1326-f2-wise-men-hard-version-rust | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
+-| rust | codecontests-1379-f2-chess-strikes-back-hard-version-rust | ❌ | ✅ |  |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
+-| rust | codecontests-1464-f-my-beautiful-madness-rust | ❌ | ✅ | ❌ |  |  |  |  | ✅ | ✅ | ✅ | ❌ |  |
+-| scala | codecontests-1210-g-mateusz-and-escape-room-scala | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
+-| scala | codecontests-1334-g-substring-search-scala | ❌ |  | ✅ |  |  |  |  | ✅ | ✅ | ✅ |  |  |
++| rust | codecontests-1379-f2-chess-strikes-back-hard-version-rust | ❌ | ✅ |  |  |  |  |  | ✅ | ✅ |  | ✅ |  |
++| rust | codecontests-1464-f-my-beautiful-madness-rust | ❌ | ✅ | ❌ |  |  |  |  | ✅ | ✅ |  | ❌ |  |
++| scala | codecontests-1210-g-mateusz-and-escape-room-scala | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
++| scala | codecontests-1334-g-substring-search-scala | ❌ |  | ✅ |  |  |  |  | ✅ | ✅ |  |  |  |
+ | scala | codecontests-1455-f-string-and-operations-scala | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  |  |  |  |
+-| scala | codecontests-1491-h-yuezheng-ling-and-dynamic-tree-scala | ❌ | ✅ | ✅ |  |  |  | ✅ | ✅ | ✅ |  | ✅ |  |
+-| scala | codecontests-1513-e-cost-equilibrium-scala | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ |  |  |
+-| scala | codecontests-578-d-lcs-again-scala | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
++| scala | codecontests-1491-h-yuezheng-ling-and-dynamic-tree-scala | ❌ | ✅ | ✅ |  |  |  | ✅ | ✅ |  |  | ✅ |  |
++| scala | codecontests-1513-e-cost-equilibrium-scala | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  |  |  |
++| scala | codecontests-578-d-lcs-again-scala | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
+ | starlark | codecontests-1096-f-inversion-expectation-starlark | ❌ | ✅ |  |  |  | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |
+-| starlark | codecontests-1538-f-interesting-function-starlark | ❌ | ✅ |  |  |  |  |  | ✅ | ✅ | ✅ |  |  |
++| starlark | codecontests-1538-f-interesting-function-starlark | ❌ | ✅ |  |  |  |  |  | ✅ | ✅ |  | ✅ |  |
+ | starlark | codecontests-1552-f-telepanting-starlark | ❌ | ✅ |  |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
+-| starlark | codecontests-1575-l-longest-array-deconstruction-starlark | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ |  |  |
+-| starlark | codecontests-23-b-party-starlark | ❌ | ✅ |  |  |  | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |
+-| starlark | codecontests-813-d-two-melodies-starlark | ❌ | ✅ |  |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
+-| zig | codecontests-1237-e-balanced-binary-search-trees-zig | ❌ |  | ✅ |  |  |  |  | ✅ | ✅ | ✅ |  |  |
+-| zig | codecontests-1425-c-captain-of-knights-zig | ❌ | ✅ | ✅ |  |  | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |
+-| zig | codecontests-1433-g-reducing-delivery-cost-zig | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ |  |  |
++| starlark | codecontests-1575-l-longest-array-deconstruction-starlark | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  |  |  |
++| starlark | codecontests-23-b-party-starlark | ❌ | ✅ |  |  |  | ✅ |  | ✅ | ✅ |  | ✅ |  |
++| starlark | codecontests-813-d-two-melodies-starlark | ❌ | ✅ |  |  |  |  |  | ✅ | ✅ |  | ✅ |  |
++| zig | codecontests-1237-e-balanced-binary-search-trees-zig | ❌ |  | ✅ |  |  |  |  | ✅ | ✅ |  |  |  |
++| zig | codecontests-1425-c-captain-of-knights-zig | ❌ | ✅ | ✅ |  |  | ✅ |  | ✅ | ✅ |  | ✅ |  |
++| zig | codecontests-1433-g-reducing-delivery-cost-zig | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
+ | zig | codecontests-1525-e-assimilation-iv-zig | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  |  | ✅ |  |
+-| zig | codecontests-191-d-metro-scheme-zig | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
++| zig | codecontests-191-d-metro-scheme-zig | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
+ | zig | codecontests-407-d-largest-submatrix-3-zig | ❌ | ✅ |  |  |  |  |  | ✅ | ✅ | ✅ | ✅ |  |
+ 
+ # Flash
+@@ -183,7 +183,7 @@
+ | c | codecontests-681-a-a-good-contest-c | ✅ |  |  |  |  |  |  |  |  |
+ | c | codecontests-686-a-free-ice-cream-c | ✅ |  |  | ✅ |  |  |  |  |  |
+ | c | codecontests-735-a-ostap-and-grasshopper-c | ✅ |  |  | ✅ |  | ✅ | ✅ |  | ✅ |
+-| c | codecontests-876-a-trip-for-meal-c | ✅ |  |  |  |  |  |  |  |  |
++| c | codecontests-876-a-trip-for-meal-c | ✅ |  |  | ❌ |  |  |  |  |  |
+ | c | codecontests-879-a-borya-s-diagnosis-c | ✅ |  |  |  |  |  |  |  |  |
+ | c | codenet-p00018-c | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | c | codenet-p00357-c | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+@@ -194,19 +194,19 @@
+ | c | codenet-p00603-c | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | c | codenet-p00637-c | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | c | codenet-p00740-c | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+-| c | codenet-p00753-c | ✅ | ✅ |  |  | ✅ |  |  |  |  |
++| c | codenet-p00753-c | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | c | codenet-p00754-c | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | c | codenet-p00836-c | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+ | c | codenet-p01093-c | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+ | c | codenet-p01094-c | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+ | c | codenet-p01101-c | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+ | c | codenet-p01109-c | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+-| c | codenet-p01880-c | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+-| c | codenet-p02004-c | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+-| c | codenet-p02260-c | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+-| c | ex-baffling-birthdays-c | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+-| c | ex-binary-search-c | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+-| c | ex-binary-search-tree-c | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
++| c | codenet-p01880-c | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
++| c | codenet-p02004-c | ✅ | ✅ |  | ❌ | ✅ | ✅ |  |  |  |
++| c | codenet-p02260-c | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
++| c | ex-baffling-birthdays-c | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
++| c | ex-binary-search-c | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
++| c | ex-binary-search-tree-c | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+ | c | ex-custom-set-c | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | c | ex-parallel-letter-frequency-c | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | c | ex-queen-attack-c | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+@@ -228,7 +228,7 @@
+ | cpp | codecontests-1057-b-ddos-cpp | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+ | cpp | codecontests-1101-e-polycarp-s-new-job-cpp | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+ | cpp | codecontests-1107-b-digital-root-cpp | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+-| cpp | codecontests-1118-b-tanya-and-candies-cpp | ✅ | ✅ |  |  | ✅ |  |  |  |  |
++| cpp | codecontests-1118-b-tanya-and-candies-cpp | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+ | cpp | codecontests-1131-a-sea-battle-cpp | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | cpp | codecontests-1165-e-two-arrays-and-sum-of-functions-cpp | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | cpp | codecontests-1216-d-swords-cpp | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+@@ -246,7 +246,7 @@
+ | cpp | codecontests-1458-a-row-gcd-cpp | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | cpp | codecontests-1462-e1-close-tuples-easy-version-cpp | ✅ | ✅ |  |  | ✅ |  | ✅ |  |  |
+ | cpp | codecontests-1463-a-dungeon-cpp | ✅ | ✅ |  |  |  | ✅ | ✅ |  |  |
+-| cpp | codecontests-1475-a-odd-divisor-cpp | ✅ | ✅ |  |  | ✅ |  |  |  |  |
++| cpp | codecontests-1475-a-odd-divisor-cpp | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | cpp | codecontests-1490-a-dense-array-cpp | ✅ | ✅ |  |  |  |  |  |  |  |
+ | cpp | codecontests-1525-a-potion-making-cpp | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | cpp | codecontests-1526-c2-potions-hard-version-cpp | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+@@ -275,11 +275,11 @@
+ | cpp | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-cpp | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | cpp | humaneval-159-cpp | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | cpp | reliable-packet-header-cpp | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+-| csharp | codecontests-10-a-power-consumption-calculation-csharp | ✅ |  |  | ✅ |  |  |  |  |  |
++| csharp | codecontests-10-a-power-consumption-calculation-csharp | ✅ |  |  | ✅ |  | ✅ |  |  |  |
+ | csharp | codecontests-1028-a-find-square-csharp | ✅ |  |  | ✅ |  |  |  |  |  |
+ | csharp | codecontests-1054-a-elevator-or-stairs-csharp | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  |  |
+ | csharp | codecontests-1091-a-new-year-and-the-christmas-ornament-csharp | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+-| csharp | codecontests-1114-a-got-any-grapes-csharp | ✅ |  |  |  |  | ✅ |  |  |  |
++| csharp | codecontests-1114-a-got-any-grapes-csharp | ✅ |  |  | ✅ |  | ✅ |  |  |  |
+ | csharp | codecontests-1131-a-sea-battle-csharp | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | csharp | codecontests-1167-a-telephone-number-csharp | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | csharp | codecontests-1263-e-editor-csharp | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+@@ -297,7 +297,7 @@
+ | csharp | codecontests-168-a-wizards-and-demonstration-csharp | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | csharp | codecontests-194-a-exams-csharp | ✅ |  |  |  |  | ✅ |  |  |  |
+ | csharp | codecontests-365-a-good-number-csharp | ✅ |  |  | ✅ |  |  |  |  |  |
+-| csharp | codecontests-381-a-sereja-and-dima-csharp | ✅ |  |  |  |  | ✅ |  |  |  |
++| csharp | codecontests-381-a-sereja-and-dima-csharp | ✅ |  |  | ✅ |  | ✅ |  |  |  |
+ | csharp | codecontests-386-a-second-price-auction-csharp | ✅ |  |  |  |  |  |  |  |  |
+ | csharp | codecontests-4-a-watermelon-csharp | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | csharp | codecontests-448-d-multiplication-table-csharp | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+@@ -311,7 +311,7 @@
+ | csharp | codecontests-735-a-ostap-and-grasshopper-csharp | ✅ |  |  | ✅ |  | ✅ |  |  |  |
+ | csharp | codecontests-789-a-anastasia-and-pebbles-csharp | ✅ |  |  | ❌ |  |  |  |  |  |
+ | csharp | codecontests-799-a-carrot-cakes-csharp | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+-| csharp | codecontests-876-a-trip-for-meal-csharp | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
++| csharp | codecontests-876-a-trip-for-meal-csharp | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+ | csharp | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-csharp | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | csharp | codenet-p00018-csharp | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | csharp | codenet-p00357-csharp | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+@@ -325,8 +325,8 @@
+ | csharp | codenet-p01093-csharp | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+ | csharp | codenet-p01094-csharp | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+ | csharp | codenet-p01101-csharp | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+-| csharp | codenet-p01109-csharp | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+-| csharp | codenet-p01880-csharp | ✅ | ✅ |  |  | ✅ |  |  |  |  |
++| csharp | codenet-p01109-csharp | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
++| csharp | codenet-p01880-csharp | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+ | csharp | humaneval-115-csharp | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | csharp | humaneval-117-csharp | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | csharp | humaneval-26-csharp | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+@@ -349,7 +349,7 @@
+ | gdscript | humaneval-126-gdscript | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | gdscript | humaneval-131-gdscript | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | gdscript | humaneval-132-gdscript | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+-| gdscript | humaneval-134-gdscript | ✅ | ✅ |  |  | ✅ |  |  |  |  |
++| gdscript | humaneval-134-gdscript | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | gdscript | humaneval-140-gdscript | ✅ |  |  |  |  |  |  |  |  |
+ | gdscript | humaneval-157-gdscript | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | gdscript | humaneval-18-gdscript | ✅ |  |  |  |  |  |  |  |  |
+@@ -361,11 +361,11 @@
+ | gdscript | humaneval-82-gdscript | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | gdscript | humaneval-89-gdscript | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | gdscript | mbpp-139-gdscript | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+-| gdscript | mbpp-264-gdscript | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
++| gdscript | mbpp-264-gdscript | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+ | gdscript | mbpp-292-gdscript | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | gdscript | mbpp-293-gdscript | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+-| gdscript | mbpp-311-gdscript | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+-| gdscript | mbpp-388-gdscript | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
++| gdscript | mbpp-311-gdscript | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
++| gdscript | mbpp-388-gdscript | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+ | gdscript | mbpp-414-gdscript | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | gdscript | mbpp-420-gdscript | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | gdscript | mbpp-432-gdscript | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+@@ -377,7 +377,7 @@
+ | gdscript | mbpp-572-gdscript | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | gdscript | mbpp-586-gdscript | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |
+ | gdscript | mbpp-606-gdscript | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+-| gdscript | mbpp-614-gdscript | ✅ | ✅ |  |  | ✅ |  |  |  |  |
++| gdscript | mbpp-614-gdscript | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | gdscript | mbpp-623-gdscript | ✅ |  |  |  | ✅ |  |  |  |  |
+ | gdscript | mbpp-644-gdscript | ✅ |  |  |  | ✅ | ✅ |  |  |  |
+ | gdscript | mbpp-71-gdscript | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+@@ -409,12 +409,12 @@
+ | go | codenet-p00754-go | ✅ | ✅ |  |  | ✅ |  |  |  | ✅ |
+ | go | codenet-p01093-go | ✅ | ✅ |  | ✅ | ✅ |  |  |  | ✅ |
+ | go | codenet-p01101-go | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  | ✅ |
+-| go | codenet-p01109-go | ✅ | ✅ |  |  | ✅ |  |  |  | ✅ |
+-| go | codenet-p01946-go | ✅ | ✅ |  |  | ✅ |  |  |  | ✅ |
+-| go | codenet-p02260-go | ✅ | ✅ |  |  | ✅ | ✅ |  |  | ✅ |
+-| go | ex-baffling-birthdays-go | ✅ | ✅ |  |  | ✅ |  |  |  | ✅ |
+-| go | ex-basics-monitor-rush-go | ✅ | ✅ |  |  | ✅ | ✅ |  |  | ✅ |
+-| go | ex-binary-search-go | ✅ |  |  |  |  | ✅ |  |  | ✅ |
++| go | codenet-p01109-go | ✅ | ✅ |  | ✅ | ✅ |  |  |  | ✅ |
++| go | codenet-p01946-go | ✅ | ✅ |  | ❌ | ✅ |  |  |  | ✅ |
++| go | codenet-p02260-go | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  | ✅ |
++| go | ex-baffling-birthdays-go | ✅ | ✅ |  | ✅ | ✅ |  |  |  | ✅ |
++| go | ex-basics-monitor-rush-go | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  | ✅ |
++| go | ex-binary-search-go | ✅ |  |  | ✅ |  | ✅ |  |  | ✅ |
+ | go | ex-binary-search-tree-go | ✅ | ✅ |  |  |  |  |  |  | ✅ |
+ | go | ex-custom-set-go | ✅ | ✅ |  |  | ✅ |  |  |  | ✅ |
+ | go | ex-ledger-go | ✅ | ✅ |  |  | ✅ | ✅ |  |  | ✅ |
+@@ -437,8 +437,8 @@
+ | go | mbpp-264-go | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | go | mbpp-292-go | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | go | mbpp-293-go | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+-| go | mbpp-311-go | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+-| go | mbpp-388-go | ✅ | ✅ |  |  | ✅ |  |  |  |  |
++| go | mbpp-311-go | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
++| go | mbpp-388-go | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+ | go | mbpp-414-go | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | go | mbpp-432-go | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | go | mbpp-439-go | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+@@ -463,7 +463,7 @@
+ | goose | codecontests-1054-a-elevator-or-stairs-goose | ✅ |  |  | ✅ |  | ✅ |  |  |  |
+ | goose | codecontests-1081-a-definite-game-goose | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  |
+ | goose | codecontests-1091-a-new-year-and-the-christmas-ornament-goose | ✅ | ✅ |  | ❌ | ✅ |  |  |  |  |
+-| goose | codecontests-1114-a-got-any-grapes-goose | ✅ | ✅ |  |  | ✅ |  |  |  |  |
++| goose | codecontests-1114-a-got-any-grapes-goose | ✅ | ✅ |  | ❌ | ✅ |  |  |  |  |
+ | goose | codecontests-1328-a-divisibility-problem-goose | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | goose | codecontests-1459-b-move-and-turn-goose | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | goose | codecontests-1475-a-odd-divisor-goose | ✅ |  |  |  |  |  |  |  |  |
+@@ -493,8 +493,8 @@
+ | goose | mbpp-139-goose | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  |
+ | goose | mbpp-264-goose | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | goose | mbpp-292-goose | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+-| goose | mbpp-311-goose | ✅ | ✅ |  |  |  | ✅ |  |  |  |
+-| goose | mbpp-388-goose | ✅ | ✅ |  |  |  |  |  |  |  |
++| goose | mbpp-311-goose | ✅ | ✅ |  | ✅ |  | ✅ |  |  |  |
++| goose | mbpp-388-goose | ✅ | ✅ |  | ✅ |  |  |  |  |  |
+ | goose | mbpp-414-goose | ✅ |  |  |  |  | ✅ |  |  |  |
+ | goose | mbpp-420-goose | ✅ |  |  |  |  |  |  |  |  |
+ | goose | mbpp-432-goose | ✅ |  |  |  |  | ✅ |  |  |  |
+@@ -532,12 +532,12 @@
+ | java | codecontests-266-a-stones-on-the-table-java | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+ | java | codecontests-287-a-iq-test-java | ✅ | ✅ |  | ❌ | ✅ | ✅ |  |  |  |
+ | java | codecontests-296-b-yaroslav-and-two-strings-java | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+-| java | codecontests-320-b-ping-pong-easy-version-java | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
++| java | codecontests-320-b-ping-pong-easy-version-java | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+ | java | codecontests-332-a-down-the-hatch-java | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+ | java | codecontests-337-a-puzzles-java | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+ | java | codecontests-365-a-good-number-java | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+-| java | codecontests-374-d-inna-and-sequence-java | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+-| java | codecontests-381-a-sereja-and-dima-java | ✅ | ✅ |  |  |  | ✅ |  |  |  |
++| java | codecontests-374-d-inna-and-sequence-java | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
++| java | codecontests-381-a-sereja-and-dima-java | ✅ | ✅ |  | ✅ |  | ✅ |  |  |  |
+ | java | codecontests-398-d-instant-messanger-java | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | java | codecontests-465-a-inc-arg-java | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | java | codecontests-474-c-captain-marmot-java | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+@@ -597,9 +597,9 @@
+ | js | codenet-p01094-js | ✅ | ✅ |  | ❌ | ✅ |  |  |  |  |
+ | js | codenet-p01101-js | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+ | js | codenet-p01109-js | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+-| js | codenet-p01880-js | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+-| js | codenet-p02004-js | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+-| js | codenet-p02260-js | ✅ | ✅ |  |  | ✅ |  |  |  |  |
++| js | codenet-p01880-js | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
++| js | codenet-p02004-js | ✅ | ✅ |  | ❌ | ✅ |  |  |  |  |
++| js | codenet-p02260-js | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+ | js | ex-basics-monitor-rush-js | ✅ |  |  |  |  |  |  |  |  |
+ | js | ex-majority-element-js | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | js | ex-rate-limiter-js | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+@@ -618,14 +618,14 @@
+ | js | mbpp-118-js | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+ | js | mbpp-132-js | ✅ |  |  | ✅ |  | ✅ |  |  |  |
+ | js | mbpp-139-js | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+-| js | mbpp-170-js | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+-| js | mbpp-251-js | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+-| js | mbpp-259-js | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
++| js | mbpp-170-js | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
++| js | mbpp-251-js | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
++| js | mbpp-259-js | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+ | js | mbpp-264-js | ✅ |  |  |  | ✅ |  |  |  |  |
+ | js | mbpp-283-js | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | js | mbpp-293-js | ✅ |  |  |  |  |  |  |  |  |
+ | js | mbpp-308-js | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+-| js | mbpp-310-js | ✅ |  |  |  |  |  |  |  |  |
++| js | mbpp-310-js | ✅ |  |  | ✅ |  |  |  |  |  |
+ | js | mbpp-311-js | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | js | mbpp-414-js | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | js | mbpp-420-js | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+@@ -656,14 +656,14 @@
+ | kotlin | codecontests-610-a-pasha-and-stick-kotlin | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | kotlin | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-kotlin | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | kotlin | humaneval-108-kotlin | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+-| kotlin | humaneval-117-kotlin | ✅ | ✅ |  |  | ✅ |  |  |  |  |
++| kotlin | humaneval-117-kotlin | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | kotlin | humaneval-126-kotlin | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | kotlin | humaneval-128-kotlin | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | kotlin | humaneval-131-kotlin | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | kotlin | humaneval-14-kotlin | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | kotlin | humaneval-140-kotlin | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | kotlin | humaneval-155-kotlin | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+-| kotlin | humaneval-157-kotlin | ✅ | ✅ |  |  | ✅ |  |  |  |  |
++| kotlin | humaneval-157-kotlin | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | kotlin | humaneval-158-kotlin | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | kotlin | humaneval-162-kotlin | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | kotlin | humaneval-26-kotlin | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+@@ -675,16 +675,16 @@
+ | kotlin | mbpp-118-kotlin | ✅ | ✅ |  | ✅ |  |  |  |  |  |
+ | kotlin | mbpp-132-kotlin | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+ | kotlin | mbpp-139-kotlin | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+-| kotlin | mbpp-251-kotlin | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+-| kotlin | mbpp-259-kotlin | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
++| kotlin | mbpp-251-kotlin | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
++| kotlin | mbpp-259-kotlin | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+ | kotlin | mbpp-292-kotlin | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | kotlin | mbpp-293-kotlin | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | kotlin | mbpp-308-kotlin | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+-| kotlin | mbpp-388-kotlin | ✅ |  |  |  | ✅ |  |  |  |  |
++| kotlin | mbpp-388-kotlin | ✅ |  |  | ✅ | ✅ |  |  |  |  |
+ | kotlin | mbpp-414-kotlin | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |
+ | kotlin | mbpp-420-kotlin | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |
+ | kotlin | mbpp-439-kotlin | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+-| kotlin | mbpp-454-kotlin | ✅ | ✅ |  |  | ✅ |  |  |  |  |
++| kotlin | mbpp-454-kotlin | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | kotlin | mbpp-458-kotlin | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | kotlin | mbpp-477-kotlin | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | kotlin | mbpp-557-kotlin | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+@@ -705,7 +705,7 @@
+ | kotlin | port-reliable-sequence-buffer | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | lobster | codecontests-1091-a-new-year-and-the-christmas-ornament-lobster | ✅ | ✅ |  | ❌ | ✅ | ✅ | ✅ |  |  |
+ | lobster | codecontests-1114-a-got-any-grapes-lobster | ✅ | ✅ |  | ❌ | ✅ |  |  |  |  |
+-| lobster | codecontests-112-a-petya-and-strings-lobster | ✅ | ✅ |  | ❌ | ✅ |  |  |  |  |
++| lobster | codecontests-112-a-petya-and-strings-lobster | ✅ | ✅ |  | ❌ | ✅ | ✅ |  |  |  |
+ | lobster | codecontests-1167-a-telephone-number-lobster | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | lobster | codecontests-1271-a-suits-lobster | ✅ |  |  |  |  |  |  |  |  |
+ | lobster | codecontests-1328-a-divisibility-problem-lobster | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+@@ -726,15 +726,15 @@
+ | lua | codecontests-1047-b-cover-points-lua | ✅ |  |  | ✅ |  |  |  |  |  |
+ | lua | codecontests-1081-a-definite-game-lua | ✅ |  |  | ✅ |  |  |  |  |  |
+ | lua | codecontests-1091-a-new-year-and-the-christmas-ornament-lua | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  |  |
+-| lua | codecontests-1114-a-got-any-grapes-lua | ✅ | ✅ |  |  | ✅ |  | ✅ |  |  |
+-| lua | codecontests-112-a-petya-and-strings-lua | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
++| lua | codecontests-1114-a-got-any-grapes-lua | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  |  |
++| lua | codecontests-112-a-petya-and-strings-lua | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+ | lua | codecontests-1167-a-telephone-number-lua | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | lua | codecontests-1236-a-stones-lua | ✅ |  |  |  |  |  |  |  |  |
+ | lua | codecontests-1263-e-editor-lua | ✅ | ✅ |  |  |  |  |  |  |  |
+ | lua | codecontests-1271-a-suits-lua | ✅ |  |  |  |  | ✅ |  |  |  |
+ | lua | codecontests-1300-a-non-zero-lua | ✅ |  |  | ✅ |  |  |  |  |  |
+ | lua | codecontests-1328-a-divisibility-problem-lua | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+-| lua | codecontests-1392-a-omkar-and-password-lua | ✅ | ✅ |  |  | ✅ |  |  |  |  |
++| lua | codecontests-1392-a-omkar-and-password-lua | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | lua | codecontests-145-a-lucky-conversion-lua | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | lua | codecontests-1475-a-odd-divisor-lua | ✅ |  |  |  |  |  |  |  |  |
+ | lua | codecontests-1490-a-dense-array-lua | ✅ |  |  |  |  |  |  |  |  |
+@@ -748,11 +748,11 @@
+ | lua | codecontests-1620-a-equal-or-not-equal-lua | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | lua | codecontests-168-a-wizards-and-demonstration-lua | ✅ |  |  |  |  |  |  |  |  |
+ | lua | codecontests-21-c-stripe-2-lua | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+-| lua | codecontests-381-a-sereja-and-dima-lua | ✅ | ✅ |  |  |  | ✅ |  |  |  |
++| lua | codecontests-381-a-sereja-and-dima-lua | ✅ | ✅ |  | ✅ |  | ✅ |  |  |  |
+ | lua | codecontests-386-a-second-price-auction-lua | ✅ | ✅ |  |  |  | ✅ |  |  |  |
+ | lua | codecontests-401-a-vanya-and-cards-lua | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | lua | codecontests-432-a-choosing-teams-lua | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+-| lua | codecontests-463-b-caisa-and-pylons-lua | ✅ | ✅ |  |  | ✅ |  |  |  |  |
++| lua | codecontests-463-b-caisa-and-pylons-lua | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | lua | codecontests-471-a-muh-and-sticks-lua | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | lua | codecontests-476-a-dreamoon-and-stairs-lua | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | lua | codecontests-479-a-expression-lua | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+@@ -761,18 +761,18 @@
+ | lua | codecontests-520-a-pangram-lua | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | lua | codecontests-610-a-pasha-and-stick-lua | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | lua | codecontests-617-a-elephant-lua | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+-| lua | codecontests-677-a-vanya-and-fence-lua | ✅ | ✅ |  |  | ✅ |  |  |  |  |
++| lua | codecontests-677-a-vanya-and-fence-lua | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | lua | codecontests-735-a-ostap-and-grasshopper-lua | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | lua | codecontests-789-a-anastasia-and-pebbles-lua | ✅ |  |  | ❌ |  |  |  |  |  |
+ | lua | codecontests-799-a-carrot-cakes-lua | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+-| lua | codecontests-876-a-trip-for-meal-lua | ✅ |  |  |  |  | ✅ |  |  |  |
++| lua | codecontests-876-a-trip-for-meal-lua | ✅ |  |  | ✅ |  | ✅ |  |  |  |
+ | lua | codecontests-888-b-buggy-robot-lua | ✅ |  |  |  |  | ✅ |  |  |  |
+ | lua | codecontests-899-a-splitting-in-teams-lua | ✅ |  |  |  |  |  |  |  |  |
+ | lua | codecontests-92-a-chips-lua | ✅ |  |  |  |  |  |  |  |  |
+ | lua | codecontests-931-a-friends-meeting-lua | ✅ |  |  |  |  |  |  |  |  |
+ | lua | codecontests-984-a-game-lua | ✅ | ✅ |  |  |  | ✅ |  |  |  |
+ | lua | codecontests-990-a-commentary-boxes-lua | ✅ | ✅ |  |  |  |  |  |  |  |
+-| lua | ex-basics-monitor-rush-lua | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
++| lua | ex-basics-monitor-rush-lua | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+ | lua | ex-hamming-lua | ✅ |  |  |  |  | ✅ |  |  |  |
+ | lua | ex-series-lua | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |
+ | lua | humaneval-159-lua | ✅ |  |  |  |  |  |  |  |  |
+@@ -781,9 +781,9 @@
+ | moo | codecontests-1047-b-cover-points-moo | ✅ |  |  | ✅ |  |  |  |  |  |
+ | moo | codecontests-1081-a-definite-game-moo | ✅ |  |  | ✅ |  |  |  |  |  |
+ | moo | codecontests-1091-a-new-year-and-the-christmas-ornament-moo | ✅ |  |  | ✅ |  |  |  |  |  |
+-| moo | codecontests-1107-b-digital-root-moo | ✅ |  |  |  |  |  |  |  |  |
+-| moo | codecontests-1114-a-got-any-grapes-moo | ✅ |  |  |  |  |  |  |  |  |
+-| moo | codecontests-112-a-petya-and-strings-moo | ✅ | ✅ |  |  | ✅ |  |  |  |  |
++| moo | codecontests-1107-b-digital-root-moo | ✅ |  |  | ✅ |  |  |  |  |  |
++| moo | codecontests-1114-a-got-any-grapes-moo | ✅ |  |  | ✅ |  |  |  |  |  |
++| moo | codecontests-112-a-petya-and-strings-moo | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+ | moo | codecontests-1131-a-sea-battle-moo | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | moo | codecontests-1167-a-telephone-number-moo | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | moo | codecontests-1236-a-stones-moo | ✅ |  |  |  |  | ✅ |  |  |  |
+@@ -791,7 +791,7 @@
+ | moo | codecontests-1300-a-non-zero-moo | ✅ |  |  |  |  | ✅ |  |  |  |
+ | moo | codecontests-1328-a-divisibility-problem-moo | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | moo | codecontests-1392-a-omkar-and-password-moo | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+-| moo | codecontests-1459-b-move-and-turn-moo | ✅ | ✅ |  |  | ✅ |  |  |  |  |
++| moo | codecontests-1459-b-move-and-turn-moo | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | moo | codecontests-1490-a-dense-array-moo | ✅ |  |  |  |  |  |  |  |  |
+ | moo | codecontests-1525-a-potion-making-moo | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | moo | codecontests-1535-a-fair-playoff-moo | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+@@ -820,7 +820,7 @@
+ | moo | codecontests-677-a-vanya-and-fence-moo | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |
+ | moo | codecontests-716-a-crazy-computer-moo | ✅ |  |  | ✅ |  | ✅ |  |  |  |
+ | moo | codecontests-735-a-ostap-and-grasshopper-moo | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+-| moo | codecontests-799-a-carrot-cakes-moo | ✅ |  |  |  |  | ✅ |  |  |  |
++| moo | codecontests-799-a-carrot-cakes-moo | ✅ |  |  | ✅ |  | ✅ |  |  |  |
+ | moo | codecontests-876-a-trip-for-meal-moo | ✅ |  |  |  |  | ✅ | ✅ |  |  |
+ | moo | codecontests-888-b-buggy-robot-moo | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | moo | codecontests-899-a-splitting-in-teams-moo | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+@@ -829,12 +829,12 @@
+ | moo | codecontests-931-a-friends-meeting-moo | ✅ |  |  |  |  |  |  |  |  |
+ | moo | codecontests-984-a-game-moo | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | moo | codecontests-990-a-commentary-boxes-moo | ✅ |  |  |  | ✅ |  |  |  |  |
+-| moo | ex-basics-monitor-rush-moo | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |
++| moo | ex-basics-monitor-rush-moo | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  |
+ | moo | humaneval-108-moo | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | moo | humaneval-131-moo | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |
+ | moo | port-fixed-sqrt | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | odin | codecontests-1091-a-new-year-and-the-christmas-ornament-odin | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  |  |
+-| odin | codecontests-1114-a-got-any-grapes-odin | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
++| odin | codecontests-1114-a-got-any-grapes-odin | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+ | odin | codecontests-1131-a-sea-battle-odin | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | odin | codecontests-1167-a-telephone-number-odin | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | odin | codecontests-1236-a-stones-odin | ✅ |  |  |  |  | ✅ |  |  |  |
+@@ -864,7 +864,7 @@
+ | odin | codecontests-931-a-friends-meeting-odin | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | odin | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-odin | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |
+ | odin | codecontests-990-a-commentary-boxes-odin | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |
+-| odin | ex-basics-monitor-rush-odin | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
++| odin | ex-basics-monitor-rush-odin | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+ | odin | ex-hamming-odin | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | odin | ex-majority-element-odin | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | odin | mbpp-139-odin | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+@@ -881,8 +881,8 @@
+ | python | codecontests-306-c-white-black-and-white-again-python | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+ | python | codecontests-675-c-money-transfers-python | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | python | codecontests-774-e-big-number-and-remainder-python | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+-| python | codecontests-852-e-casinos-and-travel-python | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+-| python | ex-binary-search-python | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
++| python | codecontests-852-e-casinos-and-travel-python | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
++| python | ex-binary-search-python | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+ | python | ex-flower-field-python | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | python | ex-hamming-python | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |
+ | python | ex-knapsack-python | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+@@ -904,23 +904,23 @@
+ | python | humaneval-99-python | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | python | mbpp-103-python | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | python | mbpp-118-python | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+-| python | mbpp-170-python | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |
+-| python | mbpp-251-python | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+-| python | mbpp-259-python | ✅ | ✅ |  |  | ✅ |  |  |  |  |
++| python | mbpp-170-python | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  |
++| python | mbpp-251-python | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
++| python | mbpp-259-python | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+ | python | mbpp-264-python | ✅ |  |  |  | ✅ | ✅ |  |  |  |
+ | python | mbpp-283-python | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | python | mbpp-292-python | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | python | mbpp-308-python | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+-| python | mbpp-310-python | ✅ |  |  |  | ✅ | ✅ |  |  |  |
+-| python | mbpp-311-python | ✅ | ✅ |  |  |  | ✅ |  |  |  |
+-| python | mbpp-388-python | ✅ | ✅ |  |  |  |  |  |  |  |
++| python | mbpp-310-python | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |
++| python | mbpp-311-python | ✅ | ✅ |  | ✅ |  | ✅ |  |  |  |
++| python | mbpp-388-python | ✅ | ✅ |  | ✅ |  |  |  |  |  |
+ | python | mbpp-420-python | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | python | mbpp-432-python | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | python | mbpp-458-python | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | python | mbpp-477-python | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | python | mbpp-557-python | ✅ |  |  |  |  |  |  |  |  |
+ | python | mbpp-586-python | ✅ |  |  |  |  | ✅ |  |  |  |
+-| python | mbpp-606 | ✅ |  |  |  |  |  |  |  |  |
++| python | mbpp-606 | ✅ |  |  |  |  | ✅ |  |  |  |
+ | python | mbpp-614-python | ✅ |  |  |  |  |  |  |  |  |
+ | python | mbpp-616-python | ✅ |  |  |  |  |  |  |  |  |
+ | python | mbpp-623-python | ✅ |  |  |  |  | ✅ |  |  |  |
+@@ -967,17 +967,17 @@
+ | rust | codenet-p01093-rust | ✅ | ✅ |  | ❌ | ✅ | ✅ |  |  |  |
+ | rust | codenet-p01094-rust | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+ | rust | codenet-p01101-rust | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+-| rust | codenet-p01109-rust | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+-| rust | codenet-p02004-rust | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+-| rust | codenet-p02260-rust | ✅ |  |  |  | ✅ |  |  |  |  |
+-| rust | ex-basics-monitor-rush-rust | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
++| rust | codenet-p01109-rust | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
++| rust | codenet-p02004-rust | ✅ | ✅ |  | ❌ | ✅ | ✅ |  |  |  |
++| rust | codenet-p02260-rust | ✅ |  |  | ✅ | ✅ |  |  |  |  |
++| rust | ex-basics-monitor-rush-rust | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+ | rust | ex-hamming-rust | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | rust | ex-majority-element-rust | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | rust | humaneval-131-rust | ✅ |  |  |  |  |  |  |  |  |
+ | rust | humaneval-140-rust | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | rust | humaneval-155-rust | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | rust | humaneval-157-rust | ✅ |  |  |  |  | ✅ | ✅ |  |  |
+-| rust | humaneval-158-rust | ✅ | ✅ |  |  | ✅ |  |  |  |  |
++| rust | humaneval-158-rust | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | rust | humaneval-159-rust | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | rust | humaneval-35-rust | ✅ | ✅ |  |  |  | ✅ |  |  |  |
+ | rust | humaneval-43-rust | ✅ |  |  |  |  |  |  |  |  |
+@@ -1025,8 +1025,8 @@
+ | scala | humaneval-99-scala | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | scala | mbpp-118-scala | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+ | scala | mbpp-139-scala | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+-| scala | mbpp-251-scala | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+-| scala | mbpp-259-scala | ✅ | ✅ |  |  | ✅ |  |  |  |  |
++| scala | mbpp-251-scala | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
++| scala | mbpp-259-scala | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+ | scala | mbpp-292-scala | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | scala | mbpp-293-scala | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  |
+ | scala | mbpp-308-scala | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+@@ -1058,7 +1058,7 @@
+ | starlark | codecontests-429-d-tricky-function-starlark | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | starlark | codecontests-465-a-inc-arg-starlark | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | starlark | codecontests-774-e-big-number-and-remainder-starlark | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+-| starlark | codecontests-852-e-casinos-and-travel-starlark | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
++| starlark | codecontests-852-e-casinos-and-travel-starlark | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+ | starlark | codecontests-931-a-friends-meeting-starlark | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | starlark | ex-hamming-starlark | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | starlark | humaneval-101-starlark | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+@@ -1078,21 +1078,21 @@
+ | starlark | humaneval-26-starlark | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | starlark | humaneval-35-starlark | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | starlark | humaneval-42-starlark | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+-| starlark | humaneval-43-starlark | ✅ | ✅ |  |  | ✅ |  |  |  |  |
++| starlark | humaneval-43-starlark | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | starlark | humaneval-52-starlark | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | starlark | humaneval-73-starlark | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | starlark | humaneval-82-starlark | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | starlark | mbpp-103-starlark | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+ | starlark | mbpp-118-starlark | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |
+ | starlark | mbpp-132-starlark | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+-| starlark | mbpp-139-starlark | ✅ |  |  |  | ✅ |  |  |  |  |
+-| starlark | mbpp-170-starlark | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+-| starlark | mbpp-251-starlark | ✅ |  |  |  | ✅ | ✅ |  |  |  |
+-| starlark | mbpp-259-starlark | ✅ |  |  |  | ✅ |  |  |  |  |
++| starlark | mbpp-139-starlark | ✅ |  |  | ✅ | ✅ |  |  |  |  |
++| starlark | mbpp-170-starlark | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
++| starlark | mbpp-251-starlark | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |
++| starlark | mbpp-259-starlark | ✅ |  |  | ✅ | ✅ |  |  |  |  |
+ | starlark | mbpp-283-starlark | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | starlark | mbpp-292-starlark | ✅ |  |  |  | ✅ | ✅ |  |  |  |
+ | starlark | mbpp-308-starlark | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+-| starlark | mbpp-311-starlark | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
++| starlark | mbpp-311-starlark | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |
+ | starlark | mbpp-388-starlark | ✅ |  |  |  | ✅ |  |  |  |  |
+ | starlark | mbpp-414-starlark | ✅ |  |  |  |  |  |  |  |  |
+ | starlark | mbpp-420-starlark | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+@@ -1118,7 +1118,7 @@
+ | zig | codecontests-1054-a-elevator-or-stairs-zig | ✅ | ✅ |  | ❌ | ✅ |  | ✅ |  |  |
+ | zig | codecontests-1091-a-new-year-and-the-christmas-ornament-zig | ✅ | ✅ |  | ❌ | ✅ |  |  |  |  |
+ | zig | codecontests-1114-a-got-any-grapes-zig | ✅ |  |  |  |  |  |  |  |  |
+-| zig | codecontests-112-a-petya-and-strings-zig | ✅ | ✅ |  |  | ✅ |  |  |  |  |
++| zig | codecontests-112-a-petya-and-strings-zig | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  |
+ | zig | codecontests-1131-a-sea-battle-zig | ✅ | ✅ |  |  |  | ✅ |  |  |  |
+ | zig | codecontests-1167-a-telephone-number-zig | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
+ | zig | codecontests-1236-a-stones-zig | ✅ |  |  |  |  |  |  |  |  |
+--- a/docs/RESULTS.csv
++++ b/docs/RESULTS.csv
+@@ -29,7 +29,7 @@
+ Pro,cpp,bapc-2023-lockingdoors-cpp,fail,pass,pass,,,,,,,pass,,,pass,pass,pass,
+ Pro,cpp,bapc-2025-accidentalarithmetic-cpp,fail,pass,pass,,,,,pass,,pass,,,pass,pass,pass,
+ Pro,cpp,codecontests-1136-d-nastya-is-buying-lunch-cpp,fail,pass,pass,,,,,,,pass,,,,pass,,
+-Pro,cpp,codecontests-1237-d-balanced-playlist-cpp,fail,pass,pass,,,,,,,pass,,,,pass,,
++Pro,cpp,codecontests-1237-d-balanced-playlist-cpp,fail,pass,pass,,,,,,,pass,,,pass,pass,,
+ Pro,csharp,codecontests-1036-g-sources-and-sinks-csharp,fail,pass,pass,,,,,,,pass,,,pass,pass,,
+ Pro,csharp,codecontests-1279-f-new-year-and-handle-change-csharp,fail,pass,pass,,,,,,,pass,,,pass,pass,,
+ Pro,csharp,codecontests-1455-g-forbidden-value-csharp,fail,pass,pass,,,,,,,pass,,,pass,pass,,
+@@ -44,18 +44,18 @@
+ Pro,go,codecontests-1313-e-concatenation-with-intersection-go,fail,pass,pass,,,,,,,pass,,,pass,pass,pass,
+ Pro,go,codecontests-1371-f-raging-thunder-go,fail,pass,pass,,,,,pass,,pass,,,pass,pass,pass,
+ Pro,goose,codecontests-1129-d-isolation-goose,fail,pass,pass,,,,,,,pass,,,,pass,,
+-Pro,goose,codecontests-1137-e-train-car-selection-goose,fail,pass,pass,,,,,,,pass,,,,,,
++Pro,goose,codecontests-1137-e-train-car-selection-goose,fail,pass,pass,,,,,,,pass,,,pass,,,
+ Pro,goose,codecontests-1197-f-coloring-game-goose,fail,,pass,,,,,,,pass,,,,pass,,
+ Pro,goose,codecontests-1515-g-phoenix-and-odometers-goose,fail,pass,,,,,,,,pass,,,pass,pass,,
+ Pro,goose,codecontests-1562-a-the-miracle-and-the-sleeper-goose,fail,pass,pass,,,,,fail,,pass,,,pass,pass,pass,
+ Pro,goose,mbpp-572-goose,fail,pass,pass,,,,,pass,,pass,,,pass,pass,,
+-Pro,java,codecontests-199-b-special-olympics-java,fail,,pass,,,,,,,pass,,,,pass,,
++Pro,java,codecontests-199-b-special-olympics-java,fail,,pass,,,,,,,pass,,,pass,pass,,
+ Pro,java,codecontests-216-b-forming-teams-java,fail,pass,pass,,,,,,,pass,,,pass,pass,,
+ Pro,java,codecontests-358-d-dima-and-hares-java,fail,pass,,,,,,,,pass,,,,pass,,
+ Pro,java,codecontests-382-b-number-busters-java,fail,pass,pass,,,,,,,pass,,,pass,pass,pass,
+ Pro,java,codecontests-39-e-what-has-dirichlet-got-to-do-with-that-java,fail,pass,,,,,,,,pass,,,pass,pass,pass,
+ Pro,java,codecontests-630-g-challenge-pennants-java,fail,pass,pass,,,,,fail,,pass,,,pass,pass,,
+-Pro,js,codecontests-1149-b-three-religions-js,fail,pass,pass,,,,,,pass,pass,,,,pass,,
++Pro,js,codecontests-1149-b-three-religions-js,fail,pass,pass,,,,,,pass,pass,,,pass,pass,,
+ Pro,js,codecontests-1181-d-irrigation-js,fail,pass,,,,,,,,pass,,,pass,pass,,
+ Pro,js,codecontests-1263-e-editor-js,fail,pass,pass,,,,,,,pass,,,,pass,,
+ Pro,js,codecontests-1572-c-paint-js,fail,pass,pass,,,,,pass,,pass,,,pass,pass,pass,
+@@ -64,11 +64,11 @@
+ Pro,kotlin,codecontests-1238-g-adilbek-and-the-watering-system-kotlin,fail,pass,pass,,,,,,,pass,,,pass,pass,,
+ Pro,kotlin,codecontests-1353-f-decreasing-heights-kotlin,fail,pass,,,,,,,,pass,,,,pass,,
+ Pro,kotlin,codecontests-1361-e-james-and-the-chase-kotlin,fail,,pass,,,,,,,pass,,,,pass,,
+-Pro,kotlin,codecontests-1370-e-binary-subsequence-rotation-kotlin,fail,pass,pass,,,,,,,pass,,,,pass,,
++Pro,kotlin,codecontests-1370-e-binary-subsequence-rotation-kotlin,fail,pass,pass,,,,,,,pass,,,pass,pass,,
+ Pro,kotlin,humaneval-115-kotlin,fail,pass,,,,,,,,pass,,,pass,pass,pass,
+ Pro,kotlin,humaneval-134-kotlin,fail,pass,pass,,,,,pass,,pass,,,pass,pass,,
+ Pro,lobster,codecontests-1010-e-store-lobster,fail,pass,pass,,,,,fail,,pass,,,pass,pass,pass,
+-Pro,lobster,codecontests-1019-e-raining-season-lobster,fail,pass,pass,,,,,,,pass,,,,,,
++Pro,lobster,codecontests-1019-e-raining-season-lobster,fail,pass,pass,,,,,,,pass,,,pass,,,
+ Pro,lobster,codecontests-1366-f-jog-around-the-graph-lobster,fail,pass,pass,,,,,,,pass,,,,pass,,
+ Pro,lobster,codecontests-1439-e-cheat-and-win-lobster,fail,pass,,,,,,,,pass,,,,,,
+ Pro,lobster,codecontests-1517-g-starry-night-camping-lobster,fail,pass,pass,,,,,,,pass,,,pass,pass,,
+@@ -84,7 +84,7 @@
+ Pro,moo,codecontests-1182-f-maximum-sine-moo,fail,,pass,,,,,pass,,pass,,,pass,fail,,
+ Pro,moo,codecontests-1453-f-even-harder-moo,fail,pass,pass,,,,,,,pass,,,pass,pass,,
+ Pro,moo,codecontests-1519-f-chests-and-keys-moo,fail,pass,pass,,,,,,,pass,,,pass,pass,pass,
+-Pro,odin,codecontests-1056-h-detect-robots-odin,fail,pass,fail,,,,,,,pass,,,,pass,,
++Pro,odin,codecontests-1056-h-detect-robots-odin,fail,pass,fail,,,,,,,pass,,,pass,pass,,
+ Pro,odin,codecontests-1221-g-graph-and-numbers-odin,fail,pass,pass,,,,,,,pass,,,,pass,,
+ Pro,odin,codecontests-1392-i-kevin-and-grid-odin,fail,pass,pass,,,,,,,pass,,,pass,pass,,
+ Pro,odin,codecontests-1534-g-a-new-beginning-odin,fail,pass,pass,,,,,,,pass,,,pass,pass,pass,
+@@ -108,14 +108,14 @@
+ Pro,scala,codecontests-1513-e-cost-equilibrium-scala,fail,pass,pass,,,,,,,pass,,,,pass,,
+ Pro,scala,codecontests-578-d-lcs-again-scala,fail,pass,pass,,,,,,,pass,,,pass,pass,,
+ Pro,starlark,codecontests-1096-f-inversion-expectation-starlark,fail,pass,,,,,,pass,,pass,,,pass,pass,pass,
+-Pro,starlark,codecontests-1538-f-interesting-function-starlark,fail,pass,,,,,,,,pass,,,,pass,,
++Pro,starlark,codecontests-1538-f-interesting-function-starlark,fail,pass,,,,,,,,pass,,,pass,pass,,
+ Pro,starlark,codecontests-1552-f-telepanting-starlark,fail,pass,,,,,,,,pass,,,pass,pass,pass,
+ Pro,starlark,codecontests-1575-l-longest-array-deconstruction-starlark,fail,pass,pass,,,,,,,pass,,,,pass,,
+ Pro,starlark,codecontests-23-b-party-starlark,fail,pass,,,,,,pass,,pass,,,pass,pass,,
+ Pro,starlark,codecontests-813-d-two-melodies-starlark,fail,pass,,,,,,,,pass,,,pass,pass,,
+ Pro,zig,codecontests-1237-e-balanced-binary-search-trees-zig,fail,,pass,,,,,,,pass,,,,pass,,
+ Pro,zig,codecontests-1425-c-captain-of-knights-zig,fail,pass,pass,,,,,pass,,pass,,,pass,pass,,
+-Pro,zig,codecontests-1433-g-reducing-delivery-cost-zig,fail,pass,pass,,,,,,,pass,,,,pass,,
++Pro,zig,codecontests-1433-g-reducing-delivery-cost-zig,fail,pass,pass,,,,,,,pass,,,pass,pass,,
+ Pro,zig,codecontests-1525-e-assimilation-iv-zig,fail,pass,pass,,,,,,,pass,,,pass,,,
+ Pro,zig,codecontests-191-d-metro-scheme-zig,fail,pass,pass,,,,,,,pass,,,pass,pass,,
+ Pro,zig,codecontests-407-d-largest-submatrix-3-zig,fail,pass,,,,,,,,pass,,,pass,pass,pass,
+@@ -155,7 +155,7 @@
+ Flash,c,codecontests-681-a-a-good-contest-c,pass,,,,,,,,,,,,,,,
+ Flash,c,codecontests-686-a-free-ice-cream-c,pass,,,,,,pass,,,,,,,,,
+ Flash,c,codecontests-735-a-ostap-and-grasshopper-c,pass,,,,,,pass,pass,,,,,,pass,pass,
+-Flash,c,codecontests-876-a-trip-for-meal-c,pass,,,,,,,,,,,,,,,
++Flash,c,codecontests-876-a-trip-for-meal-c,pass,,,,,,fail,,,,,,,,,
+ Flash,c,codecontests-879-a-borya-s-diagnosis-c,pass,,,,,,,,,,,,,,,
+ Flash,c,codenet-p00018-c,pass,pass,,,,,,,,pass,,,,,,
+ Flash,c,codenet-p00357-c,pass,pass,,,,,,,,pass,,,,,,
+@@ -166,19 +166,19 @@
+ Flash,c,codenet-p00603-c,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,c,codenet-p00637-c,pass,pass,,,,,,,,pass,,,,,,
+ Flash,c,codenet-p00740-c,pass,pass,,,,,,,,pass,,,,pass,,
+-Flash,c,codenet-p00753-c,pass,pass,,,,,,,,pass,,,,,,
++Flash,c,codenet-p00753-c,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,c,codenet-p00754-c,pass,pass,,,,,,,,pass,,,,,,
+ Flash,c,codenet-p00836-c,pass,pass,,,,,pass,,,pass,,,,pass,,
+ Flash,c,codenet-p01093-c,pass,pass,,,,,pass,,,pass,,,,,,
+ Flash,c,codenet-p01094-c,pass,pass,,,,,pass,,,pass,,,,,,
+ Flash,c,codenet-p01101-c,pass,pass,,,,,pass,,,pass,,,,pass,,
+ Flash,c,codenet-p01109-c,pass,pass,,,,,pass,,,pass,,,,,,
+-Flash,c,codenet-p01880-c,pass,pass,,,,,,,,pass,,,,,,
+-Flash,c,codenet-p02004-c,pass,pass,,,,,,,,pass,,,,pass,,
+-Flash,c,codenet-p02260-c,pass,pass,,,,,,,,pass,,,,,,
+-Flash,c,ex-baffling-birthdays-c,pass,pass,,,,,,,,pass,,,,,,
+-Flash,c,ex-binary-search-c,pass,pass,,,,,,,,pass,,,,,,
+-Flash,c,ex-binary-search-tree-c,pass,pass,,,,,,,,pass,,,,pass,,
++Flash,c,codenet-p01880-c,pass,pass,,,,,pass,,,pass,,,,,,
++Flash,c,codenet-p02004-c,pass,pass,,,,,fail,,,pass,,,,pass,,
++Flash,c,codenet-p02260-c,pass,pass,,,,,pass,,,pass,,,,,,
++Flash,c,ex-baffling-birthdays-c,pass,pass,,,,,pass,,,pass,,,,,,
++Flash,c,ex-binary-search-c,pass,pass,,,,,pass,,,pass,,,,pass,,
++Flash,c,ex-binary-search-tree-c,pass,pass,,,,,pass,,,pass,,,,pass,,
+ Flash,c,ex-custom-set-c,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,c,ex-parallel-letter-frequency-c,pass,pass,,,,,,,,pass,,,,,,
+ Flash,c,ex-queen-attack-c,pass,pass,,,,,,,,pass,,,,,,
+@@ -200,7 +200,7 @@
+ Flash,cpp,codecontests-1057-b-ddos-cpp,pass,pass,,,,,pass,,,pass,,,,,,
+ Flash,cpp,codecontests-1101-e-polycarp-s-new-job-cpp,pass,pass,,,,,pass,,,pass,,,,pass,,
+ Flash,cpp,codecontests-1107-b-digital-root-cpp,pass,pass,,,,,pass,,,pass,,,,,,
+-Flash,cpp,codecontests-1118-b-tanya-and-candies-cpp,pass,pass,,,,,,,,pass,,,,,,
++Flash,cpp,codecontests-1118-b-tanya-and-candies-cpp,pass,pass,,,,,pass,,,pass,,,,,,
+ Flash,cpp,codecontests-1131-a-sea-battle-cpp,pass,pass,,,,,,,,pass,,,,,,
+ Flash,cpp,codecontests-1165-e-two-arrays-and-sum-of-functions-cpp,pass,pass,,,,,,,,pass,,,,,,
+ Flash,cpp,codecontests-1216-d-swords-cpp,pass,pass,,,,,,,,pass,,,,,,
+@@ -218,7 +218,7 @@
+ Flash,cpp,codecontests-1458-a-row-gcd-cpp,pass,pass,,,,,,,,pass,,,,,,
+ Flash,cpp,codecontests-1462-e1-close-tuples-easy-version-cpp,pass,pass,,,,,,,,pass,,,,,pass,
+ Flash,cpp,codecontests-1463-a-dungeon-cpp,pass,pass,,,,,,,,,,,,pass,pass,
+-Flash,cpp,codecontests-1475-a-odd-divisor-cpp,pass,pass,,,,,,,,pass,,,,,,
++Flash,cpp,codecontests-1475-a-odd-divisor-cpp,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,cpp,codecontests-1490-a-dense-array-cpp,pass,pass,,,,,,,,,,,,,,
+ Flash,cpp,codecontests-1525-a-potion-making-cpp,pass,pass,,,,,,,,pass,,,,,,
+ Flash,cpp,codecontests-1526-c2-potions-hard-version-cpp,pass,pass,,,,,,,,pass,,,,,,
+@@ -247,11 +247,11 @@
+ Flash,cpp,codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-cpp,pass,pass,,,,,,,,pass,,,,,,
+ Flash,cpp,humaneval-159-cpp,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,cpp,reliable-packet-header-cpp,pass,pass,,,,,,,,pass,,,,,,
+-Flash,csharp,codecontests-10-a-power-consumption-calculation-csharp,pass,,,,,,pass,,,,,,,,,
++Flash,csharp,codecontests-10-a-power-consumption-calculation-csharp,pass,,,,,,pass,,,,,,,pass,,
+ Flash,csharp,codecontests-1028-a-find-square-csharp,pass,,,,,,pass,,,,,,,,,
+ Flash,csharp,codecontests-1054-a-elevator-or-stairs-csharp,pass,pass,,,,,pass,,,pass,,,,,pass,
+ Flash,csharp,codecontests-1091-a-new-year-and-the-christmas-ornament-csharp,pass,pass,,,,,pass,,,pass,,,,,,
+-Flash,csharp,codecontests-1114-a-got-any-grapes-csharp,pass,,,,,,,,,,,,,pass,,
++Flash,csharp,codecontests-1114-a-got-any-grapes-csharp,pass,,,,,,pass,,,,,,,pass,,
+ Flash,csharp,codecontests-1131-a-sea-battle-csharp,pass,pass,,,,,,,,pass,,,,,,
+ Flash,csharp,codecontests-1167-a-telephone-number-csharp,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,csharp,codecontests-1263-e-editor-csharp,pass,pass,,,,,,,,pass,,,,pass,,
+@@ -269,7 +269,7 @@
+ Flash,csharp,codecontests-168-a-wizards-and-demonstration-csharp,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,csharp,codecontests-194-a-exams-csharp,pass,,,,,,,,,,,,,pass,,
+ Flash,csharp,codecontests-365-a-good-number-csharp,pass,,,,,,pass,,,,,,,,,
+-Flash,csharp,codecontests-381-a-sereja-and-dima-csharp,pass,,,,,,,,,,,,,pass,,
++Flash,csharp,codecontests-381-a-sereja-and-dima-csharp,pass,,,,,,pass,,,,,,,pass,,
+ Flash,csharp,codecontests-386-a-second-price-auction-csharp,pass,,,,,,,,,,,,,,,
+ Flash,csharp,codecontests-4-a-watermelon-csharp,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,csharp,codecontests-448-d-multiplication-table-csharp,pass,pass,,,,,,,,pass,,,,,,
+@@ -283,7 +283,7 @@
+ Flash,csharp,codecontests-735-a-ostap-and-grasshopper-csharp,pass,,,,,,pass,,,,,,,pass,,
+ Flash,csharp,codecontests-789-a-anastasia-and-pebbles-csharp,pass,,,,,,fail,,,,,,,,,
+ Flash,csharp,codecontests-799-a-carrot-cakes-csharp,pass,pass,,,,,pass,,,pass,,,,,,
+-Flash,csharp,codecontests-876-a-trip-for-meal-csharp,pass,pass,,,,,,,,pass,,,,pass,,
++Flash,csharp,codecontests-876-a-trip-for-meal-csharp,pass,pass,,,,,pass,,,pass,,,,pass,,
+ Flash,csharp,codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-csharp,pass,pass,,,,,,,,pass,,,,,,
+ Flash,csharp,codenet-p00018-csharp,pass,pass,,,,,,,,pass,,,,,,
+ Flash,csharp,codenet-p00357-csharp,pass,pass,,,,,,,,pass,,,,,,
+@@ -297,8 +297,8 @@
+ Flash,csharp,codenet-p01093-csharp,pass,pass,,,,,pass,,,pass,,,,,,
+ Flash,csharp,codenet-p01094-csharp,pass,pass,,,,,pass,,,pass,,,,,,
+ Flash,csharp,codenet-p01101-csharp,pass,pass,,,,,pass,,,pass,,,,pass,,
+-Flash,csharp,codenet-p01109-csharp,pass,pass,,,,,,,,pass,,,,pass,,
+-Flash,csharp,codenet-p01880-csharp,pass,pass,,,,,,,,pass,,,,,,
++Flash,csharp,codenet-p01109-csharp,pass,pass,,,,,pass,,,pass,,,,pass,,
++Flash,csharp,codenet-p01880-csharp,pass,pass,,,,,pass,,,pass,,,,pass,,
+ Flash,csharp,humaneval-115-csharp,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,csharp,humaneval-117-csharp,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,csharp,humaneval-26-csharp,pass,pass,,,,,,,,pass,,,,pass,,
+@@ -321,7 +321,7 @@
+ Flash,gdscript,humaneval-126-gdscript,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,gdscript,humaneval-131-gdscript,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,gdscript,humaneval-132-gdscript,pass,pass,,,,,,,,pass,,,,pass,,
+-Flash,gdscript,humaneval-134-gdscript,pass,pass,,,,,,,,pass,,,,,,
++Flash,gdscript,humaneval-134-gdscript,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,gdscript,humaneval-140-gdscript,pass,,,,,,,,,,,,,,,
+ Flash,gdscript,humaneval-157-gdscript,pass,pass,,,,,,,,pass,,,,,,
+ Flash,gdscript,humaneval-18-gdscript,pass,,,,,,,,,,,,,,,
+@@ -333,11 +333,11 @@
+ Flash,gdscript,humaneval-82-gdscript,pass,pass,,,,,,,,pass,,,,,,
+ Flash,gdscript,humaneval-89-gdscript,pass,pass,,,,,,,,pass,,,,,,
+ Flash,gdscript,mbpp-139-gdscript,pass,pass,,,,,,,,pass,,,,,,
+-Flash,gdscript,mbpp-264-gdscript,pass,pass,,,,,,,,pass,,,,pass,,
++Flash,gdscript,mbpp-264-gdscript,pass,pass,,,,,pass,,,pass,,,,pass,,
+ Flash,gdscript,mbpp-292-gdscript,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,gdscript,mbpp-293-gdscript,pass,pass,,,,,,,,pass,,,,pass,,
+-Flash,gdscript,mbpp-311-gdscript,pass,pass,,,,,,,,pass,,,,pass,,
+-Flash,gdscript,mbpp-388-gdscript,pass,pass,,,,,,,,pass,,,,pass,,
++Flash,gdscript,mbpp-311-gdscript,pass,pass,,,,,pass,,,pass,,,,pass,,
++Flash,gdscript,mbpp-388-gdscript,pass,pass,,,,,pass,,,pass,,,,pass,,
+ Flash,gdscript,mbpp-414-gdscript,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,gdscript,mbpp-420-gdscript,pass,pass,,,,,,,,pass,,,,,,
+ Flash,gdscript,mbpp-432-gdscript,pass,pass,,,,,,,,pass,,,,,,
+@@ -349,7 +349,7 @@
+ Flash,gdscript,mbpp-572-gdscript,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,gdscript,mbpp-586-gdscript,pass,pass,,,,,,,,pass,,,,pass,pass,
+ Flash,gdscript,mbpp-606-gdscript,pass,pass,,,,,,,,pass,,,,pass,,
+-Flash,gdscript,mbpp-614-gdscript,pass,pass,,,,,,,,pass,,,,,,
++Flash,gdscript,mbpp-614-gdscript,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,gdscript,mbpp-623-gdscript,pass,,,,,,,,,pass,,,,,,
+ Flash,gdscript,mbpp-644-gdscript,pass,,,,,,,,,pass,,,,pass,,
+ Flash,gdscript,mbpp-71-gdscript,pass,pass,,,,,,,,pass,,,,pass,,
+@@ -381,12 +381,12 @@
+ Flash,go,codenet-p00754-go,pass,pass,,,,,,pass,,pass,,,,,,
+ Flash,go,codenet-p01093-go,pass,pass,,,,,pass,pass,,pass,,,,,,
+ Flash,go,codenet-p01101-go,pass,pass,,,,,pass,pass,,pass,,,,pass,,
+-Flash,go,codenet-p01109-go,pass,pass,,,,,,pass,,pass,,,,,,
+-Flash,go,codenet-p01946-go,pass,pass,,,,,,pass,,pass,,,,,,
+-Flash,go,codenet-p02260-go,pass,pass,,,,,,pass,,pass,,,,pass,,
+-Flash,go,ex-baffling-birthdays-go,pass,pass,,,,,,pass,,pass,,,,,,
+-Flash,go,ex-basics-monitor-rush-go,pass,pass,,,,,,pass,,pass,,,,pass,,
+-Flash,go,ex-binary-search-go,pass,,,,,,,pass,,,,,,pass,,
++Flash,go,codenet-p01109-go,pass,pass,,,,,pass,pass,,pass,,,,,,
++Flash,go,codenet-p01946-go,pass,pass,,,,,fail,pass,,pass,,,,,,
++Flash,go,codenet-p02260-go,pass,pass,,,,,pass,pass,,pass,,,,pass,,
++Flash,go,ex-baffling-birthdays-go,pass,pass,,,,,pass,pass,,pass,,,,,,
++Flash,go,ex-basics-monitor-rush-go,pass,pass,,,,,pass,pass,,pass,,,,pass,,
++Flash,go,ex-binary-search-go,pass,,,,,,pass,pass,,,,,,pass,,
+ Flash,go,ex-binary-search-tree-go,pass,pass,,,,,,pass,,,,,,,,
+ Flash,go,ex-custom-set-go,pass,pass,,,,,,pass,,pass,,,,,,
+ Flash,go,ex-ledger-go,pass,pass,,,,,,pass,,pass,,,,pass,,
+@@ -409,8 +409,8 @@
+ Flash,go,mbpp-264-go,pass,pass,,,,,,,,pass,,,,,,
+ Flash,go,mbpp-292-go,pass,pass,,,,,,,,pass,,,,,,
+ Flash,go,mbpp-293-go,pass,pass,,,,,,,,pass,,,,,,
+-Flash,go,mbpp-311-go,pass,pass,,,,,,,,pass,,,,,,
+-Flash,go,mbpp-388-go,pass,pass,,,,,,,,pass,,,,,,
++Flash,go,mbpp-311-go,pass,pass,,,,,pass,,,pass,,,,,,
++Flash,go,mbpp-388-go,pass,pass,,,,,pass,,,pass,,,,pass,,
+ Flash,go,mbpp-414-go,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,go,mbpp-432-go,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,go,mbpp-439-go,pass,pass,,,,,,,,pass,,,,,,
+@@ -435,7 +435,7 @@
+ Flash,goose,codecontests-1054-a-elevator-or-stairs-goose,pass,,,,,,pass,,,,,,,pass,,
+ Flash,goose,codecontests-1081-a-definite-game-goose,pass,pass,,,,,pass,,,pass,,,,pass,pass,
+ Flash,goose,codecontests-1091-a-new-year-and-the-christmas-ornament-goose,pass,pass,,,,,fail,,,pass,,,,,,
+-Flash,goose,codecontests-1114-a-got-any-grapes-goose,pass,pass,,,,,,,,pass,,,,,,
++Flash,goose,codecontests-1114-a-got-any-grapes-goose,pass,pass,,,,,fail,,,pass,,,,,,
+ Flash,goose,codecontests-1328-a-divisibility-problem-goose,pass,pass,,,,,,,,pass,,,,,,
+ Flash,goose,codecontests-1459-b-move-and-turn-goose,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,goose,codecontests-1475-a-odd-divisor-goose,pass,,,,,,,,,,,,,,,
+@@ -465,8 +465,8 @@
+ Flash,goose,mbpp-139-goose,pass,pass,,,,,pass,,,pass,,,,pass,pass,
+ Flash,goose,mbpp-264-goose,pass,pass,,,,,,,,pass,,,,,,
+ Flash,goose,mbpp-292-goose,pass,pass,,,,,,,,pass,,,,,,
+-Flash,goose,mbpp-311-goose,pass,pass,,,,,,,,,,,,pass,,
+-Flash,goose,mbpp-388-goose,pass,pass,,,,,,,,,,,,,,
++Flash,goose,mbpp-311-goose,pass,pass,,,,,pass,,,,,,,pass,,
++Flash,goose,mbpp-388-goose,pass,pass,,,,,pass,,,,,,,,,
+ Flash,goose,mbpp-414-goose,pass,,,,,,,,,,,,,pass,,
+ Flash,goose,mbpp-420-goose,pass,,,,,,,,,,,,,,,
+ Flash,goose,mbpp-432-goose,pass,,,,,,,,,,,,,pass,,
+@@ -504,12 +504,12 @@
+ Flash,java,codecontests-266-a-stones-on-the-table-java,pass,pass,,,,,pass,,,pass,,,,,,
+ Flash,java,codecontests-287-a-iq-test-java,pass,pass,,,,,fail,,,pass,,,,pass,,
+ Flash,java,codecontests-296-b-yaroslav-and-two-strings-java,pass,pass,,,,,pass,,,pass,,,,pass,,
+-Flash,java,codecontests-320-b-ping-pong-easy-version-java,pass,pass,,,,,pass,,,pass,,,,,,
++Flash,java,codecontests-320-b-ping-pong-easy-version-java,pass,pass,,,,,pass,,,pass,,,,pass,,
+ Flash,java,codecontests-332-a-down-the-hatch-java,pass,pass,,,,,pass,,,pass,,,,pass,,
+ Flash,java,codecontests-337-a-puzzles-java,pass,pass,,,,,pass,,,pass,,,,pass,,
+ Flash,java,codecontests-365-a-good-number-java,pass,pass,,,,,pass,,,pass,,,,pass,,
+-Flash,java,codecontests-374-d-inna-and-sequence-java,pass,pass,,,,,,,,pass,,,,,,
+-Flash,java,codecontests-381-a-sereja-and-dima-java,pass,pass,,,,,,,,,,,,pass,,
++Flash,java,codecontests-374-d-inna-and-sequence-java,pass,pass,,,,,pass,,,pass,,,,,,
++Flash,java,codecontests-381-a-sereja-and-dima-java,pass,pass,,,,,pass,,,,,,,pass,,
+ Flash,java,codecontests-398-d-instant-messanger-java,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,java,codecontests-465-a-inc-arg-java,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,java,codecontests-474-c-captain-marmot-java,pass,pass,,,,,,,,pass,,,,,,
+@@ -569,9 +569,9 @@
+ Flash,js,codenet-p01094-js,pass,pass,,,,,fail,,,pass,,,,,,
+ Flash,js,codenet-p01101-js,pass,pass,,,,,pass,,,pass,,,,,,
+ Flash,js,codenet-p01109-js,pass,pass,,,,,pass,,,pass,,,,,,
+-Flash,js,codenet-p01880-js,pass,pass,,,,,,,,pass,,,,pass,,
+-Flash,js,codenet-p02004-js,pass,pass,,,,,,,,pass,,,,,,
+-Flash,js,codenet-p02260-js,pass,pass,,,,,,,,pass,,,,,,
++Flash,js,codenet-p01880-js,pass,pass,,,,,pass,,,pass,,,,pass,,
++Flash,js,codenet-p02004-js,pass,pass,,,,,fail,,,pass,,,,,,
++Flash,js,codenet-p02260-js,pass,pass,,,,,pass,,,pass,,,,,,
+ Flash,js,ex-basics-monitor-rush-js,pass,,,,,,,,,,,,,,,
+ Flash,js,ex-majority-element-js,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,js,ex-rate-limiter-js,pass,pass,,,,,,,,pass,,,,,,
+@@ -590,14 +590,14 @@
+ Flash,js,mbpp-118-js,pass,pass,,,,,pass,,,pass,,,,,,
+ Flash,js,mbpp-132-js,pass,,,,,,pass,,,,,,,pass,,
+ Flash,js,mbpp-139-js,pass,pass,,,,,pass,,,pass,,,,pass,,
+-Flash,js,mbpp-170-js,pass,pass,,,,,,,,pass,,,,,,
+-Flash,js,mbpp-251-js,pass,pass,,,,,,,,pass,,,,,,
+-Flash,js,mbpp-259-js,pass,pass,,,,,,,,pass,,,,pass,,
++Flash,js,mbpp-170-js,pass,pass,,,,,pass,,,pass,,,,,,
++Flash,js,mbpp-251-js,pass,pass,,,,,pass,,,pass,,,,,,
++Flash,js,mbpp-259-js,pass,pass,,,,,pass,,,pass,,,,pass,,
+ Flash,js,mbpp-264-js,pass,,,,,,,,,pass,,,,,,
+ Flash,js,mbpp-283-js,pass,pass,,,,,,,,pass,,,,,,
+ Flash,js,mbpp-293-js,pass,,,,,,,,,,,,,,,
+ Flash,js,mbpp-308-js,pass,pass,,,,,pass,,,pass,,,,,,
+-Flash,js,mbpp-310-js,pass,,,,,,,,,,,,,,,
++Flash,js,mbpp-310-js,pass,,,,,,pass,,,,,,,,,
+ Flash,js,mbpp-311-js,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,js,mbpp-414-js,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,js,mbpp-420-js,pass,pass,,,,,,,,pass,,,,pass,,
+@@ -628,14 +628,14 @@
+ Flash,kotlin,codecontests-610-a-pasha-and-stick-kotlin,pass,pass,,,,,,,,pass,,,,,,
+ Flash,kotlin,codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-kotlin,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,kotlin,humaneval-108-kotlin,pass,pass,,,,,,,,pass,,,,pass,,
+-Flash,kotlin,humaneval-117-kotlin,pass,pass,,,,,,,,pass,,,,,,
++Flash,kotlin,humaneval-117-kotlin,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,kotlin,humaneval-126-kotlin,pass,pass,,,,,,,,pass,,,,,,
+ Flash,kotlin,humaneval-128-kotlin,pass,pass,,,,,,,,pass,,,,,,
+ Flash,kotlin,humaneval-131-kotlin,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,kotlin,humaneval-14-kotlin,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,kotlin,humaneval-140-kotlin,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,kotlin,humaneval-155-kotlin,pass,pass,,,,,,,,pass,,,,pass,,
+-Flash,kotlin,humaneval-157-kotlin,pass,pass,,,,,,,,pass,,,,,,
++Flash,kotlin,humaneval-157-kotlin,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,kotlin,humaneval-158-kotlin,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,kotlin,humaneval-162-kotlin,pass,pass,,,,,,,,pass,,,,,,
+ Flash,kotlin,humaneval-26-kotlin,pass,pass,,,,,,,,pass,,,,,,
+@@ -647,16 +647,16 @@
+ Flash,kotlin,mbpp-118-kotlin,pass,pass,,,,,pass,,,,,,,,,
+ Flash,kotlin,mbpp-132-kotlin,pass,pass,,,,,pass,,,pass,,,,pass,,
+ Flash,kotlin,mbpp-139-kotlin,pass,pass,,,,,pass,,,pass,,,,,,
+-Flash,kotlin,mbpp-251-kotlin,pass,pass,,,,,,,,pass,,,,pass,,
+-Flash,kotlin,mbpp-259-kotlin,pass,pass,,,,,,,,pass,,,,pass,,
++Flash,kotlin,mbpp-251-kotlin,pass,pass,,,,,pass,,,pass,,,,pass,,
++Flash,kotlin,mbpp-259-kotlin,pass,pass,,,,,pass,,,pass,,,,pass,,
+ Flash,kotlin,mbpp-292-kotlin,pass,pass,,,,,,,,pass,,,,,,
+ Flash,kotlin,mbpp-293-kotlin,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,kotlin,mbpp-308-kotlin,pass,pass,,,,,pass,,,pass,,,,pass,,
+-Flash,kotlin,mbpp-388-kotlin,pass,,,,,,,,,pass,,,,,,
++Flash,kotlin,mbpp-388-kotlin,pass,,,,,,pass,,,pass,,,,,,
+ Flash,kotlin,mbpp-414-kotlin,pass,pass,,,,,,,,pass,,,,pass,pass,
+ Flash,kotlin,mbpp-420-kotlin,pass,pass,,,,,,,,pass,,,,pass,pass,
+ Flash,kotlin,mbpp-439-kotlin,pass,pass,,,,,,,,pass,,,,,,
+-Flash,kotlin,mbpp-454-kotlin,pass,pass,,,,,,,,pass,,,,,,
++Flash,kotlin,mbpp-454-kotlin,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,kotlin,mbpp-458-kotlin,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,kotlin,mbpp-477-kotlin,pass,pass,,,,,,,,pass,,,,,,
+ Flash,kotlin,mbpp-557-kotlin,pass,pass,,,,,,,,pass,,,,,,
+@@ -677,7 +677,7 @@
+ Flash,kotlin,port-reliable-sequence-buffer,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,lobster,codecontests-1091-a-new-year-and-the-christmas-ornament-lobster,pass,pass,,,,,fail,,,pass,,,,pass,pass,
+ Flash,lobster,codecontests-1114-a-got-any-grapes-lobster,pass,pass,,,,,fail,,,pass,,,,,,
+-Flash,lobster,codecontests-112-a-petya-and-strings-lobster,pass,pass,,,,,fail,,,pass,,,,,,
++Flash,lobster,codecontests-112-a-petya-and-strings-lobster,pass,pass,,,,,fail,,,pass,,,,pass,,
+ Flash,lobster,codecontests-1167-a-telephone-number-lobster,pass,pass,,,,,,,,pass,,,,,,
+ Flash,lobster,codecontests-1271-a-suits-lobster,pass,,,,,,,,,,,,,,,
+ Flash,lobster,codecontests-1328-a-divisibility-problem-lobster,pass,pass,,,,,,,,pass,,,,pass,,
+@@ -698,15 +698,15 @@
+ Flash,lua,codecontests-1047-b-cover-points-lua,pass,,,,,,pass,,,,,,,,,
+ Flash,lua,codecontests-1081-a-definite-game-lua,pass,,,,,,pass,,,,,,,,,
+ Flash,lua,codecontests-1091-a-new-year-and-the-christmas-ornament-lua,pass,pass,,,,,pass,,,pass,,,,,pass,
+-Flash,lua,codecontests-1114-a-got-any-grapes-lua,pass,pass,,,,,,,,pass,,,,,pass,
+-Flash,lua,codecontests-112-a-petya-and-strings-lua,pass,pass,,,,,,,,pass,,,,pass,,
++Flash,lua,codecontests-1114-a-got-any-grapes-lua,pass,pass,,,,,pass,,,pass,,,,,pass,
++Flash,lua,codecontests-112-a-petya-and-strings-lua,pass,pass,,,,,pass,,,pass,,,,pass,,
+ Flash,lua,codecontests-1167-a-telephone-number-lua,pass,pass,,,,,,,,pass,,,,,,
+ Flash,lua,codecontests-1236-a-stones-lua,pass,,,,,,,,,,,,,,,
+ Flash,lua,codecontests-1263-e-editor-lua,pass,pass,,,,,,,,,,,,,,
+ Flash,lua,codecontests-1271-a-suits-lua,pass,,,,,,,,,,,,,pass,,
+ Flash,lua,codecontests-1300-a-non-zero-lua,pass,,,,,,pass,,,,,,,,,
+ Flash,lua,codecontests-1328-a-divisibility-problem-lua,pass,pass,,,,,,,,pass,,,,,,
+-Flash,lua,codecontests-1392-a-omkar-and-password-lua,pass,pass,,,,,,,,pass,,,,,,
++Flash,lua,codecontests-1392-a-omkar-and-password-lua,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,lua,codecontests-145-a-lucky-conversion-lua,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,lua,codecontests-1475-a-odd-divisor-lua,pass,,,,,,,,,,,,,,,
+ Flash,lua,codecontests-1490-a-dense-array-lua,pass,,,,,,,,,,,,,,,
+@@ -720,11 +720,11 @@
+ Flash,lua,codecontests-1620-a-equal-or-not-equal-lua,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,lua,codecontests-168-a-wizards-and-demonstration-lua,pass,,,,,,,,,,,,,,,
+ Flash,lua,codecontests-21-c-stripe-2-lua,pass,pass,,,,,,,,pass,,,,,,
+-Flash,lua,codecontests-381-a-sereja-and-dima-lua,pass,pass,,,,,,,,,,,,pass,,
++Flash,lua,codecontests-381-a-sereja-and-dima-lua,pass,pass,,,,,pass,,,,,,,pass,,
+ Flash,lua,codecontests-386-a-second-price-auction-lua,pass,pass,,,,,,,,,,,,pass,,
+ Flash,lua,codecontests-401-a-vanya-and-cards-lua,pass,pass,,,,,,,,pass,,,,,,
+ Flash,lua,codecontests-432-a-choosing-teams-lua,pass,pass,,,,,,,,pass,,,,,,
+-Flash,lua,codecontests-463-b-caisa-and-pylons-lua,pass,pass,,,,,,,,pass,,,,,,
++Flash,lua,codecontests-463-b-caisa-and-pylons-lua,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,lua,codecontests-471-a-muh-and-sticks-lua,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,lua,codecontests-476-a-dreamoon-and-stairs-lua,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,lua,codecontests-479-a-expression-lua,pass,pass,,,,,,,,pass,,,,,,
+@@ -733,18 +733,18 @@
+ Flash,lua,codecontests-520-a-pangram-lua,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,lua,codecontests-610-a-pasha-and-stick-lua,pass,pass,,,,,,,,pass,,,,,,
+ Flash,lua,codecontests-617-a-elephant-lua,pass,pass,,,,,,,,pass,,,,,,
+-Flash,lua,codecontests-677-a-vanya-and-fence-lua,pass,pass,,,,,,,,pass,,,,,,
++Flash,lua,codecontests-677-a-vanya-and-fence-lua,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,lua,codecontests-735-a-ostap-and-grasshopper-lua,pass,pass,,,,,,,,pass,,,,,,
+ Flash,lua,codecontests-789-a-anastasia-and-pebbles-lua,pass,,,,,,fail,,,,,,,,,
+ Flash,lua,codecontests-799-a-carrot-cakes-lua,pass,pass,,,,,pass,,,pass,,,,pass,,
+-Flash,lua,codecontests-876-a-trip-for-meal-lua,pass,,,,,,,,,,,,,pass,,
++Flash,lua,codecontests-876-a-trip-for-meal-lua,pass,,,,,,pass,,,,,,,pass,,
+ Flash,lua,codecontests-888-b-buggy-robot-lua,pass,,,,,,,,,,,,,pass,,
+ Flash,lua,codecontests-899-a-splitting-in-teams-lua,pass,,,,,,,,,,,,,,,
+ Flash,lua,codecontests-92-a-chips-lua,pass,,,,,,,,,,,,,,,
+ Flash,lua,codecontests-931-a-friends-meeting-lua,pass,,,,,,,,,,,,,,,
+ Flash,lua,codecontests-984-a-game-lua,pass,pass,,,,,,,,,,,,pass,,
+ Flash,lua,codecontests-990-a-commentary-boxes-lua,pass,pass,,,,,,,,,,,,,,
+-Flash,lua,ex-basics-monitor-rush-lua,pass,pass,,,,,,,,pass,,,,pass,,
++Flash,lua,ex-basics-monitor-rush-lua,pass,pass,,,,,pass,,,pass,,,,pass,,
+ Flash,lua,ex-hamming-lua,pass,,,,,,,,,,,,,pass,,
+ Flash,lua,ex-series-lua,pass,pass,,,,,,,,pass,,,,pass,pass,
+ Flash,lua,humaneval-159-lua,pass,,,,,,,,,,,,,,,
+@@ -753,9 +753,9 @@
+ Flash,moo,codecontests-1047-b-cover-points-moo,pass,,,,,,pass,,,,,,,,,
+ Flash,moo,codecontests-1081-a-definite-game-moo,pass,,,,,,pass,,,,,,,,,
+ Flash,moo,codecontests-1091-a-new-year-and-the-christmas-ornament-moo,pass,,,,,,pass,,,,,,,,,
+-Flash,moo,codecontests-1107-b-digital-root-moo,pass,,,,,,,,,,,,,,,
+-Flash,moo,codecontests-1114-a-got-any-grapes-moo,pass,,,,,,,,,,,,,,,
+-Flash,moo,codecontests-112-a-petya-and-strings-moo,pass,pass,,,,,,,,pass,,,,,,
++Flash,moo,codecontests-1107-b-digital-root-moo,pass,,,,,,pass,,,,,,,,,
++Flash,moo,codecontests-1114-a-got-any-grapes-moo,pass,,,,,,pass,,,,,,,,,
++Flash,moo,codecontests-112-a-petya-and-strings-moo,pass,pass,,,,,pass,,,pass,,,,,,
+ Flash,moo,codecontests-1131-a-sea-battle-moo,pass,pass,,,,,,,,pass,,,,,,
+ Flash,moo,codecontests-1167-a-telephone-number-moo,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,moo,codecontests-1236-a-stones-moo,pass,,,,,,,,,,,,,pass,,
+@@ -763,7 +763,7 @@
+ Flash,moo,codecontests-1300-a-non-zero-moo,pass,,,,,,,,,,,,,pass,,
+ Flash,moo,codecontests-1328-a-divisibility-problem-moo,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,moo,codecontests-1392-a-omkar-and-password-moo,pass,pass,,,,,,,,pass,,,,,,
+-Flash,moo,codecontests-1459-b-move-and-turn-moo,pass,pass,,,,,,,,pass,,,,,,
++Flash,moo,codecontests-1459-b-move-and-turn-moo,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,moo,codecontests-1490-a-dense-array-moo,pass,,,,,,,,,,,,,,,
+ Flash,moo,codecontests-1525-a-potion-making-moo,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,moo,codecontests-1535-a-fair-playoff-moo,pass,pass,,,,,,,,pass,,,,,,
+@@ -792,7 +792,7 @@
+ Flash,moo,codecontests-677-a-vanya-and-fence-moo,pass,pass,,,,,,,,pass,,,,pass,pass,
+ Flash,moo,codecontests-716-a-crazy-computer-moo,pass,,,,,,pass,,,,,,,pass,,
+ Flash,moo,codecontests-735-a-ostap-and-grasshopper-moo,pass,pass,,,,,pass,,,pass,,,,pass,,
+-Flash,moo,codecontests-799-a-carrot-cakes-moo,pass,,,,,,,,,,,,,pass,,
++Flash,moo,codecontests-799-a-carrot-cakes-moo,pass,,,,,,pass,,,,,,,pass,,
+ Flash,moo,codecontests-876-a-trip-for-meal-moo,pass,,,,,,,,,,,,,pass,pass,
+ Flash,moo,codecontests-888-b-buggy-robot-moo,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,moo,codecontests-899-a-splitting-in-teams-moo,pass,pass,,,,,,,,pass,,,,pass,,
+@@ -801,12 +801,12 @@
+ Flash,moo,codecontests-931-a-friends-meeting-moo,pass,,,,,,,,,,,,,,,
+ Flash,moo,codecontests-984-a-game-moo,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,moo,codecontests-990-a-commentary-boxes-moo,pass,,,,,,,,,pass,,,,,,
+-Flash,moo,ex-basics-monitor-rush-moo,pass,pass,,,,,,,,pass,,,,pass,pass,
++Flash,moo,ex-basics-monitor-rush-moo,pass,pass,,,,,pass,,,pass,,,,pass,pass,
+ Flash,moo,humaneval-108-moo,pass,pass,,,,,,,,pass,,,,,,
+ Flash,moo,humaneval-131-moo,pass,pass,,,,,,,,pass,,,,pass,pass,
+ Flash,moo,port-fixed-sqrt,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,odin,codecontests-1091-a-new-year-and-the-christmas-ornament-odin,pass,pass,,,,,pass,,,pass,,,,,pass,
+-Flash,odin,codecontests-1114-a-got-any-grapes-odin,pass,pass,,,,,,,,pass,,,,pass,,
++Flash,odin,codecontests-1114-a-got-any-grapes-odin,pass,pass,,,,,pass,,,pass,,,,pass,,
+ Flash,odin,codecontests-1131-a-sea-battle-odin,pass,pass,,,,,,,,pass,,,,,,
+ Flash,odin,codecontests-1167-a-telephone-number-odin,pass,pass,,,,,,,,pass,,,,,,
+ Flash,odin,codecontests-1236-a-stones-odin,pass,,,,,,,,,,,,,pass,,
+@@ -836,7 +836,7 @@
+ Flash,odin,codecontests-931-a-friends-meeting-odin,pass,pass,,,,,,,,pass,,,,,,
+ Flash,odin,codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-odin,pass,pass,,,,,,,,pass,,,,pass,pass,
+ Flash,odin,codecontests-990-a-commentary-boxes-odin,pass,pass,,,,,,,,pass,,,,pass,pass,
+-Flash,odin,ex-basics-monitor-rush-odin,pass,pass,,,,,,,,pass,,,,pass,,
++Flash,odin,ex-basics-monitor-rush-odin,pass,pass,,,,,pass,,,pass,,,,pass,,
+ Flash,odin,ex-hamming-odin,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,odin,ex-majority-element-odin,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,odin,mbpp-139-odin,pass,pass,,,,,pass,,,pass,,,,pass,,
+@@ -853,8 +853,8 @@
+ Flash,python,codecontests-306-c-white-black-and-white-again-python,pass,pass,,,,,pass,,,pass,,,,,,
+ Flash,python,codecontests-675-c-money-transfers-python,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,python,codecontests-774-e-big-number-and-remainder-python,pass,pass,,,,,pass,,,pass,,,,,,
+-Flash,python,codecontests-852-e-casinos-and-travel-python,pass,pass,,,,,,,,pass,,,,pass,,
+-Flash,python,ex-binary-search-python,pass,pass,,,,,,,,pass,,,,pass,,
++Flash,python,codecontests-852-e-casinos-and-travel-python,pass,pass,,,,,pass,,,pass,,,,pass,,
++Flash,python,ex-binary-search-python,pass,pass,,,,,pass,,,pass,,,,pass,,
+ Flash,python,ex-flower-field-python,pass,pass,,,,,,,,pass,,,,,,
+ Flash,python,ex-hamming-python,pass,pass,,,,,,,,pass,,,,pass,pass,
+ Flash,python,ex-knapsack-python,pass,pass,,,,,,,,pass,,,,pass,,
+@@ -876,23 +876,23 @@
+ Flash,python,humaneval-99-python,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,python,mbpp-103-python,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,python,mbpp-118-python,pass,pass,,,,,pass,,,pass,,,,,,
+-Flash,python,mbpp-170-python,pass,pass,,,,,,,,pass,,,,pass,pass,
+-Flash,python,mbpp-251-python,pass,pass,,,,,,,,pass,,,,pass,,
+-Flash,python,mbpp-259-python,pass,pass,,,,,,,,pass,,,,,,
++Flash,python,mbpp-170-python,pass,pass,,,,,pass,,,pass,,,,pass,pass,
++Flash,python,mbpp-251-python,pass,pass,,,,,pass,,,pass,,,,pass,,
++Flash,python,mbpp-259-python,pass,pass,,,,,pass,,,pass,,,,,,
+ Flash,python,mbpp-264-python,pass,,,,,,,,,pass,,,,pass,,
+ Flash,python,mbpp-283-python,pass,pass,,,,,,,,pass,,,,,,
+ Flash,python,mbpp-292-python,pass,pass,,,,,,,,pass,,,,,,
+ Flash,python,mbpp-308-python,pass,pass,,,,,pass,,,pass,,,,pass,,
+-Flash,python,mbpp-310-python,pass,,,,,,,,,pass,,,,pass,,
+-Flash,python,mbpp-311-python,pass,pass,,,,,,,,,,,,pass,,
+-Flash,python,mbpp-388-python,pass,pass,,,,,,,,,,,,,,
++Flash,python,mbpp-310-python,pass,,,,,,pass,,,pass,,,,pass,,
++Flash,python,mbpp-311-python,pass,pass,,,,,pass,,,,,,,pass,,
++Flash,python,mbpp-388-python,pass,pass,,,,,pass,,,,,,,,,
+ Flash,python,mbpp-420-python,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,python,mbpp-432-python,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,python,mbpp-458-python,pass,pass,,,,,,,,pass,,,,,,
+ Flash,python,mbpp-477-python,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,python,mbpp-557-python,pass,,,,,,,,,,,,,,,
+ Flash,python,mbpp-586-python,pass,,,,,,,,,,,,,pass,,
+-Flash,python,mbpp-606,pass,,,,,,,,,,,,,,,
++Flash,python,mbpp-606,pass,,,,,,,,,,,,,pass,,
+ Flash,python,mbpp-614-python,pass,,,,,,,,,,,,,,,
+ Flash,python,mbpp-616-python,pass,,,,,,,,,,,,,,,
+ Flash,python,mbpp-623-python,pass,,,,,,,,,,,,,pass,,
+@@ -939,17 +939,17 @@
+ Flash,rust,codenet-p01093-rust,pass,pass,,,,,fail,,,pass,,,,pass,,
+ Flash,rust,codenet-p01094-rust,pass,pass,,,,,pass,,,pass,,,,,,
+ Flash,rust,codenet-p01101-rust,pass,pass,,,,,pass,,,pass,,,,,,
+-Flash,rust,codenet-p01109-rust,pass,pass,,,,,,,,pass,,,,pass,,
+-Flash,rust,codenet-p02004-rust,pass,pass,,,,,,,,pass,,,,pass,,
+-Flash,rust,codenet-p02260-rust,pass,,,,,,,,,pass,,,,,,
+-Flash,rust,ex-basics-monitor-rush-rust,pass,pass,,,,,,,,pass,,,,pass,,
++Flash,rust,codenet-p01109-rust,pass,pass,,,,,pass,,,pass,,,,pass,,
++Flash,rust,codenet-p02004-rust,pass,pass,,,,,fail,,,pass,,,,pass,,
++Flash,rust,codenet-p02260-rust,pass,,,,,,pass,,,pass,,,,,,
++Flash,rust,ex-basics-monitor-rush-rust,pass,pass,,,,,pass,,,pass,,,,pass,,
+ Flash,rust,ex-hamming-rust,pass,pass,,,,,,,,pass,,,,,,
+ Flash,rust,ex-majority-element-rust,pass,pass,,,,,,,,pass,,,,,,
+ Flash,rust,humaneval-131-rust,pass,,,,,,,,,,,,,,,
+ Flash,rust,humaneval-140-rust,pass,pass,,,,,,,,pass,,,,,,
+ Flash,rust,humaneval-155-rust,pass,pass,,,,,,,,pass,,,,,,
+ Flash,rust,humaneval-157-rust,pass,,,,,,,,,,,,,pass,pass,
+-Flash,rust,humaneval-158-rust,pass,pass,,,,,,,,pass,,,,,,
++Flash,rust,humaneval-158-rust,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,rust,humaneval-159-rust,pass,pass,,,,,,,,pass,,,,,,
+ Flash,rust,humaneval-35-rust,pass,pass,,,,,,,,,,,,pass,,
+ Flash,rust,humaneval-43-rust,pass,,,,,,,,,,,,,,,
+@@ -997,8 +997,8 @@
+ Flash,scala,humaneval-99-scala,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,scala,mbpp-118-scala,pass,pass,,,,,pass,,,pass,,,,,,
+ Flash,scala,mbpp-139-scala,pass,pass,,,,,pass,,,pass,,,,,,
+-Flash,scala,mbpp-251-scala,pass,pass,,,,,,,,pass,,,,,,
+-Flash,scala,mbpp-259-scala,pass,pass,,,,,,,,pass,,,,,,
++Flash,scala,mbpp-251-scala,pass,pass,,,,,pass,,,pass,,,,,,
++Flash,scala,mbpp-259-scala,pass,pass,,,,,pass,,,pass,,,,,,
+ Flash,scala,mbpp-292-scala,pass,pass,,,,,,,,pass,,,,,,
+ Flash,scala,mbpp-293-scala,pass,pass,,,,,pass,,,pass,,,,pass,pass,
+ Flash,scala,mbpp-308-scala,pass,pass,,,,,pass,,,pass,,,,pass,,
+@@ -1030,7 +1030,7 @@
+ Flash,starlark,codecontests-429-d-tricky-function-starlark,pass,pass,,,,,,,,pass,,,,,,
+ Flash,starlark,codecontests-465-a-inc-arg-starlark,pass,pass,,,,,,,,pass,,,,,,
+ Flash,starlark,codecontests-774-e-big-number-and-remainder-starlark,pass,pass,,,,,pass,,,pass,,,,,,
+-Flash,starlark,codecontests-852-e-casinos-and-travel-starlark,pass,pass,,,,,,,,pass,,,,pass,,
++Flash,starlark,codecontests-852-e-casinos-and-travel-starlark,pass,pass,,,,,pass,,,pass,,,,pass,,
+ Flash,starlark,codecontests-931-a-friends-meeting-starlark,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,starlark,ex-hamming-starlark,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,starlark,humaneval-101-starlark,pass,pass,,,,,,,,pass,,,,,,
+@@ -1050,21 +1050,21 @@
+ Flash,starlark,humaneval-26-starlark,pass,pass,,,,,,,,pass,,,,,,
+ Flash,starlark,humaneval-35-starlark,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,starlark,humaneval-42-starlark,pass,pass,,,,,,,,pass,,,,pass,,
+-Flash,starlark,humaneval-43-starlark,pass,pass,,,,,,,,pass,,,,,,
++Flash,starlark,humaneval-43-starlark,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,starlark,humaneval-52-starlark,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,starlark,humaneval-73-starlark,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,starlark,humaneval-82-starlark,pass,pass,,,,,,,,pass,,,,,,
+ Flash,starlark,mbpp-103-starlark,pass,pass,,,,,,,,pass,,,,,,
+ Flash,starlark,mbpp-118-starlark,pass,,,,,,pass,,,pass,,,,pass,,
+ Flash,starlark,mbpp-132-starlark,pass,pass,,,,,pass,,,pass,,,,pass,,
+-Flash,starlark,mbpp-139-starlark,pass,,,,,,,,,pass,,,,,,
+-Flash,starlark,mbpp-170-starlark,pass,pass,,,,,,,,pass,,,,pass,,
+-Flash,starlark,mbpp-251-starlark,pass,,,,,,,,,pass,,,,pass,,
+-Flash,starlark,mbpp-259-starlark,pass,,,,,,,,,pass,,,,,,
++Flash,starlark,mbpp-139-starlark,pass,,,,,,pass,,,pass,,,,,,
++Flash,starlark,mbpp-170-starlark,pass,pass,,,,,pass,,,pass,,,,pass,,
++Flash,starlark,mbpp-251-starlark,pass,,,,,,pass,,,pass,,,,pass,,
++Flash,starlark,mbpp-259-starlark,pass,,,,,,pass,,,pass,,,,,,
+ Flash,starlark,mbpp-283-starlark,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,starlark,mbpp-292-starlark,pass,,,,,,,,,pass,,,,pass,,
+ Flash,starlark,mbpp-308-starlark,pass,pass,,,,,,,,pass,,,,,,
+-Flash,starlark,mbpp-311-starlark,pass,pass,,,,,,,,pass,,,,pass,,
++Flash,starlark,mbpp-311-starlark,pass,pass,,,,,pass,,,pass,,,,pass,,
+ Flash,starlark,mbpp-388-starlark,pass,,,,,,,,,pass,,,,,,
+ Flash,starlark,mbpp-414-starlark,pass,,,,,,,,,,,,,,,
+ Flash,starlark,mbpp-420-starlark,pass,pass,,,,,,,,pass,,,,pass,,
+@@ -1090,7 +1090,7 @@
+ Flash,zig,codecontests-1054-a-elevator-or-stairs-zig,pass,pass,,,,,fail,,,pass,,,,,pass,
+ Flash,zig,codecontests-1091-a-new-year-and-the-christmas-ornament-zig,pass,pass,,,,,fail,,,pass,,,,,,
+ Flash,zig,codecontests-1114-a-got-any-grapes-zig,pass,,,,,,,,,,,,,,,
+-Flash,zig,codecontests-112-a-petya-and-strings-zig,pass,pass,,,,,,,,pass,,,,,,
++Flash,zig,codecontests-112-a-petya-and-strings-zig,pass,pass,,,,,pass,,,pass,,,,,,
+ Flash,zig,codecontests-1131-a-sea-battle-zig,pass,pass,,,,,,,,,,,,pass,,
+ Flash,zig,codecontests-1167-a-telephone-number-zig,pass,pass,,,,,,,,pass,,,,pass,,
+ Flash,zig,codecontests-1236-a-stones-zig,pass,,,,,,,,,,,,,,,
+--- a/docs/RESULTS.md
++++ b/docs/RESULTS.md
+@@ -11,12 +11,12 @@
+ | inky | 1000 | 0 | 0 |
+ | DeepSeek v4.1 Flash | 788 | 0 | 212 |
+ | Hydrogen | 767 | 0 | 233 |
+-| Grok | 436 | 0 | 564 |
++| Grok | 456 | 0 | 544 |
++| Luna | 173 | 22 | 805 |
+ | Spark | 69 | 2 | 929 |
++| Terra | 63 | 1 | 936 |
+ | Haiku | 0 | 0 | 1000 |
+-| Luna | 107 | 16 | 877 |
+ | Sonnet | 0 | 0 | 1000 |
+-| Terra | 63 | 1 | 936 |
+ 
+ ## Pro
+ 
+@@ -26,7 +26,7 @@
+ | DeepSeek v4.1 Flash | 90 | 0 | 10 |
+ | Grok | 90 | 2 | 8 |
+ | DeepSeek v4.0 Pro | 77 | 6 | 17 |
+-| MiniMax M4 | 60 | 4 | 36 |
++| MiniMax M4 | 69 | 4 | 27 |
+ | Spark | 20 | 0 | 80 |
+ | Terra | 12 | 5 | 83 |
+ | Sol 6.2 | 2 | 0 | 98 |
+@@ -43,9 +43,9 @@
+ | Neon | 20 | 0 | 0 |
+ | DeepSeek v4.0 Pro | 13 | 7 | 0 |
+ | Grok | 9 | 6 | 5 |
++| Astra 6.2 | 8 | 3 | 9 |
+ | Sol 6.2 | 6 | 12 | 2 |
+ | Terra | 6 | 13 | 1 |
+-| Astra 6.2 | 8 | 3 | 9 |
+ | DeepSeek v4.1 Flash | 0 | 20 | 0 |
+ | Haiku | 0 | 0 | 20 |
+ | inky | 0 | 0 | 20 |
