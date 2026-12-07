@@ -16,7 +16,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | c | codecontests-1392-a-omkar-and-password-c | ✅ | ✅ | ✅ |  |  |  |
 | c | codecontests-1433-g-reducing-delivery-cost-c | ❌ |  | ✅ |  |  |  |
 | c | codecontests-1455-a-strange-functions-c |  |  | ✅ |  |  |  |
-| c | codecontests-1458-a-row-gcd-c |  |  | ✅ |  |  |  |
+| c | codecontests-1458-a-row-gcd-c |  | ✅ | ✅ |  |  |  |
 | c | codecontests-1463-a-dungeon-c |  |  | ✅ |  |  |  |
 | c | codecontests-1473-a-replacing-elements-c |  |  | ✅ |  |  |  |
 | c | codecontests-1475-a-odd-divisor-c |  |  | ✅ |  |  |  |
