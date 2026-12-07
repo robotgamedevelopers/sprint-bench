@@ -102,7 +102,7 @@ No Frontier cards have been selected yet.
 | lua | codecontests-1366-g-construct-the-string-lua | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
 | lua | codecontests-1458-d-flip-and-reverse-lua | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
 | lua | codecontests-230-c-shifts-lua | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ❌ |  |
-| moo | codecontests-1037-g-a-game-on-strings-moo | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  |  |  |
+| moo | codecontests-1037-g-a-game-on-strings-moo | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |
 | moo | codecontests-1081-h-palindromic-magic-moo | ❌ |  | ❌ |  |  |  |  | ✅ | ✅ |  | ❌ |  |
 | moo | codecontests-1182-f-maximum-sine-moo | ❌ |  | ✅ |  |  | ✅ |  | ✅ | ❌ |  | ✅ |  |
 | moo | codecontests-1453-f-even-harder-moo | ❌ | ✅ | ✅ |  |  |  |  | ✅ | ✅ |  | ✅ |  |

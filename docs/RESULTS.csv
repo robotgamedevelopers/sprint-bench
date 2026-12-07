@@ -79,7 +79,7 @@ Pro,lua,codecontests-1119-f-niyaz-and-small-degrees-lua,fail,pass,fail,,,,,,,pas
 Pro,lua,codecontests-1366-g-construct-the-string-lua,fail,pass,pass,,,,,,,pass,,,pass,pass,,
 Pro,lua,codecontests-1458-d-flip-and-reverse-lua,fail,pass,pass,,,,,,,pass,,,pass,pass,,
 Pro,lua,codecontests-230-c-shifts-lua,fail,pass,pass,,,,,,,pass,,,fail,pass,,
-Pro,moo,codecontests-1037-g-a-game-on-strings-moo,fail,pass,pass,,,,,,,pass,,,,pass,,
+Pro,moo,codecontests-1037-g-a-game-on-strings-moo,fail,pass,pass,,,,,,,pass,,,pass,pass,,
 Pro,moo,codecontests-1081-h-palindromic-magic-moo,fail,,fail,,,,,,,pass,,,fail,pass,,
 Pro,moo,codecontests-1182-f-maximum-sine-moo,fail,,pass,,,,,pass,,pass,,,pass,fail,,
 Pro,moo,codecontests-1453-f-even-harder-moo,fail,pass,pass,,,,,,,pass,,,pass,pass,,
