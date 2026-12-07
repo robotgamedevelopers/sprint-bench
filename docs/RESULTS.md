@@ -262,7 +262,6 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | goose | mbpp-311-goose |  |  | ✅ |  |  |  |
 | goose | mbpp-388-goose |  |  | ✅ |  |  |  |
 | goose | mbpp-737-goose |  | ✅ | ✅ |  |  |  |
-| goose | mbpp-99-goose |  |  | ✅ |  |  |  |
 | goose | sprint-math-cyclic-spectrum-identifiability-goose |  |  | ✅ |  |  |  |
 | goose | sprint-math-matching-barrier-goose |  |  | ✅ |  |  |  |
 | goose | sprint-math-one-lie-identification-goose |  |  | ✅ |  |  |  |
@@ -772,7 +771,6 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | zig | codecontests-931-a-friends-meeting-zig |  | ✅ | ✅ |  |  |  |
 | zig | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-zig |  |  | ✅ |  |  |  |
 | zig | codecontests-990-a-commentary-boxes-zig |  |  | ✅ |  |  |  |
-| zig | cyclic-spectrum-identifiability-zig |  |  | ✅ |  |  |  |
 | zig | ex-hamming-zig | ✅ | ✅ | ✅ |  |  |  |
 | zig | humaneval-159-zig | ✅ |  | ✅ |  |  |  |
 | zig | mbpp-606-zig | ✅ |  | ✅ |  |  |  |
@@ -1090,7 +1088,6 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | goose | codecontests-1279-f-new-year-and-handle-change-goose |  |  |  | ✅ |  | ✅ |  |  |
 | goose | codecontests-13-e-holes-goose |  |  |  | ✅ |  |  |  |  |
 | goose | codecontests-1307-f-cow-and-vacation-goose |  |  |  |  |  | ✅ |  |  |
-| goose | codecontests-1313-e-concatenation-with-intersection-goose |  |  |  | ✅ |  | ✅ |  |  |
 | goose | codecontests-1371-f-raging-thunder-goose |  |  |  | ✅ |  | ✅ |  |  |
 | goose | codecontests-1451-a-subtract-or-divide-goose |  | ❌ |  | ✅ |  |  |  |  |
 | goose | codecontests-1458-d-flip-and-reverse-goose | ❌ |  |  | ✅ |  |  |  |  |
@@ -1120,6 +1117,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | goose | mbpp-770-goose |  |  |  | ✅ |  | ✅ |  |  |
 | goose | mbpp-787-goose |  |  |  | ✅ |  | ✅ |  |  |
 | goose | mbpp-803-goose |  |  |  | ✅ |  | ✅ |  |  |
+| goose | mbpp-99-goose |  | ❌ |  | ✅ |  |  |  |  |
 | java | bapc-2025-accidentalarithmetic-java |  |  |  | ✅ |  | ✅ |  |  |
 | java | codecontests-1129-d-isolation-java |  |  |  | ✅ |  |  |  |  |
 | java | codecontests-1131-a-sea-battle-java |  |  |  | ✅ |  | ✅ |  |  |
@@ -1755,7 +1753,6 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | zig | codecontests-1326-f2-wise-men-hard-version-zig |  |  |  | ✅ |  | ✅ |  |  |
 | zig | codecontests-1334-g-substring-search-zig |  |  |  |  |  | ✅ |  |  |
 | zig | codecontests-1353-f-decreasing-heights-zig |  | ❌ |  | ✅ |  |  |  |  |
-| zig | codecontests-1361-e-james-and-the-chase-zig |  |  |  |  |  | ✅ |  |  |
 | zig | codecontests-1366-f-jog-around-the-graph-zig |  |  |  | ✅ |  | ✅ |  |  |
 | zig | codecontests-1371-f-raging-thunder-zig |  |  |  | ✅ |  | ✅ |  |  |
 | zig | codecontests-1389-c-good-string-zig |  | ❌ |  | ✅ |  |  |  |  |
@@ -1785,6 +1782,7 @@ Each table tracks candidates for its current tier. Only the first attempt counts
 | zig | codecontests-735-a-ostap-and-grasshopper-zig |  | ❌ |  | ✅ |  |  |  |  |
 | zig | codecontests-743-a-vladik-and-flights-zig |  | ❌ |  | ✅ |  |  |  |  |
 | zig | codecontests-789-a-anastasia-and-pebbles-zig |  | ❌ |  | ✅ |  |  |  |  |
+| zig | cyclic-spectrum-identifiability-zig |  | ❌ |  | ✅ |  |  |  |  |
 
 ## Heavy
 
