@@ -30,12 +30,9 @@ Failed includes card timeouts. Not Attempted includes every card without a recor
 | Spark | 14 | 0 | 86 |
 | Terra | 12 | 5 | 83 |
 | Sol 6.2 | 2 | 0 | 98 |
-| Astra 6.2 | 0 | 0 | 100 |
 | Haiku | 0 | 0 | 100 |
 | inky | 0 | 100 | 0 |
 | Luna | 0 | 0 | 100 |
-| Neon | 0 | 0 | 100 |
-| Opus 5.5 | 0 | 0 | 100 |
 | Sonnet | 0 | 0 | 100 |
 
 ## Heavy
