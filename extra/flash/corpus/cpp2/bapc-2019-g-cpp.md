@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: bapc-2019-g-cpp
+language: cpp2
+corpus_language: cpp
+revision: 1
+base: 349c2ba1f9aa42734fc320a772943b30e71855a6
+base_files_sha256: d8033197aca8e47a8d429cc996647265a51461ea49e3f86f2dbfd007c75334ac
+cases_sha256: bdc62400d40730b08fc97c36bbc5dd58d5135939987e1a05d31b640db649dbdd
+owned: main.cpp
+licence: CC-BY-SA-4.0
+notice: extra/flash/corpus/cpp2/bapc-2019-g-cpp.base/NOTICE.md
+---
+tier: pro
+PATHS: main.cpp
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=cpp2 source=bapc/2019-g kind=spec-impl
+
 # Gluttonous Goop (C++)
 
 ## The task
@@ -57,5 +77,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from BAPC `G` at `sha256:4207e` (CC-BY-SA-4.0, "Gluttonous Goop" by Mees de Vries, BAPC 2019; rights holder: Mees de Vries; licence CC-BY-SA-4.0 (problem.yaml license: 'cc by-sa')); see `NOTICE.md`.
-
-[Full card](../extra/pro/corpus/cpp2/bapc-2019-g-cpp.md) · [Starter files](../extra/pro/corpus/cpp2/bapc-2019-g-cpp.base/)

@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-inky-v306-80f82c3c1bf2",
- "digest": "831f71b3cb646ffe94e9d4c918df0fa340766164c06fbd7dcee6155eaffdd629",
- "version": "inky-v306-80f82c3c1bf2",
+ "panel": "sprint-bench-panel-inky-v306-89dac8792848",
+ "digest": "7ca029c9816f28c8904b56a44e32d191f529090061e027cb6cc8afcd9f5bf422",
+ "version": "inky-v306-89dac8792848",
  "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
  "cards": [
   {
@@ -1870,7 +1870,7 @@
    "base_files_sha256": "d8033197aca8e47a8d429cc996647265a51461ea49e3f86f2dbfd007c75334ac",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/cpp2/bapc-2020-c-cpp",
@@ -25842,7 +25842,7 @@
    "base_files_sha256": "d3e12d58225718b4e4b027855f89af6d65b5481ab0a986e4626380e390951dd5",
    "owned": "main.star",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/starlark/codecontests-1458-d-flip-and-reverse-starlark",
@@ -30512,7 +30512,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-inky-v306-dcfcda1740e8",
-  "digest": "dbe4b89629874c2dc7bb991608fe6127e6f8dfb1b46c0ae3ef18ff99fde50b96"
+  "panel": "sprint-bench-panel-inky-v306-80f82c3c1bf2",
+  "digest": "831f71b3cb646ffe94e9d4c918df0fa340766164c06fbd7dcee6155eaffdd629"
  }
 }
