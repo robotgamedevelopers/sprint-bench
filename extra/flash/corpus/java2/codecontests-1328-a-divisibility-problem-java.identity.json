@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1328A",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1328-a-divisibility-problem"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1328-a-divisibility-problem"
+ ]
+}

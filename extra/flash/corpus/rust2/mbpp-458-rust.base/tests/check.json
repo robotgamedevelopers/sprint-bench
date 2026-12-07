@@ -1,0 +1,84 @@
+{
+ "canary": "sprint-corpus-a1d4adf2-d465-4670-90ef-27d33fd70eb7",
+ "language": "rust",
+ "toolchain": [
+  {
+   "cmd": [
+    "rustc",
+    "--version"
+   ],
+   "pattern": "rustc (\\d+\\.\\d+(?:\\.\\d+)?)",
+   "min": "1.98"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "rustc",
+   "--edition=2021",
+   "-C",
+   "debuginfo=0",
+   "-o",
+   "tests/gate.bin",
+   "tests/gate_driver.rs"
+  ]
+ ],
+ "run": [
+  "tests/gate.bin"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "rectangle_area",
+    "params": [
+     {
+      "name": "l",
+      "type": "int"
+     },
+     {
+      "name": "b",
+      "type": "int"
+     }
+    ],
+    "returns": "int",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "rectangle_area",
+   "args": [
+    10,
+    20
+   ],
+   "expected": {
+    "value": 200
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "rectangle_area",
+   "args": [
+    10,
+    5
+   ],
+   "expected": {
+    "value": 50
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "rectangle_area",
+   "args": [
+    4,
+    2
+   ],
+   "expected": {
+    "value": 8
+   }
+  }
+ ]
+}

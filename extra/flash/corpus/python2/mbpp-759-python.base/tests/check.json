@@ -1,0 +1,340 @@
+{
+ "canary": "sprint-corpus-bddbf633-b1f7-41f6-9d11-0b3959928a6e",
+ "language": "python",
+ "toolchain": [
+  {
+   "cmd": [
+    "python3",
+    "--version"
+   ],
+   "min": "3.11"
+  }
+ ],
+ "env": {
+  "PYTHONDONTWRITEBYTECODE": "1"
+ },
+ "build": [
+  [
+   "python3",
+   "-I",
+   "-B",
+   "-c",
+   "import ast, sys; ast.parse(open(sys.argv[1]).read(), sys.argv[1])",
+   "759.py"
+  ]
+ ],
+ "run": [
+  "python3",
+  "-I",
+  "-B",
+  "tests/gate_driver.py"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "is_decimal",
+    "params": [
+     {
+      "name": "num",
+      "type": "string"
+     }
+    ],
+    "returns": "bool",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "is_decimal",
+   "args": [
+    "123.11"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "is_decimal",
+   "args": [
+    "e666.86"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "is_decimal",
+   "args": [
+    "3.124587"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "is_decimal",
+   "args": [
+    "1.11"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "is_decimal",
+   "args": [
+    "1.1.11"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "is_decimal",
+   "args": [
+    ""
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "is_decimal",
+   "args": [
+    "1"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "is_decimal",
+   "args": [
+    "."
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "is_decimal",
+   "args": [
+    "11"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "is_decimal",
+   "args": [
+    "o"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "is_decimal",
+   "args": [
+    "T"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "is_decimal",
+   "args": [
+    "123"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "is_decimal",
+   "args": [
+    "TD"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "is_decimal",
+   "args": [
+    ".."
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "is_decimal",
+   "args": [
+    "1."
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "is_decimal",
+   "args": [
+    "1.1"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "is_decimal",
+   "args": [
+    "VJ"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "is_decimal",
+   "args": [
+    "TDH"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "is_decimal",
+   "args": [
+    "..."
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "is_decimal",
+   "args": [
+    "1231"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "is_decimal",
+   "args": [
+    "1.."
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "is_decimal",
+   "args": [
+    "1..2"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "is_decimal",
+   "args": [
+    "1.1$"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "is_decimal",
+   "args": [
+    "123."
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "is_decimal",
+   "args": [
+    "TTDH"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "is_decimal",
+   "args": [
+    "T..D"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "is_decimal",
+   "args": [
+    "12311"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p027",
+   "fn": "is_decimal",
+   "args": [
+    "21111"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p028",
+   "fn": "is_decimal",
+   "args": [
+    "1.1.1"
+   ],
+   "expected": {
+    "value": false
+   }
+  }
+ ]
+}

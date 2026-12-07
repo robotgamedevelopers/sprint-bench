@@ -1,0 +1,447 @@
+{
+ "canary": "sprint-corpus-ccca1913-7691-43ed-9c20-a3936e18eaac",
+ "language": "java",
+ "toolchain": [
+  {
+   "cmd": [
+    "javac",
+    "-version"
+   ],
+   "min": "21",
+   "pattern": "(\\d+)(?:\\.\\d+)?"
+  },
+  {
+   "cmd": [
+    "java",
+    "-version"
+   ],
+   "min": "21",
+   "pattern": "(\\d+)(?:\\.\\d+)?"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "javac",
+   "-J-XX:ActiveProcessorCount=1",
+   "--release",
+   "21",
+   "-encoding",
+   "UTF-8",
+   "-d",
+   "tests/gate/classes",
+   "CardTuple.java",
+   "Solution.java",
+   "tests/gate/CardDriver.java"
+  ]
+ ],
+ "run": [
+  "java",
+  "-XX:ActiveProcessorCount=1",
+  "-cp",
+  "tests/gate/classes",
+  "CardDriver",
+  "tests/gate/inputs.tsv"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "max_element",
+    "params": [
+     {
+      "name": "l",
+      "type": "list<int>"
+     }
+    ],
+    "returns": "int",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "max_element",
+   "args": [
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   "expected": {
+    "value": 3
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "max_element",
+   "args": [
+    [
+     5,
+     3,
+     -5,
+     2,
+     -3,
+     3,
+     9,
+     0,
+     124,
+     1,
+     -10
+    ]
+   ],
+   "expected": {
+    "value": 124
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "max_element",
+   "args": [
+    [
+     99
+    ]
+   ],
+   "expected": {
+    "value": 99
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "max_element",
+   "args": [
+    [
+     0,
+     1
+    ]
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "max_element",
+   "args": [
+    [
+     100
+    ]
+   ],
+   "expected": {
+    "value": 100
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "max_element",
+   "args": [
+    [
+     101
+    ]
+   ],
+   "expected": {
+    "value": 101
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "max_element",
+   "args": [
+    [
+     1,
+     1,
+     1
+    ]
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "max_element",
+   "args": [
+    [
+     0,
+     1,
+     0
+    ]
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "max_element",
+   "args": [
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "max_element",
+   "args": [
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "max_element",
+   "args": [
+    [
+     -2,
+     -3,
+     0
+    ]
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "max_element",
+   "args": [
+    [
+     2,
+     2,
+     2,
+     2
+    ]
+   ],
+   "expected": {
+    "value": 2
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "max_element",
+   "args": [
+    [
+     1,
+     -1000
+    ]
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "max_element",
+   "args": [
+    [
+     49,
+     100
+    ]
+   ],
+   "expected": {
+    "value": 100
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "max_element",
+   "args": [
+    [
+     100,
+     100
+    ]
+   ],
+   "expected": {
+    "value": 100
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "max_element",
+   "args": [
+    [
+     -1,
+     -4,
+     -5
+    ]
+   ],
+   "expected": {
+    "value": -1
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "max_element",
+   "args": [
+    [
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   ],
+   "expected": {
+    "value": 2
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "max_element",
+   "args": [
+    [
+     -1000
+    ]
+   ],
+   "expected": {
+    "value": -1000
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "max_element",
+   "args": [
+    [
+     3,
+     2,
+     2,
+     2,
+     5
+    ]
+   ],
+   "expected": {
+    "value": 5
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "max_element",
+   "args": [
+    [
+     -1001
+    ]
+   ],
+   "expected": {
+    "value": -1001
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "max_element",
+   "args": [
+    [
+     8,
+     7,
+     6,
+     5,
+     4,
+     3
+    ]
+   ],
+   "expected": {
+    "value": 8
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "max_element",
+   "args": [
+    [
+     2,
+     2,
+     2,
+     1,
+     2,
+     2
+    ]
+   ],
+   "expected": {
+    "value": 2
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "max_element",
+   "args": [
+    [
+     8,
+     6,
+     6,
+     4,
+     6,
+     3
+    ]
+   ],
+   "expected": {
+    "value": 8
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "max_element",
+   "args": [
+    [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   ],
+   "expected": {
+    "value": 2
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "max_element",
+   "args": [
+    [
+     2,
+     1,
+     3,
+     2,
+     2,
+     2
+    ]
+   ],
+   "expected": {
+    "value": 3
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "max_element",
+   "args": [
+    [
+     3,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   ],
+   "expected": {
+    "value": 3
+   }
+  }
+ ]
+}

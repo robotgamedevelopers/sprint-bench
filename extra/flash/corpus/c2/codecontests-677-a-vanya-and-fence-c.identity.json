@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:677A",
+ "language": "c",
+ "revision": 1,
+ "aliases": [
+  "codecontests:677-a-vanya-and-fence"
+ ],
+ "source_ids": [
+  "codecontests/677-a-vanya-and-fence"
+ ],
+ "port_of": null
+}

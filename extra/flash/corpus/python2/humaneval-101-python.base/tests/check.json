@@ -1,0 +1,411 @@
+{
+ "canary": "sprint-corpus-a4d1a833-6f3e-4575-9794-43dea7a60bff",
+ "language": "python",
+ "toolchain": [
+  {
+   "cmd": [
+    "python3",
+    "--version"
+   ],
+   "min": "3.11"
+  }
+ ],
+ "env": {
+  "PYTHONDONTWRITEBYTECODE": "1"
+ },
+ "build": [
+  [
+   "python3",
+   "-I",
+   "-B",
+   "-c",
+   "import ast, sys; ast.parse(open(sys.argv[1]).read(), sys.argv[1])",
+   "101.py"
+  ]
+ ],
+ "run": [
+  "python3",
+  "-I",
+  "-B",
+  "tests/gate_driver.py"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "words_string",
+    "params": [
+     {
+      "name": "s",
+      "type": "string"
+     }
+    ],
+    "returns": "list<string>",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "words_string",
+   "args": [
+    "Hi, my name is John"
+   ],
+   "expected": {
+    "value": [
+     "Hi",
+     "my",
+     "name",
+     "is",
+     "John"
+    ]
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "words_string",
+   "args": [
+    "One, two, three, four, five, six"
+   ],
+   "expected": {
+    "value": [
+     "One",
+     "two",
+     "three",
+     "four",
+     "five",
+     "six"
+    ]
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "words_string",
+   "args": [
+    "Hi, my name"
+   ],
+   "expected": {
+    "value": [
+     "Hi",
+     "my",
+     "name"
+    ]
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "words_string",
+   "args": [
+    "One,, two, three, four, five, six,"
+   ],
+   "expected": {
+    "value": [
+     "One",
+     "two",
+     "three",
+     "four",
+     "five",
+     "six"
+    ]
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "words_string",
+   "args": [
+    ""
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "words_string",
+   "args": [
+    "ahmed     , gamal"
+   ],
+   "expected": {
+    "value": [
+     "ahmed",
+     "gamal"
+    ]
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "words_string",
+   "args": [
+    " "
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "words_string",
+   "args": [
+    ","
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "words_string",
+   "args": [
+    ",,"
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "words_string",
+   "args": [
+    "  "
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "words_string",
+   "args": [
+    "   "
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "words_string",
+   "args": [
+    ",,,"
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "words_string",
+   "args": [
+    ",,,,"
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "words_string",
+   "args": [
+    "B"
+   ],
+   "expected": {
+    "value": [
+     "B"
+    ]
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "words_string",
+   "args": [
+    "H"
+   ],
+   "expected": {
+    "value": [
+     "H"
+    ]
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "words_string",
+   "args": [
+    "s"
+   ],
+   "expected": {
+    "value": [
+     "s"
+    ]
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "words_string",
+   "args": [
+    "i"
+   ],
+   "expected": {
+    "value": [
+     "i"
+    ]
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "words_string",
+   "args": [
+    "o"
+   ],
+   "expected": {
+    "value": [
+     "o"
+    ]
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "words_string",
+   "args": [
+    "n"
+   ],
+   "expected": {
+    "value": [
+     "n"
+    ]
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "words_string",
+   "args": [
+    "?"
+   ],
+   "expected": {
+    "value": [
+     "?"
+    ]
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "words_string",
+   "args": [
+    "e"
+   ],
+   "expected": {
+    "value": [
+     "e"
+    ]
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "words_string",
+   "args": [
+    "b"
+   ],
+   "expected": {
+    "value": [
+     "b"
+    ]
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "words_string",
+   "args": [
+    "h"
+   ],
+   "expected": {
+    "value": [
+     "h"
+    ]
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "words_string",
+   "args": [
+    "y"
+   ],
+   "expected": {
+    "value": [
+     "y"
+    ]
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "words_string",
+   "args": [
+    "a"
+   ],
+   "expected": {
+    "value": [
+     "a"
+    ]
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "words_string",
+   "args": [
+    "m"
+   ],
+   "expected": {
+    "value": [
+     "m"
+    ]
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "words_string",
+   "args": [
+    "d"
+   ],
+   "expected": {
+    "value": [
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "p027",
+   "fn": "words_string",
+   "args": [
+    "S"
+   ],
+   "expected": {
+    "value": [
+     "S"
+    ]
+   }
+  },
+  {
+   "id": "p028",
+   "fn": "words_string",
+   "args": [
+    "A"
+   ],
+   "expected": {
+    "value": [
+     "A"
+    ]
+   }
+  },
+  {
+   "id": "p029",
+   "fn": "words_string",
+   "args": [
+    "r"
+   ],
+   "expected": {
+    "value": [
+     "r"
+    ]
+   }
+  }
+ ]
+}

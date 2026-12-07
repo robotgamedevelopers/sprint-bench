@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1028-a-find-square"
+ ],
+ "identity": "card-identity/1",
+ "language": "c",
+ "port_of": null,
+ "problem_key": "codeforces:1028A",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1028-a-find-square"
+ ]
+}
