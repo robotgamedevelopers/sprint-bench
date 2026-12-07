@@ -27,7 +27,7 @@ No Frontier cards have been selected yet.
 | lobster | codecontests-1238-g-adilbek-and-the-watering-system-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  |  |
 | lobster | codecontests-1370-e-binary-subsequence-rotation-lobster | ❌ | ❌ |  | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ❌ |
 | lobster | codecontests-1392-i-kevin-and-grid-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ❌ |
-| lobster | codecontests-1470-e-strange-permutation-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ | ✅ | ✅ |  | ❌ |  |  |
+| lobster | codecontests-1470-e-strange-permutation-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  |  |
 | lobster | codecontests-1486-e-paired-payment-lobster | ❌ | ✅ |  | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  |  |
 | lobster | codecontests-1508-f-optimal-encoding-lobster | ❌ | ❌ |  | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ |  |  |
 | lobster | codecontests-865-d-buy-low-sell-high-lobster | ❌ | ❌ |  | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ |  |  |
