@@ -299,10 +299,10 @@ No Frontier cards have been selected yet.
 | csharp | codecontests-365-a-good-number-csharp | ✅ |  |  |  |  |  |  |
 | csharp | codecontests-381-a-sereja-and-dima-csharp | ✅ |  |  |  |  | ✅ |  |
 | csharp | codecontests-386-a-second-price-auction-csharp | ✅ |  |  |  |  |  |  |
-| csharp | codecontests-4-a-watermelon-csharp | ✅ | ✅ |  |  | ✅ |  |  |
+| csharp | codecontests-4-a-watermelon-csharp | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | csharp | codecontests-448-d-multiplication-table-csharp | ✅ | ✅ |  |  | ✅ |  |  |
 | csharp | codecontests-465-a-inc-arg-csharp | ✅ | ✅ |  |  | ✅ | ✅ |  |
-| csharp | codecontests-476-a-dreamoon-and-stairs-csharp | ✅ | ✅ |  |  | ✅ |  |  |
+| csharp | codecontests-476-a-dreamoon-and-stairs-csharp | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | csharp | codecontests-479-a-expression-csharp | ✅ | ✅ |  |  | ✅ |  |  |
 | csharp | codecontests-50-a-domino-piling-csharp | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | csharp | codecontests-50-b-choosing-symbol-pairs-csharp | ✅ |  |  |  |  | ✅ |  |
@@ -397,7 +397,7 @@ No Frontier cards have been selected yet.
 | go | codecontests-1459-b-move-and-turn-go | ✅ | ✅ |  |  | ✅ |  |  |
 | go | codecontests-1562-a-the-miracle-and-the-sleeper-go | ✅ | ✅ |  |  | ✅ |  |  |
 | go | codecontests-21-c-stripe-2-go | ✅ | ✅ |  |  | ✅ |  |  |
-| go | codecontests-230-c-shifts-go | ✅ | ✅ |  |  | ✅ |  |  |
+| go | codecontests-230-c-shifts-go | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | go | codecontests-448-d-multiplication-table-go | ✅ | ✅ |  |  | ✅ |  |  |
 | go | codecontests-474-d-flowers-go | ✅ | ✅ |  |  | ✅ |  |  |
 | go | codecontests-799-a-carrot-cakes-go | ✅ | ✅ |  |  |  |  |  |
@@ -533,7 +533,7 @@ No Frontier cards have been selected yet.
 | java | codecontests-287-a-iq-test-java | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | java | codecontests-296-b-yaroslav-and-two-strings-java | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | java | codecontests-320-b-ping-pong-easy-version-java | ✅ | ✅ |  |  | ✅ |  |  |
-| java | codecontests-332-a-down-the-hatch-java | ✅ | ✅ |  |  | ✅ |  |  |
+| java | codecontests-332-a-down-the-hatch-java | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | java | codecontests-337-a-puzzles-java | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | java | codecontests-365-a-good-number-java | ✅ | ✅ |  |  | ✅ |  |  |
 | java | codecontests-374-d-inna-and-sequence-java | ✅ | ✅ |  |  | ✅ |  |  |
@@ -587,7 +587,7 @@ No Frontier cards have been selected yet.
 | js | codenet-p00590-js | ✅ | ✅ |  |  | ✅ |  |  |
 | js | codenet-p00591-js | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | js | codenet-p00603-js | ✅ | ✅ |  |  | ✅ |  |  |
-| js | codenet-p00637-js | ✅ | ✅ |  |  | ✅ |  |  |
+| js | codenet-p00637-js | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | js | codenet-p00740-js | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | js | codenet-p00753-js | ✅ | ✅ |  |  | ✅ |  |  |
 | js | codenet-p00754-js | ✅ | ✅ |  |  | ✅ |  |  |
@@ -676,7 +676,7 @@ No Frontier cards have been selected yet.
 | kotlin | mbpp-132-kotlin | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | kotlin | mbpp-139-kotlin | ✅ | ✅ |  |  | ✅ |  |  |
 | kotlin | mbpp-251-kotlin | ✅ | ✅ |  |  | ✅ | ✅ |  |
-| kotlin | mbpp-259-kotlin | ✅ | ✅ |  |  | ✅ |  |  |
+| kotlin | mbpp-259-kotlin | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | kotlin | mbpp-292-kotlin | ✅ | ✅ |  |  | ✅ |  |  |
 | kotlin | mbpp-293-kotlin | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | kotlin | mbpp-308-kotlin | ✅ | ✅ |  |  | ✅ |  |  |
@@ -914,7 +914,7 @@ No Frontier cards have been selected yet.
 | python | mbpp-310-python | ✅ |  |  |  | ✅ | ✅ |  |
 | python | mbpp-311-python | ✅ | ✅ |  |  |  | ✅ |  |
 | python | mbpp-388-python | ✅ | ✅ |  |  |  |  |  |
-| python | mbpp-420-python | ✅ | ✅ |  |  | ✅ |  |  |
+| python | mbpp-420-python | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | python | mbpp-432-python | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | python | mbpp-458-python | ✅ | ✅ |  |  | ✅ |  |  |
 | python | mbpp-477-python | ✅ | ✅ |  |  | ✅ | ✅ |  |
@@ -1087,7 +1087,7 @@ No Frontier cards have been selected yet.
 | starlark | mbpp-132-starlark | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | starlark | mbpp-139-starlark | ✅ |  |  |  | ✅ |  |  |
 | starlark | mbpp-170-starlark | ✅ | ✅ |  |  | ✅ | ✅ |  |
-| starlark | mbpp-251-starlark | ✅ |  |  |  | ✅ |  |  |
+| starlark | mbpp-251-starlark | ✅ |  |  |  | ✅ | ✅ |  |
 | starlark | mbpp-259-starlark | ✅ |  |  |  | ✅ |  |  |
 | starlark | mbpp-283-starlark | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | starlark | mbpp-292-starlark | ✅ |  |  |  | ✅ | ✅ |  |
@@ -1110,7 +1110,7 @@ No Frontier cards have been selected yet.
 | starlark | mbpp-614-starlark | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | starlark | mbpp-616-starlark | ✅ |  |  |  |  | ✅ | ✅ |
 | starlark | mbpp-644-starlark | ✅ |  |  |  |  |  |  |
-| starlark | mbpp-71-starlark | ✅ |  |  |  |  |  |  |
+| starlark | mbpp-71-starlark | ✅ |  |  |  |  | ✅ |  |
 | starlark | mbpp-732-starlark | ✅ |  |  |  |  |  |  |
 | starlark | mbpp-99-starlark | ✅ |  |  |  |  |  |  |
 | starlark | starlark-nexus-server-wall | ✅ | ✅ |  |  | ✅ | ✅ |  |
