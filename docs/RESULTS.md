@@ -1,6 +1,6 @@
 # Results
 
-Successful and Failed count graded cards. Not Attempted counts selected cards with no recorded claim, submission or grade. Medium effort unless otherwise specified.
+Successful and Failed count graded cards. Not Attempted counts selected cards without a recorded completed attempt. Medium effort unless otherwise specified.
 
 [Download results as csv](https://github.com/robotgamedevelopers/sprint-bench/raw/refs/heads/main/docs/RESULTS.csv)
 
@@ -11,8 +11,8 @@ Successful and Failed count graded cards. Not Attempted counts selected cards wi
 | inky flash | 1000 | 0 | 0 |
 | DeepSeek v4.1 Flash | 788 | 0 | 212 |
 | Hydrogen | 767 | 0 | 233 |
-| Grok | 22 | 0 | 0 |
-| Spark | 15 | 1 | 939 |
+| Grok | 22 | 0 | 868 |
+| Spark | 15 | 1 | 984 |
 | DeepSeek v4.0 Pro | 0 | 0 | 1000 |
 | Haiku | 0 | 0 | 1000 |
 | inky pro | 0 | 0 | 1000 |
@@ -32,7 +32,7 @@ Successful and Failed count graded cards. Not Attempted counts selected cards wi
 | DeepSeek v4.1 Flash | 90 | 0 | 10 |
 | Grok | 90 | 2 | 0 |
 | Terra | 8 | 3 | 89 |
-| inky pro | 3 | 0 | 73 |
+| inky pro | 3 | 0 | 94 |
 | DeepSeek v4.0 Pro | 0 | 0 | 100 |
 | Haiku | 0 | 0 | 100 |
 | inky flash | 0 | 95 | 5 |
@@ -42,7 +42,7 @@ Successful and Failed count graded cards. Not Attempted counts selected cards wi
 | Opus 5.5 | 0 | 0 | 100 |
 | Sol 6.2 | 0 | 0 | 100 |
 | Sonnet | 0 | 0 | 100 |
-| Spark | 0 | 0 | 0 |
+| Spark | 0 | 0 | 100 |
 
 ## Heavy
 
@@ -62,7 +62,7 @@ Successful and Failed count graded cards. Not Attempted counts selected cards wi
 | MiniMax M4 | 0 | 0 | 20 |
 | Opus 5.5 | 0 | 0 | 20 |
 | Sonnet | 0 | 0 | 20 |
-| Spark | 0 | 0 | 0 |
+| Spark | 0 | 0 | 20 |
 
 ## Frontier
 
