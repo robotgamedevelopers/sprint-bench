@@ -13,7 +13,7 @@ No Frontier cards have been selected yet.
 
 # Heavy
 
-| Language | Card | DeepSeek | DeepSeek v4.0 Pro | Opus 5.5 | Luna | Terra | Sol 6.2 | Hydrogen | Neon | MiniMax M4 | Grok | Spark |
+| Language | Card | DeepSeek<br>v4.1 Flash | DeepSeek<br>v4.0 Pro | Opus<br>5.5 | Luna | Terra | Sol<br>6.2 | Hydrogen | Neon | MiniMax<br>M4 | Grok | Spark |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | cpp | bapc-2020-c-cpp | ❌ |  |  |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | cpp | codecontests-1260-d-a-game-with-traps-cpp | ❌ |  |  |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
@@ -38,7 +38,7 @@ No Frontier cards have been selected yet.
 
 # Pro
 
-| Language | Card | inky flash | inky pro | DeepSeek | Sonnet | Luna | Terra | Hydrogen | M4 | Grok | Spark |
+| Language | Card | inky<br>flash | inky<br>pro | DeepSeek<br>v4.1 Flash | Sonnet | Luna | Terra | Hydrogen | M4 | Grok | Spark |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | c | codecontests-1054-g-new-road-network-c | ❌ |  | ✅ |  |  |  | ✅ |  | ✅ |  |
 | c | codecontests-1103-d-professional-layer-c | ❌ |  | ✅ |  |  |  | ✅ |  | ✅ |  |
@@ -60,9 +60,6 @@ No Frontier cards have been selected yet.
 | gdscript | codecontests-474-d-flowers-gdscript | ❌ | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |
 | gdscript | codecontests-479-a-expression-gdscript |  |  | ✅ |  |  |  | ✅ |  | ✅ |  |
 | gdscript | codecontests-799-a-carrot-cakes-gdscript |  | ✅ | ✅ |  |  |  | ✅ |  | ❌ |  |
-
-| Language | Card | inky flash | inky pro | DeepSeek | Sonnet | Luna | Terra | Hydrogen | M4 | Grok | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | gdscript | codecontests-988-f-rain-and-umbrellas-gdscript | ❌ |  | ✅ |  |  |  | ✅ |  |  |  |
 | go | codecontests-1149-d-abandoning-roads-go |  |  | ✅ |  |  |  | ✅ |  | ✅ |  |
 | go | codecontests-1313-e-concatenation-with-intersection-go | ❌ |  | ✅ |  |  |  | ✅ |  | ✅ |  |
@@ -83,9 +80,6 @@ No Frontier cards have been selected yet.
 | js | codecontests-1181-d-irrigation-js | ❌ |  | ✅ |  |  |  | ✅ |  | ✅ |  |
 | js | codecontests-1263-e-editor-js | ❌ |  | ✅ |  |  |  | ✅ |  | ✅ |  |
 | js | codecontests-1572-c-paint-js | ❌ |  | ✅ |  |  |  | ✅ |  | ✅ |  |
-
-| Language | Card | inky flash | inky pro | DeepSeek | Sonnet | Luna | Terra | Hydrogen | M4 | Grok | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | js | codecontests-865-d-buy-low-sell-high-js | ❌ |  | ✅ |  |  |  | ✅ |  | ✅ |  |
 | js | codenet-p00357-js | ❌ |  | ✅ |  |  | ✅ | ✅ |  | ✅ |  |
 | kotlin | codecontests-1238-g-adilbek-and-the-watering-system-kotlin | ❌ |  | ✅ |  |  |  | ✅ |  | ✅ |  |
@@ -106,9 +100,6 @@ No Frontier cards have been selected yet.
 | lua | codecontests-1366-g-construct-the-string-lua | ❌ |  | ✅ |  |  |  | ✅ |  | ✅ |  |
 | lua | codecontests-1458-d-flip-and-reverse-lua | ❌ |  | ✅ |  |  |  | ✅ |  | ✅ |  |
 | lua | codecontests-230-c-shifts-lua | ❌ |  | ✅ |  |  |  | ✅ |  | ✅ |  |
-
-| Language | Card | inky flash | inky pro | DeepSeek | Sonnet | Luna | Terra | Hydrogen | M4 | Grok | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | moo | codecontests-1037-g-a-game-on-strings-moo | ❌ |  | ✅ |  |  |  | ✅ |  | ✅ |  |
 | moo | codecontests-1081-h-palindromic-magic-moo | ❌ |  |  |  |  |  | ✅ |  | ✅ |  |
 | moo | codecontests-1182-f-maximum-sine-moo | ❌ |  |  |  |  | ✅ | ✅ |  | ❌ |  |
@@ -129,9 +120,6 @@ No Frontier cards have been selected yet.
 | rust | codecontests-1208-h-red-blue-tree-rust | ❌ |  | ✅ |  |  |  | ✅ |  | ✅ |  |
 | rust | codecontests-1307-f-cow-and-vacation-rust | ❌ |  |  |  |  |  | ✅ |  | ✅ |  |
 | rust | codecontests-1326-f2-wise-men-hard-version-rust | ❌ |  | ✅ |  |  |  | ✅ |  | ✅ |  |
-
-| Language | Card | inky flash | inky pro | DeepSeek | Sonnet | Luna | Terra | Hydrogen | M4 | Grok | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | rust | codecontests-1379-f2-chess-strikes-back-hard-version-rust | ❌ |  | ✅ |  |  |  | ✅ |  | ✅ |  |
 | rust | codecontests-1464-f-my-beautiful-madness-rust | ❌ |  | ✅ |  |  |  | ✅ |  | ✅ |  |
 | scala | codecontests-1210-g-mateusz-and-escape-room-scala | ❌ |  | ✅ |  |  |  | ✅ |  | ✅ |  |
@@ -155,7 +143,7 @@ No Frontier cards have been selected yet.
 
 # Flash
 
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
+| Language | Card | inky<br>flash | DeepSeek<br>v4.1 Flash | Haiku | Luna | Hydrogen | Spark |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | c | codecontests-10-a-power-consumption-calculation-c | ✅ |  |  |  |  |  |
 | c | codecontests-1028-a-find-square-c | ✅ |  |  |  |  |  |
@@ -177,9 +165,6 @@ No Frontier cards have been selected yet.
 | c | codecontests-1459-b-move-and-turn-c | ✅ |  |  |  |  |  |
 | c | codecontests-1463-a-dungeon-c | ✅ | ✅ |  |  | ✅ |  |
 | c | codecontests-1475-a-odd-divisor-c | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | c | codecontests-1490-a-dense-array-c | ✅ | ✅ |  |  | ✅ |  |
 | c | codecontests-1525-a-potion-making-c | ✅ | ✅ |  |  | ✅ |  |
 | c | codecontests-158-a-next-round-c | ✅ | ✅ |  |  | ✅ |  |
@@ -200,9 +185,6 @@ No Frontier cards have been selected yet.
 | c | codecontests-879-a-borya-s-diagnosis-c | ✅ |  |  |  |  |  |
 | c | codenet-p00018-c | ✅ | ✅ |  |  | ✅ |  |
 | c | codenet-p00357-c | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | c | codenet-p00378-c | ✅ | ✅ |  |  | ✅ |  |
 | c | codenet-p00387-c | ✅ | ✅ |  |  | ✅ |  |
 | c | codenet-p00590-c | ✅ | ✅ |  |  | ✅ |  |
@@ -223,9 +205,6 @@ No Frontier cards have been selected yet.
 | c | ex-baffling-birthdays-c | ✅ | ✅ |  |  | ✅ |  |
 | c | ex-binary-search-c | ✅ | ✅ |  |  | ✅ |  |
 | c | ex-binary-search-tree-c | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | c | ex-custom-set-c | ✅ | ✅ |  |  | ✅ |  |
 | c | ex-parallel-letter-frequency-c | ✅ | ✅ |  |  | ✅ |  |
 | c | ex-queen-attack-c | ✅ | ✅ |  |  | ✅ |  |
@@ -246,9 +225,6 @@ No Frontier cards have been selected yet.
 | cpp | codecontests-1054-a-elevator-or-stairs-cpp | ✅ | ✅ |  |  | ✅ |  |
 | cpp | codecontests-1057-b-ddos-cpp | ✅ | ✅ |  |  | ✅ |  |
 | cpp | codecontests-1101-e-polycarp-s-new-job-cpp | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | cpp | codecontests-1107-b-digital-root-cpp | ✅ | ✅ |  |  | ✅ |  |
 | cpp | codecontests-1118-b-tanya-and-candies-cpp | ✅ | ✅ |  |  | ✅ |  |
 | cpp | codecontests-1131-a-sea-battle-cpp | ✅ | ✅ |  |  | ✅ |  |
@@ -269,9 +245,6 @@ No Frontier cards have been selected yet.
 | cpp | codecontests-1462-e1-close-tuples-easy-version-cpp | ✅ | ✅ |  |  | ✅ |  |
 | cpp | codecontests-1463-a-dungeon-cpp | ✅ | ✅ |  |  |  |  |
 | cpp | codecontests-1475-a-odd-divisor-cpp | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | cpp | codecontests-1490-a-dense-array-cpp | ✅ | ✅ |  |  |  |  |
 | cpp | codecontests-1525-a-potion-making-cpp | ✅ | ✅ |  |  | ✅ |  |
 | cpp | codecontests-1526-c2-potions-hard-version-cpp | ✅ | ✅ |  |  | ✅ |  |
@@ -292,9 +265,6 @@ No Frontier cards have been selected yet.
 | cpp | codecontests-45-e-director-cpp | ✅ | ✅ |  |  | ✅ |  |
 | cpp | codecontests-451-d-count-good-substrings-cpp | ✅ |  |  |  | ✅ |  |
 | cpp | codecontests-465-a-inc-arg-cpp | ✅ |  |  |  |  |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | cpp | codecontests-474-c-captain-marmot-cpp | ✅ | ✅ |  |  | ✅ |  |
 | cpp | codecontests-476-a-dreamoon-and-stairs-cpp | ✅ | ✅ |  |  | ✅ |  |
 | cpp | codecontests-50-b-choosing-symbol-pairs-cpp | ✅ | ✅ |  |  | ✅ |  |
@@ -315,9 +285,6 @@ No Frontier cards have been selected yet.
 | csharp | codecontests-129-a-cookies-csharp | ✅ |  |  |  |  |  |
 | csharp | codecontests-1335-a-candies-and-two-sisters-csharp | ✅ | ✅ |  |  |  |  |
 | csharp | codecontests-1366-a-shovels-and-swords-csharp | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | csharp | codecontests-1374-b-multiply-by-2-divide-by-6-csharp | ✅ |  |  |  |  |  |
 | csharp | codecontests-1395-a-boboniu-likes-to-color-balls-csharp | ✅ |  |  |  |  |  |
 | csharp | codecontests-1445-b-elimination-csharp | ✅ | ✅ |  |  | ✅ |  |
@@ -338,9 +305,6 @@ No Frontier cards have been selected yet.
 | csharp | codecontests-50-a-domino-piling-csharp | ✅ | ✅ |  |  | ✅ |  |
 | csharp | codecontests-50-b-choosing-symbol-pairs-csharp | ✅ |  |  |  |  |  |
 | csharp | codecontests-610-a-pasha-and-stick-csharp | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | csharp | codecontests-617-a-elephant-csharp | ✅ | ✅ |  |  | ✅ |  |
 | csharp | codecontests-735-a-ostap-and-grasshopper-csharp | ✅ |  |  |  |  |  |
 | csharp | codecontests-789-a-anastasia-and-pebbles-csharp | ✅ |  |  |  |  |  |
@@ -361,9 +325,6 @@ No Frontier cards have been selected yet.
 | csharp | codenet-p01101-csharp | ✅ | ✅ |  |  | ✅ |  |
 | csharp | codenet-p01109-csharp | ✅ | ✅ |  |  | ✅ |  |
 | csharp | codenet-p01880-csharp | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | csharp | humaneval-115-csharp | ✅ | ✅ |  |  | ✅ |  |
 | csharp | humaneval-117-csharp | ✅ | ✅ |  |  | ✅ |  |
 | csharp | humaneval-26-csharp | ✅ | ✅ |  |  | ✅ |  |
@@ -384,9 +345,6 @@ No Frontier cards have been selected yet.
 | gdscript | humaneval-108-gdscript | ✅ | ✅ |  |  | ✅ |  |
 | gdscript | humaneval-115-gdscript | ✅ | ✅ |  |  |  |  |
 | gdscript | humaneval-126-gdscript | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | gdscript | humaneval-131-gdscript | ✅ | ✅ |  |  | ✅ |  |
 | gdscript | humaneval-132-gdscript | ✅ | ✅ |  |  | ✅ |  |
 | gdscript | humaneval-134-gdscript | ✅ | ✅ |  |  | ✅ |  |
@@ -407,9 +365,6 @@ No Frontier cards have been selected yet.
 | gdscript | mbpp-311-gdscript | ✅ | ✅ |  |  | ✅ |  |
 | gdscript | mbpp-388-gdscript | ✅ | ✅ |  |  | ✅ |  |
 | gdscript | mbpp-414-gdscript | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | gdscript | mbpp-420-gdscript | ✅ | ✅ |  |  | ✅ |  |
 | gdscript | mbpp-432-gdscript | ✅ | ✅ |  |  | ✅ |  |
 | gdscript | mbpp-439-gdscript | ✅ | ✅ |  |  | ✅ |  |
@@ -430,9 +385,6 @@ No Frontier cards have been selected yet.
 | gdscript | mbpp-782-gdscript | ✅ | ✅ |  |  | ✅ |  |
 | gdscript | mbpp-787-gdscript | ✅ | ✅ |  |  | ✅ |  |
 | gdscript | mbpp-803-gdscript | ✅ | ✅ |  |  |  |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | gdscript | mbpp-809-gdscript | ✅ | ✅ |  |  | ✅ |  |
 | gdscript | mbpp-90-gdscript | ✅ | ✅ |  |  | ✅ |  |
 | gdscript | mbpp-99-gdscript | ✅ | ✅ |  |  | ✅ |  |
@@ -453,9 +405,6 @@ No Frontier cards have been selected yet.
 | go | codenet-p00387-go | ✅ | ✅ |  |  | ✅ |  |
 | go | codenet-p00740-go | ✅ | ✅ |  |  | ✅ |  |
 | go | codenet-p00754-go | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | go | codenet-p01093-go | ✅ | ✅ |  |  | ✅ |  |
 | go | codenet-p01101-go | ✅ | ✅ |  |  | ✅ |  |
 | go | codenet-p01109-go | ✅ | ✅ |  |  | ✅ |  |
@@ -476,9 +425,6 @@ No Frontier cards have been selected yet.
 | go | humaneval-115-go | ✅ | ✅ |  |  | ✅ |  |
 | go | humaneval-132-go | ✅ | ✅ |  |  | ✅ |  |
 | go | humaneval-134-go | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | go | humaneval-157-go | ✅ | ✅ |  |  | ✅ |  |
 | go | humaneval-18-go | ✅ | ✅ |  |  | ✅ |  |
 | go | humaneval-42-go | ✅ | ✅ |  |  | ✅ |  |
@@ -499,9 +445,6 @@ No Frontier cards have been selected yet.
 | go | mbpp-477-go | ✅ | ✅ |  |  | ✅ |  |
 | go | mbpp-557-go | ✅ | ✅ |  |  | ✅ |  |
 | go | mbpp-56-go | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | go | mbpp-572-go | ✅ | ✅ |  |  | ✅ |  |
 | go | mbpp-586-go | ✅ | ✅ |  |  | ✅ |  |
 | go | mbpp-614-go | ✅ | ✅ |  |  | ✅ |  |
@@ -522,9 +465,6 @@ No Frontier cards have been selected yet.
 | goose | codecontests-1328-a-divisibility-problem-goose | ✅ | ✅ |  |  | ✅ |  |
 | goose | codecontests-1459-b-move-and-turn-goose | ✅ | ✅ |  |  | ✅ |  |
 | goose | codecontests-1475-a-odd-divisor-goose | ✅ |  |  |  |  |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | goose | codecontests-1525-a-potion-making-goose | ✅ | ✅ |  |  | ✅ |  |
 | goose | codecontests-4-a-watermelon-goose | ✅ |  |  |  |  |  |
 | goose | codecontests-476-a-dreamoon-and-stairs-goose | ✅ | ✅ |  |  | ✅ |  |
@@ -545,9 +485,6 @@ No Frontier cards have been selected yet.
 | goose | humaneval-42-goose | ✅ | ✅ |  |  | ✅ |  |
 | goose | humaneval-43-goose | ✅ | ✅ |  |  | ✅ |  |
 | goose | humaneval-52-goose | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | goose | humaneval-73-goose | ✅ | ✅ |  |  | ✅ |  |
 | goose | humaneval-82-goose | ✅ | ✅ |  |  | ✅ |  |
 | goose | humaneval-89-goose | ✅ | ✅ |  |  | ✅ |  |
@@ -568,9 +505,6 @@ No Frontier cards have been selected yet.
 | goose | mbpp-614-goose | ✅ | ✅ |  |  | ✅ |  |
 | goose | mbpp-623-goose | ✅ | ✅ |  |  | ✅ |  |
 | goose | mbpp-644-goose | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | goose | mbpp-732-goose | ✅ | ✅ |  |  | ✅ |  |
 | goose | mbpp-737-goose | ✅ | ✅ |  |  | ✅ |  |
 | goose | mbpp-754-goose | ✅ | ✅ |  |  | ✅ |  |
@@ -591,9 +525,6 @@ No Frontier cards have been selected yet.
 | java | codecontests-17-b-hierarchy-java | ✅ | ✅ |  |  | ✅ |  |
 | java | codecontests-172-d-calendar-reform-java | ✅ | ✅ |  |  | ✅ |  |
 | java | codecontests-175-c-geometry-horse-java | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | java | codecontests-21-c-stripe-2-java | ✅ | ✅ |  |  | ✅ |  |
 | java | codecontests-244-b-undoubtedly-lucky-numbers-java | ✅ | ✅ |  |  | ✅ |  |
 | java | codecontests-266-a-stones-on-the-table-java | ✅ | ✅ |  |  | ✅ |  |
@@ -614,9 +545,6 @@ No Frontier cards have been selected yet.
 | java | codecontests-599-b-spongebob-and-joke-java | ✅ | ✅ |  |  | ✅ |  |
 | java | codecontests-61-d-eternal-victory-java | ✅ | ✅ |  |  | ✅ |  |
 | java | codecontests-630-k-indivisibility-java | ✅ |  |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | java | codecontests-644-b-processing-queries-java | ✅ |  |  |  | ✅ |  |
 | java | codecontests-652-c-foe-pairs-java | ✅ |  |  |  | ✅ |  |
 | java | codecontests-659-e-new-reform-java | ✅ |  |  |  |  |  |
@@ -637,9 +565,6 @@ No Frontier cards have been selected yet.
 | java | humaneval-140-java | ✅ | ✅ |  |  | ✅ |  |
 | java | humaneval-155-java | ✅ | ✅ |  |  | ✅ |  |
 | java | humaneval-157-java | ✅ | ✅ |  |  |  |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | java | humaneval-158-java | ✅ |  |  |  |  |  |
 | java | humaneval-159-java | ✅ | ✅ |  |  | ✅ |  |
 | java | humaneval-162-java | ✅ | ✅ |  |  | ✅ |  |
@@ -660,9 +585,6 @@ No Frontier cards have been selected yet.
 | js | codenet-p00590-js | ✅ | ✅ |  |  | ✅ |  |
 | js | codenet-p00591-js | ✅ | ✅ |  |  | ✅ |  |
 | js | codenet-p00603-js | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | js | codenet-p00637-js | ✅ | ✅ |  |  | ✅ |  |
 | js | codenet-p00740-js | ✅ | ✅ |  |  | ✅ |  |
 | js | codenet-p00753-js | ✅ | ✅ |  |  | ✅ |  |
@@ -683,9 +605,6 @@ No Frontier cards have been selected yet.
 | js | humaneval-120-js | ✅ | ✅ |  |  | ✅ |  |
 | js | humaneval-126-js | ✅ | ✅ |  |  | ✅ |  |
 | js | humaneval-128-js | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | js | humaneval-14-js | ✅ | ✅ |  |  | ✅ |  |
 | js | humaneval-157-js | ✅ | ✅ |  |  | ✅ |  |
 | js | humaneval-158-js | ✅ | ✅ |  |  | ✅ |  |
@@ -706,9 +625,6 @@ No Frontier cards have been selected yet.
 | js | mbpp-308-js | ✅ | ✅ |  |  | ✅ |  |
 | js | mbpp-310-js | ✅ |  |  |  |  |  |
 | js | mbpp-311-js | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | js | mbpp-414-js | ✅ | ✅ |  |  | ✅ |  |
 | js | mbpp-420-js | ✅ | ✅ |  |  | ✅ |  |
 | js | mbpp-432-js | ✅ | ✅ |  |  | ✅ |  |
@@ -729,9 +645,6 @@ No Frontier cards have been selected yet.
 | js | mbpp-788-js | ✅ | ✅ |  |  | ✅ |  |
 | kotlin | bapc-2024-jumbledscoreboards-kotlin | ✅ | ✅ |  |  |  | ✅ |
 | kotlin | codecontests-1131-a-sea-battle-kotlin | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | kotlin | codecontests-1389-c-good-string-kotlin | ✅ | ✅ |  |  |  |  |
 | kotlin | codecontests-1619-b-squares-and-cubes-kotlin | ✅ | ✅ |  |  | ✅ |  |
 | kotlin | codecontests-21-c-stripe-2-kotlin | ✅ | ✅ |  |  | ✅ |  |
@@ -752,9 +665,6 @@ No Frontier cards have been selected yet.
 | kotlin | humaneval-158-kotlin | ✅ | ✅ |  |  | ✅ |  |
 | kotlin | humaneval-162-kotlin | ✅ | ✅ |  |  | ✅ |  |
 | kotlin | humaneval-26-kotlin | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | kotlin | humaneval-35-kotlin | ✅ | ✅ |  |  | ✅ |  |
 | kotlin | humaneval-43-kotlin | ✅ | ✅ |  |  | ✅ |  |
 | kotlin | humaneval-52-kotlin | ✅ | ✅ |  |  | ✅ |  |
@@ -775,9 +685,6 @@ No Frontier cards have been selected yet.
 | kotlin | mbpp-454-kotlin | ✅ | ✅ |  |  | ✅ |  |
 | kotlin | mbpp-458-kotlin | ✅ | ✅ |  |  | ✅ |  |
 | kotlin | mbpp-477-kotlin | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | kotlin | mbpp-557-kotlin | ✅ | ✅ |  |  | ✅ |  |
 | kotlin | mbpp-586-kotlin | ✅ | ✅ |  |  | ✅ |  |
 | kotlin | mbpp-606-kotlin | ✅ |  |  |  | ✅ |  |
@@ -798,9 +705,6 @@ No Frontier cards have been selected yet.
 | lobster | codecontests-1114-a-got-any-grapes-lobster | ✅ | ✅ |  |  | ✅ |  |
 | lobster | codecontests-112-a-petya-and-strings-lobster | ✅ | ✅ |  |  | ✅ |  |
 | lobster | codecontests-1167-a-telephone-number-lobster | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | lobster | codecontests-1271-a-suits-lobster | ✅ |  |  |  |  |  |
 | lobster | codecontests-1328-a-divisibility-problem-lobster | ✅ | ✅ |  |  | ✅ |  |
 | lobster | codecontests-1445-b-elimination-lobster | ✅ | ✅ |  |  | ✅ |  |
@@ -821,9 +725,6 @@ No Frontier cards have been selected yet.
 | lua | codecontests-1081-a-definite-game-lua | ✅ |  |  |  |  |  |
 | lua | codecontests-1091-a-new-year-and-the-christmas-ornament-lua | ✅ | ✅ |  |  | ✅ | ✅ |
 | lua | codecontests-1114-a-got-any-grapes-lua | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | lua | codecontests-112-a-petya-and-strings-lua | ✅ | ✅ |  |  | ✅ |  |
 | lua | codecontests-1167-a-telephone-number-lua | ✅ | ✅ |  |  | ✅ |  |
 | lua | codecontests-1236-a-stones-lua | ✅ |  |  |  |  |  |
@@ -844,9 +745,6 @@ No Frontier cards have been selected yet.
 | lua | codecontests-1619-b-squares-and-cubes-lua | ✅ | ✅ |  |  | ✅ |  |
 | lua | codecontests-1620-a-equal-or-not-equal-lua | ✅ | ✅ |  |  | ✅ |  |
 | lua | codecontests-168-a-wizards-and-demonstration-lua | ✅ |  |  |  |  |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | lua | codecontests-21-c-stripe-2-lua | ✅ | ✅ |  |  | ✅ |  |
 | lua | codecontests-381-a-sereja-and-dima-lua | ✅ | ✅ |  |  |  |  |
 | lua | codecontests-386-a-second-price-auction-lua | ✅ | ✅ |  |  |  |  |
@@ -867,9 +765,6 @@ No Frontier cards have been selected yet.
 | lua | codecontests-799-a-carrot-cakes-lua | ✅ | ✅ |  |  | ✅ |  |
 | lua | codecontests-876-a-trip-for-meal-lua | ✅ |  |  |  |  |  |
 | lua | codecontests-888-b-buggy-robot-lua | ✅ |  |  |  |  |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | lua | codecontests-899-a-splitting-in-teams-lua | ✅ |  |  |  |  |  |
 | lua | codecontests-92-a-chips-lua | ✅ |  |  |  |  |  |
 | lua | codecontests-931-a-friends-meeting-lua | ✅ |  |  |  |  |  |
@@ -890,9 +785,6 @@ No Frontier cards have been selected yet.
 | moo | codecontests-1131-a-sea-battle-moo | ✅ | ✅ |  |  | ✅ |  |
 | moo | codecontests-1167-a-telephone-number-moo | ✅ | ✅ |  |  | ✅ |  |
 | moo | codecontests-1236-a-stones-moo | ✅ |  |  |  |  |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | moo | codecontests-1271-a-suits-moo | ✅ |  |  |  |  |  |
 | moo | codecontests-1300-a-non-zero-moo | ✅ |  |  |  |  |  |
 | moo | codecontests-1328-a-divisibility-problem-moo | ✅ | ✅ |  |  | ✅ |  |
@@ -913,9 +805,6 @@ No Frontier cards have been selected yet.
 | moo | codecontests-381-a-sereja-and-dima-moo | ✅ | ✅ |  |  | ✅ |  |
 | moo | codecontests-386-a-second-price-auction-moo | ✅ | ✅ |  |  | ✅ |  |
 | moo | codecontests-4-a-watermelon-moo | ✅ |  |  |  |  |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | moo | codecontests-401-a-vanya-and-cards-moo | ✅ | ✅ |  |  | ✅ |  |
 | moo | codecontests-432-a-choosing-teams-moo | ✅ | ✅ |  |  | ✅ |  |
 | moo | codecontests-460-a-vasya-and-socks-moo | ✅ |  |  |  |  |  |
@@ -936,9 +825,6 @@ No Frontier cards have been selected yet.
 | moo | codecontests-900-a-find-extra-one-moo | ✅ |  |  |  |  |  |
 | moo | codecontests-92-a-chips-moo | ✅ |  |  |  |  |  |
 | moo | codecontests-931-a-friends-meeting-moo | ✅ |  |  |  |  |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | moo | codecontests-984-a-game-moo | ✅ | ✅ |  |  | ✅ |  |
 | moo | codecontests-990-a-commentary-boxes-moo | ✅ |  |  |  | ✅ |  |
 | moo | ex-basics-monitor-rush-moo | ✅ | ✅ |  |  | ✅ |  |
@@ -959,9 +845,6 @@ No Frontier cards have been selected yet.
 | odin | codecontests-1619-b-squares-and-cubes-odin | ✅ | ✅ |  |  |  |  |
 | odin | codecontests-168-a-wizards-and-demonstration-odin | ✅ | ✅ |  |  | ✅ |  |
 | odin | codecontests-381-a-sereja-and-dima-odin | ✅ |  |  |  |  |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | odin | codecontests-386-a-second-price-auction-odin | ✅ |  |  |  |  |  |
 | odin | codecontests-4-a-watermelon-odin | ✅ | ✅ |  |  | ✅ |  |
 | odin | codecontests-448-d-multiplication-table-odin | ✅ | ✅ |  |  |  |  |
@@ -982,9 +865,6 @@ No Frontier cards have been selected yet.
 | odin | ex-basics-monitor-rush-odin | ✅ | ✅ |  |  | ✅ |  |
 | odin | ex-hamming-odin | ✅ | ✅ |  |  | ✅ |  |
 | odin | ex-majority-element-odin | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | odin | mbpp-139-odin | ✅ | ✅ |  |  | ✅ |  |
 | odin | mbpp-606-odin | ✅ | ✅ |  |  | ✅ |  |
 | python | codecontests-1096-f-inversion-expectation-python | ✅ | ✅ |  |  | ✅ |  |
@@ -1005,9 +885,6 @@ No Frontier cards have been selected yet.
 | python | ex-hamming-python | ✅ | ✅ |  |  | ✅ |  |
 | python | ex-knapsack-python | ✅ | ✅ |  |  | ✅ |  |
 | python | ex-ledger-python | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | python | ex-rectangles-python | ✅ | ✅ |  |  | ✅ |  |
 | python | humaneval-101-python | ✅ |  |  |  |  |  |
 | python | humaneval-120-python | ✅ | ✅ |  |  | ✅ |  |
@@ -1028,9 +905,6 @@ No Frontier cards have been selected yet.
 | python | mbpp-170-python | ✅ | ✅ |  |  | ✅ |  |
 | python | mbpp-251-python | ✅ | ✅ |  |  | ✅ |  |
 | python | mbpp-259-python | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | python | mbpp-264-python | ✅ |  |  |  | ✅ |  |
 | python | mbpp-283-python | ✅ | ✅ |  |  | ✅ |  |
 | python | mbpp-292-python | ✅ | ✅ |  |  | ✅ |  |
@@ -1051,9 +925,6 @@ No Frontier cards have been selected yet.
 | python | mbpp-630-python | ✅ |  |  |  |  |  |
 | python | mbpp-644-python | ✅ |  |  |  |  |  |
 | python | mbpp-732-python | ✅ |  |  |  |  |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | python | mbpp-753-python | ✅ |  |  |  |  |  |
 | python | mbpp-759-python | ✅ |  |  |  |  |  |
 | python | mbpp-769-python | ✅ |  |  |  | ✅ |  |
@@ -1074,9 +945,6 @@ No Frontier cards have been selected yet.
 | rust | codecontests-1490-a-dense-array-rust | ✅ | ✅ |  |  | ✅ |  |
 | rust | codecontests-1525-a-potion-making-rust | ✅ | ✅ |  |  | ✅ |  |
 | rust | codecontests-1562-a-the-miracle-and-the-sleeper-rust | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | rust | codecontests-158-a-next-round-rust | ✅ | ✅ |  |  | ✅ |  |
 | rust | codecontests-1619-b-squares-and-cubes-rust | ✅ | ✅ |  |  | ✅ |  |
 | rust | codecontests-264-b-good-sequences-rust | ✅ | ✅ |  |  |  |  |
@@ -1097,9 +965,6 @@ No Frontier cards have been selected yet.
 | rust | codenet-p01093-rust | ✅ | ✅ |  |  | ✅ |  |
 | rust | codenet-p01094-rust | ✅ | ✅ |  |  | ✅ |  |
 | rust | codenet-p01101-rust | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | rust | codenet-p01109-rust | ✅ | ✅ |  |  | ✅ |  |
 | rust | codenet-p02004-rust | ✅ | ✅ |  |  | ✅ |  |
 | rust | codenet-p02260-rust | ✅ |  |  |  | ✅ |  |
@@ -1120,9 +985,6 @@ No Frontier cards have been selected yet.
 | rust | mbpp-414-rust | ✅ |  |  |  |  |  |
 | rust | mbpp-420-rust | ✅ |  |  |  |  |  |
 | rust | mbpp-458-rust | ✅ |  |  |  |  |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | rust | mbpp-614-rust | ✅ | ✅ |  |  | ✅ |  |
 | rust | mbpp-644-rust | ✅ |  |  |  |  |  |
 | rust | mbpp-71-rust | ✅ |  |  |  |  |  |
@@ -1143,9 +1005,6 @@ No Frontier cards have been selected yet.
 | scala | humaneval-108-scala | ✅ | ✅ |  |  | ✅ |  |
 | scala | humaneval-115-scala | ✅ | ✅ |  |  | ✅ |  |
 | scala | humaneval-117-scala | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | scala | humaneval-126-scala | ✅ | ✅ |  |  | ✅ |  |
 | scala | humaneval-128-scala | ✅ | ✅ |  |  | ✅ |  |
 | scala | humaneval-131-scala | ✅ | ✅ |  |  | ✅ |  |
@@ -1166,9 +1025,6 @@ No Frontier cards have been selected yet.
 | scala | mbpp-139-scala | ✅ | ✅ |  |  | ✅ |  |
 | scala | mbpp-251-scala | ✅ | ✅ |  |  | ✅ |  |
 | scala | mbpp-259-scala | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | scala | mbpp-292-scala | ✅ | ✅ |  |  | ✅ |  |
 | scala | mbpp-293-scala | ✅ | ✅ |  |  | ✅ |  |
 | scala | mbpp-308-scala | ✅ | ✅ |  |  | ✅ |  |
@@ -1189,9 +1045,6 @@ No Frontier cards have been selected yet.
 | scala | mbpp-782-scala | ✅ | ✅ |  |  |  |  |
 | scala | mbpp-787-scala | ✅ | ✅ |  |  | ✅ |  |
 | scala | mbpp-788-scala | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | scala | mbpp-90-scala | ✅ | ✅ |  |  | ✅ |  |
 | scala | mbpp-99-scala | ✅ |  |  |  | ✅ |  |
 | starlark | cf-1154f-starlark | ✅ | ✅ |  |  |  | ✅ |
@@ -1212,9 +1065,6 @@ No Frontier cards have been selected yet.
 | starlark | humaneval-126-starlark | ✅ | ✅ |  |  | ✅ |  |
 | starlark | humaneval-128-starlark | ✅ | ✅ |  |  | ✅ |  |
 | starlark | humaneval-131-starlark | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | starlark | humaneval-134-starlark | ✅ | ✅ |  |  | ✅ |  |
 | starlark | humaneval-14-starlark | ✅ | ✅ |  |  | ✅ |  |
 | starlark | humaneval-140-starlark | ✅ | ✅ |  |  | ✅ |  |
@@ -1235,9 +1085,6 @@ No Frontier cards have been selected yet.
 | starlark | mbpp-132-starlark | ✅ | ✅ |  |  | ✅ |  |
 | starlark | mbpp-139-starlark | ✅ |  |  |  | ✅ |  |
 | starlark | mbpp-170-starlark | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | starlark | mbpp-251-starlark | ✅ |  |  |  | ✅ |  |
 | starlark | mbpp-259-starlark | ✅ |  |  |  | ✅ |  |
 | starlark | mbpp-283-starlark | ✅ | ✅ |  |  | ✅ |  |
@@ -1258,9 +1105,6 @@ No Frontier cards have been selected yet.
 | starlark | mbpp-572-starlark | ✅ | ✅ |  |  |  |  |
 | starlark | mbpp-586-starlark | ✅ | ✅ |  |  | ✅ |  |
 | starlark | mbpp-606-starlark | ✅ | ✅ |  |  | ✅ |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | starlark | mbpp-614-starlark | ✅ | ✅ |  |  | ✅ |  |
 | starlark | mbpp-616-starlark | ✅ |  |  |  |  |  |
 | starlark | mbpp-644-starlark | ✅ |  |  |  |  |  |
@@ -1281,9 +1125,6 @@ No Frontier cards have been selected yet.
 | zig | codecontests-1445-b-elimination-zig | ✅ | ✅ |  |  | ✅ |  |
 | zig | codecontests-1475-a-odd-divisor-zig | ✅ |  |  |  |  |  |
 | zig | codecontests-158-a-next-round-zig | ✅ |  |  |  |  |  |
-
-| Language | Card | inky flash | DeepSeek | Haiku | Luna | Hydrogen | Spark |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | zig | codecontests-1619-b-squares-and-cubes-zig | ✅ | ✅ |  |  |  |  |
 | zig | codecontests-168-a-wizards-and-demonstration-zig | ✅ |  |  |  |  |  |
 | zig | codecontests-381-a-sereja-and-dima-zig | ✅ | ✅ |  |  | ✅ |  |
