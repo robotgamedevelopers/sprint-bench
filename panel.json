@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-inky-v306-8da80887b001",
- "digest": "e089cea84d2171eea94f41eec1569f72e4fe19e95231c7aa44f1810195ae28eb",
- "version": "inky-v306-8da80887b001",
+ "panel": "sprint-bench-panel-inky-v306-1efbcf4bd8a5",
+ "digest": "60971b92a1082029cceac60a11f94029c2cd903927c44df95e33045cd726cbb9",
+ "version": "inky-v306-1efbcf4bd8a5",
  "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
  "cards": [
   {
@@ -5042,7 +5042,7 @@
    "base_files_sha256": "420d39e934b518e4ba6deae08f2790d3808119ecbbaf9a242ed09bfef728cef0",
    "owned": "main.gd",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/gdscript/codecontests-479-a-expression-gdscript",
@@ -5068,7 +5068,7 @@
    "base_files_sha256": "527dc08f7df1091f05fee6cae8a5ad6b0d26d1fab2197950672116aa1c188654",
    "owned": "main.gd",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/gdscript/codecontests-578-d-lcs-again-gdscript",
@@ -6784,7 +6784,7 @@
    "base_files_sha256": "194bbdc42f7c6622a442bf8ff7f36186bf485584622f6804da3fc120d4e479e6",
    "owned": "task134.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/humaneval-140-go",
@@ -6797,7 +6797,7 @@
    "base_files_sha256": "4af30dac3ee88f76bfe1d243375d26dadaafa99047e920457bc45f580ee8d677",
    "owned": "task140.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/humaneval-157-go",
@@ -6849,7 +6849,7 @@
    "base_files_sha256": "d6d785c1c1c4fc1fb3aa5233f5d31e68cece1024e351df42282a1d079bbfc492",
    "owned": "task26.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/humaneval-35-go",
@@ -6862,7 +6862,7 @@
    "base_files_sha256": "f52a046e037c1882bfce1d3e2f692c68c32f902aae91e03dfb52d5cf63700513",
    "owned": "task35.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/humaneval-42-go",
@@ -10957,7 +10957,7 @@
    "base_files_sha256": "2a238830fff21d2f653f6e4a43e1dc8e9451b34ddc7ed9c0079fd57af613e2b4",
    "owned": "main.js",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/js2/codenet-p00637-js",
@@ -10970,7 +10970,7 @@
    "base_files_sha256": "fc61b68de932e407665634ebd9d6c76f503471488c0cf91fa1ef139e31db6f2b",
    "owned": "main.js",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/js2/codenet-p00740-js",
@@ -10983,7 +10983,7 @@
    "base_files_sha256": "16df250133607d3239a14653acb13563de9156d870a8eb7f8b7fa25d9ce3b0ab",
    "owned": "main.js",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/js2/codenet-p00753-js",
@@ -24464,7 +24464,7 @@
    "base_files_sha256": "13c3b1611bcab0f89a584fd1f19084de20ea00b74f6c9c747da92a6617f76007",
    "owned": "main.star",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/starlark/codecontests-216-b-forming-teams-starlark",
@@ -28835,7 +28835,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-inky-v306-1ee74693607d",
-  "digest": "b3ca6fb40381e356a7c7bdfdc07a5016a38600af8c77fa213e0b5c505e8d06dc"
+  "panel": "sprint-bench-panel-inky-v306-8da80887b001",
+  "digest": "e089cea84d2171eea94f41eec1569f72e4fe19e95231c7aa44f1810195ae28eb"
  }
 }

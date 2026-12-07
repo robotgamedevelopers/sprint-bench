@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codenet-p00637-js
+language: js2
+corpus_language: js
+revision: 1
+base: 998eee2db0d3da931d32cbd8270d818649c2f553
+base_files_sha256: fc61b68de932e407665634ebd9d6c76f503471488c0cf91fa1ef139e31db6f2b
+cases_sha256: 76ae8074f30d0bc9c999b4571c712bdeeb7182b6027e1c89d909db39294ab199
+owned: main.js
+licence: CDLA-Permissive-2.0
+notice: extra/flash/corpus/js2/codenet-p00637-js.base/NOTICE.md
+---
+tier: pro
+PATHS: main.js
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=js2 source=codenet/p00637 kind=spec-impl
+
 # Citation Format (JavaScript)
 
 ## The task
@@ -63,5 +83,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from IBM/Project_CodeNet `Project_CodeNet/problem_descriptions/p00637.html` at `Project_Code` (CDLA-Permissive-2.0, Project CodeNet 1.0.0, IBM Research (Puri et al., "CodeNet: A Large-Scale AI for Code Dataset for Learning a Diversity of Coding Tasks", arXiv:2105.12655, 2021), CDLA-Permissive-2.0, https://github.com/IBM/Project_CodeNet. Problem originally from AIZU Online Judge; solutions submitted to that judge by their authors.); see `NOTICE.md`.
-
-[Full card](../extra/pro/corpus/js2/codenet-p00637-js.md) · [Starter files](../extra/pro/corpus/js2/codenet-p00637-js.base/)

@@ -1,23 +1,3 @@
----
-family: corpus
-slot: codecontests-50-a-domino-piling-gdscript
-language: gdscript
-corpus_language: gdscript
-revision: 1
-base: 5e9d407e725942cfd511ea68aafcf99af5c16045
-base_files_sha256: 527dc08f7df1091f05fee6cae8a5ad6b0d26d1fab2197950672116aa1c188654
-cases_sha256: 5fb3dbf58ba8c331877b951504abce672635e1dea7f949d749fa7551f3393789
-owned: main.gd
-licence: CC-BY-4.0
-notice: extra/pro/corpus/gdscript/codecontests-50-a-domino-piling-gdscript.base/NOTICE.md
----
-tier: flash
-PATHS: main.gd
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=gdscript source=codecontests/50-a-domino-piling kind=spec-impl
-
 # Domino piling (GDScript)
 
 ## The task
@@ -77,3 +57,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 50_A. Domino piling` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/50/A), via codeforces-or-description2code.); see `NOTICE.md`.
+
+[Full card](../extra/flash/corpus/gdscript/codecontests-50-a-domino-piling-gdscript.md) · [Starter files](../extra/flash/corpus/gdscript/codecontests-50-a-domino-piling-gdscript.base/)

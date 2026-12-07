@@ -1,23 +1,3 @@
----
-family: corpus
-slot: codecontests-476-a-dreamoon-and-stairs-gdscript
-language: gdscript
-corpus_language: gdscript
-revision: 1
-base: 21cad01bfe211916fcff7f3ba0dcd2175de103b5
-base_files_sha256: 420d39e934b518e4ba6deae08f2790d3808119ecbbaf9a242ed09bfef728cef0
-cases_sha256: 1e704b011ac0b63ffef109995111e30b6dd82e5daa88c1be417e2ee83e32502c
-owned: main.gd
-licence: CC-BY-4.0
-notice: extra/pro/corpus/gdscript/codecontests-476-a-dreamoon-and-stairs-gdscript.base/NOTICE.md
----
-tier: flash
-PATHS: main.gd
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=gdscript source=codecontests/476-a-dreamoon-and-stairs kind=spec-impl
-
 # Dreamoon and Stairs (GDScript)
 
 ## The task
@@ -77,3 +57,5 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 476_A. Dreamoon and Stairs` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/476/A), via codeforces-or-description2code.); see `NOTICE.md`.
+
+[Full card](../extra/flash/corpus/gdscript/codecontests-476-a-dreamoon-and-stairs-gdscript.md) · [Starter files](../extra/flash/corpus/gdscript/codecontests-476-a-dreamoon-and-stairs-gdscript.base/)

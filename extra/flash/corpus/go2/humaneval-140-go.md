@@ -9,7 +9,7 @@ base_files_sha256: 4af30dac3ee88f76bfe1d243375d26dadaafa99047e920457bc45f580ee8d
 cases_sha256: 7549d27496d6b5b45bd49ab7db48d52d1fbf1fd24e4cb5c6f454078e6751fac3
 owned: task140.go
 licence: Apache-2.0 AND MIT
-notice: extra/pro/corpus/go2/humaneval-140-go.base/NOTICE.md
+notice: extra/flash/corpus/go2/humaneval-140-go.base/NOTICE.md
 ---
 tier: flash
 PATHS: task140.go
