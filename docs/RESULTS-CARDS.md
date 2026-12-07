@@ -442,7 +442,7 @@ No Frontier cards have been selected yet.
 | go | mbpp-414-go | ✅ | ✅ |  |  | ✅ |  |  |
 | go | mbpp-432-go | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | go | mbpp-439-go | ✅ | ✅ |  |  | ✅ |  |  |
-| go | mbpp-454-go | ✅ | ✅ |  |  | ✅ | ✅ |  |
+| go | mbpp-454-go | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |
 | go | mbpp-458-go | ✅ | ✅ |  |  | ✅ |  |  |
 | go | mbpp-477-go | ✅ | ✅ |  |  | ✅ |  |  |
 | go | mbpp-557-go | ✅ | ✅ |  |  | ✅ |  |  |
@@ -453,7 +453,7 @@ No Frontier cards have been selected yet.
 | go | mbpp-623-go | ✅ |  |  |  | ✅ |  |  |
 | go | mbpp-71-go | ✅ | ✅ |  |  | ✅ |  |  |
 | go | mbpp-754-go | ✅ | ✅ |  |  | ✅ | ✅ |  |
-| go | mbpp-770-go | ✅ | ✅ |  |  | ✅ | ✅ |  |
+| go | mbpp-770-go | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |
 | go | mbpp-782-go | ✅ | ✅ |  |  | ✅ |  |  |
 | go | mbpp-787-go | ✅ | ✅ |  |  | ✅ |  |  |
 | go | mbpp-803-go | ✅ | ✅ |  |  | ✅ | ✅ |  |
@@ -508,7 +508,7 @@ No Frontier cards have been selected yet.
 | goose | mbpp-623-goose | ✅ | ✅ |  |  | ✅ |  |  |
 | goose | mbpp-644-goose | ✅ | ✅ |  |  | ✅ |  |  |
 | goose | mbpp-732-goose | ✅ | ✅ |  |  | ✅ |  |  |
-| goose | mbpp-737-goose | ✅ | ✅ |  |  | ✅ | ✅ |  |
+| goose | mbpp-737-goose | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |
 | goose | mbpp-754-goose | ✅ | ✅ |  |  | ✅ |  |  |
 | goose | mbpp-770-goose | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |
 | goose | mbpp-782-goose | ✅ | ✅ |  |  | ✅ |  |  |
@@ -568,7 +568,7 @@ No Frontier cards have been selected yet.
 | java | humaneval-155-java | ✅ | ✅ |  |  | ✅ |  |  |
 | java | humaneval-157-java | ✅ | ✅ |  |  |  |  |  |
 | java | humaneval-158-java | ✅ |  |  |  |  |  |  |
-| java | humaneval-159-java | ✅ | ✅ |  |  | ✅ | ✅ |  |
+| java | humaneval-159-java | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |
 | java | humaneval-162-java | ✅ | ✅ |  |  | ✅ |  |  |
 | java | humaneval-26-java | ✅ |  |  |  |  |  |  |
 | java | humaneval-35-java | ✅ |  |  |  |  | ✅ | ✅ |
@@ -649,7 +649,7 @@ No Frontier cards have been selected yet.
 | kotlin | codecontests-1131-a-sea-battle-kotlin | ✅ | ✅ |  |  | ✅ |  |  |
 | kotlin | codecontests-1389-c-good-string-kotlin | ✅ | ✅ |  |  |  |  |  |
 | kotlin | codecontests-1619-b-squares-and-cubes-kotlin | ✅ | ✅ |  |  | ✅ | ✅ |  |
-| kotlin | codecontests-21-c-stripe-2-kotlin | ✅ | ✅ |  |  | ✅ | ✅ |  |
+| kotlin | codecontests-21-c-stripe-2-kotlin | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |
 | kotlin | codecontests-230-c-shifts-kotlin | ✅ | ✅ |  |  | ✅ |  |  |
 | kotlin | codecontests-448-d-multiplication-table-kotlin | ✅ | ✅ |  |  | ✅ |  |  |
 | kotlin | codecontests-465-a-inc-arg-kotlin | ✅ | ✅ |  |  | ✅ |  |  |
@@ -863,7 +863,7 @@ No Frontier cards have been selected yet.
 | odin | codecontests-92-a-chips-odin | ✅ |  |  |  |  |  |  |
 | odin | codecontests-931-a-friends-meeting-odin | ✅ | ✅ |  |  | ✅ |  |  |
 | odin | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-odin | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |
-| odin | codecontests-990-a-commentary-boxes-odin | ✅ | ✅ |  |  | ✅ | ✅ |  |
+| odin | codecontests-990-a-commentary-boxes-odin | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |
 | odin | ex-basics-monitor-rush-odin | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | odin | ex-hamming-odin | ✅ | ✅ |  |  | ✅ |  |  |
 | odin | ex-majority-element-odin | ✅ | ✅ |  |  | ✅ | ✅ |  |
@@ -888,7 +888,7 @@ No Frontier cards have been selected yet.
 | python | ex-knapsack-python | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | python | ex-ledger-python | ✅ | ✅ |  |  | ✅ |  |  |
 | python | ex-rectangles-python | ✅ | ✅ |  |  | ✅ |  |  |
-| python | humaneval-101-python | ✅ |  |  |  |  | ✅ |  |
+| python | humaneval-101-python | ✅ |  |  |  |  | ✅ | ✅ |
 | python | humaneval-120-python | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | python | humaneval-126 | ✅ | ✅ |  |  | ✅ |  |  |
 | python | humaneval-128-python | ✅ | ✅ |  |  | ✅ |  |  |
