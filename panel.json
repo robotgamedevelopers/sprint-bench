@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-inky-v306-0911ec44110d",
- "digest": "c2e35dd2ffc67da6556336661a0478099722b235c4e45bacad405a922710321c",
- "version": "inky-v306-0911ec44110d",
+ "panel": "sprint-bench-panel-inky-v306-c2f8d4b3f254",
+ "digest": "f65ee75fd361e511dbd3e279700e5edc33efc7a889fa6fe76f2cf6aedbabcdde",
+ "version": "inky-v306-c2f8d4b3f254",
  "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
  "cards": [
   {
@@ -1428,7 +1428,7 @@
    "base_files_sha256": "6021472d6332acf1c54acca3130bf72ac71f7c10b2957e16a03f3a3705b28433",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/c2/codenet-p01093-c",
@@ -1441,7 +1441,7 @@
    "base_files_sha256": "c4a0f80850d50726ea1da3a67740cb8b7c877b3782709be179db3ee86e11275f",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/c2/codenet-p01094-c",
@@ -1467,7 +1467,7 @@
    "base_files_sha256": "c692b9174d2c776d834bcdce1ad7f6298987ae538f7e143203a22d7824a66529",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/c2/codenet-p01109-c",
@@ -1480,7 +1480,7 @@
    "base_files_sha256": "b507e149c3e049e3055ecb26688320d79190eadc300503d9363fa644b96e4cbd",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/c2/codenet-p01880-c",
@@ -1493,7 +1493,7 @@
    "base_files_sha256": "f0ff157a853a38674e948b2dda97b82151a3c6e48ba46713f83883875ee98b58",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/c2/codenet-p02004-c",
@@ -4795,7 +4795,7 @@
    "base_files_sha256": "a48c76dfc007e2c38db4cbc40bb6c18a0ecd23240245caa0049f1ae5cf5e05a8",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/csharp2/codenet-p00637-csharp",
@@ -4808,7 +4808,7 @@
    "base_files_sha256": "4cebdfd604f420b198021632054f4c4eed046c0070af66f6ff5b0bdeef550444",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/csharp2/codenet-p00740-csharp",
@@ -4834,7 +4834,7 @@
    "base_files_sha256": "a825e1d952f103d2d393aa84eb016515507de55e8dd3bb18f759ff516a4c8d40",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/csharp2/codenet-p01094-csharp",
@@ -6186,7 +6186,7 @@
    "base_files_sha256": "df126056c5cc1ab6534a3ea00687f8600bf5ab30f880611c918e6e42ecd6d1dd",
    "owned": "solution.gd",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/gdscript/mbpp-439-gdscript",
@@ -6238,7 +6238,7 @@
    "base_files_sha256": "87982b08d7b0487d6cd650b55b41e9936a73c64ae2f8b5f93cffb654421bcf45",
    "owned": "solution.gd",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/gdscript/mbpp-56-gdscript",
@@ -7785,7 +7785,7 @@
    "base_files_sha256": "50c156b7455c14ffcaf7ba34964b530a79dc1717d4107e43fce7bc08f07f89ba",
    "owned": "task477.go",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/mbpp-557-go",
@@ -7798,7 +7798,7 @@
    "base_files_sha256": "d3c332f05dad7514b786fbc2846b82f0d3b4c1bc9c7fc3089d77c2d333494c2e",
    "owned": "task557.go",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/mbpp-56-go",
@@ -7811,7 +7811,7 @@
    "base_files_sha256": "f7e0a2b6d5531c7761794bf9620f4bf829df947839f7edf8d545ba455124f2c3",
    "owned": "task56.go",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/mbpp-572-go",
@@ -7837,7 +7837,7 @@
    "base_files_sha256": "2beed67693d9f1be3f4532faecee93faee0ce6c5f19dfe6bae49d086e7082137",
    "owned": "task586.go",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/mbpp-606-go",
@@ -9449,7 +9449,7 @@
    "base_files_sha256": "08902dd652a877960ba741ba66389edcfa6adf6bc99fd806f35834188071daf8",
    "owned": "solution.goose",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/goose2/mbpp-71-goose",
@@ -9527,7 +9527,7 @@
    "base_files_sha256": "e7a53073da1842f21b9535113a852215493750f3f33a426d62de3205ef727efc",
    "owned": "solution.goose",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/goose2/mbpp-787-goose",
@@ -10697,7 +10697,7 @@
    "base_files_sha256": "4160e57670742d15fb8fe9f545c7bd4f1b909e1f065bf46cd422f373575598f2",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/java2/codecontests-610-a-pasha-and-stick-java",
@@ -13791,7 +13791,7 @@
    "base_files_sha256": "a27cda21b7c946211d3f8a371117b5b8728426c801075e0a3aff3002f200b1a7",
    "owned": "Solution.kt",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/kotlin/humaneval-43-kotlin",
@@ -13882,7 +13882,7 @@
    "base_files_sha256": "0c3add0596ac33533adb5e2ba5a75470945f204e1b3b3f10692a6a7aabfc32a7",
    "owned": "Solution.kt",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/kotlin/mbpp-251-kotlin",
@@ -13921,7 +13921,7 @@
    "base_files_sha256": "6bafbb6b1d1930e5b4497ba3dd6eeeceb2c48d625dadfb07a3a6510f71fe9a09",
    "owned": "Solution.kt",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/kotlin/mbpp-293-kotlin",
@@ -16885,7 +16885,7 @@
    "base_files_sha256": "57c5c204a2961d30ad22796e9b5fa534f98ccffebc9c14a432b820b47ded3c7f",
    "owned": "main.lua",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/lua2/codecontests-1581-b-diameter-of-graph-lua",
@@ -21708,7 +21708,7 @@
    "base_files_sha256": "4aed250f8d7ceca1ab394deddc4fa6091ad863943d7923b5a6c99a48aed60316",
    "owned": "132.py",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/python2/humaneval-134-python",
@@ -23554,7 +23554,7 @@
    "base_files_sha256": "b9948706b3d32544bcacd620fd36fbed71c3cde3d8dd6d4ece3db3257d34cdf4",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/rust2/codenet-p00754-rust",
@@ -23567,7 +23567,7 @@
    "base_files_sha256": "c467585b4c8687ac59de3959e48f637137f524fbae5fc5aa97be1467eb1b160c",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/rust2/codenet-p00777-rust",
@@ -23606,7 +23606,7 @@
    "base_files_sha256": "b39cedd43ce7c8860bf17bca59e0f92875c573e27441fe429d0988bc4ffb4397",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/rust2/codenet-p01094-rust",
@@ -25088,7 +25088,7 @@
    "base_files_sha256": "d6520bc432888949754d6aa4e4c14da809ec6351d1ee4c63f6a4d1ffe63859aa",
    "owned": "Solution.scala",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/scala/humaneval-35-scala",
@@ -25283,7 +25283,7 @@
    "base_files_sha256": "a1fd12a7393051829a87544fe7a41c4df7ac610069458b092e59e57a53becb72",
    "owned": "Solution.scala",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "flash"
   },
   {
    "card": "corpus/scala/mbpp-420-scala",
@@ -30512,7 +30512,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-inky-v306-a677e55e9f9b",
-  "digest": "61c3edef851e939e982aadaba37ad95f795a6128363f6b17d374f2035a1f5b40"
+  "panel": "sprint-bench-panel-inky-v306-0911ec44110d",
+  "digest": "c2e35dd2ffc67da6556336661a0478099722b235c4e45bacad405a922710321c"
  }
 }
