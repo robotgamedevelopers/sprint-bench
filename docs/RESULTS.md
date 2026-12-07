@@ -50,6 +50,7 @@ Failed includes card timeouts. Not Attempted includes every card without a recor
 | Luna 6.0 | 2 | 18 | 0 |
 | DeepSeek v4.1 Flash | 0 | 20 | 0 |
 | Haiku | 0 | 0 | 20 |
+| Muse Wonder | 0 | 0 | 20 |
 | Opus 5.5 | 0 | 0 | 20 |
 | Sonnet | 0 | 0 | 20 |
 | Muse Spark 1.3 | 0 | 0 | 20 |
