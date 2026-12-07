@@ -1206,6 +1206,8 @@ Hydrogen Flash has 508 held-out passes and 0 confirmed misses from 508 submissio
 
 ## Heavy
 
+Heavy cards require a DeepSeek v4.1 Flash miss and held-out passes from a strict majority of the other model columns in this table. A blank is pending. The current 20 candidates also have a verified Hydrogen pass.
+
 | Language | Card | DeepSeek | M4 | Opus 5.5 | Sol 6.2 | Neon | Hydrogen | DeepSeek v4.0 Pro | MiniMax | Terra | Luna |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | cpp | bapc-2020-c-cpp | ❌ |  |  |  | ✅ | ✅ |  |  |  |  |
