@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1047-b-cover-points"
+ ],
+ "identity": "card-identity/1",
+ "language": "lua",
+ "port_of": null,
+ "problem_key": "codeforces:1047B",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1047-b-cover-points"
+ ]
+}

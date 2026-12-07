@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:263-a-beautiful-matrix"
+ ],
+ "identity": "card-identity/1",
+ "language": "moo",
+ "port_of": null,
+ "problem_key": "codeforces:263A",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/263-a-beautiful-matrix"
+ ]
+}

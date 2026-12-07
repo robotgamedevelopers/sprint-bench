@@ -1,0 +1,11 @@
+// canary: sprint-corpus-51d061bf-124b-492a-9b6a-57aa5f873951
+package main
+
+import "core:os"
+
+main :: proc() {
+	buf: [65536]u8
+	n, err := os.read(os.stdin, buf[:])
+	_, _ = n, err
+	// TODO: read all of standard input (loop until 0), solve, and print the answer
+}

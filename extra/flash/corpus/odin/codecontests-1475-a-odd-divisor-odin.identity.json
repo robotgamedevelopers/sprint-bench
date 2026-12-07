@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1475-a-odd-divisor"
+ ],
+ "identity": "card-identity/1",
+ "language": "odin",
+ "port_of": null,
+ "problem_key": "codeforces:1475A",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1475-a-odd-divisor"
+ ]
+}
