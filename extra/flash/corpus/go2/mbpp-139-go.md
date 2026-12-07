@@ -9,7 +9,7 @@ base_files_sha256: 573d35adfe83af6564d82c7d94752426e7b5d043bf34ad61f292085202ffe
 cases_sha256: ac772f6ae4efd9cbed22284a2a4bbf6ca09af17c8c055d08bf782a9a3754f798
 owned: task139.go
 licence: Apache-2.0 AND CC-BY-4.0
-notice: extra/pro/corpus/go2/mbpp-139-go.base/NOTICE.md
+notice: extra/flash/corpus/go2/mbpp-139-go.base/NOTICE.md
 ---
 tier: flash
 PATHS: task139.go

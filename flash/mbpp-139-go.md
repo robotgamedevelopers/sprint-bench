@@ -25,4 +25,4 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 
 Adapted from evalplus/mbppplus `Mbpp/139` at `MBPP+ v0.2.0` (Apache-2.0 AND CC-BY-4.0, MBPP+ (EvalPlus), Copyright the EvalPlus Team (Jiawei Liu, Chunqiu Steven Xia, Yuyao Wang, Lingming Zhang), Apache-2.0; built on MBPP (Austin et al. 2021), Copyright Google LLC, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changed by EvalPlus and by sprint-corpus: recast as a language-neutral record with fresh referee cases.); see `NOTICE.md`.
 
-[Full card](../extra/pro/corpus/go2/mbpp-139-go.md) · [Starter files](../extra/pro/corpus/go2/mbpp-139-go.base/)
+[Full card](../extra/flash/corpus/go2/mbpp-139-go.md) · [Starter files](../extra/flash/corpus/go2/mbpp-139-go.base/)

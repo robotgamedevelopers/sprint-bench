@@ -9,7 +9,7 @@ base_files_sha256: ff4bcbbfc60f40d7da43a37e1c9ff065fb9ed111214b26fbf3f55ba3da903
 cases_sha256: 64b8fb2b274f2d841de31dcf518940a48eadedb2f5f442b6b904e9e09cbed49b
 owned: solution.goose
 licence: Apache-2.0 AND MIT
-notice: extra/pro/corpus/goose2/humaneval-35-goose.base/NOTICE.md
+notice: extra/flash/corpus/goose2/humaneval-35-goose.base/NOTICE.md
 ---
 tier: flash
 PATHS: solution.goose

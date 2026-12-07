@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-inky-v306-1efbcf4bd8a5",
- "digest": "60971b92a1082029cceac60a11f94029c2cd903927c44df95e33045cd726cbb9",
- "version": "inky-v306-1efbcf4bd8a5",
+ "panel": "sprint-bench-panel-inky-v306-28f33ef098f0",
+ "digest": "eeaa0b86bc1f300042fdaf588e59a09758f39c7dc3b6d26d5754e0cb72692722",
+ "version": "inky-v306-28f33ef098f0",
  "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
  "cards": [
   {
@@ -2351,7 +2351,7 @@
    "base_files_sha256": "8136c50430271bffb6d75d2bc523a2b92d78beee79ec9c51a4854e57ec15e75d",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/cpp2/codecontests-1562-a-the-miracle-and-the-sleeper-cpp",
@@ -5094,7 +5094,7 @@
    "base_files_sha256": "d33e46b6c4cb4ba4321081fe4e7c01887cf8dfbf1c215ee33fb95c245b9aa4a9",
    "owned": "main.gd",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/gdscript/codecontests-617-a-elephant-gdscript",
@@ -5107,7 +5107,7 @@
    "base_files_sha256": "0741e2c276935abe56c5ef1d26b763209c496c4b1d01a117a7fe13dcd0f4a266",
    "owned": "main.gd",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/gdscript/codecontests-675-c-money-transfers-gdscript",
@@ -6888,7 +6888,7 @@
    "base_files_sha256": "3baf0b62a45ab132ea396ea68f2c2209216115f6934d298e483881e1c0978d34",
    "owned": "task43.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/humaneval-52-go",
@@ -6953,7 +6953,7 @@
    "base_files_sha256": "573d35adfe83af6564d82c7d94752426e7b5d043bf34ad61f292085202ffee0c",
    "owned": "task139.go",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/go2/mbpp-264-go",
@@ -8292,7 +8292,7 @@
    "base_files_sha256": "caa79e38509e6a785ea60a33047c87e926136d40f229199372e379a5a7a31203",
    "owned": "solution.goose",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/goose2/humaneval-126-goose",
@@ -8383,7 +8383,7 @@
    "base_files_sha256": "fb98fec9c1a9bd6a5fd11530878eb21a1f9d2014a15508fa343e19bd02f9576b",
    "owned": "solution.goose",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/goose2/humaneval-18-goose",
@@ -8422,7 +8422,7 @@
    "base_files_sha256": "ff4bcbbfc60f40d7da43a37e1c9ff065fb9ed111214b26fbf3f55ba3da903904",
    "owned": "solution.goose",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/goose2/humaneval-42-goose",
@@ -9683,7 +9683,7 @@
    "base_files_sha256": "a12b9a9d8db790e6c2aeb0badd77a2f87815dde25a8eae3cb9c7953bca82ecd3",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/java2/codecontests-45-e-director-java",
@@ -12738,7 +12738,7 @@
    "base_files_sha256": "6ae97129111223dc8a4c34afe64a4786d9e5b8d13dd1ee600cfacb37f6459547",
    "owned": "Solution.kt",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/kotlin/humaneval-115-kotlin",
@@ -12764,7 +12764,7 @@
    "base_files_sha256": "db31bc222ef99ec4ecd13765e803ee95fe331cba383c87bf3dd74e0c06fbe970",
    "owned": "Solution.kt",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "flash"
   },
   {
    "card": "corpus/kotlin/humaneval-126-kotlin",
@@ -28835,7 +28835,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-inky-v306-8da80887b001",
-  "digest": "e089cea84d2171eea94f41eec1569f72e4fe19e95231c7aa44f1810195ae28eb"
+  "panel": "sprint-bench-panel-inky-v306-1efbcf4bd8a5",
+  "digest": "60971b92a1082029cceac60a11f94029c2cd903927c44df95e33045cd726cbb9"
  }
 }

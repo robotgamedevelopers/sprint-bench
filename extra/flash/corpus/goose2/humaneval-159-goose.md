@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: humaneval-159-goose
+language: goose2
+corpus_language: goose
+revision: 1
+base: 227e0d9c9925d6e21f946fb3b3f54249e582cc6a
+base_files_sha256: fb98fec9c1a9bd6a5fd11530878eb21a1f9d2014a15508fa343e19bd02f9576b
+cases_sha256: 5885c0f97c212c923dec2e2f54554f98e81fcbea14e2810a74c2d90724f48904
+owned: solution.goose
+licence: Apache-2.0 AND MIT
+notice: extra/flash/corpus/goose2/humaneval-159-goose.base/NOTICE.md
+---
+tier: flash
+PATHS: solution.goose
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=goose2 source=humaneval/159 kind=spec-impl
+
 # eat (Goose)
 
 ## The task
@@ -48,5 +68,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from evalplus/humanevalplus `HumanEval/159` at `HumanEval+ v` (Apache-2.0 AND MIT, HumanEval+ (EvalPlus), Copyright the EvalPlus Team (Jiawei Liu, Chunqiu Steven Xia, Yuyao Wang, Lingming Zhang), Apache-2.0; built on HumanEval, Copyright (c) OpenAI, MIT. Changed by sprint-corpus: recast as a language-neutral record with fresh referee cases.); see `NOTICE.md`.
-
-[Full card](../extra/pro/corpus/goose2/humaneval-159-goose.md) · [Starter files](../extra/pro/corpus/goose2/humaneval-159-goose.base/)

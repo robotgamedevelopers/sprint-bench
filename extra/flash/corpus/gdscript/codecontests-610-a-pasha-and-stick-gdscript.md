@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codecontests-610-a-pasha-and-stick-gdscript
+language: gdscript
+corpus_language: gdscript
+revision: 1
+base: 845a0110c7fe2ca306f96f3670c5f53a1e28cb8c
+base_files_sha256: d33e46b6c4cb4ba4321081fe4e7c01887cf8dfbf1c215ee33fb95c245b9aa4a9
+cases_sha256: ff867df38f27aa7904447ca2de9e13b4c745ef85cbf3884dae763308c69c4ef4
+owned: main.gd
+licence: CC-BY-4.0
+notice: extra/flash/corpus/gdscript/codecontests-610-a-pasha-and-stick-gdscript.base/NOTICE.md
+---
+tier: flash
+PATHS: main.gd
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=gdscript source=codecontests/610-a-pasha-and-stick kind=spec-impl
+
 # Pasha and Stick (GDScript)
 
 ## The task
@@ -59,5 +79,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 610_A. Pasha and Stick` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/610/A), via codeforces-or-description2code.); see `NOTICE.md`.
-
-[Full card](../extra/pro/corpus/gdscript/codecontests-610-a-pasha-and-stick-gdscript.md) · [Starter files](../extra/pro/corpus/gdscript/codecontests-610-a-pasha-and-stick-gdscript.base/)

@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codecontests-398-d-instant-messanger-java
+language: java2
+corpus_language: java
+revision: 1
+base: 1b78fc050ccb913ca4584d36d4bc4ad5d1f62edf
+base_files_sha256: a12b9a9d8db790e6c2aeb0badd77a2f87815dde25a8eae3cb9c7953bca82ecd3
+cases_sha256: f0761b8844559950f8b82851ed7e36b95443cab26a0600d7c36b85bf13a5c934
+owned: Main.java
+licence: CC-BY-4.0
+notice: extra/flash/corpus/java2/codecontests-398-d-instant-messanger-java.base/NOTICE.md
+---
+tier: pro
+PATHS: Main.java
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=java2 source=codecontests/398-d-instant-messanger kind=spec-impl
+
 # Instant Messanger (Java)
 
 ## The task
@@ -78,5 +98,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 398_D. Instant Messanger` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/398/D), via codeforces-or-description2code.); see `NOTICE.md`.
-
-[Full card](../extra/pro/corpus/java2/codecontests-398-d-instant-messanger-java.md) · [Starter files](../extra/pro/corpus/java2/codecontests-398-d-instant-messanger-java.base/)

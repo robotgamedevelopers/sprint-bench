@@ -9,7 +9,7 @@ base_files_sha256: 3baf0b62a45ab132ea396ea68f2c2209216115f6934d298e483881e1c0978
 cases_sha256: df28790ac665b9eab4cc8794cd4c7ae6edb90c1d002b0b43ed045e5a64e1d700
 owned: task43.go
 licence: Apache-2.0 AND MIT
-notice: extra/pro/corpus/go2/humaneval-43-go.base/NOTICE.md
+notice: extra/flash/corpus/go2/humaneval-43-go.base/NOTICE.md
 ---
 tier: flash
 PATHS: task43.go

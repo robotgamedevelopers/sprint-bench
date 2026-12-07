@@ -9,7 +9,7 @@ base_files_sha256: 0741e2c276935abe56c5ef1d26b763209c496c4b1d01a117a7fe13dcd0f4a
 cases_sha256: bc6e931a69d3d40f02a038d26857bae16a65948249d31dc70521e9b35cb650aa
 owned: main.gd
 licence: CC-BY-4.0
-notice: extra/pro/corpus/gdscript/codecontests-617-a-elephant-gdscript.base/NOTICE.md
+notice: extra/flash/corpus/gdscript/codecontests-617-a-elephant-gdscript.base/NOTICE.md
 ---
 tier: flash
 PATHS: main.gd

@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codecontests-1527-c-sequence-pair-weight-cpp
+language: cpp2
+corpus_language: cpp
+revision: 1
+base: 03b27ab06a088a8985a25656d68d3f4438d8b678
+base_files_sha256: 8136c50430271bffb6d75d2bc523a2b92d78beee79ec9c51a4854e57ec15e75d
+cases_sha256: 84d82a8cec2b6b24fbc5dd51a4391693ecf7fb6cf4f620ebe0547237050be791
+owned: main.cpp
+licence: CC-BY-4.0
+notice: extra/flash/corpus/cpp2/codecontests-1527-c-sequence-pair-weight-cpp.base/NOTICE.md
+---
+tier: pro
+PATHS: main.cpp
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=cpp2 source=codecontests/1527-c-sequence-pair-weight kind=spec-impl
+
 # Sequence Pair Weight (C++)
 
 ## The task
@@ -68,5 +88,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 1527_C. Sequence Pair Weight` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1527/C), via codeforces-or-description2code.); see `NOTICE.md`.
-
-[Full card](../extra/pro/corpus/cpp2/codecontests-1527-c-sequence-pair-weight-cpp.md) · [Starter files](../extra/pro/corpus/cpp2/codecontests-1527-c-sequence-pair-weight-cpp.base/)

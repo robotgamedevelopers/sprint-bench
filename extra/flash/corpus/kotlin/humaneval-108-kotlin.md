@@ -9,7 +9,7 @@ base_files_sha256: 6ae97129111223dc8a4c34afe64a4786d9e5b8d13dd1ee600cfacb37f6459
 cases_sha256: 9214750b35ac0b2cb359265b8ebdbbbf27186318a7f6d95f1daf5a34a6543d0b
 owned: Solution.kt
 licence: Apache-2.0 AND MIT
-notice: extra/pro/corpus/kotlin/humaneval-108-kotlin.base/NOTICE.md
+notice: extra/flash/corpus/kotlin/humaneval-108-kotlin.base/NOTICE.md
 ---
 tier: flash
 PATHS: Solution.kt
