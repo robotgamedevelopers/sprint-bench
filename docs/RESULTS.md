@@ -36,7 +36,7 @@ Failed includes card timeouts. Not Attempted includes every card without a recor
 | Sol 6.2 | 1 | 0 | 99 |
 | Astra 6.2 | 0 | 0 | 100 |
 | Haiku | 0 | 0 | 100 |
-| inky | 0 | 95 | 5 |
+| inky | 0 | 100 | 0 |
 | Luna | 0 | 0 | 100 |
 | MiniMax M4 | 0 | 0 | 100 |
 | Neon | 0 | 0 | 100 |

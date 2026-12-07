@@ -60,10 +60,10 @@ No Frontier cards have been selected yet.
 | csharp | codecontests-1508-f-optimal-encoding-csharp | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
 | gdscript | codecontests-1172-e-nauuo-and-odt-gdscript | ❌ |  |  |  |  |  |  | ✅ |  | ✅ |  |
 | gdscript | codecontests-474-d-flowers-gdscript | ❌ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |  |  |
-| gdscript | codecontests-479-a-expression-gdscript |  | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
-| gdscript | codecontests-799-a-carrot-cakes-gdscript |  | ✅ |  |  |  |  |  | ✅ |  | ❌ |  |
+| gdscript | codecontests-479-a-expression-gdscript | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
+| gdscript | codecontests-799-a-carrot-cakes-gdscript | ❌ | ✅ |  |  |  |  |  | ✅ |  | ❌ |  |
 | gdscript | codecontests-988-f-rain-and-umbrellas-gdscript | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |
-| go | codecontests-1149-d-abandoning-roads-go |  | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
+| go | codecontests-1149-d-abandoning-roads-go | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
 | go | codecontests-1313-e-concatenation-with-intersection-go | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
 | go | codecontests-1371-f-raging-thunder-go | ❌ | ✅ | ✅ |  |  | ✅ |  | ✅ |  | ✅ |  |
 | goose | codecontests-1129-d-isolation-goose | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
@@ -71,7 +71,7 @@ No Frontier cards have been selected yet.
 | goose | codecontests-1197-f-coloring-game-goose | ❌ |  |  |  |  |  |  | ✅ |  | ✅ |  |
 | goose | codecontests-1515-g-phoenix-and-odometers-goose | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
 | goose | codecontests-1562-a-the-miracle-and-the-sleeper-goose | ❌ | ✅ |  |  |  | ❌ |  | ✅ |  | ✅ |  |
-| goose | mbpp-572-goose |  | ✅ | ✅ |  |  | ✅ |  | ✅ |  | ✅ |  |
+| goose | mbpp-572-goose | ❌ | ✅ | ✅ |  |  | ✅ |  | ✅ |  | ✅ |  |
 | java | codecontests-199-b-special-olympics-java | ❌ |  |  |  |  |  |  | ✅ |  | ✅ |  |
 | java | codecontests-216-b-forming-teams-java | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
 | java | codecontests-358-d-dima-and-hares-java | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
@@ -134,7 +134,7 @@ No Frontier cards have been selected yet.
 | starlark | codecontests-1538-f-interesting-function-starlark | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
 | starlark | codecontests-1552-f-telepanting-starlark | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
 | starlark | codecontests-1575-l-longest-array-deconstruction-starlark | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
-| starlark | codecontests-23-b-party-starlark |  | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
+| starlark | codecontests-23-b-party-starlark | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
 | starlark | codecontests-813-d-two-melodies-starlark | ❌ | ✅ |  |  |  |  |  | ✅ |  | ✅ |  |
 | zig | codecontests-1237-e-balanced-binary-search-trees-zig | ❌ |  |  |  |  |  |  | ✅ |  | ✅ |  |
 | zig | codecontests-1425-c-captain-of-knights-zig | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  | ✅ |  |
