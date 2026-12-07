@@ -8,11 +8,11 @@ Each table tracks candidates for its current tier. See the [tier definitions and
 
 Inky has verified **100/100** cards for the language-balanced Easy 100. Each has a correct vanilla v3.0.3 low-effort submission in under ten minutes. Referee time is outside the solve clock. The Fast 24 is the fixed subset for quick comparisons.
 
-DeepSeek v4.1 Flash has run on **1,920/1,920** current Flash and Pro card revisions. The tables show the first attempt on each exact revision. Four Heavy cards passed their first DeepSeek attempt and failed a later run.
+DeepSeek v4.1 Flash has run on **1,917/1,917** current Flash and Pro card revisions. The tables show the first attempt on each exact revision. Four Heavy cards passed their first DeepSeek attempt and failed a later run.
 
-Hydrogen has submitted **1,000/1,000** cards from the frozen Pro panel. The referee has confirmed **997 passes and 3 misses**. 0 submissions await a definitive grade. The submitting runner reported that the first 660 passed the public checks. It used the Antigravity harness with the Flash model setting.
+Hydrogen has submitted **1,000/1,000** cards from the frozen Pro panel. The referee has confirmed **997 passes and 3 misses**. 0 submissions await a definitive grade. The submitting runner reported that all 1,000 passed the public checks. It used the Antigravity harness with the Flash model setting.
 
-Tables follow the [card catalog at a015e385](https://github.com/robotgamedevelopers/sprint-bench/tree/a015e385dc6ef0e206c1515d9ebcb0ec54840298).
+Tables follow the [card catalog at 461049f3](https://github.com/robotgamedevelopers/sprint-bench/tree/461049f309b5fad2f762220bed815d2df2b6f546).
 
 <!-- live-results:end -->
 
@@ -993,7 +993,6 @@ Tables follow the [card catalog at a015e385](https://github.com/robotgamedevelop
 | c | codecontests-617-a-elephant-c |  |  | ✅ |  | ✅ |  |  |
 | c | codecontests-931-a-friends-meeting-c |  |  | ✅ |  | ✅ |  |  |
 | c | codecontests-990-a-commentary-boxes-c |  |  | ✅ |  | ✅ |  |  |
-| c | codenet-p00017-c |  |  | ✅ |  | ❌ |  |  |
 | c | codenet-p00018-c |  |  | ✅ |  | ✅ |  |  |
 | c | codenet-p00357-c |  |  | ✅ |  | ✅ |  |  |
 | c | codenet-p00378-c |  |  | ✅ |  | ✅ |  |  |
@@ -1475,7 +1474,6 @@ Tables follow the [card catalog at a015e385](https://github.com/robotgamedevelop
 | lobster | codecontests-1182-f-maximum-sine-lobster |  |  | ✅ |  | ✅ |  |  |
 | lobster | codecontests-1197-f-coloring-game-lobster |  |  | ✅ |  | ✅ |  |  |
 | lobster | codecontests-1202-f-you-are-given-some-letters-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1208-h-red-blue-tree-lobster |  |  |  |  | ❌ |  |  |
 | lobster | codecontests-1210-g-mateusz-and-escape-room-lobster |  |  |  |  | ✅ |  |  |
 | lobster | codecontests-1279-f-new-year-and-handle-change-lobster |  |  | ✅ |  | ✅ |  |  |
 | lobster | codecontests-1307-f-cow-and-vacation-lobster |  |  |  |  | ✅ |  |  |
@@ -1493,7 +1491,6 @@ Tables follow the [card catalog at a015e385](https://github.com/robotgamedevelop
 | lobster | codecontests-1455-f-string-and-operations-lobster |  |  | ✅ |  | ✅ |  |  |
 | lobster | codecontests-1455-g-forbidden-value-lobster |  |  | ✅ |  | ✅ |  |  |
 | lobster | codecontests-1458-d-flip-and-reverse-lobster |  |  | ✅ |  | ✅ |  |  |
-| lobster | codecontests-1464-f-my-beautiful-madness-lobster |  |  | ✅ |  | ❌ |  |  |
 | lobster | codecontests-1491-h-yuezheng-ling-and-dynamic-tree-lobster |  |  | ✅ |  | ✅ |  |  |
 | lobster | codecontests-1517-g-starry-night-camping-lobster |  |  | ✅ |  | ✅ |  |  |
 | lobster | codecontests-1519-f-chests-and-keys-lobster |  |  | ✅ |  | ✅ |  |  |
@@ -1950,6 +1947,7 @@ Tables follow the [card catalog at a015e385](https://github.com/robotgamedevelop
 
 | Language | Card | inky flash | DeepSeek | M4 | Opus 5.5 | Sol 6.2 | Neon | Hydrogen |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| c | codenet-p00017-c |  | ✅ |  |  |  |  | ❌ |
 | c | mbpp-432-c |  | ✅ |  |  |  |  |  |
 | cpp | bapc-2020-c-cpp |  | ❌ |  |  |  |  | ✅ |
 | cpp | codecontests-1260-d-a-game-with-traps-cpp |  | ❌ |  |  |  |  | ✅ |
@@ -1961,12 +1959,14 @@ Tables follow the [card catalog at a015e385](https://github.com/robotgamedevelop
 | lobster | codecontests-1054-h-epic-convolution-lobster |  | ❌ |  |  |  |  | ✅ |
 | lobster | codecontests-1129-d-isolation-lobster |  | ❌ |  |  |  |  | ✅ |
 | lobster | codecontests-1142-d-foreigner-lobster |  | ❌ |  |  |  |  | ✅ |
+| lobster | codecontests-1208-h-red-blue-tree-lobster |  |  |  |  |  |  | ❌ |
 | lobster | codecontests-1216-f-wi-fi-lobster |  | ❌ |  |  |  |  | ✅ |
 | lobster | codecontests-1238-g-adilbek-and-the-watering-system-lobster |  | ❌ |  |  |  |  | ✅ |
 | lobster | codecontests-13-e-holes-lobster |  | ❌ |  |  |  |  | ✅ |
 | lobster | codecontests-1370-e-binary-subsequence-rotation-lobster |  | ❌ |  |  |  |  | ✅ |
 | lobster | codecontests-1392-i-kevin-and-grid-lobster |  | ❌ |  |  |  |  | ✅ |
 | lobster | codecontests-1453-f-even-harder-lobster |  | ❌ |  |  |  |  | ✅ |
+| lobster | codecontests-1464-f-my-beautiful-madness-lobster |  | ✅ |  |  |  |  | ❌ |
 | lobster | codecontests-1470-e-strange-permutation-lobster |  | ❌ |  |  |  |  | ✅ |
 | lobster | codecontests-1486-e-paired-payment-lobster |  | ❌ |  |  |  |  | ✅ |
 | lobster | codecontests-1508-f-optimal-encoding-lobster |  | ❌ |  |  |  |  | ✅ |
