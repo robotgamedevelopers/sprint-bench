@@ -24,7 +24,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
-| Sol 6.2 | 249 | 0 | 1 |
+| Sol 6.2 | 250 | 0 | 0 |
 | Sonnet 5.5 | 246 | 2 | 2 |
 | DeepSeek v4.1 Flash | 241 | 0 | 9 |
 | Haiku 5.5 | 235 | 8 | 7 |
@@ -32,7 +32,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Grok | 201 | 45 | 4 |
 | Hydrogen | 182 | 0 | 68 |
 | MiniMax M4 | 171 | 11 | 68 |
-| Terra 6.1 | 155 | 94 | 1 |
+| Terra 6.1 | 156 | 94 | 0 |
 | Luna 6.0 | 112 | 137 | 1 |
 | Muse Spark 1.3 | 25 | 2 | 223 |
 | inky | 0 | 250 | 0 |
