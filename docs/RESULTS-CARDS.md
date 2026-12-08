@@ -13,7 +13,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | Language | Card | Opus<br>5.5 | Fable<br>5.2 | Astra<br>6.2 | Carbon | Neon | Muse<br>Wonder | Hydrogen |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | any | connected-users-pages | ❌ | ❌ | ✅ | ✅ | ✅ |  |  |
-| lobster | codecontests-1129-d-isolation-lobster |  |  |  |  |  |  |  |
+| lobster | codecontests-1129-d-isolation-lobster |  |  | ✅ |  |  |  |  |
 | lobster | codecontests-1216-f-wi-fi-lobster |  |  |  |  |  |  |  |
 | lobster | codecontests-13-e-holes-lobster |  |  |  |  |  |  |  |
 | lobster | codecontests-1370-e-binary-subsequence-rotation-lobster |  |  |  |  |  |  |  |
