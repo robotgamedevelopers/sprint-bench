@@ -1,8 +1,8 @@
 {
- "panel": "sprint-bench-panel-reserve-admissions-20261208",
- "digest": "5438e31dc4034dab5ef758760cb9fe1ec98e0fadca7f6375f748f7f9c0a13adb",
- "version": "reserve-admissions-20261208",
- "scoring_sha256": "39f56c4afafdfc58649caa74761d39d031665c51819b2703cd2cdbaebf6ec956",
+ "panel": "sprint-bench-panel-connected-users-pages-20261208",
+ "digest": "3b43407c9c311340ae1c3c255c888b96e5d7fcb7648a2b41a439d4d9a9be927b",
+ "version": "connected-users-pages-20261208",
+ "scoring_sha256": "d56039ea196e95e2964cd6438eac595a04593da1ca41996458a2c0f46ece36b2",
  "cards": [
   {
    "card": "c2/128-bit-integers-and-fixed-point",
@@ -103,6 +103,19 @@
    "cases_sha256": "6a75ed790de6d079d47cd47e6f034f0db9c3e7444ce73c1072684cc6aa56b61c",
    "pinned_cases_sha256": "6a75ed790de6d079d47cd47e6f034f0db9c3e7444ce73c1072684cc6aa56b61c",
    "catalog": "incoming"
+  },
+  {
+   "card": "corpus/any/connected-users-pages",
+   "slot": "connected-users-pages",
+   "base": "d9789479f183c1a7f84d5e19658479dc3ec55f64",
+   "revision": 1,
+   "brief_sha256": "e2ab31a0f267e156483e74ce7ddc015eefe86c931141d9d78702948fc4bbeb5d",
+   "cases_sha256": "5118d3ec544b6330ab753954a24ec5e72a7bfdaedd151f5bf345bfd345b8e2c2",
+   "pinned_cases_sha256": "5118d3ec544b6330ab753954a24ec5e72a7bfdaedd151f5bf345bfd345b8e2c2",
+   "base_files_sha256": "16a72ac917a19acb579df5ac5d29e1de70954c2df08043aa5a0646e9a51e2710",
+   "owned": "build.sh, run.sh",
+   "family": "corpus",
+   "catalog": "frontier"
   },
   {
    "card": "corpus/c2/codecontests-10-a-power-consumption-calculation-c",
@@ -30967,7 +30980,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-frontier-from-heavy-20261208",
-  "digest": "80f1eadd96c109a9b1611fa32a52b724a58e4c53a2b183638370ea669bd3df4c"
+  "panel": "sprint-bench-panel-reserve-admissions-20261208",
+  "digest": "5438e31dc4034dab5ef758760cb9fe1ec98e0fadca7f6375f748f7f9c0a13adb"
  }
 }

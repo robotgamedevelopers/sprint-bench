@@ -10,9 +10,9 @@ BROWSE_TIERS = ("flash", "pro", "heavy", "frontier")
 READY = TIERS[0]  # the default benchmark
 EXTRA, INCOMING = "extra", "incoming"
 DIRS = {name: name for name in (*TIERS, EXTRA, INCOMING)}
-LANGUAGES = frozenset("c cpp csharp gdscript go goose java js kotlin lobster lua moo odin python rust scala starlark zig".split())
+LANGUAGES = frozenset("any c cpp csharp gdscript go goose java js kotlin lobster lua moo odin python rust scala starlark zig".split())
 SIX_PLACES = frozenset("js starlark cpp gdscript java lua go rust moo odin".split())
-RELEASE_100_LIMITS = {lang: 6 if lang in SIX_PLACES else 5 for lang in LANGUAGES}
+RELEASE_100_LIMITS = {lang: 6 if lang in SIX_PLACES else 5 for lang in LANGUAGES - {"any"}}
 TARGET = 1000
 # Historical frozen panel composition. Live Flash admission uses verified difficulty.
 READY_LIMITS = {lang: count + 50 for lang, count in RELEASE_100_LIMITS.items()}
