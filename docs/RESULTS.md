@@ -17,7 +17,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Terra 6.1 | 899 | 101 | 0 |
 | Grok | 891 | 85 | 24 |
 | Luna 6.0 | 842 | 158 | 0 |
-| Hydrogen | 812 | 0 | 188 |
+| Hydrogen | 836 | 0 | 164 |
 | Muse Spark 1.3 | 86 | 2 | 912 |
 
 ## Pro
@@ -25,7 +25,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
 | Sol 6.2 | 250 | 0 | 0 |
-| Hydrogen | 247 | 0 | 3 |
+| Hydrogen | 249 | 0 | 1 |
 | Sonnet 5.5 | 246 | 2 | 2 |
 | DeepSeek v4.1 Flash | 241 | 0 | 9 |
 | Haiku 5.5 | 235 | 8 | 7 |
@@ -48,11 +48,11 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Opus 5.5 | 22 | 2 | 1 |
 | Sonnet 5.5 | 22 | 3 | 0 |
 | Haiku 5.5 | 18 | 6 | 1 |
+| Muse Wonder | 16 | 6 | 3 |
 | Astra 6.2 | 13 | 12 | 0 |
 | Grok | 12 | 12 | 1 |
 | Sol 6.2 | 12 | 13 | 0 |
 | MiniMax M4 | 8 | 5 | 12 |
-| Muse Wonder | 7 | 3 | 15 |
 | Terra 6.1 | 4 | 21 | 0 |
 | Luna 6.0 | 2 | 23 | 0 |
 | Muse Spark 1.3 | 1 | 1 | 23 |
@@ -65,6 +65,6 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Neon | 10 | 0 | 0 |
 | Fable 5.2 | 6 | 4 | 0 |
 | Carbon | 5 | 5 | 0 |
-| Muse Wonder | 2 | 4 | 4 |
+| Muse Wonder | 3 | 6 | 1 |
 | Opus 5.5 | 2 | 8 | 0 |
 | Astra 6.2 | 1 | 9 | 0 |
