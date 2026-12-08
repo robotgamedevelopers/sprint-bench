@@ -197,7 +197,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lua | codecontests-1056-h-detect-robots-lua | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  |
 | lua | codecontests-1119-f-niyaz-and-small-degrees-lua | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
 | lua | codecontests-1137-e-train-car-selection-lua | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  |
-| lua | codecontests-1326-f2-wise-men-hard-version-lua | ❌ | ✅ |  |  |  | ❌ | ✅ | ✅ |  |  |  |  |
+| lua | codecontests-1326-f2-wise-men-hard-version-lua | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  |
 | lua | codecontests-1366-g-construct-the-string-lua | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
 | lua | codecontests-1370-e-binary-subsequence-rotation-lua | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  |  |  |  |  |
 | lua | codecontests-1455-f-string-and-operations-lua | ❌ | ✅ |  |  | ❌ | ✅ | ✅ | ✅ |  |  |  |  |
