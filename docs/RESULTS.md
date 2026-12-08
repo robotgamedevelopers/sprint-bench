@@ -25,10 +25,10 @@ Sol’s documented replacement attempts are identified by card in the [scoring r
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
 | DeepSeek v4.1 Flash | 240 | 1 | 9 |
-| Sol 6.2 | 200 | 0 | 50 |
+| Sol 6.2 | 212 | 0 | 38 |
 | Hydrogen | 182 | 0 | 68 |
 | Terra 6.1 | 155 | 95 | 0 |
-| Luna 6.0 | 112 | 136 | 2 |
+| Luna 6.0 | 112 | 137 | 1 |
 | Sonnet 5.5 | 98 | 1 | 151 |
 | Haiku 5.5 | 94 | 1 | 155 |
 | MiniMax M4 | 91 | 9 | 150 |
