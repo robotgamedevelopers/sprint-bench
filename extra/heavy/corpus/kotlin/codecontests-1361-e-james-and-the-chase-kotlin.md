@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codecontests-1361-e-james-and-the-chase-kotlin
+language: kotlin
+corpus_language: kotlin
+revision: 1
+base: 6c3ec014b1655e4a8b8cc27d4b28f5a3e14b7af2
+base_files_sha256: 3175c254f629be418e9dcc103ddcda8eccc1ef7c76134fc77f970fd480a6522b
+cases_sha256: ade2d43816da7291713137f0287c9ffacbde0423d84b7de4ad001922c9fe323a
+owned: main.kt
+licence: CC-BY-4.0
+notice: extra/heavy/corpus/kotlin/codecontests-1361-e-james-and-the-chase-kotlin.base/NOTICE.md
+---
+tier: pro
+PATHS: main.kt
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=kotlin source=codecontests/1361-e-james-and-the-chase kind=spec-impl
+
 # James and the Chase (Kotlin)
 
 ## The task
@@ -105,5 +125,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 1361_E. James and the Chase` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1361/E), via codeforces-or-description2code.); see `NOTICE.md`.
-
-[Full card](../extra/pro/corpus/kotlin/codecontests-1361-e-james-and-the-chase-kotlin.md) · [Starter files](../extra/pro/corpus/kotlin/codecontests-1361-e-james-and-the-chase-kotlin.base/)

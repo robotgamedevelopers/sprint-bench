@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-heavy-25",
- "digest": "741dead8a6c9e6a3bc410376a238366bcdaa2ff35e654e2d07c8f7cc388ec448",
- "version": "heavy-25",
+ "panel": "sprint-bench-panel-heavy-26",
+ "digest": "61653d90ea4902f5840cfdfd13cd52884e9de35f4dfecc50df8bc58042409948",
+ "version": "heavy-26",
  "scoring_sha256": "d56039ea196e95e2964cd6438eac595a04593da1ca41996458a2c0f46ece36b2",
  "cards": [
   {
@@ -3196,7 +3196,7 @@
    "base_files_sha256": "0f6e6aca9b6271d57a77df4610b806f298bc0db4eeda1ab398c9124780e0d72c",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/cpp2/codecontests-50-a-domino-piling-cpp",
@@ -13362,7 +13362,7 @@
    "base_files_sha256": "3175c254f629be418e9dcc103ddcda8eccc1ef7c76134fc77f970fd480a6522b",
    "owned": "main.kt",
    "family": "corpus",
-   "catalog": "pro"
+   "catalog": "heavy"
   },
   {
    "card": "corpus/kotlin/codecontests-1366-f-jog-around-the-graph-kotlin",
@@ -31084,7 +31084,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-frontier-ten-20261208",
-  "digest": "43d124d0af4efcc0fec0dbc71e14d06e6d256ca2c474a2aa190559fa5e71df01"
+  "panel": "sprint-bench-panel-heavy-25",
+  "digest": "741dead8a6c9e6a3bc410376a238366bcdaa2ff35e654e2d07c8f7cc388ec448"
  }
 }

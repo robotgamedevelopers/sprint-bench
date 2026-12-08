@@ -9,7 +9,7 @@ base_files_sha256: 0f6e6aca9b6271d57a77df4610b806f298bc0db4eeda1ab398c9124780e0d
 cases_sha256: b0e9a55fe5083c810e91704c690a6f855d1b76565bf76f6f5d2e368abe067884
 owned: main.cpp
 licence: CC-BY-4.0
-notice: extra/reserve/corpus/cpp2/codecontests-492-d-vanya-and-computer-game-cpp.base/NOTICE.md
+notice: extra/pro/corpus/cpp2/codecontests-492-d-vanya-and-computer-game-cpp.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.cpp
