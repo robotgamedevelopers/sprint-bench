@@ -3,7 +3,7 @@ family: corpus
 slot: codecontests-478-c-table-decorations-c
 language: c2
 corpus_language: c
-revision: 1
+revision: 2
 base: 632d3ba42efc3ef846b69da4b885dea47eda235a
 base_files_sha256: 981fa1bc73b17212f509a54c86a5f8d513721fe987fa2c73849e46ba5df96cd1
 cases_sha256: f63b8c759d07f58d776d0facab8a593afe7e6a41e5dbc0e4f9bcc12e6a6031ba
@@ -28,7 +28,7 @@ Your task is to write a program that for given values r, g and b will find the m
 
 Input
 
-The single line contains three integers r, g and b (0 ≤ r, g, b ≤ 2·109) — the number of red, green and blue baloons respectively. The numbers are separated by exactly one space.
+The single line contains three integers r, g and b (0 ≤ r, g, b ≤ 2·10^9) — the number of red, green and blue baloons respectively. The numbers are separated by exactly one space.
 
 Output
 

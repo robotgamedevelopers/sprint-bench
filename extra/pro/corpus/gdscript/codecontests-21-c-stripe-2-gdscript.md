@@ -3,9 +3,9 @@ family: corpus
 slot: codecontests-21-c-stripe-2-gdscript
 language: gdscript
 corpus_language: gdscript
-revision: 1
-base: 4e7c982c29c855e6070a64983fc20e0ced89d022
-base_files_sha256: e0e2e5026ad90a0772dbb77070afaa91bd62d4e2d3325d1816f907854d875c81
+revision: 2
+base: 06936fa089c87d062a2b0baca850a3f6ac6a5381
+base_files_sha256: 1c8a70c83404912e85d3a080de532fde2322fd0572b8cc9611e827329ef8d1c1
 cases_sha256: d06c4d1d7fae9139f56403a0c848252f73ebfddec63a5342844d839c0f807e01
 owned: main.gd
 licence: CC-BY-4.0
@@ -61,6 +61,8 @@ Write the whole program in `main.gd` (GDScript (Godot 4.7.2 headless), standard 
 The output is compared as whitespace-separated tokens.
 The source's time limit is 1000 ms per test (C speed); the check allows more and reports an overrun as a timeout. Use an algorithm that fits the limits in the statement.
 Exit with status 0. Print nothing but the answer.
+
+The starter reads standard input as bytes and decodes the complete UTF-8 string. This preserves line separators, including blank lines. The supplied starter can be exercised before editing with `python3 tests/check_starter_input.py`.
 
 ## Checking
 

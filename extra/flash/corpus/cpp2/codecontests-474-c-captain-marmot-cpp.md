@@ -3,7 +3,7 @@ family: corpus
 slot: codecontests-474-c-captain-marmot-cpp
 language: cpp2
 corpus_language: cpp
-revision: 1
+revision: 2
 base: 15b347cc23047e0c520f3032528fbbadea2633f4
 base_files_sha256: 4face6b956b9cdafbdf50d48163b06478f968d3fbb0ca9f75dc3c40e47803387
 cases_sha256: e8d81fc8384785393877f72e9b4a95430f333c5dde0cfba6495b4d883903c975
@@ -36,7 +36,7 @@ Input
 
 The first line contains one integer n (1 ≤ n ≤ 100), the number of regiments.
 
-The next 4n lines contain 4 integers xi, yi, ai, bi ( - 104 ≤ xi, yi, ai, bi ≤ 10^4).
+The next 4n lines contain 4 integers xi, yi, ai, bi (-10^4 ≤ xi, yi, ai, bi ≤ 10^4).
 
 Output
 

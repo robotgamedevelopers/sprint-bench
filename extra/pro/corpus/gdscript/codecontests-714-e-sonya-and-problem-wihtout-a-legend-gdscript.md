@@ -3,9 +3,9 @@ family: corpus
 slot: codecontests-714-e-sonya-and-problem-wihtout-a-legend-gdscript
 language: gdscript
 corpus_language: gdscript
-revision: 1
-base: 403f059bc3938aaccde8592e8ef69bbbca86be1b
-base_files_sha256: 41e135e09a135b912c1d6043d4266e00ce51b0adb7abb3e0e2274ca4ba7bbd11
+revision: 2
+base: 7d71c560a7a40f979f80cccb09347745bd28e8e0
+base_files_sha256: 865163ae0687ab8c88938cc44dcb4e6125388f5633277c3d861e43c06b0e288e
 cases_sha256: 9fda0634c978de6579d02006df412fdcc0055992c564d28e8f71b795dd70fb99
 owned: main.gd
 licence: CC-BY-4.0
@@ -79,6 +79,8 @@ Write the whole program in `main.gd` (GDScript (Godot 4.7.2 headless), standard 
 The output is compared as whitespace-separated tokens.
 The source's time limit is 5000 ms per test (C speed); the check allows more and reports an overrun as a timeout. Use an algorithm that fits the limits in the statement.
 Exit with status 0. Print nothing but the answer.
+
+The starter reads standard input as bytes and decodes the complete UTF-8 string. This preserves line separators, including blank lines. The supplied starter can be exercised before editing with `python3 tests/check_starter_input.py`.
 
 ## Checking
 

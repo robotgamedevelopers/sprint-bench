@@ -3,9 +3,9 @@ family: corpus
 slot: codecontests-1470-e-strange-permutation-lobster
 language: lobster2
 corpus_language: lobster
-revision: 1
-base: 0458ef4065beb0d7902ee2ddf759a15228332e22
-base_files_sha256: 319893b8574c7915584ae04cdaaf3818d2931c1864d31c8cccd3f5a61e58ffd2
+revision: 2
+base: 573273c7a2df189caaee8ac1b5652b36eb5797c5
+base_files_sha256: 7d21e6c5a4c4aa421b2828c2aaec0346af228ff0a86c761a62604668132f9de9
 cases_sha256: 87039bc0eceeac084ad31e4fee59f31e54da17a39ca5013673cdaf652e4a86b7
 owned: main.lobster
 licence: CC-BY-4.0
@@ -110,6 +110,8 @@ Note that, for a permutation [3, 2, 1] Alice would have to reverse the whole arr
 ## Interface
 
 Write the whole Lobster program in `main.lobster`. Read the input from standard input. Print the answer to standard output. The judge compares whitespace-separated tokens. Use only the standard library. Edit only the file listed in PATHS.
+
+The starter supplies `read_input_line()` for each logical row of Input. It joins the runtime’s 999-byte fragments, including an exact-length final fragment, and removes the line ending. Use the input grammar to determine how many rows to read. Print long sequences in separate calls or raise `set_print_length` before printing a single string longer than 100,000 bytes. The supplied starter can be exercised before editing with `python3 tests/check_starter_input.py`.
 
 ## Checking
 

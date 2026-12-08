@@ -3,7 +3,7 @@ family: corpus
 slot: codecontests-128-e-birthday-java
 language: java2
 corpus_language: java
-revision: 1
+revision: 2
 base: 1ec57f22444767d033d3c599e09ce84470c48c2d
 base_files_sha256: d8c7d388f8ba87bd677cf3b7c86c15c8e704a14b09dc92838578b82a8a7d1234
 cases_sha256: 9f022f8ff8367937b87978af39259de6e14ee5d83a38a3ae0df14658dc738c0e
@@ -28,7 +28,7 @@ Anna has many guests and she wants everyone to get at least one banana piece. Th
 
 Input
 
-The first line contains two integers n and k — the number of banana circles and the number of cuts Maria should perform (1 ≤ n ≤ 1000, 1 ≤ k ≤ 105). Next n lines contain the positions and sizes of the banana circles (all banana circles are round). On the cake the Cartesian coordinate system is defined. Each line contains three integers x, y and r — the coordinates of the center of the corresponding banana piece and its radius ( - 1000 ≤ x, y ≤ 1000, 1 ≤ r ≤ 1000).
+The first line contains two integers n and k — the number of banana circles and the number of cuts Maria should perform (1 ≤ n ≤ 1000, 1 ≤ k ≤ 10^5). Next n lines contain the positions and sizes of the banana circles (all banana circles are round). On the cake the Cartesian coordinate system is defined. Each line contains three integers x, y and r — the coordinates of the center of the corresponding banana piece and its radius ( - 1000 ≤ x, y ≤ 1000, 1 ≤ r ≤ 1000).
 
 It is guaranteed that the banana circles do not intersect, do not touch each other and do not overlap with each other.
 

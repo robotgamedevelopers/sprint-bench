@@ -3,9 +3,9 @@ family: corpus
 slot: codecontests-1142-d-foreigner-lobster
 language: lobster2
 corpus_language: lobster
-revision: 1
-base: 2f5cc4d57bcfd13df8529567b0389f8aa93572b3
-base_files_sha256: 939cdc8fbac1586dbc1d3fc4fc17372c679bb40a5cabe67e7db9529bfc657ed1
+revision: 2
+base: ee8da56ff311c83132ca49030bd438491519b1eb
+base_files_sha256: 7ffd14737560b31081ed6024441fe6be8db62b62b4ea58542c61fc287a6012bb
 cases_sha256: cdc52699a1ab8f105d173fb7e629b05c683aabceba786e0eaf2beb7486d22415
 owned: main.lobster
 licence: CC-BY-4.0
@@ -79,6 +79,8 @@ In the second example the inadequate numbers in the string are 1 and 10, and 1 a
 ## Interface
 
 Write the whole Lobster program in `main.lobster`. Read the input from standard input. Print the answer to standard output. The judge compares whitespace-separated tokens. Use only the standard library. Edit only the file listed in PATHS.
+
+The starter supplies `read_input_line()` for each logical row of Input. It joins the runtime’s 999-byte fragments, including an exact-length final fragment, and removes the line ending. Use the input grammar to determine how many rows to read. Print long sequences in separate calls or raise `set_print_length` before printing a single string longer than 100,000 bytes. The supplied starter can be exercised before editing with `python3 tests/check_starter_input.py`.
 
 ## Checking
 

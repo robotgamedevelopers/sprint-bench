@@ -3,9 +3,9 @@ family: corpus
 slot: codecontests-1114-a-got-any-grapes-gdscript
 language: gdscript
 corpus_language: gdscript
-revision: 1
-base: e71a7a40334fd1477fd98be4827893c02444306d
-base_files_sha256: 92270215af049babacf226229e5c36fe91638840ebf5532b6e19b3a7924382ac
+revision: 2
+base: 3689f0047bb7ca7479ea2f180710c0a8698bac9d
+base_files_sha256: f4a604a3b1c4df12c9639a58badc109b289deb4fc78b494ab468e7aa9b156d5b
 cases_sha256: 1280da6fdeffcc92eea5d41d68e917a2dc6d3267ef5a4702bfc59a612f838908
 owned: main.gd
 licence: CC-BY-4.0
@@ -88,6 +88,8 @@ Write the whole program in `main.gd` (GDScript (Godot 4.7.2 headless), standard 
 The output is compared as whitespace-separated tokens.
 The source's time limit is 1000 ms per test (C speed); the check allows more and reports an overrun as a timeout. Use an algorithm that fits the limits in the statement.
 Exit with status 0. Print nothing but the answer.
+
+The starter reads standard input as bytes and decodes the complete UTF-8 string. This preserves line separators, including blank lines. The supplied starter can be exercised before editing with `python3 tests/check_starter_input.py`.
 
 ## Checking
 

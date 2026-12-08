@@ -47,9 +47,9 @@ fn main() {
         write_stdout(line);
     }
     {
-        let a0: i64 = 0;
-        let a1: i64 = 0;
-        let a2: i64 = 0;
+        let a0: i64 = 1;
+        let a1: i64 = 1;
+        let a2: i64 = 1;
         let v = solve_median_trapezium(a0, a1, a2);
         var line: u8[>..] = [];
         line.append("@@case p003 ");
@@ -60,9 +60,9 @@ fn main() {
         write_stdout(line);
     }
     {
-        let a0: i64 = -88;
-        let a1: i64 = 0;
-        let a2: i64 = 0;
+        let a0: i64 = 88;
+        let a1: i64 = 1;
+        let a2: i64 = 1;
         let v = solve_median_trapezium(a0, a1, a2);
         var line: u8[>..] = [];
         line.append("@@case p004 ");
@@ -73,9 +73,9 @@ fn main() {
         write_stdout(line);
     }
     {
-        let a0: i64 = -88;
-        let a1: i64 = 0;
-        let a2: i64 = -88;
+        let a0: i64 = 88;
+        let a1: i64 = 1;
+        let a2: i64 = 88;
         let v = solve_median_trapezium(a0, a1, a2);
         var line: u8[>..] = [];
         line.append("@@case p005 ");
@@ -87,7 +87,7 @@ fn main() {
     }
     {
         let a0: i64 = 1;
-        let a1: i64 = 0;
+        let a1: i64 = 1;
         let a2: i64 = 1000000;
         let v = solve_median_trapezium(a0, a1, a2);
         var line: u8[>..] = [];
@@ -99,7 +99,7 @@ fn main() {
         write_stdout(line);
     }
     {
-        let a0: i64 = 0;
+        let a0: i64 = 1;
         let a1: i64 = 999999;
         let a2: i64 = 1000000;
         let v = solve_median_trapezium(a0, a1, a2);
@@ -112,7 +112,7 @@ fn main() {
         write_stdout(line);
     }
     {
-        let a0: i64 = 0;
+        let a0: i64 = 1;
         let a1: i64 = 1000000;
         let a2: i64 = 999998;
         let v = solve_median_trapezium(a0, a1, a2);
@@ -126,7 +126,7 @@ fn main() {
     }
     {
         let a0: i64 = 1000001;
-        let a1: i64 = 0;
+        let a1: i64 = 1;
         let a2: i64 = 1000000;
         let v = solve_median_trapezium(a0, a1, a2);
         var line: u8[>..] = [];
@@ -139,7 +139,7 @@ fn main() {
     }
     {
         let a0: i64 = 1000000;
-        let a1: i64 = 0;
+        let a1: i64 = 1;
         let a2: i64 = 1000000;
         let v = solve_median_trapezium(a0, a1, a2);
         var line: u8[>..] = [];
@@ -153,7 +153,7 @@ fn main() {
     {
         let a0: i64 = 1000001;
         let a1: i64 = 1000000;
-        let a2: i64 = 0;
+        let a2: i64 = 1;
         let v = solve_median_trapezium(a0, a1, a2);
         var line: u8[>..] = [];
         line.append("@@case p011 ");
@@ -164,7 +164,7 @@ fn main() {
         write_stdout(line);
     }
     {
-        let a0: i64 = 0;
+        let a0: i64 = 1;
         let a1: i64 = 10000001;
         let a2: i64 = 1000000;
         let v = solve_median_trapezium(a0, a1, a2);
@@ -177,7 +177,7 @@ fn main() {
         write_stdout(line);
     }
     {
-        let a0: i64 = -88;
+        let a0: i64 = 88;
         let a1: i64 = 999999;
         let a2: i64 = 10000001;
         let v = solve_median_trapezium(a0, a1, a2);
@@ -203,7 +203,7 @@ fn main() {
         write_stdout(line);
     }
     {
-        let a0: i64 = -88;
+        let a0: i64 = 88;
         let a1: i64 = 1000000;
         let a2: i64 = 1000000;
         let v = solve_median_trapezium(a0, a1, a2);
@@ -216,7 +216,7 @@ fn main() {
         write_stdout(line);
     }
     {
-        let a0: i64 = 0;
+        let a0: i64 = 1;
         let a1: i64 = 10000002;
         let a2: i64 = 10000002;
         let v = solve_median_trapezium(a0, a1, a2);
@@ -231,7 +231,7 @@ fn main() {
     {
         let a0: i64 = 9999999;
         let a1: i64 = 10000001;
-        let a2: i64 = 0;
+        let a2: i64 = 1;
         let v = solve_median_trapezium(a0, a1, a2);
         var line: u8[>..] = [];
         line.append("@@case p017 ");
@@ -242,7 +242,7 @@ fn main() {
         write_stdout(line);
     }
     {
-        let a0: i64 = 0;
+        let a0: i64 = 1;
         let a1: i64 = 10000001;
         let a2: i64 = 10000001;
         let v = solve_median_trapezium(a0, a1, a2);
@@ -281,7 +281,7 @@ fn main() {
         write_stdout(line);
     }
     {
-        let a0: i64 = -88;
+        let a0: i64 = 88;
         let a1: i64 = 10000000;
         let a2: i64 = 1000000;
         let v = solve_median_trapezium(a0, a1, a2);

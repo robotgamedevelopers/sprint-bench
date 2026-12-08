@@ -3,10 +3,10 @@ family: corpus
 slot: cf-1371f-js
 language: js2
 corpus_language: js
-revision: 1
+revision: 2
 base: b465cb44ab91b06df7c57cdcbbf5cdd4da56e93c
 base_files_sha256: 3112f3731836990b1e0edcf79e485ddbe264a75e45f9dfbc52398ab4a10d20ce
-cases_sha256: 02038b2f68754dd079ccc1121c9fa6ed810c03a7c18e84e8f490a79e43547b3a
+cases_sha256: 4072ade528e7118b30441a05750105e143b09059483df8a79bf46ef66f46c171
 owned: solution.js
 licence: AGPL-3.0-or-later
 notice: extra/pro/corpus/js2/cf-1371f-js.base/NOTICE.md
@@ -34,6 +34,8 @@ Use bigint for every signed 64-bit int (e.g. 1n), Number for finite floats, bool
 Return your result synchronously. Keep standard output free of diagnostics.
 
 ## Checking
+
+Both the public and held-out checks allow 120 seconds for the complete Node.js driver process, including startup and all function calls. A build is timed separately.
 
 `python3 tests/check.py` (Python 3.11 or newer) builds and runs the public driver (tests/gate_driver.cjs) on every case in `tests/check.json` and prints `RESULT pass <n>/<n>` when every case is right. A referee with further cases of the same functions, not in this tree, also scores the work, so implement everything the description promises, not only what the public cases pin down.
 

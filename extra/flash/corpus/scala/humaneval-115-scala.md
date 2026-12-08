@@ -3,10 +3,10 @@ family: corpus
 slot: humaneval-115-scala
 language: scala
 corpus_language: scala
-revision: 1
+revision: 2
 base: 3d75fa2e29545b5d0de2f63e85ff2b64710ed525
 base_files_sha256: 387d9046205b8d1cbcfd3e0696dcd1c4d5a1c9dea0c34838ed1649b4cff3a35c
-cases_sha256: ce1bb48fb60ac0eba8c6191b85bc53404722ceccb71c9f48a5682718dc9c624a
+cases_sha256: a6cc029f78fefc4550f94aab8112e77dd8d4a881de6da06c1532d3940ff2eae8
 owned: Solution.scala
 licence: Apache-2.0 AND MIT
 notice: extra/flash/corpus/scala/humaneval-115-scala.base/NOTICE.md

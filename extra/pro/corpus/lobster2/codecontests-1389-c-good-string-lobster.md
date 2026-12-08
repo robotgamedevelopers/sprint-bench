@@ -3,9 +3,9 @@ family: corpus
 slot: codecontests-1389-c-good-string-lobster
 language: lobster2
 corpus_language: lobster
-revision: 1
-base: 293b668a6d12164da8528100d2fc52f705f66129
-base_files_sha256: 322d82193fb27d36eb814a9d859f89c965db4f4695049ef7fce9c346e44d0b72
+revision: 2
+base: 8e6ecea48851e332eab830f3a6864c09393b7977
+base_files_sha256: 4d89f49eb6f4a8d0afd9cf55365142049565bfe29a3bf67ad37ff6b569060be1
 cases_sha256: 2d9e0c8f4129cbf56828564d141542b253a1f1ebad3956b974685390d4a0d6ae
 owned: main.lobster
 licence: CC-BY-4.0
@@ -71,6 +71,8 @@ In the third test case, the given string s is already good.
 ## Interface
 
 Write the whole Lobster program in `main.lobster`. Read the input from standard input. Print the answer to standard output. The judge compares whitespace-separated tokens. Use only the standard library. Edit only the file listed in PATHS.
+
+The starter supplies `read_input_line()` for each logical row of Input. It joins the runtime’s 999-byte fragments, including an exact-length final fragment, and removes the line ending. Use the input grammar to determine how many rows to read. Print long sequences in separate calls or raise `set_print_length` before printing a single string longer than 100,000 bytes. The supplied starter can be exercised before editing with `python3 tests/check_starter_input.py`.
 
 ## Checking
 

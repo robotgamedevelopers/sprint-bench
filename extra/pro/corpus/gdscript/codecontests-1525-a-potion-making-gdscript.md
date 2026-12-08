@@ -3,9 +3,9 @@ family: corpus
 slot: codecontests-1525-a-potion-making-gdscript
 language: gdscript
 corpus_language: gdscript
-revision: 1
-base: 34de582ef67486d6c4b69607faa56ea82e1d2e04
-base_files_sha256: 48080f604e2d056bc0355414154c692a0f4697be030943f6531a4e1b3d500dd2
+revision: 2
+base: 30398fa072b890d4e2b52048307692b9e3340660
+base_files_sha256: af0774bf16e9d332e287fe8d6dd2254364ff682b5e7fbe64c0933277ec8916a8
 cases_sha256: 6846ebe5142ba15d88fd953f25564a893e32377b3af44c2027fd3ae0bffd6445
 owned: main.gd
 licence: CC-BY-4.0
@@ -70,6 +70,8 @@ Write the whole program in `main.gd` (GDScript (Godot 4.7.2 headless), standard 
 The output is compared as whitespace-separated tokens.
 The source's time limit is 1000 ms per test (C speed); the check allows more and reports an overrun as a timeout. Use an algorithm that fits the limits in the statement.
 Exit with status 0. Print nothing but the answer.
+
+The starter reads standard input as bytes and decodes the complete UTF-8 string. This preserves line separators, including blank lines. The supplied starter can be exercised before editing with `python3 tests/check_starter_input.py`.
 
 ## Checking
 

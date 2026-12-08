@@ -3,9 +3,9 @@ family: corpus
 slot: codecontests-576-e-painting-edges-zig
 language: zig
 corpus_language: zig
-revision: 1
-base: 68896b4a437e666276b2524de8fe2088a083eff5
-base_files_sha256: b5214b12781eddf2aef3f50c754462597eaad0919cfc9bf6002090649640015a
+revision: 2
+base: 8bc8b80b0af65901c26bc54eda20d6248997b686
+base_files_sha256: b32ea359a45315a5eb0e179e1c89253fefd25bd1c4d4910966a2c1d7156e2fa0
 cases_sha256: afb951a4c13ecd4edad7a84fb3110a7bbbcb0a7408e4aecfe8de07f00a239ce7
 owned: main.zig
 licence: CC-BY-4.0
@@ -77,6 +77,8 @@ Write the whole program in `main.zig` (Zig 0.17.1, standard library only). It re
 The output is compared as whitespace-separated tokens.
 The source's time limit is 6000 ms per test (C speed); the check allows more and reports an overrun as a timeout. Use an algorithm that fits the limits in the statement.
 Exit with status 0. Print nothing but the answer.
+
+The starter reads the complete input into `input.items`. Its I/O context stays alive until the end of main. Short reads, including zero bytes, are permitted. `error.EndOfStream` ends the stream. The supplied starter can be exercised before editing with `python3 tests/check_starter_input.py`.
 
 ## Checking
 

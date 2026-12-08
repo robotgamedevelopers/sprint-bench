@@ -1,11 +1,11 @@
 {
- "aliases": [],
- "identity": "card-identity/1",
- "language": "starlark",
- "port_of": null,
- "problem_key": "mbpp:432",
- "revision": 1,
- "source_ids": [
-  "mbpp/432"
- ]
+  "aliases": [],
+  "identity": "card-identity/1",
+  "language": "starlark",
+  "port_of": null,
+  "problem_key": "mbpp:432",
+  "revision": 2,
+  "source_ids": [
+    "mbpp/432"
+  ]
 }

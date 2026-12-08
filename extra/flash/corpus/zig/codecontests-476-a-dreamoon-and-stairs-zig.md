@@ -3,9 +3,9 @@ family: corpus
 slot: codecontests-476-a-dreamoon-and-stairs-zig
 language: zig
 corpus_language: zig
-revision: 1
-base: 2008b21419184273f44b795c1f7b27417cb77413
-base_files_sha256: 0beae2bab65d90699017eefda025147b537d2f01fc89b1fd79cd91d750c8cde2
+revision: 2
+base: 3ff48c031631aec329510f9ce3bbad83c06b4c62
+base_files_sha256: e9927f39fbc286142dd5326d1e58de43823c0c2563dc5fce94f39a416232a617
 cases_sha256: 88dd15518ea9b76bb48e3cc74d2ca8d8fb21cc0b4caf0f2b35eda8b658a37c29
 owned: main.zig
 licence: CC-BY-4.0
@@ -67,6 +67,8 @@ Write the whole program in `main.zig` (Zig 0.17.1, standard library only). It re
 The output is compared as whitespace-separated tokens.
 The source's time limit is 1000 ms per test (C speed); the check allows more and reports an overrun as a timeout. Use an algorithm that fits the limits in the statement.
 Exit with status 0. Print nothing but the answer.
+
+The starter reads the complete input into `input.items`. Its I/O context stays alive until the end of main. Short reads, including zero bytes, are permitted. `error.EndOfStream` ends the stream. The supplied starter can be exercised before editing with `python3 tests/check_starter_input.py`.
 
 ## Checking
 

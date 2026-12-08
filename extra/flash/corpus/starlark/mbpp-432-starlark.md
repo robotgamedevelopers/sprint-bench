@@ -3,10 +3,10 @@ family: corpus
 slot: mbpp-432-starlark
 language: starlark
 corpus_language: starlark
-revision: 1
-base: 04ae703a356629909171b6fa5d38186ce5740c21
-base_files_sha256: cd9bf686d67f7aad44b1b4b556a4c6ae1efa5f73a2847ffbfb217f5dabc6e6a3
-cases_sha256: 333eecd306dfd8b47b71c5c9c3d4569ea32be0a68634cfd400d8723f0cd65253
+revision: 2
+base: 683342a53ce581b1488a2d9be6e8985d76549ef7
+base_files_sha256: 12213fb73efef9912c617bc1edd886afb40cfb48c9d66668ac5d065d6b8432f5
+cases_sha256: 0caf05ff4478ad5ee175ad2b7ba48beba6ad873284a91b467fa00c5a229c3e56
 owned: solution.star
 licence: Apache-2.0 AND CC-BY-4.0
 notice: extra/flash/corpus/starlark/mbpp-432-starlark.base/NOTICE.md

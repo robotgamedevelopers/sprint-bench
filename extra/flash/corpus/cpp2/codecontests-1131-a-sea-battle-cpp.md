@@ -3,10 +3,10 @@ family: corpus
 slot: codecontests-1131-a-sea-battle-cpp
 language: cpp2
 corpus_language: cpp
-revision: 1
-base: a41c7821a27d0e36bd4d033f9ae727d7ded28c7e
-base_files_sha256: 1fc46e2b6fc26342656c219bb2649664ebf87c5206903bf3d7a591f7ba021646
-cases_sha256: d1e101ed1d3471d7e72c2a036943f6371e978f63c518c613a570948a813c5ec0
+revision: 2
+base: 34300264c8cad1e7686d820f4f80cfa0ca6d2b13
+base_files_sha256: 19139fa8b44a791feeacfc227bb38f7abcd60df9d606cd8807f75bb3296dfe78
+cases_sha256: 5e4ac52a07bfb970ff87963fd01ff6b4498268a7772fb9dd4af2bbfbcddbf7ec
 owned: main.cpp
 licence: CC-BY-4.0
 notice: extra/flash/corpus/cpp2/codecontests-1131-a-sea-battle-cpp.base/NOTICE.md
@@ -53,7 +53,10 @@ Examples
 Input
 
 
-2 1 2 1
+2
+1
+2
+1
 
 
 Output
@@ -65,7 +68,10 @@ Output
 Input
 
 
-2 2 1 2
+2
+2
+1
+2
 
 
 Output

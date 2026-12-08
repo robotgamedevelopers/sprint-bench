@@ -1,11 +1,12 @@
 # Vendored: the sprint-corpus card judge
 
-`check.py` here is `cardgen/runtime/check.py` from mas-bandwidth/sprint-corpus, copied byte for byte
-(the `@CANARY@` placeholder is left in place) at commit
-`29961499220f5c014d6fe1eeb57502600c22c2c6` (the last commit to change it; also the file at
-`aff018958c5bc94a0f38f0cba6c5800ef563da16` on `rowan/exercism-tracer`).
+The upstream baseline is `cardgen/runtime/check.py` from mas-bandwidth/sprint-corpus at
+`29961499220f5c014d6fe1eeb57502600c22c2c6`. Its SHA-256 is
+`0c410df41e4ef062b06517655a7a496bd08d23351472198be9af240a6be37b37`.
+The benchmark copy adds an absolute-error comparison for scalar float functions that explicitly
+declare `tolerance_kind` as `absolute`. Other functions keep the original comparison.
 
-- SHA-256: `0c410df41e4ef062b06517655a7a496bd08d23351472198be9af240a6be37b37`
+- Benchmark copy SHA-256: `a19e8eb7c4a618648edbe0d4557f3ee701768ea90b73a5c104c715f7c8a1a144`
 - Licence: AGPL-3.0-or-later (its SPDX header), Copyright mas-bandwidth, the same licence as this
   repository. Every corpus card's base tree also carries a copy as `tests/check.py`.
 

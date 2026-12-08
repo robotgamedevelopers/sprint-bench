@@ -3,10 +3,10 @@ family: corpus
 slot: humaneval-115-kotlin
 language: kotlin
 corpus_language: kotlin
-revision: 1
+revision: 2
 base: 737684fb683dcb65a7388205b2cd7d5703effbd9
 base_files_sha256: ddf63a422582a9998d7e0e9a320e7bb594c5091a39e757c71be017f4da7ec3eb
-cases_sha256: fbfc412e0a8e7f06458291c634d5022027512a72b6e738bbcb4908763f9c7e82
+cases_sha256: 570bf951804029a0d43f763d7d46762f369bff7048a91d73d2cf6e38f316c07d
 owned: Solution.kt
 licence: Apache-2.0 AND MIT
 notice: extra/pro/corpus/kotlin/humaneval-115-kotlin.base/NOTICE.md

@@ -3,9 +3,9 @@ family: corpus
 slot: codecontests-1453-f-even-harder-lobster
 language: lobster2
 corpus_language: lobster
-revision: 1
-base: 29e13d5d2c591dac6859d9cb818da9e3d6f7bbfe
-base_files_sha256: ead78b877b28056748c532375c8b9eaabbaf4097ff883e8318ea9b2a1874fe66
+revision: 2
+base: d3baa62ff5b9d05ca48437b52632a3a60ccedf8b
+base_files_sha256: 41555078657ef00344cc77e80550beb5274da77187f8f70e38157f5eebd58a29
 cases_sha256: d1f3bf44ce20a4976465c148ab472ccd6ad9755cde1b6f9e348dcf95ee0b773b
 owned: main.lobster
 licence: CC-BY-4.0
@@ -75,6 +75,8 @@ In the third case, Gildong can change a_2 and a_8 to 0, then the only way to win
 ## Interface
 
 Write the whole Lobster program in `main.lobster`. Read the input from standard input. Print the answer to standard output. The judge compares whitespace-separated tokens. Use only the standard library. Edit only the file listed in PATHS.
+
+The starter supplies `read_input_line()` for each logical row of Input. It joins the runtime’s 999-byte fragments, including an exact-length final fragment, and removes the line ending. Use the input grammar to determine how many rows to read. Print long sequences in separate calls or raise `set_print_length` before printing a single string longer than 100,000 bytes. The supplied starter can be exercised before editing with `python3 tests/check_starter_input.py`.
 
 ## Checking
 

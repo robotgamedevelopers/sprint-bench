@@ -1,378 +1,378 @@
 {
- "canary": "sprint-corpus-e97a88b9-8a31-4f7c-9f79-51e9d7b8dc6b",
- "language": "goose",
- "toolchain": [
-  {
-   "cmd": [
-    "goose",
-    "version"
-   ],
-   "pattern": "^goose runtime (dede1ff88606)\\s*$"
-  }
- ],
- "env": {},
- "build": [
-  [
-   "goose",
-   "check",
-   "gate.goose"
-  ]
- ],
- "run": [
-  "goose",
-  "run",
-  "gate.goose"
- ],
- "interface": {
-  "kind": "function",
-  "functions": [
-   {
-    "name": "median_trapezium",
-    "params": [
-     {
-      "name": "base1",
-      "type": "int"
-     },
-     {
-      "name": "base2",
-      "type": "int"
-     },
-     {
-      "name": "height",
-      "type": "int"
-     }
+  "build": [
+    [
+      "goose",
+      "check",
+      "gate.goose"
+    ]
+  ],
+  "canary": "sprint-corpus-e97a88b9-8a31-4f7c-9f79-51e9d7b8dc6b",
+  "cases": [
+    {
+      "args": [
+        15,
+        25,
+        35
+      ],
+      "expected": {
+        "value": 20.0
+      },
+      "fn": "median_trapezium",
+      "id": "p000"
+    },
+    {
+      "args": [
+        10,
+        20,
+        30
+      ],
+      "expected": {
+        "value": 15.0
+      },
+      "fn": "median_trapezium",
+      "id": "p001"
+    },
+    {
+      "args": [
+        6,
+        9,
+        4
+      ],
+      "expected": {
+        "value": 7.5
+      },
+      "fn": "median_trapezium",
+      "id": "p002"
+    },
+    {
+      "args": [
+        1,
+        1,
+        1
+      ],
+      "expected": {
+        "value": 1.0
+      },
+      "fn": "median_trapezium",
+      "id": "p003"
+    },
+    {
+      "args": [
+        88,
+        1,
+        1
+      ],
+      "expected": {
+        "value": 44.5
+      },
+      "fn": "median_trapezium",
+      "id": "p004"
+    },
+    {
+      "args": [
+        88,
+        1,
+        88
+      ],
+      "expected": {
+        "value": 44.5
+      },
+      "fn": "median_trapezium",
+      "id": "p005"
+    },
+    {
+      "args": [
+        1,
+        1,
+        1000000
+      ],
+      "expected": {
+        "value": 1.0
+      },
+      "fn": "median_trapezium",
+      "id": "p006"
+    },
+    {
+      "args": [
+        1,
+        999999,
+        1000000
+      ],
+      "expected": {
+        "value": 500000.0
+      },
+      "fn": "median_trapezium",
+      "id": "p007"
+    },
+    {
+      "args": [
+        1,
+        1000000,
+        999998
+      ],
+      "expected": {
+        "value": 500000.5
+      },
+      "fn": "median_trapezium",
+      "id": "p008"
+    },
+    {
+      "args": [
+        1000001,
+        1,
+        1000000
+      ],
+      "expected": {
+        "value": 500001.0
+      },
+      "fn": "median_trapezium",
+      "id": "p009"
+    },
+    {
+      "args": [
+        1000000,
+        1,
+        1000000
+      ],
+      "expected": {
+        "value": 500000.5
+      },
+      "fn": "median_trapezium",
+      "id": "p010"
+    },
+    {
+      "args": [
+        1000001,
+        1000000,
+        1
+      ],
+      "expected": {
+        "value": 1000000.5
+      },
+      "fn": "median_trapezium",
+      "id": "p011"
+    },
+    {
+      "args": [
+        1,
+        10000001,
+        1000000
+      ],
+      "expected": {
+        "value": 5000001.0
+      },
+      "fn": "median_trapezium",
+      "id": "p012"
+    },
+    {
+      "args": [
+        88,
+        999999,
+        10000001
+      ],
+      "expected": {
+        "value": 500043.5
+      },
+      "fn": "median_trapezium",
+      "id": "p013"
+    },
+    {
+      "args": [
+        10000000,
+        1000001,
+        1
+      ],
+      "expected": {
+        "value": 5500000.5
+      },
+      "fn": "median_trapezium",
+      "id": "p014"
+    },
+    {
+      "args": [
+        88,
+        1000000,
+        1000000
+      ],
+      "expected": {
+        "value": 500044.0
+      },
+      "fn": "median_trapezium",
+      "id": "p015"
+    },
+    {
+      "args": [
+        1,
+        10000002,
+        10000002
+      ],
+      "expected": {
+        "value": 5000001.5
+      },
+      "fn": "median_trapezium",
+      "id": "p016"
+    },
+    {
+      "args": [
+        9999999,
+        10000001,
+        1
+      ],
+      "expected": {
+        "value": 10000000.0
+      },
+      "fn": "median_trapezium",
+      "id": "p017"
+    },
+    {
+      "args": [
+        1,
+        10000001,
+        10000001
+      ],
+      "expected": {
+        "value": 5000001.0
+      },
+      "fn": "median_trapezium",
+      "id": "p018"
+    },
+    {
+      "args": [
+        999997,
+        999998,
+        999997
+      ],
+      "expected": {
+        "value": 999997.5
+      },
+      "fn": "median_trapezium",
+      "id": "p019"
+    },
+    {
+      "args": [
+        1000001,
+        999997,
+        999998
+      ],
+      "expected": {
+        "value": 999999.0
+      },
+      "fn": "median_trapezium",
+      "id": "p020"
+    },
+    {
+      "args": [
+        88,
+        10000000,
+        1000000
+      ],
+      "expected": {
+        "value": 5000044.0
+      },
+      "fn": "median_trapezium",
+      "id": "p021"
+    },
+    {
+      "args": [
+        999999,
+        1000000,
+        1000000
+      ],
+      "expected": {
+        "value": 999999.5
+      },
+      "fn": "median_trapezium",
+      "id": "p022"
+    },
+    {
+      "args": [
+        1000000,
+        999999,
+        1000000
+      ],
+      "expected": {
+        "value": 999999.5
+      },
+      "fn": "median_trapezium",
+      "id": "p023"
+    },
+    {
+      "args": [
+        999997,
+        1000001,
+        1000001
+      ],
+      "expected": {
+        "value": 999999.0
+      },
+      "fn": "median_trapezium",
+      "id": "p024"
+    },
+    {
+      "args": [
+        999997,
+        999998,
+        10000000
+      ],
+      "expected": {
+        "value": 999997.5
+      },
+      "fn": "median_trapezium",
+      "id": "p025"
+    },
+    {
+      "args": [
+        999999,
+        1000000,
+        10000001
+      ],
+      "expected": {
+        "value": 999999.5
+      },
+      "fn": "median_trapezium",
+      "id": "p026"
+    }
+  ],
+  "env": {},
+  "interface": {
+    "functions": [
+      {
+        "ascii": true,
+        "compare": "float",
+        "name": "median_trapezium",
+        "params": [
+          {
+            "name": "base1",
+            "type": "int"
+          },
+          {
+            "name": "base2",
+            "type": "int"
+          },
+          {
+            "name": "height",
+            "type": "int"
+          }
+        ],
+        "returns": "float",
+        "tolerance": 1e-06
+      }
     ],
-    "returns": "float",
-    "compare": "float",
-    "tolerance": 1e-06,
-    "ascii": true
-   }
+    "kind": "function"
+  },
+  "language": "goose",
+  "run": [
+    "goose",
+    "run",
+    "gate.goose"
+  ],
+  "toolchain": [
+    {
+      "cmd": [
+        "goose",
+        "version"
+      ],
+      "pattern": "^goose runtime (dede1ff88606)\\s*$"
+    }
   ]
- },
- "cases": [
-  {
-   "id": "p000",
-   "fn": "median_trapezium",
-   "args": [
-    15,
-    25,
-    35
-   ],
-   "expected": {
-    "value": 20.0
-   }
-  },
-  {
-   "id": "p001",
-   "fn": "median_trapezium",
-   "args": [
-    10,
-    20,
-    30
-   ],
-   "expected": {
-    "value": 15.0
-   }
-  },
-  {
-   "id": "p002",
-   "fn": "median_trapezium",
-   "args": [
-    6,
-    9,
-    4
-   ],
-   "expected": {
-    "value": 7.5
-   }
-  },
-  {
-   "id": "p003",
-   "fn": "median_trapezium",
-   "args": [
-    0,
-    0,
-    0
-   ],
-   "expected": {
-    "value": 0.0
-   }
-  },
-  {
-   "id": "p004",
-   "fn": "median_trapezium",
-   "args": [
-    -88,
-    0,
-    0
-   ],
-   "expected": {
-    "value": -44.0
-   }
-  },
-  {
-   "id": "p005",
-   "fn": "median_trapezium",
-   "args": [
-    -88,
-    0,
-    -88
-   ],
-   "expected": {
-    "value": -44.0
-   }
-  },
-  {
-   "id": "p006",
-   "fn": "median_trapezium",
-   "args": [
-    1,
-    0,
-    1000000
-   ],
-   "expected": {
-    "value": 0.5
-   }
-  },
-  {
-   "id": "p007",
-   "fn": "median_trapezium",
-   "args": [
-    0,
-    999999,
-    1000000
-   ],
-   "expected": {
-    "value": 499999.5
-   }
-  },
-  {
-   "id": "p008",
-   "fn": "median_trapezium",
-   "args": [
-    0,
-    1000000,
-    999998
-   ],
-   "expected": {
-    "value": 500000.0
-   }
-  },
-  {
-   "id": "p009",
-   "fn": "median_trapezium",
-   "args": [
-    1000001,
-    0,
-    1000000
-   ],
-   "expected": {
-    "value": 500000.5
-   }
-  },
-  {
-   "id": "p010",
-   "fn": "median_trapezium",
-   "args": [
-    1000000,
-    0,
-    1000000
-   ],
-   "expected": {
-    "value": 500000.0
-   }
-  },
-  {
-   "id": "p011",
-   "fn": "median_trapezium",
-   "args": [
-    1000001,
-    1000000,
-    0
-   ],
-   "expected": {
-    "value": 1000000.5
-   }
-  },
-  {
-   "id": "p012",
-   "fn": "median_trapezium",
-   "args": [
-    0,
-    10000001,
-    1000000
-   ],
-   "expected": {
-    "value": 5000000.5
-   }
-  },
-  {
-   "id": "p013",
-   "fn": "median_trapezium",
-   "args": [
-    -88,
-    999999,
-    10000001
-   ],
-   "expected": {
-    "value": 499955.5
-   }
-  },
-  {
-   "id": "p014",
-   "fn": "median_trapezium",
-   "args": [
-    10000000,
-    1000001,
-    1
-   ],
-   "expected": {
-    "value": 5500000.5
-   }
-  },
-  {
-   "id": "p015",
-   "fn": "median_trapezium",
-   "args": [
-    -88,
-    1000000,
-    1000000
-   ],
-   "expected": {
-    "value": 499956.0
-   }
-  },
-  {
-   "id": "p016",
-   "fn": "median_trapezium",
-   "args": [
-    0,
-    10000002,
-    10000002
-   ],
-   "expected": {
-    "value": 5000001.0
-   }
-  },
-  {
-   "id": "p017",
-   "fn": "median_trapezium",
-   "args": [
-    9999999,
-    10000001,
-    0
-   ],
-   "expected": {
-    "value": 10000000.0
-   }
-  },
-  {
-   "id": "p018",
-   "fn": "median_trapezium",
-   "args": [
-    0,
-    10000001,
-    10000001
-   ],
-   "expected": {
-    "value": 5000000.5
-   }
-  },
-  {
-   "id": "p019",
-   "fn": "median_trapezium",
-   "args": [
-    999997,
-    999998,
-    999997
-   ],
-   "expected": {
-    "value": 999997.5
-   }
-  },
-  {
-   "id": "p020",
-   "fn": "median_trapezium",
-   "args": [
-    1000001,
-    999997,
-    999998
-   ],
-   "expected": {
-    "value": 999999.0
-   }
-  },
-  {
-   "id": "p021",
-   "fn": "median_trapezium",
-   "args": [
-    -88,
-    10000000,
-    1000000
-   ],
-   "expected": {
-    "value": 4999956.0
-   }
-  },
-  {
-   "id": "p022",
-   "fn": "median_trapezium",
-   "args": [
-    999999,
-    1000000,
-    1000000
-   ],
-   "expected": {
-    "value": 999999.5
-   }
-  },
-  {
-   "id": "p023",
-   "fn": "median_trapezium",
-   "args": [
-    1000000,
-    999999,
-    1000000
-   ],
-   "expected": {
-    "value": 999999.5
-   }
-  },
-  {
-   "id": "p024",
-   "fn": "median_trapezium",
-   "args": [
-    999997,
-    1000001,
-    1000001
-   ],
-   "expected": {
-    "value": 999999.0
-   }
-  },
-  {
-   "id": "p025",
-   "fn": "median_trapezium",
-   "args": [
-    999997,
-    999998,
-    10000000
-   ],
-   "expected": {
-    "value": 999997.5
-   }
-  },
-  {
-   "id": "p026",
-   "fn": "median_trapezium",
-   "args": [
-    999999,
-    1000000,
-    10000001
-   ],
-   "expected": {
-    "value": 999999.5
-   }
-  }
- ]
 }

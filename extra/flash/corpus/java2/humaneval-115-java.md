@@ -3,10 +3,10 @@ family: corpus
 slot: humaneval-115-java
 language: java2
 corpus_language: java
-revision: 1
+revision: 2
 base: 7f445599d72e22355d69fbe55dedefc4c0610c95
 base_files_sha256: 4ddb9b911750b8fdf93367a00c3791924eb28205748128c0fde988f21ddb0651
-cases_sha256: bbf04dcd07f63c44037785905a88aedd7f10632d9b8f7bacf3fc14bcb6e66983
+cases_sha256: d3d6e0ae4fd12ecbffe7aad396904c53a8e252446e31f12231e6c70c3950d95c
 owned: Solution.java
 licence: Apache-2.0 AND MIT
 notice: extra/flash/corpus/java2/humaneval-115-java.base/NOTICE.md

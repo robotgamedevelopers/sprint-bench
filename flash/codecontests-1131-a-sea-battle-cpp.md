@@ -33,7 +33,10 @@ Examples
 Input
 
 
-2 1 2 1
+2
+1
+2
+1
 
 
 Output
@@ -45,7 +48,10 @@ Output
 Input
 
 
-2 2 1 2
+2
+2
+1
+2
 
 
 Output

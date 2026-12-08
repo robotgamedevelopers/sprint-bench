@@ -102,6 +102,8 @@ def _as_set(et, want, have, tol):
 def values_equal(fn, want, have):
     t = parse_type(fn["returns"])
     tol = fn.get("tolerance", 1e-6)
+    if t == "float" and fn.get("tolerance_kind") == "absolute":
+        return type(have) in (int, float) and abs(have - want) <= tol
     if fn.get("compare", "exact") == "set" and isinstance(t, tuple) and t[0] in ("list", "set"):
         return _as_set(t[1], want, have, tol)
     if fn.get("compare", "exact") == "unordered" and isinstance(t, tuple) and t[0] == "list":

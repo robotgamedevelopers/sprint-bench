@@ -3,9 +3,9 @@ family: corpus
 slot: codecontests-984-a-game-lobster
 language: lobster2
 corpus_language: lobster
-revision: 1
-base: 14152cf5893beea93a875b7594a6135e677e3952
-base_files_sha256: 1f6d3fd071e245270fd5171d04944730a9d6a77478596669cfe422fb3e0ae924
+revision: 2
+base: 3300a8990638889b5bace5e4edb99d320f26c6b4
+base_files_sha256: 236336ad3356a7316146642e2d5b7cfd4c584bd3d96860d9c1cf701476dddf8f
 cases_sha256: b510790dc2d2975d89c7315fad67dd04ffd1e3c0b62aff5892d6917bc9fa1563
 owned: main.lobster
 licence: CC-BY-4.0
@@ -72,6 +72,8 @@ Write the whole program in `main.lobster` (Lobster v2026.8, standard library onl
 The output is compared as whitespace-separated tokens.
 The source's time limit is 2000 ms per test (C speed); the check allows more and reports an overrun as a timeout. Use an algorithm that fits the limits in the statement.
 Exit with status 0. Print nothing but the answer.
+
+The starter supplies `read_input_line()` for each logical row of Input. It joins the runtime’s 999-byte fragments, including an exact-length final fragment, and removes the line ending. Use the input grammar to determine how many rows to read. Print long sequences in separate calls or raise `set_print_length` before printing a single string longer than 100,000 bytes. The supplied starter can be exercised before editing with `python3 tests/check_starter_input.py`.
 
 ## Checking
 

@@ -3,7 +3,7 @@ family: corpus
 slot: codecontests-167-c-wizards-and-numbers-python
 language: python2
 corpus_language: python
-revision: 1
+revision: 2
 base: 1cdab0d52d2278ea7c9b02cf873c0a56cda69df4
 base_files_sha256: 4a68eca3ad1490cff0e3d9587c9f25d4325556e1c9bdd001a2eb07b17f0a3a09
 cases_sha256: 6f2fd0a27faca5425540120c5b7a48a967ac512eb30367debfbd8a6dc01ab094
@@ -26,7 +26,7 @@ In some country live wizards. They love playing with numbers.
 
 The blackboard has two numbers written on it — a and b. The order of the numbers is not important. Let's consider a ≤ b for the sake of definiteness. The players can cast one of the two spells in turns:
 
-  * Replace b with b - ak. Number k can be chosen by the player, considering the limitations that k > 0 and b - ak ≥ 0. Number k is chosen independently each time an active player casts a spell. 
+  * Replace b with b - a^k. Number k can be chosen by the player, considering the limitations that k > 0 and b - a^k ≥ 0. Number k is chosen independently each time an active player casts a spell.
   * Replace b with b mod a. 
 
 
@@ -39,7 +39,7 @@ To perform well in the magic totalizator, you need to learn to quickly determine
 
 Input
 
-The first line contains a single integer t — the number of input data sets (1 ≤ t ≤ 104). Each of the next t lines contains two integers a, b (0 ≤ a, b ≤ 1018). The numbers are separated by a space.
+The first line contains a single integer t — the number of input data sets (1 ≤ t ≤ 10^4). Each of the next t lines contains two integers a, b (0 ≤ a, b ≤ 10^18). The numbers are separated by a space.
 
 Please do not use the %lld specificator to read or write 64-bit integers in С++. It is preferred to use the cin, cout streams or the %I64d specificator.
 

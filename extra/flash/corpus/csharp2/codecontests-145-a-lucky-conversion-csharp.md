@@ -3,7 +3,7 @@ family: corpus
 slot: codecontests-145-a-lucky-conversion-csharp
 language: csharp2
 corpus_language: csharp
-revision: 1
+revision: 2
 base: 33d10621bad298e1c3eabb4845456b585a8abca6
 base_files_sha256: fd9f81134aae1701735cbdf0ddedb5497a9b1107544e9ba72c530ee24998e56e
 cases_sha256: 3d83d0f1817efe85999d9ddecca9a4daa639742d99897481760663ac3e30f579
@@ -35,7 +35,7 @@ Petya is interested in the minimum number of operations that are needed to make 
 
 Input
 
-The first and the second line contains strings a and b, correspondingly. Strings a and b have equal lengths and contain only lucky digits. The strings are not empty, their length does not exceed 105.
+The first and the second line contains strings a and b, correspondingly. Strings a and b have equal lengths and contain only lucky digits. The strings are not empty, their length does not exceed 10^5.
 
 Output
 
