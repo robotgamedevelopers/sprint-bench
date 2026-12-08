@@ -13,7 +13,7 @@ There are many A's and many B's. A B may change its address mid-session. A's can
 
 All n additional machines have public addresses. A has a public address, B does not and can only be reached via the n machines. Routes must be able to be taken from A -> B across any number of the n machines, up to 5 machine hops (excluding A and B).
 
-Bandwidth is extremely tight. You must be able to send packets up to size 1400 bytes, on a 1500 MTU.
+You must be able to send packets up to size 1400 bytes, on a 1500 MTU.
 
 You must use UDP, and packet loss is 10%.
 
