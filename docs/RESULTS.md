@@ -43,10 +43,10 @@ Scores in these tables use the currently offered revisions. [Historical results 
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
+| Neon | 14 | 0 | 11 |
 | DeepSeek v4.0 Pro | 12 | 0 | 13 |
 | Fable 5.2 | 12 | 0 | 13 |
 | Hydrogen | 12 | 0 | 13 |
-| Neon | 12 | 0 | 13 |
 | Opus 5.5 | 12 | 0 | 13 |
 | Sonnet 5.5 | 11 | 1 | 13 |
 | Astra 6.2 | 10 | 2 | 13 |
