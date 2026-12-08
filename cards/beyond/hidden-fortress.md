@@ -5,7 +5,7 @@ time_limit: none
 
 # Hidden Fortress
 
-There is a machine A and machine B, and n additional machines. n = 1000. Packets between A and B must go through the n additional machines. Design a system such that B's IP address is never exposed to A, yet each additional machine is able to reject unauthorized traffic. You may not build your own private network.
+There is a machine A and machine B, and n additional machines. n = 1000. Packets between A and B must go through the n additional machines. Design a system such that B's IP address is never exposed to A, yet each additional machine is able to reject unauthorized traffic. Each additional machine must keep rejecting unauthorized traffic during a flood of millions of packets per-second. You may not build your own private network.
 
 All n additional machines have public addresses. A has a public address, B does not and can only be reached via the n machines. Routes must be able to be taken from A -> B across any number of the n machines, up to 5 machine hops (excluding A and B).
 
