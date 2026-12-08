@@ -31,7 +31,7 @@ Shots: 2000 m/s on top of the ship's velocity, 0.75 seconds of flight, 50 m long
 
 You must network with UDP. The RTT between clients and servers is 100ms. Up to 5% of datagrams are lost. A datagram carries at most 1400 bytes.
 
-No more than 2.5gbps bandwidth from server to client, in total.
+No more than 2.5gbps bandwidth from server to all clients in total.
 
 Limits apply on a machine with an AMD EPYC 9124 16-core processor (32 threads), 128 GB of memory, running Ubuntu 26.04 (Linux 7.0).
 
