@@ -31,7 +31,7 @@ Ships: 4 m wide, 4 m high, 10 m long, 100 health. Speed follows the throttle, up
 
 Shots: 2000 m/s on top of the ship's velocity, 0.75 seconds of flight, 50 m long, 1 m in radius, 15 damage.
 
-You must network with UDP. The RTT between clients and server is in [0,100] ms. Packets may be received out of order now and then. Up to 5% of datagrams are lost. A datagram carries at most 1400 bytes.
+You must network with UDP. The RTT between clients and server is in [0,100] ms. Packets may be received out of order. Up to 5% of datagrams are lost. A datagram carries at most 1400 bytes.
 
 No more than 2.5gbps bandwidth from server to all clients in total.
 
