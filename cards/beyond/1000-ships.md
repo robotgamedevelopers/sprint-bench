@@ -29,7 +29,7 @@ Ships can collide with each other. When they do, they both die instantly.
 
 Ships: 4 m wide, 4 m high, 10 m long, 100 health. Speed follows the throttle, up to 200 m/s, easing over 2.5 seconds. The stick steers, x for yaw and y for pitch, up to 1.25 radians a second, easing in over 0.5 seconds and out over 1 second. A ship at zero health is destroyed and comes back 1 second later.
 
-Shots: 2000 m/s on top of the ship's velocity, 0.75 seconds of flight, 50 m long, 20 m in radius, 15 damage.
+Shots: 2000 m/s on top of the ship's velocity, 0.75 seconds of flight, 50 m long, 1 m in radius, 15 damage.
 
 You must network with UDP. The RTT between clients and server is in [0,100] ms. Packets may be received out of order now and then. Up to 5% of datagrams are lost. A datagram carries at most 1400 bytes.
 
