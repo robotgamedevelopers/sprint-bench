@@ -15,8 +15,8 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Grok | 683 | 60 | 257 |
 | Muse Spark 1.3 | 84 | 2 | 914 |
 | Terra 6.1 | 63 | 1 | 936 |
-| Haiku 5.5 | 918 | 2 | 80 |
-| Sonnet 5.5 | 778 | 1 | 221 |
+| Haiku 5.5 | 996 | 2 | 2 |
+| Sonnet 5.5 | 988 | 1 | 11 |
 
 ## Pro
 
