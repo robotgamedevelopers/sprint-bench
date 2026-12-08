@@ -2,7 +2,21 @@
 
 ## The task
 
-I have a system where I have millions of users. Each user has an id. Each id is a random uint64. Each user does a request to my backend once every 10 seconds. If I don't see any requests for 60 seconds, they time out. Each request has a number in the range of [0,1000]. Create a system where I can show two things: 1. the total number of connected users, and 2. a web query that returns a sorted list of all users for page n, in order of highest to lowest score, e.g. page 0 would be all the 1000 users, if I had 10M users active. Tie break on the id, lowest to highest id, and the sorting must be stable. Implement this system such that I do these queries with a delay of no more than one second for 10M connected users.
+Track up to 10,000,000 connected users. User IDs are random unsigned 64-bit values. The heavy fixture generates distinct pseudorandom IDs across that range. Each heartbeat carries an ID and a score from 0 to 1000 inclusive. A user normally sends one heartbeat every 10 seconds. Users may skip heartbeats, go silent or reconnect with a new score. Their latest accepted heartbeat supplies their score. A user expires after 60 seconds of silence. At the exact 60,000 ms boundary, either expiry on that millisecond or expiry on the next millisecond is accepted for the entire snapshot.
+
+Answer both the connected-user count and any requested zero-based page of the leaderboard. Sort connected users by descending score and ascending unsigned ID. Page `n` contains ranks `1000n` through `1000n+999`, counting from zero. A partial last page contains all remaining entries. Pages past the end are empty.
+
+## Freshness and latency
+
+Each complete answer must equal a single snapshot at an integer millisecond. For a query stamped T with end-to-end delay D, choose a snapshot between T + D − 1,000 ms and T inclusive. Thus a response delivered 12 ms after its query may use at most 988 ms of history before T. Requests sharing a millisecond are applied in input order, after simultaneous expiries. A snapshot can follow any prefix of those requests. Each query may use its own snapshot.
+
+The service supports up to 10,000,000 simultaneously connected users as identities join, leave and return over its lifetime. The 72-second heavy fixture uses 10,000,000 distinct identities and sends at most 1,000 heartbeat requests per millisecond (1,000,000 per second). It returns 745 answers, including 165 counts and 580 pages. Up to eight queries can arrive together (one count and up to seven pages), and distinct arrivals may be only 1 ms apart. Any rolling 1,000 ms interval contains at most 59 queries, nine counts and 50 pages. Queries include full, partial and empty pages across the leaderboard.
+
+On the heavy workload, p95 end-to-end delay must be at most 10 ms and every answer must arrive within 30 ms. Compute p95 separately for each run by sorting all 745 response delays and taking rank 708, counting from one (nearest rank, ceiling of 0.95 times the sample count). Count and page distributions are reported separately for diagnosis. All smaller scenarios require complete answers within one second and use the same freshness rule.
+
+Timing starts at the scheduled arrival of the group and stops after the client receives the newline and decodes the response. All members of a burst share that arrival. They are sent one at a time, so later members pay for earlier responses. During the initial ten-second fill, ingest adds no queue debt. Thereafter, the client carries the previous group's final delay, adds the time to feed the intervening heartbeats, subtracts the simulated gap and floors the result at zero. This debt plus elapsed time in the current group is each query's delay. The fixture generator and the correctness oracle run outside the measured intervals. The referee compares nanosecond measurements before rounding for display.
+
+A scored trial runs the seven fixed-seed scenarios once, with a fresh process for each, on an exclusively reserved benchmark host. All seven must pass in that trial. Independent calibration repeats use the same schedule and hardware; measured delays are evaluated separately for each trial.
 
 Limits apply on a machine with an AMD EPYC 9124 16-core processor (32 threads), 128 GB of memory, running Ubuntu 26.04 (Linux 7.0).
 
