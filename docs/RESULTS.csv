@@ -19,7 +19,7 @@ Heavy,lobster,codecontests-1392-i-kevin-and-grid-lobster,,fail,pass,fail,pass,pa
 Heavy,lobster,codecontests-1453-f-even-harder-lobster,,fail,pass,,,,,,,pass,pass,,,,,,,
 Heavy,lobster,codecontests-1470-e-strange-permutation-lobster,,fail,pass,pass,pass,pass,fail,fail,fail,pass,pass,pass,fail,,pass,fail,,
 Heavy,lobster,codecontests-1486-e-paired-payment-lobster,,fail,pass,fail,fail,pass,fail,fail,pass,pass,pass,fail,pass,,pass,fail,,
-Heavy,lua,codecontests-1081-h-palindromic-magic-lua,,fail,pass,,pass,pass,fail,,,pass,pass,fail,,,pass,pass,,
+Heavy,lua,codecontests-1081-h-palindromic-magic-lua,,fail,pass,,pass,pass,fail,fail,,pass,pass,fail,,,pass,pass,,
 Heavy,odin,codecontests-230-c-shifts-odin,,fail,pass,pass,pass,pass,fail,pass,pass,pass,pass,pass,pass,,pass,pass,,
 Heavy,scala,codecontests-1172-e-nauuo-and-odt-scala,,fail,pass,fail,pass,pass,fail,pass,,pass,pass,fail,pass,,pass,pass,,
 Heavy,scala,codecontests-13-e-holes-scala,,fail,pass,pass,pass,pass,pass,pass,pass,pass,pass,pass,pass,,pass,pass,,
