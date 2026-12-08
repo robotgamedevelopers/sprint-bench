@@ -47,7 +47,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Sonnet 5.5 | 23 | 3 | 0 |
 | Haiku 5.5 | 19 | 6 | 1 |
 | Hydrogen | 18 | 0 | 8 |
-| Neon | 15 | 0 | 11 |
+| Neon | 17 | 0 | 9 |
 | Astra 6.2 | 13 | 12 | 1 |
 | Grok | 13 | 12 | 1 |
 | Sol 6.2 | 13 | 13 | 0 |
@@ -66,5 +66,5 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Fable 5.2 | 6 | 4 | 0 |
 | Opus 5.5 | 2 | 8 | 0 |
 | Astra 6.2 | 1 | 9 | 0 |
-| Carbon | 0 | 0 | 10 |
+| Carbon | 1 | 5 | 4 |
 | Muse Wonder | 0 | 0 | 10 |

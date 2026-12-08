@@ -13,13 +13,13 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | any | connected-users-pages | ❌ | ❌ | ✅ |  |  |  |
 | lobster | codecontests-1129-d-isolation-lobster | ❌ | ✅ | ❌ |  | ✅ |  |
 | lobster | codecontests-1216-f-wi-fi-lobster | ❌ | ❌ | ❌ |  | ✅ |  |
-| lobster | codecontests-13-e-holes-lobster | ✅ | ✅ | ❌ |  | ✅ |  |
-| lobster | codecontests-1370-e-binary-subsequence-rotation-lobster | ❌ | ✅ | ❌ |  | ✅ |  |
+| lobster | codecontests-13-e-holes-lobster | ✅ | ✅ | ❌ | ❌ | ✅ |  |
+| lobster | codecontests-1370-e-binary-subsequence-rotation-lobster | ❌ | ✅ | ❌ | ✅ | ✅ |  |
 | lobster | codecontests-1508-f-optimal-encoding-lobster | ❌ | ✅ | ❌ |  | ✅ |  |
-| lobster | codecontests-21-c-stripe-2-lobster | ❌ | ❌ | ❌ |  | ✅ |  |
-| lobster | codecontests-230-c-shifts-lobster | ✅ | ✅ | ❌ |  | ✅ |  |
-| lobster | codecontests-865-d-buy-low-sell-high-lobster | ❌ | ✅ | ❌ |  | ✅ |  |
-| moo | codecontests-1515-g-phoenix-and-odometers-moo | ❌ | ❌ | ❌ |  | ✅ |  |
+| lobster | codecontests-21-c-stripe-2-lobster | ❌ | ❌ | ❌ | ❌ | ✅ |  |
+| lobster | codecontests-230-c-shifts-lobster | ✅ | ✅ | ❌ | ❌ | ✅ |  |
+| lobster | codecontests-865-d-buy-low-sell-high-lobster | ❌ | ✅ | ❌ | ❌ | ✅ |  |
+| moo | codecontests-1515-g-phoenix-and-odometers-moo | ❌ | ❌ | ❌ | ❌ | ✅ |  |
 
 # Heavy
 
@@ -28,7 +28,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | cpp | codecontests-1260-d-a-game-with-traps-cpp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
 | csharp | codecontests-1056-h-detect-robots-csharp | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ |  | ✅ | ✅ | ✅ |
 | goose | codecontests-1019-e-raining-season-goose | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
-| java | codecontests-1030-g-linear-congruential-generator-java | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
+| java | codecontests-1030-g-linear-congruential-generator-java | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ |  | ✅ |  | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
 | java | codecontests-128-e-birthday-java | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  | ❌ | ✅ | ✅ |
 | kotlin | codecontests-1361-e-james-and-the-chase-kotlin | ❌ | ✅ |  | ❌ | ❌ | ✅ | ✅ |  | ❌ | ✅ |  |  |  | ✅ | ✅ |  |
 | lobster | codecontests-1054-h-epic-convolution-lobster | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |  | ✅ | ✅ | ✅ |
@@ -47,7 +47,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lua | codecontests-1081-h-palindromic-magic-lua | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ |  |  | ✅ | ✅ |
 | moo | codecontests-1056-h-detect-robots-moo | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |  |  | ❌ |  | ✅ |  | ✅ | ✅ | ✅ |
 | odin | codecontests-230-c-shifts-odin | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
-| python | codecontests-167-c-wizards-and-numbers-python | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
+| python | codecontests-167-c-wizards-and-numbers-python | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ |  | ✅ |  | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
 | scala | codecontests-1172-e-nauuo-and-odt-scala | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ |  | ❌ | ✅ | ✅ |
 | scala | codecontests-13-e-holes-scala | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
 | zig | codecontests-1142-d-foreigner-zig | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ❌ |  | ✅ | ✅ | ✅ |
