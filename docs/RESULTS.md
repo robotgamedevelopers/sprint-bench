@@ -33,7 +33,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | Haiku 5.5 | 236 | 10 | 4 |
 | DeepSeek v4.0 Pro | 223 | 13 | 14 |
 | MiniMax M4 | 210 | 17 | 23 |
-| Grok | 200 | 46 | 4 |
+| Grok | 201 | 46 | 3 |
 | Terra 6.1 | 155 | 94 | 1 |
 | Luna 6.0 | 111 | 138 | 1 |
 | Muse Spark 1.3 | 30 | 2 | 218 |
@@ -52,7 +52,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | Haiku 5.5 | 18 | 7 | 0 |
 | Muse Wonder | 18 | 6 | 1 |
 | Astra 6.2 | 13 | 12 | 0 |
-| Grok | 12 | 12 | 1 |
+| Grok | 12 | 13 | 0 |
 | Sol 6.2 | 12 | 13 | 0 |
 | MiniMax M4 | 8 | 5 | 12 |
 | Terra 6.1 | 4 | 21 | 0 |
