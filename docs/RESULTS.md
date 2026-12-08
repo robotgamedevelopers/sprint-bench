@@ -2,6 +2,8 @@
 
 Each score uses the first attempt on that card. A completed attempt without a solution or a card timeout counts as a failure. Only the benchmark manager may authorize a redo after a documented external interruption. Not Attempted includes cards awaiting a verified grade. Medium effort unless otherwise specified.
 
+Sol’s documented replacement attempts are identified by card in the [scoring rulings](../scoring/first-attempt-rulings.csv).
+
 [Download CSV](https://github.com/robotgamedevelopers/sprint-bench/raw/refs/heads/main/docs/RESULTS.csv)
 
 ## Flash
@@ -23,9 +25,9 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
 | DeepSeek v4.1 Flash | 240 | 1 | 9 |
+| Sol 6.2 | 200 | 0 | 50 |
 | Hydrogen | 182 | 0 | 68 |
 | Terra 6.1 | 155 | 95 | 0 |
-| Sol 6.2 | 152 | 0 | 98 |
 | Luna 6.0 | 112 | 136 | 2 |
 | Sonnet 5.5 | 98 | 1 | 151 |
 | Haiku 5.5 | 94 | 1 | 155 |
