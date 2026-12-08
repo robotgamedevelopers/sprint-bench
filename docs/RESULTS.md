@@ -30,8 +30,8 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Sonnet 5.5 | 247 | 3 | 0 |
 | Haiku 5.5 | 237 | 10 | 3 |
 | DeepSeek v4.0 Pro | 224 | 13 | 13 |
+| MiniMax M4 | 211 | 17 | 22 |
 | Grok | 201 | 46 | 3 |
-| MiniMax M4 | 201 | 17 | 32 |
 | Terra 6.1 | 156 | 94 | 0 |
 | Luna 6.0 | 112 | 138 | 0 |
 | Muse Spark 1.3 | 30 | 2 | 218 |
