@@ -34,7 +34,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lobster | codecontests-1142-d-foreigner-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ | ✅ | ✅ |  |  |  | ❌ |  |  |  |  |
 | lobster | codecontests-1238-g-adilbek-and-the-watering-system-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ✅ | ✅ | ✅ |
 | lobster | codecontests-1307-f-cow-and-vacation-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ | ✅ |  |  |  |  | ❌ |  |  |  |  |
-| lobster | codecontests-1392-i-kevin-and-grid-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ❌ |  | ❌ | ✅ | ❌ |
+| lobster | codecontests-1392-i-kevin-and-grid-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ❌ | ✅ | ❌ |
 | lobster | codecontests-1423-l-light-switches-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ |  |  |  |  |  | ❌ |  |  |  |  |
 | lobster | codecontests-1453-f-even-harder-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ | ✅ | ✅ |  |  |  | ❌ |  |  |  |  |
 | lobster | codecontests-1470-e-strange-permutation-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ✅ | ✅ | ✅ |
@@ -123,7 +123,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | go | sprint-math-matching-barrier-go | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  |  |  |  |  |
 | go | stella-bottleneck-shipment-go | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
 | goose | codecontests-1129-d-isolation-goose | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| goose | codecontests-1137-e-train-car-selection-goose | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |  |  | ✅ | ✅ |
+| goose | codecontests-1137-e-train-car-selection-goose | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | goose | codecontests-1197-f-coloring-game-goose | ❌ |  | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | goose | codecontests-1451-a-subtract-or-divide-goose | ❌ | ✅ |  |  | ✅ | ❌ | ✅ |  |  |  |  |  |
 | goose | codecontests-1515-g-phoenix-and-odometers-goose | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -177,13 +177,13 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | kotlin | humaneval-115-kotlin | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | kotlin | humaneval-134-kotlin | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lobster | codecontests-1010-e-store-lobster | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| lobster | codecontests-1019-e-raining-season-lobster | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |  |  | ✅ | ✅ |
+| lobster | codecontests-1019-e-raining-season-lobster | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | lobster | codecontests-1182-f-maximum-sine-lobster | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  |
 | lobster | codecontests-1279-f-new-year-and-handle-change-lobster | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  |
 | lobster | codecontests-1366-f-jog-around-the-graph-lobster | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lobster | codecontests-1389-c-good-string-lobster | ❌ | ✅ |  |  | ❌ | ❌ | ✅ |  |  |  |  |  |
 | lobster | codecontests-1433-g-reducing-delivery-cost-lobster | ❌ | ✅ |  |  | ❌ | ❌ | ✅ |  |  |  |  |  |
-| lobster | codecontests-1439-e-cheat-and-win-lobster | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |  |  | ✅ | ✅ |
+| lobster | codecontests-1439-e-cheat-and-win-lobster | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | lobster | codecontests-1517-g-starry-night-camping-lobster | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lobster | codecontests-1535-a-fair-playoff-lobster | ❌ | ✅ |  |  | ✅ | ❌ | ✅ |  |  |  |  |  |
 | lobster | codecontests-1581-b-diameter-of-graph-lobster | ❌ | ✅ |  |  | ❌ | ❌ | ✅ |  |  |  |  |  |
@@ -546,7 +546,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | gdscript | mbpp-71-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | mbpp-732-gdscript | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | mbpp-754-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-770-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
+| gdscript | mbpp-770-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | gdscript | mbpp-782-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | mbpp-787-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | mbpp-803-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
@@ -678,7 +678,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | goose | mbpp-787-goose | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
 | goose | mbpp-803-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
 | goose | mbpp-809-goose | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
-| goose | mbpp-90-goose | ✅ |  | ✅ | ❌ | ✅ |  |  | ✅ | ✅ |
+| goose | mbpp-90-goose | ✅ |  | ✅ | ❌ | ✅ | ❌ |  | ✅ | ✅ |
 | java | codecontests-1097-a-gennady-and-a-card-game-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | java | codecontests-1263-e-editor-java | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | java | codecontests-131-a-caps-lock-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -814,8 +814,8 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | kotlin | codecontests-1619-b-squares-and-cubes-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | codecontests-21-c-stripe-2-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | kotlin | codecontests-230-c-shifts-kotlin | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ | ✅ |
-| kotlin | codecontests-448-d-multiplication-table-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
-| kotlin | codecontests-465-a-inc-arg-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
+| kotlin | codecontests-448-d-multiplication-table-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
+| kotlin | codecontests-465-a-inc-arg-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | kotlin | codecontests-610-a-pasha-and-stick-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | humaneval-108-kotlin | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
@@ -846,7 +846,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | kotlin | mbpp-388-kotlin | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | mbpp-414-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | kotlin | mbpp-420-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| kotlin | mbpp-439-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
+| kotlin | mbpp-439-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | mbpp-454-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | mbpp-458-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | mbpp-477-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -1119,10 +1119,10 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | rust | codecontests-476-a-dreamoon-and-stairs-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codecontests-479-a-expression-rust | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | rust | codecontests-50-a-domino-piling-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| rust | codecontests-617-a-elephant-rust | ✅ |  | ✅ | ✅ |  |  |  | ✅ | ✅ |
+| rust | codecontests-617-a-elephant-rust | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | rust | codecontests-677-a-vanya-and-fence-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codenet-p00357-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| rust | codenet-p00378-rust | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
+| rust | codenet-p00378-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codenet-p00740-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codenet-p00753-rust | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
 | rust | codenet-p00754-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -1288,7 +1288,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | zig | codecontests-1271-a-suits-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ |
 | zig | codecontests-1300-a-non-zero-zig | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
 | zig | codecontests-1445-b-elimination-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
-| zig | codecontests-1475-a-odd-divisor-zig | ✅ |  | ✅ | ❌ |  |  |  | ✅ | ❌ |
+| zig | codecontests-1475-a-odd-divisor-zig | ✅ |  | ✅ | ❌ |  | ❌ |  | ✅ | ❌ |
 | zig | codecontests-158-a-next-round-zig | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
 | zig | codecontests-1619-b-squares-and-cubes-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
 | zig | codecontests-168-a-wizards-and-demonstration-zig | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
