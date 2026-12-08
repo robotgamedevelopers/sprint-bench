@@ -10,7 +10,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 
 | Language | Card | Opus<br>5.5 | Fable<br>5.2 | Astra<br>6.2 | Carbon | Neon |
 |---|---|:---:|:---:|:---:|:---:|:---:|
-| any | connected-users-pages |  |  |  |  |  |
+| any | connected-users-pages |  |  | ✅ |  |  |
 | lobster | codecontests-1129-d-isolation-lobster | ❌ | ✅ | ❌ |  | ✅ |
 | lobster | codecontests-1216-f-wi-fi-lobster | ❌ | ❌ | ❌ |  | ✅ |
 | lobster | codecontests-13-e-holes-lobster |  |  | ❌ |  | ✅ |
@@ -42,11 +42,11 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lobster | codecontests-183-c-cyclic-coloring-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ |  |  |  |  |  | ✅ |  |  |  |  |
 | lobster | codecontests-223-e-planar-graph-lobster | ❌ | ✅ |  | ❌ | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
 | lobster | codecontests-29-d-ant-on-the-tree-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ |  |  |  |  |  | ❌ |  |  |  |  |
-| lobster | codecontests-594-e-cutting-the-line-lobster | ❌ | ✅ |  | ❌ | ❌ |  |  |  |  |  |  |  |  |  |  |  |
+| lobster | codecontests-594-e-cutting-the-line-lobster | ❌ | ✅ |  | ❌ | ❌ |  |  |  |  |  |  | ❌ |  |  |  |  |
 | lua | codecontests-1081-h-palindromic-magic-lua | ❌ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ | ❌ |  |  | ✅ |  |  | ✅ | ✅ |
-| moo | codecontests-1056-h-detect-robots-moo | ❌ | ✅ |  | ❌ | ❌ |  | ✅ |  |  |  |  |  |  |  |  |  |
+| moo | codecontests-1056-h-detect-robots-moo | ❌ | ✅ |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  |  |  |  |
 | odin | codecontests-230-c-shifts-odin | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
-| python | codecontests-167-c-wizards-and-numbers-python | ❌ | ✅ |  | ❌ | ❌ |  |  |  |  |  |  |  |  |  |  |  |
+| python | codecontests-167-c-wizards-and-numbers-python | ❌ | ✅ |  | ❌ | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
 | scala | codecontests-1172-e-nauuo-and-odt-scala | ❌ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ | ❌ | ✅ |  | ✅ |  | ❌ | ✅ | ✅ |
 | scala | codecontests-13-e-holes-scala | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
 | zig | codecontests-1142-d-foreigner-zig | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ❌ |  | ✅ | ✅ | ✅ |
@@ -97,7 +97,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | csharp | codecontests-23-b-party-csharp | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  |  |  |  |  |
 | csharp | codecontests-474-d-flowers-csharp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
 | csharp | codecontests-743-a-vladik-and-flights-csharp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
-| gdscript | codecontests-1019-e-raining-season-gdscript | ❌ | ✅ |  |  |  | ❌ |  | ✅ |  |  |  |  |
+| gdscript | codecontests-1019-e-raining-season-gdscript | ❌ | ✅ |  |  | ❌ | ❌ |  | ✅ |  |  |  |  |
 | gdscript | codecontests-1119-f-niyaz-and-small-degrees-gdscript | ❌ | ✅ |  |  |  | ❌ |  | ✅ |  |  |  |  |
 | gdscript | codecontests-1131-a-sea-battle-gdscript | ❌ | ✅ |  |  |  | ❌ |  |  |  |  |  |  |
 | gdscript | codecontests-1172-e-nauuo-and-odt-gdscript | ❌ |  | ❌ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ❌ |  |

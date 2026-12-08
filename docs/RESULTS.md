@@ -30,7 +30,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | MiniMax M4 | 91 | 9 | 150 |
 | Grok | 90 | 2 | 158 |
 | DeepSeek v4.0 Pro | 86 | 6 | 158 |
-| Luna 6.0 | 50 | 75 | 125 |
+| Luna 6.0 | 50 | 76 | 124 |
 | Muse Spark 1.3 | 25 | 1 | 224 |
 | Sol 6.2 | 25 | 0 | 225 |
 | inky | 0 | 250 | 0 |
@@ -42,14 +42,14 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | DeepSeek v4.0 Pro | 25 | 0 | 0 |
 | Hydrogen | 17 | 0 | 8 |
 | Neon | 15 | 0 | 10 |
+| Astra 6.2 | 13 | 12 | 0 |
 | Fable 5.2 | 12 | 1 | 12 |
 | Opus 5.5 | 12 | 1 | 12 |
 | Sonnet 5.5 | 12 | 1 | 12 |
-| Astra 6.2 | 11 | 11 | 3 |
+| Sol 6.2 | 10 | 12 | 3 |
 | Haiku 5.5 | 9 | 3 | 13 |
 | MiniMax M4 | 9 | 4 | 12 |
 | Grok | 8 | 2 | 15 |
-| Sol 6.2 | 8 | 12 | 5 |
 | Terra 6.1 | 5 | 20 | 0 |
 | Luna 6.0 | 3 | 22 | 0 |
 | DeepSeek v4.1 Flash | 0 | 25 | 0 |
@@ -62,6 +62,6 @@ Each score uses the first attempt on that card. A completed attempt without a so
 |---|---:|---:|---:|
 | Neon | 9 | 0 | 1 |
 | Fable 5.2 | 4 | 2 | 4 |
-| Astra 6.2 | 0 | 9 | 1 |
+| Astra 6.2 | 1 | 9 | 0 |
 | Carbon | 0 | 0 | 10 |
 | Opus 5.5 | 0 | 6 | 4 |
