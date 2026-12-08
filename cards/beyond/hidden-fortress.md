@@ -9,7 +9,7 @@ There is a machine A and machine B, and n additional machines. n = 1000. Packets
 
 Hostile machines exist outside the n machines, and may pretend to be one of them. The n machines must be secure, and A must know that its traffic only goes over the real n machines.
 
-There are many A's and many B's. A B may change its address mid-session. A's can also send traffic to other A's, not just to B's.
+There are many A's and many B's. A B may change its address mid-session. A's can also send traffic to other A's, not just to B's. An A may not learn the address of the other A.
 
 All n additional machines have public addresses. A has a public address, B does not and can only be reached via the n machines. Routes must be able to be taken from A -> B across any number of the n machines, up to 5 machine hops (excluding A and B).
 
