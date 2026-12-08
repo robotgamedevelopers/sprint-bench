@@ -33,9 +33,9 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lobster | codecontests-1054-h-epic-convolution-lobster | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ❌ |  | ✅ | ✅ | ✅ |
 | lobster | codecontests-1142-d-foreigner-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ | ✅ | ✅ |  |  |  | ❌ |  |  |  |  |
 | lobster | codecontests-1238-g-adilbek-and-the-watering-system-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ✅ | ✅ | ✅ |
-| lobster | codecontests-1307-f-cow-and-vacation-lobster | ❌ | ✅ |  | ❌ | ❌ |  | ✅ |  |  |  |  |  |  |  |  |  |
+| lobster | codecontests-1307-f-cow-and-vacation-lobster | ❌ | ✅ |  | ❌ | ❌ |  | ✅ |  |  |  |  | ❌ |  |  |  |  |
 | lobster | codecontests-1392-i-kevin-and-grid-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ❌ |  | ❌ | ✅ | ❌ |
-| lobster | codecontests-1423-l-light-switches-lobster | ❌ | ✅ |  | ❌ | ❌ |  |  |  |  |  |  |  |  |  |  |  |
+| lobster | codecontests-1423-l-light-switches-lobster | ❌ | ✅ |  | ❌ | ❌ |  |  |  |  |  |  | ❌ |  |  |  |  |
 | lobster | codecontests-1453-f-even-harder-lobster | ❌ | ✅ |  | ❌ | ❌ |  | ✅ | ✅ |  |  |  |  |  |  |  |  |
 | lobster | codecontests-1470-e-strange-permutation-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ✅ | ✅ | ✅ |
 | lobster | codecontests-1486-e-paired-payment-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ❌ |  | ❌ | ❌ | ✅ |
@@ -44,9 +44,9 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lobster | codecontests-29-d-ant-on-the-tree-lobster | ❌ | ✅ |  | ❌ | ❌ |  |  |  |  |  |  |  |  |  |  |  |
 | lobster | codecontests-594-e-cutting-the-line-lobster | ❌ | ✅ |  | ❌ | ❌ |  |  |  |  |  |  |  |  |  |  |  |
 | lua | codecontests-1081-h-palindromic-magic-lua | ❌ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ | ❌ |  |  | ✅ |  |  | ✅ | ✅ |
-| moo | codecontests-1056-h-detect-robots-moo | ❌ | ✅ |  |  | ❌ |  | ✅ |  |  |  |  |  |  |  |  |  |
+| moo | codecontests-1056-h-detect-robots-moo | ❌ | ✅ |  | ❌ | ❌ |  | ✅ |  |  |  |  |  |  |  |  |  |
 | odin | codecontests-230-c-shifts-odin | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
-| python | codecontests-167-c-wizards-and-numbers-python | ❌ | ✅ |  |  | ❌ |  |  |  |  |  |  |  |  |  |  |  |
+| python | codecontests-167-c-wizards-and-numbers-python | ❌ | ✅ |  | ❌ | ❌ |  |  |  |  |  |  |  |  |  |  |  |
 | scala | codecontests-1172-e-nauuo-and-odt-scala | ❌ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ | ❌ | ✅ |  | ✅ |  | ❌ | ✅ | ✅ |
 | scala | codecontests-13-e-holes-scala | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
 | zig | codecontests-1142-d-foreigner-zig | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ❌ |  | ✅ | ✅ | ✅ |
@@ -61,28 +61,28 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | c | codecontests-1202-f-you-are-given-some-letters-c | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
 | c | codecontests-1221-g-graph-and-numbers-c | ❌ | ✅ |  |  | ❌ | ✅ |  | ✅ |  |  |  |  |
 | c | codecontests-1451-a-subtract-or-divide-c | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
-| c | codecontests-1473-a-replacing-elements-c | ❌ | ✅ |  |  | ✅ | ✅ |  |  |  |  |  |  |
-| c | codecontests-1486-e-paired-payment-c | ❌ | ✅ |  |  |  | ✅ |  |  |  |  |  |  |
-| c | codecontests-865-d-buy-low-sell-high-c | ❌ | ✅ |  |  | ❌ | ✅ |  |  |  |  |  |  |
-| c | ex-knapsack-c | ❌ | ✅ |  |  |  | ✅ |  |  |  |  |  |  |
-| c | sprint-math-cyclic-spectrum-identifiability-c | ❌ | ✅ |  |  |  | ✅ |  |  |  |  |  |  |
-| c | sprint-original-coupled-lift-c | ❌ | ✅ |  |  |  | ✅ |  |  |  |  |  |  |
+| c | codecontests-1473-a-replacing-elements-c | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
+| c | codecontests-1486-e-paired-payment-c | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
+| c | codecontests-865-d-buy-low-sell-high-c | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  |  |  |  |  |
+| c | ex-knapsack-c | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
+| c | sprint-math-cyclic-spectrum-identifiability-c | ❌ | ✅ |  |  |  | ✅ | ✅ |  |  |  |  |  |
+| c | sprint-original-coupled-lift-c | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
 | cpp | bapc-2018-hamster-cpp | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | cpp | bapc-2023-examstudyplanning-cpp | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | cpp | bapc-2023-lockingdoors-cpp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
 | cpp | bapc-2025-accidentalarithmetic-cpp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
-| cpp | codecontests-1043-d-mysterious-crime-cpp | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
-| cpp | codecontests-1073-d-berland-fair-cpp | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
+| cpp | codecontests-1043-d-mysterious-crime-cpp | ❌ | ✅ |  |  | ✅ | ✅ |  | ✅ |  |  |  |  |
+| cpp | codecontests-1073-d-berland-fair-cpp | ❌ | ✅ |  |  | ✅ | ✅ |  | ✅ |  |  |  |  |
 | cpp | codecontests-1136-d-nastya-is-buying-lunch-cpp | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | cpp | codecontests-1237-d-balanced-playlist-cpp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
-| cpp | codecontests-1257-d-yet-another-monster-killing-problem-cpp | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
-| cpp | codecontests-1363-e-tree-shuffling-cpp | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
-| cpp | codecontests-1392-a-omkar-and-password-cpp | ❌ | ✅ |  |  |  | ✅ |  |  |  |  |  |  |
-| cpp | codecontests-140-a-new-year-table-cpp | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
-| cpp | codecontests-1473-c-no-more-inversions-cpp | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
+| cpp | codecontests-1257-d-yet-another-monster-killing-problem-cpp | ❌ | ✅ |  |  | ✅ | ✅ |  | ✅ |  |  |  |  |
+| cpp | codecontests-1363-e-tree-shuffling-cpp | ❌ | ✅ |  |  | ✅ | ✅ |  | ✅ |  |  |  |  |
+| cpp | codecontests-1392-a-omkar-and-password-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
+| cpp | codecontests-140-a-new-year-table-cpp | ❌ | ✅ |  |  | ✅ | ✅ |  | ✅ |  |  |  |  |
+| cpp | codecontests-1473-c-no-more-inversions-cpp | ❌ | ✅ |  |  | ✅ | ✅ |  | ✅ |  |  |  |  |
 | cpp | codecontests-161-d-distance-in-tree-cpp | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
-| cpp | codecontests-212-e-it-restaurants-cpp | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
-| cpp | codecontests-214-b-hometask-cpp | ❌ | ✅ |  |  |  | ✅ |  |  |  |  |  |  |
+| cpp | codecontests-212-e-it-restaurants-cpp | ❌ | ✅ |  |  | ✅ | ✅ |  | ✅ |  |  |  |  |
+| cpp | codecontests-214-b-hometask-cpp | ❌ | ✅ |  |  |  | ✅ | ✅ |  |  |  |  |  |
 | csharp | codecontests-1010-e-store-csharp | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
 | csharp | codecontests-1036-g-sources-and-sinks-csharp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
 | csharp | codecontests-1054-g-new-road-network-csharp | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
@@ -94,9 +94,9 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | csharp | codecontests-1455-g-forbidden-value-csharp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-1470-e-strange-permutation-csharp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-1508-f-optimal-encoding-csharp | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ❌ | ✅ |
-| csharp | codecontests-23-b-party-csharp | ❌ | ✅ |  |  |  | ✅ |  |  |  |  |  |  |
-| csharp | codecontests-474-d-flowers-csharp | ❌ | ✅ |  |  |  | ✅ |  |  |  |  |  |  |
-| csharp | codecontests-743-a-vladik-and-flights-csharp | ❌ | ✅ |  |  |  | ✅ |  |  |  |  |  |  |
+| csharp | codecontests-23-b-party-csharp | ❌ | ✅ |  |  |  | ✅ | ✅ |  |  |  |  |  |
+| csharp | codecontests-474-d-flowers-csharp | ❌ | ✅ |  |  |  | ✅ | ✅ |  |  |  |  |  |
+| csharp | codecontests-743-a-vladik-and-flights-csharp | ❌ | ✅ |  |  |  | ✅ | ✅ |  |  |  |  |  |
 | gdscript | codecontests-1019-e-raining-season-gdscript | ❌ | ✅ |  |  |  | ❌ |  | ✅ |  |  |  |  |
 | gdscript | codecontests-1119-f-niyaz-and-small-degrees-gdscript | ❌ | ✅ |  |  |  | ❌ |  | ✅ |  |  |  |  |
 | gdscript | codecontests-1131-a-sea-battle-gdscript | ❌ | ✅ |  |  |  | ❌ |  |  |  |  |  |  |
