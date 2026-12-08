@@ -12,7 +12,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Sonnet 5.5 | 997 | 3 | 0 |
 | Haiku 5.5 | 996 | 4 | 0 |
 | Luna 6.0 | 842 | 158 | 0 |
-| Grok | 832 | 66 | 102 |
+| Grok | 837 | 69 | 94 |
 | DeepSeek v4.1 Flash | 788 | 0 | 212 |
 | Hydrogen | 767 | 0 | 233 |
 | Muse Spark 1.3 | 84 | 2 | 914 |
