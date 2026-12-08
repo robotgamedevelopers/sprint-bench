@@ -37,7 +37,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | Terra 6.1 | 156 | 94 | 0 |
 | Luna 6.0 | 112 | 138 | 0 |
 | Muse Spark 1.3 | 30 | 2 | 218 |
-| inky | 0 | 249 | 1 |
+| inky | 0 | 250 | 0 |
 
 ## Heavy
 
@@ -66,7 +66,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 |---|---:|---:|---:|
 | Astra 6.2 | 8 | 1 | 1 |
 | Carbon | 8 | 1 | 1 |
-| Neon | 5 | 0 | 5 |
+| Neon | 6 | 0 | 4 |
 | Fable 5.2 | 0 | 1 | 9 |
 | Hydrogen | 0 | 0 | 10 |
 | Muse Wonder | 0 | 1 | 9 |

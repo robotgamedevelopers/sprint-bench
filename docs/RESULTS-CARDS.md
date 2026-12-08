@@ -15,7 +15,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | any | connected-users-pages |  |  |  |  |  |  |  |
 | lobster | codecontests-1129-d-isolation-lobster |  |  | ✅ | ✅ |  |  |  |
 | lobster | codecontests-1216-f-wi-fi-lobster |  |  | ✅ | ✅ | ✅ |  |  |
-| lobster | codecontests-13-e-holes-lobster |  |  | ✅ | ✅ |  |  |  |
+| lobster | codecontests-13-e-holes-lobster |  |  | ✅ | ✅ | ✅ |  |  |
 | lobster | codecontests-1370-e-binary-subsequence-rotation-lobster |  |  | ✅ | ✅ | ✅ |  |  |
 | lobster | codecontests-1508-f-optimal-encoding-lobster |  |  | ✅ | ✅ |  |  |  |
 | lobster | codecontests-21-c-stripe-2-lobster |  |  | ✅ | ✅ | ✅ |  |  |
@@ -114,7 +114,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | gdscript | codecontests-988-f-rain-and-umbrellas-gdscript | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  | ✅ |  |
 | gdscript | sprint-math-one-lie-identification-gdscript | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | codecontests-1149-d-abandoning-roads-go | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| go | codecontests-13-e-holes-go |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| go | codecontests-13-e-holes-go | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | codecontests-1313-e-concatenation-with-intersection-go | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | go | codecontests-1371-f-raging-thunder-go | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | go | codecontests-1458-d-flip-and-reverse-go | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
