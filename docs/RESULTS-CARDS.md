@@ -264,8 +264,8 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | rust | codecontests-573-b-bear-and-blocks-rust | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | rust | sprint-original-orientation-prefix-rust | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | scala | codecontests-1037-g-a-game-on-strings-scala | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  |  | ❌ |
-| scala | codecontests-1129-d-isolation-scala | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |
-| scala | codecontests-1149-b-three-religions-scala | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
+| scala | codecontests-1129-d-isolation-scala | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
+| scala | codecontests-1149-b-three-religions-scala | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | scala | codecontests-1208-h-red-blue-tree-scala | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | scala | codecontests-1210-g-mateusz-and-escape-room-scala | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | codecontests-1334-g-substring-search-scala | ❌ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -383,7 +383,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | cpp | bapc-2021-lopsidedlineup-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | cpp | codecontests-1003-d-coins-and-queries-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
 | cpp | codecontests-1011-a-stages-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| cpp | codecontests-1016-a-death-note-cpp | ✅ | ✅ | ✅ | ✅ |  | ❌ | ✅ | ✅ | ✅ |
+| cpp | codecontests-1016-a-death-note-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
 | cpp | codecontests-1023-a-single-wildcard-pattern-matching-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | cpp | codecontests-1037-b-reach-median-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | cpp | codecontests-1047-b-cover-points-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -398,19 +398,19 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | cpp | codecontests-1216-e1-numerical-sequence-easy-version-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | cpp | codecontests-1249-e-by-elevator-or-stairs-cpp | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
 | cpp | codecontests-129-c-statues-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| cpp | codecontests-1328-a-divisibility-problem-cpp | ✅ | ✅ | ✅ | ✅ |  | ❌ | ✅ | ✅ | ✅ |
-| cpp | codecontests-1335-a-candies-and-two-sisters-cpp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| cpp | codecontests-1328-a-divisibility-problem-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
+| cpp | codecontests-1335-a-candies-and-two-sisters-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | cpp | codecontests-1353-d-constructing-the-array-cpp | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
 | cpp | codecontests-14-e-camels-cpp | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
 | cpp | codecontests-1400-d-zigzags-cpp | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
 | cpp | codecontests-1433-g-reducing-delivery-cost-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| cpp | codecontests-1451-a-subtract-or-divide-cpp | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ | ✅ |
+| cpp | codecontests-1451-a-subtract-or-divide-cpp | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
 | cpp | codecontests-1455-a-strange-functions-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | cpp | codecontests-1458-a-row-gcd-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | cpp | codecontests-1462-e1-close-tuples-easy-version-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
-| cpp | codecontests-1463-a-dungeon-cpp | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
+| cpp | codecontests-1463-a-dungeon-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | cpp | codecontests-1475-a-odd-divisor-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| cpp | codecontests-1490-a-dense-array-cpp | ✅ | ✅ | ✅ | ✅ |  | ❌ |  | ✅ | ✅ |
+| cpp | codecontests-1490-a-dense-array-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | cpp | codecontests-1525-a-potion-making-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | cpp | codecontests-1526-c2-potions-hard-version-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | cpp | codecontests-1527-c-sequence-pair-weight-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -429,39 +429,39 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | cpp | codecontests-443-a-anton-and-letters-cpp | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
 | cpp | codecontests-45-e-director-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | cpp | codecontests-451-d-count-good-substrings-cpp | ✅ |  | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
-| cpp | codecontests-465-a-inc-arg-cpp | ✅ | ✅ | ✅ | ✅ |  | ❌ |  | ✅ | ✅ |
+| cpp | codecontests-465-a-inc-arg-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | cpp | codecontests-474-c-captain-marmot-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | cpp | codecontests-476-a-dreamoon-and-stairs-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | cpp | codecontests-50-b-choosing-symbol-pairs-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
-| cpp | codecontests-617-a-elephant-cpp | ✅ | ✅ | ✅ | ✅ |  | ❌ |  | ✅ | ✅ |
+| cpp | codecontests-617-a-elephant-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | cpp | codecontests-677-a-vanya-and-fence-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | cpp | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | cpp | humaneval-159-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | cpp | reliable-packet-header-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| csharp | codecontests-10-a-power-consumption-calculation-csharp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| csharp | codecontests-1028-a-find-square-csharp | ✅ | ✅ | ✅ | ✅ |  | ❌ |  | ✅ | ✅ |
+| csharp | codecontests-10-a-power-consumption-calculation-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| csharp | codecontests-1028-a-find-square-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | csharp | codecontests-1054-a-elevator-or-stairs-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | csharp | codecontests-1091-a-new-year-and-the-christmas-ornament-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| csharp | codecontests-1114-a-got-any-grapes-csharp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| csharp | codecontests-1114-a-got-any-grapes-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-1131-a-sea-battle-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-1167-a-telephone-number-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-1263-e-editor-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| csharp | codecontests-1271-a-suits-csharp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| csharp | codecontests-129-a-cookies-csharp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| csharp | codecontests-1335-a-candies-and-two-sisters-csharp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| csharp | codecontests-1271-a-suits-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| csharp | codecontests-129-a-cookies-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| csharp | codecontests-1335-a-candies-and-two-sisters-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-1366-a-shovels-and-swords-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| csharp | codecontests-1374-b-multiply-by-2-divide-by-6-csharp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| csharp | codecontests-1395-a-boboniu-likes-to-color-balls-csharp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| csharp | codecontests-1374-b-multiply-by-2-divide-by-6-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| csharp | codecontests-1395-a-boboniu-likes-to-color-balls-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-1445-b-elimination-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| csharp | codecontests-145-a-lucky-conversion-csharp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| csharp | codecontests-1459-b-move-and-turn-csharp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| csharp | codecontests-145-a-lucky-conversion-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| csharp | codecontests-1459-b-move-and-turn-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-1475-a-odd-divisor-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
-| csharp | codecontests-1581-b-diameter-of-graph-csharp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| csharp | codecontests-1581-b-diameter-of-graph-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-168-a-wizards-and-demonstration-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| csharp | codecontests-194-a-exams-csharp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| csharp | codecontests-365-a-good-number-csharp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| csharp | codecontests-381-a-sereja-and-dima-csharp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| csharp | codecontests-386-a-second-price-auction-csharp | ✅ | ✅ | ✅ | ✅ |  | ❌ |  | ✅ | ✅ |
+| csharp | codecontests-194-a-exams-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| csharp | codecontests-365-a-good-number-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| csharp | codecontests-381-a-sereja-and-dima-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| csharp | codecontests-386-a-second-price-auction-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | csharp | codecontests-4-a-watermelon-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-448-d-multiplication-table-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | csharp | codecontests-465-a-inc-arg-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
