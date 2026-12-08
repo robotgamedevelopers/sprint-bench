@@ -33,7 +33,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | java | codecontests-1030-g-linear-congruential-generator-java | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
 | java | codecontests-128-e-birthday-java | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | kotlin | codecontests-1361-e-james-and-the-chase-kotlin | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
-| lobster | codecontests-1054-h-epic-convolution-lobster |  |  |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |  |
+| lobster | codecontests-1054-h-epic-convolution-lobster | ✅ | ✅ |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |  |
 | lobster | codecontests-1142-d-foreigner-lobster | ✅ | ✅ |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |  |
 | lobster | codecontests-1238-g-adilbek-and-the-watering-system-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ❌ | ✅ | ✅ | ✅ | ✅ |
 | lobster | codecontests-1307-f-cow-and-vacation-lobster | ✅ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -292,7 +292,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | starlark | codecontests-712-d-memory-and-scores-starlark | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | codecontests-813-d-two-melodies-starlark | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | codecontests-883-a-automatic-door-starlark | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| zig | codecontests-1103-d-professional-layer-zig |  |  |  |  |  |  |  |  |  |  |  |  |
+| zig | codecontests-1103-d-professional-layer-zig |  | ✅ |  |  |  |  |  |  |  |  |  |  |
 | zig | codecontests-1149-d-abandoning-roads-zig |  | ✅ |  |  |  |  |  |  |  |  |  |  |
 | zig | codecontests-1237-e-balanced-binary-search-trees-zig |  | ✅ |  |  |  |  |  |  |  |  |  |  |
 | zig | codecontests-1353-f-decreasing-heights-zig |  | ✅ |  |  |  |  |  |  |  |  |  |  |

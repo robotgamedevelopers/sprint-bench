@@ -26,7 +26,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
-| DeepSeek v4.1 Flash | 228 | 0 | 22 |
+| DeepSeek v4.1 Flash | 229 | 0 | 21 |
 | Sol 6.2 | 220 | 0 | 30 |
 | Hydrogen | 219 | 0 | 31 |
 | Sonnet 5.5 | 216 | 3 | 31 |
@@ -43,15 +43,15 @@ Scores in these tables use the currently offered revisions. [Historical results 
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
-| DeepSeek v4.0 Pro | 19 | 0 | 6 |
+| DeepSeek v4.0 Pro | 20 | 0 | 5 |
 | Neon | 15 | 0 | 10 |
 | Fable 5.2 | 12 | 0 | 13 |
 | Hydrogen | 12 | 0 | 13 |
 | MiniMax M4 | 12 | 6 | 7 |
 | Opus 5.5 | 12 | 0 | 13 |
+| DeepSeek v4.1 Flash | 11 | 13 | 1 |
 | Sonnet 5.5 | 11 | 1 | 13 |
 | Astra 6.2 | 10 | 2 | 13 |
-| DeepSeek v4.1 Flash | 10 | 13 | 2 |
 | Muse Wonder | 10 | 1 | 14 |
 | Grok | 9 | 3 | 13 |
 | Haiku 5.5 | 9 | 3 | 13 |
