@@ -96,7 +96,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | csharp | codecontests-1508-f-optimal-encoding-csharp | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ❌ | ✅ |
 | csharp | codecontests-23-b-party-csharp | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  | ✅ |  |  | ✅ |
 | csharp | codecontests-474-d-flowers-csharp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  | ❌ |  |  | ✅ |
-| csharp | codecontests-743-a-vladik-and-flights-csharp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  | ❌ |
+| csharp | codecontests-743-a-vladik-and-flights-csharp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  | ❌ |  |  | ❌ |
 | gdscript | codecontests-1019-e-raining-season-gdscript | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
 | gdscript | codecontests-1119-f-niyaz-and-small-degrees-gdscript | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
 | gdscript | codecontests-1131-a-sea-battle-gdscript | ❌ | ✅ |  |  | ✅ | ❌ | ✅ |  |  |  |  | ✅ |

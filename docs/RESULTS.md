@@ -29,7 +29,7 @@ Sol’s documented replacement attempts are identified by card in the [scoring r
 | Haiku 5.5 | 199 | 4 | 47 |
 | Hydrogen | 182 | 0 | 68 |
 | Terra 6.1 | 155 | 95 | 0 |
-| Grok | 126 | 17 | 107 |
+| Grok | 126 | 18 | 106 |
 | Luna 6.0 | 112 | 138 | 0 |
 | Sonnet 5.5 | 100 | 1 | 149 |
 | MiniMax M4 | 91 | 9 | 150 |
