@@ -64,9 +64,9 @@ Scores in these tables use the currently offered revisions. [Historical results 
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
+| Neon | 9 | 0 | 1 |
 | Astra 6.2 | 8 | 1 | 1 |
 | Carbon | 8 | 1 | 1 |
-| Neon | 6 | 0 | 4 |
 | Fable 5.2 | 0 | 1 | 9 |
 | Hydrogen | 0 | 0 | 10 |
 | Muse Wonder | 0 | 1 | 9 |
