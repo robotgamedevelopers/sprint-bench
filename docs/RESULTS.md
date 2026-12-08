@@ -62,7 +62,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
-| Neon | 9 | 0 | 1 |
+| Neon | 10 | 0 | 0 |
 | Fable 5.2 | 6 | 4 | 0 |
 | Carbon | 5 | 5 | 0 |
 | Opus 5.5 | 2 | 8 | 0 |

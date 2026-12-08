@@ -10,7 +10,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 
 | Language | Card | Opus<br>5.5 | Fable<br>5.2 | Astra<br>6.2 | Carbon | Neon | Muse<br>Wonder |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|
-| any | connected-users-pages | ❌ | ❌ | ✅ | ✅ |  |  |
+| any | connected-users-pages | ❌ | ❌ | ✅ | ✅ | ✅ |  |
 | lobster | codecontests-1129-d-isolation-lobster | ❌ | ✅ | ❌ | ✅ | ✅ |  |
 | lobster | codecontests-1216-f-wi-fi-lobster | ❌ | ❌ | ❌ | ✅ | ✅ |  |
 | lobster | codecontests-13-e-holes-lobster | ✅ | ✅ | ❌ | ❌ | ✅ |  |
