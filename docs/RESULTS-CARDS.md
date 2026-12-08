@@ -656,7 +656,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | goose | mbpp-477-goose | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
 | goose | mbpp-557-goose | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
 | goose | mbpp-56-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| goose | mbpp-606-goose | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| goose | mbpp-606-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | goose | mbpp-614-goose | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
 | goose | mbpp-623-goose | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |  | ✅ |  |
 | goose | mbpp-644-goose | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ |  |
@@ -1283,7 +1283,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | zig | codecontests-1619-b-squares-and-cubes-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ |  |
 | zig | codecontests-168-a-wizards-and-demonstration-zig | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ |  |
 | zig | codecontests-381-a-sereja-and-dima-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
-| zig | codecontests-386-a-second-price-auction-zig | ✅ | ✅ | ✅ | ❌ |  |  |  | ✅ |  |
+| zig | codecontests-386-a-second-price-auction-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ |  |
 | zig | codecontests-4-a-watermelon-zig | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | zig | codecontests-448-d-multiplication-table-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
 | zig | codecontests-465-a-inc-arg-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
