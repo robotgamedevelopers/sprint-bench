@@ -3,10 +3,10 @@ family: corpus
 slot: codecontests-1455-g-forbidden-value-rust
 language: rust2
 corpus_language: rust
-revision: 1
-base: a4dc02809420a1bcdb7961746ff6dc26b1608a15
-base_files_sha256: 9ca4bdc65455fe645367c70c3a17271804e998416224dc92f018129239276d4e
-cases_sha256: d68c28f6260a9081ad6217a8dba1e9e845575377fc2010b94cd5a285b1f15551
+revision: 2
+base: a1984a0344f086dd04ad1a08a1ab3e01da9ad11b
+base_files_sha256: bb5e07c7e912fbdf3bf488c66ee74f7da8020e8592d758c6a5fb79a604c0ac7c
+cases_sha256: 2bddf3c7926f05737dd0365b28b953d7c1f8d8a57f1136b88b653d5f354fa612
 owned: main.rs
 licence: CC-BY-4.0
 notice: extra/pro/corpus/rust2/codecontests-1455-g-forbidden-value-rust.base/NOTICE.md
@@ -130,6 +130,8 @@ Write the whole program in `main.rs` (Rust 1.98, edition 2021 (rustc, no crates)
 The output is compared as whitespace-separated tokens.
 The source's time limit is 2000 ms per test (C speed); the check allows more and reports an overrun as a timeout. Use an algorithm that fits the limits in the statement.
 Exit with status 0. Print nothing but the answer.
+
+The scored Linux runs start your program with an 8 MiB (8,388,608 byte) main-thread stack limit. Both the soft and hard process stack limits are set before the binary starts. Valid inputs can contain deeply nested blocks; handle the full statement bounds within this stack and the stated memory limit. You may use an explicit stack or create a thread with a suitable stack size.
 
 ## Checking
 

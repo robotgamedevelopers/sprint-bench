@@ -15,6 +15,8 @@ The first input line gives n m q. Each of the next m lines contains a b d w, fol
 
 Write the whole Lobster program in `main.lobster`. Read the input from standard input. Print the answer to standard output. The judge compares whitespace-separated tokens. Use only the standard library. Edit only the file listed in PATHS.
 
+Lobster v2026.8 displays at most 100,000 bytes of an ASCII answer string in one default `print` call. For larger strings it prints the first 100,000 bytes followed by `..` and a newline. Print the triples in smaller groups, or call `set_print_length(answer.length + 1)` before `print(answer)` to emit the whole string. The public checks include answers immediately below and above the default limit.
+
 ## Checking
 
 Run `python3 tests/check.py` to check the published examples.

@@ -111,6 +111,8 @@ The output is compared as whitespace-separated tokens.
 The source's time limit is 2000 ms per test (C speed); the check allows more and reports an overrun as a timeout. Use an algorithm that fits the limits in the statement.
 Exit with status 0. Print nothing but the answer.
 
+The scored Linux runs start your program with an 8 MiB (8,388,608 byte) main-thread stack limit. Both the soft and hard process stack limits are set before the binary starts. Valid inputs can contain deeply nested blocks; handle the full statement bounds within this stack and the stated memory limit. You may use an explicit stack or create a thread with a suitable stack size.
+
 ## Checking
 
 `python3 tests/check.py` (Python 3.11 or newer) builds and runs the public driver () on every case in `tests/check.json` and prints `RESULT pass <n>/<n>` when every case is right. A referee with further cases of the same functions, not in this tree, also scores the work, so implement everything the description promises, not only what the public cases pin down.

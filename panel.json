@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-contest-runtime-notes-r2",
- "digest": "0782762d6565300c6d7ae0937756e4bff60e62357b535b60f43b143812d26366",
- "version": "contest-runtime-notes-r2",
+ "panel": "sprint-bench-panel-pro-stack-and-output-r2",
+ "digest": "3957394168e71786856f14bbf1da3a8ca52c089929b4eb4fcab494710514206d",
+ "version": "pro-stack-and-output-r2",
  "scoring_sha256": "ef962bbd40b3148a8577787058ecb323bc24e720b3c141d6ece77b899566042d",
  "cards": [
   {
@@ -16006,12 +16006,12 @@
   {
    "card": "corpus/lobster2/sprint-math-clock-ledger-gaps-lobster",
    "slot": "sprint-math-clock-ledger-gaps-lobster",
-   "base": "15d19911ec50edb33ebc87ff0823dff9dbca2a95",
-   "revision": 1,
-   "brief_sha256": "b3e0eb7b00f22aebf057179cab3cda35845d8bc0888959bd79f857b2608db277",
+   "base": "69cde4cc5a6b8215d906ab0949fca56fd6a16f7c",
+   "revision": 2,
+   "brief_sha256": "990e42a6d419ed12b803d7bdf597fe661ea29cfeca83344bfce2bd8c0822a4f7",
    "cases_sha256": "1f4c6525c1b66ef19266a3442cc0b7f5c20ee329643ea0e95ae76a30b030f5ec",
    "pinned_cases_sha256": "1f4c6525c1b66ef19266a3442cc0b7f5c20ee329643ea0e95ae76a30b030f5ec",
-   "base_files_sha256": "e8d9389ca8e7e02d385264045be67077e1de7e0e2bd584f065ee53048e0da708",
+   "base_files_sha256": "f7990d1507dec7154a466384baf7d9bfad08fc0faf831327c0b3bfff493c7187",
    "owned": "main.lobster",
    "family": "corpus",
    "catalog": "pro"
@@ -23585,12 +23585,12 @@
   {
    "card": "corpus/rust2/codecontests-1455-g-forbidden-value-rust",
    "slot": "codecontests-1455-g-forbidden-value-rust",
-   "base": "a4dc02809420a1bcdb7961746ff6dc26b1608a15",
-   "revision": 1,
-   "brief_sha256": "4c0fbd1d9fc1b5d9590d4f8a9b9eb79ff7f98031f60deaa42a7ecb3a75fbc721",
-   "cases_sha256": "d68c28f6260a9081ad6217a8dba1e9e845575377fc2010b94cd5a285b1f15551",
-   "pinned_cases_sha256": "d68c28f6260a9081ad6217a8dba1e9e845575377fc2010b94cd5a285b1f15551",
-   "base_files_sha256": "9ca4bdc65455fe645367c70c3a17271804e998416224dc92f018129239276d4e",
+   "base": "a1984a0344f086dd04ad1a08a1ab3e01da9ad11b",
+   "revision": 2,
+   "brief_sha256": "ada03445e5403ff164132f4d85f2ed5413362691a4c556d2a49282bb54c4b4aa",
+   "cases_sha256": "2bddf3c7926f05737dd0365b28b953d7c1f8d8a57f1136b88b653d5f354fa612",
+   "pinned_cases_sha256": "2bddf3c7926f05737dd0365b28b953d7c1f8d8a57f1136b88b653d5f354fa612",
+   "base_files_sha256": "bb5e07c7e912fbdf3bf488c66ee74f7da8020e8592d758c6a5fb79a604c0ac7c",
    "owned": "main.rs",
    "family": "corpus",
    "catalog": "pro"
@@ -31084,7 +31084,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-flash-auction-functions-r2",
-  "digest": "3f8e5beea7502c9c958995814ecb16d79c617e0e1383ccebcf5904f427ec8dab"
+  "panel": "sprint-bench-panel-contest-runtime-notes-r2",
+  "digest": "0782762d6565300c6d7ae0937756e4bff60e62357b535b60f43b143812d26366"
  }
 }

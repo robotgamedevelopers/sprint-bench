@@ -3,9 +3,9 @@ family: corpus
 slot: sprint-math-clock-ledger-gaps-lobster
 language: lobster2
 corpus_language: lobster
-revision: 1
-base: 15d19911ec50edb33ebc87ff0823dff9dbca2a95
-base_files_sha256: e8d9389ca8e7e02d385264045be67077e1de7e0e2bd584f065ee53048e0da708
+revision: 2
+base: 69cde4cc5a6b8215d906ab0949fca56fd6a16f7c
+base_files_sha256: f7990d1507dec7154a466384baf7d9bfad08fc0faf831327c0b3bfff493c7187
 cases_sha256: 1f4c6525c1b66ef19266a3442cc0b7f5c20ee329643ea0e95ae76a30b030f5ec
 owned: main.lobster
 licence: AGPL-3.0-or-later
@@ -34,6 +34,8 @@ The first input line gives n m q. Each of the next m lines contains a b d w, fol
 ## Interface
 
 Write the whole Lobster program in `main.lobster`. Read the input from standard input. Print the answer to standard output. The judge compares whitespace-separated tokens. Use only the standard library. Edit only the file listed in PATHS.
+
+Lobster v2026.8 displays at most 100,000 bytes of an ASCII answer string in one default `print` call. For larger strings it prints the first 100,000 bytes followed by `..` and a newline. Print the triples in smaller groups, or call `set_print_length(answer.length + 1)` before `print(answer)` to emit the whole string. The public checks include answers immediately below and above the default limit.
 
 ## Checking
 
