@@ -24,12 +24,12 @@ Each score uses the first attempt on that card. A completed attempt without a so
 |---|---:|---:|---:|
 | DeepSeek v4.1 Flash | 240 | 1 | 9 |
 | Hydrogen | 182 | 0 | 68 |
+| Terra 6.1 | 121 | 82 | 47 |
 | Sonnet 5.5 | 98 | 1 | 151 |
 | Haiku 5.5 | 94 | 1 | 155 |
 | MiniMax M4 | 91 | 9 | 150 |
 | Grok | 90 | 2 | 158 |
 | DeepSeek v4.0 Pro | 86 | 6 | 158 |
-| Terra 6.1 | 81 | 56 | 113 |
 | Luna 6.0 | 31 | 69 | 150 |
 | Muse Spark 1.3 | 25 | 1 | 224 |
 | Sol 6.2 | 2 | 0 | 248 |
