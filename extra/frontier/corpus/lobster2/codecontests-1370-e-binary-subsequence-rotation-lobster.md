@@ -3,9 +3,9 @@ family: corpus
 slot: codecontests-1370-e-binary-subsequence-rotation-lobster
 language: lobster2
 corpus_language: lobster
-revision: 1
-base: 6dbbbaeebf0425ee26eb4ad073531e2cecd841c5
-base_files_sha256: a2a9a1cb12b0648b0a63922cfb8238a84bce075e23b5c00cb80c2eade81246bb
+revision: 2
+base: ff3ec3b3e1f347b5899c3243dae376ad6061c052
+base_files_sha256: 4e85f35241e4e93a26a836453626b97199fd1f14eab8416d4fd0c2af7e0db080
 cases_sha256: d0a4d4b9512989dafcdffdca68ce39d1c0e5ba7cd8a7ffac2a8af3a77e319cc3
 owned: main.lobster
 licence: CC-BY-4.0
@@ -111,6 +111,8 @@ In the last test, it is impossible to convert s into t.
 ## Interface
 
 Write the whole Lobster program in `main.lobster`. Read the input from standard input. Print the answer to standard output. The judge compares whitespace-separated tokens. Use only the standard library. Edit only the file listed in PATHS.
+
+The starter provides `read_input_line()`. Call it once for each row specified in Input. It joins the runtime’s 999-byte reads into a complete row and removes the line ending. A blank row and a read after EOF both return an empty string.
 
 ## Checking
 

@@ -3,9 +3,9 @@ family: corpus
 slot: codecontests-230-c-shifts-lobster
 language: lobster2
 corpus_language: lobster
-revision: 1
-base: 11463e0ef7295bcc9ab9fa614b1d423e5eff13e6
-base_files_sha256: e4e2f18399041324755c2f40265d96e48e9d0fff6141b70df9bfe39da3c57419
+revision: 2
+base: ea6f242f8bb8e46f708d8cd7c4abc834478c78fc
+base_files_sha256: 6a83ba640bb1907ec68a8fab161e6d6cdbdc8acf6feebc2e82c6d7d462e17040
 cases_sha256: ca2cf981beb180241aa48490402e409a8aae15a044c3a23b6ffb66bad096d304
 owned: main.lobster
 licence: CC-BY-4.0
@@ -71,6 +71,8 @@ In the second sample one can't shift the rows to get a column containing only 1s
 ## Interface
 
 Write the whole Lobster program in `main.lobster`. Read the input from standard input. Print the answer to standard output. The judge compares whitespace-separated tokens. Use only the standard library. Edit only the file listed in PATHS.
+
+The starter provides `read_input_line()`. Call it once for each row specified in Input. It joins the runtime’s 999-byte reads into a complete row and removes the line ending. A blank row and a read after EOF both return an empty string.
 
 ## Checking
 

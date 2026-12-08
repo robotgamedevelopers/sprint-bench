@@ -3,9 +3,9 @@ family: corpus
 slot: codecontests-21-c-stripe-2-lobster
 language: lobster2
 corpus_language: lobster
-revision: 1
-base: 495a0cee6cfd3ba85e9608cff3da3f6eaf630279
-base_files_sha256: 51043944999eba6a0ab67f1aada97a06a05fb5a7192c270bca975743438cb9d8
+revision: 2
+base: c142aed7a14d740e75ad4b619008639c89299ba8
+base_files_sha256: 709c61189f640d4d91deb3e12bf19cae7557fb330bc2e9344eac29fe871f1139
 cases_sha256: 5128cd1ea0ada5f3a5d41275afac62a39a0dc37c9357af05dbcc18c2d295403d
 owned: main.lobster
 licence: CC-BY-4.0
@@ -56,6 +56,8 @@ Output
 ## Interface
 
 Write the whole Lobster program in `main.lobster`. Read the input from standard input. Print the answer to standard output. The judge compares whitespace-separated tokens. Use only the standard library. Edit only the file listed in PATHS.
+
+The starter provides `read_input_line()`. Call it once for each row specified in Input. It joins the runtime’s 999-byte reads into a complete row and removes the line ending. A blank row and a read after EOF both return an empty string.
 
 ## Checking
 

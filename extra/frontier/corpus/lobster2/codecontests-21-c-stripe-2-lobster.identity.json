@@ -6,7 +6,7 @@
  "language": "lobster",
  "port_of": null,
  "problem_key": "codeforces:21C",
- "revision": 1,
+ "revision": 2,
  "source_ids": [
   "codecontests/21-c-stripe-2"
  ]

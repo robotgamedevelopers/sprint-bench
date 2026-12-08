@@ -1,13 +1,13 @@
 Tier,Language,Card,inky,DeepSeek v4.1 Flash,DeepSeek v4.0 Pro,Haiku 5.5,Sonnet 5.5,Opus 5.5,Luna 6.0,Terra 6.1,Sol 6.2,Hydrogen,Neon,MiniMax M4,Grok,Muse Spark 1.3,Fable 5.2,Astra 6.2,Carbon,Muse Wonder
 Frontier,any,connected-users-pages,,,,,,fail,,,,,pass,,,,fail,pass,pass,
-Frontier,lobster,codecontests-1129-d-isolation-lobster,,,,,,fail,,,,,pass,,,,pass,fail,pass,fail
-Frontier,lobster,codecontests-1216-f-wi-fi-lobster,,,,,,fail,,,,,pass,,,,fail,fail,pass,pass
-Frontier,lobster,codecontests-13-e-holes-lobster,,,,,,pass,,,,,pass,,,,pass,fail,fail,fail
-Frontier,lobster,codecontests-1370-e-binary-subsequence-rotation-lobster,,,,,,fail,,,,,pass,,,,pass,fail,pass,fail
-Frontier,lobster,codecontests-1508-f-optimal-encoding-lobster,,,,,,fail,,,,,pass,,,,pass,fail,pass,pass
-Frontier,lobster,codecontests-21-c-stripe-2-lobster,,,,,,fail,,,,,pass,,,,fail,fail,fail,fail
-Frontier,lobster,codecontests-230-c-shifts-lobster,,,,,,pass,,,,,pass,,,,pass,fail,fail,pass
-Frontier,lobster,codecontests-865-d-buy-low-sell-high-lobster,,,,,,fail,,,,,pass,,,,pass,fail,fail,fail
+Frontier,lobster,codecontests-1129-d-isolation-lobster,,,,,,,,,,,,,,,,,,
+Frontier,lobster,codecontests-1216-f-wi-fi-lobster,,,,,,,,,,,,,,,,,,
+Frontier,lobster,codecontests-13-e-holes-lobster,,,,,,,,,,,,,,,,,,
+Frontier,lobster,codecontests-1370-e-binary-subsequence-rotation-lobster,,,,,,,,,,,,,,,,,,
+Frontier,lobster,codecontests-1508-f-optimal-encoding-lobster,,,,,,,,,,,,,,,,,,
+Frontier,lobster,codecontests-21-c-stripe-2-lobster,,,,,,,,,,,,,,,,,,
+Frontier,lobster,codecontests-230-c-shifts-lobster,,,,,,,,,,,,,,,,,,
+Frontier,lobster,codecontests-865-d-buy-low-sell-high-lobster,,,,,,,,,,,,,,,,,,
 Frontier,moo,codecontests-1515-g-phoenix-and-odometers-moo,,,,,,fail,,,,,pass,,,,fail,fail,fail,fail
 Heavy,cpp,codecontests-1260-d-a-game-with-traps-cpp,,fail,pass,pass,pass,pass,pass,pass,pass,pass,pass,pass,pass,,pass,pass,,pass
 Heavy,csharp,codecontests-1056-h-detect-robots-csharp,,fail,pass,pass,pass,pass,fail,pass,pass,pass,pass,fail,pass,fail,pass,pass,,pass
@@ -91,7 +91,7 @@ Pro,gdscript,codecontests-799-a-carrot-cakes-gdscript,fail,pass,pass,pass,pass,,
 Pro,gdscript,codecontests-988-f-rain-and-umbrellas-gdscript,fail,pass,pass,,pass,,fail,fail,pass,pass,,pass,fail,,,,,
 Pro,gdscript,sprint-math-one-lie-identification-gdscript,fail,pass,pass,pass,pass,,pass,pass,pass,pass,,pass,pass,,,,,
 Pro,go,codecontests-1149-d-abandoning-roads-go,fail,pass,pass,pass,pass,,fail,fail,pass,pass,,pass,pass,pass,,,,
-Pro,go,codecontests-13-e-holes-go,fail,pass,pass,pass,pass,,pass,pass,pass,pass,,pass,pass,,,,,
+Pro,go,codecontests-13-e-holes-go,,,,,,,,,,,,,,,,,,
 Pro,go,codecontests-1313-e-concatenation-with-intersection-go,fail,pass,pass,pass,pass,,fail,fail,pass,pass,,pass,pass,pass,,,,
 Pro,go,codecontests-1371-f-raging-thunder-go,fail,pass,pass,pass,pass,,fail,pass,pass,pass,,pass,pass,pass,,,,
 Pro,go,codecontests-1458-d-flip-and-reverse-go,fail,pass,pass,pass,pass,,pass,pass,pass,pass,,pass,pass,,,,,

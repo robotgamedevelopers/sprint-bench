@@ -6,7 +6,7 @@
  "language": "lobster",
  "port_of": null,
  "problem_key": "codeforces:1370E",
- "revision": 1,
+ "revision": 2,
  "source_ids": [
   "codecontests/1370-e-binary-subsequence-rotation"
  ]

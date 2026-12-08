@@ -3,9 +3,9 @@ family: corpus
 slot: codecontests-1216-f-wi-fi-lobster
 language: lobster2
 corpus_language: lobster
-revision: 1
-base: 0812b698928aef9ed01c9a97fa053b61df3f2f88
-base_files_sha256: 344653ef85af00d039b835185eadbded1b379251d06afdc66812eaaa6bdbdd9a
+revision: 2
+base: 751908ad0185d1675f3dee6a852f5175ea276212
+base_files_sha256: 263a22d7ef871b702ba8cc6f1075a3e9dec13f38cbf065657ab230f32c35ad4c
 cases_sha256: 08a7cfc174dafcae3ed8a6878b5f0420db9e5475d5f8828bc96d4a18476cdd94
 owned: main.lobster
 licence: CC-BY-4.0
@@ -106,6 +106,8 @@ In the fourth example you need to place routers in rooms 5 and 10. Then all room
 ## Interface
 
 Write the whole Lobster program in `main.lobster`. Read the input from standard input. Print the answer to standard output. The judge compares whitespace-separated tokens. Use only the standard library. Edit only the file listed in PATHS.
+
+The starter provides `read_input_line()`. Call it once for each row specified in Input. It joins the runtime’s 999-byte reads into a complete row and removes the line ending. A blank row and a read after EOF both return an empty string.
 
 ## Checking
 

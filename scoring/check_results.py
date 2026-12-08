@@ -70,6 +70,8 @@ def verify(docs):
 
     rulings = docs.parent / 'scoring/first-attempt-rulings.csv'
     by_card = {(tier, card): marks for (tier, _, card), marks in published.items()}
+    from revised_scores import verify as verify_revised
+    verify_revised(docs.parent, by_card)
     with rulings.open(newline='') as stream:
         for row in csv.DictReader(stream):
             actual = by_card[row['tier'], row['card']][row['model']]
