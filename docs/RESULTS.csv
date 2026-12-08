@@ -101,7 +101,7 @@ Pro,rust,codecontests-1307-f-cow-and-vacation-rust,fail,,,,,,fail,,,pass,,fail,p
 Pro,rust,codecontests-1326-f2-wise-men-hard-version-rust,fail,pass,pass,,,,fail,,,pass,,pass,pass,pass,,,,
 Pro,rust,codecontests-1379-f2-chess-strikes-back-hard-version-rust,fail,pass,,,,,fail,,,pass,,pass,pass,,,,,
 Pro,rust,codecontests-1464-f-my-beautiful-madness-rust,fail,pass,fail,,,,fail,,,pass,,fail,pass,,,,,
-Pro,scala,codecontests-1210-g-mateusz-and-escape-room-scala,fail,pass,pass,,,,fail,,,pass,,pass,pass,,,,,
+Pro,scala,codecontests-1210-g-mateusz-and-escape-room-scala,fail,pass,pass,,,,fail,fail,,pass,,pass,pass,,,,,
 Pro,scala,codecontests-1334-g-substring-search-scala,fail,,pass,,,,pass,,,pass,,pass,pass,,,,,
 Pro,scala,codecontests-1455-f-string-and-operations-scala,fail,pass,pass,,,,fail,,,pass,,pass,,,,,,
 Pro,scala,codecontests-1491-h-yuezheng-ling-and-dynamic-tree-scala,fail,pass,pass,,,,pass,,pass,pass,,pass,,,,,,
