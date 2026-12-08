@@ -14,6 +14,13 @@ card.
 Results are identified by panel digest, card, revision and brief SHA-256 (the card file's bytes
 after the front matter). `VOID.tsv` is the same void list in machine-readable form.
 
+## Runtime behavior on three contest ports
+
+Revision 2 of Moo Phoenix and Odometers documents the fixed-point range and call stack.
+Revision 2 of Lobster Adilbek and the Watering System documents sorting behavior with repeated keys.
+Revision 2 of Lobster Paired Payment explains how to emit a complete long answer.
+All previous results on these three cards belong to revision 1.
+
 ## Six Flash competition and function-card corrections
 
 The C, C#, Odin and Zig editions of Second-Price Auction now use the same two-line input layout in public and private cases. All bid values, answers and ordered cases are preserved. The C, C# and Odin editions advance to revision 2, and Zig advances to revision 3.

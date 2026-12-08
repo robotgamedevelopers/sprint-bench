@@ -3,7 +3,7 @@ family: corpus
 slot: codecontests-1238-g-adilbek-and-the-watering-system-lobster
 language: lobster2
 corpus_language: lobster
-revision: 1
+revision: 2
 base: 5117b1c35e02c48b0699b9bc76e5aca65834234f
 base_files_sha256: 47f6a1cf34f5320cd8a50cde5ca23daec797cb277ee46315368ac23929abf348
 cases_sha256: 5ec4aa8f7be5e791ddd896e9e92530d40c827aa3dd9cd5076a9184de9ee0c66f
@@ -79,6 +79,8 @@ Output
 ## Interface
 
 Write the whole Lobster program in `main.lobster`. Read the input from standard input. Print the answer to standard output. The judge compares whitespace-separated tokens. Use only the standard library. Edit only the file listed in PATHS.
+
+Arrival times may repeat. The Lobster v2026.8 standard library’s `qsort` and `qsort_in_place` use recursive partitioning and offer no worst-case bound on stack depth below the number of items. If you sort a large collection, an iterative merge sort gives O(n log n) worst-case work with bounded call-stack use. You may implement it in `main.lobster`.
 
 ## Checking
 

@@ -3,7 +3,7 @@ family: corpus
 slot: codecontests-1486-e-paired-payment-lobster
 language: lobster2
 corpus_language: lobster
-revision: 1
+revision: 2
 base: 33af66655a0cd68c6828a57b928a512ac4b139c4
 base_files_sha256: c5bbc73e39ef4f84b18e3533062aa7b0a5058578c226227a21ae3d07149fbcce
 cases_sha256: 1cc80ad9c49320bbb4f9e4e0d5e7d03b2d37aab605b904c6351ac3d18c7d91b7
@@ -77,6 +77,8 @@ In the second example the path from 1 to 3 goes through 2, so the resulting paym
 ## Interface
 
 Write the whole Lobster program in `main.lobster`. Read the input from standard input. Print the answer to standard output. The judge compares whitespace-separated tokens. Use only the standard library. Edit only the file listed in PATHS.
+
+Lobster v2026.8 limits a single printed string to 100,000 bytes by default. The answer at the published input bound may be longer. To print a complete answer string `line`, call `set_print_length(line.length + 1)` before `print(line)`. You may also print smaller groups separated by whitespace.
 
 ## Checking
 

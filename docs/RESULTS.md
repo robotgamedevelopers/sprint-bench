@@ -43,31 +43,31 @@ Scores in these tables use the currently offered revisions. [Historical results 
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
-| DeepSeek v4.0 Pro | 20 | 0 | 5 |
-| Neon | 15 | 0 | 10 |
-| Fable 5.2 | 12 | 0 | 13 |
-| Hydrogen | 12 | 0 | 13 |
-| MiniMax M4 | 12 | 6 | 7 |
-| Opus 5.5 | 12 | 0 | 13 |
-| DeepSeek v4.1 Flash | 11 | 13 | 1 |
-| Sonnet 5.5 | 11 | 1 | 13 |
-| Astra 6.2 | 10 | 2 | 13 |
-| Muse Wonder | 10 | 1 | 14 |
-| Grok | 9 | 3 | 13 |
-| Haiku 5.5 | 9 | 3 | 13 |
-| Sol 6.2 | 9 | 3 | 13 |
-| Terra 6.1 | 4 | 8 | 13 |
-| Luna 6.0 | 1 | 11 | 13 |
+| DeepSeek v4.0 Pro | 18 | 0 | 7 |
+| Neon | 13 | 0 | 12 |
+| DeepSeek v4.1 Flash | 11 | 11 | 3 |
+| MiniMax M4 | 11 | 5 | 9 |
+| Astra 6.2 | 10 | 0 | 15 |
+| Fable 5.2 | 10 | 0 | 15 |
+| Hydrogen | 10 | 0 | 15 |
+| Opus 5.5 | 10 | 0 | 15 |
+| Sonnet 5.5 | 10 | 0 | 15 |
+| Grok | 8 | 2 | 15 |
+| Haiku 5.5 | 8 | 2 | 15 |
+| Muse Wonder | 8 | 1 | 16 |
+| Sol 6.2 | 8 | 2 | 15 |
+| Terra 6.1 | 4 | 6 | 15 |
+| Luna 6.0 | 1 | 9 | 15 |
 | Muse Spark 1.3 | 0 | 1 | 24 |
 
 ## Frontier
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
-| Neon | 9 | 0 | 1 |
-| Astra 6.2 | 8 | 1 | 1 |
-| Carbon | 8 | 1 | 1 |
-| Fable 5.2 | 0 | 1 | 9 |
+| Astra 6.2 | 8 | 0 | 2 |
+| Carbon | 8 | 0 | 2 |
+| Neon | 8 | 0 | 2 |
+| Fable 5.2 | 0 | 0 | 10 |
 | Hydrogen | 0 | 0 | 10 |
-| Muse Wonder | 0 | 1 | 9 |
-| Opus 5.5 | 0 | 1 | 9 |
+| Muse Wonder | 0 | 0 | 10 |
+| Opus 5.5 | 0 | 0 | 10 |
