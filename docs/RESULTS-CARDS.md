@@ -350,7 +350,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | c | codenet-p00753-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | c | codenet-p00754-c | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
 | c | codenet-p00836-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| c | codenet-p01093-c | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| c | codenet-p01093-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | c | codenet-p01094-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | c | codenet-p01101-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | c | codenet-p01109-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
@@ -674,7 +674,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | java | codecontests-131-a-caps-lock-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | java | codecontests-1328-a-divisibility-problem-java | ✅ |  | ✅ | ✅ |  | ❌ | ✅ | ✅ |  |
 | java | codecontests-1353-d-constructing-the-array-java | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ |  |
-| java | codecontests-1389-c-good-string-java | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| java | codecontests-1389-c-good-string-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | java | codecontests-1525-a-potion-making-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | java | codecontests-1527-c-sequence-pair-weight-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | java | codecontests-17-b-hierarchy-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
@@ -757,7 +757,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | js | ex-majority-element-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | js | ex-rate-limiter-js | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
 | js | humaneval-101-js | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
-| js | humaneval-120-js | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ |  |
+| js | humaneval-120-js | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
 | js | humaneval-126-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | js | humaneval-128-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | js | humaneval-14-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
@@ -934,7 +934,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | moo | codecontests-1047-b-cover-points-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | moo | codecontests-1081-a-definite-game-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | moo | codecontests-1091-a-new-year-and-the-christmas-ornament-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
-| moo | codecontests-1107-b-digital-root-moo | ✅ |  | ✅ | ✅ |  |  |  | ✅ |  |
+| moo | codecontests-1107-b-digital-root-moo | ✅ |  | ✅ | ✅ |  | ❌ |  | ✅ |  |
 | moo | codecontests-1114-a-got-any-grapes-moo | ✅ |  | ✅ | ✅ |  | ❌ |  | ✅ |  |
 | moo | codecontests-112-a-petya-and-strings-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | moo | codecontests-1131-a-sea-battle-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
@@ -998,7 +998,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | odin | codecontests-158-a-next-round-odin | ✅ |  | ✅ | ❌ |  |  |  | ✅ |  |
 | odin | codecontests-1604-a-era-odin | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | odin | codecontests-1619-b-squares-and-cubes-odin | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ |  |
-| odin | codecontests-168-a-wizards-and-demonstration-odin | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ |  |
+| odin | codecontests-168-a-wizards-and-demonstration-odin | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |  | ✅ |  |
 | odin | codecontests-381-a-sereja-and-dima-odin | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ |  |
 | odin | codecontests-386-a-second-price-auction-odin | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ |  |
 | odin | codecontests-4-a-watermelon-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
@@ -1177,7 +1177,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | scala | humaneval-82-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | scala | humaneval-99-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | scala | mbpp-118-scala | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
-| scala | mbpp-139-scala | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| scala | mbpp-139-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | scala | mbpp-251-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | scala | mbpp-259-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | scala | mbpp-292-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
@@ -1264,11 +1264,11 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | starlark | mbpp-616-starlark | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |
 | starlark | mbpp-644-starlark | ✅ |  | ✅ | ✅ |  |  |  | ✅ |  |
 | starlark | mbpp-71-starlark | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
-| starlark | mbpp-732-starlark | ✅ |  | ✅ | ❌ |  |  |  | ✅ |  |
+| starlark | mbpp-732-starlark | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ |  |
 | starlark | mbpp-99-starlark | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | starlark | starlark-nexus-server-wall | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | zig | codecontests-1047-b-cover-points-zig | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ |  |
-| zig | codecontests-1054-a-elevator-or-stairs-zig | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ |  |
+| zig | codecontests-1054-a-elevator-or-stairs-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  |
 | zig | codecontests-1091-a-new-year-and-the-christmas-ornament-zig | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ |  |
 | zig | codecontests-1114-a-got-any-grapes-zig | ✅ |  | ✅ | ❌ |  |  |  | ✅ |  |
 | zig | codecontests-112-a-petya-and-strings-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
