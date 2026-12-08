@@ -40,9 +40,9 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | lobster | codecontests-1392-i-kevin-and-grid-lobster |  |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |  |  |
 | lobster | codecontests-1423-l-light-switches-lobster |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | lobster | codecontests-1453-f-even-harder-lobster |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| lobster | codecontests-1470-e-strange-permutation-lobster |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| lobster | codecontests-1470-e-strange-permutation-lobster |  |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |  |  |
 | lobster | codecontests-1486-e-paired-payment-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ❌ | ✅ | ❌ | ❌ | ✅ |
-| lobster | codecontests-183-c-cyclic-coloring-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
+| lobster | codecontests-183-c-cyclic-coloring-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
 | lobster | codecontests-223-e-planar-graph-lobster |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | lobster | codecontests-29-d-ant-on-the-tree-lobster |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | lobster | codecontests-594-e-cutting-the-line-lobster |  |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |  |  |

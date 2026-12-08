@@ -22,9 +22,9 @@ Heavy,lobster,codecontests-1307-f-cow-and-vacation-lobster,,,,,,,,,,,,,,,,,,
 Heavy,lobster,codecontests-1392-i-kevin-and-grid-lobster,,,,,,,,,,,pass,,,,,,,
 Heavy,lobster,codecontests-1423-l-light-switches-lobster,,,,,,,,,,,,,,,,,,
 Heavy,lobster,codecontests-1453-f-even-harder-lobster,,,,,,,,,,,,,,,,,,
-Heavy,lobster,codecontests-1470-e-strange-permutation-lobster,,,,,,,,,,,,,,,,,,
+Heavy,lobster,codecontests-1470-e-strange-permutation-lobster,,,,,,,,,,,pass,,,,,,,
 Heavy,lobster,codecontests-1486-e-paired-payment-lobster,,fail,pass,fail,fail,pass,fail,fail,pass,pass,pass,fail,pass,,pass,fail,,pass
-Heavy,lobster,codecontests-183-c-cyclic-coloring-lobster,,fail,pass,pass,pass,pass,fail,fail,fail,pass,pass,,pass,,pass,pass,,pass
+Heavy,lobster,codecontests-183-c-cyclic-coloring-lobster,,fail,pass,pass,pass,pass,fail,fail,fail,pass,pass,pass,pass,,pass,pass,,pass
 Heavy,lobster,codecontests-223-e-planar-graph-lobster,,,,,,,,,,,,,,,,,,
 Heavy,lobster,codecontests-29-d-ant-on-the-tree-lobster,,,,,,,,,,,,,,,,,,
 Heavy,lobster,codecontests-594-e-cutting-the-line-lobster,,,,,,,,,,,pass,,,,,,,

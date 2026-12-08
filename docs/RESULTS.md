@@ -43,7 +43,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
-| Neon | 14 | 0 | 11 |
+| Neon | 15 | 0 | 10 |
 | DeepSeek v4.0 Pro | 12 | 0 | 13 |
 | Fable 5.2 | 12 | 0 | 13 |
 | Hydrogen | 12 | 0 | 13 |
@@ -54,7 +54,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | Grok | 9 | 3 | 13 |
 | Haiku 5.5 | 9 | 3 | 13 |
 | Sol 6.2 | 9 | 3 | 13 |
-| MiniMax M4 | 4 | 5 | 16 |
+| MiniMax M4 | 5 | 5 | 15 |
 | Terra 6.1 | 4 | 8 | 13 |
 | Luna 6.0 | 1 | 11 | 13 |
 | DeepSeek v4.1 Flash | 0 | 12 | 13 |
