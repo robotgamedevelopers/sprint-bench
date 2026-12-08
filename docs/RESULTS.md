@@ -26,12 +26,12 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Hydrogen | 182 | 0 | 68 |
 | Terra 6.1 | 155 | 95 | 0 |
 | Sonnet 5.5 | 98 | 1 | 151 |
+| Sol 6.2 | 97 | 0 | 153 |
 | Haiku 5.5 | 94 | 1 | 155 |
-| Sol 6.2 | 94 | 0 | 156 |
 | MiniMax M4 | 91 | 9 | 150 |
 | Grok | 90 | 2 | 158 |
 | DeepSeek v4.0 Pro | 86 | 6 | 158 |
-| Luna 6.0 | 81 | 99 | 70 |
+| Luna 6.0 | 86 | 102 | 62 |
 | Muse Spark 1.3 | 25 | 1 | 224 |
 | inky | 0 | 250 | 0 |
 
@@ -46,7 +46,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Fable 5.2 | 12 | 1 | 12 |
 | Opus 5.5 | 12 | 1 | 12 |
 | Sonnet 5.5 | 12 | 1 | 12 |
-| Sol 6.2 | 10 | 12 | 3 |
+| Sol 6.2 | 10 | 13 | 2 |
 | Haiku 5.5 | 9 | 3 | 13 |
 | MiniMax M4 | 9 | 4 | 12 |
 | Grok | 8 | 2 | 15 |

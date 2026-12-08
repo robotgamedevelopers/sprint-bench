@@ -42,7 +42,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lobster | codecontests-183-c-cyclic-coloring-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ |  |  |  |  |  | ✅ |  |  |  |  |
 | lobster | codecontests-223-e-planar-graph-lobster | ❌ | ✅ |  | ❌ | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
 | lobster | codecontests-29-d-ant-on-the-tree-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ |  |  |  |  |  | ❌ |  |  |  |  |
-| lobster | codecontests-594-e-cutting-the-line-lobster | ❌ | ✅ |  | ❌ | ❌ |  |  |  |  |  |  | ❌ |  |  |  |  |
+| lobster | codecontests-594-e-cutting-the-line-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ |  |  |  |  |  | ❌ |  |  |  |  |
 | lua | codecontests-1081-h-palindromic-magic-lua | ❌ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ | ❌ |  |  | ✅ |  |  | ✅ | ✅ |
 | moo | codecontests-1056-h-detect-robots-moo | ❌ | ✅ |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  |  |  |  |
 | odin | codecontests-230-c-shifts-odin | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
@@ -179,7 +179,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lobster | codecontests-1010-e-store-lobster | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
 | lobster | codecontests-1019-e-raining-season-lobster | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ |  |  | ✅ | ✅ |
 | lobster | codecontests-1182-f-maximum-sine-lobster | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  |
-| lobster | codecontests-1279-f-new-year-and-handle-change-lobster | ❌ | ✅ |  |  |  | ❌ | ✅ | ✅ |  |  |  |  |
+| lobster | codecontests-1279-f-new-year-and-handle-change-lobster | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  |
 | lobster | codecontests-1366-f-jog-around-the-graph-lobster | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
 | lobster | codecontests-1389-c-good-string-lobster | ❌ | ✅ |  |  | ❌ | ❌ | ✅ |  |  |  |  |  |
 | lobster | codecontests-1433-g-reducing-delivery-cost-lobster | ❌ | ✅ |  |  | ❌ | ❌ | ✅ |  |  |  |  |  |
@@ -203,31 +203,31 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lua | codecontests-1455-f-string-and-operations-lua | ❌ | ✅ |  |  | ❌ | ✅ | ✅ | ✅ |  |  |  |  |
 | lua | codecontests-1458-d-flip-and-reverse-lua | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | lua | codecontests-1515-g-phoenix-and-odometers-lua | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
-| lua | codecontests-1525-b-permutation-sort-lua | ❌ | ✅ |  |  |  | ✅ | ✅ |  |  |  |  |  |
-| lua | codecontests-1566-g-four-vertices-lua | ❌ | ✅ |  |  |  | ❌ | ✅ | ✅ |  |  |  |  |
+| lua | codecontests-1525-b-permutation-sort-lua | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
+| lua | codecontests-1566-g-four-vertices-lua | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  |
 | lua | codecontests-230-c-shifts-lua | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ❌ | ✅ |
 | moo | codecontests-1023-g-pisces-moo | ❌ | ✅ |  |  |  | ❌ |  | ✅ |  |  |  |  |
 | moo | codecontests-1037-g-a-game-on-strings-moo | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ |  |
 | moo | codecontests-1081-h-palindromic-magic-moo | ❌ |  | ❌ |  | ❌ | ❌ |  | ✅ | ✅ |  | ❌ |  |
-| moo | codecontests-1108-f-mst-unification-moo | ❌ | ✅ |  |  |  | ✅ | ✅ |  |  | ✅ |  |  |
+| moo | codecontests-1108-f-mst-unification-moo | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  | ✅ |  |  |
 | moo | codecontests-1182-f-maximum-sine-moo | ❌ |  | ✅ | ✅ | ❌ | ✅ |  | ✅ | ❌ |  | ✅ | ✅ |
 | moo | codecontests-1216-f-wi-fi-moo | ❌ | ✅ |  |  |  | ✅ | ✅ |  |  |  |  |  |
-| moo | codecontests-1445-b-elimination-moo | ❌ | ✅ |  |  |  | ✅ | ✅ |  |  |  |  |  |
-| moo | codecontests-145-a-lucky-conversion-moo | ❌ | ✅ |  |  |  | ✅ | ✅ |  |  |  |  |  |
+| moo | codecontests-1445-b-elimination-moo | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
+| moo | codecontests-145-a-lucky-conversion-moo | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
 | moo | codecontests-1453-f-even-harder-moo | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | moo | codecontests-1508-f-optimal-encoding-moo | ❌ | ✅ |  |  |  | ❌ |  | ✅ |  |  |  |  |
 | moo | codecontests-1519-f-chests-and-keys-moo | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
 | moo | codecontests-235-c-cyclical-quest-moo | ❌ | ✅ |  |  |  | ✅ | ✅ |  |  |  |  |  |
 | moo | codecontests-478-c-table-decorations-moo | ❌ | ✅ |  |  |  | ✅ | ✅ |  |  |  |  |  |
 | moo | codecontests-50-b-choosing-symbol-pairs-moo | ❌ | ✅ |  |  |  | ✅ | ✅ |  |  |  |  |  |
-| moo | codecontests-789-a-anastasia-and-pebbles-moo | ❌ | ✅ |  |  |  | ✅ | ✅ |  |  |  |  |  |
-| moo | codecontests-911-c-three-garlands-moo | ❌ | ✅ |  |  |  | ✅ | ✅ |  |  |  |  |  |
+| moo | codecontests-789-a-anastasia-and-pebbles-moo | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
+| moo | codecontests-911-c-three-garlands-moo | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  |  |  |  |  |
 | odin | codecontests-1054-h-epic-convolution-odin | ❌ | ✅ |  |  |  | ❌ |  | ✅ |  |  |  |  |
 | odin | codecontests-1056-h-detect-robots-odin | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1221-g-graph-and-numbers-odin | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1238-g-adilbek-and-the-watering-system-odin | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
 | odin | codecontests-1313-e-concatenation-with-intersection-odin | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
-| odin | codecontests-1335-a-candies-and-two-sisters-odin | ❌ | ✅ |  |  |  | ❌ |  |  |  |  |  |  |
+| odin | codecontests-1335-a-candies-and-two-sisters-odin | ❌ | ✅ |  |  |  | ❌ | ✅ |  |  |  |  |  |
 | odin | codecontests-1392-i-kevin-and-grid-odin | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1470-e-strange-permutation-odin | ❌ | ✅ |  |  |  | ❌ |  | ✅ |  |  |  |  |
 | odin | codecontests-1517-g-starry-night-camping-odin | ❌ | ✅ |  |  |  | ❌ |  | ✅ |  |  |  |  |
@@ -237,8 +237,8 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | odin | codecontests-1608-e-the-cells-on-the-paper-odin | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
 | odin | codecontests-191-d-metro-scheme-odin | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
 | odin | codecontests-407-d-largest-submatrix-3-odin | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
-| python | codecontests-1029-e-tree-with-small-distances-python | ❌ | ✅ |  |  |  | ❌ |  | ✅ |  |  |  |  |
-| python | codecontests-1181-d-irrigation-python | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
+| python | codecontests-1029-e-tree-with-small-distances-python | ❌ | ✅ |  |  |  | ❌ | ✅ | ✅ |  |  |  |  |
+| python | codecontests-1181-d-irrigation-python | ❌ | ✅ |  |  |  | ✅ | ✅ | ✅ |  |  |  |  |
 | python | codecontests-1327-f-and-segments-python | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
 | python | codecontests-1420-c2-pok-mon-army-hard-version-python | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
 | python | codecontests-1428-e-carrots-for-rabbits-python | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
