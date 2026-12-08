@@ -678,7 +678,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | java | codecontests-1525-a-potion-making-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | java | codecontests-1527-c-sequence-pair-weight-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | java | codecontests-17-b-hierarchy-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| java | codecontests-172-d-calendar-reform-java | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| java | codecontests-172-d-calendar-reform-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | java | codecontests-175-c-geometry-horse-java | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
 | java | codecontests-21-c-stripe-2-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | java | codecontests-244-b-undoubtedly-lucky-numbers-java | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
@@ -749,7 +749,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | js | codenet-p01093-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | js | codenet-p01094-js | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
 | js | codenet-p01101-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| js | codenet-p01109-js | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| js | codenet-p01109-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | js | codenet-p01880-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | js | codenet-p02004-js | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ |  |
 | js | codenet-p02260-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
