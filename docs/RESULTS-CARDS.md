@@ -275,7 +275,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | starlark | codecontests-1552-f-telepanting-starlark | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
 | starlark | codecontests-1575-l-longest-array-deconstruction-starlark | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | codecontests-204-d-little-elephant-and-retro-strings-starlark | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
-| starlark | codecontests-23-b-party-starlark | ❌ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  |
+| starlark | codecontests-23-b-party-starlark | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  |
 | starlark | codecontests-317-d-game-with-powers-starlark | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
 | starlark | codecontests-712-d-memory-and-scores-starlark | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
 | starlark | codecontests-813-d-two-melodies-starlark | ❌ | ✅ |  | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
