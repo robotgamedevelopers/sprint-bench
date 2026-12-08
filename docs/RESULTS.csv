@@ -402,7 +402,7 @@ Flash,cpp,codecontests-401-a-vanya-and-cards-cpp,pass,pass,,pass,pass,,pass,pass
 Flash,cpp,codecontests-43-a-football-cpp,pass,pass,,pass,pass,,pass,pass,,pass,,,pass,,,,,
 Flash,cpp,codecontests-443-a-anton-and-letters-cpp,pass,pass,,pass,pass,,pass,pass,,pass,,,,,,,,
 Flash,cpp,codecontests-45-e-director-cpp,pass,pass,,pass,pass,,pass,pass,,pass,,,pass,,,,,
-Flash,cpp,codecontests-451-d-count-good-substrings-cpp,pass,,,pass,pass,,fail,pass,,pass,,,pass,,,,,
+Flash,cpp,codecontests-451-d-count-good-substrings-cpp,pass,pass,,pass,pass,,fail,pass,,pass,,,pass,,,,,
 Flash,cpp,codecontests-465-a-inc-arg-cpp,pass,pass,,pass,pass,,pass,pass,,pass,,,fail,,,,,
 Flash,cpp,codecontests-474-c-captain-marmot-cpp,pass,pass,,pass,pass,,pass,pass,,pass,,,pass,,,,,
 Flash,cpp,codecontests-476-a-dreamoon-and-stairs-cpp,pass,pass,,pass,pass,,pass,pass,,pass,,,fail,,,,,

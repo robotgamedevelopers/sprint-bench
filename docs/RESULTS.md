@@ -12,8 +12,8 @@ Each score uses the first attempt on that card. A completed attempt without a so
 |---|---:|---:|---:|
 | Hydrogen | 1000 | 0 | 0 |
 | inky | 1000 | 0 | 0 |
+| DeepSeek v4.1 Flash | 997 | 3 | 0 |
 | Sonnet 5.5 | 997 | 3 | 0 |
-| DeepSeek v4.1 Flash | 996 | 3 | 1 |
 | Haiku 5.5 | 996 | 4 | 0 |
 | Terra 6.1 | 899 | 101 | 0 |
 | Grok | 891 | 85 | 24 |
