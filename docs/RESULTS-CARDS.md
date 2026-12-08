@@ -351,7 +351,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | c | codenet-p00754-c | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
 | c | codenet-p00836-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | c | codenet-p01093-c | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
-| c | codenet-p01094-c | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| c | codenet-p01094-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | c | codenet-p01101-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | c | codenet-p01109-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | c | codenet-p01880-c | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ |  |
@@ -737,7 +737,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | js | codenet-p00018-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | js | codenet-p00378-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | js | codenet-p00387-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| js | codenet-p00590-js | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ |  |
+| js | codenet-p00590-js | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
 | js | codenet-p00591-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | js | codenet-p00603-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | js | codenet-p00637-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
@@ -860,7 +860,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lobster | codecontests-1114-a-got-any-grapes-lobster | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ |  |
 | lobster | codecontests-112-a-petya-and-strings-lobster | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
 | lobster | codecontests-1167-a-telephone-number-lobster | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ |  |
-| lobster | codecontests-1271-a-suits-lobster | ✅ |  | ✅ | ❌ |  |  |  | ✅ |  |
+| lobster | codecontests-1271-a-suits-lobster | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ |  |
 | lobster | codecontests-1328-a-divisibility-problem-lobster | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
 | lobster | codecontests-1445-b-elimination-lobster | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ❌ |  |
 | lobster | codecontests-145-a-lucky-conversion-lobster | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
@@ -873,7 +873,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lobster | codecontests-50-a-domino-piling-lobster | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | lobster | codecontests-50-b-choosing-symbol-pairs-lobster | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
 | lobster | codecontests-92-a-chips-lobster | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ |  |
-| lobster | codecontests-931-a-friends-meeting-lobster | ✅ |  | ✅ | ❌ |  |  |  | ✅ |  |
+| lobster | codecontests-931-a-friends-meeting-lobster | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ |  |
 | lobster | codecontests-984-a-game-lobster | ✅ |  | ✅ | ❌ |  |  |  | ✅ |  |
 | lobster | mbpp-572-lobster | ✅ |  | ✅ | ✅ |  |  |  | ✅ |  |
 | lua | codecontests-1047-b-cover-points-lua | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
@@ -882,7 +882,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lua | codecontests-1114-a-got-any-grapes-lua | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  |
 | lua | codecontests-112-a-petya-and-strings-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | lua | codecontests-1167-a-telephone-number-lua | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
-| lua | codecontests-1236-a-stones-lua | ✅ |  | ✅ | ❌ |  |  |  | ✅ |  |
+| lua | codecontests-1236-a-stones-lua | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ |  |
 | lua | codecontests-1263-e-editor-lua | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | lua | codecontests-1271-a-suits-lua | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | lua | codecontests-1300-a-non-zero-lua | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
@@ -903,7 +903,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lua | codecontests-21-c-stripe-2-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | lua | codecontests-381-a-sereja-and-dima-lua | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | lua | codecontests-386-a-second-price-auction-lua | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  |
-| lua | codecontests-401-a-vanya-and-cards-lua | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| lua | codecontests-401-a-vanya-and-cards-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | lua | codecontests-432-a-choosing-teams-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | lua | codecontests-463-b-caisa-and-pylons-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | lua | codecontests-471-a-muh-and-sticks-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
@@ -1027,7 +1027,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | python | codecontests-1433-g-reducing-delivery-cost-python | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  |
 | python | codecontests-1455-e-four-points-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | python | codecontests-1458-a-row-gcd-python | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
-| python | codecontests-1527-c-sequence-pair-weight-python | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| python | codecontests-1527-c-sequence-pair-weight-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | python | codecontests-1538-f-interesting-function-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | python | codecontests-216-b-forming-teams-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | python | codecontests-264-b-good-sequences-python | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
@@ -1046,7 +1046,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | python | humaneval-126 | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
 | python | humaneval-128-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | python | humaneval-132-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| python | humaneval-140-python | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| python | humaneval-140-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | python | humaneval-158-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | python | humaneval-162 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | python | humaneval-18-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
@@ -1074,7 +1074,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | python | mbpp-557-python | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | python | mbpp-586-python | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | python | mbpp-606 | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
-| python | mbpp-614-python | ✅ |  | ✅ | ✅ |  |  |  | ✅ |  |
+| python | mbpp-614-python | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | python | mbpp-616-python | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | python | mbpp-623-python | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | python | mbpp-630-python | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
