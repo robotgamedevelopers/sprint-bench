@@ -66,7 +66,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | c | codecontests-865-d-buy-low-sell-high-c | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | c | ex-knapsack-c | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | c | sprint-math-cyclic-spectrum-identifiability-c | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| c | sprint-original-coupled-lift-c | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ❌ |  |  | ✅ |
+| c | sprint-original-coupled-lift-c | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ❌ |  | ✅ | ✅ |
 | cpp | bapc-2018-hamster-cpp | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
 | cpp | bapc-2023-examstudyplanning-cpp | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | cpp | bapc-2023-lockingdoors-cpp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -101,7 +101,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | gdscript | codecontests-1119-f-niyaz-and-small-degrees-gdscript | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  |  | ✅ |
 | gdscript | codecontests-1131-a-sea-battle-gdscript | ❌ | ✅ |  | ✅ | ✅ | ❌ | ✅ |  | ❌ |  | ✅ | ✅ |
 | gdscript | codecontests-1172-e-nauuo-and-odt-gdscript | ❌ |  | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ❌ |  |
-| gdscript | codecontests-1525-a-potion-making-gdscript | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
+| gdscript | codecontests-1525-a-potion-making-gdscript | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | gdscript | codecontests-1562-a-the-miracle-and-the-sleeper-gdscript | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ❌ |  | ✅ | ✅ |
 | gdscript | codecontests-21-c-stripe-2-gdscript | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ |  | ❌ |  | ✅ | ✅ |
 | gdscript | codecontests-474-d-flowers-gdscript | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
@@ -120,8 +120,8 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | go | codecontests-578-d-lcs-again-go | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |  | ✅ |
 | go | codecontests-675-c-money-transfers-go | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | go | codecontests-988-f-rain-and-umbrellas-go | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| go | sprint-math-matching-barrier-go | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |  | ✅ |
-| go | stella-bottleneck-shipment-go | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
+| go | sprint-math-matching-barrier-go | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| go | stella-bottleneck-shipment-go | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | goose | codecontests-1129-d-isolation-goose | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | goose | codecontests-1137-e-train-car-selection-goose | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | goose | codecontests-1197-f-coloring-game-goose | ❌ |  | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -129,16 +129,16 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | goose | codecontests-1515-g-phoenix-and-odometers-goose | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | goose | codecontests-1562-a-the-miracle-and-the-sleeper-goose | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | goose | codecontests-230-c-shifts-goose | ❌ | ✅ |  | ✅ | ✅ | ❌ | ✅ |  | ✅ |  | ✅ | ✅ |
-| goose | codecontests-448-d-multiplication-table-goose | ❌ | ✅ |  | ✅ | ✅ | ❌ | ✅ |  | ✅ |  |  | ✅ |
-| goose | codecontests-617-a-elephant-goose | ❌ | ✅ |  | ✅ | ✅ | ❌ | ✅ |  | ✅ |  |  | ✅ |
+| goose | codecontests-448-d-multiplication-table-goose | ❌ | ✅ |  | ✅ | ✅ | ❌ | ✅ |  | ✅ |  | ✅ | ✅ |
+| goose | codecontests-617-a-elephant-goose | ❌ | ✅ |  | ✅ | ✅ | ❌ | ✅ |  | ✅ |  | ✅ | ✅ |
 | goose | humaneval-108-goose | ❌ | ✅ |  | ✅ | ✅ | ❌ | ✅ |  | ✅ |  |  | ✅ |
-| goose | humaneval-134-goose | ❌ | ✅ |  | ✅ | ✅ | ❌ | ✅ |  | ✅ |  |  | ✅ |
+| goose | humaneval-134-goose | ❌ | ✅ |  | ✅ | ✅ | ❌ | ✅ |  | ✅ |  | ✅ | ✅ |
 | goose | humaneval-157-goose | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
 | goose | mbpp-572-goose | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | goose | mbpp-99-goose | ❌ | ✅ |  | ✅ | ✅ | ❌ | ✅ |  | ✅ |  |  | ✅ |
-| java | codecontests-1165-e-two-arrays-and-sum-of-functions-java | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
+| java | codecontests-1165-e-two-arrays-and-sum-of-functions-java | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | java | codecontests-1234-e-special-permutations-java | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  |  | ✅ |
-| java | codecontests-1462-e1-close-tuples-easy-version-java | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
+| java | codecontests-1462-e1-close-tuples-easy-version-java | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | java | codecontests-1512-f-education-java | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | java | codecontests-1550-c-manhattan-subarrays-java | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | java | codecontests-1619-d-new-year-s-problem-java | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
@@ -1277,19 +1277,19 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | starlark | mbpp-732-starlark | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-99-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | starlark | starlark-nexus-server-wall | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| zig | codecontests-1047-b-cover-points-zig | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
+| zig | codecontests-1047-b-cover-points-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
 | zig | codecontests-1054-a-elevator-or-stairs-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ |
 | zig | codecontests-1091-a-new-year-and-the-christmas-ornament-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |  | ✅ | ❌ |
-| zig | codecontests-1114-a-got-any-grapes-zig | ✅ |  | ✅ | ❌ |  | ❌ |  | ✅ | ❌ |
+| zig | codecontests-1114-a-got-any-grapes-zig | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ✅ | ❌ |
 | zig | codecontests-112-a-petya-and-strings-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
 | zig | codecontests-1131-a-sea-battle-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
 | zig | codecontests-1167-a-telephone-number-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
-| zig | codecontests-1236-a-stones-zig | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
+| zig | codecontests-1236-a-stones-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
 | zig | codecontests-1271-a-suits-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| zig | codecontests-1300-a-non-zero-zig | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
+| zig | codecontests-1300-a-non-zero-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
 | zig | codecontests-1445-b-elimination-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
-| zig | codecontests-1475-a-odd-divisor-zig | ✅ |  | ✅ | ❌ |  | ❌ |  | ✅ | ❌ |
-| zig | codecontests-158-a-next-round-zig | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
+| zig | codecontests-1475-a-odd-divisor-zig | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ✅ | ❌ |
+| zig | codecontests-158-a-next-round-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
 | zig | codecontests-1619-b-squares-and-cubes-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
 | zig | codecontests-168-a-wizards-and-demonstration-zig | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
 | zig | codecontests-381-a-sereja-and-dima-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
@@ -1297,7 +1297,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | zig | codecontests-4-a-watermelon-zig | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ❌ |
 | zig | codecontests-448-d-multiplication-table-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
 | zig | codecontests-465-a-inc-arg-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
-| zig | codecontests-471-a-muh-and-sticks-zig | ✅ |  | ✅ | ❌ |  | ❌ |  | ✅ | ❌ |
+| zig | codecontests-471-a-muh-and-sticks-zig | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ✅ | ❌ |
 | zig | codecontests-476-a-dreamoon-and-stairs-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
 | zig | codecontests-479-a-expression-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
 | zig | codecontests-50-a-domino-piling-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
