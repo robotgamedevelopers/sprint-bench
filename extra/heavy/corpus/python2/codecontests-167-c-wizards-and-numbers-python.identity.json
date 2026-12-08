@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:167C",
+ "language": "python",
+ "revision": 1,
+ "aliases": [
+  "codecontests:167-c-wizards-and-numbers"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/167-c-wizards-and-numbers"
+ ]
+}
