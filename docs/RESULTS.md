@@ -32,7 +32,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Terra 6.1 | 13 | 3 | 84 |
 | Sol 6.2 | 2 | 0 | 98 |
 | Haiku | 0 | 0 | 100 |
-| inky | 0 | 98 | 2 |
+| inky | 0 | 100 | 0 |
 | Sonnet | 0 | 0 | 100 |
 
 ## Heavy

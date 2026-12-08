@@ -50,7 +50,7 @@ No Frontier cards have been selected yet.
 | cpp | bapc-2018-hamster-cpp | ❌ | ✅ | ✅ |  | ❌ |  |  | ✅ | ✅ |  | ✅ |  |
 | cpp | bapc-2023-examstudyplanning-cpp | ❌ | ✅ | ✅ |  | ❌ |  |  | ✅ | ✅ |  | ✅ |  |
 | cpp | bapc-2023-lockingdoors-cpp | ❌ | ✅ | ✅ |  | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |
-| cpp | bapc-2025-accidentalarithmetic-cpp |  | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |
+| cpp | bapc-2025-accidentalarithmetic-cpp | ❌ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |
 | cpp | codecontests-1136-d-nastya-is-buying-lunch-cpp | ❌ | ✅ | ✅ |  | ❌ |  |  | ✅ | ✅ |  | ✅ |  |
 | cpp | codecontests-1237-d-balanced-playlist-cpp | ❌ | ✅ | ✅ |  | ✅ |  |  | ✅ | ✅ |  | ✅ |  |
 | csharp | codecontests-1036-g-sources-and-sinks-csharp | ❌ | ✅ | ✅ |  | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |
@@ -134,7 +134,7 @@ No Frontier cards have been selected yet.
 | starlark | codecontests-1538-f-interesting-function-starlark | ❌ | ✅ |  |  | ✅ |  |  | ✅ | ✅ |  | ✅ |  |
 | starlark | codecontests-1552-f-telepanting-starlark | ❌ | ✅ | ✅ |  | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |
 | starlark | codecontests-1575-l-longest-array-deconstruction-starlark | ❌ | ✅ | ✅ |  | ❌ |  |  | ✅ | ✅ |  | ✅ |  |
-| starlark | codecontests-23-b-party-starlark |  | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  |
+| starlark | codecontests-23-b-party-starlark | ❌ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  |
 | starlark | codecontests-813-d-two-melodies-starlark | ❌ | ✅ |  |  | ❌ |  |  | ✅ | ✅ |  | ✅ |  |
 | zig | codecontests-1237-e-balanced-binary-search-trees-zig | ❌ |  | ✅ |  | ❌ |  |  | ✅ | ✅ |  | ✅ |  |
 | zig | codecontests-1425-c-captain-of-knights-zig | ❌ | ✅ | ✅ |  | ❌ | ✅ |  | ✅ | ✅ |  | ✅ |  |
