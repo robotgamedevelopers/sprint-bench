@@ -18,7 +18,7 @@ The [Neon attribution ledger](history/neon-attribution.csv) preserves grades und
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
-| inky | 900 | 0 | 100 |
+| inky | 902 | 0 | 98 |
 | DeepSeek v4.1 Flash | 0 | 0 | 1000 |
 | Grok | 0 | 0 | 1000 |
 | Haiku 5.5 | 0 | 0 | 1000 |

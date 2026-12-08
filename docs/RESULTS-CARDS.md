@@ -1040,7 +1040,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | python | codecontests-1185-g1-playlist-for-polycarp-easy-version-python | ✅ |  |  |  |  |  |  |  |  |
 | python | codecontests-1433-g-reducing-delivery-cost-python | ✅ |  |  |  |  |  |  |  |  |
 | python | codecontests-1455-e-four-points-python | ✅ |  |  |  |  |  |  |  |  |
-| python | codecontests-1458-a-row-gcd-python |  |  |  |  |  |  |  |  |  |
+| python | codecontests-1458-a-row-gcd-python | ✅ |  |  |  |  |  |  |  |  |
 | python | codecontests-1527-c-sequence-pair-weight-python | ✅ |  |  |  |  |  |  |  |  |
 | python | codecontests-1538-f-interesting-function-python | ✅ |  |  |  |  |  |  |  |  |
 | python | codecontests-216-b-forming-teams-python | ✅ |  |  |  |  |  |  |  |  |
@@ -1105,7 +1105,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | rust | codecontests-1131-a-sea-battle-rust |  |  |  |  |  |  |  |  |  |
 | rust | codecontests-1300-a-non-zero-rust | ✅ |  |  |  |  |  |  |  |  |
 | rust | codecontests-1328-a-divisibility-problem-rust | ✅ |  |  |  |  |  |  |  |  |
-| rust | codecontests-1335-a-candies-and-two-sisters-rust |  |  |  |  |  |  |  |  |  |
+| rust | codecontests-1335-a-candies-and-two-sisters-rust | ✅ |  |  |  |  |  |  |  |  |
 | rust | codecontests-1392-a-omkar-and-password-rust | ✅ |  |  |  |  |  |  |  |  |
 | rust | codecontests-1433-g-reducing-delivery-cost-rust | ✅ |  |  |  |  |  |  |  |  |
 | rust | codecontests-1455-a-strange-functions-rust | ✅ |  |  |  |  |  |  |  |  |
