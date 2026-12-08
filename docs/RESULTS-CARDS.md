@@ -101,7 +101,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | gdscript | codecontests-1119-f-niyaz-and-small-degrees-gdscript | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
 | gdscript | codecontests-1131-a-sea-battle-gdscript | ❌ | ✅ |  |  | ✅ | ❌ | ✅ |  |  |  |  | ✅ |
 | gdscript | codecontests-1172-e-nauuo-and-odt-gdscript | ❌ |  | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ❌ |  |
-| gdscript | codecontests-1525-a-potion-making-gdscript | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
+| gdscript | codecontests-1525-a-potion-making-gdscript | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ | ❌ |  |  | ✅ |
 | gdscript | codecontests-1562-a-the-miracle-and-the-sleeper-gdscript | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  | ❌ |  |  | ✅ |
 | gdscript | codecontests-21-c-stripe-2-gdscript | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  | ❌ |  |  | ✅ |
 | gdscript | codecontests-474-d-flowers-gdscript | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
