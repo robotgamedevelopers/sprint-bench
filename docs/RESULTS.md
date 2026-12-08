@@ -13,7 +13,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Haiku 5.5 | 996 | 4 | 0 |
 | Luna 6.0 | 842 | 158 | 0 |
 | DeepSeek v4.1 Flash | 788 | 0 | 212 |
-| Grok | 783 | 60 | 157 |
+| Grok | 788 | 60 | 152 |
 | Hydrogen | 767 | 0 | 233 |
 | Muse Spark 1.3 | 84 | 2 | 914 |
 | Terra 6.1 | 63 | 1 | 936 |

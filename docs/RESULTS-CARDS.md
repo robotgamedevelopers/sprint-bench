@@ -463,7 +463,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | csharp | codecontests-617-a-elephant-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | csharp | codecontests-735-a-ostap-and-grasshopper-csharp | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | csharp | codecontests-789-a-anastasia-and-pebbles-csharp | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ |  |
-| csharp | codecontests-799-a-carrot-cakes-csharp | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| csharp | codecontests-799-a-carrot-cakes-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | csharp | codecontests-876-a-trip-for-meal-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | csharp | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | csharp | codenet-p00018-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
@@ -473,7 +473,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | csharp | codenet-p00590-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | csharp | codenet-p00591-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ |  |
 | csharp | codenet-p00603-csharp | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ |  |
-| csharp | codenet-p00637-csharp | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| csharp | codenet-p00637-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | csharp | codenet-p00740-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | csharp | codenet-p01093-csharp | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
 | csharp | codenet-p01094-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
@@ -851,7 +851,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | kotlin | mbpp-71-kotlin | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | kotlin | mbpp-732-kotlin | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |
 | kotlin | mbpp-782-kotlin | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
-| kotlin | mbpp-787-kotlin | ✅ |  | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| kotlin | mbpp-787-kotlin | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | kotlin | mbpp-788-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | kotlin | mbpp-90-kotlin | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | kotlin | mbpp-99-kotlin | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
@@ -1149,7 +1149,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | scala | codecontests-1131-a-sea-battle-scala | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
 | scala | codecontests-1263-e-editor-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | scala | codecontests-1619-b-squares-and-cubes-scala | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
-| scala | codecontests-23-b-party-scala | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| scala | codecontests-23-b-party-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | scala | codecontests-230-c-shifts-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | scala | codecontests-448-d-multiplication-table-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | scala | codecontests-465-a-inc-arg-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
@@ -1295,7 +1295,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | zig | codecontests-610-a-pasha-and-stick-zig | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
 | zig | codecontests-617-a-elephant-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
 | zig | codecontests-931-a-friends-meeting-zig | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ |  |
-| zig | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-zig | ✅ | ✅ | ✅ | ❌ |  |  |  | ✅ |  |
+| zig | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ |  |
 | zig | codecontests-990-a-commentary-boxes-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ |  |
 | zig | ex-hamming-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
 | zig | humaneval-159-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
