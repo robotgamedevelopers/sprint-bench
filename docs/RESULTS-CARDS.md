@@ -43,7 +43,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lobster | codecontests-223-e-planar-graph-lobster | ❌ | ✅ |  | ❌ | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
 | lobster | codecontests-29-d-ant-on-the-tree-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ |  |  |  |  |  | ❌ |  |  |  |  |
 | lobster | codecontests-594-e-cutting-the-line-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ |  |  |  |  |  | ❌ |  |  |  |  |
-| lua | codecontests-1081-h-palindromic-magic-lua | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  |  | ✅ |  |  | ✅ | ✅ |
+| lua | codecontests-1081-h-palindromic-magic-lua | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ |  |  | ✅ | ✅ |
 | moo | codecontests-1056-h-detect-robots-moo | ❌ | ✅ |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  |  |  |  |
 | odin | codecontests-230-c-shifts-odin | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
 | python | codecontests-167-c-wizards-and-numbers-python | ❌ | ✅ |  | ❌ | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
