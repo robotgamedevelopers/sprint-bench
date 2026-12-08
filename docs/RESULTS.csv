@@ -276,7 +276,7 @@ Pro,zig,codecontests-1353-f-decreasing-heights-zig,fail,pass,pass,pass,pass,,pas
 Pro,zig,codecontests-1379-f2-chess-strikes-back-hard-version-zig,fail,pass,pass,pass,pass,,fail,fail,pass,pass,,,pass,,,,,
 Pro,zig,codecontests-1425-c-captain-of-knights-zig,fail,pass,pass,pass,pass,,fail,pass,pass,pass,,pass,pass,,,,,
 Pro,zig,codecontests-1433-g-reducing-delivery-cost-zig,fail,pass,pass,pass,pass,,fail,fail,pass,pass,,pass,pass,,,,,
-Pro,zig,codecontests-1464-f-my-beautiful-madness-zig,fail,pass,,pass,pass,,fail,fail,pass,pass,,,fail,,,,,
+Pro,zig,codecontests-1464-f-my-beautiful-madness-zig,fail,pass,fail,pass,pass,,fail,fail,pass,pass,,,fail,,,,,
 Pro,zig,codecontests-1525-e-assimilation-iv-zig,fail,pass,pass,pass,pass,,fail,fail,pass,pass,,pass,fail,,,,,
 Pro,zig,codecontests-1534-g-a-new-beginning-zig,fail,pass,pass,pass,pass,,fail,pass,pass,pass,,,fail,,,,,
 Pro,zig,codecontests-1586-i-omkar-and-mosaic-zig,fail,pass,pass,pass,pass,,fail,fail,pass,pass,,,pass,,,,,
