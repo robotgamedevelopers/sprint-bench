@@ -15,7 +15,7 @@ Players may block and parry hits. Successful parries leave the attacking player 
 
 Players must be able to swing, block and parry with no input delay on their own machines. The view of the hits, blocks, parries and knockbacks must appear consistent and smooth on all player's machines. 
 
-Players should by able to block and parry without delay and without being attacked despite blocking or parrying before the attack hit them from their own point of view. Blocks that are too early or late may be punished.
+Players should by able to block and parry without feeling that they blocking or parrying before the attack hit them from their own point of view but were hit anyway. Blocks that are too early or late may be punished.
 
 A player being launched by a club hit into the air, must start moving at the same time as the club resuming its swing after hit pause on all machines. There may be no delayed hit reactions on any machine.
 
