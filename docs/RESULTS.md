@@ -54,7 +54,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | Grok | 9 | 3 | 13 |
 | Haiku 5.5 | 9 | 3 | 13 |
 | Sol 6.2 | 9 | 3 | 13 |
-| MiniMax M4 | 5 | 5 | 15 |
+| MiniMax M4 | 5 | 6 | 14 |
 | Terra 6.1 | 4 | 8 | 13 |
 | Luna 6.0 | 1 | 11 | 13 |
 | DeepSeek v4.1 Flash | 0 | 12 | 13 |

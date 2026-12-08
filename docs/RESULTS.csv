@@ -29,7 +29,7 @@ Heavy,lobster,codecontests-223-e-planar-graph-lobster,,,,,,,,,,,,,,,,,,
 Heavy,lobster,codecontests-29-d-ant-on-the-tree-lobster,,,,,,,,,,,,,,,,,,
 Heavy,lobster,codecontests-594-e-cutting-the-line-lobster,,,,,,,,,,,pass,,,,,,,
 Heavy,lua,codecontests-1081-h-palindromic-magic-lua,,fail,pass,fail,pass,pass,fail,fail,pass,pass,pass,fail,fail,,pass,pass,,fail
-Heavy,moo,codecontests-1056-h-detect-robots-moo,,fail,pass,pass,pass,pass,fail,fail,pass,pass,pass,,fail,,pass,pass,,pass
+Heavy,moo,codecontests-1056-h-detect-robots-moo,,fail,pass,pass,pass,pass,fail,fail,pass,pass,pass,fail,fail,,pass,pass,,pass
 Heavy,odin,codecontests-230-c-shifts-odin,,fail,pass,pass,pass,pass,fail,pass,pass,pass,pass,pass,pass,,pass,pass,,pass
 Heavy,python,codecontests-167-c-wizards-and-numbers-python,,,,,,,,,,,,,,,,,,
 Heavy,scala,codecontests-1172-e-nauuo-and-odt-scala,,fail,pass,fail,pass,pass,fail,pass,pass,pass,pass,fail,pass,,pass,pass,,
