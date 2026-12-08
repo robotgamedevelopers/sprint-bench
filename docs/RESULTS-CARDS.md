@@ -206,7 +206,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lua | codecontests-1525-b-permutation-sort-lua | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
 | lua | codecontests-1566-g-four-vertices-lua | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  |
 | lua | codecontests-230-c-shifts-lua | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ❌ | ✅ |
-| moo | codecontests-1023-g-pisces-moo | ❌ | ✅ |  |  |  | ❌ | ✅ | ✅ |  |  |  |  |
+| moo | codecontests-1023-g-pisces-moo | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  |
 | moo | codecontests-1037-g-a-game-on-strings-moo | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ |  |
 | moo | codecontests-1081-h-palindromic-magic-moo | ❌ |  | ❌ |  | ❌ | ❌ |  | ✅ | ✅ |  | ❌ |  |
 | moo | codecontests-1108-f-mst-unification-moo | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  | ✅ |  |  |
@@ -232,7 +232,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | odin | codecontests-1470-e-strange-permutation-odin | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  |
 | odin | codecontests-1517-g-starry-night-camping-odin | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  |
 | odin | codecontests-1534-g-a-new-beginning-odin | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| odin | codecontests-1566-g-four-vertices-odin | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
+| odin | codecontests-1566-g-four-vertices-odin | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1586-i-omkar-and-mosaic-odin | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1608-e-the-cells-on-the-paper-odin | ❌ | ✅ |  |  | ❌ | ✅ | ✅ | ✅ |  |  |  |  |
 | odin | codecontests-191-d-metro-scheme-odin | ❌ | ✅ |  |  | ❌ | ✅ | ✅ | ✅ |  |  |  |  |
@@ -253,8 +253,8 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | python | codecontests-859-g-circle-of-numbers-python | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | rust | codecontests-1197-f-coloring-game-rust | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  |
 | rust | codecontests-1208-h-red-blue-tree-rust | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
-| rust | codecontests-1307-f-cow-and-vacation-rust | ❌ |  |  | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ❌ | ✅ |
-| rust | codecontests-1326-f2-wise-men-hard-version-rust | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
+| rust | codecontests-1307-f-cow-and-vacation-rust | ❌ |  |  | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ❌ | ✅ |
+| rust | codecontests-1326-f2-wise-men-hard-version-rust | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | rust | codecontests-1361-e-james-and-the-chase-rust | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  |
 | rust | codecontests-1379-f2-chess-strikes-back-hard-version-rust | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codecontests-1425-c-captain-of-knights-rust | ❌ | ✅ |  |  | ❌ | ✅ | ✅ | ✅ |  |  |  |  |
@@ -273,17 +273,17 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | scala | codecontests-1453-f-even-harder-scala | ❌ | ✅ |  |  | ❌ | ✅ | ✅ | ✅ |  |  |  |  |
 | scala | codecontests-1455-f-string-and-operations-scala | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ |  |  | ✅ | ❌ |
 | scala | codecontests-1491-h-yuezheng-ling-and-dynamic-tree-scala | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
-| scala | codecontests-1513-e-cost-equilibrium-scala | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
+| scala | codecontests-1513-e-cost-equilibrium-scala | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | codecontests-1519-f-chests-and-keys-scala | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  |
 | scala | codecontests-578-d-lcs-again-scala | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
 | starlark | codecontests-1065-e-side-transmutations-starlark | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  |
-| starlark | codecontests-1096-f-inversion-expectation-starlark | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
+| starlark | codecontests-1096-f-inversion-expectation-starlark | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | starlark | codecontests-1263-e-editor-starlark | ❌ | ✅ |  |  | ❌ | ✅ | ✅ | ✅ |  |  |  |  |
 | starlark | codecontests-1513-e-cost-equilibrium-starlark | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  |
 | starlark | codecontests-1525-e-assimilation-iv-starlark | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  |
-| starlark | codecontests-1538-f-interesting-function-starlark | ❌ | ✅ |  | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | codecontests-1552-f-telepanting-starlark | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
-| starlark | codecontests-1575-l-longest-array-deconstruction-starlark | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | codecontests-1538-f-interesting-function-starlark | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | codecontests-1552-f-telepanting-starlark | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| starlark | codecontests-1575-l-longest-array-deconstruction-starlark | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | codecontests-204-d-little-elephant-and-retro-strings-starlark | ❌ | ✅ |  |  | ❌ | ✅ | ✅ | ✅ |  |  |  |  |
 | starlark | codecontests-23-b-party-starlark | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  |
 | starlark | codecontests-317-d-game-with-powers-starlark | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  |
