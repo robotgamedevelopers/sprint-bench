@@ -17,7 +17,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Terra 6.1 | 899 | 101 | 0 |
 | Grok | 891 | 85 | 24 |
 | Luna 6.0 | 842 | 158 | 0 |
-| Hydrogen | 836 | 0 | 164 |
+| Hydrogen | 837 | 0 | 163 |
 | Muse Spark 1.3 | 86 | 2 | 912 |
 
 ## Pro
