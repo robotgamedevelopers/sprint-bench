@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-flash-auction-functions-r2",
- "digest": "3f8e5beea7502c9c958995814ecb16d79c617e0e1383ccebcf5904f427ec8dab",
- "version": "flash-auction-functions-r2",
+ "panel": "sprint-bench-panel-contest-runtime-notes-r2",
+ "digest": "0782762d6565300c6d7ae0937756e4bff60e62357b535b60f43b143812d26366",
+ "version": "contest-runtime-notes-r2",
  "scoring_sha256": "ef962bbd40b3148a8577787058ecb323bc24e720b3c141d6ece77b899566042d",
  "cards": [
   {
@@ -14811,8 +14811,8 @@
    "card": "corpus/lobster2/codecontests-1238-g-adilbek-and-the-watering-system-lobster",
    "slot": "codecontests-1238-g-adilbek-and-the-watering-system-lobster",
    "base": "5117b1c35e02c48b0699b9bc76e5aca65834234f",
-   "revision": 1,
-   "brief_sha256": "c6a165e904adc638a6ed7f60c162137e84ac22d50c634cbdedfa3d0ecc6b4773",
+   "revision": 2,
+   "brief_sha256": "09e68c584c8c5257df31f6dd594f60618eb66099774c8710f35c64cf54d6ef8f",
    "cases_sha256": "5ec4aa8f7be5e791ddd896e9e92530d40c827aa3dd9cd5076a9184de9ee0c66f",
    "pinned_cases_sha256": "5ec4aa8f7be5e791ddd896e9e92530d40c827aa3dd9cd5076a9184de9ee0c66f",
    "base_files_sha256": "47f6a1cf34f5320cd8a50cde5ca23daec797cb277ee46315368ac23929abf348",
@@ -15227,8 +15227,8 @@
    "card": "corpus/lobster2/codecontests-1486-e-paired-payment-lobster",
    "slot": "codecontests-1486-e-paired-payment-lobster",
    "base": "33af66655a0cd68c6828a57b928a512ac4b139c4",
-   "revision": 1,
-   "brief_sha256": "bb8c52df6c14deb85e99891c0fdcb7c79895b49b7703995dc61c2ded000860c8",
+   "revision": 2,
+   "brief_sha256": "2a37941ac2f2a771f1383aab1c215bf02c00734b095f76fe7fa21d77055a205e",
    "cases_sha256": "1cc80ad9c49320bbb4f9e4e0d5e7d03b2d37aab605b904c6351ac3d18c7d91b7",
    "pinned_cases_sha256": "1cc80ad9c49320bbb4f9e4e0d5e7d03b2d37aab605b904c6351ac3d18c7d91b7",
    "base_files_sha256": "c5bbc73e39ef4f84b18e3533062aa7b0a5058578c226227a21ae3d07149fbcce",
@@ -18672,8 +18672,8 @@
    "card": "corpus/moo2/codecontests-1515-g-phoenix-and-odometers-moo",
    "slot": "codecontests-1515-g-phoenix-and-odometers-moo",
    "base": "a6ef85935ab10a9a43659f3337128f5775f69fc9",
-   "revision": 1,
-   "brief_sha256": "99844ee7a3dc2a02a274c94d17f51a0bf86fd90f7dfd9746f0b25fc1016813f6",
+   "revision": 2,
+   "brief_sha256": "e019a3ddde2f89aed06feca9806bfa494af43f5f6f0c5f8e38311df2a81870ce",
    "cases_sha256": "1deb19a7fca48fe3c1e88d0ae6e9158a990c30a8de59179bb7b7e71f0de957e7",
    "pinned_cases_sha256": "1deb19a7fca48fe3c1e88d0ae6e9158a990c30a8de59179bb7b7e71f0de957e7",
    "base_files_sha256": "a2f52e7b96d1f21ca21c6341600f25c6d4a69aae802535cfaca664a609917ab6",
@@ -31084,7 +31084,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-lower-tier-fairness-r2",
-  "digest": "bcd9f23c91d8d24c35e6daf89e1d4b53e3deffd766fbcd830a6b5912e870f693"
+  "panel": "sprint-bench-panel-flash-auction-functions-r2",
+  "digest": "3f8e5beea7502c9c958995814ecb16d79c617e0e1383ccebcf5904f427ec8dab"
  }
 }

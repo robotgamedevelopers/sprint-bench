@@ -86,6 +86,8 @@ Below is the illustration for the second example:
 
 Write the whole Moo program in `main.moo`. It receives the complete input as one program vararg containing lower-case hexadecimal bytes. Print the answer to standard output. The judge compares whitespace-separated tokens. Use only the standard library. Edit only the file listed in PATHS.
 
+Moo 1.3.0 uses signed Q48.16 fixed-point numbers. Whole numbers from −2^47 through 2^47−1 are represented exactly. Arithmetic saturates at the limits of the format. Path lengths allowed by the input can exceed this range. Use an exact representation for larger intermediates when needed. The interpreter also has a finite call stack. Use an explicit stack for traversals whose depth can grow to the number of vertices.
+
 ## Checking
 
 Run `python3 tests/check.py` to check the published examples.

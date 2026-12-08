@@ -58,6 +58,8 @@ In the second example the path from 1 to 3 goes through 2, so the resulting paym
 
 Write the whole Lobster program in `main.lobster`. Read the input from standard input. Print the answer to standard output. The judge compares whitespace-separated tokens. Use only the standard library. Edit only the file listed in PATHS.
 
+Lobster v2026.8 limits a single printed string to 100,000 bytes by default. The answer at the published input bound may be longer. To print a complete answer string `line`, call `set_print_length(line.length + 1)` before `print(line)`. You may also print smaller groups separated by whitespace.
+
 ## Checking
 
 Run `python3 tests/check.py` to check the published examples.

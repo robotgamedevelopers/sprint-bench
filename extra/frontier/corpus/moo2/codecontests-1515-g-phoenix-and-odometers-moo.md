@@ -3,7 +3,7 @@ family: corpus
 slot: codecontests-1515-g-phoenix-and-odometers-moo
 language: moo2
 corpus_language: moo
-revision: 1
+revision: 2
 base: a6ef85935ab10a9a43659f3337128f5775f69fc9
 base_files_sha256: a2f52e7b96d1f21ca21c6341600f25c6d4a69aae802535cfaca664a609917ab6
 cases_sha256: 1deb19a7fca48fe3c1e88d0ae6e9158a990c30a8de59179bb7b7e71f0de957e7
@@ -105,6 +105,8 @@ Below is the illustration for the second example:
 ## Interface
 
 Write the whole Moo program in `main.moo`. It receives the complete input as one program vararg containing lower-case hexadecimal bytes. Print the answer to standard output. The judge compares whitespace-separated tokens. Use only the standard library. Edit only the file listed in PATHS.
+
+Moo 1.3.0 uses signed Q48.16 fixed-point numbers. Whole numbers from −2^47 through 2^47−1 are represented exactly. Arithmetic saturates at the limits of the format. Path lengths allowed by the input can exceed this range. Use an exact representation for larger intermediates when needed. The interpreter also has a finite call stack. Use an explicit stack for traversals whose depth can grow to the number of vertices.
 
 ## Checking
 

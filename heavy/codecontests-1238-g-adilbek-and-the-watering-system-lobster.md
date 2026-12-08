@@ -60,6 +60,8 @@ Output
 
 Write the whole Lobster program in `main.lobster`. Read the input from standard input. Print the answer to standard output. The judge compares whitespace-separated tokens. Use only the standard library. Edit only the file listed in PATHS.
 
+Arrival times may repeat. The Lobster v2026.8 standard library’s `qsort` and `qsort_in_place` use recursive partitioning and offer no worst-case bound on stack depth below the number of items. If you sort a large collection, an iterative merge sort gives O(n log n) worst-case work with bounded call-stack use. You may implement it in `main.lobster`.
+
 ## Checking
 
 Run `python3 tests/check.py` to check the published examples.
