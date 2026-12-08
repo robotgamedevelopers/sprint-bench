@@ -389,7 +389,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | cpp | codecontests-1249-e-by-elevator-or-stairs-cpp | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
 | cpp | codecontests-129-c-statues-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | cpp | codecontests-1328-a-divisibility-problem-cpp | ✅ |  | ✅ | ✅ |  | ❌ | ✅ | ✅ |  |
-| cpp | codecontests-1335-a-candies-and-two-sisters-cpp | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |  |
+| cpp | codecontests-1335-a-candies-and-two-sisters-cpp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | cpp | codecontests-1353-d-constructing-the-array-cpp | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
 | cpp | codecontests-14-e-camels-cpp | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
 | cpp | codecontests-1400-d-zigzags-cpp | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
@@ -469,7 +469,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | csharp | codenet-p00018-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | csharp | codenet-p00357-csharp | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
 | csharp | codenet-p00378-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| csharp | codenet-p00387-csharp | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| csharp | codenet-p00387-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | csharp | codenet-p00590-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | csharp | codenet-p00591-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ |  |
 | csharp | codenet-p00603-csharp | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ |  |
@@ -565,7 +565,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | go | codenet-p01109-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | codenet-p01946-go | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
 | go | codenet-p02260-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| go | ex-baffling-birthdays-go | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
+| go | ex-baffling-birthdays-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | ex-basics-monitor-rush-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | ex-binary-search-go | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | go | ex-binary-search-tree-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
@@ -611,12 +611,12 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | go | mbpp-787-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | go | mbpp-803-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | go | mbpp-809-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| go | mbpp-90-go | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| go | mbpp-90-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | go | mbpp-99-go | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | goose | codecontests-1054-a-elevator-or-stairs-goose | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | goose | codecontests-1081-a-definite-game-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | goose | codecontests-1091-a-new-year-and-the-christmas-ornament-goose | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
-| goose | codecontests-1114-a-got-any-grapes-goose | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ |  |
+| goose | codecontests-1114-a-got-any-grapes-goose | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |  | ✅ |  |
 | goose | codecontests-1328-a-divisibility-problem-goose | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
 | goose | codecontests-1459-b-move-and-turn-goose | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
 | goose | codecontests-1475-a-odd-divisor-goose | ✅ |  | ✅ | ❌ |  |  |  | ✅ |  |
@@ -659,7 +659,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | goose | mbpp-606-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | goose | mbpp-614-goose | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
 | goose | mbpp-623-goose | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |  | ✅ |  |
-| goose | mbpp-644-goose | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ |  |
+| goose | mbpp-644-goose | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |  | ✅ |  |
 | goose | mbpp-732-goose | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
 | goose | mbpp-737-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | goose | mbpp-754-goose | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
@@ -1022,7 +1022,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | odin | ex-majority-element-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | odin | mbpp-139-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | odin | mbpp-606-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| python | codecontests-1096-f-inversion-expectation-python | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ |  |
+| python | codecontests-1096-f-inversion-expectation-python | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
 | python | codecontests-1185-g1-playlist-for-polycarp-easy-version-python | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ |  |
 | python | codecontests-1433-g-reducing-delivery-cost-python | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  |
 | python | codecontests-1455-e-four-points-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
