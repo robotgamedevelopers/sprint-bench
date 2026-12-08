@@ -35,7 +35,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lobster | codecontests-1238-g-adilbek-and-the-watering-system-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ✅ | ✅ | ✅ |
 | lobster | codecontests-1307-f-cow-and-vacation-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |  |  |  |  | ❌ |  |  | ✅ | ✅ |
 | lobster | codecontests-1392-i-kevin-and-grid-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ❌ | ✅ | ❌ |
-| lobster | codecontests-1423-l-light-switches-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ |  |  |  | ❌ |  | ❌ |  | ✅ |  |  |
+| lobster | codecontests-1423-l-light-switches-lobster | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ |  |  |  | ❌ |  | ❌ |  | ✅ | ❌ | ❌ |
 | lobster | codecontests-1453-f-even-harder-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ |  | ❌ |  | ❌ |  | ✅ | ✅ | ✅ |
 | lobster | codecontests-1470-e-strange-permutation-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ✅ | ✅ | ✅ |
 | lobster | codecontests-1486-e-paired-payment-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ❌ |  | ❌ | ❌ | ✅ |

@@ -42,9 +42,9 @@ Sol’s documented replacement attempts are identified by card in the [scoring r
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
 | DeepSeek v4.0 Pro | 25 | 0 | 0 |
-| Fable 5.2 | 23 | 1 | 1 |
-| Opus 5.5 | 23 | 1 | 1 |
-| Sonnet 5.5 | 22 | 2 | 1 |
+| Fable 5.2 | 23 | 2 | 0 |
+| Opus 5.5 | 23 | 2 | 0 |
+| Sonnet 5.5 | 22 | 3 | 0 |
 | Haiku 5.5 | 18 | 5 | 2 |
 | Hydrogen | 17 | 0 | 8 |
 | Neon | 15 | 0 | 10 |
