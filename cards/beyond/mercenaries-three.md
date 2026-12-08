@@ -5,9 +5,9 @@ time_limit: none
 
 # Mercenaries three
 
-This is an open world coop game. For each player, on a per-object basis, objects hibernate if they are further than some distance from that player, with some hysteresis.
+This is an open world coop game. For each player, on a per-object basis, objects hibernate if they are further than some distance from that player.
 
-The world is 2D, 100km by 100km. The activation distance is 100m, with some hysteresis. Across this entire 100km square, cubes are dropped such that there is an average density for one player of around 1000 physics objects per activation circle at a time.
+The world is 2D, 100km by 100km. The activation distance is 100m. Across this entire 100km square, cubes are dropped such that there is an average density for one player of around 1000 physics objects per activation circle at a time.
 
 The game has four players. It is peer-to-peer. No player is the server. Each player can move freely around the world, activating objects near them. Players can be near other players, and all four can overlap.
 
