@@ -50,7 +50,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | c | codecontests-1142-d-foreigner-c | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | c | codecontests-1202-f-you-are-given-some-letters-c | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
 | c | codecontests-1221-g-graph-and-numbers-c | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
-| c | codecontests-1451-a-subtract-or-divide-c | ❌ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |  | ✅ | ✅ |
+| c | codecontests-1451-a-subtract-or-divide-c | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | c | codecontests-1473-a-replacing-elements-c | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
 | c | codecontests-1486-e-paired-payment-c | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
 | c | codecontests-865-d-buy-low-sell-high-c | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
