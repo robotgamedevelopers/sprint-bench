@@ -27,9 +27,9 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | DeepSeek v4.1 Flash | 250 | 0 | 0 |
 | Sol 6.2 | 250 | 0 | 0 |
 | Hydrogen | 249 | 1 | 0 |
-| Sonnet 5.5 | 246 | 2 | 2 |
-| Haiku 5.5 | 235 | 8 | 7 |
-| DeepSeek v4.0 Pro | 224 | 11 | 15 |
+| Sonnet 5.5 | 246 | 3 | 1 |
+| Haiku 5.5 | 236 | 10 | 4 |
+| DeepSeek v4.0 Pro | 224 | 12 | 14 |
 | Grok | 201 | 46 | 3 |
 | MiniMax M4 | 198 | 15 | 37 |
 | Terra 6.1 | 156 | 94 | 0 |
@@ -47,7 +47,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Fable 5.2 | 22 | 2 | 1 |
 | Opus 5.5 | 22 | 2 | 1 |
 | Sonnet 5.5 | 22 | 3 | 0 |
-| Haiku 5.5 | 18 | 6 | 1 |
+| Haiku 5.5 | 18 | 7 | 0 |
 | Muse Wonder | 18 | 6 | 1 |
 | Astra 6.2 | 13 | 12 | 0 |
 | Grok | 12 | 12 | 1 |

@@ -28,7 +28,7 @@ Heavy,lobster,codecontests-183-c-cyclic-coloring-lobster,,fail,pass,pass,pass,pa
 Heavy,lobster,codecontests-223-e-planar-graph-lobster,,fail,pass,pass,pass,pass,fail,fail,pass,pass,pass,,fail,,pass,pass,,pass
 Heavy,lobster,codecontests-29-d-ant-on-the-tree-lobster,,fail,pass,pass,pass,pass,fail,fail,fail,pass,pass,,fail,,pass,fail,,pass
 Heavy,lobster,codecontests-594-e-cutting-the-line-lobster,,fail,pass,pass,pass,pass,fail,fail,fail,pass,pass,,,,pass,fail,,fail
-Heavy,lua,codecontests-1081-h-palindromic-magic-lua,,fail,pass,,pass,pass,fail,fail,pass,pass,pass,fail,fail,,pass,pass,,fail
+Heavy,lua,codecontests-1081-h-palindromic-magic-lua,,fail,pass,fail,pass,pass,fail,fail,pass,pass,pass,fail,fail,,pass,pass,,fail
 Heavy,moo,codecontests-1056-h-detect-robots-moo,,fail,pass,pass,pass,pass,fail,fail,pass,pass,pass,,fail,,pass,pass,,pass
 Heavy,odin,codecontests-230-c-shifts-odin,,fail,pass,pass,pass,pass,fail,pass,pass,pass,pass,pass,pass,,pass,pass,,pass
 Heavy,python,codecontests-167-c-wizards-and-numbers-python,,fail,pass,pass,pass,pass,fail,fail,pass,pass,pass,,pass,,pass,pass,,fail
@@ -66,7 +66,7 @@ Pro,cpp,codecontests-492-d-vanya-and-computer-game-cpp,fail,pass,,,,,fail,pass,p
 Pro,csharp,codecontests-1010-e-store-csharp,fail,pass,pass,pass,pass,,pass,pass,pass,pass,,pass,pass,,,,,
 Pro,csharp,codecontests-1036-g-sources-and-sinks-csharp,fail,pass,pass,pass,pass,,pass,pass,pass,pass,,pass,pass,pass,,,,
 Pro,csharp,codecontests-1054-g-new-road-network-csharp,fail,pass,pass,pass,pass,,pass,pass,pass,pass,,pass,pass,,,,,
-Pro,csharp,codecontests-1081-h-palindromic-magic-csharp,fail,pass,,pass,pass,,fail,fail,pass,pass,,fail,pass,,,,,
+Pro,csharp,codecontests-1081-h-palindromic-magic-csharp,fail,pass,fail,pass,pass,,fail,fail,pass,pass,,fail,pass,,,,,
 Pro,csharp,codecontests-1142-d-foreigner-csharp,fail,pass,pass,pass,pass,,fail,pass,pass,pass,,pass,pass,,,,,
 Pro,csharp,codecontests-1279-f-new-year-and-handle-change-csharp,fail,pass,pass,pass,pass,,fail,pass,pass,pass,,pass,pass,,,,,
 Pro,csharp,codecontests-1334-g-substring-search-csharp,fail,pass,pass,pass,pass,,pass,pass,pass,pass,,pass,fail,,,,,
@@ -186,8 +186,8 @@ Pro,lua,codecontests-1525-b-permutation-sort-lua,fail,pass,pass,pass,pass,,pass,
 Pro,lua,codecontests-1566-g-four-vertices-lua,fail,pass,fail,pass,pass,,fail,fail,pass,pass,,,pass,,,,,
 Pro,lua,codecontests-230-c-shifts-lua,fail,pass,pass,pass,pass,,pass,pass,pass,pass,,fail,pass,,,,,
 Pro,moo,codecontests-1023-g-pisces-moo,fail,pass,fail,fail,pass,,fail,fail,pass,pass,,fail,,,,,,
-Pro,moo,codecontests-1037-g-a-game-on-strings-moo,fail,pass,pass,,pass,,fail,fail,pass,pass,,pass,pass,,,,,
-Pro,moo,codecontests-1081-h-palindromic-magic-moo,fail,pass,fail,,,,fail,fail,pass,pass,,fail,pass,,,,,
+Pro,moo,codecontests-1037-g-a-game-on-strings-moo,fail,pass,pass,fail,pass,,fail,fail,pass,pass,,pass,pass,,,,,
+Pro,moo,codecontests-1081-h-palindromic-magic-moo,fail,pass,fail,fail,fail,,fail,fail,pass,pass,,fail,pass,,,,,
 Pro,moo,codecontests-1108-f-mst-unification-moo,fail,pass,pass,pass,pass,,pass,pass,pass,pass,,pass,pass,pass,,,,
 Pro,moo,codecontests-1182-f-maximum-sine-moo,fail,pass,pass,pass,pass,,fail,pass,pass,pass,,pass,fail,,,,,
 Pro,moo,codecontests-1216-f-wi-fi-moo,fail,pass,pass,pass,pass,,fail,pass,pass,pass,,pass,fail,,,,,
@@ -264,7 +264,7 @@ Pro,starlark,codecontests-1538-f-interesting-function-starlark,fail,pass,,pass,p
 Pro,starlark,codecontests-1552-f-telepanting-starlark,fail,pass,pass,pass,pass,,pass,pass,pass,pass,,pass,pass,pass,,,,
 Pro,starlark,codecontests-1575-l-longest-array-deconstruction-starlark,fail,pass,pass,pass,pass,,fail,pass,pass,pass,,pass,pass,,,,,
 Pro,starlark,codecontests-204-d-little-elephant-and-retro-strings-starlark,fail,pass,pass,pass,pass,,fail,pass,pass,pass,,,fail,,,,,
-Pro,starlark,codecontests-23-b-party-starlark,fail,pass,pass,,pass,,pass,pass,pass,pass,,pass,pass,,,,,
+Pro,starlark,codecontests-23-b-party-starlark,fail,pass,pass,pass,pass,,pass,pass,pass,pass,,pass,pass,,,,,
 Pro,starlark,codecontests-317-d-game-with-powers-starlark,fail,pass,pass,pass,pass,,pass,pass,pass,pass,,,pass,,,,,
 Pro,starlark,codecontests-712-d-memory-and-scores-starlark,fail,pass,pass,pass,pass,,pass,pass,pass,pass,,,pass,,,,,
 Pro,starlark,codecontests-813-d-two-melodies-starlark,fail,pass,,pass,pass,,fail,fail,pass,pass,,pass,pass,,,,,
