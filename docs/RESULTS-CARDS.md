@@ -15,9 +15,9 @@ No Frontier cards have been selected yet.
 
 # Heavy
 
-| Language | Card | DeepSeek<br>v4.1<br>Flash | DeepSeek<br>v4.0 Pro | Opus<br>5.5 | Luna<br>6.0 | Terra<br>6.1 | Sol<br>6.2 | Hydrogen | Neon | MiniMax<br>M4 | Grok | Muse<br>Spark<br>1.3 | Astra<br>6.2 | Muse<br>Wonder | Haiku | Sonnet |
+| Language | Card | DeepSeek<br>v4.1<br>Flash | DeepSeek<br>v4.0 Pro | Opus<br>5.5 | Luna<br>6.0 | Terra<br>6.1 | Sol<br>6.2 | Hydrogen | Neon | MiniMax<br>M4 | Grok | Muse<br>Spark<br>1.3 | Astra<br>6.2 | Muse<br>Wonder | Haiku 5.5 | Sonnet 5.5 |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| cpp | bapc-2020-c-cpp | ❌ | ❌ |  | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ |  |  |  |
+| cpp | bapc-2020-c-cpp | ❌ | ❌ |  | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ |  | ✅ |  |
 | cpp | codecontests-1260-d-a-game-with-traps-cpp | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  |  |
 | csharp | codecontests-1056-h-detect-robots-csharp | ❌ | ✅ |  | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ |  |  |  |
 | goose | codecontests-1019-e-raining-season-goose | ❌ | ✅ |  | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  |  |
@@ -40,7 +40,7 @@ No Frontier cards have been selected yet.
 
 # Pro
 
-| Language | Card | inky | DeepSeek<br>v4.1<br>Flash | DeepSeek<br>v4.0 Pro | Sonnet | Luna<br>6.0 | Terra<br>6.1 | Sol<br>6.2 | Hydrogen | Grok | Muse<br>Spark<br>1.3 | MiniMax<br>M4 | Haiku |
+| Language | Card | inky | DeepSeek<br>v4.1<br>Flash | DeepSeek<br>v4.0 Pro | Sonnet 5.5 | Luna<br>6.0 | Terra<br>6.1 | Sol<br>6.2 | Hydrogen | Grok | Muse<br>Spark<br>1.3 | MiniMax<br>M4 | Haiku 5.5 |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | c | codecontests-1054-g-new-road-network-c | ❌ | ✅ | ✅ |  | ❌ |  |  | ✅ | ✅ |  | ✅ |  |
 | c | codecontests-1103-d-professional-layer-c | ❌ | ✅ |  |  | ❌ |  |  | ✅ | ✅ | ✅ | ✅ |  |
@@ -145,7 +145,7 @@ No Frontier cards have been selected yet.
 
 # Flash
 
-| Language | Card | inky | DeepSeek<br>v4.1<br>Flash | Haiku | Luna<br>6.0 | Hydrogen | Grok | Muse<br>Spark<br>1.3 | Sonnet | Terra<br>6.1 |
+| Language | Card | inky | DeepSeek<br>v4.1<br>Flash | Haiku 5.5 | Luna<br>6.0 | Hydrogen | Grok | Muse<br>Spark<br>1.3 | Sonnet 5.5 | Terra<br>6.1 |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | c | codecontests-10-a-power-consumption-calculation-c | ✅ |  |  | ✅ |  |  |  |  | ✅ |
 | c | codecontests-1028-a-find-square-c | ✅ |  |  | ✅ |  | ✅ |  |  | ✅ |
