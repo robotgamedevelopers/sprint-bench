@@ -199,7 +199,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lua | codecontests-1137-e-train-car-selection-lua | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ✅ |
 | lua | codecontests-1326-f2-wise-men-hard-version-lua | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
 | lua | codecontests-1366-g-construct-the-string-lua | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| lua | codecontests-1370-e-binary-subsequence-rotation-lua | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ |  |  |  |  | ✅ |
+| lua | codecontests-1370-e-binary-subsequence-rotation-lua | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |  | ✅ |
 | lua | codecontests-1455-f-string-and-operations-lua | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  |  | ❌ |
 | lua | codecontests-1458-d-flip-and-reverse-lua | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lua | codecontests-1515-g-phoenix-and-odometers-lua | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
@@ -225,7 +225,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | odin | codecontests-1054-h-epic-convolution-odin | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  |  | ✅ |
 | odin | codecontests-1056-h-detect-robots-odin | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1221-g-graph-and-numbers-odin | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| odin | codecontests-1238-g-adilbek-and-the-watering-system-odin | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ |  |  |  | ✅ |
+| odin | codecontests-1238-g-adilbek-and-the-watering-system-odin | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | odin | codecontests-1313-e-concatenation-with-intersection-odin | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | odin | codecontests-1335-a-candies-and-two-sisters-odin | ❌ | ✅ |  | ✅ | ✅ | ❌ | ✅ |  | ✅ |  |  | ✅ |
 | odin | codecontests-1392-i-kevin-and-grid-odin | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
