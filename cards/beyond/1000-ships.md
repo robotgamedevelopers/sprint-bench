@@ -7,7 +7,7 @@ time_limit: none
 
 Implement delta encoding.
 
-1000 players, and 1000 space ships. Every player flies their own ship. The ships stay within a 1000 x 1000 x 1000 km cube.
+1000 players, and 1000 space ships. Every player flies their own ship. The ships stay within a 2000 x 2000 x 2000 km cube centered at the origin.
 
 The server must run at 60HZ ticks. The clients must simulate at 120HZ.
 
