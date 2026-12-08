@@ -19,7 +19,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | Sonnet 5.5 | 942 | 3 | 55 |
 | Terra 6.1 | 930 | 67 | 3 |
 | Grok | 857 | 77 | 66 |
-| Luna 6.0 | 839 | 129 | 32 |
+| Luna 6.0 | 841 | 129 | 30 |
 | Muse Spark 1.3 | 95 | 1 | 904 |
 
 ## Pro
@@ -35,7 +35,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | MiniMax M4 | 196 | 15 | 39 |
 | DeepSeek v4.0 Pro | 193 | 11 | 46 |
 | Terra 6.1 | 177 | 71 | 2 |
-| Luna 6.0 | 112 | 114 | 24 |
+| Luna 6.0 | 114 | 116 | 20 |
 | Muse Spark 1.3 | 28 | 2 | 220 |
 | inky | 0 | 217 | 33 |
 
@@ -43,8 +43,8 @@ Scores in these tables use the currently offered revisions. [Historical results 
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
+| Astra 6.2 | 24 | 1 | 0 |
 | Neon | 24 | 0 | 1 |
-| Astra 6.2 | 23 | 1 | 1 |
 | DeepSeek v4.0 Pro | 21 | 0 | 4 |
 | Sol 6.2 | 19 | 6 | 0 |
 | Terra 6.1 | 16 | 8 | 1 |
@@ -57,7 +57,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | Sonnet 5.5 | 10 | 0 | 15 |
 | Haiku 5.5 | 8 | 2 | 15 |
 | Muse Wonder | 8 | 1 | 16 |
-| Luna 6.0 | 2 | 14 | 9 |
+| Luna 6.0 | 2 | 15 | 8 |
 | Muse Spark 1.3 | 0 | 1 | 24 |
 
 ## Frontier
