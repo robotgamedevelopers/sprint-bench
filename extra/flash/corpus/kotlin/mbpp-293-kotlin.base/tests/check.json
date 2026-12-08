@@ -1,0 +1,99 @@
+{
+ "canary": "sprint-corpus-ff887d14-a9f0-4adc-9fa0-35c2ef1ca737",
+ "language": "kotlin",
+ "toolchain": [
+  {
+   "cmd": [
+    "kotlinc",
+    "-version"
+   ],
+   "min": "2.4",
+   "pattern": "kotlinc-jvm\\s+(\\d+\\.\\d+(?:\\.\\d+)?)"
+  },
+  {
+   "cmd": [
+    "java",
+    "-version"
+   ],
+   "min": "21",
+   "pattern": "version \"(\\d+(?:\\.\\d+){0,2})"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "kotlinc",
+   "Solution.kt",
+   "tests/gate.kt",
+   "-jvm-target",
+   "21",
+   "-include-runtime",
+   "-d",
+   "tests/gate.jar"
+  ]
+ ],
+ "run": [
+  "java",
+  "-cp",
+  "tests/gate.jar",
+  "carddriver.GateKt",
+  "tests/gate.calls"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "otherside_rightangle",
+    "params": [
+     {
+      "name": "w",
+      "type": "int"
+     },
+     {
+      "name": "h",
+      "type": "int"
+     }
+    ],
+    "returns": "float",
+    "compare": "float",
+    "tolerance": 0.0001,
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "otherside_rightangle",
+   "args": [
+    7,
+    8
+   ],
+   "expected": {
+    "value": 10.63014581273465
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "otherside_rightangle",
+   "args": [
+    3,
+    4
+   ],
+   "expected": {
+    "value": 5.0
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "otherside_rightangle",
+   "args": [
+    7,
+    15
+   ],
+   "expected": {
+    "value": 16.55294535724685
+   }
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "aliases": [],
+ "identity": "card-identity/1",
+ "language": "csharp",
+ "port_of": null,
+ "problem_key": "codenet:p00591",
+ "revision": 1,
+ "source_ids": [
+  "codenet/p00591"
+ ]
+}

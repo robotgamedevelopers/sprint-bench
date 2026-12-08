@@ -1,0 +1,123 @@
+{
+ "canary": "sprint-corpus-99ca9547-a643-4ace-9fb5-b1baac72424a",
+ "language": "odin",
+ "toolchain": [
+  {
+   "cmd": [
+    "odin",
+    "version"
+   ],
+   "min": "2026.11",
+   "pattern": "dev-(\\d+-\\d+)"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "odin",
+   "build",
+   "driver_gate",
+   "-thread-count:1",
+   "-out:tests/gate.bin"
+  ]
+ ],
+ "run": [
+  "tests/gate.bin"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "majority_finder",
+    "params": [
+     {
+      "name": "colors",
+      "type": "list<string>"
+     }
+    ],
+    "returns": "string",
+    "errors": false,
+    "compare": "exact",
+    "ascii": true,
+    "doc": "the color occurring more than half the time, or \"\" when there is none"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "fn": "majority_finder",
+   "args": [
+    [
+     "Red",
+     "Blue",
+     "Red",
+     "Red",
+     "Yellow"
+    ]
+   ],
+   "expected": {
+    "value": "Red"
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "majority_finder",
+   "args": [
+    [
+     "Red",
+     "Blue",
+     "Green",
+     "Yellow"
+    ]
+   ],
+   "expected": {
+    "value": ""
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "majority_finder",
+   "args": [
+    [
+     "Red",
+     "Blue",
+     "Red",
+     "Green",
+     "Red",
+     "Yellow"
+    ]
+   ],
+   "expected": {
+    "value": ""
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "majority_finder",
+   "args": [
+    [
+     "Red",
+     "Red",
+     "Blue",
+     "Blue",
+     "Red",
+     "Blue"
+    ]
+   ],
+   "expected": {
+    "value": ""
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "majority_finder",
+   "args": [
+    []
+   ],
+   "expected": {
+    "value": ""
+   }
+  }
+ ]
+}

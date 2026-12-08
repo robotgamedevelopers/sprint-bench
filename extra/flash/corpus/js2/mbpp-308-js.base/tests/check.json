@@ -1,0 +1,186 @@
+{
+ "canary": "sprint-corpus-bb555893-4f98-4b63-9ef3-af995907235c",
+ "language": "js",
+ "toolchain": [
+  {
+   "cmd": [
+    "node",
+    "--version"
+   ],
+   "min": "26"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "node",
+   "--check",
+   "solution.js"
+  ]
+ ],
+ "run": [
+  "node",
+  "tests/gate_driver.cjs"
+ ],
+ "interface": {
+  "functions": [
+   {
+    "ascii": true,
+    "name": "large_product",
+    "params": [
+     {
+      "name": "nums1",
+      "type": "list<int>"
+     },
+     {
+      "name": "nums2",
+      "type": "list<int>"
+     },
+     {
+      "name": "n",
+      "type": "int"
+     }
+    ],
+    "returns": "list<int>"
+   }
+  ],
+  "kind": "function"
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "large_product",
+   "args": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    [
+     3,
+     6,
+     8,
+     9,
+     10,
+     6
+    ],
+    3
+   ],
+   "expected": {
+    "value": [
+     60,
+     54,
+     50
+    ]
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "large_product",
+   "args": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    [
+     3,
+     6,
+     8,
+     9,
+     10,
+     6
+    ],
+    4
+   ],
+   "expected": {
+    "value": [
+     60,
+     54,
+     50,
+     48
+    ]
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "large_product",
+   "args": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    [
+     3,
+     6,
+     8,
+     9,
+     10,
+     6
+    ],
+    5
+   ],
+   "expected": {
+    "value": [
+     60,
+     54,
+     50,
+     48,
+     45
+    ]
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "large_product",
+   "args": [
+    [],
+    [],
+    0
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "large_product",
+   "args": [
+    [
+     -52
+    ],
+    [],
+    0
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "large_product",
+   "args": [
+    [
+     77,
+     -52,
+     0
+    ],
+    [],
+    0
+   ],
+   "expected": {
+    "value": []
+   }
+  }
+ ]
+}

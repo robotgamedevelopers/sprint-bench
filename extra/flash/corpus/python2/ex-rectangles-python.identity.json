@@ -1,0 +1,11 @@
+{
+ "aliases": [],
+ "identity": "card-identity/1",
+ "language": "python",
+ "port_of": null,
+ "problem_key": "exercism:rectangles",
+ "revision": 1,
+ "source_ids": [
+  "exercism/rectangles"
+ ]
+}

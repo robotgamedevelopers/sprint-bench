@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1249-e-by-elevator-or-stairs"
+ ],
+ "identity": "card-identity/1",
+ "language": "cpp",
+ "port_of": null,
+ "problem_key": "codeforces:1249E",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1249-e-by-elevator-or-stairs"
+ ]
+}

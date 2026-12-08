@@ -1,0 +1,11 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "exercism:hamming",
+ "language": "rust",
+ "revision": 2,
+ "aliases": [],
+ "port_of": null,
+ "source_ids": [
+  "exercism/hamming"
+ ]
+}

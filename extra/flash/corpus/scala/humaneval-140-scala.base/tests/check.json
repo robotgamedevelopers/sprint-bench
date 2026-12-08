@@ -1,0 +1,349 @@
+{
+ "canary": "sprint-corpus-be469471-2653-4953-94b1-a0c4f48ec3be",
+ "language": "scala",
+ "toolchain": [
+  {
+   "cmd": [
+    "scala-cli",
+    "version"
+   ],
+   "pattern": "(\\d+\\.\\d+(?:\\.\\d+)?)",
+   "min": "1.19"
+  }
+ ],
+ "env": {
+  "COURSIER_MODE": "offline"
+ },
+ "build": [
+  [
+   "scala-cli",
+   "--power",
+   "package",
+   "--server=false",
+   "--offline",
+   "-S",
+   "3.10.1",
+   "--assembly",
+   "-f",
+   "-o",
+   "tests/function.jar",
+   "--main-class",
+   "FunctionDriver",
+   "Solution.scala",
+   "tests/gate.scala"
+  ]
+ ],
+ "run": [
+  "java",
+  "-jar",
+  "tests/function.jar",
+  "tests/gate.cases"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "fix_spaces",
+    "params": [
+     {
+      "name": "text",
+      "type": "string"
+     }
+    ],
+    "returns": "string"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "fix_spaces",
+   "args": [
+    "Example"
+   ],
+   "expected": {
+    "value": "Example"
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "fix_spaces",
+   "args": [
+    "Mudasir Hanif "
+   ],
+   "expected": {
+    "value": "Mudasir_Hanif_"
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "fix_spaces",
+   "args": [
+    "Yellow Yellow  Dirty  Fellow"
+   ],
+   "expected": {
+    "value": "Yellow_Yellow__Dirty__Fellow"
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "fix_spaces",
+   "args": [
+    "Exa   mple"
+   ],
+   "expected": {
+    "value": "Exa-mple"
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "fix_spaces",
+   "args": [
+    "   Exa 1 2 2 mple"
+   ],
+   "expected": {
+    "value": "-Exa_1_2_2_mple"
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "fix_spaces",
+   "args": [
+    ""
+   ],
+   "expected": {
+    "value": ""
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "fix_spaces",
+   "args": [
+    "2"
+   ],
+   "expected": {
+    "value": "2"
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "fix_spaces",
+   "args": [
+    "1"
+   ],
+   "expected": {
+    "value": "1"
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "fix_spaces",
+   "args": [
+    "E"
+   ],
+   "expected": {
+    "value": "E"
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "fix_spaces",
+   "args": [
+    "R"
+   ],
+   "expected": {
+    "value": "R"
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "fix_spaces",
+   "args": [
+    "s"
+   ],
+   "expected": {
+    "value": "s"
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "fix_spaces",
+   "args": [
+    "3"
+   ],
+   "expected": {
+    "value": "3"
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "fix_spaces",
+   "args": [
+    "h"
+   ],
+   "expected": {
+    "value": "h"
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "fix_spaces",
+   "args": [
+    "T"
+   ],
+   "expected": {
+    "value": "T"
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "fix_spaces",
+   "args": [
+    "n"
+   ],
+   "expected": {
+    "value": "n"
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "fix_spaces",
+   "args": [
+    " "
+   ],
+   "expected": {
+    "value": "_"
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "fix_spaces",
+   "args": [
+    "m"
+   ],
+   "expected": {
+    "value": "m"
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "fix_spaces",
+   "args": [
+    "e"
+   ],
+   "expected": {
+    "value": "e"
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "fix_spaces",
+   "args": [
+    "a"
+   ],
+   "expected": {
+    "value": "a"
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "fix_spaces",
+   "args": [
+    "in"
+   ],
+   "expected": {
+    "value": "in"
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "fix_spaces",
+   "args": [
+    "   "
+   ],
+   "expected": {
+    "value": "-"
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "fix_spaces",
+   "args": [
+    "gs"
+   ],
+   "expected": {
+    "value": "gs"
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "fix_spaces",
+   "args": [
+    "  "
+   ],
+   "expected": {
+    "value": "__"
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "fix_spaces",
+   "args": [
+    "11"
+   ],
+   "expected": {
+    "value": "11"
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "fix_spaces",
+   "args": [
+    "wo"
+   ],
+   "expected": {
+    "value": "wo"
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "fix_spaces",
+   "args": [
+    "hh"
+   ],
+   "expected": {
+    "value": "hh"
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "fix_spaces",
+   "args": [
+    "hs"
+   ],
+   "expected": {
+    "value": "hs"
+   }
+  },
+  {
+   "id": "p027",
+   "fn": "fix_spaces",
+   "args": [
+    "-E"
+   ],
+   "expected": {
+    "value": "-E"
+   }
+  },
+  {
+   "id": "p028",
+   "fn": "fix_spaces",
+   "args": [
+    "ss"
+   ],
+   "expected": {
+    "value": "ss"
+   }
+  }
+ ]
+}

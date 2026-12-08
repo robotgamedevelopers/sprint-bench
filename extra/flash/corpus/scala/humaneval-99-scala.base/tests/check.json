@@ -1,0 +1,350 @@
+{
+ "canary": "sprint-corpus-3aade0fc-bee7-42c6-9bfd-6a4ec2d63cc3",
+ "language": "scala",
+ "toolchain": [
+  {
+   "cmd": [
+    "scala-cli",
+    "version"
+   ],
+   "pattern": "(\\d+\\.\\d+(?:\\.\\d+)?)",
+   "min": "1.19"
+  }
+ ],
+ "env": {
+  "COURSIER_MODE": "offline"
+ },
+ "build": [
+  [
+   "scala-cli",
+   "--power",
+   "package",
+   "--server=false",
+   "--offline",
+   "-S",
+   "3.10.1",
+   "--assembly",
+   "-f",
+   "-o",
+   "tests/function.jar",
+   "--main-class",
+   "FunctionDriver",
+   "Solution.scala",
+   "tests/gate.scala"
+  ]
+ ],
+ "run": [
+  "java",
+  "-jar",
+  "tests/function.jar",
+  "tests/gate.cases"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "closest_integer",
+    "params": [
+     {
+      "name": "value",
+      "type": "string"
+     }
+    ],
+    "returns": "int",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "closest_integer",
+   "args": [
+    "10"
+   ],
+   "expected": {
+    "value": 10
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "closest_integer",
+   "args": [
+    "14.5"
+   ],
+   "expected": {
+    "value": 15
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "closest_integer",
+   "args": [
+    "-15.5"
+   ],
+   "expected": {
+    "value": -16
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "closest_integer",
+   "args": [
+    "15.3"
+   ],
+   "expected": {
+    "value": 15
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "closest_integer",
+   "args": [
+    "0"
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "closest_integer",
+   "args": [
+    "6"
+   ],
+   "expected": {
+    "value": 6
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "closest_integer",
+   "args": [
+    "5"
+   ],
+   "expected": {
+    "value": 5
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "closest_integer",
+   "args": [
+    "1"
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "closest_integer",
+   "args": [
+    "9"
+   ],
+   "expected": {
+    "value": 9
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "closest_integer",
+   "args": [
+    "00"
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "closest_integer",
+   "args": [
+    "1."
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "closest_integer",
+   "args": [
+    "0."
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "closest_integer",
+   "args": [
+    "01"
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "closest_integer",
+   "args": [
+    "-0"
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "closest_integer",
+   "args": [
+    ".5"
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "closest_integer",
+   "args": [
+    "3.6"
+   ],
+   "expected": {
+    "value": 4
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "closest_integer",
+   "args": [
+    "5.5"
+   ],
+   "expected": {
+    "value": 6
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "closest_integer",
+   "args": [
+    "0.5"
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "closest_integer",
+   "args": [
+    "1.6"
+   ],
+   "expected": {
+    "value": 2
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "closest_integer",
+   "args": [
+    "000"
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "closest_integer",
+   "args": [
+    "-5"
+   ],
+   "expected": {
+    "value": -5
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "closest_integer",
+   "args": [
+    "99"
+   ],
+   "expected": {
+    "value": 99
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "closest_integer",
+   "args": [
+    "0.9"
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "closest_integer",
+   "args": [
+    "11"
+   ],
+   "expected": {
+    "value": 11
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "closest_integer",
+   "args": [
+    "1.0"
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "closest_integer",
+   "args": [
+    "-9"
+   ],
+   "expected": {
+    "value": -9
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "closest_integer",
+   "args": [
+    "001"
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p027",
+   "fn": "closest_integer",
+   "args": [
+    "0.0"
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p028",
+   "fn": "closest_integer",
+   "args": [
+    "00."
+   ],
+   "expected": {
+    "value": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:131A",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:131-a-caps-lock"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/131-a-caps-lock"
+ ]
+}

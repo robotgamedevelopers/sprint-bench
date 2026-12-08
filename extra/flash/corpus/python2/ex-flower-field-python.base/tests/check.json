@@ -1,0 +1,282 @@
+{
+ "canary": "sprint-corpus-c0a7c96c-61d1-4758-9408-bd6336f031c9",
+ "language": "python",
+ "toolchain": [
+  {
+   "cmd": [
+    "python3",
+    "--version"
+   ],
+   "min": "3.11"
+  }
+ ],
+ "env": {
+  "PYTHONDONTWRITEBYTECODE": "1"
+ },
+ "build": [
+  [
+   "python3",
+   "-I",
+   "-B",
+   "-c",
+   "import ast, sys; ast.parse(open(sys.argv[1]).read(), sys.argv[1])",
+   "flower_field.py"
+  ]
+ ],
+ "run": [
+  "python3",
+  "-I",
+  "-B",
+  "tests/gate_driver.py"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "annotate",
+    "params": [
+     {
+      "name": "garden",
+      "type": "list<string>"
+     }
+    ],
+    "returns": "list<string>",
+    "errors": false,
+    "compare": "exact",
+    "ascii": true,
+    "doc": "garden is rows of equal length of ' ' (empty) and '*' (flower); return it with each empty square that touches (horizontally, vertically or diagonally) at least one flower replaced by that count as a digit 1..8; flowers and squares touching no flower are unchanged"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "fn": "annotate",
+   "args": [
+    []
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "annotate",
+   "args": [
+    [
+     ""
+    ]
+   ],
+   "expected": {
+    "value": [
+     ""
+    ]
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "annotate",
+   "args": [
+    [
+     "   ",
+     "   ",
+     "   "
+    ]
+   ],
+   "expected": {
+    "value": [
+     "   ",
+     "   ",
+     "   "
+    ]
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "annotate",
+   "args": [
+    [
+     "***",
+     "***",
+     "***"
+    ]
+   ],
+   "expected": {
+    "value": [
+     "***",
+     "***",
+     "***"
+    ]
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "annotate",
+   "args": [
+    [
+     "   ",
+     " * ",
+     "   "
+    ]
+   ],
+   "expected": {
+    "value": [
+     "111",
+     "1*1",
+     "111"
+    ]
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "annotate",
+   "args": [
+    [
+     "***",
+     "* *",
+     "***"
+    ]
+   ],
+   "expected": {
+    "value": [
+     "***",
+     "*8*",
+     "***"
+    ]
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "annotate",
+   "args": [
+    [
+     " * * "
+    ]
+   ],
+   "expected": {
+    "value": [
+     "1*2*1"
+    ]
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "annotate",
+   "args": [
+    [
+     "*   *"
+    ]
+   ],
+   "expected": {
+    "value": [
+     "*1 1*"
+    ]
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "annotate",
+   "args": [
+    [
+     " ",
+     "*",
+     " ",
+     "*",
+     " "
+    ]
+   ],
+   "expected": {
+    "value": [
+     "1",
+     "*",
+     "2",
+     "*",
+     "1"
+    ]
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "annotate",
+   "args": [
+    [
+     "*",
+     " ",
+     " ",
+     " ",
+     "*"
+    ]
+   ],
+   "expected": {
+    "value": [
+     "*",
+     "1",
+     " ",
+     "1",
+     "*"
+    ]
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "annotate",
+   "args": [
+    [
+     "  *  ",
+     "  *  ",
+     "*****",
+     "  *  ",
+     "  *  "
+    ]
+   ],
+   "expected": {
+    "value": [
+     " 2*2 ",
+     "25*52",
+     "*****",
+     "25*52",
+     " 2*2 "
+    ]
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "annotate",
+   "args": [
+    [
+     " *  * ",
+     "  *   ",
+     "    * ",
+     "   * *",
+     " *  * ",
+     "      "
+    ]
+   ],
+   "expected": {
+    "value": [
+     "1*22*1",
+     "12*322",
+     " 123*2",
+     "112*4*",
+     "1*22*2",
+     "111111"
+    ]
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "annotate",
+   "args": [
+    [
+     " ** "
+    ]
+   ],
+   "expected": {
+    "value": [
+     "1**1"
+    ]
+   }
+  }
+ ],
+ "result_encoding": "python-containers-v1"
+}

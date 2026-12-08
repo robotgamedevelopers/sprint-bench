@@ -298,7 +298,7 @@ class PanelTest(unittest.TestCase):
     def test_every_card_is_listed_once(self):
         cards = [c["card"] for c in panel.load()["cards"]]
         self.assertEqual(len(cards), len(set(cards)))
-        self.assertEqual(len(cards), len(list((panel.ROOT / "cards").glob("*/*.md"))))
+        self.assertEqual(set(cards), {f"{p.parent.name}/{p.stem}" for p in panel.language_cards()})
 
     # --- review finding 4: the stored rows are checked, not only the stored digest
 

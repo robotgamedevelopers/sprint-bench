@@ -28,9 +28,16 @@ def sha(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
 
 
+def language_cards() -> list[Path]:
+    """The original language panel shares its parent directory with tier browse pages."""
+    tiers = {"flash", "pro", "heavy", "frontier", "beyond"}
+    return sorted(card for card in (ROOT / "cards").glob("*/*.md")
+                  if card.parent.name not in tiers)
+
+
 def card_rows() -> list[dict]:
     rows = []
-    for path in sorted((ROOT / "cards").glob("*/*.md")):
+    for path in language_cards():
         text = path.read_bytes()
         front, body = text[4:].split(b"\n---\n", 1)
         meta = dict(line.split(": ", 1) for line in front.decode().splitlines() if ": " in line)

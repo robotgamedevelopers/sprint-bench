@@ -1,0 +1,53 @@
+{
+ "canary": "sprint-corpus-24b7fb78-d904-470b-9b6f-bd70eeb030b9",
+ "language": "cpp",
+ "toolchain": [
+  {
+   "cmd": [
+    "c++",
+    "--version"
+   ],
+   "pattern": "version (\\d+\\.\\d+(?:\\.\\d+)?)"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "c++",
+   "-std=c++20",
+   "-O2",
+   "-o",
+   "tests/main.bin",
+   "main.cpp"
+  ]
+ ],
+ "run": [
+  "tests/main.bin"
+ ],
+ "interface": {
+  "kind": "stdio",
+  "compare": "lines",
+  "checker": null,
+  "limits": {
+   "time_ms": 2000,
+   "memory_mb": 256
+  }
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "stdin": "4\nAnn\nAnna\nSabrina\nJohn\nPetrov\nIvanova\nStoltz\nAbacaba\n",
+   "expected": {
+    "stdout": "Ann Abacaba, Anna Ivanova, John Petrov, Sabrina Stoltz\n"
+   }
+  },
+  {
+   "id": "p002",
+   "stdin": "4\nAa\nAb\nAc\nBa\nAd\nAe\nBb\nBc\n",
+   "expected": {
+    "stdout": "Aa Ad, Ab Ae, Ac Bb, Ba Bc\n"
+   }
+  }
+ ],
+ "time_factor": 1.0
+}

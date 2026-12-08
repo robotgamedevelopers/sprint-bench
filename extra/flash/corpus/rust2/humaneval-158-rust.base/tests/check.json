@@ -1,0 +1,496 @@
+{
+ "canary": "sprint-corpus-40b4b8b5-8048-4b35-9190-cd73a1f762af",
+ "language": "rust",
+ "toolchain": [
+  {
+   "cmd": [
+    "rustc",
+    "--version"
+   ],
+   "pattern": "rustc (\\d+\\.\\d+(?:\\.\\d+)?)",
+   "min": "1.98"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "rustc",
+   "--edition=2021",
+   "-C",
+   "debuginfo=0",
+   "-o",
+   "tests/gate.bin",
+   "tests/gate_driver.rs"
+  ]
+ ],
+ "run": [
+  "tests/gate.bin"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "find_max",
+    "params": [
+     {
+      "name": "words",
+      "type": "list<string>"
+     }
+    ],
+    "returns": "string",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "find_max",
+   "args": [
+    [
+     "name",
+     "of",
+     "string"
+    ]
+   ],
+   "expected": {
+    "value": "string"
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "find_max",
+   "args": [
+    [
+     "name",
+     "enam",
+     "game"
+    ]
+   ],
+   "expected": {
+    "value": "enam"
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "find_max",
+   "args": [
+    [
+     "aaaaaaa",
+     "bb",
+     "cc"
+    ]
+   ],
+   "expected": {
+    "value": "aaaaaaa"
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "find_max",
+   "args": [
+    [
+     "abc",
+     "cba"
+    ]
+   ],
+   "expected": {
+    "value": "abc"
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "find_max",
+   "args": [
+    [
+     "play",
+     "this",
+     "game",
+     "of",
+     "footbott"
+    ]
+   ],
+   "expected": {
+    "value": "footbott"
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "find_max",
+   "args": [
+    [
+     "we",
+     "are",
+     "gonna",
+     "rock"
+    ]
+   ],
+   "expected": {
+    "value": "gonna"
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "find_max",
+   "args": [
+    [
+     "we",
+     "are",
+     "a",
+     "mad",
+     "nation"
+    ]
+   ],
+   "expected": {
+    "value": "nation"
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "find_max",
+   "args": [
+    [
+     "this",
+     "is",
+     "a",
+     "prrk"
+    ]
+   ],
+   "expected": {
+    "value": "this"
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "find_max",
+   "args": [
+    [
+     "b"
+    ]
+   ],
+   "expected": {
+    "value": "b"
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "find_max",
+   "args": [
+    [
+     "play",
+     "play",
+     "play"
+    ]
+   ],
+   "expected": {
+    "value": "play"
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "find_max",
+   "args": [
+    [
+     ""
+    ]
+   ],
+   "expected": {
+    "value": ""
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "find_max",
+   "args": [
+    [
+     "f"
+    ]
+   ],
+   "expected": {
+    "value": "f"
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "find_max",
+   "args": [
+    [
+     "q"
+    ]
+   ],
+   "expected": {
+    "value": "q"
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "find_max",
+   "args": [
+    [
+     "c"
+    ]
+   ],
+   "expected": {
+    "value": "c"
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "find_max",
+   "args": [
+    [
+     "c",
+     ""
+    ]
+   ],
+   "expected": {
+    "value": "c"
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "find_max",
+   "args": [
+    [
+     "llo"
+    ]
+   ],
+   "expected": {
+    "value": "llo"
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "find_max",
+   "args": [
+    [
+     "cat"
+    ]
+   ],
+   "expected": {
+    "value": "cat"
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "find_max",
+   "args": [
+    [
+     "cba"
+    ]
+   ],
+   "expected": {
+    "value": "cba"
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "find_max",
+   "args": [
+    [
+     "kiw"
+    ]
+   ],
+   "expected": {
+    "value": "kiw"
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "find_max",
+   "args": [
+    [
+     "q",
+     "q"
+    ]
+   ],
+   "expected": {
+    "value": "q"
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "find_max",
+   "args": [
+    [
+     "ff",
+     ""
+    ]
+   ],
+   "expected": {
+    "value": "ff"
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "find_max",
+   "args": [
+    [
+     "f",
+     "ff"
+    ]
+   ],
+   "expected": {
+    "value": "f"
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "find_max",
+   "args": [
+    [
+     "defg"
+    ]
+   ],
+   "expected": {
+    "value": "defg"
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "find_max",
+   "args": [
+    [
+     "hello"
+    ]
+   ],
+   "expected": {
+    "value": "hello"
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "find_max",
+   "args": [
+    [
+     "o",
+     "xyx"
+    ]
+   ],
+   "expected": {
+    "value": "xyx"
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "find_max",
+   "args": [
+    [
+     "a",
+     "b",
+     "c"
+    ]
+   ],
+   "expected": {
+    "value": "a"
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "find_max",
+   "args": [
+    [
+     "f",
+     "ff",
+     ""
+    ]
+   ],
+   "expected": {
+    "value": "f"
+   }
+  },
+  {
+   "id": "p027",
+   "fn": "find_max",
+   "args": [
+    [
+     "cc",
+     "c",
+     ""
+    ]
+   ],
+   "expected": {
+    "value": "c"
+   }
+  },
+  {
+   "id": "p028",
+   "fn": "find_max",
+   "args": [
+    [
+     "ff",
+     "",
+     ""
+    ]
+   ],
+   "expected": {
+    "value": "ff"
+   }
+  },
+  {
+   "id": "p029",
+   "fn": "find_max",
+   "args": [
+    [
+     "qr",
+     "pqr"
+    ]
+   ],
+   "expected": {
+    "value": "pqr"
+   }
+  },
+  {
+   "id": "p030",
+   "fn": "find_max",
+   "args": [
+    [
+     "xyz",
+     "pqr"
+    ]
+   ],
+   "expected": {
+    "value": "pqr"
+   }
+  },
+  {
+   "id": "p031",
+   "fn": "find_max",
+   "args": [
+    [
+     "xyx",
+     "wyx"
+    ]
+   ],
+   "expected": {
+    "value": "wyx"
+   }
+  },
+  {
+   "id": "p032",
+   "fn": "find_max",
+   "args": [
+    [
+     "cat",
+     "act"
+    ]
+   ],
+   "expected": {
+    "value": "act"
+   }
+  },
+  {
+   "id": "p033",
+   "fn": "find_max",
+   "args": [
+    [
+     "tac",
+     "act"
+    ]
+   ],
+   "expected": {
+    "value": "act"
+   }
+  }
+ ]
+}

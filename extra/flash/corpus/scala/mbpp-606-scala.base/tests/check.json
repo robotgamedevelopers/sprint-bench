@@ -1,0 +1,332 @@
+{
+ "canary": "sprint-corpus-407ee2cf-3afe-4448-9c03-8d0eb02c48d5",
+ "language": "scala",
+ "toolchain": [
+  {
+   "cmd": [
+    "scala-cli",
+    "version"
+   ],
+   "pattern": "(\\d+\\.\\d+(?:\\.\\d+)?)",
+   "min": "1.19"
+  }
+ ],
+ "env": {
+  "COURSIER_MODE": "offline"
+ },
+ "build": [
+  [
+   "scala-cli",
+   "--power",
+   "package",
+   "--server=false",
+   "--offline",
+   "-S",
+   "3.10.1",
+   "--assembly",
+   "-f",
+   "-o",
+   "tests/function.jar",
+   "--main-class",
+   "FunctionDriver",
+   "Solution.scala",
+   "tests/gate.scala"
+  ]
+ ],
+ "run": [
+  "java",
+  "-jar",
+  "tests/function.jar",
+  "tests/gate.cases"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "radian_degree",
+    "params": [
+     {
+      "name": "degree",
+      "type": "int"
+     }
+    ],
+    "returns": "float",
+    "compare": "float",
+    "tolerance": 1e-06,
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "radian_degree",
+   "args": [
+    90
+   ],
+   "expected": {
+    "value": 1.5707963267948966
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "radian_degree",
+   "args": [
+    60
+   ],
+   "expected": {
+    "value": 1.0471975511965976
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "radian_degree",
+   "args": [
+    120
+   ],
+   "expected": {
+    "value": 2.0943951023931953
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "radian_degree",
+   "args": [
+    0
+   ],
+   "expected": {
+    "value": 0.0
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "radian_degree",
+   "args": [
+    88
+   ],
+   "expected": {
+    "value": 1.53588974175501
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "radian_degree",
+   "args": [
+    44
+   ],
+   "expected": {
+    "value": 0.767944870877505
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "radian_degree",
+   "args": [
+    -88
+   ],
+   "expected": {
+    "value": -1.53588974175501
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "radian_degree",
+   "args": [
+    87
+   ],
+   "expected": {
+    "value": 1.5184364492350666
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "radian_degree",
+   "args": [
+    32
+   ],
+   "expected": {
+    "value": 0.5585053606381855
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "radian_degree",
+   "args": [
+    -261
+   ],
+   "expected": {
+    "value": -4.5553093477052
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "radian_degree",
+   "args": [
+    31
+   ],
+   "expected": {
+    "value": 0.5410520681182421
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "radian_degree",
+   "args": [
+    86
+   ],
+   "expected": {
+    "value": 1.5009831567151233
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "radian_degree",
+   "args": [
+    89
+   ],
+   "expected": {
+    "value": 1.5533430342749535
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "radian_degree",
+   "args": [
+    85
+   ],
+   "expected": {
+    "value": 1.4835298641951802
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "radian_degree",
+   "args": [
+    43
+   ],
+   "expected": {
+    "value": 0.7504915783575616
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "radian_degree",
+   "args": [
+    18
+   ],
+   "expected": {
+    "value": 0.3141592653589793
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "radian_degree",
+   "args": [
+    -82
+   ],
+   "expected": {
+    "value": -1.43116998663535
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "radian_degree",
+   "args": [
+    29
+   ],
+   "expected": {
+    "value": 0.5061454830783556
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "radian_degree",
+   "args": [
+    42
+   ],
+   "expected": {
+    "value": 0.7330382858376184
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "radian_degree",
+   "args": [
+    9
+   ],
+   "expected": {
+    "value": 0.15707963267948966
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "radian_degree",
+   "args": [
+    28
+   ],
+   "expected": {
+    "value": 0.4886921905584123
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "radian_degree",
+   "args": [
+    63
+   ],
+   "expected": {
+    "value": 1.0995574287564276
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "radian_degree",
+   "args": [
+    91
+   ],
+   "expected": {
+    "value": 1.5882496193148399
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "radian_degree",
+   "args": [
+    62
+   ],
+   "expected": {
+    "value": 1.0821041362364843
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "radian_degree",
+   "args": [
+    -270
+   ],
+   "expected": {
+    "value": -4.71238898038469
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "radian_degree",
+   "args": [
+    -92
+   ],
+   "expected": {
+    "value": -1.605702911834783
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "radian_degree",
+   "args": [
+    -179
+   ],
+   "expected": {
+    "value": -3.12413936106985
+   }
+  }
+ ]
+}

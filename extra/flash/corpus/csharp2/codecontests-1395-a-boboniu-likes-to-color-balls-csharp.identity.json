@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1395-a-boboniu-likes-to-color-balls"
+ ],
+ "identity": "card-identity/1",
+ "language": "csharp",
+ "port_of": null,
+ "problem_key": "codeforces:1395A",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1395-a-boboniu-likes-to-color-balls"
+ ]
+}

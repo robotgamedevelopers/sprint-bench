@@ -1,0 +1,414 @@
+{
+ "canary": "sprint-corpus-7e701639-07c5-48df-9c58-8933412820b2",
+ "language": "python",
+ "toolchain": [
+  {
+   "cmd": [
+    "python3",
+    "--version"
+   ],
+   "min": "3.11"
+  }
+ ],
+ "env": {
+  "PYTHONDONTWRITEBYTECODE": "1"
+ },
+ "build": [
+  [
+   "python3",
+   "-I",
+   "-B",
+   "-c",
+   "import ast, sys; ast.parse(open(sys.argv[1]).read(), sys.argv[1])",
+   "310.py"
+  ]
+ ],
+ "run": [
+  "python3",
+  "-I",
+  "-B",
+  "tests/gate_driver.py"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "string_to_tuple",
+    "params": [
+     {
+      "name": "str1",
+      "type": "string"
+     }
+    ],
+    "returns": "list<string>"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "string_to_tuple",
+   "args": [
+    "python 3.0"
+   ],
+   "expected": {
+    "value": [
+     "p",
+     "y",
+     "t",
+     "h",
+     "o",
+     "n",
+     "3",
+     ".",
+     "0"
+    ]
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "string_to_tuple",
+   "args": [
+    "item1"
+   ],
+   "expected": {
+    "value": [
+     "i",
+     "t",
+     "e",
+     "m",
+     "1"
+    ]
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "string_to_tuple",
+   "args": [
+    "15.10"
+   ],
+   "expected": {
+    "value": [
+     "1",
+     "5",
+     ".",
+     "1",
+     "0"
+    ]
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "string_to_tuple",
+   "args": [
+    ""
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "string_to_tuple",
+   "args": [
+    "   "
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "string_to_tuple",
+   "args": [
+    "\n\t"
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "string_to_tuple",
+   "args": [
+    "    "
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "string_to_tuple",
+   "args": [
+    "1"
+   ],
+   "expected": {
+    "value": [
+     "1"
+    ]
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "string_to_tuple",
+   "args": [
+    "\n\n\t"
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "string_to_tuple",
+   "args": [
+    "        "
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "string_to_tuple",
+   "args": [
+    "05"
+   ],
+   "expected": {
+    "value": [
+     "0",
+     "5"
+    ]
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "string_to_tuple",
+   "args": [
+    "10"
+   ],
+   "expected": {
+    "value": [
+     "1",
+     "0"
+    ]
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "string_to_tuple",
+   "args": [
+    " 10   "
+   ],
+   "expected": {
+    "value": [
+     "1",
+     "0"
+    ]
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "string_to_tuple",
+   "args": [
+    "ite"
+   ],
+   "expected": {
+    "value": [
+     "i",
+     "t",
+     "e"
+    ]
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "string_to_tuple",
+   "args": [
+    "çêë"
+   ],
+   "expected": {
+    "value": [
+     "ç",
+     "ê",
+     "ë"
+    ]
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "string_to_tuple",
+   "args": [
+    "055"
+   ],
+   "expected": {
+    "value": [
+     "0",
+     "5",
+     "5"
+    ]
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "string_to_tuple",
+   "args": [
+    "100"
+   ],
+   "expected": {
+    "value": [
+     "1",
+     "0",
+     "0"
+    ]
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "string_to_tuple",
+   "args": [
+    " 1 0   "
+   ],
+   "expected": {
+    "value": [
+     "1",
+     "0"
+    ]
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "string_to_tuple",
+   "args": [
+    " 100   "
+   ],
+   "expected": {
+    "value": [
+     "1",
+     "0",
+     "0"
+    ]
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "string_to_tuple",
+   "args": [
+    " 110   "
+   ],
+   "expected": {
+    "value": [
+     "1",
+     "1",
+     "0"
+    ]
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "string_to_tuple",
+   "args": [
+    "çèêë"
+   ],
+   "expected": {
+    "value": [
+     "ç",
+     "è",
+     "ê",
+     "ë"
+    ]
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "string_to_tuple",
+   "args": [
+    "tite"
+   ],
+   "expected": {
+    "value": [
+     "t",
+     "i",
+     "t",
+     "e"
+    ]
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "string_to_tuple",
+   "args": [
+    "5ite"
+   ],
+   "expected": {
+    "value": [
+     "5",
+     "i",
+     "t",
+     "e"
+    ]
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "string_to_tuple",
+   "args": [
+    "it33"
+   ],
+   "expected": {
+    "value": [
+     "i",
+     "t",
+     "3",
+     "3"
+    ]
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "string_to_tuple",
+   "args": [
+    "çêêë"
+   ],
+   "expected": {
+    "value": [
+     "ç",
+     "ê",
+     "ê",
+     "ë"
+    ]
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "string_to_tuple",
+   "args": [
+    "tem3"
+   ],
+   "expected": {
+    "value": [
+     "t",
+     "e",
+     "m",
+     "3"
+    ]
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "string_to_tuple",
+   "args": [
+    "worl"
+   ],
+   "expected": {
+    "value": [
+     "w",
+     "o",
+     "r",
+     "l"
+    ]
+   }
+  }
+ ]
+}

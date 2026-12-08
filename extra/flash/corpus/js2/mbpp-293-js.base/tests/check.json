@@ -1,0 +1,82 @@
+{
+ "canary": "sprint-corpus-c47a0535-1eb2-4d9d-9d39-af6a1811fe07",
+ "language": "js",
+ "toolchain": [
+  {
+   "cmd": [
+    "node",
+    "--version"
+   ],
+   "min": "26"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "node",
+   "--check",
+   "solution.js"
+  ]
+ ],
+ "run": [
+  "node",
+  "tests/gate_driver.cjs"
+ ],
+ "interface": {
+  "functions": [
+   {
+    "ascii": true,
+    "compare": "float",
+    "name": "otherside_rightangle",
+    "params": [
+     {
+      "name": "w",
+      "type": "int"
+     },
+     {
+      "name": "h",
+      "type": "int"
+     }
+    ],
+    "returns": "float",
+    "tolerance": 0.0001
+   }
+  ],
+  "kind": "function"
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "otherside_rightangle",
+   "args": [
+    7,
+    8
+   ],
+   "expected": {
+    "value": 10.63014581273465
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "otherside_rightangle",
+   "args": [
+    3,
+    4
+   ],
+   "expected": {
+    "value": 5.0
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "otherside_rightangle",
+   "args": [
+    7,
+    15
+   ],
+   "expected": {
+    "value": 16.55294535724685
+   }
+  }
+ ]
+}

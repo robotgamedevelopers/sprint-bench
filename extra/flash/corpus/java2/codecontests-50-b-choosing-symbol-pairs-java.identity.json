@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:50B",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:50-b-choosing-symbol-pairs"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/50-b-choosing-symbol-pairs"
+ ]
+}

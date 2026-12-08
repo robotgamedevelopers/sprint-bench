@@ -6,10 +6,10 @@ Originally built to help optimize [inky](https://github.com/robotgamedevelopers/
 
 | Browse cards | Difficulty target |
 | --- | --- |
-| [Flash](https://github.com/robotgamedevelopers/sprint-bench/tree/stella/flash-pro-1000/flash/) | Fast, easy tasks that inky solves. |
-| [Pro](https://github.com/robotgamedevelopers/sprint-bench/tree/stella/flash-pro-1000/pro/) | Tasks that inky fails, but DeepSeek v4.1 Flash solves. |
-| [Heavy](https://github.com/robotgamedevelopers/sprint-bench/tree/stella/flash-pro-1000/heavy/) | Tasks that DeepSeek v4.1 Flash fails, but most of the other models solve. |
-| [Frontier](https://github.com/robotgamedevelopers/sprint-bench/tree/stella/flash-pro-1000/frontier/) | Heavy cards that DeepSeek v4.0 Pro fails. |
+| [Flash](cards/flash/) | Fast, easy tasks that inky solves. |
+| [Pro](cards/pro/) | Tasks that inky fails, but DeepSeek v4.1 Flash solves. |
+| [Heavy](cards/heavy/) | Tasks that DeepSeek v4.1 Flash fails, but most of the other models solve. |
+| [Frontier](cards/frontier/) | Heavy cards that DeepSeek v4.0 Pro fails. |
 
 Rules: First attempt only. Medium effort unless otherwise specified.
 

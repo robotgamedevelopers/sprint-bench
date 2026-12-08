@@ -1,0 +1,142 @@
+{
+ "canary": "sprint-corpus-99993c8d-6699-4e84-9c6b-bb273067ad14",
+ "language": "java",
+ "toolchain": [
+  {
+   "cmd": [
+    "javac",
+    "-version"
+   ],
+   "min": "21",
+   "pattern": "(\\d+)(?:\\.\\d+)?"
+  },
+  {
+   "cmd": [
+    "java",
+    "-version"
+   ],
+   "min": "21",
+   "pattern": "(\\d+)(?:\\.\\d+)?"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "javac",
+   "-J-XX:ActiveProcessorCount=1",
+   "--release",
+   "21",
+   "-encoding",
+   "UTF-8",
+   "-d",
+   "tests/gate/classes",
+   "CardTuple.java",
+   "Solution.java",
+   "tests/gate/CardDriver.java"
+  ]
+ ],
+ "run": [
+  "java",
+  "-XX:ActiveProcessorCount=1",
+  "-cp",
+  "tests/gate/classes",
+  "CardDriver",
+  "tests/gate/inputs.tsv"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "majority_finder",
+    "params": [
+     {
+      "name": "colors",
+      "type": "list<string>"
+     }
+    ],
+    "returns": "string",
+    "errors": false,
+    "compare": "exact",
+    "ascii": true,
+    "doc": "the color occurring more than half the time, or \"\" when there is none"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "fn": "majority_finder",
+   "args": [
+    [
+     "Red",
+     "Blue",
+     "Red",
+     "Red",
+     "Yellow"
+    ]
+   ],
+   "expected": {
+    "value": "Red"
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "majority_finder",
+   "args": [
+    [
+     "Red",
+     "Blue",
+     "Green",
+     "Yellow"
+    ]
+   ],
+   "expected": {
+    "value": ""
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "majority_finder",
+   "args": [
+    [
+     "Red",
+     "Blue",
+     "Red",
+     "Green",
+     "Red",
+     "Yellow"
+    ]
+   ],
+   "expected": {
+    "value": ""
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "majority_finder",
+   "args": [
+    [
+     "Red",
+     "Red",
+     "Blue",
+     "Blue",
+     "Red",
+     "Blue"
+    ]
+   ],
+   "expected": {
+    "value": ""
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "majority_finder",
+   "args": [
+    []
+   ],
+   "expected": {
+    "value": ""
+   }
+  }
+ ]
+}

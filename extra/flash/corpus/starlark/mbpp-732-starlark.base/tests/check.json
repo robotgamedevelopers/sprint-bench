@@ -1,0 +1,327 @@
+{
+ "canary": "sprint-corpus-f24ed91a-e0a2-4df3-9f67-b95ce057a6d7",
+ "language": "starlark",
+ "toolchain": [
+  {
+   "cmd": [
+    "go",
+    "env",
+    "GOVERSION"
+   ],
+   "min": "1.26",
+   "pattern": "go(\\d+\\.\\d+(?:\\.\\d+)?)"
+  }
+ ],
+ "env": {
+  "CGO_ENABLED": "0",
+  "GOTOOLCHAIN": "local",
+  "GOPROXY": "off",
+  "GOFLAGS": "-mod=vendor -buildvcs=false",
+  "GOWORK": "off",
+  "GOSUMDB": "off"
+ },
+ "build": [
+  [
+   "go",
+   "build",
+   "-C",
+   "tests/gate",
+   "-o",
+   "../gate.bin",
+   "."
+  ]
+ ],
+ "run": [
+  "tests/gate.bin",
+  "solution.star",
+  "tests/gate.calls"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "replace_specialchar",
+    "params": [
+     {
+      "name": "text",
+      "type": "string"
+     }
+    ],
+    "returns": "string",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "replace_specialchar",
+   "args": [
+    "Python language, Programming language."
+   ],
+   "expected": {
+    "value": "Python:language::Programming:language:"
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "replace_specialchar",
+   "args": [
+    "a b c,d e f"
+   ],
+   "expected": {
+    "value": "a:b:c:d:e:f"
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "replace_specialchar",
+   "args": [
+    "ram reshma,ram rahim"
+   ],
+   "expected": {
+    "value": "ram:reshma:ram:rahim"
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "replace_specialchar",
+   "args": [
+    ""
+   ],
+   "expected": {
+    "value": ""
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "replace_specialchar",
+   "args": [
+    "c"
+   ],
+   "expected": {
+    "value": "c"
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "replace_specialchar",
+   "args": [
+    "It"
+   ],
+   "expected": {
+    "value": "It"
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "replace_specialchar",
+   "args": [
+    "is"
+   ],
+   "expected": {
+    "value": "is"
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "replace_specialchar",
+   "args": [
+    "No"
+   ],
+   "expected": {
+    "value": "No"
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "replace_specialchar",
+   "args": [
+    "..."
+   ],
+   "expected": {
+    "value": ":::"
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "replace_specialchar",
+   "args": [
+    "5.6"
+   ],
+   "expected": {
+    "value": "5:6"
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "replace_specialchar",
+   "args": [
+    "has"
+   ],
+   "expected": {
+    "value": "has"
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "replace_specialchar",
+   "args": [
+    "and"
+   ],
+   "expected": {
+    "value": "and"
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "replace_specialchar",
+   "args": [
+    "1.2"
+   ],
+   "expected": {
+    "value": "1:2"
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "replace_specialchar",
+   "args": [
+    "dot."
+   ],
+   "expected": {
+    "value": "dot:"
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "replace_specialchar",
+   "args": [
+    "This"
+   ],
+   "expected": {
+    "value": "This"
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "replace_specialchar",
+   "args": [
+    "cond"
+   ],
+   "expected": {
+    "value": "cond"
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "replace_specialchar",
+   "args": [
+    "VWtW"
+   ],
+   "expected": {
+    "value": "VWtW"
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "replace_specialchar",
+   "args": [
+    "1,2d"
+   ],
+   "expected": {
+    "value": "1:2d"
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "replace_specialchar",
+   "args": [
+    "...."
+   ],
+   "expected": {
+    "value": "::::"
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "replace_specialchar",
+   "args": [
+    "55.6"
+   ],
+   "expected": {
+    "value": "55:6"
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "replace_specialchar",
+   "args": [
+    "coma"
+   ],
+   "expected": {
+    "value": "coma"
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "replace_specialchar",
+   "args": [
+    "coond"
+   ],
+   "expected": {
+    "value": "coond"
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "replace_specialchar",
+   "args": [
+    "comma"
+   ],
+   "expected": {
+    "value": "comma"
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "replace_specialchar",
+   "args": [
+    "3,5.6"
+   ],
+   "expected": {
+    "value": "3:5:6"
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "replace_specialchar",
+   "args": [
+    "TThis"
+   ],
+   "expected": {
+    "value": "TThis"
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "replace_specialchar",
+   "args": [
+    "3,545"
+   ],
+   "expected": {
+    "value": "3:545"
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "replace_specialchar",
+   "args": [
+    "VWWtW"
+   ],
+   "expected": {
+    "value": "VWWtW"
+   }
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "canary": "sprint-corpus-5cf3e2c8-df54-43d1-99b5-e61c013a4251",
+ "language": "kotlin",
+ "toolchain": [
+  {
+   "cmd": [
+    "kotlinc",
+    "-version"
+   ],
+   "min": "2.4",
+   "pattern": "kotlinc-jvm\\s+(\\d+\\.\\d+(?:\\.\\d+)?)"
+  },
+  {
+   "cmd": [
+    "java",
+    "-version"
+   ],
+   "min": "21",
+   "pattern": "version \"(\\d+(?:\\.\\d+){0,2})"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "kotlinc",
+   "Solution.kt",
+   "tests/gate.kt",
+   "-jvm-target",
+   "21",
+   "-include-runtime",
+   "-d",
+   "tests/gate.jar"
+  ]
+ ],
+ "run": [
+  "java",
+  "-cp",
+  "tests/gate.jar",
+  "carddriver.GateKt",
+  "tests/gate.calls"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "rectangle_area",
+    "params": [
+     {
+      "name": "l",
+      "type": "int"
+     },
+     {
+      "name": "b",
+      "type": "int"
+     }
+    ],
+    "returns": "int",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "rectangle_area",
+   "args": [
+    10,
+    20
+   ],
+   "expected": {
+    "value": 200
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "rectangle_area",
+   "args": [
+    10,
+    5
+   ],
+   "expected": {
+    "value": 50
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "rectangle_area",
+   "args": [
+    4,
+    2
+   ],
+   "expected": {
+    "value": 8
+   }
+  }
+ ]
+}

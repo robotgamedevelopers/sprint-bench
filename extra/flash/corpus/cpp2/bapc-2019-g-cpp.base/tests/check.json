@@ -1,0 +1,63 @@
+{
+ "canary": "sprint-corpus-c01e39e5-f6f3-4289-9f9f-cea466c324de",
+ "language": "cpp",
+ "toolchain": [
+  {
+   "cmd": [
+    "c++",
+    "--version"
+   ],
+   "pattern": "version (\\d+\\.\\d+(?:\\.\\d+)?)"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "c++",
+   "-std=c++20",
+   "-O2",
+   "-o",
+   "tests/main.bin",
+   "main.cpp"
+  ]
+ ],
+ "run": [
+  "tests/main.bin"
+ ],
+ "interface": {
+  "kind": "stdio",
+  "compare": "tokens",
+  "checker": null
+ },
+ "cases": [
+  {
+   "id": "s-sample-1",
+   "stdin": "5 5 3\n.....\n.###.\n.#.#.\n.###.\n.....\n",
+   "expected": {
+    "stdout": "81\n"
+   }
+  },
+  {
+   "id": "s-sample-2",
+   "stdin": "3 3 1\n#..\n.#.\n..#\n",
+   "expected": {
+    "stdout": "19\n"
+   }
+  },
+  {
+   "id": "s-sample-3",
+   "stdin": "4 6 3\n..##..\n.#..#.\n.#..#.\n..##..\n",
+   "expected": {
+    "stdout": "96\n"
+   }
+  },
+  {
+   "id": "s-sample-4",
+   "stdin": "1 1 1000000\n#\n",
+   "expected": {
+    "stdout": "4000004000001\n"
+   }
+  }
+ ],
+ "time_factor": 1.0
+}

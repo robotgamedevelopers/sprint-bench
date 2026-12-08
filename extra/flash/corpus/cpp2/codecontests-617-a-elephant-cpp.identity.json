@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:617A",
+ "language": "cpp",
+ "revision": 1,
+ "aliases": [
+  "codecontests:617-a-elephant"
+ ],
+ "source_ids": [
+  "codecontests/617-a-elephant"
+ ],
+ "port_of": null
+}

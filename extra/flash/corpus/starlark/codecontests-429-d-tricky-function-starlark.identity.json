@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:429-d-tricky-function"
+ ],
+ "identity": "card-identity/1",
+ "language": "starlark",
+ "port_of": null,
+ "problem_key": "codeforces:429D",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/429-d-tricky-function"
+ ]
+}

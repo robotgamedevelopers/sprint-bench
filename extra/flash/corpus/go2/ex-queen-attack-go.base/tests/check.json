@@ -1,0 +1,268 @@
+{
+ "canary": "sprint-corpus-79b73707-ace4-4fde-956d-dfcb3c333878",
+ "language": "go",
+ "toolchain": [
+  {
+   "cmd": [
+    "go",
+    "env",
+    "GOVERSION"
+   ],
+   "min": "1.26",
+   "pattern": "go(\\d+\\.\\d+(?:\\.\\d+)?)"
+  }
+ ],
+ "env": {
+  "CGO_ENABLED": "0",
+  "GOTOOLCHAIN": "local",
+  "GOPROXY": "off",
+  "GOFLAGS": "-mod=mod -buildvcs=false",
+  "GOWORK": "off",
+  "GONOSUMDB": "*",
+  "GOSUMDB": "off"
+ },
+ "build": [
+  [
+   "go",
+   "build",
+   "-o",
+   "tests/gate.bin",
+   "./cmd/gate"
+  ]
+ ],
+ "run": [
+  "tests/gate.bin"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "create",
+    "params": [
+     {
+      "name": "row",
+      "type": "int"
+     },
+     {
+      "name": "column",
+      "type": "int"
+     }
+    ],
+    "returns": "bool",
+    "errors": true,
+    "compare": "exact",
+    "doc": "validates a queen's position on the 8x8 board (rows and columns numbered 0 to 7): true when row and column are both in 0..7, an error otherwise"
+   },
+   {
+    "name": "can_attack",
+    "params": [
+     {
+      "name": "white",
+      "type": "list<int>"
+     },
+     {
+      "name": "black",
+      "type": "list<int>"
+     }
+    ],
+    "returns": "bool",
+    "errors": false,
+    "compare": "exact",
+    "doc": "white and black are two valid queens on different squares, each given as [row, column]; true when they share a row, a column or a diagonal"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "fn": "create",
+   "args": [
+    2,
+    2
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "create",
+   "args": [
+    -2,
+    2
+   ],
+   "expected": {
+    "error": "row not positive"
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "create",
+   "args": [
+    8,
+    4
+   ],
+   "expected": {
+    "error": "row not on board"
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "create",
+   "args": [
+    2,
+    -2
+   ],
+   "expected": {
+    "error": "column not positive"
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "create",
+   "args": [
+    4,
+    8
+   ],
+   "expected": {
+    "error": "column not on board"
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "can_attack",
+   "args": [
+    [
+     2,
+     4
+    ],
+    [
+     6,
+     6
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "can_attack",
+   "args": [
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     6
+    ]
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "can_attack",
+   "args": [
+    [
+     4,
+     5
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "can_attack",
+   "args": [
+    [
+     2,
+     2
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "can_attack",
+   "args": [
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "can_attack",
+   "args": [
+    [
+     2,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "can_attack",
+   "args": [
+    [
+     1,
+     7
+    ],
+    [
+     0,
+     6
+    ]
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "can_attack",
+   "args": [
+    [
+     4,
+     1
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  }
+ ]
+}

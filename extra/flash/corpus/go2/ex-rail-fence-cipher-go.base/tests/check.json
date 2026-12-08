@@ -1,0 +1,145 @@
+{
+ "canary": "sprint-corpus-32708750-7339-46ac-9bb1-d4e3a91af26e",
+ "language": "go",
+ "toolchain": [
+  {
+   "cmd": [
+    "go",
+    "env",
+    "GOVERSION"
+   ],
+   "min": "1.26",
+   "pattern": "go(\\d+\\.\\d+(?:\\.\\d+)?)"
+  }
+ ],
+ "env": {
+  "CGO_ENABLED": "0",
+  "GOTOOLCHAIN": "local",
+  "GOPROXY": "off",
+  "GOFLAGS": "-mod=mod -buildvcs=false",
+  "GOWORK": "off",
+  "GONOSUMDB": "*",
+  "GOSUMDB": "off"
+ },
+ "build": [
+  [
+   "go",
+   "build",
+   "-o",
+   "tests/gate.bin",
+   "./cmd/gate"
+  ]
+ ],
+ "run": [
+  "tests/gate.bin"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "encode",
+    "params": [
+     {
+      "name": "msg",
+      "type": "string"
+     },
+     {
+      "name": "rails",
+      "type": "int"
+     }
+    ],
+    "returns": "string",
+    "errors": false,
+    "compare": "exact",
+    "ascii": true,
+    "doc": "the rail fence encoding of msg on rails rails (rails >= 2): the characters are written in a zigzag down and up the rails, then read off rail by rail, top first. Every character, spaces and punctuation included, is kept"
+   },
+   {
+    "name": "decode",
+    "params": [
+     {
+      "name": "msg",
+      "type": "string"
+     },
+     {
+      "name": "rails",
+      "type": "int"
+     }
+    ],
+    "returns": "string",
+    "errors": false,
+    "compare": "exact",
+    "ascii": true,
+    "doc": "the inverse of encode: the plain text whose rail fence encoding on rails rails is msg"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "fn": "encode",
+   "args": [
+    "XOXOXOXOXOXOXOXOXO",
+    2
+   ],
+   "expected": {
+    "value": "XXXXXXXXXOOOOOOOOO"
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "encode",
+   "args": [
+    "WEAREDISCOVEREDFLEEATONCE",
+    3
+   ],
+   "expected": {
+    "value": "WECRLTEERDSOEEFEAOCAIVDEN"
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "encode",
+   "args": [
+    "EXERCISES",
+    4
+   ],
+   "expected": {
+    "value": "ESXIEECSR"
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "decode",
+   "args": [
+    "TEITELHDVLSNHDTISEIIEA",
+    3
+   ],
+   "expected": {
+    "value": "THEDEVILISINTHEDETAILS"
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "decode",
+   "args": [
+    "EIEXMSMESAORIWSCE",
+    5
+   ],
+   "expected": {
+    "value": "EXERCISMISAWESOME"
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "decode",
+   "args": [
+    "133714114238148966225439541018335470986172518171757571896261",
+    6
+   ],
+   "expected": {
+    "value": "112358132134558914423337761098715972584418167651094617711286"
+   }
+  }
+ ]
+}

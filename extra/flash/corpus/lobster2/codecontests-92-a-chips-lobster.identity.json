@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:92-a-chips"
+ ],
+ "identity": "card-identity/1",
+ "language": "lobster",
+ "port_of": null,
+ "problem_key": "codeforces:92A",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/92-a-chips"
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "canary": "sprint-corpus-a2d2bf36-d815-4597-9cdb-01654b627d12",
+ "language": "odin",
+ "toolchain": [
+  {
+   "cmd": [
+    "odin",
+    "version"
+   ],
+   "pattern": "(dev-\\d+-\\d+\\w*)",
+   "min": "dev-2026-11"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "odin",
+   "build",
+   "main",
+   "-out:tests/main.bin",
+   "-o:speed"
+  ]
+ ],
+ "run": [
+  "tests/main.bin"
+ ],
+ "interface": {
+  "kind": "stdio",
+  "compare": "tokens",
+  "checker": null,
+  "limits": {
+   "time_ms": 2000,
+   "memory_mb": 256
+  }
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "stdin": "10\n.S....S...\n..........\n...SSS....\n..........\n..........\n...GS.....\n....G...G.\n..........\n......G...\n..........\n",
+   "expected": {
+    "stdout": "UNIQUE\nSSSSSSSSSS\nSGGGGGGGGS\nSGSSSSSSGS\nSGSGGGGSGS\nSGSGSSGSGS\nSGSGSSGSGS\nSGSGGGGSGS\nSGSSSSSSGS\nSGGGGGGGGS\nSSSSSSSSSS\n"
+   }
+  },
+  {
+   "id": "p002",
+   "stdin": "4\nS...\n..G.\n....\n...S\n",
+   "expected": {
+    "stdout": "MULTIPLE\n"
+   }
+  },
+  {
+   "id": "p003",
+   "stdin": "6\nS.....\n....G.\n..S...\n.....S\n....G.\nG.....\n",
+   "expected": {
+    "stdout": "NONE\n"
+   }
+  },
+  {
+   "id": "p004",
+   "stdin": "1\n.\n",
+   "expected": {
+    "stdout": "NONE\n"
+   }
+  }
+ ],
+ "time_factor": 1.0
+}

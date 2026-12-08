@@ -1,0 +1,485 @@
+{
+ "canary": "sprint-corpus-dcfe0147-de63-46c8-9a87-14e6d6616442",
+ "language": "starlark",
+ "toolchain": [
+  {
+   "cmd": [
+    "go",
+    "env",
+    "GOVERSION"
+   ],
+   "min": "1.26",
+   "pattern": "go(\\d+\\.\\d+(?:\\.\\d+)?)"
+  }
+ ],
+ "env": {
+  "CGO_ENABLED": "0",
+  "GOTOOLCHAIN": "local",
+  "GOPROXY": "off",
+  "GOFLAGS": "-mod=vendor -buildvcs=false",
+  "GOWORK": "off",
+  "GOSUMDB": "off"
+ },
+ "build": [
+  [
+   "go",
+   "build",
+   "-C",
+   "tests/gate",
+   "-o",
+   "../gate.bin",
+   "."
+  ]
+ ],
+ "run": [
+  "tests/gate.bin",
+  "solution.star",
+  "tests/gate.calls"
+ ],
+ "interface": {
+  "functions": [
+   {
+    "ascii": true,
+    "name": "right_angle_triangle",
+    "params": [
+     {
+      "name": "a",
+      "type": "int"
+     },
+     {
+      "name": "b",
+      "type": "int"
+     },
+     {
+      "name": "c",
+      "type": "int"
+     }
+    ],
+    "returns": "bool"
+   }
+  ],
+  "kind": "function"
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "right_angle_triangle",
+   "args": [
+    3,
+    4,
+    5
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "right_angle_triangle",
+   "args": [
+    1,
+    2,
+    3
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "right_angle_triangle",
+   "args": [
+    10,
+    6,
+    8
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "right_angle_triangle",
+   "args": [
+    2,
+    2,
+    2
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "right_angle_triangle",
+   "args": [
+    7,
+    24,
+    25
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "right_angle_triangle",
+   "args": [
+    10,
+    5,
+    7
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "right_angle_triangle",
+   "args": [
+    5,
+    12,
+    13
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "right_angle_triangle",
+   "args": [
+    15,
+    8,
+    17
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "right_angle_triangle",
+   "args": [
+    48,
+    55,
+    73
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "right_angle_triangle",
+   "args": [
+    1,
+    1,
+    1
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "right_angle_triangle",
+   "args": [
+    2,
+    2,
+    10
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "right_angle_triangle",
+   "args": [
+    5,
+    3,
+    4
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "right_angle_triangle",
+   "args": [
+    4,
+    5,
+    3
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "right_angle_triangle",
+   "args": [
+    6,
+    8,
+    10
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "right_angle_triangle",
+   "args": [
+    4,
+    7,
+    8
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "right_angle_triangle",
+   "args": [
+    3,
+    5,
+    6
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "right_angle_triangle",
+   "args": [
+    3,
+    4,
+    6
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "right_angle_triangle",
+   "args": [
+    5,
+    4,
+    8
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "right_angle_triangle",
+   "args": [
+    3,
+    5,
+    3
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "right_angle_triangle",
+   "args": [
+    3,
+    8,
+    7
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "right_angle_triangle",
+   "args": [
+    3,
+    4,
+    3
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "right_angle_triangle",
+   "args": [
+    5,
+    5,
+    5
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "right_angle_triangle",
+   "args": [
+    5,
+    6,
+    6
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "right_angle_triangle",
+   "args": [
+    1,
+    1,
+    2
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "right_angle_triangle",
+   "args": [
+    3,
+    4,
+    7
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "right_angle_triangle",
+   "args": [
+    1,
+    2,
+    1
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "right_angle_triangle",
+   "args": [
+    2,
+    1,
+    1
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p027",
+   "fn": "right_angle_triangle",
+   "args": [
+    2,
+    2,
+    5
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p028",
+   "fn": "right_angle_triangle",
+   "args": [
+    1,
+    8,
+    2
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p029",
+   "fn": "right_angle_triangle",
+   "args": [
+    8,
+    8,
+    8
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p030",
+   "fn": "right_angle_triangle",
+   "args": [
+    9,
+    12,
+    15
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p031",
+   "fn": "right_angle_triangle",
+   "args": [
+    7,
+    9,
+    12
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p032",
+   "fn": "right_angle_triangle",
+   "args": [
+    8,
+    15,
+    17
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p033",
+   "fn": "right_angle_triangle",
+   "args": [
+    5,
+    13,
+    12
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p034",
+   "fn": "right_angle_triangle",
+   "args": [
+    6,
+    8,
+    13
+   ],
+   "expected": {
+    "value": false
+   }
+  }
+ ]
+}

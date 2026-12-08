@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:61D",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:61-d-eternal-victory"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/61-d-eternal-victory"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:199B",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:199-b-special-olympics"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/199-b-special-olympics"
+ ]
+}

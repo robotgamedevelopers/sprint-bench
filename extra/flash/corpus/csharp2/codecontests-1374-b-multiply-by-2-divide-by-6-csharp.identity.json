@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1374-b-multiply-by-2-divide-by-6"
+ ],
+ "identity": "card-identity/1",
+ "language": "csharp",
+ "port_of": null,
+ "problem_key": "codeforces:1374B",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1374-b-multiply-by-2-divide-by-6"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1491H",
+ "language": "scala",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1491-h-yuezheng-ling-and-dynamic-tree"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1491-h-yuezheng-ling-and-dynamic-tree"
+ ]
+}

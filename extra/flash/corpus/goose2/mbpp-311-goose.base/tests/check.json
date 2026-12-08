@@ -1,0 +1,314 @@
+{
+ "canary": "sprint-corpus-dde1f715-1810-46e8-9bc8-8058a5a86929",
+ "language": "goose",
+ "toolchain": [
+  {
+   "cmd": [
+    "goose",
+    "version"
+   ],
+   "pattern": "^goose runtime (dede1ff88606)\\s*$"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "goose",
+   "check",
+   "gate.goose"
+  ]
+ ],
+ "run": [
+  "goose",
+  "run",
+  "gate.goose"
+ ],
+ "interface": {
+  "functions": [
+   {
+    "ascii": true,
+    "name": "set_left_most_unset_bit",
+    "params": [
+     {
+      "name": "n",
+      "type": "int"
+     }
+    ],
+    "returns": "int"
+   }
+  ],
+  "kind": "function"
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "set_left_most_unset_bit",
+   "args": [
+    10
+   ],
+   "expected": {
+    "value": 14
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "set_left_most_unset_bit",
+   "args": [
+    12
+   ],
+   "expected": {
+    "value": 14
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "set_left_most_unset_bit",
+   "args": [
+    15
+   ],
+   "expected": {
+    "value": 15
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "set_left_most_unset_bit",
+   "args": [
+    1
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "set_left_most_unset_bit",
+   "args": [
+    3
+   ],
+   "expected": {
+    "value": 3
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "set_left_most_unset_bit",
+   "args": [
+    5
+   ],
+   "expected": {
+    "value": 7
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "set_left_most_unset_bit",
+   "args": [
+    7
+   ],
+   "expected": {
+    "value": 7
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "set_left_most_unset_bit",
+   "args": [
+    0
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "set_left_most_unset_bit",
+   "args": [
+    2
+   ],
+   "expected": {
+    "value": 3
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "set_left_most_unset_bit",
+   "args": [
+    6
+   ],
+   "expected": {
+    "value": 7
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "set_left_most_unset_bit",
+   "args": [
+    4
+   ],
+   "expected": {
+    "value": 6
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "set_left_most_unset_bit",
+   "args": [
+    9
+   ],
+   "expected": {
+    "value": 13
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "set_left_most_unset_bit",
+   "args": [
+    8
+   ],
+   "expected": {
+    "value": 12
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "set_left_most_unset_bit",
+   "args": [
+    67
+   ],
+   "expected": {
+    "value": 99
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "set_left_most_unset_bit",
+   "args": [
+    11
+   ],
+   "expected": {
+    "value": 15
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "set_left_most_unset_bit",
+   "args": [
+    31
+   ],
+   "expected": {
+    "value": 31
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "set_left_most_unset_bit",
+   "args": [
+    66
+   ],
+   "expected": {
+    "value": 98
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "set_left_most_unset_bit",
+   "args": [
+    28
+   ],
+   "expected": {
+    "value": 30
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "set_left_most_unset_bit",
+   "args": [
+    29
+   ],
+   "expected": {
+    "value": 31
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "set_left_most_unset_bit",
+   "args": [
+    30
+   ],
+   "expected": {
+    "value": 31
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "set_left_most_unset_bit",
+   "args": [
+    32
+   ],
+   "expected": {
+    "value": 48
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "set_left_most_unset_bit",
+   "args": [
+    33
+   ],
+   "expected": {
+    "value": 49
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "set_left_most_unset_bit",
+   "args": [
+    46
+   ],
+   "expected": {
+    "value": 62
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "set_left_most_unset_bit",
+   "args": [
+    47
+   ],
+   "expected": {
+    "value": 63
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "set_left_most_unset_bit",
+   "args": [
+    49
+   ],
+   "expected": {
+    "value": 57
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "set_left_most_unset_bit",
+   "args": [
+    27
+   ],
+   "expected": {
+    "value": 31
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "set_left_most_unset_bit",
+   "args": [
+    50
+   ],
+   "expected": {
+    "value": 58
+   }
+  }
+ ]
+}

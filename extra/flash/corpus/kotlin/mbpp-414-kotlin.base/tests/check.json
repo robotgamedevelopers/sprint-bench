@@ -1,0 +1,494 @@
+{
+ "canary": "sprint-corpus-9b2670df-9343-4b76-9e54-6eeb591578c5",
+ "language": "kotlin",
+ "toolchain": [
+  {
+   "cmd": [
+    "kotlinc",
+    "-version"
+   ],
+   "min": "2.4",
+   "pattern": "kotlinc-jvm\\s+(\\d+\\.\\d+(?:\\.\\d+)?)"
+  },
+  {
+   "cmd": [
+    "java",
+    "-version"
+   ],
+   "min": "21",
+   "pattern": "version \"(\\d+(?:\\.\\d+){0,2})"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "kotlinc",
+   "Solution.kt",
+   "tests/gate.kt",
+   "-jvm-target",
+   "21",
+   "-include-runtime",
+   "-d",
+   "tests/gate.jar"
+  ]
+ ],
+ "run": [
+  "java",
+  "-cp",
+  "tests/gate.jar",
+  "carddriver.GateKt",
+  "tests/gate.calls"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "overlapping",
+    "params": [
+     {
+      "name": "list1",
+      "type": "list<int>"
+     },
+     {
+      "name": "list2",
+      "type": "list<int>"
+     }
+    ],
+    "returns": "bool",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "overlapping",
+   "args": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     6,
+     7,
+     8,
+     9
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "overlapping",
+   "args": [
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     4,
+     5,
+     6
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "overlapping",
+   "args": [
+    [
+     1,
+     4,
+     5
+    ],
+    [
+     1,
+     4,
+     5
+    ]
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "overlapping",
+   "args": [
+    [],
+    []
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "overlapping",
+   "args": [
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "overlapping",
+   "args": [
+    [
+     3
+    ],
+    [
+     3
+    ]
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "overlapping",
+   "args": [
+    [],
+    [
+     1,
+     2
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "overlapping",
+   "args": [
+    [],
+    [
+     2,
+     3
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "overlapping",
+   "args": [
+    [
+     -93
+    ],
+    []
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "overlapping",
+   "args": [
+    [],
+    [
+     2,
+     2
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "overlapping",
+   "args": [
+    [],
+    [
+     3,
+     3
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "overlapping",
+   "args": [
+    [
+     31
+    ],
+    [
+     31
+    ]
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "overlapping",
+   "args": [
+    [],
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "overlapping",
+   "args": [
+    [
+     1,
+     2,
+     3
+    ],
+    []
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "overlapping",
+   "args": [
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "overlapping",
+   "args": [
+    [],
+    [
+     1,
+     2,
+     2
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "overlapping",
+   "args": [
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "overlapping",
+   "args": [
+    [],
+    [
+     2,
+     2,
+     3
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "overlapping",
+   "args": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "overlapping",
+   "args": [
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "overlapping",
+   "args": [
+    [],
+    [
+     5,
+     3,
+     3
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "overlapping",
+   "args": [
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     3
+    ]
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "overlapping",
+   "args": [
+    [
+     3000000
+    ],
+    []
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "overlapping",
+   "args": [
+    [
+     2,
+     51
+    ],
+    [
+     2,
+     51
+    ]
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "overlapping",
+   "args": [
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     -64
+    ]
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "overlapping",
+   "args": [
+    [
+     2,
+     2,
+     3
+    ],
+    [
+     2,
+     2,
+     3
+    ]
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "overlapping",
+   "args": [
+    [
+     2,
+     3,
+     3
+    ],
+    [
+     2,
+     3,
+     3
+    ]
+   ],
+   "expected": {
+    "value": true
+   }
+  }
+ ]
+}

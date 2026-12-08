@@ -1,0 +1,11 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "humaneval:140",
+ "language": "rust",
+ "revision": 1,
+ "aliases": [],
+ "source_ids": [
+  "humaneval/140"
+ ],
+ "port_of": null
+}

@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1353-d-constructing-the-array"
+ ],
+ "identity": "card-identity/1",
+ "language": "cpp",
+ "port_of": null,
+ "problem_key": "codeforces:1353D",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1353-d-constructing-the-array"
+ ]
+}

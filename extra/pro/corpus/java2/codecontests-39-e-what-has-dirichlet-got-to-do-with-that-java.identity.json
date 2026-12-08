@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:39E",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:39-e-what-has-dirichlet-got-to-do-with-that"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/39-e-what-has-dirichlet-got-to-do-with-that"
+ ]
+}

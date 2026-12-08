@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:900-a-find-extra-one"
+ ],
+ "identity": "card-identity/1",
+ "language": "moo",
+ "port_of": null,
+ "problem_key": "codeforces:900A",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/900-a-find-extra-one"
+ ]
+}

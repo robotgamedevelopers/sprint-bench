@@ -1,0 +1,612 @@
+{
+ "canary": "sprint-corpus-bc948fd4-257f-46cb-99bb-89f91f981603",
+ "language": "java",
+ "toolchain": [
+  {
+   "cmd": [
+    "javac",
+    "-version"
+   ],
+   "min": "21",
+   "pattern": "(\\d+)(?:\\.\\d+)?"
+  },
+  {
+   "cmd": [
+    "java",
+    "-version"
+   ],
+   "min": "21",
+   "pattern": "(\\d+)(?:\\.\\d+)?"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "javac",
+   "-J-XX:ActiveProcessorCount=1",
+   "--release",
+   "21",
+   "-encoding",
+   "UTF-8",
+   "-d",
+   "tests/gate/classes",
+   "CardTuple.java",
+   "Solution.java",
+   "tests/gate/CardDriver.java"
+  ]
+ ],
+ "run": [
+  "java",
+  "-XX:ActiveProcessorCount=1",
+  "-cp",
+  "tests/gate/classes",
+  "CardDriver",
+  "tests/gate/inputs.tsv"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "max_fill",
+    "params": [
+     {
+      "name": "grid",
+      "type": "list<list<int>>"
+     },
+     {
+      "name": "capacity",
+      "type": "int"
+     }
+    ],
+    "returns": "int",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "max_fill",
+   "args": [
+    [
+     [
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    1
+   ],
+   "expected": {
+    "value": 6
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "max_fill",
+   "args": [
+    [
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1
+     ]
+    ],
+    2
+   ],
+   "expected": {
+    "value": 5
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "max_fill",
+   "args": [
+    [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    5
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "max_fill",
+   "args": [
+    [
+     [
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    2
+   ],
+   "expected": {
+    "value": 4
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "max_fill",
+   "args": [
+    [
+     [
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    9
+   ],
+   "expected": {
+    "value": 2
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "max_fill",
+   "args": [
+    [
+     [
+      1
+     ]
+    ],
+    1
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "max_fill",
+   "args": [
+    [
+     [
+      1
+     ]
+    ],
+    5
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "max_fill",
+   "args": [
+    [
+     [
+      0
+     ]
+    ],
+    1
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "max_fill",
+   "args": [
+    [
+     [
+      1
+     ]
+    ],
+    10
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "max_fill",
+   "args": [
+    [
+     [
+      1,
+      0
+     ]
+    ],
+    6
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "max_fill",
+   "args": [
+    [
+     [
+      1,
+      1,
+      1
+     ]
+    ],
+    2
+   ],
+   "expected": {
+    "value": 2
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "max_fill",
+   "args": [
+    [
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    2
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "max_fill",
+   "args": [
+    [
+     [
+      1,
+      1,
+      1
+     ]
+    ],
+    4
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "max_fill",
+   "args": [
+    [
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    7
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "max_fill",
+   "args": [
+    [
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    3
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "max_fill",
+   "args": [
+    [
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    6
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "max_fill",
+   "args": [
+    [
+     [
+      1,
+      1,
+      1
+     ]
+    ],
+    7
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "max_fill",
+   "args": [
+    [
+     [
+      1,
+      1,
+      1
+     ]
+    ],
+    1
+   ],
+   "expected": {
+    "value": 3
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "max_fill",
+   "args": [
+    [
+     [
+      1,
+      1,
+      1
+     ]
+    ],
+    6
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "max_fill",
+   "args": [
+    [
+     [
+      1,
+      1,
+      0
+     ]
+    ],
+    2
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "max_fill",
+   "args": [
+    [
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    1
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "max_fill",
+   "args": [
+    [
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    3
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "max_fill",
+   "args": [
+    [
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    4
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "max_fill",
+   "args": [
+    [
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    5
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "max_fill",
+   "args": [
+    [
+     [
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    7
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "max_fill",
+   "args": [
+    [
+     [
+      1,
+      0,
+      0,
+      0
+     ]
+    ],
+    1
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "max_fill",
+   "args": [
+    [
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    6
+   ],
+   "expected": {
+    "value": 0
+   }
+  },
+  {
+   "id": "p027",
+   "fn": "max_fill",
+   "args": [
+    [
+     [
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    6
+   ],
+   "expected": {
+    "value": 1
+   }
+  },
+  {
+   "id": "p028",
+   "fn": "max_fill",
+   "args": [
+    [
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    1
+   ],
+   "expected": {
+    "value": 1
+   }
+  }
+ ]
+}

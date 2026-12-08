@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:959-a-mahmoud-and-ehab-and-the-even-odd-game"
+ ],
+ "identity": "card-identity/1",
+ "language": "odin",
+ "port_of": "codeforces:959A@cpp#2",
+ "problem_key": "codeforces:959A",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/959-a-mahmoud-and-ehab-and-the-even-odd-game"
+ ]
+}

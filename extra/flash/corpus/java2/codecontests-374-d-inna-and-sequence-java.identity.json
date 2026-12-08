@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:374D",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:374-d-inna-and-sequence"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/374-d-inna-and-sequence"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "aliases": [],
+ "identity": "card-identity/1",
+ "language": "go",
+ "port_of": null,
+ "problem_key": "humaneval:89",
+ "revision": 1,
+ "source_ids": [
+  "humaneval/89"
+ ]
+}

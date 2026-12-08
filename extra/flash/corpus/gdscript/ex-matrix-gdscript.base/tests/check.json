@@ -1,0 +1,188 @@
+{
+ "canary": "sprint-corpus-a7aa4aa7-c606-4a12-9ce6-32baba9be6af",
+ "language": "gdscript",
+ "toolchain": [
+  {
+   "cmd": [
+    "godot",
+    "--version"
+   ],
+   "min": "4.7.2"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "python3",
+   "-I",
+   "-B",
+   "tests/run_godot.py",
+   "--check-only",
+   "res://solution.gd"
+  ]
+ ],
+ "run": [
+  "python3",
+  "-I",
+  "-B",
+  "tests/run_godot.py",
+  "res://tests/gate_driver.gd"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "row",
+    "params": [
+     {
+      "name": "matrix",
+      "type": "string"
+     },
+     {
+      "name": "index",
+      "type": "int"
+     }
+    ],
+    "returns": "list<int>",
+    "errors": false,
+    "compare": "exact",
+    "ascii": true,
+    "doc": "row number index (1-based) of matrix: rows are separated by \\n, numbers in a row by single spaces; every number is a non-negative integer and index is always in range"
+   },
+   {
+    "name": "column",
+    "params": [
+     {
+      "name": "matrix",
+      "type": "string"
+     },
+     {
+      "name": "index",
+      "type": "int"
+     }
+    ],
+    "returns": "list<int>",
+    "errors": false,
+    "compare": "exact",
+    "ascii": true,
+    "doc": "column number index (1-based) of matrix, read top to bottom (same format as row; the matrix is rectangular)"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "fn": "row",
+   "args": [
+    "1",
+    1
+   ],
+   "expected": {
+    "value": [
+     1
+    ]
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "row",
+   "args": [
+    "1 2\n3 4",
+    2
+   ],
+   "expected": {
+    "value": [
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "row",
+   "args": [
+    "1 2\n10 20",
+    2
+   ],
+   "expected": {
+    "value": [
+     10,
+     20
+    ]
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "row",
+   "args": [
+    "1 2 3\n4 5 6\n7 8 9\n8 7 6",
+    4
+   ],
+   "expected": {
+    "value": [
+     8,
+     7,
+     6
+    ]
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "column",
+   "args": [
+    "1",
+    1
+   ],
+   "expected": {
+    "value": [
+     1
+    ]
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "column",
+   "args": [
+    "1 2 3\n4 5 6\n7 8 9",
+    3
+   ],
+   "expected": {
+    "value": [
+     3,
+     6,
+     9
+    ]
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "column",
+   "args": [
+    "1 2 3 4\n5 6 7 8\n9 8 7 6",
+    4
+   ],
+   "expected": {
+    "value": [
+     4,
+     8,
+     6
+    ]
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "column",
+   "args": [
+    "89 1903 3\n18 3 1\n9 4 800",
+    2
+   ],
+   "expected": {
+    "value": [
+     1903,
+     3,
+     4
+    ]
+   }
+  }
+ ]
+}

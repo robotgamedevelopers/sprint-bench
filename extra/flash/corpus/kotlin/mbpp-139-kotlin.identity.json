@@ -1,0 +1,11 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "mbpp:139",
+ "language": "kotlin",
+ "revision": 1,
+ "aliases": [],
+ "port_of": "mbpp:139@js#1",
+ "source_ids": [
+  "mbpp/139"
+ ]
+}

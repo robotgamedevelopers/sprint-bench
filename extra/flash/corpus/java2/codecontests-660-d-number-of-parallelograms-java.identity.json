@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:660D",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:660-d-number-of-parallelograms"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/660-d-number-of-parallelograms"
+ ]
+}

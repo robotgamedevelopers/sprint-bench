@@ -1,0 +1,269 @@
+{
+ "canary": "sprint-corpus-fe6b8b63-8269-47ba-9a43-4ae94c010923",
+ "language": "go",
+ "toolchain": [
+  {
+   "cmd": [
+    "go",
+    "env",
+    "GOVERSION"
+   ],
+   "min": "1.26",
+   "pattern": "go(\\d+\\.\\d+(?:\\.\\d+)?)"
+  }
+ ],
+ "env": {
+  "CGO_ENABLED": "0",
+  "GOTOOLCHAIN": "local",
+  "GOPROXY": "off",
+  "GOFLAGS": "-mod=mod -buildvcs=false",
+  "GOWORK": "off",
+  "GONOSUMDB": "*",
+  "GOSUMDB": "off"
+ },
+ "build": [
+  [
+   "go",
+   "build",
+   "-o",
+   "tests/gate.bin",
+   "./cmd/gate"
+  ]
+ ],
+ "run": [
+  "tests/gate.bin"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "smallest",
+    "params": [
+     {
+      "name": "min_factor",
+      "type": "int"
+     },
+     {
+      "name": "max_factor",
+      "type": "int"
+     }
+    ],
+    "returns": "list<list<int>>",
+    "errors": true,
+    "compare": "exact",
+    "doc": "the factor pairs [a, b] (min_factor <= a <= b <= max_factor) of the smallest palindromic number (one whose decimal digits read the same both ways) that is a product of two numbers in min_factor..max_factor; every pair of factors in that range whose product it is, ordered by a ascending. [] when no product in the range is a palindrome; an error when min_factor > max_factor. 1 <= min_factor, and max_factor is at most 9999"
+   },
+   {
+    "name": "largest",
+    "params": [
+     {
+      "name": "min_factor",
+      "type": "int"
+     },
+     {
+      "name": "max_factor",
+      "type": "int"
+     }
+    ],
+    "returns": "list<list<int>>",
+    "errors": true,
+    "compare": "exact",
+    "doc": "the factor pairs [a, b] (min_factor <= a <= b <= max_factor) of the largest palindromic number (one whose decimal digits read the same both ways) that is a product of two numbers in min_factor..max_factor; every pair of factors in that range whose product it is, ordered by a ascending. [] when no product in the range is a palindrome; an error when min_factor > max_factor. 1 <= min_factor, and max_factor is at most 9999"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "fn": "smallest",
+   "args": [
+    1,
+    9
+   ],
+   "expected": {
+    "value": [
+     [
+      1,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "largest",
+   "args": [
+    1,
+    9
+   ],
+   "expected": {
+    "value": [
+     [
+      1,
+      9
+     ],
+     [
+      3,
+      3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "smallest",
+   "args": [
+    10,
+    99
+   ],
+   "expected": {
+    "value": [
+     [
+      11,
+      11
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "largest",
+   "args": [
+    10,
+    99
+   ],
+   "expected": {
+    "value": [
+     [
+      91,
+      99
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "smallest",
+   "args": [
+    100,
+    999
+   ],
+   "expected": {
+    "value": [
+     [
+      101,
+      101
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "largest",
+   "args": [
+    100,
+    999
+   ],
+   "expected": {
+    "value": [
+     [
+      913,
+      993
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "smallest",
+   "args": [
+    1000,
+    9999
+   ],
+   "expected": {
+    "value": [
+     [
+      1001,
+      1001
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "largest",
+   "args": [
+    1000,
+    9999
+   ],
+   "expected": {
+    "value": [
+     [
+      9901,
+      9999
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "smallest",
+   "args": [
+    1002,
+    1003
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "largest",
+   "args": [
+    15,
+    15
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "smallest",
+   "args": [
+    10000,
+    1
+   ],
+   "expected": {
+    "error": "min must be <= max"
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "largest",
+   "args": [
+    2,
+    1
+   ],
+   "expected": {
+    "error": "min must be <= max"
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "smallest",
+   "args": [
+    3215,
+    4000
+   ],
+   "expected": {
+    "value": [
+     [
+      3297,
+      3333
+     ]
+    ]
+   }
+  }
+ ]
+}

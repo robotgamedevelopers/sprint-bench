@@ -1,0 +1,330 @@
+{
+ "canary": "sprint-corpus-b17f2dac-b968-4370-9f99-2b93e4f8671f",
+ "language": "kotlin",
+ "toolchain": [
+  {
+   "cmd": [
+    "kotlinc",
+    "-version"
+   ],
+   "min": "2.4",
+   "pattern": "kotlinc-jvm\\s+(\\d+\\.\\d+(?:\\.\\d+)?)"
+  },
+  {
+   "cmd": [
+    "java",
+    "-version"
+   ],
+   "min": "21",
+   "pattern": "version \"(\\d+(?:\\.\\d+){0,2})"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "kotlinc",
+   "Solution.kt",
+   "tests/gate.kt",
+   "-jvm-target",
+   "21",
+   "-include-runtime",
+   "-d",
+   "tests/gate.jar"
+  ]
+ ],
+ "run": [
+  "java",
+  "-cp",
+  "tests/gate.jar",
+  "carddriver.GateKt",
+  "tests/gate.calls"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "text_match_wordz",
+    "params": [
+     {
+      "name": "text",
+      "type": "string"
+     }
+    ],
+    "returns": "bool",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "text_match_wordz",
+   "args": [
+    "pythonz."
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "text_match_wordz",
+   "args": [
+    "xyz."
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "text_match_wordz",
+   "args": [
+    "  lang  ."
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "text_match_wordz",
+   "args": [
+    ""
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "text_match_wordz",
+   "args": [
+    "z"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "text_match_wordz",
+   "args": [
+    "x"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "text_match_wordz",
+   "args": [
+    "*z"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "text_match_wordz",
+   "args": [
+    "n"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "text_match_wordz",
+   "args": [
+    "*"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "text_match_wordz",
+   "args": [
+    "xz"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "text_match_wordz",
+   "args": [
+    "zz"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "text_match_wordz",
+   "args": [
+    "l"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "text_match_wordz",
+   "args": [
+    "*z@"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "text_match_wordz",
+   "args": [
+    "**z"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "text_match_wordz",
+   "args": [
+    "*@"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "text_match_wordz",
+   "args": [
+    "*zz"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "text_match_wordz",
+   "args": [
+    "zzz"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "text_match_wordz",
+   "args": [
+    "**z@"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "text_match_wordz",
+   "args": [
+    "z*z@"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "text_match_wordz",
+   "args": [
+    "*@@"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "text_match_wordz",
+   "args": [
+    "z x z"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "text_match_wordz",
+   "args": [
+    "**zz@"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "text_match_wordz",
+   "args": [
+    "***z@"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "text_match_wordz",
+   "args": [
+    "z*zz@"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "text_match_wordz",
+   "args": [
+    "*@*z@"
+   ],
+   "expected": {
+    "value": true
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "text_match_wordz",
+   "args": [
+    "***@"
+   ],
+   "expected": {
+    "value": false
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "text_match_wordz",
+   "args": [
+    "z**z@"
+   ],
+   "expected": {
+    "value": true
+   }
+  }
+ ]
+}

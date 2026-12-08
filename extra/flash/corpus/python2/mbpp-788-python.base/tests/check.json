@@ -1,0 +1,121 @@
+{
+ "canary": "sprint-corpus-84534d5f-eedc-4be7-9bd4-fc01e10d653a",
+ "language": "python",
+ "toolchain": [
+  {
+   "cmd": [
+    "python3",
+    "--version"
+   ],
+   "min": "3.11"
+  }
+ ],
+ "env": {
+  "PYTHONDONTWRITEBYTECODE": "1"
+ },
+ "build": [
+  [
+   "python3",
+   "-I",
+   "-B",
+   "-c",
+   "import ast, sys; ast.parse(open(sys.argv[1]).read(), sys.argv[1])",
+   "788.py"
+  ]
+ ],
+ "run": [
+  "python3",
+  "-I",
+  "-B",
+  "tests/gate_driver.py"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "new_tuple",
+    "params": [
+     {
+      "name": "test_list",
+      "type": "list<string>"
+     },
+     {
+      "name": "test_str",
+      "type": "string"
+     }
+    ],
+    "returns": "list<string>",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "new_tuple",
+   "args": [
+    [
+     "WEB",
+     "is"
+    ],
+    "best"
+   ],
+   "expected": {
+    "value": [
+     "WEB",
+     "is",
+     "best"
+    ]
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "new_tuple",
+   "args": [
+    [
+     "We",
+     "are"
+    ],
+    "Developers"
+   ],
+   "expected": {
+    "value": [
+     "We",
+     "are",
+     "Developers"
+    ]
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "new_tuple",
+   "args": [
+    [
+     "Part",
+     "is"
+    ],
+    "Wrong"
+   ],
+   "expected": {
+    "value": [
+     "Part",
+     "is",
+     "Wrong"
+    ]
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "new_tuple",
+   "args": [
+    [],
+    ""
+   ],
+   "expected": {
+    "value": [
+     ""
+    ]
+   }
+  }
+ ]
+}

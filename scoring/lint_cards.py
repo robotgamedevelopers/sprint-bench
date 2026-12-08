@@ -16,13 +16,14 @@ import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import panel as language_panel  # noqa: E402
 import run_card  # noqa: E402
 import toolchains  # noqa: E402
 
 
 def main(argv: list[str]) -> int:
     findings = 0
-    for card in sorted((run_card.ROOT / "cards").glob("*/*.md")):
+    for card in language_panel.language_cards():
         if argv and card.parent.name not in argv:
             continue
         meta = run_card.parse_card(card)

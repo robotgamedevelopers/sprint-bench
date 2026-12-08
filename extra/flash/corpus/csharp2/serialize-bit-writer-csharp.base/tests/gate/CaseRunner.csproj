@@ -1,0 +1,14 @@
+<!-- canary: sprint-corpus-b031945d-feb3-472d-99d6-1300455beea4 -->
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../Solution.cs" />
+    <Compile Include="Driver.cs" />
+  </ItemGroup>
+</Project>

@@ -45,6 +45,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "scoring"))
+import panel as language_panel  # noqa: E402
 import run_card  # noqa: E402
 import toolchains  # noqa: E402
 
@@ -244,7 +245,7 @@ def main() -> int:
     if not args.api_key_env:
         args.api_key_env = "OPENAI_API_KEY" if args.api == "openai" else "ANTHROPIC_API_KEY"
 
-    cards = sorted((ROOT / "cards").glob("*/*.md"))
+    cards = language_panel.language_cards()
     if args.lang:
         cards = [c for c in cards if c.parent.name == args.lang]
     if args.cards:

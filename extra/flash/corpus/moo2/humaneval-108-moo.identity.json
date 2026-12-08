@@ -1,0 +1,11 @@
+{
+ "aliases": [],
+ "identity": "card-identity/1",
+ "language": "moo",
+ "port_of": "humaneval:108@python#1",
+ "problem_key": "humaneval:108",
+ "revision": 1,
+ "source_ids": [
+  "humaneval/108"
+ ]
+}

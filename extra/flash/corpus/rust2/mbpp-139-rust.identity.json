@@ -1,0 +1,11 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "mbpp:139",
+ "language": "rust",
+ "revision": 1,
+ "aliases": [],
+ "source_ids": [
+  "mbpp/139"
+ ],
+ "port_of": null
+}

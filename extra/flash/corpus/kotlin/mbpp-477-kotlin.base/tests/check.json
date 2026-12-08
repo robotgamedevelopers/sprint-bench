@@ -1,0 +1,330 @@
+{
+ "canary": "sprint-corpus-1c280112-09aa-4e74-900f-3aca70aed75e",
+ "language": "kotlin",
+ "toolchain": [
+  {
+   "cmd": [
+    "kotlinc",
+    "-version"
+   ],
+   "min": "2.4",
+   "pattern": "kotlinc-jvm\\s+(\\d+\\.\\d+(?:\\.\\d+)?)"
+  },
+  {
+   "cmd": [
+    "java",
+    "-version"
+   ],
+   "min": "21",
+   "pattern": "version \"(\\d+(?:\\.\\d+){0,2})"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "kotlinc",
+   "Solution.kt",
+   "tests/gate.kt",
+   "-jvm-target",
+   "21",
+   "-include-runtime",
+   "-d",
+   "tests/gate.jar"
+  ]
+ ],
+ "run": [
+  "java",
+  "-cp",
+  "tests/gate.jar",
+  "carddriver.GateKt",
+  "tests/gate.calls"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "is_lower",
+    "params": [
+     {
+      "name": "string",
+      "type": "string"
+     }
+    ],
+    "returns": "string",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "is_lower",
+   "args": [
+    "InValid"
+   ],
+   "expected": {
+    "value": "invalid"
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "is_lower",
+   "args": [
+    "TruE"
+   ],
+   "expected": {
+    "value": "true"
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "is_lower",
+   "args": [
+    "SenTenCE"
+   ],
+   "expected": {
+    "value": "sentence"
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "is_lower",
+   "args": [
+    ""
+   ],
+   "expected": {
+    "value": ""
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "is_lower",
+   "args": [
+    "X"
+   ],
+   "expected": {
+    "value": "x"
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "is_lower",
+   "args": [
+    "C"
+   ],
+   "expected": {
+    "value": "c"
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "is_lower",
+   "args": [
+    "g"
+   ],
+   "expected": {
+    "value": "g"
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "is_lower",
+   "args": [
+    "SE"
+   ],
+   "expected": {
+    "value": "se"
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "is_lower",
+   "args": [
+    "oa"
+   ],
+   "expected": {
+    "value": "oa"
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "is_lower",
+   "args": [
+    "123"
+   ],
+   "expected": {
+    "value": "123"
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "is_lower",
+   "args": [
+    "oaa"
+   ],
+   "expected": {
+    "value": "oaa"
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "is_lower",
+   "args": [
+    "SSE"
+   ],
+   "expected": {
+    "value": "sse"
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "is_lower",
+   "args": [
+    "Tre"
+   ],
+   "expected": {
+    "value": "tre"
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "is_lower",
+   "args": [
+    "True"
+   ],
+   "expected": {
+    "value": "true"
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "is_lower",
+   "args": [
+    "1123"
+   ],
+   "expected": {
+    "value": "1123"
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "is_lower",
+   "args": [
+    "CASE"
+   ],
+   "expected": {
+    "value": "case"
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "is_lower",
+   "args": [
+    "FALSE"
+   ],
+   "expected": {
+    "value": "false"
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "is_lower",
+   "args": [
+    "11123"
+   ],
+   "expected": {
+    "value": "11123"
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "is_lower",
+   "args": [
+    "extra"
+   ],
+   "expected": {
+    "value": "extra"
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "is_lower",
+   "args": [
+    "Trrue"
+   ],
+   "expected": {
+    "value": "trrue"
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "is_lower",
+   "args": [
+    "LOWER"
+   ],
+   "expected": {
+    "value": "lower"
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "is_lower",
+   "args": [
+    "CASCE"
+   ],
+   "expected": {
+    "value": "casce"
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "is_lower",
+   "args": [
+    "CAROE"
+   ],
+   "expected": {
+    "value": "caroe"
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "is_lower",
+   "args": [
+    "Trueg"
+   ],
+   "expected": {
+    "value": "trueg"
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "is_lower",
+   "args": [
+    "StRiNg"
+   ],
+   "expected": {
+    "value": "string"
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "is_lower",
+   "args": [
+    "spaces"
+   ],
+   "expected": {
+    "value": "spaces"
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "is_lower",
+   "args": [
+    "exxtra"
+   ],
+   "expected": {
+    "value": "exxtra"
+   }
+  }
+ ]
+}

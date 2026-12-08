@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:899-a-splitting-in-teams"
+ ],
+ "identity": "card-identity/1",
+ "language": "moo",
+ "port_of": null,
+ "problem_key": "codeforces:899A",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/899-a-splitting-in-teams"
+ ]
+}

@@ -1,0 +1,10 @@
+# canary: sprint-corpus-3fe3184a-57b7-4590-907c-3e8170b621dd
+f	insert_element	0	list<string>	list<string>	string
+c	p000	0	[["Red","Green","Black"],"c"]
+c	p001	0	[["python","java"],"program"]
+c	p002	0	[["happy","sad"],"laugh"]
+c	p003	0	[[],""]
+c	p004	0	[[],"a"]
+c	p005	0	[[],"test"]
+c	p006	0	[[],"KKta"]
+c	p007	0	[[],"hello"]

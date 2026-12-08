@@ -1,0 +1,200 @@
+{
+ "canary": "sprint-corpus-78bb81bf-b46a-470e-95e6-1a32aaab2060",
+ "language": "starlark",
+ "toolchain": [
+  {
+   "cmd": [
+    "go",
+    "env",
+    "GOVERSION"
+   ],
+   "min": "1.26",
+   "pattern": "go(\\d+\\.\\d+(?:\\.\\d+)?)"
+  }
+ ],
+ "env": {
+  "CGO_ENABLED": "0",
+  "GOTOOLCHAIN": "local",
+  "GOPROXY": "off",
+  "GOFLAGS": "-mod=vendor -buildvcs=false",
+  "GOWORK": "off",
+  "GOSUMDB": "off"
+ },
+ "build": [
+  [
+   "go",
+   "build",
+   "-C",
+   "tests/gate",
+   "-o",
+   "../gate.bin",
+   "."
+  ]
+ ],
+ "run": [
+  "tests/gate.bin",
+  "solution.star",
+  "tests/gate.calls"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "large_product",
+    "params": [
+     {
+      "name": "nums1",
+      "type": "list<int>"
+     },
+     {
+      "name": "nums2",
+      "type": "list<int>"
+     },
+     {
+      "name": "n",
+      "type": "int"
+     }
+    ],
+    "returns": "list<int>",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "large_product",
+   "args": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    [
+     3,
+     6,
+     8,
+     9,
+     10,
+     6
+    ],
+    3
+   ],
+   "expected": {
+    "value": [
+     60,
+     54,
+     50
+    ]
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "large_product",
+   "args": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    [
+     3,
+     6,
+     8,
+     9,
+     10,
+     6
+    ],
+    4
+   ],
+   "expected": {
+    "value": [
+     60,
+     54,
+     50,
+     48
+    ]
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "large_product",
+   "args": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    [
+     3,
+     6,
+     8,
+     9,
+     10,
+     6
+    ],
+    5
+   ],
+   "expected": {
+    "value": [
+     60,
+     54,
+     50,
+     48,
+     45
+    ]
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "large_product",
+   "args": [
+    [],
+    [],
+    0
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "large_product",
+   "args": [
+    [
+     -52
+    ],
+    [],
+    0
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "large_product",
+   "args": [
+    [
+     77,
+     -52,
+     0
+    ],
+    [],
+    0
+   ],
+   "expected": {
+    "value": []
+   }
+  }
+ ]
+}

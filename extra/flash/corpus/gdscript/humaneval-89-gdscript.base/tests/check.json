@@ -1,0 +1,369 @@
+{
+ "canary": "sprint-corpus-65b21923-3919-4f69-9171-1ae8c2c73273",
+ "language": "gdscript",
+ "toolchain": [
+  {
+   "cmd": [
+    "godot",
+    "--version"
+   ],
+   "min": "4.7.2"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "python3",
+   "-I",
+   "-B",
+   "tests/run_godot.py",
+   "--check-only",
+   "res://solution.gd"
+  ]
+ ],
+ "run": [
+  "python3",
+  "-I",
+  "-B",
+  "tests/run_godot.py",
+  "res://tests/gate_driver.gd"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "encrypt",
+    "params": [
+     {
+      "name": "s",
+      "type": "string"
+     }
+    ],
+    "returns": "string",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "encrypt",
+   "args": [
+    "hi"
+   ],
+   "expected": {
+    "value": "lm"
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "encrypt",
+   "args": [
+    "asdfghjkl"
+   ],
+   "expected": {
+    "value": "ewhjklnop"
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "encrypt",
+   "args": [
+    "gf"
+   ],
+   "expected": {
+    "value": "kj"
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "encrypt",
+   "args": [
+    "et"
+   ],
+   "expected": {
+    "value": "ix"
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "encrypt",
+   "args": [
+    "faewfawefaewg"
+   ],
+   "expected": {
+    "value": "jeiajeaijeiak"
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "encrypt",
+   "args": [
+    "hellomyfriend"
+   ],
+   "expected": {
+    "value": "lippsqcjvmirh"
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "encrypt",
+   "args": [
+    "dxzdlmnilfuhmilufhlihufnmlimnufhlimnufhfucufh"
+   ],
+   "expected": {
+    "value": "hbdhpqrmpjylqmpyjlpmlyjrqpmqryjlpmqryjljygyjl"
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "encrypt",
+   "args": [
+    "a"
+   ],
+   "expected": {
+    "value": "e"
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "encrypt",
+   "args": [
+    ""
+   ],
+   "expected": {
+    "value": ""
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "encrypt",
+   "args": [
+    "t"
+   ],
+   "expected": {
+    "value": "x"
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "encrypt",
+   "args": [
+    "d"
+   ],
+   "expected": {
+    "value": "h"
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "encrypt",
+   "args": [
+    "e"
+   ],
+   "expected": {
+    "value": "i"
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "encrypt",
+   "args": [
+    "f"
+   ],
+   "expected": {
+    "value": "j"
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "encrypt",
+   "args": [
+    "s"
+   ],
+   "expected": {
+    "value": "w"
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "encrypt",
+   "args": [
+    "r"
+   ],
+   "expected": {
+    "value": "v"
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "encrypt",
+   "args": [
+    "at"
+   ],
+   "expected": {
+    "value": "ex"
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "encrypt",
+   "args": [
+    "zz"
+   ],
+   "expected": {
+    "value": "dd"
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "encrypt",
+   "args": [
+    "ho"
+   ],
+   "expected": {
+    "value": "ls"
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "encrypt",
+   "args": [
+    "aa"
+   ],
+   "expected": {
+    "value": "ee"
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "encrypt",
+   "args": [
+    "ef"
+   ],
+   "expected": {
+    "value": "ij"
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "encrypt",
+   "args": [
+    "ft"
+   ],
+   "expected": {
+    "value": "jx"
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "encrypt",
+   "args": [
+    "df"
+   ],
+   "expected": {
+    "value": "hj"
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "encrypt",
+   "args": [
+    "hl"
+   ],
+   "expected": {
+    "value": "lp"
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "encrypt",
+   "args": [
+    "ld"
+   ],
+   "expected": {
+    "value": "ph"
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "encrypt",
+   "args": [
+    "bb"
+   ],
+   "expected": {
+    "value": "ff"
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "encrypt",
+   "args": [
+    "abc"
+   ],
+   "expected": {
+    "value": "efg"
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "encrypt",
+   "args": [
+    "kmt"
+   ],
+   "expected": {
+    "value": "oqx"
+   }
+  },
+  {
+   "id": "p027",
+   "fn": "encrypt",
+   "args": [
+    "uvz"
+   ],
+   "expected": {
+    "value": "yzd"
+   }
+  },
+  {
+   "id": "p028",
+   "fn": "encrypt",
+   "args": [
+    "zzz"
+   ],
+   "expected": {
+    "value": "ddd"
+   }
+  },
+  {
+   "id": "p029",
+   "fn": "encrypt",
+   "args": [
+    "wxy"
+   ],
+   "expected": {
+    "value": "abc"
+   }
+  },
+  {
+   "id": "p030",
+   "fn": "encrypt",
+   "args": [
+    "rgf"
+   ],
+   "expected": {
+    "value": "vkj"
+   }
+  },
+  {
+   "id": "p031",
+   "fn": "encrypt",
+   "args": [
+    "hel"
+   ],
+   "expected": {
+    "value": "lip"
+   }
+  }
+ ]
+}

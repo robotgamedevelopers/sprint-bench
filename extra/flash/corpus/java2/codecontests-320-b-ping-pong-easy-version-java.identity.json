@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:320B",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:320-b-ping-pong-easy-version"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/320-b-ping-pong-easy-version"
+ ]
+}

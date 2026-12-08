@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1581-b-diameter-of-graph"
+ ],
+ "identity": "card-identity/1",
+ "language": "c",
+ "port_of": null,
+ "problem_key": "codeforces:1581B",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1581-b-diameter-of-graph"
+ ]
+}

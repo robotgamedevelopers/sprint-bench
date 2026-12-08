@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1037-g-a-game-on-strings"
+ ],
+ "identity": "card-identity/1",
+ "language": "moo",
+ "port_of": null,
+ "problem_key": "codeforces:1037G",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1037-g-a-game-on-strings"
+ ]
+}

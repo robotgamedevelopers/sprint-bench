@@ -1,0 +1,313 @@
+{
+ "canary": "sprint-corpus-3351172f-30ea-4bff-9564-548a5e3fdb52",
+ "language": "js",
+ "toolchain": [
+  {
+   "cmd": [
+    "node",
+    "--version"
+   ],
+   "min": "26"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "node",
+   "--check",
+   "solution.js"
+  ]
+ ],
+ "run": [
+  "node",
+  "tests/gate_driver.cjs"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "dog_age",
+    "params": [
+     {
+      "name": "h_age",
+      "type": "int"
+     }
+    ],
+    "returns": "int",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "dog_age",
+   "args": [
+    12
+   ],
+   "expected": {
+    "value": 61
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "dog_age",
+   "args": [
+    15
+   ],
+   "expected": {
+    "value": 73
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "dog_age",
+   "args": [
+    24
+   ],
+   "expected": {
+    "value": 109
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "dog_age",
+   "args": [
+    3
+   ],
+   "expected": {
+    "value": 25
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "dog_age",
+   "args": [
+    4
+   ],
+   "expected": {
+    "value": 29
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "dog_age",
+   "args": [
+    5
+   ],
+   "expected": {
+    "value": 33
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "dog_age",
+   "args": [
+    6
+   ],
+   "expected": {
+    "value": 37
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "dog_age",
+   "args": [
+    7
+   ],
+   "expected": {
+    "value": 41
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "dog_age",
+   "args": [
+    8
+   ],
+   "expected": {
+    "value": 45
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "dog_age",
+   "args": [
+    9
+   ],
+   "expected": {
+    "value": 49
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "dog_age",
+   "args": [
+    21
+   ],
+   "expected": {
+    "value": 97
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "dog_age",
+   "args": [
+    20
+   ],
+   "expected": {
+    "value": 93
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "dog_age",
+   "args": [
+    19
+   ],
+   "expected": {
+    "value": 89
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "dog_age",
+   "args": [
+    18
+   ],
+   "expected": {
+    "value": 85
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "dog_age",
+   "args": [
+    17
+   ],
+   "expected": {
+    "value": 81
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "dog_age",
+   "args": [
+    16
+   ],
+   "expected": {
+    "value": 77
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "dog_age",
+   "args": [
+    10
+   ],
+   "expected": {
+    "value": 53
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "dog_age",
+   "args": [
+    11
+   ],
+   "expected": {
+    "value": 57
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "dog_age",
+   "args": [
+    30
+   ],
+   "expected": {
+    "value": 133
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "dog_age",
+   "args": [
+    29
+   ],
+   "expected": {
+    "value": 129
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "dog_age",
+   "args": [
+    99
+   ],
+   "expected": {
+    "value": 409
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "dog_age",
+   "args": [
+    28
+   ],
+   "expected": {
+    "value": 125
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "dog_age",
+   "args": [
+    98
+   ],
+   "expected": {
+    "value": 405
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "dog_age",
+   "args": [
+    27
+   ],
+   "expected": {
+    "value": 121
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "dog_age",
+   "args": [
+    26
+   ],
+   "expected": {
+    "value": 117
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "dog_age",
+   "args": [
+    97
+   ],
+   "expected": {
+    "value": 401
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "dog_age",
+   "args": [
+    25
+   ],
+   "expected": {
+    "value": 113
+   }
+  }
+ ]
+}

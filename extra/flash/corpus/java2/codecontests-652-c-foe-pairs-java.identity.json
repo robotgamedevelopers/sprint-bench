@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:652C",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:652-c-foe-pairs"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/652-c-foe-pairs"
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "canary": "sprint-corpus-7e36d77f-cfe8-465a-9a71-7d4aa4531a5a",
+ "language": "gdscript",
+ "toolchain": [
+  {
+   "cmd": [
+    "godot",
+    "--version"
+   ],
+   "min": "4.7.2"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "python3",
+   "-I",
+   "-B",
+   "tests/run_godot.py",
+   "--check-only",
+   "res://solution.gd"
+  ]
+ ],
+ "run": [
+  "python3",
+  "-I",
+  "-B",
+  "tests/run_godot.py",
+  "res://tests/gate_driver.gd"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "otherside_rightangle",
+    "params": [
+     {
+      "name": "w",
+      "type": "int"
+     },
+     {
+      "name": "h",
+      "type": "int"
+     }
+    ],
+    "returns": "float",
+    "compare": "float",
+    "tolerance": 0.0001,
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "otherside_rightangle",
+   "args": [
+    7,
+    8
+   ],
+   "expected": {
+    "value": 10.63014581273465
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "otherside_rightangle",
+   "args": [
+    3,
+    4
+   ],
+   "expected": {
+    "value": 5.0
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "otherside_rightangle",
+   "args": [
+    7,
+    15
+   ],
+   "expected": {
+    "value": 16.55294535724685
+   }
+  }
+ ]
+}

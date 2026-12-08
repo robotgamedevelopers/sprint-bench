@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:448-d-multiplication-table"
+ ],
+ "identity": "card-identity/1",
+ "language": "gdscript",
+ "port_of": null,
+ "problem_key": "codeforces:448D",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/448-d-multiplication-table"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1458-a-row-gcd"
+ ],
+ "identity": "card-identity/1",
+ "language": "python",
+ "port_of": null,
+ "problem_key": "codeforces:1458A",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1458-a-row-gcd"
+ ]
+}

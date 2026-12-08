@@ -1,0 +1,136 @@
+{
+ "canary": "sprint-corpus-647988c1-b661-4a68-9415-aa3970bcf50e",
+ "language": "gdscript",
+ "toolchain": [
+  {
+   "cmd": [
+    "godot",
+    "--version"
+   ],
+   "min": "4.7.2"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "python3",
+   "-I",
+   "-B",
+   "tests/run_godot.py",
+   "--check-only",
+   "res://solution.gd"
+  ]
+ ],
+ "run": [
+  "python3",
+  "-I",
+  "-B",
+  "tests/run_godot.py",
+  "res://tests/gate_driver.gd"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "multiple_to_single",
+    "params": [
+     {
+      "name": "l",
+      "type": "list<int>"
+     }
+    ],
+    "returns": "int",
+    "ascii": true
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "multiple_to_single",
+   "args": [
+    [
+     11,
+     33,
+     50
+    ]
+   ],
+   "expected": {
+    "value": 113350
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "multiple_to_single",
+   "args": [
+    [
+     -1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   ],
+   "expected": {
+    "value": -123456
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "multiple_to_single",
+   "args": [
+    [
+     10,
+     15,
+     20,
+     25
+    ]
+   ],
+   "expected": {
+    "value": 10152025
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "multiple_to_single",
+   "args": [
+    [
+     999999,
+     100000
+    ]
+   ],
+   "expected": {
+    "value": 999999100000
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "multiple_to_single",
+   "args": [
+    [
+     999999,
+     8,
+     100000
+    ]
+   ],
+   "expected": {
+    "value": 9999998100000
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "multiple_to_single",
+   "args": [
+    [
+     1000000,
+     999999,
+     100000
+    ]
+   ],
+   "expected": {
+    "value": 1000000999999100000
+   }
+  }
+ ]
+}

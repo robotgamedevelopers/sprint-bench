@@ -1,0 +1,224 @@
+{
+ "canary": "sprint-corpus-7c820d5f-fd64-44f2-969a-60dbc15bb9ee",
+ "language": "go",
+ "toolchain": [
+  {
+   "cmd": [
+    "go",
+    "env",
+    "GOVERSION"
+   ],
+   "min": "1.26",
+   "pattern": "go(\\d+\\.\\d+(?:\\.\\d+)?)"
+  }
+ ],
+ "env": {
+  "CGO_ENABLED": "0",
+  "GOTOOLCHAIN": "local",
+  "GOPROXY": "off",
+  "GOFLAGS": "-mod=mod -buildvcs=false",
+  "GOWORK": "off",
+  "GONOSUMDB": "*",
+  "GOSUMDB": "off"
+ },
+ "build": [
+  [
+   "go",
+   "build",
+   "-o",
+   "tests/gate.bin",
+   "./cmd/gate"
+  ]
+ ],
+ "run": [
+  "tests/gate.bin"
+ ],
+ "interface": {
+  "kind": "function",
+  "functions": [
+   {
+    "name": "tree_shape",
+    "params": [
+     {
+      "name": "tree_data",
+      "type": "list<int>"
+     }
+    ],
+    "returns": "string",
+    "errors": false,
+    "compare": "exact",
+    "doc": "the binary search tree made by inserting tree_data (a non-empty list) in order into an empty tree: the first value is the root; each later value goes into the left subtree of a node when it is less than or equal to the node's value, else into the right subtree. Return the tree as a string: a node with no children is its value in decimal (e.g. \"4\"); any other node is value(left,right) where an empty child is written as nothing, e.g. \"4(2,)\" (left child 2 only), \"4(,5)\", \"4(2(1,3),6(5,7))\""
+   },
+   {
+    "name": "sorted_data",
+    "params": [
+     {
+      "name": "tree_data",
+      "type": "list<int>"
+     }
+    ],
+    "returns": "list<int>",
+    "errors": false,
+    "compare": "exact",
+    "doc": "the values of the same tree (built as tree_shape builds it from a non-empty tree_data) read in order, i.e. tree_data sorted ascending, duplicates kept"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "p001",
+   "fn": "tree_shape",
+   "args": [
+    [
+     4
+    ]
+   ],
+   "expected": {
+    "value": "4"
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "tree_shape",
+   "args": [
+    [
+     4,
+     2
+    ]
+   ],
+   "expected": {
+    "value": "4(2,)"
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "tree_shape",
+   "args": [
+    [
+     4,
+     4
+    ]
+   ],
+   "expected": {
+    "value": "4(4,)"
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "tree_shape",
+   "args": [
+    [
+     4,
+     5
+    ]
+   ],
+   "expected": {
+    "value": "4(,5)"
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "tree_shape",
+   "args": [
+    [
+     4,
+     2,
+     6,
+     1,
+     3,
+     5,
+     7
+    ]
+   ],
+   "expected": {
+    "value": "4(2(1,3),6(5,7))"
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "sorted_data",
+   "args": [
+    [
+     2
+    ]
+   ],
+   "expected": {
+    "value": [
+     2
+    ]
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "sorted_data",
+   "args": [
+    [
+     2,
+     1
+    ]
+   ],
+   "expected": {
+    "value": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "sorted_data",
+   "args": [
+    [
+     2,
+     2
+    ]
+   ],
+   "expected": {
+    "value": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "sorted_data",
+   "args": [
+    [
+     2,
+     3
+    ]
+   ],
+   "expected": {
+    "value": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "sorted_data",
+   "args": [
+    [
+     2,
+     1,
+     3,
+     6,
+     7,
+     5
+    ]
+   ],
+   "expected": {
+    "value": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7
+    ]
+   }
+  }
+ ]
+}

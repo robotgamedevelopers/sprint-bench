@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:230-c-shifts"
+ ],
+ "identity": "card-identity/1",
+ "language": "go",
+ "port_of": null,
+ "problem_key": "codeforces:230C",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/230-c-shifts"
+ ]
+}

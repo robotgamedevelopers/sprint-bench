@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1216-f-wi-fi"
+ ],
+ "identity": "card-identity/1",
+ "language": "starlark",
+ "port_of": null,
+ "problem_key": "codeforces:1216F",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1216-f-wi-fi"
+ ]
+}

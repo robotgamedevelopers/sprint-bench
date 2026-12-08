@@ -1,0 +1,57 @@
+{
+  "canary": "sprint-corpus-dac81425-00d7-42d4-9a26-74ea5472560a",
+  "language": "rust",
+  "toolchain": [
+    {
+      "cmd": [
+        "rustc",
+        "--version"
+      ],
+      "pattern": "(\\d+\\.\\d+(?:\\.\\d+)?)",
+      "min": "1.98"
+    }
+  ],
+  "env": {},
+  "build": [
+    [
+      "rustc",
+      "--edition",
+      "2021",
+      "-O",
+      "-C",
+      "debuginfo=0",
+      "-o",
+      "tests/main.bin",
+      "main.rs"
+    ]
+  ],
+  "run": [
+    "tests/main.bin"
+  ],
+  "interface": {
+    "kind": "stdio",
+    "compare": "tokens",
+    "checker": null,
+    "limits": {
+      "time_ms": 1000,
+      "memory_mb": 256
+    }
+  },
+  "cases": [
+    {
+      "id": "p001",
+      "stdin": "2\n1\n2\n1\n",
+      "expected": {
+        "stdout": "12\n"
+      }
+    },
+    {
+      "id": "p002",
+      "stdin": "2\n2\n1\n2\n",
+      "expected": {
+        "stdout": "16\n"
+      }
+    }
+  ],
+  "time_factor": 1.0
+}

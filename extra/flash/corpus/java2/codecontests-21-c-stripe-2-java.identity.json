@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:21C",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:21-c-stripe-2"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/21-c-stripe-2"
+ ]
+}

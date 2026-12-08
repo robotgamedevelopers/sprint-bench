@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:287A",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:287-a-iq-test"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/287-a-iq-test"
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "canary": "sprint-corpus-3fe3184a-57b7-4590-907c-3e8170b621dd",
+ "language": "starlark",
+ "toolchain": [
+  {
+   "cmd": [
+    "go",
+    "env",
+    "GOVERSION"
+   ],
+   "min": "1.26",
+   "pattern": "go(\\d+\\.\\d+(?:\\.\\d+)?)"
+  }
+ ],
+ "env": {
+  "CGO_ENABLED": "0",
+  "GOTOOLCHAIN": "local",
+  "GOPROXY": "off",
+  "GOFLAGS": "-mod=vendor -buildvcs=false",
+  "GOWORK": "off",
+  "GOSUMDB": "off"
+ },
+ "build": [
+  [
+   "go",
+   "build",
+   "-C",
+   "tests/gate",
+   "-o",
+   "../gate.bin",
+   "."
+  ]
+ ],
+ "run": [
+  "tests/gate.bin",
+  "solution.star",
+  "tests/gate.calls"
+ ],
+ "interface": {
+  "functions": [
+   {
+    "ascii": true,
+    "name": "insert_element",
+    "params": [
+     {
+      "name": "list1",
+      "type": "list<string>"
+     },
+     {
+      "name": "element",
+      "type": "string"
+     }
+    ],
+    "returns": "list<string>"
+   }
+  ],
+  "kind": "function"
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "insert_element",
+   "args": [
+    [
+     "Red",
+     "Green",
+     "Black"
+    ],
+    "c"
+   ],
+   "expected": {
+    "value": [
+     "c",
+     "Red",
+     "c",
+     "Green",
+     "c",
+     "Black"
+    ]
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "insert_element",
+   "args": [
+    [
+     "python",
+     "java"
+    ],
+    "program"
+   ],
+   "expected": {
+    "value": [
+     "program",
+     "python",
+     "program",
+     "java"
+    ]
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "insert_element",
+   "args": [
+    [
+     "happy",
+     "sad"
+    ],
+    "laugh"
+   ],
+   "expected": {
+    "value": [
+     "laugh",
+     "happy",
+     "laugh",
+     "sad"
+    ]
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "insert_element",
+   "args": [
+    [],
+    ""
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "insert_element",
+   "args": [
+    [],
+    "a"
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "insert_element",
+   "args": [
+    [],
+    "test"
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "insert_element",
+   "args": [
+    [],
+    "KKta"
+   ],
+   "expected": {
+    "value": []
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "insert_element",
+   "args": [
+    [],
+    "hello"
+   ],
+   "expected": {
+    "value": []
+   }
+  }
+ ]
+}

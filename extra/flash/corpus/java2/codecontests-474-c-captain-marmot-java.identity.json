@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:474C",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:474-c-captain-marmot"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/474-c-captain-marmot"
+ ]
+}

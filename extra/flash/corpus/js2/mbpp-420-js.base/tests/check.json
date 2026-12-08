@@ -1,0 +1,313 @@
+{
+ "canary": "sprint-corpus-b965a79e-728e-4ea6-9df6-2061ae24f617",
+ "language": "js",
+ "toolchain": [
+  {
+   "cmd": [
+    "node",
+    "--version"
+   ],
+   "min": "26"
+  }
+ ],
+ "env": {},
+ "build": [
+  [
+   "node",
+   "--check",
+   "solution.js"
+  ]
+ ],
+ "run": [
+  "node",
+  "tests/gate_driver.cjs"
+ ],
+ "interface": {
+  "functions": [
+   {
+    "ascii": true,
+    "name": "cube_sum",
+    "params": [
+     {
+      "name": "n",
+      "type": "int"
+     }
+    ],
+    "returns": "int"
+   }
+  ],
+  "kind": "function"
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "cube_sum",
+   "args": [
+    2
+   ],
+   "expected": {
+    "value": 72
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "cube_sum",
+   "args": [
+    3
+   ],
+   "expected": {
+    "value": 288
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "cube_sum",
+   "args": [
+    4
+   ],
+   "expected": {
+    "value": 800
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "cube_sum",
+   "args": [
+    7
+   ],
+   "expected": {
+    "value": 6272
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "cube_sum",
+   "args": [
+    6
+   ],
+   "expected": {
+    "value": 3528
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "cube_sum",
+   "args": [
+    5
+   ],
+   "expected": {
+    "value": 1800
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "cube_sum",
+   "args": [
+    9
+   ],
+   "expected": {
+    "value": 16200
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "cube_sum",
+   "args": [
+    8
+   ],
+   "expected": {
+    "value": 10368
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "cube_sum",
+   "args": [
+    12
+   ],
+   "expected": {
+    "value": 48672
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "cube_sum",
+   "args": [
+    26
+   ],
+   "expected": {
+    "value": 985608
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "cube_sum",
+   "args": [
+    25
+   ],
+   "expected": {
+    "value": 845000
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "cube_sum",
+   "args": [
+    24
+   ],
+   "expected": {
+    "value": 720000
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "cube_sum",
+   "args": [
+    35
+   ],
+   "expected": {
+    "value": 3175200
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "cube_sum",
+   "args": [
+    36
+   ],
+   "expected": {
+    "value": 3548448
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "cube_sum",
+   "args": [
+    37
+   ],
+   "expected": {
+    "value": 3953672
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "cube_sum",
+   "args": [
+    34
+   ],
+   "expected": {
+    "value": 2832200
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "cube_sum",
+   "args": [
+    33
+   ],
+   "expected": {
+    "value": 2517768
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "cube_sum",
+   "args": [
+    28
+   ],
+   "expected": {
+    "value": 1318688
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "cube_sum",
+   "args": [
+    39
+   ],
+   "expected": {
+    "value": 4867200
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "cube_sum",
+   "args": [
+    40
+   ],
+   "expected": {
+    "value": 5379200
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "cube_sum",
+   "args": [
+    38
+   ],
+   "expected": {
+    "value": 4392648
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "cube_sum",
+   "args": [
+    27
+   ],
+   "expected": {
+    "value": 1143072
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "cube_sum",
+   "args": [
+    32
+   ],
+   "expected": {
+    "value": 2230272
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "cube_sum",
+   "args": [
+    31
+   ],
+   "expected": {
+    "value": 1968128
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "cube_sum",
+   "args": [
+    29
+   ],
+   "expected": {
+    "value": 1513800
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "cube_sum",
+   "args": [
+    45
+   ],
+   "expected": {
+    "value": 8569800
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "cube_sum",
+   "args": [
+    30
+   ],
+   "expected": {
+    "value": 1729800
+   }
+  }
+ ]
+}

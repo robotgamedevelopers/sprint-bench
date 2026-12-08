@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1057-b-ddos"
+ ],
+ "identity": "card-identity/1",
+ "language": "cpp",
+ "port_of": null,
+ "problem_key": "codeforces:1057B",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1057-b-ddos"
+ ]
+}

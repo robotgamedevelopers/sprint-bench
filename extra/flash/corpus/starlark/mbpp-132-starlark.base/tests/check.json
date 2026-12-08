@@ -1,0 +1,445 @@
+{
+ "canary": "sprint-corpus-515572e5-630a-4b5d-9020-aaa3f4e07b80",
+ "language": "starlark",
+ "toolchain": [
+  {
+   "cmd": [
+    "go",
+    "env",
+    "GOVERSION"
+   ],
+   "min": "1.26",
+   "pattern": "go(\\d+\\.\\d+(?:\\.\\d+)?)"
+  }
+ ],
+ "env": {
+  "CGO_ENABLED": "0",
+  "GOTOOLCHAIN": "local",
+  "GOPROXY": "off",
+  "GOFLAGS": "-mod=vendor -buildvcs=false",
+  "GOWORK": "off",
+  "GOSUMDB": "off"
+ },
+ "build": [
+  [
+   "go",
+   "build",
+   "-C",
+   "tests/gate",
+   "-o",
+   "../gate.bin",
+   "."
+  ]
+ ],
+ "run": [
+  "tests/gate.bin",
+  "solution.star",
+  "tests/gate.calls"
+ ],
+ "interface": {
+  "functions": [
+   {
+    "ascii": true,
+    "name": "tup_string",
+    "params": [
+     {
+      "name": "tup1",
+      "type": "list<string>"
+     }
+    ],
+    "returns": "string"
+   }
+  ],
+  "kind": "function"
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "tup_string",
+   "args": [
+    [
+     "e",
+     "x",
+     "e",
+     "r",
+     "c",
+     "i",
+     "s",
+     "e",
+     "s"
+    ]
+   ],
+   "expected": {
+    "value": "exercises"
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "tup_string",
+   "args": [
+    [
+     "p",
+     "y",
+     "t",
+     "h",
+     "o",
+     "n"
+    ]
+   ],
+   "expected": {
+    "value": "python"
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "tup_string",
+   "args": [
+    [
+     "p",
+     "r",
+     "o",
+     "g",
+     "r",
+     "a",
+     "m"
+    ]
+   ],
+   "expected": {
+    "value": "program"
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "tup_string",
+   "args": [
+    []
+   ],
+   "expected": {
+    "value": ""
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "tup_string",
+   "args": [
+    [
+     "a"
+    ]
+   ],
+   "expected": {
+    "value": "a"
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "tup_string",
+   "args": [
+    [
+     "a",
+     ""
+    ]
+   ],
+   "expected": {
+    "value": "a"
+   }
+  },
+  {
+   "id": "p006",
+   "fn": "tup_string",
+   "args": [
+    [
+     "",
+     "a"
+    ]
+   ],
+   "expected": {
+    "value": "a"
+   }
+  },
+  {
+   "id": "p007",
+   "fn": "tup_string",
+   "args": [
+    [
+     "a",
+     "a"
+    ]
+   ],
+   "expected": {
+    "value": "aa"
+   }
+  },
+  {
+   "id": "p008",
+   "fn": "tup_string",
+   "args": [
+    [
+     "a",
+     "",
+     ""
+    ]
+   ],
+   "expected": {
+    "value": "a"
+   }
+  },
+  {
+   "id": "p009",
+   "fn": "tup_string",
+   "args": [
+    [
+     "aa",
+     "a"
+    ]
+   ],
+   "expected": {
+    "value": "aaa"
+   }
+  },
+  {
+   "id": "p010",
+   "fn": "tup_string",
+   "args": [
+    [
+     "a",
+     "aa",
+     "a"
+    ]
+   ],
+   "expected": {
+    "value": "aaaa"
+   }
+  },
+  {
+   "id": "p011",
+   "fn": "tup_string",
+   "args": [
+    [
+     "ZvCNAMhN"
+    ]
+   ],
+   "expected": {
+    "value": "ZvCNAMhN"
+   }
+  },
+  {
+   "id": "p012",
+   "fn": "tup_string",
+   "args": [
+    [
+     "aa",
+     "VekfW",
+     "a"
+    ]
+   ],
+   "expected": {
+    "value": "aaVekfWa"
+   }
+  },
+  {
+   "id": "p013",
+   "fn": "tup_string",
+   "args": [
+    [
+     "Z",
+     "a",
+     "a",
+     "a",
+     "a"
+    ]
+   ],
+   "expected": {
+    "value": "Zaaaa"
+   }
+  },
+  {
+   "id": "p014",
+   "fn": "tup_string",
+   "args": [
+    [
+     "aa",
+     "aFELUEpZ"
+    ]
+   ],
+   "expected": {
+    "value": "aaaFELUEpZ"
+   }
+  },
+  {
+   "id": "p015",
+   "fn": "tup_string",
+   "args": [
+    [
+     "aa",
+     "VekfW",
+     "aa"
+    ]
+   ],
+   "expected": {
+    "value": "aaVekfWaa"
+   }
+  },
+  {
+   "id": "p016",
+   "fn": "tup_string",
+   "args": [
+    [
+     "aZZ",
+     "aFELUEpZ"
+    ]
+   ],
+   "expected": {
+    "value": "aZZaFELUEpZ"
+   }
+  },
+  {
+   "id": "p017",
+   "fn": "tup_string",
+   "args": [
+    [
+     "",
+     "a",
+     "a",
+     "a",
+     "Z",
+     "a"
+    ]
+   ],
+   "expected": {
+    "value": "aaaZa"
+   }
+  },
+  {
+   "id": "p018",
+   "fn": "tup_string",
+   "args": [
+    [
+     "aa",
+     "ZvCAMhN",
+     "a"
+    ]
+   ],
+   "expected": {
+    "value": "aaZvCAMhNa"
+   }
+  },
+  {
+   "id": "p019",
+   "fn": "tup_string",
+   "args": [
+    [
+     "a",
+     "PBEOJoMiY",
+     ""
+    ]
+   ],
+   "expected": {
+    "value": "aPBEOJoMiY"
+   }
+  },
+  {
+   "id": "p020",
+   "fn": "tup_string",
+   "args": [
+    [
+     "Z",
+     "a",
+     "a",
+     "a",
+     "Z",
+     "a"
+    ]
+   ],
+   "expected": {
+    "value": "ZaaaZa"
+   }
+  },
+  {
+   "id": "p021",
+   "fn": "tup_string",
+   "args": [
+    [
+     "aa",
+     "mKxDJTaa",
+     "a"
+    ]
+   ],
+   "expected": {
+    "value": "aamKxDJTaaa"
+   }
+  },
+  {
+   "id": "p022",
+   "fn": "tup_string",
+   "args": [
+    [
+     "aa",
+     "ZvCAMhN",
+     "aa"
+    ]
+   ],
+   "expected": {
+    "value": "aaZvCAMhNaa"
+   }
+  },
+  {
+   "id": "p023",
+   "fn": "tup_string",
+   "args": [
+    [
+     "aa",
+     "mKxDJTaa",
+     "aa"
+    ]
+   ],
+   "expected": {
+    "value": "aamKxDJTaaaa"
+   }
+  },
+  {
+   "id": "p024",
+   "fn": "tup_string",
+   "args": [
+    [
+     "ZZ",
+     "aa",
+     "a",
+     "aa",
+     "aa"
+    ]
+   ],
+   "expected": {
+    "value": "ZZaaaaaaa"
+   }
+  },
+  {
+   "id": "p025",
+   "fn": "tup_string",
+   "args": [
+    [
+     "ZZZ",
+     "a",
+     "aFELUEpa"
+    ]
+   ],
+   "expected": {
+    "value": "ZZZaaFELUEpa"
+   }
+  },
+  {
+   "id": "p026",
+   "fn": "tup_string",
+   "args": [
+    [
+     "aa",
+     "ZvCAMhN",
+     "a",
+     "aa"
+    ]
+   ],
+   "expected": {
+    "value": "aaZvCAMhNaaa"
+   }
+  }
+ ]
+}

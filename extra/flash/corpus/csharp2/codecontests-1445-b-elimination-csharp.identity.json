@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1445-b-elimination"
+ ],
+ "identity": "card-identity/1",
+ "language": "csharp",
+ "port_of": null,
+ "problem_key": "codeforces:1445B",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1445-b-elimination"
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "canary": "sprint-corpus-e144b4fa-b391-42fd-95d5-7ba6433bafe6",
+ "language": "starlark",
+ "toolchain": [
+  {
+   "cmd": [
+    "go",
+    "env",
+    "GOVERSION"
+   ],
+   "min": "1.26",
+   "pattern": "go(\\d+\\.\\d+(?:\\.\\d+)?)"
+  }
+ ],
+ "env": {
+  "CGO_ENABLED": "0",
+  "GOTOOLCHAIN": "local",
+  "GOPROXY": "off",
+  "GOFLAGS": "-mod=vendor -buildvcs=false",
+  "GOWORK": "off",
+  "GOSUMDB": "off"
+ },
+ "build": [
+  [
+   "go",
+   "build",
+   "-C",
+   "tests/gate",
+   "-o",
+   "../gate.bin",
+   "."
+  ]
+ ],
+ "run": [
+  "tests/gate.bin",
+  "solution.star",
+  "tests/gate.calls"
+ ],
+ "interface": {
+  "functions": [
+   {
+    "ascii": true,
+    "name": "multiple_to_single",
+    "params": [
+     {
+      "name": "l",
+      "type": "list<int>"
+     }
+    ],
+    "returns": "int"
+   }
+  ],
+  "kind": "function"
+ },
+ "cases": [
+  {
+   "id": "p000",
+   "fn": "multiple_to_single",
+   "args": [
+    [
+     11,
+     33,
+     50
+    ]
+   ],
+   "expected": {
+    "value": 113350
+   }
+  },
+  {
+   "id": "p001",
+   "fn": "multiple_to_single",
+   "args": [
+    [
+     -1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   ],
+   "expected": {
+    "value": -123456
+   }
+  },
+  {
+   "id": "p002",
+   "fn": "multiple_to_single",
+   "args": [
+    [
+     10,
+     15,
+     20,
+     25
+    ]
+   ],
+   "expected": {
+    "value": 10152025
+   }
+  },
+  {
+   "id": "p003",
+   "fn": "multiple_to_single",
+   "args": [
+    [
+     999999,
+     100000
+    ]
+   ],
+   "expected": {
+    "value": 999999100000
+   }
+  },
+  {
+   "id": "p004",
+   "fn": "multiple_to_single",
+   "args": [
+    [
+     999999,
+     8,
+     100000
+    ]
+   ],
+   "expected": {
+    "value": 9999998100000
+   }
+  },
+  {
+   "id": "p005",
+   "fn": "multiple_to_single",
+   "args": [
+    [
+     1000000,
+     999999,
+     100000
+    ]
+   ],
+   "expected": {
+    "value": 1000000999999100000
+   }
+  }
+ ]
+}

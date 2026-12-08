@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:17B",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:17-b-hierarchy"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/17-b-hierarchy"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:990A",
+ "language": "java",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/990-a-commentary-boxes"
+ ],
+ "aliases": [],
+ "port_of": null
+}
