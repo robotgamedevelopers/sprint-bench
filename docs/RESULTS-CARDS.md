@@ -607,7 +607,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | go | mbpp-71-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | go | mbpp-754-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | go | mbpp-770-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| go | mbpp-782-go | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| go | mbpp-782-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | go | mbpp-787-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | go | mbpp-803-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | go | mbpp-809-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
@@ -776,7 +776,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | js | mbpp-259-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | js | mbpp-264-js | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | js | mbpp-283-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| js | mbpp-293-js | ✅ |  | ✅ | ✅ |  |  |  | ✅ |  |
+| js | mbpp-293-js | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | js | mbpp-308-js | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
 | js | mbpp-310-js | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | js | mbpp-311-js | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
@@ -859,7 +859,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lobster | codecontests-1091-a-new-year-and-the-christmas-ornament-lobster | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  |
 | lobster | codecontests-1114-a-got-any-grapes-lobster | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ |  |
 | lobster | codecontests-112-a-petya-and-strings-lobster | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
-| lobster | codecontests-1167-a-telephone-number-lobster | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ |  |
+| lobster | codecontests-1167-a-telephone-number-lobster | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
 | lobster | codecontests-1271-a-suits-lobster | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ |  |
 | lobster | codecontests-1328-a-divisibility-problem-lobster | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
 | lobster | codecontests-1445-b-elimination-lobster | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ❌ |  |
@@ -875,7 +875,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lobster | codecontests-92-a-chips-lobster | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ |  |
 | lobster | codecontests-931-a-friends-meeting-lobster | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ |  |
 | lobster | codecontests-984-a-game-lobster | ✅ |  | ✅ | ❌ |  |  |  | ✅ |  |
-| lobster | mbpp-572-lobster | ✅ |  | ✅ | ✅ |  |  |  | ✅ |  |
+| lobster | mbpp-572-lobster | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | lua | codecontests-1047-b-cover-points-lua | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | lua | codecontests-1081-a-definite-game-lua | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | lua | codecontests-1091-a-new-year-and-the-christmas-ornament-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
@@ -933,7 +933,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lua | humaneval-52-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | moo | codecontests-1047-b-cover-points-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | moo | codecontests-1081-a-definite-game-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
-| moo | codecontests-1091-a-new-year-and-the-christmas-ornament-moo | ✅ |  | ✅ | ✅ |  |  |  | ✅ |  |
+| moo | codecontests-1091-a-new-year-and-the-christmas-ornament-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | moo | codecontests-1107-b-digital-root-moo | ✅ |  | ✅ | ✅ |  |  |  | ✅ |  |
 | moo | codecontests-1114-a-got-any-grapes-moo | ✅ |  | ✅ | ✅ |  | ❌ |  | ✅ |  |
 | moo | codecontests-112-a-petya-and-strings-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
