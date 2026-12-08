@@ -15,14 +15,14 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | Language | Card | Opus<br>5.5 | Fable<br>5.2 | Astra<br>6.2 | Carbon | Neon | Muse<br>Wonder | Hydrogen |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | any | connected-users-pages |  |  |  |  |  |  |  |
-| lobster | codecontests-1129-d-isolation-lobster |  |  |  |  |  |  |  |
-| lobster | codecontests-1216-f-wi-fi-lobster |  |  |  |  |  |  |  |
-| lobster | codecontests-13-e-holes-lobster |  |  |  |  |  |  |  |
-| lobster | codecontests-1370-e-binary-subsequence-rotation-lobster |  |  |  |  |  |  |  |
-| lobster | codecontests-1508-f-optimal-encoding-lobster |  |  |  |  |  |  |  |
-| lobster | codecontests-21-c-stripe-2-lobster |  |  |  |  |  |  |  |
-| lobster | codecontests-230-c-shifts-lobster |  |  |  |  |  |  |  |
-| lobster | codecontests-865-d-buy-low-sell-high-lobster |  |  |  |  |  |  |  |
+| lobster | codecontests-1129-d-isolation-lobster | ✅ | ✅ |  |  |  |  |  |
+| lobster | codecontests-1216-f-wi-fi-lobster | ✅ | ✅ |  |  |  |  |  |
+| lobster | codecontests-13-e-holes-lobster | ✅ | ✅ |  |  |  |  |  |
+| lobster | codecontests-1370-e-binary-subsequence-rotation-lobster | ✅ | ✅ |  |  |  |  |  |
+| lobster | codecontests-1508-f-optimal-encoding-lobster | ✅ | ✅ |  |  |  |  |  |
+| lobster | codecontests-21-c-stripe-2-lobster | ✅ | ✅ |  |  |  |  |  |
+| lobster | codecontests-230-c-shifts-lobster | ✅ | ✅ |  |  |  |  |  |
+| lobster | codecontests-865-d-buy-low-sell-high-lobster | ✅ | ✅ |  |  |  |  |  |
 | moo | codecontests-1515-g-phoenix-and-odometers-moo |  |  |  |  |  |  |  |
 
 # Heavy
@@ -33,16 +33,16 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | csharp | codecontests-1056-h-detect-robots-csharp |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | goose | codecontests-1019-e-raining-season-goose |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | java | codecontests-1030-g-linear-congruential-generator-java |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| java | codecontests-128-e-birthday-java |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| java | codecontests-128-e-birthday-java |  |  |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |  |
 | kotlin | codecontests-1361-e-james-and-the-chase-kotlin |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| lobster | codecontests-1054-h-epic-convolution-lobster |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| lobster | codecontests-1142-d-foreigner-lobster |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| lobster | codecontests-1054-h-epic-convolution-lobster |  |  |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |  |
+| lobster | codecontests-1142-d-foreigner-lobster |  |  |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |  |
 | lobster | codecontests-1238-g-adilbek-and-the-watering-system-lobster |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| lobster | codecontests-1307-f-cow-and-vacation-lobster |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| lobster | codecontests-1392-i-kevin-and-grid-lobster |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| lobster | codecontests-1423-l-light-switches-lobster |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| lobster | codecontests-1453-f-even-harder-lobster |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| lobster | codecontests-1470-e-strange-permutation-lobster |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| lobster | codecontests-1307-f-cow-and-vacation-lobster |  |  |  |  |  |  |  |  | ❌ |  |  |  |  |  |  |  |
+| lobster | codecontests-1392-i-kevin-and-grid-lobster |  |  |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |  |
+| lobster | codecontests-1423-l-light-switches-lobster |  |  |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |  |
+| lobster | codecontests-1453-f-even-harder-lobster |  |  |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |  |
+| lobster | codecontests-1470-e-strange-permutation-lobster |  |  |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |  |
 | lobster | codecontests-1486-e-paired-payment-lobster |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | lobster | codecontests-183-c-cyclic-coloring-lobster |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | lobster | codecontests-223-e-planar-graph-lobster |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -51,9 +51,9 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | lua | codecontests-1081-h-palindromic-magic-lua |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | moo | codecontests-1056-h-detect-robots-moo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | odin | codecontests-230-c-shifts-odin |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| python | codecontests-167-c-wizards-and-numbers-python |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| python | codecontests-167-c-wizards-and-numbers-python |  |  |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |  |
 | scala | codecontests-1172-e-nauuo-and-odt-scala |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| zig | codecontests-1142-d-foreigner-zig |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| zig | codecontests-1142-d-foreigner-zig |  |  |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |  |
 
 # Pro
 
@@ -725,7 +725,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | java | codecontests-990-a-commentary-boxes-java |  |  |  |  |  |  |  |  |  |
 | java | ex-majority-element-java |  |  |  |  |  |  |  |  |  |
 | java | humaneval-108-java |  |  |  |  |  |  |  |  |  |
-| java | humaneval-115-java |  |  |  |  |  |  |  |  |  |
+| java | humaneval-115-java | ✅ |  |  |  |  |  |  |  |  |
 | java | humaneval-117-java |  |  |  |  |  |  |  |  |  |
 | java | humaneval-126-java |  |  |  |  |  |  |  |  |  |
 | java | humaneval-128-java |  |  |  |  |  |  |  |  |  |
@@ -1172,7 +1172,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | scala | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-scala |  |  |  |  |  |  |  |  |  |
 | scala | ex-hamming-scala |  |  |  |  |  |  |  |  |  |
 | scala | humaneval-108-scala |  |  |  |  |  |  |  |  |  |
-| scala | humaneval-115-scala |  |  |  |  |  |  |  |  |  |
+| scala | humaneval-115-scala | ✅ |  |  |  |  |  |  |  |  |
 | scala | humaneval-117-scala |  |  |  |  |  |  |  |  |  |
 | scala | humaneval-126-scala |  |  |  |  |  |  |  |  |  |
 | scala | humaneval-128-scala |  |  |  |  |  |  |  |  |  |

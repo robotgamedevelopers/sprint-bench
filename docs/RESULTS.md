@@ -18,11 +18,11 @@ The [Neon attribution ledger](history/neon-attribution.csv) preserves grades und
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
+| inky | 2 | 0 | 998 |
 | DeepSeek v4.1 Flash | 0 | 0 | 1000 |
 | Grok | 0 | 0 | 1000 |
 | Haiku 5.5 | 0 | 0 | 1000 |
 | Hydrogen | 0 | 0 | 1000 |
-| inky | 0 | 0 | 1000 |
 | Luna 6.0 | 0 | 0 | 1000 |
 | Muse Spark 1.3 | 0 | 0 | 1000 |
 | Sonnet 5.5 | 0 | 0 | 1000 |
@@ -49,6 +49,7 @@ The [Neon attribution ledger](history/neon-attribution.csv) preserves grades und
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
+| MiniMax M4 | 9 | 1 | 15 |
 | Astra 6.2 | 0 | 0 | 25 |
 | DeepSeek v4.0 Pro | 0 | 0 | 25 |
 | DeepSeek v4.1 Flash | 0 | 0 | 25 |
@@ -57,7 +58,6 @@ The [Neon attribution ledger](history/neon-attribution.csv) preserves grades und
 | Haiku 5.5 | 0 | 0 | 25 |
 | Hydrogen | 0 | 0 | 25 |
 | Luna 6.0 | 0 | 0 | 25 |
-| MiniMax M4 | 0 | 0 | 25 |
 | Muse Spark 1.3 | 0 | 0 | 25 |
 | Muse Wonder | 0 | 0 | 25 |
 | Neon | 0 | 0 | 25 |
@@ -70,10 +70,10 @@ The [Neon attribution ledger](history/neon-attribution.csv) preserves grades und
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
+| Fable 5.2 | 8 | 0 | 2 |
+| Opus 5.5 | 8 | 0 | 2 |
 | Astra 6.2 | 0 | 0 | 10 |
 | Carbon | 0 | 0 | 10 |
-| Fable 5.2 | 0 | 0 | 10 |
 | Hydrogen | 0 | 0 | 10 |
 | Muse Wonder | 0 | 0 | 10 |
 | Neon | 0 | 0 | 10 |
-| Opus 5.5 | 0 | 0 | 10 |
