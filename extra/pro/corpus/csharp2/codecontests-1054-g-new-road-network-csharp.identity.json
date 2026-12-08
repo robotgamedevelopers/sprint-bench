@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1054-g-new-road-network"
+ ],
+ "identity": "card-identity/1",
+ "language": "csharp",
+ "port_of": null,
+ "problem_key": "codeforces:1054G",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1054-g-new-road-network"
+ ]
+}

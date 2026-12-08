@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:21-c-stripe-2"
+ ],
+ "identity": "card-identity/1",
+ "language": "lobster",
+ "port_of": null,
+ "problem_key": "codeforces:21C",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/21-c-stripe-2"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1210G",
+ "language": "kotlin",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1210-g-mateusz-and-escape-room"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1210-g-mateusz-and-escape-room"
+ ]
+}

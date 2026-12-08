@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1037G",
+ "language": "scala",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1037-g-a-game-on-strings"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1037-g-a-game-on-strings"
+ ]
+}

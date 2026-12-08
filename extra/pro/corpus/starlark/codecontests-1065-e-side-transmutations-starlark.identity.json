@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1065-e-side-transmutations"
+ ],
+ "identity": "card-identity/1",
+ "language": "starlark",
+ "port_of": null,
+ "problem_key": "codeforces:1065E",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1065-e-side-transmutations"
+ ]
+}

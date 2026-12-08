@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:212-e-it-restaurants"
+ ],
+ "identity": "card-identity/1",
+ "language": "cpp",
+ "port_of": null,
+ "problem_key": "codeforces:212E",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/212-e-it-restaurants"
+ ]
+}

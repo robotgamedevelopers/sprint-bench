@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1165E",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1165-e-two-arrays-and-sum-of-functions"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1165-e-two-arrays-and-sum-of-functions"
+ ]
+}

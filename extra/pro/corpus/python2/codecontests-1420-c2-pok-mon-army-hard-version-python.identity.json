@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1420-c2-pok-mon-army-hard-version"
+ ],
+ "identity": "card-identity/1",
+ "language": "python",
+ "port_of": null,
+ "problem_key": "codeforces:1420C2",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1420-c2-pok-mon-army-hard-version"
+ ]
+}

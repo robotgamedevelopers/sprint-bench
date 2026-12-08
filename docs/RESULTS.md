@@ -22,46 +22,46 @@ Each score uses the first attempt on that card. A completed attempt without a so
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
-| Hydrogen | 100 | 0 | 0 |
-| Sonnet 5.5 | 97 | 1 | 2 |
-| Haiku 5.5 | 94 | 1 | 5 |
-| MiniMax M4 | 91 | 9 | 0 |
-| DeepSeek v4.1 Flash | 90 | 1 | 9 |
-| Grok | 90 | 2 | 8 |
-| DeepSeek v4.0 Pro | 86 | 6 | 8 |
-| Terra 6.1 | 53 | 46 | 1 |
-| Luna 6.0 | 31 | 69 | 0 |
-| Muse Spark 1.3 | 22 | 1 | 77 |
-| Sol 6.2 | 2 | 0 | 98 |
-| inky | 0 | 100 | 0 |
+| DeepSeek v4.1 Flash | 240 | 1 | 9 |
+| Hydrogen | 182 | 0 | 68 |
+| Sonnet 5.5 | 97 | 1 | 152 |
+| Haiku 5.5 | 94 | 1 | 155 |
+| MiniMax M4 | 91 | 9 | 150 |
+| Grok | 90 | 2 | 158 |
+| DeepSeek v4.0 Pro | 86 | 6 | 158 |
+| Terra 6.1 | 53 | 46 | 151 |
+| Luna 6.0 | 31 | 69 | 150 |
+| Muse Spark 1.3 | 25 | 1 | 224 |
+| Sol 6.2 | 2 | 0 | 248 |
+| inky | 0 | 250 | 0 |
 
 ## Heavy
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
-| DeepSeek v4.0 Pro | 13 | 0 | 0 |
-| Hydrogen | 13 | 0 | 0 |
-| Neon | 13 | 0 | 0 |
-| Fable 5.2 | 12 | 1 | 0 |
-| Opus 5.5 | 12 | 1 | 0 |
-| Sonnet 5.5 | 12 | 1 | 0 |
-| Haiku 5.5 | 9 | 3 | 1 |
-| MiniMax M4 | 9 | 4 | 0 |
-| Grok | 8 | 2 | 3 |
-| Astra 6.2 | 7 | 6 | 0 |
-| Sol 6.2 | 5 | 6 | 2 |
-| Terra 6.1 | 5 | 7 | 1 |
-| Luna 6.0 | 2 | 11 | 0 |
-| DeepSeek v4.1 Flash | 0 | 13 | 0 |
-| Muse Spark 1.3 | 0 | 1 | 12 |
-| Muse Wonder | 0 | 0 | 13 |
+| DeepSeek v4.0 Pro | 15 | 0 | 0 |
+| Hydrogen | 15 | 0 | 0 |
+| Neon | 15 | 0 | 0 |
+| Fable 5.2 | 12 | 1 | 2 |
+| Opus 5.5 | 12 | 1 | 2 |
+| Sonnet 5.5 | 12 | 1 | 2 |
+| Haiku 5.5 | 9 | 3 | 3 |
+| MiniMax M4 | 9 | 4 | 2 |
+| Grok | 8 | 2 | 5 |
+| Astra 6.2 | 7 | 6 | 2 |
+| Sol 6.2 | 5 | 6 | 4 |
+| Terra 6.1 | 5 | 7 | 3 |
+| Luna 6.0 | 2 | 11 | 2 |
+| DeepSeek v4.1 Flash | 0 | 15 | 0 |
+| Muse Spark 1.3 | 0 | 1 | 14 |
+| Muse Wonder | 0 | 0 | 15 |
 
 ## Frontier
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
-| Neon | 7 | 0 | 0 |
-| Fable 5.2 | 5 | 2 | 0 |
-| Astra 6.2 | 1 | 6 | 0 |
-| Opus 5.5 | 1 | 6 | 0 |
-| Carbon | 0 | 0 | 7 |
+| Neon | 10 | 0 | 0 |
+| Fable 5.2 | 5 | 2 | 3 |
+| Astra 6.2 | 1 | 6 | 3 |
+| Opus 5.5 | 1 | 6 | 3 |
+| Carbon | 0 | 0 | 10 |

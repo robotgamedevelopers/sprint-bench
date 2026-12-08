@@ -1,0 +1,13 @@
+{
+ "aliases": [
+  "codecontests:1527-c-sequence-pair-weight"
+ ],
+ "identity": "card-identity/1",
+ "language": "js",
+ "port_of": null,
+ "problem_key": "codeforces:1527C",
+ "revision": 1,
+ "source_ids": [
+  "codecontests/1527-c-sequence-pair-weight"
+ ]
+}

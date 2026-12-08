@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:1519F",
+ "language": "scala",
+ "revision": 1,
+ "aliases": [
+  "codecontests:1519-f-chests-and-keys"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/1519-f-chests-and-keys"
+ ]
+}
