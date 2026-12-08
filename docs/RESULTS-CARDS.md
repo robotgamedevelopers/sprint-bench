@@ -325,10 +325,10 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | c | codecontests-158-a-next-round-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | c | codecontests-1581-b-diameter-of-graph-c | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | c | codecontests-194-a-exams-c | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| c | codecontests-23-b-party-c | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
-| c | codecontests-263-a-beautiful-matrix-c | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| c | codecontests-386-a-second-price-auction-c | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
-| c | codecontests-401-a-vanya-and-cards-c | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
+| c | codecontests-23-b-party-c | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
+| c | codecontests-263-a-beautiful-matrix-c | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
+| c | codecontests-386-a-second-price-auction-c | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ |  |
+| c | codecontests-401-a-vanya-and-cards-c | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ |  |
 | c | codecontests-402-a-nuts-c | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
 | c | codecontests-443-a-anton-and-letters-c | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
 | c | codecontests-478-c-table-decorations-c | ✅ |  | ✅ | ✅ |  |  |  | ✅ | ✅ |
