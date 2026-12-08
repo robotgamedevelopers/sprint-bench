@@ -1,3 +1,5 @@
+# ![sprint bench](docs/sprint-bench.png)
+
 # Results
 
 Each score uses the first attempt on that card. A completed attempt without a solution or a card timeout counts as a failure. Only the benchmark manager may authorize a redo after a documented external interruption. Not Attempted includes cards awaiting a verified grade. Medium effort unless otherwise specified.
