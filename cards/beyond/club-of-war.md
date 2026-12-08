@@ -7,11 +7,15 @@ time_limit: none
 
 Create a multiplayer fighting game with 4 players. 
 
-Each player can swing and hit each other with a giant club. When the client hits, it impacts for 50ms in hit pause on the other player, before launching them across the room.
+Each player can swing and hit each other with a giant club. When the client hits, it impacts for 50ms in hit pause on the other player, pausing both the attarker and the person being hit for the duration, before launching the hit player across the room.
 
-Network this game client/server so that each player can hit each other across the room with the club, while fairly resolving conflicts when two players hit each other at roughly the same time, and allowing blocking and parries -> opening to counter.
+Network this game client/server so that each player can hit each other across the room with the club, while fairly resolving conflicts when two players hit each other at roughly the same time.
+
+Players may block and parry hits. Successful parries leave the attacking player stunned and open to counter attack. 
 
 Players must be able to swing, block and parry with no input delay on their own machines. The view of the hits, blocks, parries and knockbacks must appear consistent and smooth on all player's machines. 
+
+Players should by able to block and parry without delay and without being attacked despite blocking or parrying before the attack hit them from their own point of view. Blocks that are too early or late may be punished.
 
 A player being launched by a club hit into the air, must start moving at the same time as the club resuming its swing after hit pause on all machines. There may be no delayed hit reactions on any machine.
 
