@@ -30,7 +30,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | goose | codecontests-1019-e-raining-season-goose | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
 | java | codecontests-1030-g-linear-congruential-generator-java | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
 | java | codecontests-128-e-birthday-java | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ |
-| kotlin | codecontests-1361-e-james-and-the-chase-kotlin | ❌ | ✅ |  | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |
+| kotlin | codecontests-1361-e-james-and-the-chase-kotlin | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
 | lobster | codecontests-1054-h-epic-convolution-lobster | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |
 | lobster | codecontests-1142-d-foreigner-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ |  | ❌ |  | ❌ | ✅ | ❌ | ❌ | ✅ |
 | lobster | codecontests-1238-g-adilbek-and-the-watering-system-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ❌ | ✅ | ✅ | ✅ | ✅ |
@@ -83,7 +83,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | cpp | codecontests-161-d-distance-in-tree-cpp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | cpp | codecontests-212-e-it-restaurants-cpp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | cpp | codecontests-214-b-hometask-cpp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| cpp | codecontests-492-d-vanya-and-computer-game-cpp | ❌ | ✅ |  |  | ❌ | ✅ | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-492-d-vanya-and-computer-game-cpp | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ |  |  |  | ✅ |
 | csharp | codecontests-1010-e-store-csharp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-1036-g-sources-and-sinks-csharp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | csharp | codecontests-1054-g-new-road-network-csharp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
