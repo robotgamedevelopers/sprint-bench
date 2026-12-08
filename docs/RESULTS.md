@@ -11,8 +11,8 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | inky | 1000 | 0 | 0 |
 | Sonnet 5.5 | 997 | 3 | 0 |
 | Haiku 5.5 | 996 | 4 | 0 |
+| Grok | 848 | 71 | 81 |
 | Luna 6.0 | 842 | 158 | 0 |
-| Grok | 837 | 69 | 94 |
 | DeepSeek v4.1 Flash | 788 | 0 | 212 |
 | Hydrogen | 767 | 0 | 233 |
 | Terra 6.1 | 422 | 46 | 532 |
