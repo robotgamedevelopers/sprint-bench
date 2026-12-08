@@ -290,7 +290,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | starlark | codecontests-712-d-memory-and-scores-starlark | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | starlark | codecontests-813-d-two-melodies-starlark | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | codecontests-883-a-automatic-door-starlark | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
-| zig | codecontests-1103-d-professional-layer-zig | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
+| zig | codecontests-1103-d-professional-layer-zig | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  |  | ✅ |
 | zig | codecontests-1149-d-abandoning-roads-zig | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
 | zig | codecontests-1237-e-balanced-binary-search-trees-zig | ❌ |  | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1353-f-decreasing-heights-zig | ❌ | ✅ |  | ✅ | ✅ | ❌ | ✅ |  | ❌ |  |  | ✅ |
