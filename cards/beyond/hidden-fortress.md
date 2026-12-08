@@ -15,7 +15,7 @@ All n additional machines have public addresses. A has a public address, B does 
 
 You must be able to send packets up to size 1400 bytes, on a 1500 MTU.
 
-You must use UDP, and packet loss is 10%.
+You must use UDP, and packet loss is 10%. There is 25ms of jitter.
 
 Limits apply on a machine with an AMD EPYC 9124 16-core processor (32 threads), 128 GB of memory, running Ubuntu 26.04 (Linux 7.0).
 
