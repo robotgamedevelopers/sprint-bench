@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-heavy-26",
- "digest": "61653d90ea4902f5840cfdfd13cd52884e9de35f4dfecc50df8bc58042409948",
- "version": "heavy-26",
+ "panel": "sprint-bench-panel-heavy-25-r2",
+ "digest": "4ef3b1db3d959eac8d5e2100d2dfb0d0ff600f0c3401f8f10d1bcdefe0b9029f",
+ "version": "heavy-25-r2",
  "scoring_sha256": "d56039ea196e95e2964cd6438eac595a04593da1ca41996458a2c0f46ece36b2",
  "cards": [
   {
@@ -24815,7 +24815,7 @@
    "base_files_sha256": "751bef20ce9401a98029025b9ba3ed270025632e7970245566672be3c5d8d4ec",
    "owned": "main.scala",
    "family": "corpus",
-   "catalog": "heavy"
+   "catalog": "extra"
   },
   {
    "card": "corpus/scala/codecontests-1307-f-cow-and-vacation-scala",
@@ -31084,7 +31084,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-heavy-25",
-  "digest": "741dead8a6c9e6a3bc410376a238366bcdaa2ff35e654e2d07c8f7cc388ec448"
+  "panel": "sprint-bench-panel-heavy-26",
+  "digest": "61653d90ea4902f5840cfdfd13cd52884e9de35f4dfecc50df8bc58042409948"
  }
 }

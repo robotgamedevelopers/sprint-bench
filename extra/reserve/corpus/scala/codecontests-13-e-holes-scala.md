@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codecontests-13-e-holes-scala
+language: scala
+corpus_language: scala
+revision: 1
+base: ea4c0556302cc972b5a3cb6c2ef3396b80d4866c
+base_files_sha256: 751bef20ce9401a98029025b9ba3ed270025632e7970245566672be3c5d8d4ec
+cases_sha256: 967d6d1d9930bf82f3c699cb632043fc5b62da28eb0e83a22107c502f952be18
+owned: main.scala
+licence: CC-BY-4.0
+notice: extra/reserve/corpus/scala/codecontests-13-e-holes-scala.base/NOTICE.md
+---
+tier: frontier
+PATHS: main.scala
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=scala source=codecontests/13-e-holes kind=spec-impl
+
 # Holes (Scala)
 
 ## The task
@@ -61,5 +81,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from deepmind/code_contests `train split, problem 13_E. Holes` at `802411c3010c` (CC-BY-4.0, CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/13/E), via codeforces-or-description2code.); see `NOTICE.md`.
-
-[Full card](../extra/heavy/corpus/scala/codecontests-13-e-holes-scala.md) · [Starter files](../extra/heavy/corpus/scala/codecontests-13-e-holes-scala.base/)
