@@ -17,7 +17,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | Hydrogen | 942 | 0 | 58 |
 | Haiku 5.5 | 940 | 2 | 58 |
 | Sonnet 5.5 | 939 | 3 | 58 |
-| Terra 6.1 | 878 | 67 | 55 |
+| Terra 6.1 | 882 | 67 | 51 |
 | Grok | 843 | 75 | 82 |
 | Luna 6.0 | 815 | 127 | 58 |
 | Muse Spark 1.3 | 95 | 1 | 904 |
@@ -34,7 +34,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | MiniMax M4 | 196 | 15 | 39 |
 | DeepSeek v4.0 Pro | 193 | 11 | 46 |
 | Grok | 187 | 28 | 35 |
-| Terra 6.1 | 148 | 69 | 33 |
+| Terra 6.1 | 151 | 69 | 30 |
 | Luna 6.0 | 107 | 110 | 33 |
 | Muse Spark 1.3 | 28 | 2 | 220 |
 | inky | 0 | 217 | 33 |
@@ -56,7 +56,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | Haiku 5.5 | 8 | 2 | 15 |
 | Muse Wonder | 8 | 1 | 16 |
 | Sol 6.2 | 8 | 2 | 15 |
-| Terra 6.1 | 4 | 6 | 15 |
+| Terra 6.1 | 7 | 6 | 12 |
 | Luna 6.0 | 1 | 9 | 15 |
 | Muse Spark 1.3 | 0 | 1 | 24 |
 
