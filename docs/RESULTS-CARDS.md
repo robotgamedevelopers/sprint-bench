@@ -44,7 +44,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lobster | codecontests-29-d-ant-on-the-tree-lobster | ❌ | ✅ |  |  | ❌ |  |  |  |  |  |  |  |  |  |  |  |
 | lobster | codecontests-594-e-cutting-the-line-lobster | ❌ | ✅ |  |  | ❌ |  |  |  |  |  |  |  |  |  |  |  |
 | lua | codecontests-1081-h-palindromic-magic-lua | ❌ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ | ❌ |  |  | ✅ |  |  | ✅ | ✅ |
-| moo | codecontests-1056-h-detect-robots-moo | ❌ | ✅ |  |  |  |  | ✅ |  |  |  |  |  |  |  |  |  |
+| moo | codecontests-1056-h-detect-robots-moo | ❌ | ✅ |  |  | ❌ |  | ✅ |  |  |  |  |  |  |  |  |  |
 | odin | codecontests-230-c-shifts-odin | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
 | python | codecontests-167-c-wizards-and-numbers-python | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | scala | codecontests-1172-e-nauuo-and-odt-scala | ❌ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ | ❌ | ✅ |  | ✅ |  | ❌ | ✅ | ✅ |
@@ -79,15 +79,15 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | cpp | codecontests-1363-e-tree-shuffling-cpp | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
 | cpp | codecontests-1392-a-omkar-and-password-cpp | ❌ | ✅ |  |  |  | ✅ |  |  |  |  |  |  |
 | cpp | codecontests-140-a-new-year-table-cpp | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
-| cpp | codecontests-1473-c-no-more-inversions-cpp | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
+| cpp | codecontests-1473-c-no-more-inversions-cpp | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
 | cpp | codecontests-161-d-distance-in-tree-cpp | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
-| cpp | codecontests-212-e-it-restaurants-cpp | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
+| cpp | codecontests-212-e-it-restaurants-cpp | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
 | cpp | codecontests-214-b-hometask-cpp | ❌ | ✅ |  |  |  | ✅ |  |  |  |  |  |  |
-| csharp | codecontests-1010-e-store-csharp | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
+| csharp | codecontests-1010-e-store-csharp | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
 | csharp | codecontests-1036-g-sources-and-sinks-csharp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
 | csharp | codecontests-1054-g-new-road-network-csharp | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
 | csharp | codecontests-1081-h-palindromic-magic-csharp | ❌ | ✅ |  |  |  | ❌ |  | ✅ |  |  |  |  |
-| csharp | codecontests-1142-d-foreigner-csharp | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
+| csharp | codecontests-1142-d-foreigner-csharp | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
 | csharp | codecontests-1279-f-new-year-and-handle-change-csharp | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-1334-g-substring-search-csharp | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
 | csharp | codecontests-1392-i-kevin-and-grid-csharp | ❌ | ✅ |  |  |  | ❌ |  | ✅ |  |  |  |  |
@@ -95,7 +95,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | csharp | codecontests-1470-e-strange-permutation-csharp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-1508-f-optimal-encoding-csharp | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ❌ | ✅ |
 | csharp | codecontests-23-b-party-csharp | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
-| csharp | codecontests-474-d-flowers-csharp | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
+| csharp | codecontests-474-d-flowers-csharp | ❌ | ✅ |  |  |  | ✅ |  |  |  |  |  |  |
 | csharp | codecontests-743-a-vladik-and-flights-csharp | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
 | gdscript | codecontests-1019-e-raining-season-gdscript | ❌ | ✅ |  |  |  | ❌ |  | ✅ |  |  |  |  |
 | gdscript | codecontests-1119-f-niyaz-and-small-degrees-gdscript | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
@@ -121,7 +121,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | go | codecontests-675-c-money-transfers-go | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
 | go | codecontests-988-f-rain-and-umbrellas-go | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
 | go | sprint-math-matching-barrier-go | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
-| go | stella-bottleneck-shipment-go | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
+| go | stella-bottleneck-shipment-go | ❌ | ✅ |  |  |  | ✅ |  |  |  |  |  |  |
 | goose | codecontests-1129-d-isolation-goose | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
 | goose | codecontests-1137-e-train-car-selection-goose | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ |  |  | ✅ | ✅ |
 | goose | codecontests-1197-f-coloring-game-goose | ❌ |  | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
@@ -130,27 +130,27 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | goose | codecontests-1562-a-the-miracle-and-the-sleeper-goose | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
 | goose | codecontests-230-c-shifts-goose | ❌ | ✅ |  |  |  | ❌ |  |  |  |  |  |  |
 | goose | codecontests-448-d-multiplication-table-goose | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
-| goose | codecontests-617-a-elephant-goose | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
+| goose | codecontests-617-a-elephant-goose | ❌ | ✅ |  |  |  | ❌ |  |  |  |  |  |  |
 | goose | humaneval-108-goose | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
 | goose | humaneval-134-goose | ❌ | ✅ |  |  |  | ❌ |  |  |  |  |  |  |
 | goose | humaneval-157-goose | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
 | goose | mbpp-572-goose | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | goose | mbpp-99-goose | ❌ | ✅ |  |  |  | ❌ |  |  |  |  |  |  |
 | java | codecontests-1165-e-two-arrays-and-sum-of-functions-java | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
-| java | codecontests-1234-e-special-permutations-java | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
+| java | codecontests-1234-e-special-permutations-java | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
 | java | codecontests-1462-e1-close-tuples-easy-version-java | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
-| java | codecontests-1512-f-education-java | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
+| java | codecontests-1512-f-education-java | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
 | java | codecontests-1550-c-manhattan-subarrays-java | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
-| java | codecontests-1619-d-new-year-s-problem-java | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
+| java | codecontests-1619-d-new-year-s-problem-java | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
 | java | codecontests-199-b-special-olympics-java | ❌ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | java | codecontests-216-b-forming-teams-java | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | java | codecontests-22-b-bargaining-table-java | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
-| java | codecontests-282-c-xor-and-or-java | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
+| java | codecontests-282-c-xor-and-or-java | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
 | java | codecontests-305-c-ivan-and-powers-of-two-java | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
 | java | codecontests-358-d-dima-and-hares-java | ❌ | ✅ |  | ✅ | ❌ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | java | codecontests-382-b-number-busters-java | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
 | java | codecontests-39-e-what-has-dirichlet-got-to-do-with-that-java | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
-| java | codecontests-396-d-on-sum-of-number-of-inversions-in-permutations-java | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
+| java | codecontests-396-d-on-sum-of-number-of-inversions-in-permutations-java | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
 | java | codecontests-630-g-challenge-pennants-java | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | js | cf-1154f-js | ❌ | ✅ |  |  |  |  |  |  |  | ✅ |  |  |
 | js | cf-1371f-js | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
