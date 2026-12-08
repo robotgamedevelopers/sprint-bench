@@ -179,7 +179,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lobster | codecontests-1010-e-store-lobster | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | lobster | codecontests-1019-e-raining-season-lobster | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | lobster | codecontests-1182-f-maximum-sine-lobster | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  |  | ✅ |
-| lobster | codecontests-1279-f-new-year-and-handle-change-lobster | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
+| lobster | codecontests-1279-f-new-year-and-handle-change-lobster | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  |  | ✅ |
 | lobster | codecontests-1366-f-jog-around-the-graph-lobster | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lobster | codecontests-1389-c-good-string-lobster | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ |  | ✅ |  |  | ✅ |
 | lobster | codecontests-1433-g-reducing-delivery-cost-lobster | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ |  | ✅ |  |  | ✅ |
@@ -227,7 +227,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | odin | codecontests-1221-g-graph-and-numbers-odin | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1238-g-adilbek-and-the-watering-system-odin | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ |  |  |  | ✅ |
 | odin | codecontests-1313-e-concatenation-with-intersection-odin | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
-| odin | codecontests-1335-a-candies-and-two-sisters-odin | ❌ | ✅ |  | ✅ | ✅ | ❌ | ✅ |  |  |  |  | ✅ |
+| odin | codecontests-1335-a-candies-and-two-sisters-odin | ❌ | ✅ |  | ✅ | ✅ | ❌ | ✅ |  | ✅ |  |  | ✅ |
 | odin | codecontests-1392-i-kevin-and-grid-odin | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1470-e-strange-permutation-odin | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ✅ |
 | odin | codecontests-1517-g-starry-night-camping-odin | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ❌ |
@@ -291,7 +291,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | starlark | codecontests-813-d-two-melodies-starlark | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | codecontests-883-a-automatic-door-starlark | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | zig | codecontests-1103-d-professional-layer-zig | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  |  | ✅ |
-| zig | codecontests-1149-d-abandoning-roads-zig | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
+| zig | codecontests-1149-d-abandoning-roads-zig | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  |  | ✅ |
 | zig | codecontests-1237-e-balanced-binary-search-trees-zig | ❌ |  | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1353-f-decreasing-heights-zig | ❌ | ✅ |  | ✅ | ✅ | ❌ | ✅ |  | ❌ |  |  | ✅ |
 | zig | codecontests-1379-f2-chess-strikes-back-hard-version-zig | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ✅ |
@@ -300,7 +300,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | zig | codecontests-1464-f-my-beautiful-madness-zig | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  |  | ✅ |
 | zig | codecontests-1525-e-assimilation-iv-zig | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | zig | codecontests-1534-g-a-new-beginning-zig | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |  |  | ✅ |
-| zig | codecontests-1586-i-omkar-and-mosaic-zig | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
+| zig | codecontests-1586-i-omkar-and-mosaic-zig | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ✅ |
 | zig | codecontests-191-d-metro-scheme-zig | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | zig | codecontests-407-d-largest-submatrix-3-zig | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | zig | codecontests-463-b-caisa-and-pylons-zig | ❌ | ✅ |  | ✅ | ✅ | ❌ | ✅ |  | ✅ |  |  | ✅ |
