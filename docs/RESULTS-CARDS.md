@@ -103,7 +103,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | gdscript | codecontests-1131-a-sea-battle-gdscript | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | gdscript | codecontests-1172-e-nauuo-and-odt-gdscript | ❌ |  | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ❌ |  |
 | gdscript | codecontests-1525-a-potion-making-gdscript | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
-| gdscript | codecontests-1562-a-the-miracle-and-the-sleeper-gdscript | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ❌ |  | ✅ | ✅ |
+| gdscript | codecontests-1562-a-the-miracle-and-the-sleeper-gdscript | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |
 | gdscript | codecontests-21-c-stripe-2-gdscript | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | gdscript | codecontests-474-d-flowers-gdscript | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | gdscript | codecontests-479-a-expression-gdscript | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -1277,16 +1277,16 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | starlark | mbpp-732-starlark | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-99-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | starlark-nexus-server-wall | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| zig | codecontests-1047-b-cover-points-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
+| zig | codecontests-1047-b-cover-points-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
 | zig | codecontests-1054-a-elevator-or-stairs-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ |
 | zig | codecontests-1091-a-new-year-and-the-christmas-ornament-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |  | ✅ | ❌ |
-| zig | codecontests-1114-a-got-any-grapes-zig | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ✅ | ❌ |
+| zig | codecontests-1114-a-got-any-grapes-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |  | ✅ | ❌ |
 | zig | codecontests-112-a-petya-and-strings-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
-| zig | codecontests-1131-a-sea-battle-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
+| zig | codecontests-1131-a-sea-battle-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
 | zig | codecontests-1167-a-telephone-number-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
 | zig | codecontests-1236-a-stones-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
 | zig | codecontests-1271-a-suits-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| zig | codecontests-1300-a-non-zero-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
+| zig | codecontests-1300-a-non-zero-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
 | zig | codecontests-1445-b-elimination-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
 | zig | codecontests-1475-a-odd-divisor-zig | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ✅ | ❌ |
 | zig | codecontests-158-a-next-round-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
