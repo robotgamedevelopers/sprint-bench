@@ -96,7 +96,7 @@ No Frontier cards have been selected yet.
 | lobster | codecontests-1439-e-cheat-and-win-lobster | ❌ | ✅ | ✅ |  | ❌ |  |  | ✅ |  |  | ✅ |  |
 | lobster | codecontests-1517-g-starry-night-camping-lobster | ❌ | ✅ | ✅ |  | ❌ |  |  | ✅ | ✅ |  | ✅ |  |
 | lobster | codecontests-677-a-vanya-and-fence-lobster | ❌ | ✅ | ✅ |  | ❌ | ❌ |  | ✅ | ✅ |  | ✅ |  |
-| lua | codecontests-1023-g-pisces-lua | ❌ |  | ❌ |  | ❌ |  |  | ✅ | ✅ |  | ❌ |  |
+| lua | codecontests-1023-g-pisces-lua | ❌ |  | ❌ |  | ❌ |  |  | ✅ | ✅ | ❌ | ❌ |  |
 | lua | codecontests-1054-h-epic-convolution-lua | ❌ | ✅ | ✅ |  | ❌ |  |  | ✅ | ✅ |  | ✅ |  |
 | lua | codecontests-1119-f-niyaz-and-small-degrees-lua | ❌ | ✅ | ❌ |  | ❌ |  |  | ✅ | ✅ |  | ✅ |  |
 | lua | codecontests-1366-g-construct-the-string-lua | ❌ | ✅ | ✅ |  | ❌ |  |  | ✅ | ✅ |  | ✅ |  |

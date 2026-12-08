@@ -73,7 +73,7 @@ Pro,lobster,codecontests-1366-f-jog-around-the-graph-lobster,fail,pass,pass,,,,f
 Pro,lobster,codecontests-1439-e-cheat-and-win-lobster,fail,pass,pass,,,,fail,,,pass,,pass,,,,,,
 Pro,lobster,codecontests-1517-g-starry-night-camping-lobster,fail,pass,pass,,,,fail,,,pass,,pass,pass,,,,,
 Pro,lobster,codecontests-677-a-vanya-and-fence-lobster,fail,pass,pass,,,,fail,fail,,pass,,pass,pass,,,,,
-Pro,lua,codecontests-1023-g-pisces-lua,fail,,fail,,,,fail,,,pass,,fail,pass,,,,,
+Pro,lua,codecontests-1023-g-pisces-lua,fail,,fail,,,,fail,,,pass,,fail,pass,fail,,,,
 Pro,lua,codecontests-1054-h-epic-convolution-lua,fail,pass,pass,,,,fail,,,pass,,pass,pass,,,,,
 Pro,lua,codecontests-1119-f-niyaz-and-small-degrees-lua,fail,pass,fail,,,,fail,,,pass,,pass,pass,,,,,
 Pro,lua,codecontests-1366-g-construct-the-string-lua,fail,pass,pass,,,,fail,,,pass,,pass,pass,,,,,
