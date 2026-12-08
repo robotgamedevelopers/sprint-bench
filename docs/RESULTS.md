@@ -10,8 +10,8 @@ Each score uses the first attempt on that card. A completed attempt without a so
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
+| Hydrogen | 1000 | 0 | 0 |
 | inky | 1000 | 0 | 0 |
-| Hydrogen | 997 | 0 | 3 |
 | Sonnet 5.5 | 997 | 3 | 0 |
 | Haiku 5.5 | 996 | 4 | 0 |
 | DeepSeek v4.1 Flash | 936 | 1 | 63 |

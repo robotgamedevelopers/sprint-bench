@@ -1297,7 +1297,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | zig | codecontests-4-a-watermelon-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
 | zig | codecontests-448-d-multiplication-table-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
 | zig | codecontests-465-a-inc-arg-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
-| zig | codecontests-471-a-muh-and-sticks-zig | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ✅ | ❌ |
+| zig | codecontests-471-a-muh-and-sticks-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |  | ✅ | ❌ |
 | zig | codecontests-476-a-dreamoon-and-stairs-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
 | zig | codecontests-479-a-expression-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
 | zig | codecontests-50-a-domino-piling-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
@@ -1305,8 +1305,8 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | zig | codecontests-610-a-pasha-and-stick-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
 | zig | codecontests-617-a-elephant-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
 | zig | codecontests-931-a-friends-meeting-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
-| zig | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
-| zig | codecontests-990-a-commentary-boxes-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
+| zig | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
+| zig | codecontests-990-a-commentary-boxes-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
 | zig | ex-hamming-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
 | zig | humaneval-159-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | zig | mbpp-606-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
