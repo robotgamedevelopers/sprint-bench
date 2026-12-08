@@ -629,7 +629,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | goose | codecontests-1114-a-got-any-grapes-goose | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |  | ✅ | ✅ |
 | goose | codecontests-1328-a-divisibility-problem-goose | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
 | goose | codecontests-1459-b-move-and-turn-goose | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
-| goose | codecontests-1475-a-odd-divisor-goose | ✅ | ✅ | ✅ | ❌ |  |  |  | ✅ | ❌ |
+| goose | codecontests-1475-a-odd-divisor-goose | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ✅ | ❌ |
 | goose | codecontests-1525-a-potion-making-goose | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
 | goose | codecontests-4-a-watermelon-goose | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
 | goose | codecontests-476-a-dreamoon-and-stairs-goose | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |

@@ -603,7 +603,7 @@ Flash,goose,codecontests-1091-a-new-year-and-the-christmas-ornament-goose,pass,p
 Flash,goose,codecontests-1114-a-got-any-grapes-goose,pass,pass,,pass,pass,,fail,pass,,pass,,,fail,,,,,
 Flash,goose,codecontests-1328-a-divisibility-problem-goose,pass,pass,,pass,pass,,fail,fail,,pass,,,pass,,,,,
 Flash,goose,codecontests-1459-b-move-and-turn-goose,pass,pass,,pass,pass,,fail,fail,,pass,,,pass,,,,,
-Flash,goose,codecontests-1475-a-odd-divisor-goose,pass,pass,,pass,pass,,fail,fail,,,,,,,,,,
+Flash,goose,codecontests-1475-a-odd-divisor-goose,pass,pass,,pass,pass,,fail,fail,,,,,fail,,,,,
 Flash,goose,codecontests-1525-a-potion-making-goose,pass,pass,,pass,pass,,fail,fail,,pass,,,pass,,,,,
 Flash,goose,codecontests-4-a-watermelon-goose,pass,pass,,pass,pass,,fail,pass,,,,,pass,,,,,
 Flash,goose,codecontests-476-a-dreamoon-and-stairs-goose,pass,pass,,pass,pass,,fail,fail,,pass,,,pass,,,,,
