@@ -6,6 +6,8 @@ Each table tracks model performance for that tier. Models get the brief, starter
 
 Active scores require evidence linking the served model to the original submission. A pending cell can have an earlier graded attempt. The [attribution ledger](history/model-attribution.csv) preserves those grades by edition, with [withdrawal counts by tier and model](history/model-attribution-counts.csv).
 
+For the nine Frontier Astra solves, attribution uses the explicitly selected Astra 6.2 medium worker configuration accepted by the benchmark operator.
+
 Scores in these tables use the currently offered revisions. [Historical results by card revision](history/card-revisions.csv).
 
 [Download results as csv](https://github.com/robotgamedevelopers/sprint-bench/raw/refs/heads/main/docs/RESULTS.csv)
@@ -15,15 +17,15 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | Language | Card | Opus<br>5.5 | Fable<br>5.2 | Astra<br>6.2 | Carbon | Neon | Muse<br>Wonder | Hydrogen |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | any | connected-users-pages |  |  |  |  |  |  |  |
-| lobster | codecontests-1129-d-isolation-lobster | ✅ | ✅ |  |  |  |  |  |
-| lobster | codecontests-1216-f-wi-fi-lobster | ✅ | ✅ |  |  |  |  |  |
-| lobster | codecontests-13-e-holes-lobster | ✅ | ✅ |  |  |  |  |  |
-| lobster | codecontests-1370-e-binary-subsequence-rotation-lobster | ✅ | ✅ |  |  |  |  |  |
-| lobster | codecontests-1508-f-optimal-encoding-lobster | ✅ | ✅ |  |  |  |  |  |
-| lobster | codecontests-21-c-stripe-2-lobster | ✅ | ✅ |  |  |  |  |  |
-| lobster | codecontests-230-c-shifts-lobster | ✅ | ✅ |  |  |  |  |  |
-| lobster | codecontests-865-d-buy-low-sell-high-lobster | ✅ | ✅ |  |  |  |  |  |
-| moo | codecontests-1515-g-phoenix-and-odometers-moo |  |  |  |  |  |  |  |
+| lobster | codecontests-1129-d-isolation-lobster | ✅ | ✅ | ✅ |  |  |  |  |
+| lobster | codecontests-1216-f-wi-fi-lobster | ✅ | ✅ | ✅ |  |  |  |  |
+| lobster | codecontests-13-e-holes-lobster | ✅ | ✅ | ✅ |  |  |  |  |
+| lobster | codecontests-1370-e-binary-subsequence-rotation-lobster | ✅ | ✅ | ✅ |  |  |  |  |
+| lobster | codecontests-1508-f-optimal-encoding-lobster | ✅ | ✅ | ✅ |  |  |  |  |
+| lobster | codecontests-21-c-stripe-2-lobster | ✅ | ✅ | ✅ |  |  |  |  |
+| lobster | codecontests-230-c-shifts-lobster | ✅ | ✅ | ✅ |  |  |  |  |
+| lobster | codecontests-865-d-buy-low-sell-high-lobster | ✅ | ✅ | ✅ |  |  |  |  |
+| moo | codecontests-1515-g-phoenix-and-odometers-moo |  |  | ✅ |  |  |  |  |
 
 # Heavy
 

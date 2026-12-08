@@ -64,7 +64,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 |---|---:|---:|---:|
 | Fable 5.2 | 8 | 0 | 2 |
 | Opus 5.5 | 8 | 0 | 2 |
-| Astra 6.2 | 0 | 0 | 10 |
+| Astra 6.2 | 9 | 0 | 1 |
 | Carbon | 0 | 0 | 10 |
 | Hydrogen | 0 | 0 | 10 |
 | Muse Wonder | 0 | 0 | 10 |
