@@ -168,21 +168,21 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | kotlin | codecontests-1036-g-sources-and-sinks-kotlin | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | kotlin | codecontests-1210-g-mateusz-and-escape-room-kotlin | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ |  |  |  | ✅ |
 | kotlin | codecontests-1238-g-adilbek-and-the-watering-system-kotlin | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | codecontests-1307-f-cow-and-vacation-kotlin | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
+| kotlin | codecontests-1307-f-cow-and-vacation-kotlin | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ✅ |
 | kotlin | codecontests-1353-f-decreasing-heights-kotlin | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | codecontests-1361-e-james-and-the-chase-kotlin | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ❌ | ✅ |
-| kotlin | codecontests-1366-g-construct-the-string-kotlin | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |
+| kotlin | codecontests-1366-g-construct-the-string-kotlin | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | kotlin | codecontests-1370-e-binary-subsequence-rotation-kotlin | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | codecontests-555-e-case-of-computer-network-kotlin | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
 | kotlin | humaneval-115-kotlin | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | kotlin | humaneval-134-kotlin | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lobster | codecontests-1010-e-store-lobster | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | lobster | codecontests-1019-e-raining-season-lobster | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
-| lobster | codecontests-1182-f-maximum-sine-lobster | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
+| lobster | codecontests-1182-f-maximum-sine-lobster | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  |  | ✅ |
 | lobster | codecontests-1279-f-new-year-and-handle-change-lobster | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
 | lobster | codecontests-1366-f-jog-around-the-graph-lobster | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lobster | codecontests-1389-c-good-string-lobster | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ |  | ✅ |  |  | ✅ |
-| lobster | codecontests-1433-g-reducing-delivery-cost-lobster | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ |  |  |  |  | ✅ |
+| lobster | codecontests-1433-g-reducing-delivery-cost-lobster | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ |  | ✅ |  |  | ✅ |
 | lobster | codecontests-1439-e-cheat-and-win-lobster | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | lobster | codecontests-1517-g-starry-night-camping-lobster | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lobster | codecontests-1535-a-fair-playoff-lobster | ❌ | ✅ |  | ✅ | ✅ | ❌ | ✅ |  | ❌ |  |  | ✅ |
@@ -217,7 +217,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | moo | codecontests-1453-f-even-harder-moo | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | moo | codecontests-1508-f-optimal-encoding-moo | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
 | moo | codecontests-1519-f-chests-and-keys-moo | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| moo | codecontests-235-c-cyclical-quest-moo | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |
+| moo | codecontests-235-c-cyclical-quest-moo | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
 | moo | codecontests-478-c-table-decorations-moo | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
 | moo | codecontests-50-b-choosing-symbol-pairs-moo | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
 | moo | codecontests-789-a-anastasia-and-pebbles-moo | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
@@ -242,7 +242,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | python | codecontests-1327-f-and-segments-python | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |
 | python | codecontests-1420-c2-pok-mon-army-hard-version-python | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | python | codecontests-1428-e-carrots-for-rabbits-python | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  |  | ✅ |
-| python | codecontests-1550-d-excellent-arrays-python | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |
+| python | codecontests-1550-d-excellent-arrays-python | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | python | codecontests-1552-f-telepanting-python | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ |  |  |  | ✅ |
 | python | codecontests-1582-f2-korney-korneevich-and-xor-hard-version-python | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | codecontests-1598-f-rbs-python | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |
@@ -261,7 +261,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | rust | codecontests-1455-g-forbidden-value-rust | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ |  |  |  | ✅ |
 | rust | codecontests-1464-f-my-beautiful-madness-rust | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ❌ | ✅ |
 | rust | codecontests-487-e-tourists-rust | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |
-| rust | codecontests-573-b-bear-and-blocks-rust | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ |  |  |  |  | ✅ |
+| rust | codecontests-573-b-bear-and-blocks-rust | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |  | ✅ |
 | rust | sprint-original-orientation-prefix-rust | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |
 | scala | codecontests-1037-g-a-game-on-strings-scala | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  | ❌ |
 | scala | codecontests-1129-d-isolation-scala | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |
