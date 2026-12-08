@@ -29,7 +29,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | csharp | codecontests-1056-h-detect-robots-csharp | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ |  | ✅ | ✅ | ✅ |
 | goose | codecontests-1019-e-raining-season-goose | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
 | lobster | codecontests-1054-h-epic-convolution-lobster | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ❌ |  | ✅ | ✅ | ✅ |
-| lobster | codecontests-1142-d-foreigner-lobster | ❌ | ✅ |  |  |  |  | ✅ | ✅ |  |  |  |  |  |  |  |  |
+| lobster | codecontests-1142-d-foreigner-lobster | ❌ | ✅ |  |  | ❌ |  | ✅ | ✅ |  |  |  |  |  |  |  |  |
 | lobster | codecontests-1238-g-adilbek-and-the-watering-system-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ✅ | ✅ | ✅ |
 | lobster | codecontests-1392-i-kevin-and-grid-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ❌ |  | ❌ | ✅ | ❌ |
 | lobster | codecontests-1453-f-even-harder-lobster | ❌ | ✅ |  |  |  |  | ✅ | ✅ |  |  |  |  |  |  |  |  |
@@ -49,7 +49,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | c | codecontests-1103-d-professional-layer-c | ❌ | ✅ |  | ✅ | ❌ | ❌ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
 | c | codecontests-1142-d-foreigner-c | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | c | codecontests-1202-f-you-are-given-some-letters-c | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
-| c | codecontests-1221-g-graph-and-numbers-c | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
+| c | codecontests-1221-g-graph-and-numbers-c | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
 | c | codecontests-1451-a-subtract-or-divide-c | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | c | codecontests-1473-a-replacing-elements-c | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
 | c | codecontests-1486-e-paired-payment-c | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
