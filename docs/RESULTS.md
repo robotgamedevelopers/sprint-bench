@@ -27,11 +27,11 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Terra 6.1 | 155 | 95 | 0 |
 | Sonnet 5.5 | 98 | 1 | 151 |
 | Haiku 5.5 | 94 | 1 | 155 |
+| Sol 6.2 | 94 | 0 | 156 |
 | MiniMax M4 | 91 | 9 | 150 |
 | Grok | 90 | 2 | 158 |
 | DeepSeek v4.0 Pro | 86 | 6 | 158 |
-| Sol 6.2 | 77 | 0 | 173 |
-| Luna 6.0 | 67 | 80 | 103 |
+| Luna 6.0 | 81 | 99 | 70 |
 | Muse Spark 1.3 | 25 | 1 | 224 |
 | inky | 0 | 250 | 0 |
 
