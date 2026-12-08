@@ -11,7 +11,9 @@ Each player can swing and hit each other with a giant club. When the client hits
 
 Network this game client/server so that each player can hit each other across the room with the club, while fairly resolving conflicts when two players hit each other at roughly the same time, and allowing blocking and parries -> opening to counter.
 
-Players must be able to swing, block and parry with no input delay on their own machines. The view of the hits, blocks, parries and knockbacks must appear consistent and smooth on all player's machines.
+Players must be able to swing, block and parry with no input delay on their own machines. The view of the hits, blocks, parries and knockbacks must appear consistent and smooth on all player's machines. 
+
+A player being launched by a club hit into the air, must start moving at the same time as the club resuming its swing after hit pause on all machines. There may be no delayed hit reactions on any machine.
 
 You may not trust the client. Clients may not send their positions, directly damage other players, or take control of other players.
 
