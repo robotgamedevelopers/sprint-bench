@@ -11,7 +11,7 @@ Implement delta encoding.
 
 The server must run at 60HZ ticks. The clients must simulate at 120HZ.
 
-The client may only send its own inputs (stick x/y, throttle [0,1], fire laser [true/false]) to the server, and no state of its own or of any other ship (position, rotation, linear velocity, angular velocity). This restriction does not apply to other packet data.
+The client may not be authoritative over its own position, rotation, linear velocity, angular velocity or health.
 
 Must be server authoritative. Clients cannot be trusted with the positions, rotations or health of each ship. Damage can be applied to ships only on the server.
 
