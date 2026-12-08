@@ -4,9 +4,13 @@
 
 Each score uses the first attempt on that card. A completed attempt without a solution or a card timeout counts as a failure. Only the benchmark manager may authorize a redo after a documented external interruption. Not Attempted includes cards awaiting a verified grade. Medium effort unless otherwise specified.
 
+Model attribution is under review. Comparisons involving rows whose served model has yet to be verified are provisional.
+
 Scores in these tables use the currently offered revisions. [Historical results by card revision](history/card-revisions.csv).
 
 Earlier Hydrogen grades are under review because the available records do not establish which model served those attempts. [Attribution ledger](history/hydrogen-attribution.csv).
+
+The [Neon attribution ledger](history/neon-attribution.csv) preserves grades under review.
 
 [Download CSV](https://github.com/robotgamedevelopers/sprint-bench/raw/refs/heads/main/docs/RESULTS.csv)
 
@@ -46,7 +50,6 @@ Earlier Hydrogen grades are under review because the available records do not es
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
 | Astra 6.2 | 24 | 1 | 0 |
-| Neon | 24 | 0 | 1 |
 | DeepSeek v4.0 Pro | 21 | 0 | 4 |
 | Sol 6.2 | 19 | 6 | 0 |
 | Terra 6.1 | 16 | 8 | 1 |
@@ -61,6 +64,7 @@ Earlier Hydrogen grades are under review because the available records do not es
 | Luna 6.0 | 2 | 18 | 5 |
 | Hydrogen | 0 | 0 | 25 |
 | Muse Spark 1.3 | 0 | 1 | 24 |
+| Neon | 0 | 0 | 25 |
 
 ## Frontier
 
@@ -69,7 +73,7 @@ Earlier Hydrogen grades are under review because the available records do not es
 | Astra 6.2 | 9 | 0 | 1 |
 | Carbon | 9 | 0 | 1 |
 | Fable 5.2 | 8 | 0 | 2 |
-| Neon | 8 | 0 | 2 |
 | Opus 5.5 | 8 | 0 | 2 |
 | Hydrogen | 0 | 0 | 10 |
 | Muse Wonder | 0 | 0 | 10 |
+| Neon | 0 | 0 | 10 |

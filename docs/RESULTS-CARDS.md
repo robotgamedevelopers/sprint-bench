@@ -4,6 +4,8 @@ Each table tracks model performance for that tier. Models get the brief, starter
 
 ✅ Pass · ❌ Fail · Blank means no checked result.
 
+Model attribution is under review. Comparisons involving rows whose served model has yet to be verified are provisional.
+
 Scores in these tables use the currently offered revisions. [Historical results by card revision](history/card-revisions.csv).
 
 [Download results as csv](https://github.com/robotgamedevelopers/sprint-bench/raw/refs/heads/main/docs/RESULTS.csv)
@@ -13,45 +15,45 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | Language | Card | Opus<br>5.5 | Fable<br>5.2 | Astra<br>6.2 | Carbon | Neon | Muse<br>Wonder | Hydrogen |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | any | connected-users-pages |  |  |  |  |  |  |  |
-| lobster | codecontests-1129-d-isolation-lobster | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |
-| lobster | codecontests-1216-f-wi-fi-lobster | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |
-| lobster | codecontests-13-e-holes-lobster | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |
-| lobster | codecontests-1370-e-binary-subsequence-rotation-lobster | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |
-| lobster | codecontests-1508-f-optimal-encoding-lobster | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |
-| lobster | codecontests-21-c-stripe-2-lobster | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |
-| lobster | codecontests-230-c-shifts-lobster | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |
-| lobster | codecontests-865-d-buy-low-sell-high-lobster | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |
+| lobster | codecontests-1129-d-isolation-lobster | ✅ | ✅ | ✅ | ✅ |  |  |  |
+| lobster | codecontests-1216-f-wi-fi-lobster | ✅ | ✅ | ✅ | ✅ |  |  |  |
+| lobster | codecontests-13-e-holes-lobster | ✅ | ✅ | ✅ | ✅ |  |  |  |
+| lobster | codecontests-1370-e-binary-subsequence-rotation-lobster | ✅ | ✅ | ✅ | ✅ |  |  |  |
+| lobster | codecontests-1508-f-optimal-encoding-lobster | ✅ | ✅ | ✅ | ✅ |  |  |  |
+| lobster | codecontests-21-c-stripe-2-lobster | ✅ | ✅ | ✅ | ✅ |  |  |  |
+| lobster | codecontests-230-c-shifts-lobster | ✅ | ✅ | ✅ | ✅ |  |  |  |
+| lobster | codecontests-865-d-buy-low-sell-high-lobster | ✅ | ✅ | ✅ | ✅ |  |  |  |
 | moo | codecontests-1515-g-phoenix-and-odometers-moo |  |  | ✅ | ✅ |  |  |  |
 
 # Heavy
 
 | Language | Card | DeepSeek<br>v4.1<br>Flash | DeepSeek<br>v4.0 Pro | Opus<br>5.5 | Luna<br>6.0 | Terra<br>6.1 | Sol<br>6.2 | Hydrogen | Neon | MiniMax<br>M4 | Grok | Muse<br>Spark<br>1.3 | Astra<br>6.2 | Muse<br>Wonder | Haiku 5.5 | Sonnet 5.5 | Fable<br>5.2 |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| cpp | codecontests-1260-d-a-game-with-traps-cpp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
-| csharp | codecontests-1056-h-detect-robots-csharp | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| goose | codecontests-1019-e-raining-season-goose | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ |  | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
-| java | codecontests-1030-g-linear-congruential-generator-java | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ |  | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
-| java | codecontests-128-e-birthday-java | ❌ | ✅ |  |  | ❌ | ✅ |  | ✅ | ✅ |  |  | ✅ |  |  |  |  |
-| kotlin | codecontests-1361-e-james-and-the-chase-kotlin | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ |  | ✅ | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
-| lobster | codecontests-1054-h-epic-convolution-lobster | ✅ | ✅ |  |  |  | ✅ |  | ✅ | ✅ |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1142-d-foreigner-lobster | ✅ | ✅ |  | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ |  | ✅ |  |  |  |  |
-| lobster | codecontests-1238-g-adilbek-and-the-watering-system-lobster |  |  |  | ❌ | ✅ | ❌ |  | ✅ |  |  |  | ❌ |  |  |  |  |
-| lobster | codecontests-1307-f-cow-and-vacation-lobster | ✅ | ✅ |  | ❌ | ✅ | ✅ |  | ✅ | ❌ | ✅ |  | ✅ |  |  |  |  |
-| lobster | codecontests-1392-i-kevin-and-grid-lobster | ✅ | ✅ |  | ❌ | ✅ | ✅ |  | ✅ | ✅ |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1423-l-light-switches-lobster | ✅ | ✅ |  | ❌ | ✅ | ✅ |  | ✅ | ✅ |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1453-f-even-harder-lobster | ✅ | ✅ |  |  | ✅ | ✅ |  | ✅ | ✅ |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1470-e-strange-permutation-lobster | ✅ | ✅ |  |  | ✅ | ✅ |  | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+| cpp | codecontests-1260-d-a-game-with-traps-cpp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
+| csharp | codecontests-1056-h-detect-robots-csharp | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ |  |  | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| goose | codecontests-1019-e-raining-season-goose | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ |  |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
+| java | codecontests-1030-g-linear-congruential-generator-java | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ |  |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
+| java | codecontests-128-e-birthday-java | ❌ | ✅ |  |  | ❌ | ✅ |  |  | ✅ |  |  | ✅ |  |  |  |  |
+| kotlin | codecontests-1361-e-james-and-the-chase-kotlin | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ |  |  | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
+| lobster | codecontests-1054-h-epic-convolution-lobster | ✅ | ✅ |  |  |  | ✅ |  |  | ✅ |  |  | ✅ |  |  |  |  |
+| lobster | codecontests-1142-d-foreigner-lobster | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |  | ✅ |  |  |  |  |
+| lobster | codecontests-1238-g-adilbek-and-the-watering-system-lobster |  |  |  | ❌ | ✅ | ❌ |  |  |  |  |  | ❌ |  |  |  |  |
+| lobster | codecontests-1307-f-cow-and-vacation-lobster | ✅ | ✅ |  | ❌ | ✅ | ✅ |  |  | ❌ | ✅ |  | ✅ |  |  |  |  |
+| lobster | codecontests-1392-i-kevin-and-grid-lobster | ✅ | ✅ |  | ❌ | ✅ | ✅ |  |  | ✅ |  |  | ✅ |  |  |  |  |
+| lobster | codecontests-1423-l-light-switches-lobster | ✅ | ✅ |  | ❌ | ✅ | ✅ |  |  | ✅ |  |  | ✅ |  |  |  |  |
+| lobster | codecontests-1453-f-even-harder-lobster | ✅ | ✅ |  |  | ✅ | ✅ |  |  | ✅ |  |  | ✅ |  |  |  |  |
+| lobster | codecontests-1470-e-strange-permutation-lobster | ✅ | ✅ |  |  | ✅ | ✅ |  |  | ✅ |  |  | ✅ |  |  |  |  |
 | lobster | codecontests-1486-e-paired-payment-lobster |  |  |  | ❌ | ✅ | ❌ |  |  |  | ✅ |  | ✅ |  |  |  |  |
-| lobster | codecontests-183-c-cyclic-coloring-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ |  | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
-| lobster | codecontests-223-e-planar-graph-lobster | ✅ | ✅ |  | ❌ | ✅ | ❌ |  | ✅ |  | ✅ |  | ✅ |  |  |  |  |
-| lobster | codecontests-29-d-ant-on-the-tree-lobster | ✅ |  |  |  | ✅ | ✅ |  | ✅ |  |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-594-e-cutting-the-line-lobster |  |  |  | ❌ | ❌ | ✅ |  | ✅ |  | ✅ |  | ✅ |  |  |  |  |
-| lua | codecontests-1081-h-palindromic-magic-lua | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ |  | ✅ | ❌ | ❌ |  | ✅ | ❌ | ❌ | ✅ | ✅ |
-| moo | codecontests-1056-h-detect-robots-moo | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ |  | ✅ | ❌ | ❌ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
-| odin | codecontests-230-c-shifts-odin | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
-| python | codecontests-167-c-wizards-and-numbers-python | ✅ | ✅ |  | ❌ | ✅ | ✅ |  | ✅ | ✅ | ✅ |  | ✅ |  |  |  |  |
-| scala | codecontests-1172-e-nauuo-and-odt-scala | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ | ✅ |  | ✅ |  | ❌ | ✅ | ✅ |
-| zig | codecontests-1142-d-foreigner-zig | ✅ | ✅ |  | ❌ | ✅ | ❌ |  | ✅ | ✅ |  |  | ✅ |  |  |  |  |
+| lobster | codecontests-183-c-cyclic-coloring-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ |  |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
+| lobster | codecontests-223-e-planar-graph-lobster | ✅ | ✅ |  | ❌ | ✅ | ❌ |  |  |  | ✅ |  | ✅ |  |  |  |  |
+| lobster | codecontests-29-d-ant-on-the-tree-lobster | ✅ |  |  |  | ✅ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
+| lobster | codecontests-594-e-cutting-the-line-lobster |  |  |  | ❌ | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
+| lua | codecontests-1081-h-palindromic-magic-lua | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ |  |  | ❌ | ❌ |  | ✅ | ❌ | ❌ | ✅ | ✅ |
+| moo | codecontests-1056-h-detect-robots-moo | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ |  |  | ❌ | ❌ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
+| odin | codecontests-230-c-shifts-odin | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ |  |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
+| python | codecontests-167-c-wizards-and-numbers-python | ✅ | ✅ |  | ❌ | ✅ | ✅ |  |  | ✅ | ✅ |  | ✅ |  |  |  |  |
+| scala | codecontests-1172-e-nauuo-and-odt-scala | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ |  |  | ❌ | ✅ |  | ✅ |  | ❌ | ✅ | ✅ |
+| zig | codecontests-1142-d-foreigner-zig | ✅ | ✅ |  | ❌ | ✅ | ❌ |  |  | ✅ |  |  | ✅ |  |  |  |  |
 
 # Pro
 
