@@ -370,7 +370,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | c | mbpp-293-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | c | mbpp-92-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | cpp | bapc-2019-g-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| cpp | bapc-2021-lopsidedlineup-cpp | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  |
+| cpp | bapc-2021-lopsidedlineup-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | cpp | codecontests-1003-d-coins-and-queries-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  |
 | cpp | codecontests-1011-a-stages-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | cpp | codecontests-1016-a-death-note-cpp | ✅ | ✅ | ✅ | ✅ |  | ❌ | ✅ | ✅ |  |
@@ -380,7 +380,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | cpp | codecontests-1054-a-elevator-or-stairs-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | cpp | codecontests-1057-b-ddos-cpp | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
 | cpp | codecontests-1101-e-polycarp-s-new-job-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| cpp | codecontests-1107-b-digital-root-cpp | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| cpp | codecontests-1107-b-digital-root-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | cpp | codecontests-1118-b-tanya-and-candies-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | cpp | codecontests-1131-a-sea-battle-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ |  |
 | cpp | codecontests-1165-e-two-arrays-and-sum-of-functions-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ |  |
@@ -451,7 +451,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | csharp | codecontests-194-a-exams-csharp | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | csharp | codecontests-365-a-good-number-csharp | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | csharp | codecontests-381-a-sereja-and-dima-csharp | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
-| csharp | codecontests-386-a-second-price-auction-csharp | ✅ |  | ✅ | ✅ |  |  |  | ✅ |  |
+| csharp | codecontests-386-a-second-price-auction-csharp | ✅ |  | ✅ | ✅ |  | ❌ |  | ✅ |  |
 | csharp | codecontests-4-a-watermelon-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | csharp | codecontests-448-d-multiplication-table-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ |  |
 | csharp | codecontests-465-a-inc-arg-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
@@ -629,7 +629,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | goose | codecontests-990-a-commentary-boxes-goose | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ |  |
 | goose | ex-hamming-goose | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | goose | humaneval-115-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| goose | humaneval-126-goose | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ |  |
+| goose | humaneval-126-goose | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
 | goose | humaneval-131-goose | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | goose | humaneval-132-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | goose | humaneval-140-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
@@ -799,7 +799,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | js | mbpp-770-js | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | js | mbpp-788-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | kotlin | bapc-2024-jumbledscoreboards-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |
-| kotlin | codecontests-1131-a-sea-battle-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| kotlin | codecontests-1131-a-sea-battle-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | kotlin | codecontests-1389-c-good-string-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | kotlin | codecontests-1619-b-squares-and-cubes-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | kotlin | codecontests-21-c-stripe-2-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
@@ -1125,7 +1125,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | rust | codenet-p02260-rust | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | rust | ex-basics-monitor-rush-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | rust | ex-hamming-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| rust | ex-majority-element-rust | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| rust | ex-majority-element-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | rust | humaneval-131-rust | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | rust | humaneval-140-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | rust | humaneval-155-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
@@ -1221,7 +1221,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | starlark | humaneval-128-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | starlark | humaneval-131-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | starlark | humaneval-134-starlark | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
-| starlark | humaneval-14-starlark | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| starlark | humaneval-14-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | starlark | humaneval-140-starlark | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
 | starlark | humaneval-155-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | starlark | humaneval-157-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
