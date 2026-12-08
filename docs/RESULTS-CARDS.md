@@ -712,7 +712,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | java | codecontests-630-k-indivisibility-java | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | java | codecontests-644-b-processing-queries-java | ✅ |  | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
 | java | codecontests-652-c-foe-pairs-java | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| java | codecontests-659-e-new-reform-java | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| java | codecontests-659-e-new-reform-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | java | codecontests-660-d-number-of-parallelograms-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | java | codecontests-769-a-year-of-university-entrance-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | java | codecontests-879-a-borya-s-diagnosis-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
