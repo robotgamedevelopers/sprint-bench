@@ -31,8 +31,8 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Grok | 90 | 2 | 158 |
 | DeepSeek v4.0 Pro | 86 | 6 | 158 |
 | Luna 6.0 | 50 | 76 | 124 |
+| Sol 6.2 | 48 | 0 | 202 |
 | Muse Spark 1.3 | 25 | 1 | 224 |
-| Sol 6.2 | 25 | 0 | 225 |
 | inky | 0 | 250 | 0 |
 
 ## Heavy
