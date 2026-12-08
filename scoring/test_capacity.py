@@ -67,7 +67,7 @@ class CapacityTest(unittest.TestCase):
         self.assertEqual(Counter(catalog.RELEASE_100_LIMITS.values()), {6: 10, 5: 8})
         for tier in catalog.TIERS:
             limits = catalog.TIER_LIMITS[tier]
-            if tier in ("flash", "heavy"):
+            if tier in ("flash", "heavy", "frontier", "beyond"):
                 catalog.check_capacity(["go"] * 2000, tier)
                 continue
             full = [lang for lang, limit in limits.items() for _ in range(limit)]

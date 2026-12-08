@@ -100,4 +100,4 @@ Run `python3 tests/check.py` to check the published examples.
 
 CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1370/E), via codeforces-or-description2code. See `NOTICE.md`.
 
-[Full card](../extra/heavy/corpus/lobster2/codecontests-1370-e-binary-subsequence-rotation-lobster.md) · [Starter files](../extra/heavy/corpus/lobster2/codecontests-1370-e-binary-subsequence-rotation-lobster.base/)
+[Full card](../extra/frontier/corpus/lobster2/codecontests-1370-e-binary-subsequence-rotation-lobster.md) · [Starter files](../extra/frontier/corpus/lobster2/codecontests-1370-e-binary-subsequence-rotation-lobster.base/)

@@ -1,23 +1,3 @@
----
-family: corpus
-slot: codecontests-1508-f-optimal-encoding-lobster
-language: lobster2
-corpus_language: lobster
-revision: 1
-base: 80483ad507f52d200387e171180ba3a6990281e4
-base_files_sha256: bac7710c60382d9a74955ba4b5a8758dd30b6f2808a41d472ff754f7ece13fa1
-cases_sha256: 9678f2067c704db0e31a2ce385f89fdcd6c216e5ab68b2090c547f9ea0b0756b
-owned: main.lobster
-licence: CC-BY-4.0
-notice: extra/heavy/corpus/lobster2/codecontests-1508-f-optimal-encoding-lobster.base/NOTICE.md
----
-tier: pro
-PATHS: main.lobster
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=lobster2 source=codecontests/1508-f-optimal-encoding kind=spec-impl
-
 # Optimal Encoding (Lobster)
 
 Touko's favorite sequence of numbers is a permutation a_1, a_2, ..., a_n of 1, 2, ..., n, and she wants some collection of permutations that are similar to her favorite permutation.
@@ -140,3 +120,5 @@ Run `python3 tests/check.py` to check the published examples.
 ## Source
 
 CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1508/F), via codeforces-or-description2code. See `NOTICE.md`.
+
+[Full card](../extra/frontier/corpus/lobster2/codecontests-1508-f-optimal-encoding-lobster.md) · [Starter files](../extra/frontier/corpus/lobster2/codecontests-1508-f-optimal-encoding-lobster.base/)

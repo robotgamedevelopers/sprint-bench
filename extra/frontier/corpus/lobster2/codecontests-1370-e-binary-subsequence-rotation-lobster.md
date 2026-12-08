@@ -9,7 +9,7 @@ base_files_sha256: a2a9a1cb12b0648b0a63922cfb8238a84bce075e23b5c00cb80c2eade8124
 cases_sha256: d0a4d4b9512989dafcdffdca68ce39d1c0e5ba7cd8a7ffac2a8af3a77e319cc3
 owned: main.lobster
 licence: CC-BY-4.0
-notice: extra/heavy/corpus/lobster2/codecontests-1370-e-binary-subsequence-rotation-lobster.base/NOTICE.md
+notice: extra/frontier/corpus/lobster2/codecontests-1370-e-binary-subsequence-rotation-lobster.base/NOTICE.md
 ---
 tier: heavy
 PATHS: main.lobster

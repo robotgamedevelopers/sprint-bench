@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: bapc-2020-c-cpp
+language: cpp2
+corpus_language: cpp
+revision: 1
+base: 52e25ca8c74f4c18ca96ba2da60bedabcf83f924
+base_files_sha256: b48770c2d9c75ed7bbfcf8b0d2d6d5442b20e5ac7ea1d6a61ef61e08231b31b7
+cases_sha256: a2d30150d97ca99ec639517d7ddd1843e455f639d10a2a4c00875cf6d723b95d
+owned: main.cpp
+licence: CC-BY-SA-4.0
+notice: extra/frontier/corpus/cpp2/bapc-2020-c-cpp.base/NOTICE.md
+---
+tier: pro
+PATHS: main.cpp
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=cpp2 source=bapc/2020-c kind=spec-impl
+
 # Corrupted Contest (C++)
 
 ## The task
@@ -43,5 +63,3 @@ Edit only the files in PATHS. Do not edit `tests/`, the other files, or the tool
 ## Source
 
 Adapted from BAPC `C` at `sha256:74cf4` (CC-BY-SA-4.0, "Corrupted Contest" by Boas Kluiving, BAPC 2020; rights holder: Boas Kluiving; licence CC-BY-SA-4.0 (problem.yaml license: 'cc by-sa')); see `NOTICE.md`.
-
-[Full card](../extra/heavy/corpus/cpp2/bapc-2020-c-cpp.md) · [Starter files](../extra/heavy/corpus/cpp2/bapc-2020-c-cpp.base/)

@@ -1,8 +1,8 @@
 {
- "panel": "sprint-bench-panel-inky-parity-ac6fac003222",
- "digest": "999fcf08f36bbbac788fe228b9037c0e963afcb4539bf52173108adffef3e770",
- "version": "inky-parity-ac6fac003222",
- "scoring_sha256": "ec06dc198e9b5a1c17989cccb76165f7bbf32e82eb1cb7c98e097be13988976f",
+ "panel": "sprint-bench-panel-frontier-from-heavy-20261208",
+ "digest": "80f1eadd96c109a9b1611fa32a52b724a58e4c53a2b183638370ea669bd3df4c",
+ "version": "frontier-from-heavy-20261208",
+ "scoring_sha256": "39f56c4afafdfc58649caa74761d39d031665c51819b2703cd2cdbaebf6ec956",
  "cards": [
   {
    "card": "c2/128-bit-integers-and-fixed-point",
@@ -1883,7 +1883,7 @@
    "base_files_sha256": "b48770c2d9c75ed7bbfcf8b0d2d6d5442b20e5ac7ea1d6a61ef61e08231b31b7",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "heavy"
+   "catalog": "frontier"
   },
   {
    "card": "corpus/cpp2/bapc-2021-lopsidedlineup-cpp",
@@ -14597,7 +14597,7 @@
    "base_files_sha256": "28fbbeb454075c23262e8d90146a0a0bcfe2ed8a921d072d03b564df3f83af6a",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "heavy"
+   "catalog": "frontier"
   },
   {
    "card": "corpus/lobster2/codecontests-1131-a-sea-battle-lobster",
@@ -14753,7 +14753,7 @@
    "base_files_sha256": "344653ef85af00d039b835185eadbded1b379251d06afdc66812eaaa6bdbdd9a",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "heavy"
+   "catalog": "frontier"
   },
   {
    "card": "corpus/lobster2/codecontests-1221-g-graph-and-numbers-lobster",
@@ -14948,7 +14948,7 @@
    "base_files_sha256": "a2a9a1cb12b0648b0a63922cfb8238a84bce075e23b5c00cb80c2eade81246bb",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "heavy"
+   "catalog": "frontier"
   },
   {
    "card": "corpus/lobster2/codecontests-1371-f-raging-thunder-lobster",
@@ -15208,7 +15208,7 @@
    "base_files_sha256": "bac7710c60382d9a74955ba4b5a8758dd30b6f2808a41d472ff754f7ece13fa1",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "heavy"
+   "catalog": "frontier"
   },
   {
    "card": "corpus/lobster2/codecontests-1515-g-phoenix-and-odometers-lobster",
@@ -15728,7 +15728,7 @@
    "base_files_sha256": "6afba79b8e486944f02457b474b900ef828564570ac39b58ff5f3eb8ae3cad7f",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "heavy"
+   "catalog": "frontier"
   },
   {
    "card": "corpus/lobster2/codecontests-888-b-buggy-robot-lobster",
@@ -18575,7 +18575,7 @@
    "base_files_sha256": "a2f52e7b96d1f21ca21c6341600f25c6d4a69aae802535cfaca664a609917ab6",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "heavy"
+   "catalog": "frontier"
   },
   {
    "card": "corpus/moo2/codecontests-1517-g-starry-night-camping-moo",
@@ -30967,7 +30967,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-inky-parity-6214d0d884b2",
-  "digest": "076833f294fc98d7e0d1255d984359ae4f5d9ede75656b35ade0815c41f4e784"
+  "panel": "sprint-bench-panel-inky-parity-ac6fac003222",
+  "digest": "999fcf08f36bbbac788fe228b9037c0e963afcb4539bf52173108adffef3e770"
  }
 }
