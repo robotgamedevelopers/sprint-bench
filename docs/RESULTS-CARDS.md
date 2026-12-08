@@ -431,7 +431,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | csharp | codecontests-10-a-power-consumption-calculation-csharp | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | csharp | codecontests-1028-a-find-square-csharp | ✅ |  | ✅ | ✅ |  | ❌ |  | ✅ |  |
 | csharp | codecontests-1054-a-elevator-or-stairs-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| csharp | codecontests-1091-a-new-year-and-the-christmas-ornament-csharp | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| csharp | codecontests-1091-a-new-year-and-the-christmas-ornament-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | csharp | codecontests-1114-a-got-any-grapes-csharp | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | csharp | codecontests-1131-a-sea-battle-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | csharp | codecontests-1167-a-telephone-number-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
@@ -475,7 +475,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | csharp | codenet-p00603-csharp | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ |  |
 | csharp | codenet-p00637-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | csharp | codenet-p00740-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| csharp | codenet-p01093-csharp | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| csharp | codenet-p01093-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | csharp | codenet-p01094-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | csharp | codenet-p01101-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | csharp | codenet-p01109-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
@@ -552,7 +552,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | go | codecontests-21-c-stripe-2-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | go | codecontests-230-c-shifts-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | go | codecontests-448-d-multiplication-table-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| go | codecontests-474-d-flowers-go | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
+| go | codecontests-474-d-flowers-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | codecontests-799-a-carrot-cakes-go | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ | ✅ |
 | go | codecontests-990-a-commentary-boxes-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | codenet-p00017-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -608,7 +608,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | go | mbpp-754-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | go | mbpp-770-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | go | mbpp-782-go | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
-| go | mbpp-787-go | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| go | mbpp-787-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | go | mbpp-803-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | go | mbpp-809-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | go | mbpp-90-go | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
@@ -669,7 +669,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | goose | mbpp-803-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | goose | mbpp-809-goose | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | goose | mbpp-90-goose | ✅ |  | ✅ | ❌ | ✅ |  |  | ✅ |  |
-| java | codecontests-1097-a-gennady-and-a-card-game-java | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  |
+| java | codecontests-1097-a-gennady-and-a-card-game-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | java | codecontests-1263-e-editor-java | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ |  |
 | java | codecontests-131-a-caps-lock-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | java | codecontests-1328-a-divisibility-problem-java | ✅ |  | ✅ | ✅ |  | ❌ | ✅ | ✅ |  |
@@ -680,7 +680,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | java | codecontests-17-b-hierarchy-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | java | codecontests-172-d-calendar-reform-java | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
 | java | codecontests-175-c-geometry-horse-java | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
-| java | codecontests-21-c-stripe-2-java | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| java | codecontests-21-c-stripe-2-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | java | codecontests-244-b-undoubtedly-lucky-numbers-java | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
 | java | codecontests-266-a-stones-on-the-table-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | java | codecontests-287-a-iq-test-java | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
@@ -783,7 +783,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | js | mbpp-414-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | js | mbpp-420-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | js | mbpp-432-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| js | mbpp-454-js | ✅ |  | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| js | mbpp-454-js | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | js | mbpp-458-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | js | mbpp-472-js | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | js | mbpp-477-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
@@ -864,7 +864,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lobster | codecontests-1328-a-divisibility-problem-lobster | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
 | lobster | codecontests-1445-b-elimination-lobster | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ❌ |  |
 | lobster | codecontests-145-a-lucky-conversion-lobster | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| lobster | codecontests-1459-b-move-and-turn-lobster | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ |  |
+| lobster | codecontests-1459-b-move-and-turn-lobster | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
 | lobster | codecontests-1525-a-potion-making-lobster | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ |  |
 | lobster | codecontests-1619-b-squares-and-cubes-lobster | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
 | lobster | codecontests-4-a-watermelon-lobster | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ |  |
@@ -891,7 +891,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lua | codecontests-145-a-lucky-conversion-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | lua | codecontests-1475-a-odd-divisor-lua | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ |  |
 | lua | codecontests-1490-a-dense-array-lua | ✅ |  | ✅ | ✅ |  |  |  | ✅ |  |
-| lua | codecontests-1525-a-potion-making-lua | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| lua | codecontests-1525-a-potion-making-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | lua | codecontests-1535-a-fair-playoff-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | lua | codecontests-1562-a-the-miracle-and-the-sleeper-lua | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
 | lua | codecontests-158-a-next-round-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
@@ -986,7 +986,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | moo | humaneval-108-moo | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
 | moo | humaneval-131-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | moo | port-fixed-sqrt | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| odin | codecontests-1091-a-new-year-and-the-christmas-ornament-odin | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  |
+| odin | codecontests-1091-a-new-year-and-the-christmas-ornament-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | odin | codecontests-1114-a-got-any-grapes-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | odin | codecontests-1131-a-sea-battle-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | odin | codecontests-1167-a-telephone-number-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
@@ -1051,7 +1051,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | python | humaneval-162 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | python | humaneval-18-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | python | humaneval-26 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| python | humaneval-42-python | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| python | humaneval-42-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | python | humaneval-73-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | python | humaneval-89-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | python | humaneval-99-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
@@ -1098,7 +1098,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | rust | codecontests-1458-a-row-gcd-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | rust | codecontests-1475-a-odd-divisor-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | rust | codecontests-1490-a-dense-array-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| rust | codecontests-1525-a-potion-making-rust | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| rust | codecontests-1525-a-potion-making-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | rust | codecontests-1562-a-the-miracle-and-the-sleeper-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ |  |
 | rust | codecontests-158-a-next-round-rust | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
 | rust | codecontests-1619-b-squares-and-cubes-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
@@ -1246,7 +1246,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | starlark | mbpp-292-starlark | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | starlark | mbpp-308-starlark | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
 | starlark | mbpp-311-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | mbpp-388-starlark | ✅ |  | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| starlark | mbpp-388-starlark | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | starlark | mbpp-414-starlark | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | starlark | mbpp-420-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | starlark | mbpp-432-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
@@ -1265,7 +1265,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | starlark | mbpp-644-starlark | ✅ |  | ✅ | ✅ |  |  |  | ✅ |  |
 | starlark | mbpp-71-starlark | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | starlark | mbpp-732-starlark | ✅ |  | ✅ | ❌ |  |  |  | ✅ |  |
-| starlark | mbpp-99-starlark | ✅ |  | ✅ | ✅ |  |  |  | ✅ |  |
+| starlark | mbpp-99-starlark | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | starlark | starlark-nexus-server-wall | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | zig | codecontests-1047-b-cover-points-zig | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ |  |
 | zig | codecontests-1054-a-elevator-or-stairs-zig | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ |  |
@@ -1294,7 +1294,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | zig | codecontests-50-b-choosing-symbol-pairs-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |  | ✅ |  |
 | zig | codecontests-610-a-pasha-and-stick-zig | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
 | zig | codecontests-617-a-elephant-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
-| zig | codecontests-931-a-friends-meeting-zig | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ |  |
+| zig | codecontests-931-a-friends-meeting-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
 | zig | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ |  |
 | zig | codecontests-990-a-commentary-boxes-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ |  |
 | zig | ex-hamming-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
