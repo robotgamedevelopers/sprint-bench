@@ -304,7 +304,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | zig | codecontests-191-d-metro-scheme-zig | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
 | zig | codecontests-407-d-largest-submatrix-3-zig | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
 | zig | codecontests-463-b-caisa-and-pylons-zig | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
-| zig | codecontests-576-e-painting-edges-zig | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
+| zig | codecontests-576-e-painting-edges-zig | ❌ | ✅ |  |  |  | ❌ |  | ✅ |  |  |  |  |
 
 # Flash
 
@@ -493,11 +493,11 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | csharp | humaneval-115-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | humaneval-117-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | humaneval-26-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| csharp | port-reliable-sequence | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| csharp | port-reliable-sequence | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | serialize-bit-writer-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | codecontests-1081-a-definite-game-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
 | gdscript | codecontests-1091-a-new-year-and-the-christmas-ornament-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | codecontests-1114-a-got-any-grapes-gdscript | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ |  |
+| gdscript | codecontests-1114-a-got-any-grapes-gdscript | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ |
 | gdscript | codecontests-1459-b-move-and-turn-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | codecontests-448-d-multiplication-table-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | gdscript | codecontests-617-a-elephant-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
@@ -553,7 +553,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | gdscript | mbpp-809-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | mbpp-90-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | mbpp-99-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | port-reliable-packet-header | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| gdscript | port-reliable-packet-header | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | bapc-2021-lopsidedlineup-go | ✅ | ✅ | ✅ | ✅ |  | ❌ | ✅ | ✅ | ✅ |
 | go | codecontests-1081-a-definite-game-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | codecontests-1389-c-good-string-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -865,7 +865,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | kotlin | mbpp-788-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
 | kotlin | mbpp-90-kotlin | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | mbpp-99-kotlin | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | port-reliable-sequence-buffer | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| kotlin | port-reliable-sequence-buffer | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lobster | codecontests-1091-a-new-year-and-the-christmas-ornament-lobster | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ |
 | lobster | codecontests-1114-a-got-any-grapes-lobster | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ | ❌ |
 | lobster | codecontests-112-a-petya-and-strings-lobster | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
@@ -911,27 +911,27 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lua | codecontests-1620-a-equal-or-not-equal-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lua | codecontests-168-a-wizards-and-demonstration-lua | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | lua | codecontests-21-c-stripe-2-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| lua | codecontests-381-a-sereja-and-dima-lua | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  |
+| lua | codecontests-381-a-sereja-and-dima-lua | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | lua | codecontests-386-a-second-price-auction-lua | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | lua | codecontests-401-a-vanya-and-cards-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lua | codecontests-432-a-choosing-teams-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| lua | codecontests-463-b-caisa-and-pylons-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| lua | codecontests-463-b-caisa-and-pylons-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lua | codecontests-471-a-muh-and-sticks-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lua | codecontests-476-a-dreamoon-and-stairs-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lua | codecontests-479-a-expression-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| lua | codecontests-50-a-domino-piling-lua | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
+| lua | codecontests-50-a-domino-piling-lua | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | lua | codecontests-50-b-choosing-symbol-pairs-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lua | codecontests-520-a-pangram-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lua | codecontests-610-a-pasha-and-stick-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| lua | codecontests-617-a-elephant-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| lua | codecontests-617-a-elephant-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lua | codecontests-677-a-vanya-and-fence-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lua | codecontests-735-a-ostap-and-grasshopper-lua | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
 | lua | codecontests-789-a-anastasia-and-pebbles-lua | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
-| lua | codecontests-799-a-carrot-cakes-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| lua | codecontests-799-a-carrot-cakes-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lua | codecontests-876-a-trip-for-meal-lua | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | lua | codecontests-888-b-buggy-robot-lua | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | lua | codecontests-899-a-splitting-in-teams-lua | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| lua | codecontests-92-a-chips-lua | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
+| lua | codecontests-92-a-chips-lua | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | lua | codecontests-931-a-friends-meeting-lua | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | lua | codecontests-984-a-game-lua | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | lua | codecontests-990-a-commentary-boxes-lua | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
@@ -988,14 +988,14 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | moo | codecontests-888-b-buggy-robot-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | moo | codecontests-899-a-splitting-in-teams-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | moo | codecontests-900-a-find-extra-one-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| moo | codecontests-92-a-chips-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
+| moo | codecontests-92-a-chips-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | moo | codecontests-931-a-friends-meeting-moo | ✅ |  | ✅ | ✅ |  | ❌ |  | ✅ | ✅ |
 | moo | codecontests-984-a-game-moo | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
 | moo | codecontests-990-a-commentary-boxes-moo | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | moo | ex-basics-monitor-rush-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | moo | humaneval-108-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | moo | humaneval-131-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| moo | port-fixed-sqrt | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| moo | port-fixed-sqrt | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1091-a-new-year-and-the-christmas-ornament-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | odin | codecontests-1114-a-got-any-grapes-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1131-a-sea-battle-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -1015,7 +1015,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | odin | codecontests-448-d-multiplication-table-odin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | odin | codecontests-465-a-inc-arg-odin | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
 | odin | codecontests-476-a-dreamoon-and-stairs-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| odin | codecontests-479-a-expression-odin | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
+| odin | codecontests-479-a-expression-odin | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-50-a-domino-piling-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-50-b-choosing-symbol-pairs-odin | ✅ |  | ✅ | ❌ |  |  |  | ✅ | ✅ |
 | odin | codecontests-520-a-pangram-odin | ✅ |  | ✅ | ❌ |  |  |  | ✅ | ✅ |
@@ -1071,7 +1071,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | python | mbpp-251-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | mbpp-259-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | mbpp-264-python | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| python | mbpp-283-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| python | mbpp-283-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | mbpp-292-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | mbpp-308-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | mbpp-310-python | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -1079,234 +1079,234 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | python | mbpp-388-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | python | mbpp-420-python | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
 | python | mbpp-432-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| python | mbpp-458-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| python | mbpp-458-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | mbpp-477-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | mbpp-557-python | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | python | mbpp-586-python | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | python | mbpp-606 | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| python | mbpp-614-python | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
+| python | mbpp-614-python | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | python | mbpp-616-python | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | python | mbpp-623-python | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | python | mbpp-630-python | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | python | mbpp-644-python | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
 | python | mbpp-732-python | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| python | mbpp-753-python | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
+| python | mbpp-753-python | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | python | mbpp-759-python | ✅ |  | ✅ | ✅ |  | ❌ | ✅ | ✅ | ✅ |
 | python | mbpp-769-python | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | python | mbpp-770-python | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | mbpp-788-python | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| rust | codecontests-1047-b-cover-points-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| rust | codecontests-1047-b-cover-points-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | rust | codecontests-1054-a-elevator-or-stairs-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codecontests-1107-b-digital-root-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | rust | codecontests-1131-a-sea-battle-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| rust | codecontests-1300-a-non-zero-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ |  |
+| rust | codecontests-1300-a-non-zero-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | rust | codecontests-1328-a-divisibility-problem-rust | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
 | rust | codecontests-1335-a-candies-and-two-sisters-rust | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
 | rust | codecontests-1392-a-omkar-and-password-rust | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
-| rust | codecontests-1433-g-reducing-delivery-cost-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| rust | codecontests-1433-g-reducing-delivery-cost-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codecontests-1455-a-strange-functions-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codecontests-1458-a-row-gcd-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codecontests-1475-a-odd-divisor-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| rust | codecontests-1490-a-dense-array-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| rust | codecontests-1490-a-dense-array-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codecontests-1525-a-potion-making-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codecontests-1562-a-the-miracle-and-the-sleeper-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | rust | codecontests-158-a-next-round-rust | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
-| rust | codecontests-1619-b-squares-and-cubes-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| rust | codecontests-1619-b-squares-and-cubes-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codecontests-264-b-good-sequences-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | rust | codecontests-4-a-watermelon-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codecontests-401-a-vanya-and-cards-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| rust | codecontests-443-a-anton-and-letters-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| rust | codecontests-443-a-anton-and-letters-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codecontests-476-a-dreamoon-and-stairs-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codecontests-479-a-expression-rust | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | rust | codecontests-50-a-domino-piling-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| rust | codecontests-617-a-elephant-rust | ✅ |  | ✅ | ✅ |  |  |  | ✅ |  |
+| rust | codecontests-617-a-elephant-rust | ✅ |  | ✅ | ✅ |  |  |  | ✅ | ✅ |
 | rust | codecontests-677-a-vanya-and-fence-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codenet-p00357-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codenet-p00378-rust | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
-| rust | codenet-p00740-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| rust | codenet-p00740-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codenet-p00753-rust | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
 | rust | codenet-p00754-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codenet-p00836-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| rust | codenet-p01093-rust | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
+| rust | codenet-p01093-rust | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codenet-p01094-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codenet-p01101-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codenet-p01109-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| rust | codenet-p02004-rust | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
+| rust | codenet-p02004-rust | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codenet-p02260-rust | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | ex-basics-monitor-rush-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | ex-hamming-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| rust | ex-majority-element-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| rust | ex-majority-element-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | humaneval-131-rust | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | rust | humaneval-140-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | humaneval-155-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| rust | humaneval-157-rust | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |
+| rust | humaneval-157-rust | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
 | rust | humaneval-158-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | humaneval-159-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | humaneval-35-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
-| rust | humaneval-43-rust | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
+| rust | humaneval-43-rust | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | rust | humaneval-52-rust | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | rust | humaneval-82-rust | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | rust | mbpp-139-rust | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| rust | mbpp-414-rust | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
+| rust | mbpp-414-rust | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | rust | mbpp-420-rust | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
 | rust | mbpp-458-rust | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | rust | mbpp-614-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| rust | mbpp-644-rust | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |
+| rust | mbpp-644-rust | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
 | rust | mbpp-71-rust | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
 | rust | mbpp-770-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | mbpp-782-rust | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
-| rust | mbpp-99-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| rust | mbpp-99-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | codecontests-1131-a-sea-battle-scala | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
 | scala | codecontests-1263-e-editor-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | codecontests-1619-b-squares-and-cubes-scala | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
-| scala | codecontests-23-b-party-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| scala | codecontests-23-b-party-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | codecontests-230-c-shifts-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | codecontests-448-d-multiplication-table-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | scala | codecontests-465-a-inc-arg-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | codecontests-610-a-pasha-and-stick-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| scala | codecontests-610-a-pasha-and-stick-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | codecontests-931-a-friends-meeting-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | scala | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | ex-hamming-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | humaneval-108-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| scala | humaneval-108-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | humaneval-115-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | humaneval-117-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | scala | humaneval-126-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
-| scala | humaneval-128-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| scala | humaneval-131-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| scala | humaneval-128-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| scala | humaneval-131-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | humaneval-14-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | scala | humaneval-140-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | humaneval-155-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| scala | humaneval-157-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| scala | humaneval-155-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| scala | humaneval-157-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | humaneval-158-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | humaneval-159-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | humaneval-162-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| scala | humaneval-26-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| scala | humaneval-162-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| scala | humaneval-26-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | humaneval-35-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | humaneval-43-scala | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| scala | humaneval-52-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| scala | humaneval-82-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| scala | humaneval-52-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| scala | humaneval-82-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | humaneval-99-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | mbpp-118-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-139-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| scala | mbpp-251-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| scala | mbpp-139-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| scala | mbpp-251-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | mbpp-259-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | mbpp-292-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-293-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| scala | mbpp-308-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| scala | mbpp-293-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| scala | mbpp-308-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
 | scala | mbpp-388-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | mbpp-414-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-420-scala | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
-| scala | mbpp-439-scala | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
+| scala | mbpp-420-scala | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| scala | mbpp-439-scala | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | scala | mbpp-458-scala | ✅ |  | ✅ | ✅ |  |  |  | ✅ | ✅ |
 | scala | mbpp-557-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-586-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| scala | mbpp-606-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| scala | mbpp-586-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| scala | mbpp-606-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | mbpp-614-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | mbpp-622-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-623-scala | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| scala | mbpp-644-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| scala | mbpp-623-scala | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| scala | mbpp-644-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | mbpp-71-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | mbpp-732-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-782-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  |
-| scala | mbpp-787-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| scala | mbpp-782-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| scala | mbpp-787-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | mbpp-788-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
 | scala | mbpp-90-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-99-scala | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | cf-1154f-starlark | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ | ✅ |  |
+| scala | mbpp-99-scala | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | cf-1154f-starlark | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ | ✅ | ✅ |
 | starlark | codecontests-1216-f-wi-fi-starlark | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | codecontests-1458-a-row-gcd-starlark | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
-| starlark | codecontests-1527-c-sequence-pair-weight-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | codecontests-21-c-stripe-2-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ❌ |  |
+| starlark | codecontests-1527-c-sequence-pair-weight-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | codecontests-21-c-stripe-2-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ❌ | ❌ |
 | starlark | codecontests-264-b-good-sequences-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | codecontests-429-d-tricky-function-starlark | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |  | ✅ |  |
-| starlark | codecontests-465-a-inc-arg-starlark | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ |  |
-| starlark | codecontests-774-e-big-number-and-remainder-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ |  |
+| starlark | codecontests-429-d-tricky-function-starlark | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |  | ✅ | ❌ |
+| starlark | codecontests-465-a-inc-arg-starlark | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ | ✅ |
+| starlark | codecontests-774-e-big-number-and-remainder-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | starlark | codecontests-852-e-casinos-and-travel-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | codecontests-931-a-friends-meeting-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | ex-hamming-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | humaneval-101-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| starlark | ex-hamming-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | humaneval-101-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | humaneval-117-starlark | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | humaneval-120-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | humaneval-126-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | humaneval-128-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| starlark | humaneval-126-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | humaneval-128-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | humaneval-131-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | humaneval-134-starlark | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
-| starlark | humaneval-14-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | humaneval-140-starlark | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
-| starlark | humaneval-155-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | humaneval-157-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | humaneval-158-starlark | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
-| starlark | humaneval-159-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | humaneval-18-starlark | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |  |
-| starlark | humaneval-26-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | humaneval-35-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | humaneval-42-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | humaneval-43-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | humaneval-52-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | humaneval-73-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | humaneval-82-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | mbpp-103-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | mbpp-118-starlark | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | mbpp-132-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | mbpp-139-starlark | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | mbpp-170-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | mbpp-251-starlark | ✅ |  | ✅ | ✅ | ✅ |  |  | ✅ |  |
-| starlark | mbpp-259-starlark | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | mbpp-283-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | mbpp-292-starlark | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | mbpp-308-starlark | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
-| starlark | mbpp-311-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | mbpp-388-starlark | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | mbpp-414-starlark | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
-| starlark | mbpp-420-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | mbpp-432-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | mbpp-439-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | mbpp-454-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | mbpp-458-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | mbpp-472-starlark | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
-| starlark | mbpp-477-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | mbpp-557-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | mbpp-56-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | mbpp-572-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  |
-| starlark | mbpp-586-starlark | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
-| starlark | mbpp-606-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | mbpp-614-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | mbpp-616-starlark | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |
-| starlark | mbpp-644-starlark | ✅ |  | ✅ | ✅ |  |  |  | ✅ |  |
-| starlark | mbpp-71-starlark | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
-| starlark | mbpp-732-starlark | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ |  |
+| starlark | humaneval-134-starlark | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | humaneval-14-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | humaneval-140-starlark | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | humaneval-155-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | humaneval-157-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | humaneval-158-starlark | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | humaneval-159-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | humaneval-18-starlark | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ | ✅ |
+| starlark | humaneval-26-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | humaneval-35-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | humaneval-42-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | humaneval-43-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | humaneval-52-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | humaneval-73-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | humaneval-82-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-103-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-118-starlark | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-132-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-139-starlark | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-170-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-251-starlark | ✅ |  | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
+| starlark | mbpp-259-starlark | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-283-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-292-starlark | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-308-starlark | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-311-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-388-starlark | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-414-starlark | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-420-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-432-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-439-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-454-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-458-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-472-starlark | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
+| starlark | mbpp-477-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-557-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-56-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-572-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-586-starlark | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-606-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-614-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-616-starlark | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
+| starlark | mbpp-644-starlark | ✅ |  | ✅ | ✅ |  |  |  | ✅ | ✅ |
+| starlark | mbpp-71-starlark | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-732-starlark | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-99-starlark | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| starlark | starlark-nexus-server-wall | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| zig | codecontests-1047-b-cover-points-zig | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ |  |
-| zig | codecontests-1054-a-elevator-or-stairs-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  |
-| zig | codecontests-1091-a-new-year-and-the-christmas-ornament-zig | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ |  |
-| zig | codecontests-1114-a-got-any-grapes-zig | ✅ |  | ✅ | ❌ |  | ❌ |  | ✅ |  |
-| zig | codecontests-112-a-petya-and-strings-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| starlark | starlark-nexus-server-wall | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| zig | codecontests-1047-b-cover-points-zig | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
+| zig | codecontests-1054-a-elevator-or-stairs-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| zig | codecontests-1091-a-new-year-and-the-christmas-ornament-zig | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ | ❌ |
+| zig | codecontests-1114-a-got-any-grapes-zig | ✅ |  | ✅ | ❌ |  | ❌ |  | ✅ | ❌ |
+| zig | codecontests-112-a-petya-and-strings-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
 | zig | codecontests-1131-a-sea-battle-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
-| zig | codecontests-1167-a-telephone-number-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
-| zig | codecontests-1236-a-stones-zig | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ |  |
-| zig | codecontests-1271-a-suits-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  |
-| zig | codecontests-1300-a-non-zero-zig | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ |  |
-| zig | codecontests-1445-b-elimination-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
-| zig | codecontests-1475-a-odd-divisor-zig | ✅ |  | ✅ | ❌ |  |  |  | ✅ |  |
+| zig | codecontests-1167-a-telephone-number-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
+| zig | codecontests-1236-a-stones-zig | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
+| zig | codecontests-1271-a-suits-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| zig | codecontests-1300-a-non-zero-zig | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
+| zig | codecontests-1445-b-elimination-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
+| zig | codecontests-1475-a-odd-divisor-zig | ✅ |  | ✅ | ❌ |  |  |  | ✅ | ❌ |
 | zig | codecontests-158-a-next-round-zig | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
-| zig | codecontests-1619-b-squares-and-cubes-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ |  |
-| zig | codecontests-168-a-wizards-and-demonstration-zig | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ |  |
-| zig | codecontests-381-a-sereja-and-dima-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
-| zig | codecontests-386-a-second-price-auction-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ |  |
-| zig | codecontests-4-a-watermelon-zig | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  |
-| zig | codecontests-448-d-multiplication-table-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
-| zig | codecontests-465-a-inc-arg-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| zig | codecontests-471-a-muh-and-sticks-zig | ✅ |  | ✅ | ❌ |  | ❌ |  | ✅ |  |
-| zig | codecontests-476-a-dreamoon-and-stairs-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
-| zig | codecontests-479-a-expression-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
-| zig | codecontests-50-a-domino-piling-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
-| zig | codecontests-50-b-choosing-symbol-pairs-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |  | ✅ |  |
-| zig | codecontests-610-a-pasha-and-stick-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| zig | codecontests-617-a-elephant-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
-| zig | codecontests-931-a-friends-meeting-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
-| zig | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ |  |
-| zig | codecontests-990-a-commentary-boxes-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ |  |
-| zig | ex-hamming-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
-| zig | humaneval-159-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| zig | mbpp-606-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| zig | codecontests-1619-b-squares-and-cubes-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
+| zig | codecontests-168-a-wizards-and-demonstration-zig | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
+| zig | codecontests-381-a-sereja-and-dima-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
+| zig | codecontests-386-a-second-price-auction-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
+| zig | codecontests-4-a-watermelon-zig | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ❌ |
+| zig | codecontests-448-d-multiplication-table-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
+| zig | codecontests-465-a-inc-arg-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
+| zig | codecontests-471-a-muh-and-sticks-zig | ✅ |  | ✅ | ❌ |  | ❌ |  | ✅ | ❌ |
+| zig | codecontests-476-a-dreamoon-and-stairs-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
+| zig | codecontests-479-a-expression-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
+| zig | codecontests-50-a-domino-piling-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
+| zig | codecontests-50-b-choosing-symbol-pairs-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |  | ✅ | ❌ |
+| zig | codecontests-610-a-pasha-and-stick-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
+| zig | codecontests-617-a-elephant-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
+| zig | codecontests-931-a-friends-meeting-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
+| zig | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
+| zig | codecontests-990-a-commentary-boxes-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
+| zig | ex-hamming-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
+| zig | humaneval-159-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| zig | mbpp-606-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
