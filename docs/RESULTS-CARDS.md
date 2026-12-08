@@ -28,7 +28,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | cpp | codecontests-1260-d-a-game-with-traps-cpp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
 | csharp | codecontests-1056-h-detect-robots-csharp | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ |  | ✅ | ✅ | ✅ |
 | goose | codecontests-1019-e-raining-season-goose | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
-| java | codecontests-1030-g-linear-congruential-generator-java | ❌ | ✅ |  | ❌ | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
+| java | codecontests-1030-g-linear-congruential-generator-java | ❌ | ✅ |  | ❌ | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
 | java | codecontests-128-e-birthday-java | ❌ | ✅ |  | ✅ | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
 | lobster | codecontests-1054-h-epic-convolution-lobster | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |  | ✅ | ✅ | ✅ |
 | lobster | codecontests-1142-d-foreigner-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ | ✅ | ✅ |  | ❌ |  | ❌ |  |  |  |  |
@@ -40,7 +40,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lobster | codecontests-1470-e-strange-permutation-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ✅ | ✅ | ✅ |
 | lobster | codecontests-1486-e-paired-payment-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ❌ |  | ❌ | ❌ | ✅ |
 | lobster | codecontests-183-c-cyclic-coloring-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ |  |  |  | ✅ |  | ✅ |  |  |  |  |
-| lobster | codecontests-223-e-planar-graph-lobster | ❌ | ✅ |  | ❌ | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
+| lobster | codecontests-223-e-planar-graph-lobster | ❌ | ✅ |  | ❌ | ❌ | ✅ |  |  |  | ❌ |  | ✅ |  |  |  |  |
 | lobster | codecontests-29-d-ant-on-the-tree-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ |  |  |  | ❌ |  | ❌ |  |  |  |  |
 | lobster | codecontests-594-e-cutting-the-line-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ |  |  |  |  |  | ❌ |  |  |  |  |
 | lua | codecontests-1081-h-palindromic-magic-lua | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ |  |  | ✅ | ✅ |
@@ -89,7 +89,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | csharp | codecontests-1081-h-palindromic-magic-csharp | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
 | csharp | codecontests-1142-d-foreigner-csharp | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | csharp | codecontests-1279-f-new-year-and-handle-change-csharp | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| csharp | codecontests-1334-g-substring-search-csharp | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |
+| csharp | codecontests-1334-g-substring-search-csharp | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  |  | ✅ |
 | csharp | codecontests-1392-i-kevin-and-grid-csharp | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
 | csharp | codecontests-1455-g-forbidden-value-csharp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-1470-e-strange-permutation-csharp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -157,8 +157,8 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | js | codecontests-1149-b-three-religions-js | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | js | codecontests-1181-d-irrigation-js | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | js | codecontests-1187-f-expected-square-beauty-js | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
-| js | codecontests-1202-f-you-are-given-some-letters-js | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ |  |  |  |  | ✅ |
-| js | codecontests-1237-e-balanced-binary-search-trees-js | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |
+| js | codecontests-1202-f-you-are-given-some-letters-js | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ |  | ✅ |  |  | ✅ |
+| js | codecontests-1237-e-balanced-binary-search-trees-js | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | js | codecontests-1263-e-editor-js | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | js | codecontests-1527-c-sequence-pair-weight-js | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
 | js | codecontests-1572-c-paint-js | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -173,7 +173,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | kotlin | codecontests-1361-e-james-and-the-chase-kotlin | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ❌ | ✅ |
 | kotlin | codecontests-1366-g-construct-the-string-kotlin | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |
 | kotlin | codecontests-1370-e-binary-subsequence-rotation-kotlin | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | codecontests-555-e-case-of-computer-network-kotlin | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |
+| kotlin | codecontests-555-e-case-of-computer-network-kotlin | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
 | kotlin | humaneval-115-kotlin | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | kotlin | humaneval-134-kotlin | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lobster | codecontests-1010-e-store-lobster | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -186,7 +186,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lobster | codecontests-1439-e-cheat-and-win-lobster | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | lobster | codecontests-1517-g-starry-night-camping-lobster | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lobster | codecontests-1535-a-fair-playoff-lobster | ❌ | ✅ |  | ✅ | ✅ | ❌ | ✅ |  | ❌ |  |  | ✅ |
-| lobster | codecontests-1581-b-diameter-of-graph-lobster | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ |  |  |  |  | ✅ |
+| lobster | codecontests-1581-b-diameter-of-graph-lobster | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ |  | ✅ |  |  | ✅ |
 | lobster | codecontests-1620-a-equal-or-not-equal-lobster | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ |  | ❌ |  |  | ✅ |
 | lobster | codecontests-471-a-muh-and-sticks-lobster | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ |  | ❌ |  |  | ✅ |
 | lobster | codecontests-677-a-vanya-and-fence-lobster | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -202,25 +202,25 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lua | codecontests-1370-e-binary-subsequence-rotation-lua | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ |  |  |  |  | ✅ |
 | lua | codecontests-1455-f-string-and-operations-lua | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ |  |  |  | ❌ |
 | lua | codecontests-1458-d-flip-and-reverse-lua | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| lua | codecontests-1515-g-phoenix-and-odometers-lua | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |
-| lua | codecontests-1525-b-permutation-sort-lua | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |
+| lua | codecontests-1515-g-phoenix-and-odometers-lua | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
+| lua | codecontests-1525-b-permutation-sort-lua | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
 | lua | codecontests-1566-g-four-vertices-lua | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
 | lua | codecontests-230-c-shifts-lua | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ❌ | ✅ |
 | moo | codecontests-1023-g-pisces-moo | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  |
 | moo | codecontests-1037-g-a-game-on-strings-moo | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ |  |
 | moo | codecontests-1081-h-palindromic-magic-moo | ❌ |  | ❌ |  | ❌ | ❌ | ✅ | ✅ | ✅ |  | ❌ |  |
-| moo | codecontests-1108-f-mst-unification-moo | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |
+| moo | codecontests-1108-f-mst-unification-moo | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |
 | moo | codecontests-1182-f-maximum-sine-moo | ❌ |  | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | moo | codecontests-1216-f-wi-fi-moo | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ |  |  |  |  | ✅ |
-| moo | codecontests-1445-b-elimination-moo | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |
+| moo | codecontests-1445-b-elimination-moo | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
 | moo | codecontests-145-a-lucky-conversion-moo | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
 | moo | codecontests-1453-f-even-harder-moo | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | moo | codecontests-1508-f-optimal-encoding-moo | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
 | moo | codecontests-1519-f-chests-and-keys-moo | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | moo | codecontests-235-c-cyclical-quest-moo | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |
-| moo | codecontests-478-c-table-decorations-moo | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |
-| moo | codecontests-50-b-choosing-symbol-pairs-moo | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |
-| moo | codecontests-789-a-anastasia-and-pebbles-moo | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |
+| moo | codecontests-478-c-table-decorations-moo | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
+| moo | codecontests-50-b-choosing-symbol-pairs-moo | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
+| moo | codecontests-789-a-anastasia-and-pebbles-moo | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
 | moo | codecontests-911-c-three-garlands-moo | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ |  |  |  |  | ✅ |
 | odin | codecontests-1054-h-epic-convolution-odin | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
 | odin | codecontests-1056-h-detect-robots-odin | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -240,7 +240,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | python | codecontests-1029-e-tree-with-small-distances-python | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
 | python | codecontests-1181-d-irrigation-python | ❌ | ✅ |  |  | ❌ | ✅ | ✅ | ✅ |  |  |  | ✅ |
 | python | codecontests-1327-f-and-segments-python | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |
-| python | codecontests-1420-c2-pok-mon-army-hard-version-python | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |
+| python | codecontests-1420-c2-pok-mon-army-hard-version-python | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | python | codecontests-1428-e-carrots-for-rabbits-python | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |
 | python | codecontests-1550-d-excellent-arrays-python | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |
 | python | codecontests-1552-f-telepanting-python | ❌ | ✅ |  |  | ❌ | ✅ | ✅ | ✅ |  |  |  | ✅ |
