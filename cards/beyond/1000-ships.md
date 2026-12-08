@@ -35,6 +35,8 @@ You must network with UDP. The RTT between clients and server is in [0,100] ms. 
 
 No more than 2.5gbps bandwidth from server to all clients in total.
 
+You must support late join.
+
 Limits apply on a machine with an AMD EPYC 9124 16-core processor (32 threads), 128 GB of memory, running Ubuntu 26.04 (Linux 7.0).
 
 There is no time limit.
