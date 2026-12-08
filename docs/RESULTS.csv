@@ -14,12 +14,12 @@ Heavy,csharp,codecontests-1056-h-detect-robots-csharp,,fail,pass,pass,pass,pass,
 Heavy,goose,codecontests-1019-e-raining-season-goose,,fail,pass,pass,pass,pass,fail,fail,fail,pass,pass,pass,pass,,pass,pass,,pass
 Heavy,java,codecontests-1030-g-linear-congruential-generator-java,,fail,pass,pass,pass,pass,fail,fail,pass,pass,pass,,pass,,pass,pass,,pass
 Heavy,java,codecontests-128-e-birthday-java,,fail,pass,fail,pass,pass,pass,fail,pass,pass,pass,,pass,,pass,pass,,fail
-Heavy,kotlin,codecontests-1361-e-james-and-the-chase-kotlin,,fail,pass,pass,pass,,fail,fail,pass,pass,pass,fail,pass,,,pass,,
+Heavy,kotlin,codecontests-1361-e-james-and-the-chase-kotlin,,fail,pass,pass,pass,,fail,fail,pass,pass,pass,fail,pass,,,pass,,pass
 Heavy,lobster,codecontests-1054-h-epic-convolution-lobster,,fail,pass,pass,pass,fail,fail,fail,fail,pass,pass,pass,fail,pass,pass,fail,,fail
 Heavy,lobster,codecontests-1142-d-foreigner-lobster,,fail,pass,fail,fail,pass,fail,fail,fail,pass,pass,,fail,,pass,fail,,pass
 Heavy,lobster,codecontests-1238-g-adilbek-and-the-watering-system-lobster,,fail,pass,pass,pass,pass,fail,fail,fail,pass,pass,pass,fail,,pass,fail,,pass
 Heavy,lobster,codecontests-1307-f-cow-and-vacation-lobster,,fail,pass,fail,pass,pass,fail,fail,fail,pass,pass,,fail,,pass,fail,,pass
-Heavy,lobster,codecontests-1392-i-kevin-and-grid-lobster,,fail,pass,fail,pass,pass,fail,fail,fail,pass,pass,pass,fail,,fail,fail,,
+Heavy,lobster,codecontests-1392-i-kevin-and-grid-lobster,,fail,pass,fail,pass,pass,fail,fail,fail,pass,pass,pass,fail,,fail,fail,,pass
 Heavy,lobster,codecontests-1423-l-light-switches-lobster,,fail,pass,pass,fail,fail,fail,fail,fail,pass,pass,,fail,,fail,fail,,pass
 Heavy,lobster,codecontests-1453-f-even-harder-lobster,,fail,pass,pass,pass,pass,fail,fail,fail,pass,pass,,fail,,pass,fail,,pass
 Heavy,lobster,codecontests-1470-e-strange-permutation-lobster,,fail,pass,pass,pass,pass,fail,fail,fail,pass,pass,pass,fail,,pass,fail,,fail
@@ -194,7 +194,7 @@ Pro,moo,codecontests-1216-f-wi-fi-moo,fail,pass,pass,pass,pass,,fail,pass,pass,p
 Pro,moo,codecontests-1445-b-elimination-moo,fail,pass,pass,pass,pass,,pass,pass,pass,pass,,pass,pass,,,,,
 Pro,moo,codecontests-145-a-lucky-conversion-moo,fail,pass,pass,pass,pass,,pass,pass,pass,pass,,pass,pass,,,,,
 Pro,moo,codecontests-1453-f-even-harder-moo,fail,pass,pass,pass,pass,,fail,pass,pass,pass,,pass,pass,,,,,
-Pro,moo,codecontests-1508-f-optimal-encoding-moo,fail,pass,,pass,pass,,fail,fail,pass,pass,,,fail,,,,,
+Pro,moo,codecontests-1508-f-optimal-encoding-moo,fail,pass,fail,pass,pass,,fail,fail,pass,pass,,,fail,,,,,
 Pro,moo,codecontests-1519-f-chests-and-keys-moo,fail,pass,pass,pass,pass,,pass,pass,pass,pass,,pass,pass,pass,,,,
 Pro,moo,codecontests-235-c-cyclical-quest-moo,fail,pass,pass,pass,pass,,pass,pass,pass,pass,,pass,pass,,,,,
 Pro,moo,codecontests-478-c-table-decorations-moo,fail,pass,pass,pass,pass,,pass,pass,pass,pass,,pass,pass,,,,,
