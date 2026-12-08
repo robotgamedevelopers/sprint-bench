@@ -26,7 +26,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Hydrogen | 182 | 0 | 68 |
 | Terra 6.1 | 155 | 95 | 0 |
 | Sol 6.2 | 152 | 0 | 98 |
-| Luna 6.0 | 110 | 131 | 9 |
+| Luna 6.0 | 111 | 131 | 8 |
 | Sonnet 5.5 | 98 | 1 | 151 |
 | Haiku 5.5 | 94 | 1 | 155 |
 | MiniMax M4 | 91 | 9 | 150 |

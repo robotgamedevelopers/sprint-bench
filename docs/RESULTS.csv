@@ -253,7 +253,7 @@ Pro,scala,codecontests-1453-f-even-harder-scala,fail,pass,,,,,fail,pass,pass,pas
 Pro,scala,codecontests-1455-f-string-and-operations-scala,fail,pass,pass,fail,pass,,fail,fail,,pass,,pass,,,,,,
 Pro,scala,codecontests-1491-h-yuezheng-ling-and-dynamic-tree-scala,fail,pass,pass,pass,pass,,pass,pass,pass,pass,,pass,,,,,,
 Pro,scala,codecontests-1513-e-cost-equilibrium-scala,fail,pass,pass,pass,pass,,pass,pass,,pass,,pass,pass,,,,,
-Pro,scala,codecontests-1519-f-chests-and-keys-scala,fail,pass,,,,,,pass,pass,pass,,,,,,,,
+Pro,scala,codecontests-1519-f-chests-and-keys-scala,fail,pass,,,,,pass,pass,pass,pass,,,,,,,,
 Pro,scala,codecontests-578-d-lcs-again-scala,fail,pass,pass,pass,pass,,fail,pass,,pass,,pass,pass,pass,,,,
 Pro,starlark,codecontests-1065-e-side-transmutations-starlark,fail,pass,,,,,pass,pass,pass,pass,,,,,,,,
 Pro,starlark,codecontests-1096-f-inversion-expectation-starlark,fail,pass,pass,pass,pass,,pass,pass,,pass,,pass,pass,pass,,,,
