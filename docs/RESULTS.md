@@ -68,3 +68,4 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Muse Wonder | 3 | 6 | 1 |
 | Opus 5.5 | 2 | 8 | 0 |
 | Astra 6.2 | 1 | 9 | 0 |
+| Hydrogen | 0 | 0 | 10 |
