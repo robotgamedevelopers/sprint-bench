@@ -40,8 +40,8 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lobster | codecontests-1470-e-strange-permutation-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ✅ | ✅ | ✅ |
 | lobster | codecontests-1486-e-paired-payment-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ❌ |  | ❌ | ❌ | ✅ |
 | lobster | codecontests-183-c-cyclic-coloring-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ |  |  |  |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-223-e-planar-graph-lobster | ❌ | ✅ |  | ❌ | ❌ |  |  |  |  |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-29-d-ant-on-the-tree-lobster | ❌ | ✅ |  | ❌ | ❌ |  |  |  |  |  |  | ❌ |  |  |  |  |
+| lobster | codecontests-223-e-planar-graph-lobster | ❌ | ✅ |  | ❌ | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
+| lobster | codecontests-29-d-ant-on-the-tree-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ |  |  |  |  |  | ❌ |  |  |  |  |
 | lobster | codecontests-594-e-cutting-the-line-lobster | ❌ | ✅ |  | ❌ | ❌ |  |  |  |  |  |  |  |  |  |  |  |
 | lua | codecontests-1081-h-palindromic-magic-lua | ❌ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ | ❌ |  |  | ✅ |  |  | ✅ | ✅ |
 | moo | codecontests-1056-h-detect-robots-moo | ❌ | ✅ |  | ❌ | ❌ |  | ✅ |  |  |  |  |  |  |  |  |  |
@@ -59,7 +59,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | c | codecontests-1103-d-professional-layer-c | ❌ | ✅ |  | ✅ | ❌ | ❌ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
 | c | codecontests-1142-d-foreigner-c | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | c | codecontests-1202-f-you-are-given-some-letters-c | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
-| c | codecontests-1221-g-graph-and-numbers-c | ❌ | ✅ |  |  | ❌ | ✅ |  | ✅ |  |  |  |  |
+| c | codecontests-1221-g-graph-and-numbers-c | ❌ | ✅ |  |  | ❌ | ✅ | ✅ | ✅ |  |  |  |  |
 | c | codecontests-1451-a-subtract-or-divide-c | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | c | codecontests-1473-a-replacing-elements-c | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
 | c | codecontests-1486-e-paired-payment-c | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
@@ -71,32 +71,32 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | cpp | bapc-2023-examstudyplanning-cpp | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | cpp | bapc-2023-lockingdoors-cpp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
 | cpp | bapc-2025-accidentalarithmetic-cpp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
-| cpp | codecontests-1043-d-mysterious-crime-cpp | ❌ | ✅ |  |  | ✅ | ✅ |  | ✅ |  |  |  |  |
-| cpp | codecontests-1073-d-berland-fair-cpp | ❌ | ✅ |  |  | ✅ | ✅ |  | ✅ |  |  |  |  |
+| cpp | codecontests-1043-d-mysterious-crime-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-1073-d-berland-fair-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  |
 | cpp | codecontests-1136-d-nastya-is-buying-lunch-cpp | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | cpp | codecontests-1237-d-balanced-playlist-cpp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
-| cpp | codecontests-1257-d-yet-another-monster-killing-problem-cpp | ❌ | ✅ |  |  | ✅ | ✅ |  | ✅ |  |  |  |  |
-| cpp | codecontests-1363-e-tree-shuffling-cpp | ❌ | ✅ |  |  | ✅ | ✅ |  | ✅ |  |  |  |  |
+| cpp | codecontests-1257-d-yet-another-monster-killing-problem-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-1363-e-tree-shuffling-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  |
 | cpp | codecontests-1392-a-omkar-and-password-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
-| cpp | codecontests-140-a-new-year-table-cpp | ❌ | ✅ |  |  | ✅ | ✅ |  | ✅ |  |  |  |  |
-| cpp | codecontests-1473-c-no-more-inversions-cpp | ❌ | ✅ |  |  | ✅ | ✅ |  | ✅ |  |  |  |  |
-| cpp | codecontests-161-d-distance-in-tree-cpp | ❌ | ✅ |  |  | ✅ | ✅ |  | ✅ |  |  |  |  |
-| cpp | codecontests-212-e-it-restaurants-cpp | ❌ | ✅ |  |  | ✅ | ✅ |  | ✅ |  |  |  |  |
+| cpp | codecontests-140-a-new-year-table-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-1473-c-no-more-inversions-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-161-d-distance-in-tree-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-212-e-it-restaurants-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  |
 | cpp | codecontests-214-b-hometask-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
-| csharp | codecontests-1010-e-store-csharp | ❌ | ✅ |  |  | ✅ | ✅ |  | ✅ |  |  |  |  |
+| csharp | codecontests-1010-e-store-csharp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  |
 | csharp | codecontests-1036-g-sources-and-sinks-csharp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
-| csharp | codecontests-1054-g-new-road-network-csharp | ❌ | ✅ |  |  | ✅ | ✅ |  | ✅ |  |  |  |  |
+| csharp | codecontests-1054-g-new-road-network-csharp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  |
 | csharp | codecontests-1081-h-palindromic-magic-csharp | ❌ | ✅ |  |  | ❌ | ❌ |  | ✅ |  |  |  |  |
-| csharp | codecontests-1142-d-foreigner-csharp | ❌ | ✅ |  |  | ❌ | ✅ |  | ✅ |  |  |  |  |
+| csharp | codecontests-1142-d-foreigner-csharp | ❌ | ✅ |  |  | ❌ | ✅ | ✅ | ✅ |  |  |  |  |
 | csharp | codecontests-1279-f-new-year-and-handle-change-csharp | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
-| csharp | codecontests-1334-g-substring-search-csharp | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
+| csharp | codecontests-1334-g-substring-search-csharp | ❌ | ✅ |  |  | ✅ | ✅ |  | ✅ |  |  |  |  |
 | csharp | codecontests-1392-i-kevin-and-grid-csharp | ❌ | ✅ |  |  |  | ❌ |  | ✅ |  |  |  |  |
 | csharp | codecontests-1455-g-forbidden-value-csharp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-1470-e-strange-permutation-csharp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-1508-f-optimal-encoding-csharp | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ❌ | ✅ |
-| csharp | codecontests-23-b-party-csharp | ❌ | ✅ |  |  |  | ✅ | ✅ |  |  |  |  |  |
+| csharp | codecontests-23-b-party-csharp | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  |  |  |  |  |
 | csharp | codecontests-474-d-flowers-csharp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
-| csharp | codecontests-743-a-vladik-and-flights-csharp | ❌ | ✅ |  |  |  | ✅ | ✅ |  |  |  |  |  |
+| csharp | codecontests-743-a-vladik-and-flights-csharp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
 | gdscript | codecontests-1019-e-raining-season-gdscript | ❌ | ✅ |  |  |  | ❌ |  | ✅ |  |  |  |  |
 | gdscript | codecontests-1119-f-niyaz-and-small-degrees-gdscript | ❌ | ✅ |  |  |  | ❌ |  | ✅ |  |  |  |  |
 | gdscript | codecontests-1131-a-sea-battle-gdscript | ❌ | ✅ |  |  |  | ❌ |  |  |  |  |  |  |

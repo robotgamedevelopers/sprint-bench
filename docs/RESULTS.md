@@ -30,9 +30,9 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | MiniMax M4 | 91 | 9 | 150 |
 | Grok | 90 | 2 | 158 |
 | DeepSeek v4.0 Pro | 86 | 6 | 158 |
-| Luna 6.0 | 48 | 74 | 128 |
+| Luna 6.0 | 50 | 75 | 125 |
 | Muse Spark 1.3 | 25 | 1 | 224 |
-| Sol 6.2 | 13 | 0 | 237 |
+| Sol 6.2 | 25 | 0 | 225 |
 | inky | 0 | 250 | 0 |
 
 ## Heavy
@@ -49,7 +49,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Haiku 5.5 | 9 | 3 | 13 |
 | MiniMax M4 | 9 | 4 | 12 |
 | Grok | 8 | 2 | 15 |
-| Sol 6.2 | 7 | 11 | 7 |
+| Sol 6.2 | 8 | 12 | 5 |
 | Terra 6.1 | 5 | 20 | 0 |
 | Luna 6.0 | 3 | 22 | 0 |
 | DeepSeek v4.1 Flash | 0 | 25 | 0 |
