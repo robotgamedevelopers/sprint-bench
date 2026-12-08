@@ -169,7 +169,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | kotlin | codecontests-1036-g-sources-and-sinks-kotlin | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | codecontests-1210-g-mateusz-and-escape-room-kotlin | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | kotlin | codecontests-1238-g-adilbek-and-the-watering-system-kotlin | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | codecontests-1307-f-cow-and-vacation-kotlin | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ✅ |
+| kotlin | codecontests-1307-f-cow-and-vacation-kotlin | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ✅ |
 | kotlin | codecontests-1353-f-decreasing-heights-kotlin | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | codecontests-1366-g-construct-the-string-kotlin | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | codecontests-1370-e-binary-subsequence-rotation-kotlin | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -191,7 +191,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lobster | codecontests-471-a-muh-and-sticks-lobster | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |  | ❌ |  | ✅ | ✅ |
 | lobster | codecontests-677-a-vanya-and-fence-lobster | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lobster | codecontests-859-a-declined-finalists-lobster | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |  | ✅ |  | ✅ | ✅ |
-| lobster | sprint-math-clock-ledger-gaps-lobster | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |  | ❌ |  |  | ❌ |
+| lobster | sprint-math-clock-ledger-gaps-lobster | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |  | ❌ |  | ❌ | ❌ |
 | lua | codecontests-1023-g-pisces-lua | ❌ |  | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |
 | lua | codecontests-1054-h-epic-convolution-lua | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lua | codecontests-1056-h-detect-robots-lua | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ✅ |
@@ -222,7 +222,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | moo | codecontests-50-b-choosing-symbol-pairs-moo | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | moo | codecontests-789-a-anastasia-and-pebbles-moo | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | moo | codecontests-911-c-three-garlands-moo | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| odin | codecontests-1054-h-epic-convolution-odin | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  |  | ✅ |
+| odin | codecontests-1054-h-epic-convolution-odin | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | odin | codecontests-1056-h-detect-robots-odin | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1221-g-graph-and-numbers-odin | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1238-g-adilbek-and-the-watering-system-odin | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
