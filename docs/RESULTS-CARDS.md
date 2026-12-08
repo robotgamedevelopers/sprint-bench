@@ -33,14 +33,14 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lobster | codecontests-1054-h-epic-convolution-lobster | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ❌ |  | ✅ | ✅ | ✅ |
 | lobster | codecontests-1142-d-foreigner-lobster | ❌ | ✅ |  |  | ❌ |  | ✅ | ✅ |  |  |  |  |  |  |  |  |
 | lobster | codecontests-1238-g-adilbek-and-the-watering-system-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ✅ | ✅ | ✅ |
-| lobster | codecontests-1307-f-cow-and-vacation-lobster | ❌ | ✅ |  |  |  |  | ✅ |  |  |  |  |  |  |  |  |  |
+| lobster | codecontests-1307-f-cow-and-vacation-lobster | ❌ | ✅ |  |  | ❌ |  | ✅ |  |  |  |  |  |  |  |  |  |
 | lobster | codecontests-1392-i-kevin-and-grid-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ❌ |  | ❌ | ✅ | ❌ |
-| lobster | codecontests-1423-l-light-switches-lobster | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| lobster | codecontests-1423-l-light-switches-lobster | ❌ | ✅ |  |  | ❌ |  |  |  |  |  |  |  |  |  |  |  |
 | lobster | codecontests-1453-f-even-harder-lobster | ❌ | ✅ |  |  | ❌ |  | ✅ | ✅ |  |  |  |  |  |  |  |  |
 | lobster | codecontests-1470-e-strange-permutation-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ✅ | ✅ | ✅ |
 | lobster | codecontests-1486-e-paired-payment-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ❌ |  | ❌ | ❌ | ✅ |
-| lobster | codecontests-183-c-cyclic-coloring-lobster | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| lobster | codecontests-223-e-planar-graph-lobster | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| lobster | codecontests-183-c-cyclic-coloring-lobster | ❌ | ✅ |  |  | ❌ |  |  |  |  |  |  |  |  |  |  |  |
+| lobster | codecontests-223-e-planar-graph-lobster | ❌ | ✅ |  |  | ❌ |  |  |  |  |  |  |  |  |  |  |  |
 | lobster | codecontests-29-d-ant-on-the-tree-lobster | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | lobster | codecontests-594-e-cutting-the-line-lobster | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | lua | codecontests-1081-h-palindromic-magic-lua | ❌ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ | ❌ |  |  | ✅ |  |  | ✅ | ✅ |
@@ -86,7 +86,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | csharp | codecontests-1010-e-store-csharp | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
 | csharp | codecontests-1036-g-sources-and-sinks-csharp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
 | csharp | codecontests-1054-g-new-road-network-csharp | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
-| csharp | codecontests-1081-h-palindromic-magic-csharp | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
+| csharp | codecontests-1081-h-palindromic-magic-csharp | ❌ | ✅ |  |  |  | ❌ |  | ✅ |  |  |  |  |
 | csharp | codecontests-1142-d-foreigner-csharp | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
 | csharp | codecontests-1279-f-new-year-and-handle-change-csharp | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-1334-g-substring-search-csharp | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
@@ -97,7 +97,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | csharp | codecontests-23-b-party-csharp | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
 | csharp | codecontests-474-d-flowers-csharp | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
 | csharp | codecontests-743-a-vladik-and-flights-csharp | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
-| gdscript | codecontests-1019-e-raining-season-gdscript | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
+| gdscript | codecontests-1019-e-raining-season-gdscript | ❌ | ✅ |  |  |  | ❌ |  | ✅ |  |  |  |  |
 | gdscript | codecontests-1119-f-niyaz-and-small-degrees-gdscript | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
 | gdscript | codecontests-1131-a-sea-battle-gdscript | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
 | gdscript | codecontests-1172-e-nauuo-and-odt-gdscript | ❌ |  | ❌ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ❌ |  |
@@ -128,7 +128,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | goose | codecontests-1451-a-subtract-or-divide-goose | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
 | goose | codecontests-1515-g-phoenix-and-odometers-goose | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
 | goose | codecontests-1562-a-the-miracle-and-the-sleeper-goose | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
-| goose | codecontests-230-c-shifts-goose | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
+| goose | codecontests-230-c-shifts-goose | ❌ | ✅ |  |  |  | ❌ |  |  |  |  |  |  |
 | goose | codecontests-448-d-multiplication-table-goose | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
 | goose | codecontests-617-a-elephant-goose | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
 | goose | humaneval-108-goose | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
