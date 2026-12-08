@@ -372,7 +372,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | c | ex-binary-search-tree-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | c | ex-custom-set-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | c | ex-parallel-letter-frequency-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| c | ex-queen-attack-c | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
+| c | ex-queen-attack-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | c | humaneval-108-c | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
 | c | humaneval-115-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | c | mbpp-103-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -425,7 +425,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | cpp | codecontests-337-a-puzzles-cpp | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
 | cpp | codecontests-4-a-watermelon-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | cpp | codecontests-401-a-vanya-and-cards-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
-| cpp | codecontests-43-a-football-cpp | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
+| cpp | codecontests-43-a-football-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | cpp | codecontests-443-a-anton-and-letters-cpp | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
 | cpp | codecontests-45-e-director-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | cpp | codecontests-451-d-count-good-substrings-cpp | ✅ |  | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
@@ -477,7 +477,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | csharp | codecontests-876-a-trip-for-meal-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | codenet-p00018-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| csharp | codenet-p00357-csharp | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
+| csharp | codenet-p00357-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | codenet-p00378-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | codenet-p00387-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | codenet-p00590-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -519,7 +519,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | gdscript | humaneval-26-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | humaneval-35-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | humaneval-42-gdscript | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| gdscript | humaneval-52-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
+| gdscript | humaneval-52-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | humaneval-73-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | humaneval-82-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | humaneval-89-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -531,7 +531,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | gdscript | mbpp-388-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | gdscript | mbpp-414-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | mbpp-420-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-432-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
+| gdscript | mbpp-432-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | mbpp-439-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | mbpp-454-gdscript | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | mbpp-477-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -585,7 +585,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | go | ex-protein-translation-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | ex-queen-attack-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | ex-rail-fence-cipher-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| go | ex-rational-numbers-go | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
+| go | ex-rational-numbers-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | humaneval-108-go | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | go | humaneval-115-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | humaneval-132-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -596,7 +596,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | go | humaneval-43-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | humaneval-73-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | humaneval-82-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| go | humaneval-89-go | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
+| go | humaneval-89-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | mbpp-264-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | mbpp-292-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | mbpp-293-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -611,7 +611,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | go | mbpp-557-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | mbpp-56-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | mbpp-572-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| go | mbpp-586-go | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
+| go | mbpp-586-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | mbpp-614-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | mbpp-623-go | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | mbpp-71-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -726,7 +726,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | java | humaneval-126-java | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
 | java | humaneval-128-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | java | humaneval-131-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| java | humaneval-14-java | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
+| java | humaneval-14-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | java | humaneval-140-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | java | humaneval-155-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | java | humaneval-157-java | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
@@ -755,7 +755,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | js | codenet-p00753-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | js | codenet-p00754-js | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
 | js | codenet-p00780-js | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
-| js | codenet-p00836-js | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
+| js | codenet-p00836-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | js | codenet-p01093-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | js | codenet-p01094-js | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
 | js | codenet-p01101-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -903,7 +903,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lua | codecontests-1490-a-dense-array-lua | ✅ |  | ✅ | ✅ |  | ❌ |  | ✅ | ✅ |
 | lua | codecontests-1525-a-potion-making-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lua | codecontests-1535-a-fair-playoff-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| lua | codecontests-1562-a-the-miracle-and-the-sleeper-lua | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
+| lua | codecontests-1562-a-the-miracle-and-the-sleeper-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lua | codecontests-158-a-next-round-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lua | codecontests-1581-b-diameter-of-graph-lua | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | lua | codecontests-1604-a-era-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -1017,11 +1017,11 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | odin | codecontests-476-a-dreamoon-and-stairs-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-479-a-expression-odin | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-50-a-domino-piling-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| odin | codecontests-50-b-choosing-symbol-pairs-odin | ✅ |  | ✅ | ❌ |  |  |  | ✅ | ✅ |
+| odin | codecontests-50-b-choosing-symbol-pairs-odin | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
 | odin | codecontests-520-a-pangram-odin | ✅ |  | ✅ | ❌ |  |  |  | ✅ | ✅ |
 | odin | codecontests-610-a-pasha-and-stick-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-617-a-elephant-odin | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
-| odin | codecontests-735-a-ostap-and-grasshopper-odin | ✅ |  | ✅ | ❌ |  |  |  | ✅ | ✅ |
+| odin | codecontests-735-a-ostap-and-grasshopper-odin | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
 | odin | codecontests-888-b-buggy-robot-odin | ✅ |  | ✅ | ❌ |  | ✅ | ✅ | ✅ | ✅ |
 | odin | codecontests-92-a-chips-odin | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
 | odin | codecontests-931-a-friends-meeting-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -1053,7 +1053,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | python | ex-rectangles-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | humaneval-101-python | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
 | python | humaneval-120-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| python | humaneval-126 | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
+| python | humaneval-126 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | humaneval-128-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | humaneval-132-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | humaneval-140-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -1110,7 +1110,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | rust | codecontests-1490-a-dense-array-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codecontests-1525-a-potion-making-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codecontests-1562-a-the-miracle-and-the-sleeper-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
-| rust | codecontests-158-a-next-round-rust | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
+| rust | codecontests-158-a-next-round-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codecontests-1619-b-squares-and-cubes-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codecontests-264-b-good-sequences-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | rust | codecontests-4-a-watermelon-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -1197,7 +1197,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | scala | mbpp-414-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | mbpp-420-scala | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | scala | mbpp-439-scala | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| scala | mbpp-458-scala | ✅ |  | ✅ | ✅ |  |  |  | ✅ | ✅ |
+| scala | mbpp-458-scala | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | scala | mbpp-557-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | mbpp-586-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | mbpp-606-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -1237,7 +1237,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | starlark | humaneval-157-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | humaneval-158-starlark | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | humaneval-159-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | humaneval-18-starlark | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ | ✅ |
+| starlark | humaneval-18-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | starlark | humaneval-26-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | humaneval-35-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | humaneval-42-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -1263,7 +1263,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | starlark | mbpp-439-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-454-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-458-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-472-starlark | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
+| starlark | mbpp-472-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-477-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-557-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-56-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
