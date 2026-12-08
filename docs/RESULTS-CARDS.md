@@ -1279,7 +1279,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | starlark | starlark-nexus-server-wall | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | zig | codecontests-1047-b-cover-points-zig | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
 | zig | codecontests-1054-a-elevator-or-stairs-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| zig | codecontests-1091-a-new-year-and-the-christmas-ornament-zig | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ | ❌ |
+| zig | codecontests-1091-a-new-year-and-the-christmas-ornament-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |  | ✅ | ❌ |
 | zig | codecontests-1114-a-got-any-grapes-zig | ✅ |  | ✅ | ❌ |  | ❌ |  | ✅ | ❌ |
 | zig | codecontests-112-a-petya-and-strings-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
 | zig | codecontests-1131-a-sea-battle-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
