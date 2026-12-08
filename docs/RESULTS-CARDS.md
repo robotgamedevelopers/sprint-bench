@@ -10,6 +10,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 
 | Language | Card | Opus<br>5.5 | Fable<br>5.2 | Astra<br>6.2 | Carbon | Neon |
 |---|---|:---:|:---:|:---:|:---:|:---:|
+| any | connected-users-pages |  |  |  |  |  |
 | cpp | bapc-2020-c-cpp | ✅ | ✅ | ✅ |  | ✅ |
 | lobster | codecontests-1129-d-isolation-lobster | ❌ | ✅ | ❌ |  | ✅ |
 | lobster | codecontests-1216-f-wi-fi-lobster | ❌ | ❌ | ❌ |  | ✅ |
@@ -632,7 +633,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | goose | humaneval-126-goose | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
 | goose | humaneval-131-goose | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ❌ |
 | goose | humaneval-132-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| goose | humaneval-140-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| goose | humaneval-140-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
 | goose | humaneval-159-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | goose | humaneval-18-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
 | goose | humaneval-26-goose | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ | ✅ |
@@ -1026,7 +1027,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | python | codecontests-1185-g1-playlist-for-polycarp-easy-version-python | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ |  |
 | python | codecontests-1433-g-reducing-delivery-cost-python | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  |
 | python | codecontests-1455-e-four-points-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| python | codecontests-1458-a-row-gcd-python | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| python | codecontests-1458-a-row-gcd-python | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ❌ |
 | python | codecontests-1527-c-sequence-pair-weight-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | python | codecontests-1538-f-interesting-function-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | python | codecontests-216-b-forming-teams-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |

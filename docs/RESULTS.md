@@ -15,7 +15,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Grok | 837 | 69 | 94 |
 | DeepSeek v4.1 Flash | 788 | 0 | 212 |
 | Hydrogen | 767 | 0 | 233 |
-| Terra 6.1 | 304 | 44 | 652 |
+| Terra 6.1 | 304 | 46 | 650 |
 | Muse Spark 1.3 | 84 | 2 | 914 |
 
 ## Pro
@@ -60,8 +60,8 @@ Each score uses the first attempt on that card. A completed attempt without a so
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
-| Neon | 10 | 0 | 0 |
-| Fable 5.2 | 5 | 2 | 3 |
-| Astra 6.2 | 1 | 6 | 3 |
-| Opus 5.5 | 1 | 6 | 3 |
-| Carbon | 0 | 0 | 10 |
+| Neon | 10 | 0 | 1 |
+| Fable 5.2 | 5 | 2 | 4 |
+| Astra 6.2 | 1 | 6 | 4 |
+| Opus 5.5 | 1 | 6 | 4 |
+| Carbon | 0 | 0 | 11 |
