@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-connected-users-pages-20261208",
- "digest": "3b43407c9c311340ae1c3c255c888b96e5d7fcb7648a2b41a439d4d9a9be927b",
- "version": "connected-users-pages-20261208",
+ "panel": "sprint-bench-panel-frontier-ten-20261208",
+ "digest": "43d124d0af4efcc0fec0dbc71e14d06e6d256ca2c474a2aa190559fa5e71df01",
+ "version": "frontier-ten-20261208",
  "scoring_sha256": "d56039ea196e95e2964cd6438eac595a04593da1ca41996458a2c0f46ece36b2",
  "cards": [
   {
@@ -1896,7 +1896,7 @@
    "base_files_sha256": "b48770c2d9c75ed7bbfcf8b0d2d6d5442b20e5ac7ea1d6a61ef61e08231b31b7",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "frontier"
+   "catalog": "extra"
   },
   {
    "card": "corpus/cpp2/bapc-2021-lopsidedlineup-cpp",
@@ -30980,7 +30980,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-reserve-admissions-20261208",
-  "digest": "5438e31dc4034dab5ef758760cb9fe1ec98e0fadca7f6375f748f7f9c0a13adb"
+  "panel": "sprint-bench-panel-connected-users-pages-20261208",
+  "digest": "3b43407c9c311340ae1c3c255c888b96e5d7fcb7648a2b41a439d4d9a9be927b"
  }
 }
