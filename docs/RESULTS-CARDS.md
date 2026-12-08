@@ -99,7 +99,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | csharp | codecontests-743-a-vladik-and-flights-csharp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  | ❌ |  |  | ❌ |
 | gdscript | codecontests-1019-e-raining-season-gdscript | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
 | gdscript | codecontests-1119-f-niyaz-and-small-degrees-gdscript | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
-| gdscript | codecontests-1131-a-sea-battle-gdscript | ❌ | ✅ |  |  | ✅ | ❌ | ✅ |  |  |  |  | ✅ |
+| gdscript | codecontests-1131-a-sea-battle-gdscript | ❌ | ✅ |  |  | ✅ | ❌ | ✅ |  | ❌ |  |  | ✅ |
 | gdscript | codecontests-1172-e-nauuo-and-odt-gdscript | ❌ |  | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ❌ |  |
 | gdscript | codecontests-1525-a-potion-making-gdscript | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ | ❌ |  |  | ✅ |
 | gdscript | codecontests-1562-a-the-miracle-and-the-sleeper-gdscript | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  | ❌ |  |  | ✅ |
