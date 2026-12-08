@@ -221,7 +221,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | moo | codecontests-478-c-table-decorations-moo | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
 | moo | codecontests-50-b-choosing-symbol-pairs-moo | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
 | moo | codecontests-789-a-anastasia-and-pebbles-moo | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
-| moo | codecontests-911-c-three-garlands-moo | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ |  |  |  |  | ✅ |
+| moo | codecontests-911-c-three-garlands-moo | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |  | ✅ |
 | odin | codecontests-1054-h-epic-convolution-odin | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  |  | ✅ |
 | odin | codecontests-1056-h-detect-robots-odin | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1221-g-graph-and-numbers-odin | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -245,7 +245,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | python | codecontests-1550-d-excellent-arrays-python | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | python | codecontests-1552-f-telepanting-python | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | python | codecontests-1582-f2-korney-korneevich-and-xor-hard-version-python | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| python | codecontests-1598-f-rbs-python | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |
+| python | codecontests-1598-f-rbs-python | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | python | codecontests-238-d-tape-programming-python | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |  | ❌ | ✅ |
 | python | codecontests-429-d-tricky-function-python | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | python | codecontests-712-d-memory-and-scores-python | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -264,7 +264,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | rust | codecontests-573-b-bear-and-blocks-rust | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |  | ✅ |
 | rust | sprint-original-orientation-prefix-rust | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
 | scala | codecontests-1037-g-a-game-on-strings-scala | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  |  | ❌ |
-| scala | codecontests-1129-d-isolation-scala | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |
+| scala | codecontests-1129-d-isolation-scala | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |
 | scala | codecontests-1149-b-three-religions-scala | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
 | scala | codecontests-1208-h-red-blue-tree-scala | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | scala | codecontests-1210-g-mateusz-and-escape-room-scala | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -279,14 +279,14 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | starlark | codecontests-1065-e-side-transmutations-starlark | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | starlark | codecontests-1096-f-inversion-expectation-starlark | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | starlark | codecontests-1263-e-editor-starlark | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |  |  | ✅ |
-| starlark | codecontests-1513-e-cost-equilibrium-starlark | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
+| starlark | codecontests-1513-e-cost-equilibrium-starlark | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ✅ |
 | starlark | codecontests-1525-e-assimilation-iv-starlark | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | starlark | codecontests-1538-f-interesting-function-starlark | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | codecontests-1552-f-telepanting-starlark | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | starlark | codecontests-1575-l-longest-array-deconstruction-starlark | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | codecontests-204-d-little-elephant-and-retro-strings-starlark | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |  |  | ✅ |
 | starlark | codecontests-23-b-party-starlark | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | codecontests-317-d-game-with-powers-starlark | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |
+| starlark | codecontests-317-d-game-with-powers-starlark | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | starlark | codecontests-712-d-memory-and-scores-starlark | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | starlark | codecontests-813-d-two-melodies-starlark | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | codecontests-883-a-automatic-door-starlark | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
