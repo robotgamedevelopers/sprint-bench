@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:29D",
+ "language": "lobster",
+ "revision": 1,
+ "aliases": [
+  "codecontests:29-d-ant-on-the-tree"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/29-d-ant-on-the-tree"
+ ]
+}

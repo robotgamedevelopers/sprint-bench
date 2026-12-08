@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-frontier-ten-20261208",
- "digest": "43d124d0af4efcc0fec0dbc71e14d06e6d256ca2c474a2aa190559fa5e71df01",
- "version": "frontier-ten-20261208",
+ "panel": "sprint-bench-panel-heavy-25",
+ "digest": "741dead8a6c9e6a3bc410376a238366bcdaa2ff35e654e2d07c8f7cc388ec448",
+ "version": "heavy-25",
  "scoring_sha256": "d56039ea196e95e2964cd6438eac595a04593da1ca41996458a2c0f46ece36b2",
  "cards": [
   {
@@ -9751,6 +9751,19 @@
    "catalog": "extra"
   },
   {
+   "card": "corpus/java2/codecontests-1030-g-linear-congruential-generator-java",
+   "slot": "codecontests-1030-g-linear-congruential-generator-java",
+   "base": "9a89121512c6499459b47ce6cc55d46b77ca8387",
+   "revision": 1,
+   "brief_sha256": "73311dd0d3596e7c85aef07b0b7893cea332782f0980497fd565e02307b0efe6",
+   "cases_sha256": "94ecc9b3f9935f0b794c4b46402f26e397f7c735615bc717182e7d304a65bf10",
+   "pinned_cases_sha256": "94ecc9b3f9935f0b794c4b46402f26e397f7c735615bc717182e7d304a65bf10",
+   "base_files_sha256": "288eaf2185faa91b21dd1c7a41b15885cc5b152f87d59fddb0dedd0604dc443b",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "heavy"
+  },
+  {
    "card": "corpus/java2/codecontests-1097-a-gennady-and-a-card-game-java",
    "slot": "codecontests-1097-a-gennady-and-a-card-game-java",
    "base": "64725ef54e6b391e64d3b00c441c9514d0604f6c",
@@ -9866,6 +9879,19 @@
    "owned": "Main.java",
    "family": "corpus",
    "catalog": "flash"
+  },
+  {
+   "card": "corpus/java2/codecontests-128-e-birthday-java",
+   "slot": "codecontests-128-e-birthday-java",
+   "base": "1ec57f22444767d033d3c599e09ce84470c48c2d",
+   "revision": 1,
+   "brief_sha256": "8bc503d155d8ec99e35aff1ce7659864b6329dfcc4f2733d521c8a0453693ad8",
+   "cases_sha256": "9f022f8ff8367937b87978af39259de6e14ee5d83a38a3ae0df14658dc738c0e",
+   "pinned_cases_sha256": "9f022f8ff8367937b87978af39259de6e14ee5d83a38a3ae0df14658dc738c0e",
+   "base_files_sha256": "d8c7d388f8ba87bd677cf3b7c86c15c8e704a14b09dc92838578b82a8a7d1234",
+   "owned": "Main.java",
+   "family": "corpus",
+   "catalog": "heavy"
   },
   {
    "card": "corpus/java2/codecontests-13-e-holes-java",
@@ -14857,7 +14883,7 @@
    "base_files_sha256": "20e2b438e374a57c225d8f3bfe2313f834b613e26d430c533befdf873e2388a2",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "heavy"
   },
   {
    "card": "corpus/lobster2/codecontests-1313-e-concatenation-with-intersection-lobster",
@@ -15011,6 +15037,19 @@
    "cases_sha256": "48676b2dba7ed0caa99649ac93cb698e4cec8676d563ff668ce91a03f5f7730f",
    "pinned_cases_sha256": "48676b2dba7ed0caa99649ac93cb698e4cec8676d563ff668ce91a03f5f7730f",
    "base_files_sha256": "24600adb937ed5c54755d83466d592622647f22a11d5bb2cc92dd8db110b4b0a",
+   "owned": "main.lobster",
+   "family": "corpus",
+   "catalog": "heavy"
+  },
+  {
+   "card": "corpus/lobster2/codecontests-1423-l-light-switches-lobster",
+   "slot": "codecontests-1423-l-light-switches-lobster",
+   "base": "0df1b15a8a8ea1ea335d21ce4a288a0294082519",
+   "revision": 1,
+   "brief_sha256": "433a5b29e04aee03f79c018b3010b5c7852cd2f9a41854697ab9eae12a000162",
+   "cases_sha256": "2c51b08ac41d984b06a8bec3bc86b3aa2b17ddf35cdf5b8ee3bfa1690abb77eb",
+   "pinned_cases_sha256": "2c51b08ac41d984b06a8bec3bc86b3aa2b17ddf35cdf5b8ee3bfa1690abb77eb",
+   "base_files_sha256": "673b951fe109480317de20f15b6f1e87d2c51ce8f99188cd6cda0c25158516da",
    "owned": "main.lobster",
    "family": "corpus",
    "catalog": "heavy"
@@ -15367,6 +15406,19 @@
    "catalog": "pro"
   },
   {
+   "card": "corpus/lobster2/codecontests-183-c-cyclic-coloring-lobster",
+   "slot": "codecontests-183-c-cyclic-coloring-lobster",
+   "base": "48742ff6451019219ac135d0b6a5e1e0d7572018",
+   "revision": 1,
+   "brief_sha256": "c32ae2441d9b498ff1a2fed7c5cb35f4c7a8fb6efb705765f9344223e2f09727",
+   "cases_sha256": "30ee2f3e33c8dde29e96dc8873b3ddd1a3a01402132058d95603ac75a98347fa",
+   "pinned_cases_sha256": "30ee2f3e33c8dde29e96dc8873b3ddd1a3a01402132058d95603ac75a98347fa",
+   "base_files_sha256": "faeb5286c76e15775b112da77523af8bb3420b16b5e5a013ce0a7ee95feb4a4d",
+   "owned": "main.lobster",
+   "family": "corpus",
+   "catalog": "heavy"
+  },
+  {
    "card": "corpus/lobster2/codecontests-21-c-stripe-2-lobster",
    "slot": "codecontests-21-c-stripe-2-lobster",
    "base": "495a0cee6cfd3ba85e9608cff3da3f6eaf630279",
@@ -15391,6 +15443,19 @@
    "owned": "main.lobster",
    "family": "corpus",
    "catalog": "extra"
+  },
+  {
+   "card": "corpus/lobster2/codecontests-223-e-planar-graph-lobster",
+   "slot": "codecontests-223-e-planar-graph-lobster",
+   "base": "3d79a863603846ed8f656b960ce09844f245efc0",
+   "revision": 1,
+   "brief_sha256": "09e488dc670e86d290ca7fff07a9fa66e7c2d2e4ebd425f6d020803537ff1376",
+   "cases_sha256": "75c8cdcd73c3508c8cffde8dfd9c3e5be9f85587853e3aec0eda5b148a8863af",
+   "pinned_cases_sha256": "75c8cdcd73c3508c8cffde8dfd9c3e5be9f85587853e3aec0eda5b148a8863af",
+   "base_files_sha256": "031b151c8c5d435ab7a1f10e04c8fc6fea4dbfca3314e7a73e0cbcde2418ff86",
+   "owned": "main.lobster",
+   "family": "corpus",
+   "catalog": "heavy"
   },
   {
    "card": "corpus/lobster2/codecontests-23-b-party-lobster",
@@ -15430,6 +15495,19 @@
    "owned": "main.lobster",
    "family": "corpus",
    "catalog": "extra"
+  },
+  {
+   "card": "corpus/lobster2/codecontests-29-d-ant-on-the-tree-lobster",
+   "slot": "codecontests-29-d-ant-on-the-tree-lobster",
+   "base": "1aa95d1f7a5031e2efd82eb66aecea4893519c5d",
+   "revision": 1,
+   "brief_sha256": "96018de112cdcb2f842cec9ca9d1696da64a786b7605f8f11224fdb19154037e",
+   "cases_sha256": "af2934f5f9d3c53cf1a0efc187182d9cd016bd58a96734d31112dae523d90b3b",
+   "pinned_cases_sha256": "af2934f5f9d3c53cf1a0efc187182d9cd016bd58a96734d31112dae523d90b3b",
+   "base_files_sha256": "931096d1db26e4b7687701b15d25ba8b9bc4b066c0f454e36c2835cc887491ab",
+   "owned": "main.lobster",
+   "family": "corpus",
+   "catalog": "heavy"
   },
   {
    "card": "corpus/lobster2/codecontests-381-a-sereja-and-dima-lobster",
@@ -15612,6 +15690,19 @@
    "owned": "main.lobster",
    "family": "corpus",
    "catalog": "extra"
+  },
+  {
+   "card": "corpus/lobster2/codecontests-594-e-cutting-the-line-lobster",
+   "slot": "codecontests-594-e-cutting-the-line-lobster",
+   "base": "567c8c587a014d71d32659dc44363f0b2c5a4cab",
+   "revision": 1,
+   "brief_sha256": "4939f323ba5de26b3db6172bf28bb013fcc98356806739f2387077502730acc5",
+   "cases_sha256": "fe8ec3d43d7bc2e876be9b348fb1749eb05a8e0d8c1b1164003d4a1dd0a94779",
+   "pinned_cases_sha256": "fe8ec3d43d7bc2e876be9b348fb1749eb05a8e0d8c1b1164003d4a1dd0a94779",
+   "base_files_sha256": "981188cf78f46d7464596d8d953221a4d2d20d36d46551ed4ea4459a57694edf",
+   "owned": "main.lobster",
+   "family": "corpus",
+   "catalog": "heavy"
   },
   {
    "card": "corpus/lobster2/codecontests-610-a-pasha-and-stick-lobster",
@@ -17808,7 +17899,7 @@
    "base_files_sha256": "9e30bfe04c018ad6767e7a9a00b9d69a59a0302ddaf59e10cf98398f20e4e833",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "heavy"
   },
   {
    "card": "corpus/moo2/codecontests-1081-a-definite-game-moo",
@@ -21540,6 +21631,19 @@
    "owned": "main.py",
    "family": "corpus",
    "catalog": "extra"
+  },
+  {
+   "card": "corpus/python2/codecontests-167-c-wizards-and-numbers-python",
+   "slot": "codecontests-167-c-wizards-and-numbers-python",
+   "base": "1cdab0d52d2278ea7c9b02cf873c0a56cda69df4",
+   "revision": 1,
+   "brief_sha256": "ebf1b8867a09f15e80d81d3c06d3601ec4bd74dfacc98ee55947c4d1583e9ed4",
+   "cases_sha256": "6f2fd0a27faca5425540120c5b7a48a967ac512eb30367debfbd8a6dc01ab094",
+   "pinned_cases_sha256": "6f2fd0a27faca5425540120c5b7a48a967ac512eb30367debfbd8a6dc01ab094",
+   "base_files_sha256": "4a68eca3ad1490cff0e3d9587c9f25d4325556e1c9bdd001a2eb07b17f0a3a09",
+   "owned": "main.py",
+   "family": "corpus",
+   "catalog": "heavy"
   },
   {
    "card": "corpus/python2/codecontests-204-d-little-elephant-and-retro-strings-python",
@@ -30980,7 +31084,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-connected-users-pages-20261208",
-  "digest": "3b43407c9c311340ae1c3c255c888b96e5d7fcb7648a2b41a439d4d9a9be927b"
+  "panel": "sprint-bench-panel-frontier-ten-20261208",
+  "digest": "43d124d0af4efcc0fec0dbc71e14d06e6d256ca2c474a2aa190559fa5e71df01"
  }
 }

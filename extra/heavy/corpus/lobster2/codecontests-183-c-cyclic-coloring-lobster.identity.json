@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:183C",
+ "language": "lobster",
+ "revision": 1,
+ "aliases": [
+  "codecontests:183-c-cyclic-coloring"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/183-c-cyclic-coloring"
+ ]
+}

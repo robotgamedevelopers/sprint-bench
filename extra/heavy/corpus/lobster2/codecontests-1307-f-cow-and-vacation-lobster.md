@@ -9,7 +9,7 @@ base_files_sha256: 20e2b438e374a57c225d8f3bfe2313f834b613e26d430c533befdf873e238
 cases_sha256: 2b71164792d91bd679a8b8ad47fa62d126377df88bfead6325d204e39e08ed95
 owned: main.lobster
 licence: CC-BY-4.0
-notice: extra/reserve/corpus/lobster2/codecontests-1307-f-cow-and-vacation-lobster.base/NOTICE.md
+notice: extra/heavy/corpus/lobster2/codecontests-1307-f-cow-and-vacation-lobster.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.lobster

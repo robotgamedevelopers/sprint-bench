@@ -1,23 +1,3 @@
----
-family: corpus
-slot: codecontests-1056-h-detect-robots-moo
-language: moo2
-corpus_language: moo
-revision: 1
-base: 6c625db4430ceb3c5d813c00fcf5ecdbce4a5722
-base_files_sha256: 9e30bfe04c018ad6767e7a9a00b9d69a59a0302ddaf59e10cf98398f20e4e833
-cases_sha256: b1298292636b0b3374e67379a3dc8f9f67aac464f75754316925974b95dc543d
-owned: main.moo
-licence: CC-BY-4.0
-notice: extra/reserve/corpus/moo2/codecontests-1056-h-detect-robots-moo.base/NOTICE.md
----
-tier: pro
-PATHS: main.moo
-NEEDS: none
-TEST: python3 tests/check.py
-DONE-WHEN: python3 tests/check.py
-TAGS: lang=moo2 source=codecontests/1056-h-detect-robots kind=spec-impl
-
 # Detect Robots (Moo)
 
 You successfully found poor Arkady near the exit of the station you've perfectly predicted. You sent him home on a taxi and suddenly came up with a question.
@@ -102,3 +82,5 @@ Run `python3 tests/check.py` to check the published examples.
 ## Source
 
 CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1056/H), via codeforces-or-description2code. See `NOTICE.md`.
+
+[Full card](../extra/heavy/corpus/moo2/codecontests-1056-h-detect-robots-moo.md) · [Starter files](../extra/heavy/corpus/moo2/codecontests-1056-h-detect-robots-moo.base/)

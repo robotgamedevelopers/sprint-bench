@@ -1,0 +1,13 @@
+{
+ "identity": "card-identity/1",
+ "problem_key": "codeforces:128E",
+ "language": "java",
+ "revision": 1,
+ "aliases": [
+  "codecontests:128-e-birthday"
+ ],
+ "port_of": null,
+ "source_ids": [
+  "codecontests/128-e-birthday"
+ ]
+}
