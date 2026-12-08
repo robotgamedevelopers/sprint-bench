@@ -328,7 +328,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | c | codecontests-23-b-party-c | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
 | c | codecontests-263-a-beautiful-matrix-c | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | c | codecontests-386-a-second-price-auction-c | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
-| c | codecontests-401-a-vanya-and-cards-c | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
+| c | codecontests-401-a-vanya-and-cards-c | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | c | codecontests-402-a-nuts-c | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
 | c | codecontests-443-a-anton-and-letters-c | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
 | c | codecontests-478-c-table-decorations-c | ✅ |  | ✅ | ✅ |  |  |  | ✅ | ✅ |
@@ -921,7 +921,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lua | codecontests-876-a-trip-for-meal-lua | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | lua | codecontests-888-b-buggy-robot-lua | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | lua | codecontests-899-a-splitting-in-teams-lua | ✅ |  | ✅ | ✅ |  |  |  | ✅ |  |
-| lua | codecontests-92-a-chips-lua | ✅ |  | ✅ | ✅ |  |  |  | ✅ |  |
+| lua | codecontests-92-a-chips-lua | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | lua | codecontests-931-a-friends-meeting-lua | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | lua | codecontests-984-a-game-lua | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | lua | codecontests-990-a-commentary-boxes-lua | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  |
@@ -1021,7 +1021,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | odin | ex-hamming-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | odin | ex-majority-element-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | odin | mbpp-139-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| odin | mbpp-606-odin | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| odin | mbpp-606-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | python | codecontests-1096-f-inversion-expectation-python | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ |  |
 | python | codecontests-1185-g1-playlist-for-polycarp-easy-version-python | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ |  |
 | python | codecontests-1433-g-reducing-delivery-cost-python | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  |
@@ -1155,7 +1155,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | scala | codecontests-465-a-inc-arg-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | scala | codecontests-610-a-pasha-and-stick-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | scala | codecontests-931-a-friends-meeting-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  |
-| scala | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-scala | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| scala | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | scala | ex-hamming-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | scala | humaneval-108-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | scala | humaneval-115-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
