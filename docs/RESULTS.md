@@ -31,7 +31,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | Hydrogen | 219 | 0 | 31 |
 | Sonnet 5.5 | 216 | 3 | 31 |
 | Haiku 5.5 | 209 | 10 | 31 |
-| MiniMax M4 | 196 | 15 | 39 |
+| MiniMax M4 | 197 | 16 | 37 |
 | DeepSeek v4.0 Pro | 195 | 11 | 44 |
 | Grok | 188 | 29 | 33 |
 | Terra 6.1 | 149 | 70 | 31 |
