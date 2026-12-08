@@ -30,9 +30,9 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Haiku 5.5 | 235 | 8 | 7 |
 | Grok | 200 | 45 | 5 |
 | Hydrogen | 182 | 0 | 68 |
-| DeepSeek v4.0 Pro | 165 | 8 | 77 |
+| DeepSeek v4.0 Pro | 170 | 8 | 72 |
+| MiniMax M4 | 160 | 10 | 80 |
 | Terra 6.1 | 155 | 94 | 1 |
-| MiniMax M4 | 154 | 10 | 86 |
 | Luna 6.0 | 112 | 137 | 1 |
 | Muse Spark 1.3 | 25 | 2 | 223 |
 | inky | 0 | 250 | 0 |
