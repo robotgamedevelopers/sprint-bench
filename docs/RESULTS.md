@@ -12,9 +12,9 @@ Scores in these tables use the currently offered revisions. [Historical results 
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
+| DeepSeek v4.1 Flash | 959 | 3 | 38 |
 | inky | 949 | 0 | 51 |
 | Hydrogen | 947 | 0 | 53 |
-| DeepSeek v4.1 Flash | 944 | 3 | 53 |
 | Haiku 5.5 | 944 | 3 | 53 |
 | Sonnet 5.5 | 944 | 3 | 53 |
 | Terra 6.1 | 880 | 67 | 53 |
