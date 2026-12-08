@@ -23,7 +23,7 @@ The laser is a Star Wars type laser with travel time. Lasers fire at a rate of 1
 
 Ships must be able to shoot other ships with lasers from their own point of view. If they see a hit, they are credited with a hit.
 
-You must see other ships firing, and this fire must be convincing. You should see small hits when lasers hit other ships, and explosions when other ships die.
+You should see small hits when lasers hit other ships, and explosions when other ships die.
 
 Ships can collide with each other. When they do, they both die instantly.
 
