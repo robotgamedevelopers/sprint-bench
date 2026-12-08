@@ -15,8 +15,8 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Grok | 683 | 60 | 257 |
 | Muse Spark 1.3 | 84 | 2 | 914 |
 | Terra 6.1 | 63 | 1 | 936 |
-| Haiku 5.5 | 544 | 2 | 454 |
-| Sonnet 5.5 | 538 | 1 | 461 |
+| Haiku 5.5 | 666 | 2 | 332 |
+| Sonnet 5.5 | 587 | 1 | 412 |
 
 ## Pro
 
@@ -29,7 +29,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | DeepSeek v4.0 Pro | 86 | 6 | 8 |
 | Luna 6.0 | 31 | 69 | 0 |
 | Muse Spark 1.3 | 22 | 1 | 77 |
-| Terra 6.1 | 53 | 44 | 3 |
+| Terra 6.1 | 53 | 46 | 1 |
 | Sol 6.2 | 2 | 0 | 98 |
 | Haiku 5.5 | 94 | 1 | 5 |
 | inky | 0 | 100 | 0 |
