@@ -8,7 +8,7 @@ Originally built to help optimize [inky](https://github.com/robotgamedevelopers/
 | --- | --- |
 | [Flash](cards/flash/) | Fast, easy tasks that inky solves. |
 | [Pro](cards/pro/) | Tasks that inky fails, but DeepSeek v4.1 Flash solves. |
-| [Heavy](cards/heavy/) | Tasks that DeepSeek v4.1 Flash fails, but most of the other models solve. |
+| [Heavy](cards/heavy/) | Tasks that DeepSeek v4.1 Flash fails, but DeepSeek v4 Pro solves. |
 | [Frontier](cards/frontier/) | Tasks that DeepSeek v4.0 Pro fails. |
 | [Beyond](cards/beyond/) | Good luck :) |
 
