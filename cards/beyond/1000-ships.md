@@ -7,7 +7,7 @@ time_limit: none
 
 1000 players, and 1000 space ships. Every player flies their own ship. The ships stay within a 20 x 20 x 20 km cube centered at the origin.
 
-The server must run at 60HZ ticks. Each player has their own client. Clients must simulate at 120HZ.
+The server must run at 60HZ ticks. Each player has their own client. Clients must render and simulate at least 60 frames per-second.
 
 The client may not be authoritative over its own position, rotation, linear velocity, angular velocity or health.
 
