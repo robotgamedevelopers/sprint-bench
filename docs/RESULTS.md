@@ -14,8 +14,8 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Grok | 856 | 74 | 70 |
 | Luna 6.0 | 842 | 158 | 0 |
 | DeepSeek v4.1 Flash | 788 | 0 | 212 |
+| Terra 6.1 | 786 | 70 | 144 |
 | Hydrogen | 767 | 0 | 233 |
-| Terra 6.1 | 656 | 61 | 283 |
 | Muse Spark 1.3 | 84 | 2 | 914 |
 
 ## Pro
@@ -29,7 +29,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | MiniMax M4 | 91 | 9 | 150 |
 | Grok | 90 | 2 | 158 |
 | DeepSeek v4.0 Pro | 86 | 6 | 158 |
-| Terra 6.1 | 81 | 53 | 116 |
+| Terra 6.1 | 81 | 56 | 113 |
 | Luna 6.0 | 31 | 69 | 150 |
 | Muse Spark 1.3 | 25 | 1 | 224 |
 | Sol 6.2 | 2 | 0 | 248 |
@@ -50,7 +50,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Grok | 8 | 2 | 15 |
 | Astra 6.2 | 7 | 6 | 12 |
 | Sol 6.2 | 5 | 6 | 14 |
-| Terra 6.1 | 5 | 17 | 3 |
+| Terra 6.1 | 5 | 20 | 0 |
 | Luna 6.0 | 2 | 11 | 12 |
 | DeepSeek v4.1 Flash | 0 | 25 | 0 |
 | Muse Spark 1.3 | 0 | 1 | 24 |
