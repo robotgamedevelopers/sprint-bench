@@ -29,7 +29,7 @@ Sol’s documented replacement attempts are identified by card in the [scoring r
 | DeepSeek v4.1 Flash | 240 | 1 | 9 |
 | Haiku 5.5 | 236 | 7 | 7 |
 | Hydrogen | 182 | 0 | 68 |
-| Grok | 164 | 30 | 56 |
+| Grok | 164 | 31 | 55 |
 | Terra 6.1 | 155 | 95 | 0 |
 | Luna 6.0 | 112 | 138 | 0 |
 | MiniMax M4 | 91 | 9 | 150 |
