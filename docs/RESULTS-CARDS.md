@@ -252,7 +252,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | python | codecontests-794-e-choosing-carrot-python | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | codecontests-859-g-circle-of-numbers-python | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | rust | codecontests-1197-f-coloring-game-rust | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  |
-| rust | codecontests-1208-h-red-blue-tree-rust | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
+| rust | codecontests-1208-h-red-blue-tree-rust | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codecontests-1307-f-cow-and-vacation-rust | ❌ |  |  | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ❌ | ✅ |
 | rust | codecontests-1326-f2-wise-men-hard-version-rust | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | rust | codecontests-1361-e-james-and-the-chase-rust | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  |
