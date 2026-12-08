@@ -9,39 +9,43 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
 | inky | 1000 | 0 | 0 |
+| Haiku 5.5 | 996 | 2 | 2 |
+| Sonnet 5.5 | 988 | 1 | 11 |
 | Luna 6.0 | 842 | 158 | 0 |
 | DeepSeek v4.1 Flash | 788 | 0 | 212 |
 | Hydrogen | 767 | 0 | 233 |
 | Grok | 683 | 60 | 257 |
 | Muse Spark 1.3 | 84 | 2 | 914 |
 | Terra 6.1 | 63 | 1 | 936 |
-| Haiku 5.5 | 996 | 2 | 2 |
-| Sonnet 5.5 | 988 | 1 | 11 |
 
 ## Pro
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
 | Hydrogen | 100 | 0 | 0 |
+| Sonnet 5.5 | 97 | 1 | 2 |
+| Haiku 5.5 | 94 | 1 | 5 |
 | MiniMax M4 | 91 | 9 | 0 |
 | DeepSeek v4.1 Flash | 90 | 1 | 9 |
 | Grok | 90 | 2 | 8 |
 | DeepSeek v4.0 Pro | 86 | 6 | 8 |
+| Terra 6.1 | 53 | 46 | 1 |
 | Luna 6.0 | 31 | 69 | 0 |
 | Muse Spark 1.3 | 22 | 1 | 77 |
-| Terra 6.1 | 53 | 46 | 1 |
 | Sol 6.2 | 2 | 0 | 98 |
-| Haiku 5.5 | 94 | 1 | 5 |
 | inky | 0 | 100 | 0 |
-| Sonnet 5.5 | 97 | 1 | 2 |
 
 ## Heavy
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
+| DeepSeek v4.0 Pro | 13 | 0 | 0 |
 | Hydrogen | 13 | 0 | 0 |
 | Neon | 13 | 0 | 0 |
-| DeepSeek v4.0 Pro | 13 | 0 | 0 |
+| Fable 5.2 | 12 | 1 | 0 |
+| Opus 5.5 | 12 | 1 | 0 |
+| Sonnet 5.5 | 12 | 1 | 0 |
+| Haiku 5.5 | 9 | 3 | 1 |
 | MiniMax M4 | 9 | 4 | 0 |
 | Grok | 8 | 2 | 3 |
 | Astra 6.2 | 7 | 6 | 0 |
@@ -49,19 +53,15 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Terra 6.1 | 5 | 7 | 1 |
 | Luna 6.0 | 2 | 11 | 0 |
 | DeepSeek v4.1 Flash | 0 | 13 | 0 |
-| Haiku 5.5 | 9 | 3 | 1 |
 | Muse Spark 1.3 | 0 | 1 | 12 |
-| Fable 5.2 | 12 | 1 | 0 |
 | Muse Wonder | 0 | 0 | 13 |
-| Opus 5.5 | 12 | 1 | 0 |
-| Sonnet 5.5 | 12 | 1 | 0 |
 
 ## Frontier
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
-| Astra 6.2 | 1 | 6 | 0 |
-| Carbon | 0 | 0 | 7 |
-| Fable 5.2 | 5 | 2 | 0 |
 | Neon | 7 | 0 | 0 |
+| Fable 5.2 | 5 | 2 | 0 |
+| Astra 6.2 | 1 | 6 | 0 |
 | Opus 5.5 | 1 | 6 | 0 |
+| Carbon | 0 | 0 | 7 |
