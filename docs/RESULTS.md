@@ -30,8 +30,8 @@ Sol’s documented replacement attempts are identified by card in the [scoring r
 | Terra 6.1 | 155 | 95 | 0 |
 | Luna 6.0 | 112 | 138 | 0 |
 | Sonnet 5.5 | 98 | 1 | 151 |
+| Grok | 97 | 12 | 141 |
 | Haiku 5.5 | 94 | 1 | 155 |
-| Grok | 91 | 9 | 150 |
 | MiniMax M4 | 91 | 9 | 150 |
 | DeepSeek v4.0 Pro | 86 | 6 | 158 |
 | Muse Spark 1.3 | 25 | 2 | 223 |

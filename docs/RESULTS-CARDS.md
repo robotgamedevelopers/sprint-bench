@@ -61,9 +61,9 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | c | codecontests-1202-f-you-are-given-some-letters-c | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | c | codecontests-1221-g-graph-and-numbers-c | ❌ | ✅ |  |  | ❌ | ✅ | ✅ | ✅ |  |  |  |  |
 | c | codecontests-1451-a-subtract-or-divide-c | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| c | codecontests-1473-a-replacing-elements-c | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
+| c | codecontests-1473-a-replacing-elements-c | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  | ✅ |  |  |  |
 | c | codecontests-1486-e-paired-payment-c | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
-| c | codecontests-865-d-buy-low-sell-high-c | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  |  |  |  |  |
+| c | codecontests-865-d-buy-low-sell-high-c | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  | ✅ |  |  |  |
 | c | ex-knapsack-c | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
 | c | sprint-math-cyclic-spectrum-identifiability-c | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  |  |  |  |  |
 | c | sprint-original-coupled-lift-c | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
@@ -71,14 +71,14 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | cpp | bapc-2023-examstudyplanning-cpp | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | cpp | bapc-2023-lockingdoors-cpp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | cpp | bapc-2025-accidentalarithmetic-cpp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| cpp | codecontests-1043-d-mysterious-crime-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-1043-d-mysterious-crime-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  |
 | cpp | codecontests-1073-d-berland-fair-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  |
 | cpp | codecontests-1136-d-nastya-is-buying-lunch-cpp | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | cpp | codecontests-1237-d-balanced-playlist-cpp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| cpp | codecontests-1257-d-yet-another-monster-killing-problem-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  |
-| cpp | codecontests-1363-e-tree-shuffling-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  |
-| cpp | codecontests-1392-a-omkar-and-password-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
-| cpp | codecontests-140-a-new-year-table-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-1257-d-yet-another-monster-killing-problem-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  |
+| cpp | codecontests-1363-e-tree-shuffling-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ | ❌ |  |  |  |
+| cpp | codecontests-1392-a-omkar-and-password-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  | ✅ |  |  |  |
+| cpp | codecontests-140-a-new-year-table-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ | ❌ |  |  |  |
 | cpp | codecontests-1473-c-no-more-inversions-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  |
 | cpp | codecontests-161-d-distance-in-tree-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  |
 | cpp | codecontests-212-e-it-restaurants-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  |
@@ -102,7 +102,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | gdscript | codecontests-1131-a-sea-battle-gdscript | ❌ | ✅ |  |  | ✅ | ❌ | ✅ |  |  |  |  |  |
 | gdscript | codecontests-1172-e-nauuo-and-odt-gdscript | ❌ |  | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ❌ |  |
 | gdscript | codecontests-1525-a-potion-making-gdscript | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  |
-| gdscript | codecontests-1562-a-the-miracle-and-the-sleeper-gdscript | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  |  |  |  |  |
+| gdscript | codecontests-1562-a-the-miracle-and-the-sleeper-gdscript | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  | ❌ |  |  |  |
 | gdscript | codecontests-21-c-stripe-2-gdscript | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  |  |  |  |  |
 | gdscript | codecontests-474-d-flowers-gdscript | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | gdscript | codecontests-479-a-expression-gdscript | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -111,7 +111,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | gdscript | codecontests-988-f-rain-and-umbrellas-gdscript | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  | ✅ |  |
 | gdscript | sprint-math-one-lie-identification-gdscript | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
 | go | codecontests-1149-d-abandoning-roads-go | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| go | codecontests-13-e-holes-go | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
+| go | codecontests-13-e-holes-go | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  | ✅ |  |  |  |
 | go | codecontests-1313-e-concatenation-with-intersection-go | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | go | codecontests-1371-f-raging-thunder-go | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | go | codecontests-1458-d-flip-and-reverse-go | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
