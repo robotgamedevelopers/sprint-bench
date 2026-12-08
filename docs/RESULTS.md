@@ -33,7 +33,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Sol 6.2 | 2 | 0 | 98 |
 | Haiku 5.5 | 0 | 0 | 100 |
 | inky | 0 | 100 | 0 |
-| Sonnet 5.5 | 0 | 0 | 100 |
+| Sonnet 5.5 | 6 | 0 | 94 |
 
 ## Heavy
 
@@ -49,9 +49,9 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Terra 6.1 | 6 | 13 | 1 |
 | Luna 6.0 | 2 | 18 | 0 |
 | DeepSeek v4.1 Flash | 0 | 20 | 0 |
-| Haiku 5.5 | 5 | 2 | 13 |
+| Haiku 5.5 | 9 | 7 | 4 |
 | Muse Spark 1.3 | 0 | 1 | 19 |
-| Fable 5.2 | 0 | 0 | 20 |
+| Fable 5.2 | 6 | 0 | 14 |
 | Muse Wonder | 0 | 0 | 20 |
 | Opus 5.5 | 13 | 7 | 0 |
 | Sonnet 5.5 | 14 | 4 | 2 |
