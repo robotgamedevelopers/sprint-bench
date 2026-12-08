@@ -29,7 +29,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | DeepSeek v4.1 Flash | 241 | 0 | 9 |
 | Haiku 5.5 | 235 | 8 | 7 |
 | DeepSeek v4.0 Pro | 206 | 9 | 35 |
-| Grok | 201 | 45 | 4 |
+| Grok | 201 | 46 | 3 |
 | Hydrogen | 182 | 0 | 68 |
 | MiniMax M4 | 171 | 11 | 68 |
 | Terra 6.1 | 156 | 94 | 0 |
