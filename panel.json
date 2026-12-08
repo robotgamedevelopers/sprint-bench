@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-heavy-25-r2",
- "digest": "4ef3b1db3d959eac8d5e2100d2dfb0d0ff600f0c3401f8f10d1bcdefe0b9029f",
- "version": "heavy-25-r2",
+ "panel": "sprint-bench-panel-frontier-input-r2",
+ "digest": "6826079ca600868a945828936f1b4e0b867f29aebd0423cd7ddab03c507e55c3",
+ "version": "frontier-input-r2",
  "scoring_sha256": "d56039ea196e95e2964cd6438eac595a04593da1ca41996458a2c0f46ece36b2",
  "cards": [
   {
@@ -6673,10 +6673,10 @@
    "card": "corpus/go2/codecontests-13-e-holes-go",
    "slot": "codecontests-13-e-holes-go",
    "base": "fddd445f20115de25e8571a00d97f10487c2089d",
-   "revision": 1,
+   "revision": 2,
    "brief_sha256": "dd1ebc6ddec5010f608896ca435df16a5c41bffb4bc464909e7e964bfcbf0ff1",
-   "cases_sha256": "b54fc6be6bca9458334b8a7471a7439f10dde7380b52c2864abe706be6449bdb",
-   "pinned_cases_sha256": "b54fc6be6bca9458334b8a7471a7439f10dde7380b52c2864abe706be6449bdb",
+   "cases_sha256": "6303a8d04ae30e3ee6bdec33a5a64944de5d209288064d26a397a5e29a4e4abf",
+   "pinned_cases_sha256": "6303a8d04ae30e3ee6bdec33a5a64944de5d209288064d26a397a5e29a4e4abf",
    "base_files_sha256": "d54a64c803e002b048d8bda794ee060893bbdd93c422767ea87da4ee5f585460",
    "owned": "main.go",
    "family": "corpus",
@@ -14628,12 +14628,12 @@
   {
    "card": "corpus/lobster2/codecontests-1129-d-isolation-lobster",
    "slot": "codecontests-1129-d-isolation-lobster",
-   "base": "b33696a0e4a40cf16aa94947ffede5eaf13818c0",
-   "revision": 1,
-   "brief_sha256": "3b3c5889ec45d5ff6d8446b062b5aee7e7c1a5613d094c149b3ce37df8c45b3f",
+   "base": "649b1095df00947178f37a0b37fb9f68ddcc4173",
+   "revision": 2,
+   "brief_sha256": "5c07f6e8abdf56fc0a4dabe6c8a4f0b52fda3f54d5d2f464c48bfacbd4847c33",
    "cases_sha256": "36dd8fa64294d55ae97f17e63cd619c6f9bbd6c4c26940c94d9f25d372e0de03",
    "pinned_cases_sha256": "36dd8fa64294d55ae97f17e63cd619c6f9bbd6c4c26940c94d9f25d372e0de03",
-   "base_files_sha256": "28fbbeb454075c23262e8d90146a0a0bcfe2ed8a921d072d03b564df3f83af6a",
+   "base_files_sha256": "aa1ed8c5c02c30c0f48860827e252dace3f0d3cfdb300dbb757faca52e396e0a",
    "owned": "main.lobster",
    "family": "corpus",
    "catalog": "frontier"
@@ -14784,12 +14784,12 @@
   {
    "card": "corpus/lobster2/codecontests-1216-f-wi-fi-lobster",
    "slot": "codecontests-1216-f-wi-fi-lobster",
-   "base": "0812b698928aef9ed01c9a97fa053b61df3f2f88",
-   "revision": 1,
-   "brief_sha256": "08bdc81337d7d98ba7cc7a6c4734a8c020044e1de61ab467c93215a46f995b8b",
+   "base": "751908ad0185d1675f3dee6a852f5175ea276212",
+   "revision": 2,
+   "brief_sha256": "ac7bd3508817292021ef58534d21f7cade89ec29112dfdcd92b3d1e2bccdf06a",
    "cases_sha256": "08a7cfc174dafcae3ed8a6878b5f0420db9e5475d5f8828bc96d4a18476cdd94",
    "pinned_cases_sha256": "08a7cfc174dafcae3ed8a6878b5f0420db9e5475d5f8828bc96d4a18476cdd94",
-   "base_files_sha256": "344653ef85af00d039b835185eadbded1b379251d06afdc66812eaaa6bdbdd9a",
+   "base_files_sha256": "263a22d7ef871b702ba8cc6f1075a3e9dec13f38cbf065657ab230f32c35ad4c",
    "owned": "main.lobster",
    "family": "corpus",
    "catalog": "frontier"
@@ -14862,12 +14862,12 @@
   {
    "card": "corpus/lobster2/codecontests-13-e-holes-lobster",
    "slot": "codecontests-13-e-holes-lobster",
-   "base": "16da30a35e86c4eb2ccb9bca6e0b1a2c65c74c34",
-   "revision": 1,
-   "brief_sha256": "e78409a752ae70c82c4b35103ecf49431a5f69c36000d073aa4e7c4556bd8509",
-   "cases_sha256": "22fa91c15e5239868dd67c4e78d2d7f7bf94dc8a8e6a76697b8ea6107a1e380a",
-   "pinned_cases_sha256": "22fa91c15e5239868dd67c4e78d2d7f7bf94dc8a8e6a76697b8ea6107a1e380a",
-   "base_files_sha256": "b33626df8bc5666b0fcd97ded91cb6d029e964410276472e0de9e93b952590ac",
+   "base": "c612b764693a30bf94a47320eda3be399e60c67e",
+   "revision": 2,
+   "brief_sha256": "4173c7e5d51bba4495cdaec8b198bc5929140ebd899cc7150b1a8201cc5e1fe2",
+   "cases_sha256": "ad1ec0976ea1e86f421d2767ac93d3e84f7a35701419508770c5b6d4714414ca",
+   "pinned_cases_sha256": "ad1ec0976ea1e86f421d2767ac93d3e84f7a35701419508770c5b6d4714414ca",
+   "base_files_sha256": "4b3fe3ab975f4ec3684875c4f1bcc9aeef88171000d4d7611f526893ce7f2135",
    "owned": "main.lobster",
    "family": "corpus",
    "catalog": "frontier"
@@ -14979,12 +14979,12 @@
   {
    "card": "corpus/lobster2/codecontests-1370-e-binary-subsequence-rotation-lobster",
    "slot": "codecontests-1370-e-binary-subsequence-rotation-lobster",
-   "base": "6dbbbaeebf0425ee26eb4ad073531e2cecd841c5",
-   "revision": 1,
-   "brief_sha256": "d7a85567c221b3b7413b2aa6d084554220495aa55b7453f4332b242ce46d7688",
+   "base": "ff3ec3b3e1f347b5899c3243dae376ad6061c052",
+   "revision": 2,
+   "brief_sha256": "952bf893fb8d0c7afeb21aaf099b5362f387f40473094ba02ae543dc73528e03",
    "cases_sha256": "d0a4d4b9512989dafcdffdca68ce39d1c0e5ba7cd8a7ffac2a8af3a77e319cc3",
    "pinned_cases_sha256": "d0a4d4b9512989dafcdffdca68ce39d1c0e5ba7cd8a7ffac2a8af3a77e319cc3",
-   "base_files_sha256": "a2a9a1cb12b0648b0a63922cfb8238a84bce075e23b5c00cb80c2eade81246bb",
+   "base_files_sha256": "4e85f35241e4e93a26a836453626b97199fd1f14eab8416d4fd0c2af7e0db080",
    "owned": "main.lobster",
    "family": "corpus",
    "catalog": "frontier"
@@ -15252,12 +15252,12 @@
   {
    "card": "corpus/lobster2/codecontests-1508-f-optimal-encoding-lobster",
    "slot": "codecontests-1508-f-optimal-encoding-lobster",
-   "base": "80483ad507f52d200387e171180ba3a6990281e4",
-   "revision": 1,
-   "brief_sha256": "41d5d8be99f727e1e2bb40eab06754f8fba1421a77a9cb14133a94550a909d25",
+   "base": "0035e93cf817991c29c5f169dc887143e4b41274",
+   "revision": 2,
+   "brief_sha256": "8e563105db7fe8a7bc4fd62c3fb31f356d65bb17b61e6715cd7b806505adf429",
    "cases_sha256": "9678f2067c704db0e31a2ce385f89fdcd6c216e5ab68b2090c547f9ea0b0756b",
    "pinned_cases_sha256": "9678f2067c704db0e31a2ce385f89fdcd6c216e5ab68b2090c547f9ea0b0756b",
-   "base_files_sha256": "bac7710c60382d9a74955ba4b5a8758dd30b6f2808a41d472ff754f7ece13fa1",
+   "base_files_sha256": "9cfa62f3b3af42f4eaefc168befe49adaf77e789209323dc359d11e99b09631a",
    "owned": "main.lobster",
    "family": "corpus",
    "catalog": "frontier"
@@ -15421,12 +15421,12 @@
   {
    "card": "corpus/lobster2/codecontests-21-c-stripe-2-lobster",
    "slot": "codecontests-21-c-stripe-2-lobster",
-   "base": "495a0cee6cfd3ba85e9608cff3da3f6eaf630279",
-   "revision": 1,
-   "brief_sha256": "3d3415f29ba15bbf4ba9690219bd50a223d6719790134a48dcd4707d009bcc64",
+   "base": "c142aed7a14d740e75ad4b619008639c89299ba8",
+   "revision": 2,
+   "brief_sha256": "aa000e8cc70ff93ce2ebea80648eaf9cd5ba268b42321272cd4845f5297429f4",
    "cases_sha256": "5128cd1ea0ada5f3a5d41275afac62a39a0dc37c9357af05dbcc18c2d295403d",
    "pinned_cases_sha256": "5128cd1ea0ada5f3a5d41275afac62a39a0dc37c9357af05dbcc18c2d295403d",
-   "base_files_sha256": "51043944999eba6a0ab67f1aada97a06a05fb5a7192c270bca975743438cb9d8",
+   "base_files_sha256": "709c61189f640d4d91deb3e12bf19cae7557fb330bc2e9344eac29fe871f1139",
    "owned": "main.lobster",
    "family": "corpus",
    "catalog": "frontier"
@@ -15473,12 +15473,12 @@
   {
    "card": "corpus/lobster2/codecontests-230-c-shifts-lobster",
    "slot": "codecontests-230-c-shifts-lobster",
-   "base": "11463e0ef7295bcc9ab9fa614b1d423e5eff13e6",
-   "revision": 1,
-   "brief_sha256": "700c826ec1649e9122449b4d63dfbb54e7cd26996d146b85b5a81852a93522e9",
+   "base": "ea6f242f8bb8e46f708d8cd7c4abc834478c78fc",
+   "revision": 2,
+   "brief_sha256": "35169e735b0b50a4ce74b57a4d51441f1c21b55b5d343deced3032d94257f837",
    "cases_sha256": "ca2cf981beb180241aa48490402e409a8aae15a044c3a23b6ffb66bad096d304",
    "pinned_cases_sha256": "ca2cf981beb180241aa48490402e409a8aae15a044c3a23b6ffb66bad096d304",
-   "base_files_sha256": "e4e2f18399041324755c2f40265d96e48e9d0fff6141b70df9bfe39da3c57419",
+   "base_files_sha256": "6a83ba640bb1907ec68a8fab161e6d6cdbdc8acf6feebc2e82c6d7d462e17040",
    "owned": "main.lobster",
    "family": "corpus",
    "catalog": "frontier"
@@ -15824,12 +15824,12 @@
   {
    "card": "corpus/lobster2/codecontests-865-d-buy-low-sell-high-lobster",
    "slot": "codecontests-865-d-buy-low-sell-high-lobster",
-   "base": "275fad813421675643fdc1cdc33655bc119ae9c2",
-   "revision": 1,
-   "brief_sha256": "beeb054ad64bbaf991ba108f975fa961dfea95f9ee48b32618bd8214e2e16904",
+   "base": "6237f54c41dc3453ceccb14a91d1c37b61cef4a9",
+   "revision": 2,
+   "brief_sha256": "b4a1921c97d10f83e59950adc6760ad4ff19429a3faa230b65c4aaee7d16bd6c",
    "cases_sha256": "2ba3f834766c4198ccb258a7cc67de9a868e570d9fb4a02743799cf768c04007",
    "pinned_cases_sha256": "2ba3f834766c4198ccb258a7cc67de9a868e570d9fb4a02743799cf768c04007",
-   "base_files_sha256": "6afba79b8e486944f02457b474b900ef828564570ac39b58ff5f3eb8ae3cad7f",
+   "base_files_sha256": "392133648d2a8b4f6458b80454fe38c38eb57f2ee514b7c79c144c5fb57c8b1e",
    "owned": "main.lobster",
    "family": "corpus",
    "catalog": "frontier"
@@ -31084,7 +31084,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-heavy-26",
-  "digest": "61653d90ea4902f5840cfdfd13cd52884e9de35f4dfecc50df8bc58042409948"
+  "panel": "sprint-bench-panel-heavy-25-r2",
+  "digest": "4ef3b1db3d959eac8d5e2100d2dfb0d0ff600f0c3401f8f10d1bcdefe0b9029f"
  }
 }

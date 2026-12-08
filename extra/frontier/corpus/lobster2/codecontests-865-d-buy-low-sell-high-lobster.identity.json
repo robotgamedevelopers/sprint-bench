@@ -6,7 +6,7 @@
  "language": "lobster",
  "port_of": null,
  "problem_key": "codeforces:865D",
- "revision": 1,
+ "revision": 2,
  "source_ids": [
   "codecontests/865-d-buy-low-sell-high"
  ]

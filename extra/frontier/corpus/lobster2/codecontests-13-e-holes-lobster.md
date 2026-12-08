@@ -3,10 +3,10 @@ family: corpus
 slot: codecontests-13-e-holes-lobster
 language: lobster2
 corpus_language: lobster
-revision: 1
-base: 16da30a35e86c4eb2ccb9bca6e0b1a2c65c74c34
-base_files_sha256: b33626df8bc5666b0fcd97ded91cb6d029e964410276472e0de9e93b952590ac
-cases_sha256: 22fa91c15e5239868dd67c4e78d2d7f7bf94dc8a8e6a76697b8ea6107a1e380a
+revision: 2
+base: c612b764693a30bf94a47320eda3be399e60c67e
+base_files_sha256: 4b3fe3ab975f4ec3684875c4f1bcc9aeef88171000d4d7611f526893ce7f2135
+cases_sha256: ad1ec0976ea1e86f421d2767ac93d3e84f7a35701419508770c5b6d4714414ca
 owned: main.lobster
 licence: CC-BY-4.0
 notice: extra/frontier/corpus/lobster2/codecontests-13-e-holes-lobster.base/NOTICE.md
@@ -66,6 +66,8 @@ Output
 ## Interface
 
 Write the whole Lobster program in `main.lobster`. Read the input from standard input. Print the answer to standard output. The judge compares whitespace-separated tokens. Use only the standard library. Edit only the file listed in PATHS.
+
+The starter provides `read_input_line()`. Call it once for each row specified in Input. It joins the runtime’s 999-byte reads into a complete row and removes the line ending. A blank row and a read after EOF both return an empty string. Print each answer row separately, or increase `set_print_length` before printing a single string longer than 100,000 bytes.
 
 ## Checking
 

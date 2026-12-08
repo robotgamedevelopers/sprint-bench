@@ -15,6 +15,17 @@ Results are identified by panel digest, card, revision and brief SHA-256 (the ca
 after the front matter). `VOID.tsv` is the same void list in machine-readable form.
 
 
+## Frontier Lobster input, revision 2
+
+All eight Frontier Lobster cards now include a reader for complete input rows.
+The earlier starter treated each 999-byte runtime read as a row and could stop
+early at a fragment boundary. Holes also corrects power values outside the
+specified range in its private cases. All revision 1 outcomes on these eight
+cards belong to the superseded revision.
+
+The Go Pro edition of Holes also moves to revision 2 with the corrected
+private cases. Its public brief and starter remain byte-identical.
+
 ## C++ Reliable Packet Header revision 3
 
 The referee now checks 339 packet headers, including acknowledgment octet 254 and 16-bit sequence-number wraparound. The original blind solution passes the expanded suite.

@@ -3,10 +3,10 @@ family: corpus
 slot: codecontests-13-e-holes-go
 language: go2
 corpus_language: go
-revision: 1
+revision: 2
 base: fddd445f20115de25e8571a00d97f10487c2089d
 base_files_sha256: d54a64c803e002b048d8bda794ee060893bbdd93c422767ea87da4ee5f585460
-cases_sha256: b54fc6be6bca9458334b8a7471a7439f10dde7380b52c2864abe706be6449bdb
+cases_sha256: 6303a8d04ae30e3ee6bdec33a5a64944de5d209288064d26a397a5e29a4e4abf
 owned: main.go
 licence: CC-BY-4.0
 notice: extra/pro/corpus/go2/codecontests-13-e-holes-go.base/NOTICE.md
