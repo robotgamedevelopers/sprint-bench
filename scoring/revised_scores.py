@@ -15,15 +15,22 @@ def package_info(root, tier, card):
     return source_info(package, card)
 
 
-def source_info(package, card):
+def package_identity(package):
     _, front, brief = package.read_bytes().split(b"---\n", 2)
     meta = dict(line.split(": ", 1) for line in front.decode().splitlines() if ": " in line)
     ident = json.loads(package.with_suffix(".identity.json").read_bytes())
-    if meta["slot"] != card or int(meta["revision"]) != ident["revision"]:
-        raise ValueError(f"Conflicting identity for {card}")
+    if int(meta["revision"]) != ident["revision"]:
+        raise ValueError(f"Conflicting revision for {package}")
     values = [ident["language"], ident["problem_key"], meta["base"],
               sha256(brief).hexdigest(), meta["cases_sha256"]]
     pin = sha256(json.dumps(values, ensure_ascii=False, separators=(",", ":")).encode()).hexdigest()
+    return meta, pin
+
+
+def source_info(package, card):
+    meta, pin = package_identity(package)
+    if meta["slot"] != card:
+        raise ValueError(f"Conflicting identity for {card}")
     starter = package.with_suffix(".base")
     files_hash = sha256()
     for path in sorted(starter.rglob("*"), key=lambda p: p.relative_to(starter).as_posix()):

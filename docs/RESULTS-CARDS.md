@@ -116,7 +116,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | gdscript | codecontests-988-f-rain-and-umbrellas-gdscript |  |  |  |  |  |  |  |  |  |  |  |  |
 | gdscript | sprint-math-one-lie-identification-gdscript |  |  |  |  |  |  |  |  |  |  |  |  |
 | go | codecontests-1149-d-abandoning-roads-go | ❌ |  |  |  |  |  |  |  |  |  |  |  |
-| go | codecontests-13-e-holes-go |  |  |  |  |  |  |  |  |  |  |  |  |
+| go | codecontests-13-e-holes-go | ❌ |  |  |  |  |  |  |  |  |  |  |  |
 | go | codecontests-1313-e-concatenation-with-intersection-go | ❌ |  |  |  |  |  |  |  |  |  |  |  |
 | go | codecontests-1371-f-raging-thunder-go | ❌ |  |  |  |  |  |  |  |  |  |  |  |
 | go | codecontests-1458-d-flip-and-reverse-go |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -341,7 +341,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | c | codecontests-194-a-exams-c | ✅ |  |  |  |  |  |  |  |  |
 | c | codecontests-23-b-party-c |  |  |  |  |  |  |  |  |  |
 | c | codecontests-263-a-beautiful-matrix-c | ✅ |  |  |  |  |  |  |  |  |
-| c | codecontests-386-a-second-price-auction-c |  |  |  |  |  |  |  |  |  |
+| c | codecontests-386-a-second-price-auction-c | ✅ |  |  |  |  |  |  |  |  |
 | c | codecontests-401-a-vanya-and-cards-c | ✅ |  |  |  |  |  |  |  |  |
 | c | codecontests-402-a-nuts-c | ✅ |  |  |  |  |  |  |  |  |
 | c | codecontests-443-a-anton-and-letters-c | ✅ |  |  |  |  |  |  |  |  |
@@ -465,7 +465,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | csharp | codecontests-194-a-exams-csharp | ✅ |  |  |  |  |  |  |  |  |
 | csharp | codecontests-365-a-good-number-csharp |  |  |  |  |  |  |  |  |  |
 | csharp | codecontests-381-a-sereja-and-dima-csharp | ✅ |  |  |  |  |  |  |  |  |
-| csharp | codecontests-386-a-second-price-auction-csharp |  |  |  |  |  |  |  |  |  |
+| csharp | codecontests-386-a-second-price-auction-csharp | ✅ |  |  |  |  |  |  |  |  |
 | csharp | codecontests-4-a-watermelon-csharp | ✅ |  |  |  |  |  |  |  |  |
 | csharp | codecontests-448-d-multiplication-table-csharp | ✅ |  |  |  |  |  |  |  |  |
 | csharp | codecontests-465-a-inc-arg-csharp | ✅ |  |  |  |  |  |  |  |  |
@@ -1014,7 +1014,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | odin | codecontests-1619-b-squares-and-cubes-odin | ✅ |  |  |  |  |  |  |  |  |
 | odin | codecontests-168-a-wizards-and-demonstration-odin | ✅ |  |  |  |  |  |  |  |  |
 | odin | codecontests-381-a-sereja-and-dima-odin | ✅ |  |  |  |  |  |  |  |  |
-| odin | codecontests-386-a-second-price-auction-odin |  |  |  |  |  |  |  |  |  |
+| odin | codecontests-386-a-second-price-auction-odin | ✅ |  |  |  |  |  |  |  |  |
 | odin | codecontests-4-a-watermelon-odin | ✅ |  |  |  |  |  |  |  |  |
 | odin | codecontests-448-d-multiplication-table-odin | ✅ |  |  |  |  |  |  |  |  |
 | odin | codecontests-465-a-inc-arg-odin | ✅ |  |  |  |  |  |  |  |  |

@@ -1,8 +1,60 @@
 """Verify the published summary against every selected card in RESULTS.csv."""
 import csv
 import json
+import re
 from collections import Counter
 from pathlib import Path
+
+from revised_scores import package_identity
+
+
+def verify_attributions(root, scores):
+    live = {(tier, card, model): outcome for (tier, card), marks in scores.items()
+            for model, outcome in marks.items() if outcome}
+    # The public slot can differ from both the browse filename and the package filename.
+    pins = {}
+    for tier in {tier for tier, _, _ in live}:
+        for identity in (root / 'extra' / tier.lower()).rglob('*.identity.json'):
+            package = identity.with_suffix('').with_suffix('.md')
+            meta, pin = package_identity(package)
+            key = tier, meta['slot']
+            if key in pins:
+                raise ValueError(f'Duplicate public package slot: {key}')
+            pins[key] = pin
+
+    accepted = set()
+    with (root / 'scoring/accepted-model-attributions.csv').open(newline='', encoding='utf-8') as stream:
+        reader = csv.DictReader(stream)
+        required = {'tier', 'card', 'model', 'exact_pin', 'outcome', 'job', 'source_sha256',
+                    'submission_sha256', 'runtime_evidence_sha256', 'proof_index_sha256',
+                    'native_sha256', 'grade_sha256'}
+        if not required.issubset(reader.fieldnames or ()):
+            raise ValueError('Invalid model attribution header')
+        for row in reader:
+            cell = row['tier'], row['card'], row['model']
+            if cell in accepted or cell not in live or row['outcome'] != live[cell]:
+                raise ValueError(f'Duplicate or unmatched model attribution: {cell}')
+            if row['exact_pin'] != pins.get(cell[:2]):
+                raise ValueError(f'Model attribution differs from current package: {cell}')
+            sources = json.loads(row['source_sha256'])
+            if isinstance(sources, str):
+                source_hashes = [sources]
+            elif isinstance(sources, dict):
+                source_hashes = list(sources.values())
+            else:
+                raise ValueError(f'Invalid attributed source list: {cell}')
+            if row['outcome'] == 'pass' and not source_hashes:
+                raise ValueError(f'Missing attributed source list: {cell}')
+            hashes = [row['runtime_evidence_sha256'], row['proof_index_sha256'],
+                      row['grade_sha256'], *source_hashes]
+            # A solver deadline can have a terminal grade and no submitted program.
+            hashes.extend(row[k] for k in ('submission_sha256', 'native_sha256') if row[k])
+            if (not row['job'].strip() or
+                    any(not isinstance(h, str) or not re.fullmatch(r'[a-f0-9]{64}', h) for h in hashes)):
+                raise ValueError(f'Invalid attribution proof reference: {cell}')
+            accepted.add(cell)
+    if live.keys() != accepted:
+        raise ValueError(f'Published grades missing model attribution: {sorted(live.keys() - accepted)[:5]}')
 
 
 def verify(docs):
@@ -72,6 +124,7 @@ def verify(docs):
     by_card = {(tier, card): marks for (tier, _, card), marks in published.items()}
     from revised_scores import verify as verify_revised
     verify_revised(docs.parent, by_card)
+    verify_attributions(docs.parent, by_card)
     with rulings.open(newline='') as stream:
         for row in csv.DictReader(stream):
             actual = by_card[row['tier'], row['card']][row['model']]
