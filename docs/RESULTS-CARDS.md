@@ -35,7 +35,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lobster | codecontests-1238-g-adilbek-and-the-watering-system-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ✅ | ✅ | ✅ |
 | lobster | codecontests-1307-f-cow-and-vacation-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ | ✅ |  |  |  |  | ❌ |  |  |  |  |
 | lobster | codecontests-1392-i-kevin-and-grid-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ❌ | ✅ | ❌ |
-| lobster | codecontests-1423-l-light-switches-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ |  |  |  |  |  | ❌ |  |  |  |  |
+| lobster | codecontests-1423-l-light-switches-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ |  |  |  | ❌ |  | ❌ |  |  |  |  |
 | lobster | codecontests-1453-f-even-harder-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ | ✅ | ✅ |  | ❌ |  | ❌ |  |  |  |  |
 | lobster | codecontests-1470-e-strange-permutation-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ✅ | ✅ | ✅ |
 | lobster | codecontests-1486-e-paired-payment-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ❌ |  | ❌ | ❌ | ✅ |
@@ -211,7 +211,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | moo | codecontests-1081-h-palindromic-magic-moo | ❌ |  | ❌ |  | ❌ | ❌ | ✅ | ✅ | ✅ |  | ❌ |  |
 | moo | codecontests-1108-f-mst-unification-moo | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |
 | moo | codecontests-1182-f-maximum-sine-moo | ❌ |  | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
-| moo | codecontests-1216-f-wi-fi-moo | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ |  |  |  |  | ✅ |
+| moo | codecontests-1216-f-wi-fi-moo | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ |  | ❌ |  |  | ✅ |
 | moo | codecontests-1445-b-elimination-moo | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
 | moo | codecontests-145-a-lucky-conversion-moo | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
 | moo | codecontests-1453-f-even-harder-moo | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -226,7 +226,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | odin | codecontests-1056-h-detect-robots-odin | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1221-g-graph-and-numbers-odin | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1238-g-adilbek-and-the-watering-system-odin | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ |  |  |  | ✅ |
-| odin | codecontests-1313-e-concatenation-with-intersection-odin | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ |  |  |  | ✅ |
+| odin | codecontests-1313-e-concatenation-with-intersection-odin | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | odin | codecontests-1335-a-candies-and-two-sisters-odin | ❌ | ✅ |  | ✅ | ✅ | ❌ | ✅ |  |  |  |  | ✅ |
 | odin | codecontests-1392-i-kevin-and-grid-odin | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1470-e-strange-permutation-odin | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
@@ -237,11 +237,11 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | odin | codecontests-1608-e-the-cells-on-the-paper-odin | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ |  |  |  | ✅ |
 | odin | codecontests-191-d-metro-scheme-odin | ❌ | ✅ |  | ❌ | ❌ | ✅ | ✅ | ✅ |  |  |  | ✅ |
 | odin | codecontests-407-d-largest-submatrix-3-odin | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ |  |  |  | ✅ |
-| python | codecontests-1029-e-tree-with-small-distances-python | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
-| python | codecontests-1181-d-irrigation-python | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ |  |  |  | ✅ |
+| python | codecontests-1029-e-tree-with-small-distances-python | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ✅ |
+| python | codecontests-1181-d-irrigation-python | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | python | codecontests-1327-f-and-segments-python | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |
 | python | codecontests-1420-c2-pok-mon-army-hard-version-python | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
-| python | codecontests-1428-e-carrots-for-rabbits-python | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |
+| python | codecontests-1428-e-carrots-for-rabbits-python | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  |  | ✅ |
 | python | codecontests-1550-d-excellent-arrays-python | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |
 | python | codecontests-1552-f-telepanting-python | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ |  |  |  | ✅ |
 | python | codecontests-1582-f2-korney-korneevich-and-xor-hard-version-python | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
