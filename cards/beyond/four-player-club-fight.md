@@ -1,0 +1,20 @@
+---
+tier: beyond
+time_limit: none
+---
+
+# Four player club fight
+
+You have a multiplayer game with 4 players. Each player can swing and hit each other with a giant club. When the client hits, it impacts for 100ms in hit pause on the other player, before launching them across the room.
+
+Network this game client/server so that each player can hit each other across the room with the club, while fairly resolving conflicts when two players hit each other at roughly the same time, and allowing blocking and parries -> opening to counter.
+
+Players must be able to swing, block and parry with no input delay on their own machines. The view of the hits, blocks, parries and knockbacks must appear consistent on all player's machines.
+
+You may not trust the client. Clients may not send their positions, directly damage other players, or take control of other players.
+
+There is [0,100ms] RTT between each player and the server. Make each player's block, parry and hit timing feel the same in this time range.
+
+Limits apply on a machine with an AMD EPYC 9124 16-core processor (32 threads), 128 GB of memory, running Ubuntu 26.04 (Linux 7.0).
+
+There is no time limit.
