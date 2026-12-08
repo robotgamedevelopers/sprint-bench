@@ -9,7 +9,7 @@ base_files_sha256: 3175c254f629be418e9dcc103ddcda8eccc1ef7c76134fc77f970fd480a65
 cases_sha256: ade2d43816da7291713137f0287c9ffacbde0423d84b7de4ad001922c9fe323a
 owned: main.kt
 licence: CC-BY-4.0
-notice: extra/pro/corpus/kotlin/codecontests-1361-e-james-and-the-chase-kotlin.base/NOTICE.md
+notice: extra/heavy/corpus/kotlin/codecontests-1361-e-james-and-the-chase-kotlin.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.kt
