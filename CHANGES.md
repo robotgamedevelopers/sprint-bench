@@ -15,6 +15,10 @@ Results are identified by panel digest, card, revision and brief SHA-256 (the ca
 after the front matter). `VOID.tsv` is the same void list in machine-readable form.
 
 
+## Connected Users, Sorted Pages, revision 2
+
+The 10-million-user workload now stays within its promised population. The brief gives the heartbeat and burst limits, defines freshness at response completion, and specifies a 10 ms nearest-rank p95 and a 30 ms maximum on the named hardware. Public examples cover return after expiry and a tie spanning a page boundary. Revision 1 results remain historical under their original package pin.
+
 ## Frontier Lobster input, revision 2
 
 All eight Frontier Lobster cards now include a reader for complete input rows.

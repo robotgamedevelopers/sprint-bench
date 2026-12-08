@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-frontier-input-r2",
- "digest": "6826079ca600868a945828936f1b4e0b867f29aebd0423cd7ddab03c507e55c3",
- "version": "frontier-input-r2",
+ "panel": "sprint-bench-panel-connected-users-r2",
+ "digest": "488c9fcaee70eba6a2880016dcf10177014a221d77ba859cfb93911b7f153530",
+ "version": "connected-users-r2",
  "scoring_sha256": "d56039ea196e95e2964cd6438eac595a04593da1ca41996458a2c0f46ece36b2",
  "cards": [
   {
@@ -107,12 +107,12 @@
   {
    "card": "corpus/any/connected-users-pages",
    "slot": "connected-users-pages",
-   "base": "d9789479f183c1a7f84d5e19658479dc3ec55f64",
-   "revision": 1,
-   "brief_sha256": "e2ab31a0f267e156483e74ce7ddc015eefe86c931141d9d78702948fc4bbeb5d",
-   "cases_sha256": "5118d3ec544b6330ab753954a24ec5e72a7bfdaedd151f5bf345bfd345b8e2c2",
-   "pinned_cases_sha256": "5118d3ec544b6330ab753954a24ec5e72a7bfdaedd151f5bf345bfd345b8e2c2",
-   "base_files_sha256": "16a72ac917a19acb579df5ac5d29e1de70954c2df08043aa5a0646e9a51e2710",
+   "base": "55a4e414b2d4821c1ee1a727484294ea8919d189",
+   "revision": 2,
+   "brief_sha256": "40303264d527bb4f5f96d6fad1ff50c288b5b35069386e4aa33c5fc59e3b48a9",
+   "cases_sha256": "6c24b07f8ad264f703163440533eb80057376d2462102ce4ffe567997d6d6d0c",
+   "pinned_cases_sha256": "6c24b07f8ad264f703163440533eb80057376d2462102ce4ffe567997d6d6d0c",
+   "base_files_sha256": "52e12dab98721897a2501877f0a04bd3712e379673d0b10afbddfb9369765b87",
    "owned": "build.sh, run.sh",
    "family": "corpus",
    "catalog": "frontier"
@@ -31084,7 +31084,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-heavy-25-r2",
-  "digest": "4ef3b1db3d959eac8d5e2100d2dfb0d0ff600f0c3401f8f10d1bcdefe0b9029f"
+  "panel": "sprint-bench-panel-frontier-input-r2",
+  "digest": "6826079ca600868a945828936f1b4e0b867f29aebd0423cd7ddab03c507e55c3"
  }
 }
