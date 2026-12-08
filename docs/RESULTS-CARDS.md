@@ -30,7 +30,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | goose | codecontests-1019-e-raining-season-goose | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
 | java | codecontests-1030-g-linear-congruential-generator-java | ❌ | ✅ |  | ❌ | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
 | java | codecontests-128-e-birthday-java | ❌ | ✅ |  | ✅ | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1054-h-epic-convolution-lobster | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ❌ |  | ✅ | ✅ | ✅ |
+| lobster | codecontests-1054-h-epic-convolution-lobster | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ❌ |  | ✅ | ✅ | ✅ |
 | lobster | codecontests-1142-d-foreigner-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ | ✅ | ✅ |  |  |  | ❌ |  |  |  |  |
 | lobster | codecontests-1238-g-adilbek-and-the-watering-system-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ✅ | ✅ | ✅ |
 | lobster | codecontests-1307-f-cow-and-vacation-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ | ✅ |  |  |  |  | ❌ |  |  |  |  |
@@ -67,7 +67,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | c | ex-knapsack-c | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
 | c | sprint-math-cyclic-spectrum-identifiability-c | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  |  |  |  |  |
 | c | sprint-original-coupled-lift-c | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
-| cpp | bapc-2018-hamster-cpp | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| cpp | bapc-2018-hamster-cpp | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
 | cpp | bapc-2023-examstudyplanning-cpp | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | cpp | bapc-2023-lockingdoors-cpp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | cpp | bapc-2025-accidentalarithmetic-cpp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -314,7 +314,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | c | codecontests-1028-a-find-square-c | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | c | codecontests-1030-a-in-search-of-an-easy-problem-c | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | c | codecontests-1047-b-cover-points-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| c | codecontests-1054-a-elevator-or-stairs-c | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| c | codecontests-1054-a-elevator-or-stairs-c | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
 | c | codecontests-1107-b-digital-root-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | c | codecontests-1271-a-suits-c | ✅ |  | ✅ | ✅ |  | ❌ |  | ✅ | ✅ |
 | c | codecontests-129-a-cookies-c | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
@@ -716,7 +716,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | java | codecontests-660-d-number-of-parallelograms-java | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | java | codecontests-769-a-year-of-university-entrance-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | java | codecontests-879-a-borya-s-diagnosis-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| java | codecontests-931-a-friends-meeting-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| java | codecontests-931-a-friends-meeting-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | java | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | java | codecontests-990-a-commentary-boxes-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | java | ex-majority-element-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |

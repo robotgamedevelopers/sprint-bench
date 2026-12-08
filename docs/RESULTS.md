@@ -18,7 +18,7 @@ Sol’s documented replacement attempts are identified by card in the [scoring r
 | Luna 6.0 | 842 | 158 | 0 |
 | DeepSeek v4.1 Flash | 788 | 0 | 212 |
 | Hydrogen | 767 | 0 | 233 |
-| Muse Spark 1.3 | 84 | 2 | 914 |
+| Muse Spark 1.3 | 86 | 2 | 912 |
 
 ## Pro
 
@@ -34,7 +34,7 @@ Sol’s documented replacement attempts are identified by card in the [scoring r
 | MiniMax M4 | 91 | 9 | 150 |
 | Grok | 90 | 2 | 158 |
 | DeepSeek v4.0 Pro | 86 | 6 | 158 |
-| Muse Spark 1.3 | 25 | 1 | 224 |
+| Muse Spark 1.3 | 25 | 2 | 223 |
 | inky | 0 | 250 | 0 |
 
 ## Heavy
@@ -54,8 +54,8 @@ Sol’s documented replacement attempts are identified by card in the [scoring r
 | Grok | 8 | 2 | 15 |
 | Terra 6.1 | 5 | 20 | 0 |
 | Luna 6.0 | 3 | 22 | 0 |
+| Muse Spark 1.3 | 1 | 1 | 23 |
 | DeepSeek v4.1 Flash | 0 | 25 | 0 |
-| Muse Spark 1.3 | 0 | 1 | 24 |
 | Muse Wonder | 0 | 0 | 25 |
 
 ## Frontier
