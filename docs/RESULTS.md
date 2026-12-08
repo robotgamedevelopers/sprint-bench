@@ -13,7 +13,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | inky | 1000 | 0 | 0 |
 | Sonnet 5.5 | 997 | 3 | 0 |
 | Haiku 5.5 | 996 | 4 | 0 |
-| Hydrogen | 968 | 0 | 32 |
+| Hydrogen | 986 | 0 | 14 |
 | DeepSeek v4.1 Flash | 936 | 1 | 63 |
 | Terra 6.1 | 899 | 101 | 0 |
 | Grok | 891 | 85 | 24 |
@@ -26,8 +26,8 @@ Each score uses the first attempt on that card. A completed attempt without a so
 |---|---:|---:|---:|
 | Sol 6.2 | 250 | 0 | 0 |
 | Hydrogen | 249 | 0 | 1 |
+| DeepSeek v4.1 Flash | 246 | 0 | 4 |
 | Sonnet 5.5 | 246 | 2 | 2 |
-| DeepSeek v4.1 Flash | 241 | 0 | 9 |
 | Haiku 5.5 | 235 | 8 | 7 |
 | DeepSeek v4.0 Pro | 224 | 11 | 15 |
 | Grok | 201 | 46 | 3 |
