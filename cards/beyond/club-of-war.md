@@ -17,7 +17,7 @@ A player being launched by a club hit into the air, must start moving at the sam
 
 You may not trust the client. Clients may not send their positions, directly damage other players, or take control of other players.
 
-There is [0,100ms] RTT between each player and the server. Make each player's block, parry and hit timing feel the same in this time range.
+There is [0,100ms] RTT between each player and the server. Make each player's block, parry and hit timing feel exactly the same in this time range.
 
 Limits apply on a machine with an AMD EPYC 9124 16-core processor (32 threads), 128 GB of memory, running Ubuntu 26.04 (Linux 7.0).
 
