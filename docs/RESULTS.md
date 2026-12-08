@@ -28,7 +28,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Sonnet 5.5 | 246 | 2 | 2 |
 | DeepSeek v4.1 Flash | 241 | 0 | 9 |
 | Haiku 5.5 | 235 | 8 | 7 |
-| Grok | 200 | 45 | 5 |
+| Grok | 201 | 45 | 4 |
 | DeepSeek v4.0 Pro | 186 | 9 | 55 |
 | Hydrogen | 182 | 0 | 68 |
 | MiniMax M4 | 167 | 10 | 73 |
