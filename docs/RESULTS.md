@@ -31,7 +31,7 @@ Sol’s documented replacement attempts are identified by card in the [scoring r
 | Grok | 192 | 40 | 18 |
 | Hydrogen | 182 | 0 | 68 |
 | Terra 6.1 | 155 | 95 | 0 |
-| MiniMax M4 | 118 | 9 | 123 |
+| MiniMax M4 | 126 | 10 | 114 |
 | Luna 6.0 | 112 | 138 | 0 |
 | DeepSeek v4.0 Pro | 86 | 6 | 158 |
 | Muse Spark 1.3 | 25 | 2 | 223 |
