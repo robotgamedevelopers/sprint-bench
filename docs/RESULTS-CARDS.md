@@ -106,7 +106,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | gdscript | codecontests-21-c-stripe-2-gdscript | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  |  |  |  |  |
 | gdscript | codecontests-474-d-flowers-gdscript | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ |  |  | ✅ | ✅ |
 | gdscript | codecontests-479-a-expression-gdscript | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | codecontests-714-e-sonya-and-problem-wihtout-a-legend-gdscript | ❌ | ✅ |  |  |  | ❌ | ✅ |  |  |  |  |  |
+| gdscript | codecontests-714-e-sonya-and-problem-wihtout-a-legend-gdscript | ❌ | ✅ |  |  | ❌ | ❌ | ✅ |  |  |  |  |  |
 | gdscript | codecontests-799-a-carrot-cakes-gdscript | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |  | ✅ | ✅ |
 | gdscript | codecontests-988-f-rain-and-umbrellas-gdscript | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ |  |  | ✅ |  |
 | gdscript | sprint-math-one-lie-identification-gdscript | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
