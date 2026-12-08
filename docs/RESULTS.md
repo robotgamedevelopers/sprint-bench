@@ -52,7 +52,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Grok | 12 | 12 | 1 |
 | Sol 6.2 | 12 | 13 | 0 |
 | MiniMax M4 | 8 | 5 | 12 |
-| Muse Wonder | 7 | 2 | 16 |
+| Muse Wonder | 7 | 3 | 15 |
 | Terra 6.1 | 4 | 21 | 0 |
 | Luna 6.0 | 2 | 23 | 0 |
 | Muse Spark 1.3 | 1 | 1 | 23 |
