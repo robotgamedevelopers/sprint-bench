@@ -25,7 +25,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | lobster | codecontests-21-c-stripe-2-lobster | ✅ | ✅ | ✅ |  |  |  |  |
 | lobster | codecontests-230-c-shifts-lobster | ✅ | ✅ | ✅ |  |  |  |  |
 | lobster | codecontests-865-d-buy-low-sell-high-lobster | ✅ | ✅ | ✅ |  |  |  |  |
-| moo | codecontests-1515-g-phoenix-and-odometers-moo |  |  | ✅ |  |  |  |  |
+| moo | codecontests-1515-g-phoenix-and-odometers-moo | ✅ | ✅ | ✅ |  |  |  |  |
 
 # Heavy
 
