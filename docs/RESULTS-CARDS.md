@@ -963,33 +963,33 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | moo | codecontests-1581-b-diameter-of-graph-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | moo | codecontests-1604-a-era-moo | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
 | moo | codecontests-1619-b-squares-and-cubes-moo | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
-| moo | codecontests-168-a-wizards-and-demonstration-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| moo | codecontests-168-a-wizards-and-demonstration-moo | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | moo | codecontests-21-c-stripe-2-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | moo | codecontests-230-c-shifts-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| moo | codecontests-263-a-beautiful-matrix-moo | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| moo | codecontests-263-a-beautiful-matrix-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | moo | codecontests-381-a-sereja-and-dima-moo | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
 | moo | codecontests-386-a-second-price-auction-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| moo | codecontests-4-a-watermelon-moo | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| moo | codecontests-4-a-watermelon-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | moo | codecontests-401-a-vanya-and-cards-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | moo | codecontests-432-a-choosing-teams-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| moo | codecontests-460-a-vasya-and-socks-moo | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| moo | codecontests-463-b-caisa-and-pylons-moo | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| moo | codecontests-460-a-vasya-and-socks-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| moo | codecontests-463-b-caisa-and-pylons-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | moo | codecontests-476-a-dreamoon-and-stairs-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | moo | codecontests-479-a-expression-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| moo | codecontests-50-a-domino-piling-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| moo | codecontests-50-a-domino-piling-moo | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | moo | codecontests-520-a-pangram-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | moo | codecontests-610-a-pasha-and-stick-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | moo | codecontests-617-a-elephant-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | moo | codecontests-677-a-vanya-and-fence-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| moo | codecontests-716-a-crazy-computer-moo | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| moo | codecontests-716-a-crazy-computer-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | moo | codecontests-735-a-ostap-and-grasshopper-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| moo | codecontests-799-a-carrot-cakes-moo | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| moo | codecontests-876-a-trip-for-meal-moo | ✅ |  | ✅ | ❌ |  | ✅ | ✅ | ✅ | ✅ |
+| moo | codecontests-799-a-carrot-cakes-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| moo | codecontests-876-a-trip-for-meal-moo | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | moo | codecontests-888-b-buggy-robot-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | moo | codecontests-899-a-splitting-in-teams-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| moo | codecontests-900-a-find-extra-one-moo | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| moo | codecontests-92-a-chips-moo | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| moo | codecontests-931-a-friends-meeting-moo | ✅ |  | ✅ | ✅ |  | ❌ |  | ✅ | ✅ |
+| moo | codecontests-900-a-find-extra-one-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| moo | codecontests-92-a-chips-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| moo | codecontests-931-a-friends-meeting-moo | ✅ |  | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | moo | codecontests-984-a-game-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | moo | codecontests-990-a-commentary-boxes-moo | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | moo | ex-basics-monitor-rush-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
