@@ -332,7 +332,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | csharp | serialize-bit-writer-csharp | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
 | gdscript | codecontests-1081-a-definite-game-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |  |
 | gdscript | codecontests-1091-a-new-year-and-the-christmas-ornament-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| gdscript | codecontests-1114-a-got-any-grapes-gdscript | ✅ | ✅ |  | ❌ | ✅ | ❌ | ❌ | ✅ |  |
+| gdscript | codecontests-1114-a-got-any-grapes-gdscript | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ |  |
 | gdscript | codecontests-1459-b-move-and-turn-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | gdscript | codecontests-448-d-multiplication-table-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | gdscript | codecontests-617-a-elephant-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  |
@@ -707,7 +707,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lobster | codecontests-1167-a-telephone-number-lobster | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ |  |
 | lobster | codecontests-1271-a-suits-lobster | ✅ |  | ✅ | ❌ |  |  |  | ✅ |  |
 | lobster | codecontests-1328-a-divisibility-problem-lobster | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
-| lobster | codecontests-1445-b-elimination-lobster | ✅ | ✅ | ✅ | ❌ | ✅ |  |  |  |  |
+| lobster | codecontests-1445-b-elimination-lobster | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ❌ |  |
 | lobster | codecontests-145-a-lucky-conversion-lobster | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | lobster | codecontests-1459-b-move-and-turn-lobster | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ |  |
 | lobster | codecontests-1525-a-potion-making-lobster | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ |  |
@@ -878,7 +878,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | python | codecontests-264-b-good-sequences-python | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
 | python | codecontests-306-c-white-black-and-white-again-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | python | codecontests-675-c-money-transfers-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| python | codecontests-774-e-big-number-and-remainder-python | ✅ | ✅ |  | ✅ | ✅ |  |  | ✅ |  |
+| python | codecontests-774-e-big-number-and-remainder-python | ✅ | ✅ | ❌ | ✅ | ✅ |  |  | ✅ |  |
 | python | codecontests-852-e-casinos-and-travel-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ❌ |  |
 | python | ex-binary-search-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | python | ex-flower-field-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
@@ -1051,7 +1051,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | starlark | codecontests-1216-f-wi-fi-starlark | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
 | starlark | codecontests-1458-a-row-gcd-starlark | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ |  |
 | starlark | codecontests-1527-c-sequence-pair-weight-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| starlark | codecontests-21-c-stripe-2-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  |
+| starlark | codecontests-21-c-stripe-2-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ❌ |  |
 | starlark | codecontests-264-b-good-sequences-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | starlark | codecontests-429-d-tricky-function-starlark | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |  | ✅ |  |
 | starlark | codecontests-465-a-inc-arg-starlark | ✅ | ✅ | ✅ | ❌ | ✅ |  |  | ✅ |  |
