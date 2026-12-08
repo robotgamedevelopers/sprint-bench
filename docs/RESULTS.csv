@@ -33,7 +33,6 @@ Heavy,moo,codecontests-1056-h-detect-robots-moo,,fail,pass,pass,pass,pass,fail,f
 Heavy,odin,codecontests-230-c-shifts-odin,,fail,pass,pass,pass,pass,fail,pass,pass,pass,pass,pass,pass,,pass,pass,,
 Heavy,python,codecontests-167-c-wizards-and-numbers-python,,fail,pass,pass,pass,pass,fail,fail,pass,,pass,,pass,,pass,pass,,
 Heavy,scala,codecontests-1172-e-nauuo-and-odt-scala,,fail,pass,fail,pass,pass,fail,pass,pass,pass,pass,fail,pass,,pass,pass,,
-Heavy,scala,codecontests-13-e-holes-scala,,fail,pass,pass,pass,pass,pass,pass,pass,pass,pass,pass,pass,,pass,pass,,
 Heavy,zig,codecontests-1142-d-foreigner-zig,,fail,pass,pass,pass,pass,fail,fail,fail,pass,pass,pass,pass,,pass,fail,,
 Pro,c,codecontests-1054-g-new-road-network-c,fail,pass,pass,pass,pass,,fail,pass,pass,pass,,pass,pass,,,,,
 Pro,c,codecontests-1103-d-professional-layer-c,fail,pass,,pass,pass,,fail,fail,pass,pass,,pass,pass,pass,,,,

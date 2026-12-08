@@ -41,22 +41,22 @@ Each score uses the first attempt on that card. A completed attempt without a so
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
-| DeepSeek v4.0 Pro | 26 | 0 | 0 |
-| Fable 5.2 | 23 | 2 | 1 |
-| Opus 5.5 | 23 | 2 | 1 |
-| Sonnet 5.5 | 23 | 3 | 0 |
-| Haiku 5.5 | 19 | 6 | 1 |
-| Hydrogen | 18 | 0 | 8 |
-| Neon | 17 | 0 | 9 |
-| Astra 6.2 | 13 | 12 | 1 |
-| Grok | 13 | 12 | 1 |
-| Sol 6.2 | 13 | 13 | 0 |
-| MiniMax M4 | 9 | 5 | 12 |
-| Terra 6.1 | 5 | 21 | 0 |
-| Luna 6.0 | 3 | 23 | 0 |
-| Muse Spark 1.3 | 1 | 1 | 24 |
-| DeepSeek v4.1 Flash | 0 | 26 | 0 |
-| Muse Wonder | 0 | 0 | 26 |
+| DeepSeek v4.0 Pro | 25 | 0 | 0 |
+| Fable 5.2 | 22 | 2 | 1 |
+| Opus 5.5 | 22 | 2 | 1 |
+| Sonnet 5.5 | 22 | 3 | 0 |
+| Haiku 5.5 | 18 | 6 | 1 |
+| Hydrogen | 17 | 0 | 8 |
+| Neon | 16 | 0 | 9 |
+| Astra 6.2 | 12 | 12 | 1 |
+| Grok | 12 | 12 | 1 |
+| Sol 6.2 | 12 | 13 | 0 |
+| MiniMax M4 | 8 | 5 | 12 |
+| Terra 6.1 | 4 | 21 | 0 |
+| Luna 6.0 | 2 | 23 | 0 |
+| Muse Spark 1.3 | 1 | 1 | 23 |
+| DeepSeek v4.1 Flash | 0 | 25 | 0 |
+| Muse Wonder | 0 | 0 | 25 |
 
 ## Frontier
 

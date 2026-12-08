@@ -9,7 +9,7 @@ base_files_sha256: 751bef20ce9401a98029025b9ba3ed270025632e7970245566672be3c5d8d
 cases_sha256: 967d6d1d9930bf82f3c699cb632043fc5b62da28eb0e83a22107c502f952be18
 owned: main.scala
 licence: CC-BY-4.0
-notice: extra/heavy/corpus/scala/codecontests-13-e-holes-scala.base/NOTICE.md
+notice: extra/reserve/corpus/scala/codecontests-13-e-holes-scala.base/NOTICE.md
 ---
 tier: frontier
 PATHS: main.scala
