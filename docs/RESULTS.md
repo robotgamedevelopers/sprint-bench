@@ -28,7 +28,7 @@ Sol’s documented replacement attempts are identified by card in the [scoring r
 | Sonnet 5.5 | 247 | 2 | 1 |
 | DeepSeek v4.1 Flash | 240 | 1 | 9 |
 | Haiku 5.5 | 236 | 8 | 6 |
-| Grok | 189 | 37 | 24 |
+| Grok | 192 | 39 | 19 |
 | Hydrogen | 182 | 0 | 68 |
 | Terra 6.1 | 155 | 95 | 0 |
 | MiniMax M4 | 118 | 9 | 123 |
@@ -49,7 +49,7 @@ Sol’s documented replacement attempts are identified by card in the [scoring r
 | Hydrogen | 17 | 0 | 8 |
 | Neon | 15 | 0 | 10 |
 | Astra 6.2 | 13 | 12 | 0 |
-| Grok | 12 | 11 | 2 |
+| Grok | 12 | 12 | 1 |
 | Sol 6.2 | 12 | 13 | 0 |
 | MiniMax M4 | 9 | 4 | 12 |
 | Terra 6.1 | 5 | 20 | 0 |

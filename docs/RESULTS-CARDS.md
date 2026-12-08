@@ -33,7 +33,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lobster | codecontests-1054-h-epic-convolution-lobster | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |  | ✅ | ✅ | ✅ |
 | lobster | codecontests-1142-d-foreigner-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ |  | ❌ |  | ❌ |  | ❌ | ❌ | ✅ |
 | lobster | codecontests-1238-g-adilbek-and-the-watering-system-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ✅ | ✅ | ✅ |
-| lobster | codecontests-1307-f-cow-and-vacation-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |  |  |  |  | ❌ |  | ❌ | ✅ | ✅ |
+| lobster | codecontests-1307-f-cow-and-vacation-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |  |  | ❌ |  | ❌ |  | ❌ | ✅ | ✅ |
 | lobster | codecontests-1392-i-kevin-and-grid-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ❌ | ✅ | ❌ |
 | lobster | codecontests-1423-l-light-switches-lobster | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ |  |  |  | ❌ |  | ❌ |  | ✅ | ❌ | ❌ |
 | lobster | codecontests-1453-f-even-harder-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ |  | ❌ |  | ❌ |  | ✅ | ✅ | ✅ |
@@ -194,7 +194,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lobster | sprint-math-clock-ledger-gaps-lobster | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ |  | ❌ |  |  | ❌ |
 | lua | codecontests-1023-g-pisces-lua | ❌ |  | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |
 | lua | codecontests-1054-h-epic-convolution-lua | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| lua | codecontests-1056-h-detect-robots-lua | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
+| lua | codecontests-1056-h-detect-robots-lua | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ✅ |
 | lua | codecontests-1119-f-niyaz-and-small-degrees-lua | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lua | codecontests-1137-e-train-car-selection-lua | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ✅ |
 | lua | codecontests-1326-f2-wise-men-hard-version-lua | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
@@ -255,7 +255,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | rust | codecontests-1208-h-red-blue-tree-rust | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codecontests-1307-f-cow-and-vacation-rust | ❌ |  |  | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ❌ | ✅ |
 | rust | codecontests-1326-f2-wise-men-hard-version-rust | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| rust | codecontests-1361-e-james-and-the-chase-rust | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
+| rust | codecontests-1361-e-james-and-the-chase-rust | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ✅ |
 | rust | codecontests-1379-f2-chess-strikes-back-hard-version-rust | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codecontests-1425-c-captain-of-knights-rust | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ |  |  |  | ✅ |
 | rust | codecontests-1455-g-forbidden-value-rust | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
@@ -294,17 +294,17 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | zig | codecontests-1149-d-abandoning-roads-zig | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
 | zig | codecontests-1237-e-balanced-binary-search-trees-zig | ❌ |  | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1353-f-decreasing-heights-zig | ❌ | ✅ |  | ✅ | ✅ | ❌ | ✅ |  | ❌ |  |  | ✅ |
-| zig | codecontests-1379-f2-chess-strikes-back-hard-version-zig | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
+| zig | codecontests-1379-f2-chess-strikes-back-hard-version-zig | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ✅ |
 | zig | codecontests-1425-c-captain-of-knights-zig | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1433-g-reducing-delivery-cost-zig | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| zig | codecontests-1464-f-my-beautiful-madness-zig | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
+| zig | codecontests-1464-f-my-beautiful-madness-zig | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  |  | ✅ |
 | zig | codecontests-1525-e-assimilation-iv-zig | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | zig | codecontests-1534-g-a-new-beginning-zig | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ |  |  |  | ✅ |
 | zig | codecontests-1586-i-omkar-and-mosaic-zig | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
 | zig | codecontests-191-d-metro-scheme-zig | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | zig | codecontests-407-d-largest-submatrix-3-zig | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | zig | codecontests-463-b-caisa-and-pylons-zig | ❌ | ✅ |  | ✅ | ✅ | ❌ | ✅ |  | ✅ |  |  | ✅ |
-| zig | codecontests-576-e-painting-edges-zig | ❌ | ✅ |  | ✅ | ✅ | ❌ | ✅ | ✅ |  |  |  | ✅ |
+| zig | codecontests-576-e-painting-edges-zig | ❌ | ✅ |  | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ |  |  | ✅ |
 
 # Flash
 
