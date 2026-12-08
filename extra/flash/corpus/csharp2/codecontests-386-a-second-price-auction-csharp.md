@@ -3,10 +3,10 @@ family: corpus
 slot: codecontests-386-a-second-price-auction-csharp
 language: csharp2
 corpus_language: csharp
-revision: 1
+revision: 2
 base: 00a22140a7aace5adaac0a7e6653ac7c014b9257
 base_files_sha256: 62ce1afc083aafb9487a2e6ebd91f657f3d0c6dc16e8b5a169b8cd5263ad4953
-cases_sha256: d64db2f074bc4a8e37dd31fba2f1c6eafcf529749ec332c988c9fc61d9abd997
+cases_sha256: bf895e2f6c5445bd581852599c72ee33aa2131b86214fd776cc3c6a6567b510c
 owned: Program.cs
 licence: CC-BY-4.0
 notice: extra/flash/corpus/csharp2/codecontests-386-a-second-price-auction-csharp.base/NOTICE.md

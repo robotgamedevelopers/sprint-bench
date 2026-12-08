@@ -3,10 +3,10 @@ family: corpus
 slot: codecontests-386-a-second-price-auction-odin
 language: odin
 corpus_language: odin
-revision: 1
+revision: 2
 base: 3b63db4193d31a526b306d57f6553e1e9da3ff12
 base_files_sha256: c24f594770a14ca15ab5c181fbf41f782086495566051af6cec1bbeb39693dd0
-cases_sha256: 1d49f9827045e7dbe8c8a775ff6473f84283e5dc04b79f447fc4e1740bbdce8e
+cases_sha256: f361d8e1e56376e9898b84553e0f889fd11e2388e7bd64b51558c83ad29a25d6
 owned: main/main.odin
 licence: CC-BY-4.0
 notice: extra/flash/corpus/odin/codecontests-386-a-second-price-auction-odin.base/NOTICE.md

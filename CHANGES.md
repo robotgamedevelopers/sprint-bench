@@ -15,6 +15,13 @@ Results are identified by panel digest, card, revision and brief SHA-256 (the ca
 after the front matter). `VOID.tsv` is the same void list in machine-readable form.
 
 
+## Six Flash competition and function-card corrections
+
+The C, C#, Odin and Zig editions of Second-Price Auction now use the same two-line input layout in public and private cases. All bid values, answers and ordered cases are preserved. The C, C# and Odin editions advance to revision 2, and Zig advances to revision 3.
+
+The Scala edition of MBPP 118 specifies that splitting on an ASCII space preserves empty fields, including trailing ones. The Kotlin edition of MBPP 616 specifies floor-division remainders for signed operands. Both move to revision 2 and include a public example that distinguishes the intended behavior.
+
+
 ## Lower-tier input, fixture and comparator repairs
 
 Revision 2 corrects 53 Flash, 31 Pro and 13 Heavy editions. It repairs starter input in 75 editions, including two whose private inputs also needed repair. Other changes align the written operations and input layouts with the task, enforce the declared domain and result type in function cards, and disclose and align Raging Thunder's public and private run budgets. The three HumanEval 115 editions keep the same solver-facing bytes and may replay attributable prior submissions.

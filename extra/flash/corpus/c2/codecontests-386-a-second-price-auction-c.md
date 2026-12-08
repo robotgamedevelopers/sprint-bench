@@ -3,10 +3,10 @@ family: corpus
 slot: codecontests-386-a-second-price-auction-c
 language: c2
 corpus_language: c
-revision: 1
+revision: 2
 base: 69d37b73f2d1090f9caed5a2fb7ab077877e9748
 base_files_sha256: d449d6bc92f167333c0df2f114d6acb98383f0b13cfe4be9233f087173fd09b4
-cases_sha256: 8e54f06110cd007c71fd93c92b6c68d707bd7ac5745f4f3c74870243de9d8cb5
+cases_sha256: db02d8be64f2bbf247b25c3de9adc5e2aa70c8d2e457e9839427975399566147
 owned: main.c
 licence: CC-BY-4.0
 notice: extra/flash/corpus/c2/codecontests-386-a-second-price-auction-c.base/NOTICE.md

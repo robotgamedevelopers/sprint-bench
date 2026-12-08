@@ -3,9 +3,9 @@ family: corpus
 slot: mbpp-616-kotlin
 language: kotlin
 corpus_language: kotlin
-revision: 1
-base: 185f58c106d7043ba02ee0658c22b0a46e4005e1
-base_files_sha256: b5e36384115128ad1aad79e22ecd92aaef67dc763483a69812285020a8f45a0e
+revision: 2
+base: 5533a5e2e60b4d108200dfa0f087a6b27ad771b6
+base_files_sha256: a7b5e01212660aa475df2ca862f0e20d5d782877b76881395c526ad2fa34ad7d
 cases_sha256: 55f2737f13d64c3cb8f04c2bc52ad271de77e87137fe21bc4a3e78a30029d61f
 owned: Solution.kt
 licence: Apache-2.0 AND CC-BY-4.0
@@ -23,6 +23,8 @@ TAGS: lang=kotlin source=mbpp/616 kind=spec-impl
 ## The task
 
 Write a function which takes two tuples of the same length and performs the element wise modulo.
+
+For each pair of integers `a` and `b`, return `a − b × floor(a / b)`. Every divisor is nonzero. A nonzero result has the same sign as the divisor. For example, `[-2, 2]` and `[5, -5]` yield `[3, -3]`.
 
 ## Interface
 

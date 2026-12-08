@@ -3,9 +3,9 @@ family: corpus
 slot: mbpp-118-scala
 language: scala
 corpus_language: scala
-revision: 1
-base: 9a4eef74662114d2a56c8c442fba376179b70247
-base_files_sha256: 2a48f8eb05c7630b47a460e36b49440e14675c919747655f03ea01767464c0b9
+revision: 2
+base: 14c0253347db746715f812254d3c5c10ab1116f5
+base_files_sha256: 5102c404c6de799739bcfdff851692e4834dd4d1c03d9ed75c30148a72de5aab
 cases_sha256: 73926c0d34f0af3e8046317aada6fd6c22272c5c9ae0e98b5636ac9d0f1a796a
 owned: Solution.scala
 licence: Apache-2.0 AND CC-BY-4.0
@@ -23,6 +23,8 @@ TAGS: lang=scala source=mbpp/118 kind=spec-impl
 ## The task
 
 Write a function to convert a string to a list of strings split on the space character.
+
+Split at every ASCII space (U+0020). Keep every empty field, including leading, adjacent and trailing empty fields. The empty string yields `[""]`. For example, `" a  "` yields `["", "a", "", ""]`.
 
 ## Interface
 
