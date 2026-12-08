@@ -31,7 +31,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | java | codecontests-1030-g-linear-congruential-generator-java | ❌ | ✅ |  | ❌ | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
 | java | codecontests-128-e-birthday-java | ❌ | ✅ |  | ✅ | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
 | lobster | codecontests-1054-h-epic-convolution-lobster | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |  | ✅ | ✅ | ✅ |
-| lobster | codecontests-1142-d-foreigner-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ | ✅ | ✅ |  |  |  | ❌ |  |  |  |  |
+| lobster | codecontests-1142-d-foreigner-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ | ✅ | ✅ |  | ❌ |  | ❌ |  |  |  |  |
 | lobster | codecontests-1238-g-adilbek-and-the-watering-system-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ✅ | ✅ | ✅ |
 | lobster | codecontests-1307-f-cow-and-vacation-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ | ✅ |  |  |  |  | ❌ |  |  |  |  |
 | lobster | codecontests-1392-i-kevin-and-grid-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ❌ | ✅ | ❌ |
@@ -39,14 +39,14 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lobster | codecontests-1453-f-even-harder-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ | ✅ | ✅ |  |  |  | ❌ |  |  |  |  |
 | lobster | codecontests-1470-e-strange-permutation-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ✅ | ✅ | ✅ |
 | lobster | codecontests-1486-e-paired-payment-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ❌ |  | ❌ | ❌ | ✅ |
-| lobster | codecontests-183-c-cyclic-coloring-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ |  |  |  |  |  | ✅ |  |  |  |  |
+| lobster | codecontests-183-c-cyclic-coloring-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ |  |  |  | ✅ |  | ✅ |  |  |  |  |
 | lobster | codecontests-223-e-planar-graph-lobster | ❌ | ✅ |  | ❌ | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
 | lobster | codecontests-29-d-ant-on-the-tree-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ |  |  |  |  |  | ❌ |  |  |  |  |
 | lobster | codecontests-594-e-cutting-the-line-lobster | ❌ | ✅ |  | ❌ | ❌ | ❌ |  |  |  |  |  | ❌ |  |  |  |  |
 | lua | codecontests-1081-h-palindromic-magic-lua | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ |  |  | ✅ | ✅ |
 | moo | codecontests-1056-h-detect-robots-moo | ❌ | ✅ |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  | ✅ |  |  |  |  |
 | odin | codecontests-230-c-shifts-odin | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
-| python | codecontests-167-c-wizards-and-numbers-python | ❌ | ✅ |  | ❌ | ❌ | ✅ |  |  |  |  |  | ✅ |  |  |  |  |
+| python | codecontests-167-c-wizards-and-numbers-python | ❌ | ✅ |  | ❌ | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
 | scala | codecontests-1172-e-nauuo-and-odt-scala | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ |  | ❌ | ✅ | ✅ |
 | scala | codecontests-13-e-holes-scala | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
 | zig | codecontests-1142-d-foreigner-zig | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ❌ |  | ✅ | ✅ | ✅ |
@@ -59,12 +59,12 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | c | codecontests-1103-d-professional-layer-c | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | c | codecontests-1142-d-foreigner-c | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | c | codecontests-1202-f-you-are-given-some-letters-c | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| c | codecontests-1221-g-graph-and-numbers-c | ❌ | ✅ |  |  | ❌ | ✅ | ✅ | ✅ |  |  |  | ✅ |
+| c | codecontests-1221-g-graph-and-numbers-c | ❌ | ✅ |  |  | ❌ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | c | codecontests-1451-a-subtract-or-divide-c | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | c | codecontests-1473-a-replacing-elements-c | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
-| c | codecontests-1486-e-paired-payment-c | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  | ✅ |
+| c | codecontests-1486-e-paired-payment-c | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
 | c | codecontests-865-d-buy-low-sell-high-c | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  | ✅ |  |  | ✅ |
-| c | ex-knapsack-c | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  | ✅ |
+| c | ex-knapsack-c | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
 | c | sprint-math-cyclic-spectrum-identifiability-c | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  |  |  |  | ✅ |
 | c | sprint-original-coupled-lift-c | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  | ✅ |
 | cpp | bapc-2018-hamster-cpp | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
@@ -72,30 +72,30 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | cpp | bapc-2023-lockingdoors-cpp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | cpp | bapc-2025-accidentalarithmetic-cpp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | cpp | codecontests-1043-d-mysterious-crime-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
-| cpp | codecontests-1073-d-berland-fair-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |
+| cpp | codecontests-1073-d-berland-fair-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | cpp | codecontests-1136-d-nastya-is-buying-lunch-cpp | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | cpp | codecontests-1237-d-balanced-playlist-cpp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | cpp | codecontests-1257-d-yet-another-monster-killing-problem-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | cpp | codecontests-1363-e-tree-shuffling-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ | ❌ |  |  | ✅ |
 | cpp | codecontests-1392-a-omkar-and-password-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
 | cpp | codecontests-140-a-new-year-table-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ | ❌ |  |  | ✅ |
-| cpp | codecontests-1473-c-no-more-inversions-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |
-| cpp | codecontests-161-d-distance-in-tree-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |
-| cpp | codecontests-212-e-it-restaurants-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |
-| cpp | codecontests-214-b-hometask-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  | ✅ |
-| csharp | codecontests-1010-e-store-csharp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |
+| cpp | codecontests-1473-c-no-more-inversions-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
+| cpp | codecontests-161-d-distance-in-tree-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ | ❌ |  |  | ✅ |
+| cpp | codecontests-212-e-it-restaurants-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
+| cpp | codecontests-214-b-hometask-cpp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
+| csharp | codecontests-1010-e-store-csharp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | csharp | codecontests-1036-g-sources-and-sinks-csharp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | csharp | codecontests-1054-g-new-road-network-csharp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |
 | csharp | codecontests-1081-h-palindromic-magic-csharp | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
-| csharp | codecontests-1142-d-foreigner-csharp | ❌ | ✅ |  |  | ❌ | ✅ | ✅ | ✅ |  |  |  | ✅ |
+| csharp | codecontests-1142-d-foreigner-csharp | ❌ | ✅ |  |  | ❌ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | csharp | codecontests-1279-f-new-year-and-handle-change-csharp | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-1334-g-substring-search-csharp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |
 | csharp | codecontests-1392-i-kevin-and-grid-csharp | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
 | csharp | codecontests-1455-g-forbidden-value-csharp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-1470-e-strange-permutation-csharp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-1508-f-optimal-encoding-csharp | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ❌ | ✅ |
-| csharp | codecontests-23-b-party-csharp | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  |  |  |  | ✅ |
-| csharp | codecontests-474-d-flowers-csharp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  | ✅ |
+| csharp | codecontests-23-b-party-csharp | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  | ✅ |  |  | ✅ |
+| csharp | codecontests-474-d-flowers-csharp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  | ❌ |  |  | ✅ |
 | csharp | codecontests-743-a-vladik-and-flights-csharp | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  | ❌ |
 | gdscript | codecontests-1019-e-raining-season-gdscript | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
 | gdscript | codecontests-1119-f-niyaz-and-small-degrees-gdscript | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
@@ -103,49 +103,49 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | gdscript | codecontests-1172-e-nauuo-and-odt-gdscript | ❌ |  | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ❌ |  |
 | gdscript | codecontests-1525-a-potion-making-gdscript | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  | ✅ |
 | gdscript | codecontests-1562-a-the-miracle-and-the-sleeper-gdscript | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  | ❌ |  |  | ✅ |
-| gdscript | codecontests-21-c-stripe-2-gdscript | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  |  |  |  | ✅ |
+| gdscript | codecontests-21-c-stripe-2-gdscript | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  | ❌ |  |  | ✅ |
 | gdscript | codecontests-474-d-flowers-gdscript | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | gdscript | codecontests-479-a-expression-gdscript | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | codecontests-714-e-sonya-and-problem-wihtout-a-legend-gdscript | ❌ | ✅ |  |  | ❌ | ❌ | ✅ |  |  |  |  |  |
 | gdscript | codecontests-799-a-carrot-cakes-gdscript | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | gdscript | codecontests-988-f-rain-and-umbrellas-gdscript | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  | ✅ |  |
-| gdscript | sprint-math-one-lie-identification-gdscript | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  | ✅ |
+| gdscript | sprint-math-one-lie-identification-gdscript | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
 | go | codecontests-1149-d-abandoning-roads-go | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | go | codecontests-13-e-holes-go | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
 | go | codecontests-1313-e-concatenation-with-intersection-go | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | go | codecontests-1371-f-raging-thunder-go | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | go | codecontests-1458-d-flip-and-reverse-go | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  | ✅ |
-| go | codecontests-1572-c-paint-go | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  |  |  |  | ✅ |
-| go | codecontests-1580-d-subsequence-go | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  | ✅ |
+| go | codecontests-1572-c-paint-go | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  | ✅ |  |  | ✅ |
+| go | codecontests-1580-d-subsequence-go | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
 | go | codecontests-578-d-lcs-again-go | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  |  |  |  | ✅ |
-| go | codecontests-675-c-money-transfers-go | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  | ✅ |
-| go | codecontests-988-f-rain-and-umbrellas-go | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  |  |  |  | ✅ |
+| go | codecontests-675-c-money-transfers-go | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
+| go | codecontests-988-f-rain-and-umbrellas-go | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  | ✅ |  |  | ✅ |
 | go | sprint-math-matching-barrier-go | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  |  |  |  | ✅ |
-| go | stella-bottleneck-shipment-go | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  | ✅ |
+| go | stella-bottleneck-shipment-go | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
 | goose | codecontests-1129-d-isolation-goose | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | goose | codecontests-1137-e-train-car-selection-goose | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | goose | codecontests-1197-f-coloring-game-goose | ❌ |  | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| goose | codecontests-1451-a-subtract-or-divide-goose | ❌ | ✅ |  |  | ✅ | ❌ | ✅ |  |  |  |  | ✅ |
+| goose | codecontests-1451-a-subtract-or-divide-goose | ❌ | ✅ |  |  | ✅ | ❌ | ✅ |  | ❌ |  |  | ✅ |
 | goose | codecontests-1515-g-phoenix-and-odometers-goose | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | goose | codecontests-1562-a-the-miracle-and-the-sleeper-goose | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| goose | codecontests-230-c-shifts-goose | ❌ | ✅ |  |  | ✅ | ❌ | ✅ |  |  |  |  | ✅ |
-| goose | codecontests-448-d-multiplication-table-goose | ❌ | ✅ |  |  | ✅ | ❌ | ✅ |  |  |  |  | ✅ |
+| goose | codecontests-230-c-shifts-goose | ❌ | ✅ |  |  | ✅ | ❌ | ✅ |  | ✅ |  |  | ✅ |
+| goose | codecontests-448-d-multiplication-table-goose | ❌ | ✅ |  |  | ✅ | ❌ | ✅ |  | ✅ |  |  | ✅ |
 | goose | codecontests-617-a-elephant-goose | ❌ | ✅ |  | ✅ | ✅ | ❌ | ✅ |  |  |  |  | ✅ |
-| goose | humaneval-108-goose | ❌ | ✅ |  |  | ✅ | ❌ | ✅ |  |  |  |  | ✅ |
-| goose | humaneval-134-goose | ❌ | ✅ |  |  | ✅ | ❌ | ✅ |  |  |  |  | ✅ |
-| goose | humaneval-157-goose | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  | ✅ |
+| goose | humaneval-108-goose | ❌ | ✅ |  |  | ✅ | ❌ | ✅ |  | ✅ |  |  | ✅ |
+| goose | humaneval-134-goose | ❌ | ✅ |  |  | ✅ | ❌ | ✅ |  | ✅ |  |  | ✅ |
+| goose | humaneval-157-goose | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
 | goose | mbpp-572-goose | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| goose | mbpp-99-goose | ❌ | ✅ |  |  | ✅ | ❌ | ✅ |  |  |  |  | ✅ |
-| java | codecontests-1165-e-two-arrays-and-sum-of-functions-java | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |
-| java | codecontests-1234-e-special-permutations-java | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |
-| java | codecontests-1462-e1-close-tuples-easy-version-java | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |
-| java | codecontests-1512-f-education-java | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |
-| java | codecontests-1550-c-manhattan-subarrays-java | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |
-| java | codecontests-1619-d-new-year-s-problem-java | ❌ | ✅ |  |  | ❌ | ✅ | ✅ | ✅ |  |  |  | ✅ |
+| goose | mbpp-99-goose | ❌ | ✅ |  |  | ✅ | ❌ | ✅ |  | ✅ |  |  | ✅ |
+| java | codecontests-1165-e-two-arrays-and-sum-of-functions-java | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
+| java | codecontests-1234-e-special-permutations-java | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ | ❌ |  |  | ✅ |
+| java | codecontests-1462-e1-close-tuples-easy-version-java | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
+| java | codecontests-1512-f-education-java | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
+| java | codecontests-1550-c-manhattan-subarrays-java | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
+| java | codecontests-1619-d-new-year-s-problem-java | ❌ | ✅ |  |  | ❌ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | java | codecontests-199-b-special-olympics-java | ❌ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | java | codecontests-216-b-forming-teams-java | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| java | codecontests-22-b-bargaining-table-java | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  | ✅ |
-| java | codecontests-282-c-xor-and-or-java | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  | ❌ |
+| java | codecontests-22-b-bargaining-table-java | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  | ✅ |  |  | ✅ |
+| java | codecontests-282-c-xor-and-or-java | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ❌ |
 | java | codecontests-305-c-ivan-and-powers-of-two-java | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  | ✅ |
 | java | codecontests-358-d-dima-and-hares-java | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | java | codecontests-382-b-number-busters-java | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
