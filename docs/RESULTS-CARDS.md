@@ -167,7 +167,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | js | codecontests-865-d-buy-low-sell-high-js | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | js | codenet-p00357-js | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | codecontests-1036-g-sources-and-sinks-kotlin | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | codecontests-1210-g-mateusz-and-escape-room-kotlin | ❌ | ✅ |  | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
+| kotlin | codecontests-1210-g-mateusz-and-escape-room-kotlin | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | kotlin | codecontests-1238-g-adilbek-and-the-watering-system-kotlin | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | codecontests-1307-f-cow-and-vacation-kotlin | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ✅ |
 | kotlin | codecontests-1353-f-decreasing-heights-kotlin | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -197,7 +197,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lua | codecontests-1056-h-detect-robots-lua | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ✅ |
 | lua | codecontests-1119-f-niyaz-and-small-degrees-lua | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lua | codecontests-1137-e-train-car-selection-lua | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| lua | codecontests-1326-f2-wise-men-hard-version-lua | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  |  | ✅ |
+| lua | codecontests-1326-f2-wise-men-hard-version-lua | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | lua | codecontests-1366-g-construct-the-string-lua | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lua | codecontests-1370-e-binary-subsequence-rotation-lua | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | lua | codecontests-1455-f-string-and-operations-lua | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
@@ -206,7 +206,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lua | codecontests-1525-b-permutation-sort-lua | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | lua | codecontests-1566-g-four-vertices-lua | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ✅ |
 | lua | codecontests-230-c-shifts-lua | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ❌ | ✅ |
-| moo | codecontests-1023-g-pisces-moo | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ |  |  |  | ❌ |
+| moo | codecontests-1023-g-pisces-moo | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ |  |  | ❌ | ❌ |
 | moo | codecontests-1037-g-a-game-on-strings-moo | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ |  |
 | moo | codecontests-1081-h-palindromic-magic-moo | ❌ |  | ❌ |  | ❌ | ❌ | ✅ | ✅ | ✅ |  | ❌ |  |
 | moo | codecontests-1108-f-mst-unification-moo | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
@@ -221,7 +221,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | moo | codecontests-478-c-table-decorations-moo | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | moo | codecontests-50-b-choosing-symbol-pairs-moo | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | moo | codecontests-789-a-anastasia-and-pebbles-moo | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| moo | codecontests-911-c-three-garlands-moo | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |  | ✅ |
+| moo | codecontests-911-c-three-garlands-moo | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1054-h-epic-convolution-odin | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  |  | ✅ |
 | odin | codecontests-1056-h-detect-robots-odin | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1221-g-graph-and-numbers-odin | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
