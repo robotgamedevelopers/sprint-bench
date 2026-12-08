@@ -3,7 +3,7 @@ tier: beyond
 time_limit: none
 ---
 
-# Four player club fight
+# Club of war
 
 You have a multiplayer game with 4 players. Each player can swing and hit each other with a giant club. When the client hits, it impacts for 100ms in hit pause on the other player, before launching them across the room.
 
