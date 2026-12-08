@@ -29,7 +29,7 @@ No Frontier cards have been selected yet.
 | lobster | codecontests-1392-i-kevin-and-grid-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ❌ |  | ❌ | ✅ | ❌ |
 | lobster | codecontests-1470-e-strange-permutation-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ✅ | ✅ | ✅ |
 | lobster | codecontests-1486-e-paired-payment-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ❌ |  | ❌ | ❌ | ✅ |
-| lobster | codecontests-1508-f-optimal-encoding-lobster | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ |  | ❌ |  | ✅ | ❌ | ✅ |
+| lobster | codecontests-1508-f-optimal-encoding-lobster | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ |  | ❌ |  | ✅ |  | ✅ |
 | lobster | codecontests-865-d-buy-low-sell-high-lobster | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ |  | ❌ |  | ✅ | ❌ | ✅ |
 | lua | codecontests-1081-h-palindromic-magic-lua | ❌ | ✅ | ✅ | ❌ |  |  | ✅ | ✅ | ❌ |  |  | ✅ |  |  | ✅ | ✅ |
 | moo | codecontests-1515-g-phoenix-and-odometers-moo | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ |  |  | ❌ |  | ❌ | ❌ | ❌ |
@@ -127,7 +127,7 @@ No Frontier cards have been selected yet.
 | scala | codecontests-1210-g-mateusz-and-escape-room-scala | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
 | scala | codecontests-1334-g-substring-search-scala | ❌ |  | ✅ |  | ✅ |  |  | ✅ | ✅ |  | ✅ | ✅ |
 | scala | codecontests-1455-f-string-and-operations-scala | ❌ | ✅ | ✅ | ✅ | ❌ |  |  | ✅ |  |  | ✅ |  |
-| scala | codecontests-1491-h-yuezheng-ling-and-dynamic-tree-scala | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  |  | ✅ | ✅ |
+| scala | codecontests-1491-h-yuezheng-ling-and-dynamic-tree-scala | ❌ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |  |  | ✅ | ✅ |
 | scala | codecontests-1513-e-cost-equilibrium-scala | ❌ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |  | ✅ |  |
 | scala | codecontests-578-d-lcs-again-scala | ❌ | ✅ | ✅ | ✅ | ❌ |  |  | ✅ | ✅ | ✅ | ✅ | ✅ |
 | starlark | codecontests-1096-f-inversion-expectation-starlark | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -138,7 +138,7 @@ No Frontier cards have been selected yet.
 | starlark | codecontests-813-d-two-melodies-starlark | ❌ | ✅ |  | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1237-e-balanced-binary-search-trees-zig | ❌ |  | ✅ |  | ❌ |  |  | ✅ | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1425-c-captain-of-knights-zig | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
-| zig | codecontests-1433-g-reducing-delivery-cost-zig | ❌ | ✅ | ✅ | ✅ | ❌ |  |  | ✅ | ✅ |  | ✅ |  |
+| zig | codecontests-1433-g-reducing-delivery-cost-zig | ❌ | ✅ | ✅ |  | ❌ |  |  | ✅ | ✅ |  | ✅ |  |
 | zig | codecontests-1525-e-assimilation-iv-zig | ❌ | ✅ | ✅ | ✅ | ❌ |  |  | ✅ |  |  | ✅ | ✅ |
 | zig | codecontests-191-d-metro-scheme-zig | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
 | zig | codecontests-407-d-largest-submatrix-3-zig | ❌ | ✅ | ✅ | ✅ | ❌ |  |  | ✅ | ✅ | ✅ | ✅ | ✅ |

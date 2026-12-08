@@ -33,7 +33,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Sol 6.2 | 2 | 0 | 98 |
 | Haiku 5.5 | 67 | 0 | 33 |
 | inky | 0 | 100 | 0 |
-| Sonnet 5.5 | 83 | 1 | 16 |
+| Sonnet 5.5 | 81 | 1 | 18 |
 
 ## Heavy
 
@@ -54,7 +54,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Fable 5.2 | 17 | 3 | 0 |
 | Muse Wonder | 0 | 0 | 20 |
 | Opus 5.5 | 13 | 7 | 0 |
-| Sonnet 5.5 | 14 | 6 | 0 |
+| Sonnet 5.5 | 14 | 5 | 1 |
 
 ## Frontier
 
