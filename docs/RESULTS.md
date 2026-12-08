@@ -15,7 +15,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Luna 6.0 | 842 | 158 | 0 |
 | DeepSeek v4.1 Flash | 788 | 0 | 212 |
 | Hydrogen | 767 | 0 | 233 |
-| Terra 6.1 | 422 | 46 | 532 |
+| Terra 6.1 | 459 | 46 | 495 |
 | Muse Spark 1.3 | 84 | 2 | 914 |
 
 ## Pro

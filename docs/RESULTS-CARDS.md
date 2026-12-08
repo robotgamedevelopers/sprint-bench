@@ -325,10 +325,10 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | c | codecontests-158-a-next-round-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | c | codecontests-1581-b-diameter-of-graph-c | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | c | codecontests-194-a-exams-c | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| c | codecontests-23-b-party-c | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
-| c | codecontests-263-a-beautiful-matrix-c | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
-| c | codecontests-386-a-second-price-auction-c | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ |  |
-| c | codecontests-401-a-vanya-and-cards-c | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ |  |
+| c | codecontests-23-b-party-c | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
+| c | codecontests-263-a-beautiful-matrix-c | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| c | codecontests-386-a-second-price-auction-c | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
+| c | codecontests-401-a-vanya-and-cards-c | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | c | codecontests-402-a-nuts-c | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
 | c | codecontests-443-a-anton-and-letters-c | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | c | codecontests-478-c-table-decorations-c | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
@@ -337,52 +337,52 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | c | codecontests-686-a-free-ice-cream-c | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | c | codecontests-735-a-ostap-and-grasshopper-c | ✅ |  | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
 | c | codecontests-876-a-trip-for-meal-c | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
-| c | codecontests-879-a-borya-s-diagnosis-c | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
-| c | codenet-p00018-c | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ |  |
-| c | codenet-p00357-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| c | codenet-p00378-c | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ |  |
-| c | codenet-p00387-c | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ |  |
-| c | codenet-p00590-c | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ |  |
-| c | codenet-p00591-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| c | codenet-p00603-c | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
+| c | codecontests-879-a-borya-s-diagnosis-c | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| c | codenet-p00018-c | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
+| c | codenet-p00357-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| c | codenet-p00378-c | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
+| c | codenet-p00387-c | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
+| c | codenet-p00590-c | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ |
+| c | codenet-p00591-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| c | codenet-p00603-c | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
 | c | codenet-p00637-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| c | codenet-p00740-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| c | codenet-p00753-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| c | codenet-p00754-c | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| c | codenet-p00740-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| c | codenet-p00753-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| c | codenet-p00754-c | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
 | c | codenet-p00836-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| c | codenet-p01093-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| c | codenet-p01094-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| c | codenet-p01101-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| c | codenet-p01093-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| c | codenet-p01094-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| c | codenet-p01101-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | c | codenet-p01109-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| c | codenet-p01880-c | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ |  |
-| c | codenet-p02004-c | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
-| c | codenet-p02260-c | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| c | codenet-p01880-c | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
+| c | codenet-p02004-c | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
+| c | codenet-p02260-c | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
 | c | ex-baffling-birthdays-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| c | ex-binary-search-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| c | ex-binary-search-tree-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| c | ex-custom-set-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| c | ex-binary-search-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| c | ex-binary-search-tree-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| c | ex-custom-set-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | c | ex-parallel-letter-frequency-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| c | ex-queen-attack-c | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
-| c | humaneval-108-c | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
-| c | humaneval-115-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| c | ex-queen-attack-c | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
+| c | humaneval-108-c | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
+| c | humaneval-115-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | c | mbpp-103-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| c | mbpp-292-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| c | mbpp-293-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| c | mbpp-92-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| c | mbpp-292-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| c | mbpp-293-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| c | mbpp-92-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | cpp | bapc-2019-g-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| cpp | bapc-2021-lopsidedlineup-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| cpp | codecontests-1003-d-coins-and-queries-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  |
-| cpp | codecontests-1011-a-stages-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| cpp | bapc-2021-lopsidedlineup-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| cpp | codecontests-1003-d-coins-and-queries-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
+| cpp | codecontests-1011-a-stages-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | cpp | codecontests-1016-a-death-note-cpp | ✅ | ✅ | ✅ | ✅ |  | ❌ | ✅ | ✅ |  |
-| cpp | codecontests-1023-a-single-wildcard-pattern-matching-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ |  |
+| cpp | codecontests-1023-a-single-wildcard-pattern-matching-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | cpp | codecontests-1037-b-reach-median-cpp | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
-| cpp | codecontests-1047-b-cover-points-cpp | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| cpp | codecontests-1047-b-cover-points-cpp | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
 | cpp | codecontests-1054-a-elevator-or-stairs-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| cpp | codecontests-1057-b-ddos-cpp | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| cpp | codecontests-1057-b-ddos-cpp | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
 | cpp | codecontests-1101-e-polycarp-s-new-job-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | cpp | codecontests-1107-b-digital-root-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | cpp | codecontests-1118-b-tanya-and-candies-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| cpp | codecontests-1131-a-sea-battle-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ |  |
+| cpp | codecontests-1131-a-sea-battle-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | cpp | codecontests-1165-e-two-arrays-and-sum-of-functions-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ |  |
 | cpp | codecontests-1216-d-swords-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | cpp | codecontests-1216-e1-numerical-sequence-easy-version-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
