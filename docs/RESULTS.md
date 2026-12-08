@@ -13,8 +13,8 @@ Sol’s documented replacement attempts are identified by card in the [scoring r
 | inky | 1000 | 0 | 0 |
 | Sonnet 5.5 | 997 | 3 | 0 |
 | Haiku 5.5 | 996 | 4 | 0 |
+| DeepSeek v4.1 Flash | 918 | 1 | 81 |
 | Terra 6.1 | 899 | 101 | 0 |
-| DeepSeek v4.1 Flash | 884 | 1 | 115 |
 | Grok | 877 | 80 | 43 |
 | Luna 6.0 | 842 | 158 | 0 |
 | Hydrogen | 767 | 0 | 233 |

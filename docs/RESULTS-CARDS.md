@@ -858,9 +858,9 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | kotlin | mbpp-622-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | mbpp-623-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | kotlin | mbpp-644-kotlin | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-71-kotlin | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-732-kotlin | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
-| kotlin | mbpp-782-kotlin | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-71-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-732-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
+| kotlin | mbpp-782-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | kotlin | mbpp-787-kotlin | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | mbpp-788-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
 | kotlin | mbpp-90-kotlin | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -1000,30 +1000,30 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | odin | codecontests-1114-a-got-any-grapes-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1131-a-sea-battle-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1167-a-telephone-number-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
-| odin | codecontests-1236-a-stones-odin | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| odin | codecontests-1236-a-stones-odin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1271-a-suits-odin | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
-| odin | codecontests-1300-a-non-zero-odin | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ❌ |
+| odin | codecontests-1300-a-non-zero-odin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ❌ |
 | odin | codecontests-1366-a-shovels-and-swords-odin | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
-| odin | codecontests-1475-a-odd-divisor-odin | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
-| odin | codecontests-158-a-next-round-odin | ✅ |  | ✅ | ❌ |  |  |  | ✅ | ✅ |
-| odin | codecontests-1604-a-era-odin | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| odin | codecontests-1475-a-odd-divisor-odin | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
+| odin | codecontests-158-a-next-round-odin | ✅ | ✅ | ✅ | ❌ |  |  |  | ✅ | ✅ |
+| odin | codecontests-1604-a-era-odin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1619-b-squares-and-cubes-odin | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
 | odin | codecontests-168-a-wizards-and-demonstration-odin | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |  | ✅ | ✅ |
-| odin | codecontests-381-a-sereja-and-dima-odin | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
-| odin | codecontests-386-a-second-price-auction-odin | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
+| odin | codecontests-381-a-sereja-and-dima-odin | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
+| odin | codecontests-386-a-second-price-auction-odin | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
 | odin | codecontests-4-a-watermelon-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
 | odin | codecontests-448-d-multiplication-table-odin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | odin | codecontests-465-a-inc-arg-odin | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
 | odin | codecontests-476-a-dreamoon-and-stairs-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-479-a-expression-odin | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-50-a-domino-piling-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| odin | codecontests-50-b-choosing-symbol-pairs-odin | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
-| odin | codecontests-520-a-pangram-odin | ✅ |  | ✅ | ❌ |  |  |  | ✅ | ✅ |
+| odin | codecontests-50-b-choosing-symbol-pairs-odin | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
+| odin | codecontests-520-a-pangram-odin | ✅ | ✅ | ✅ | ❌ |  |  |  | ✅ | ✅ |
 | odin | codecontests-610-a-pasha-and-stick-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-617-a-elephant-odin | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
-| odin | codecontests-735-a-ostap-and-grasshopper-odin | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
-| odin | codecontests-888-b-buggy-robot-odin | ✅ |  | ✅ | ❌ |  | ✅ | ✅ | ✅ | ✅ |
-| odin | codecontests-92-a-chips-odin | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
+| odin | codecontests-735-a-ostap-and-grasshopper-odin | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
+| odin | codecontests-888-b-buggy-robot-odin | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ | ✅ | ✅ |
+| odin | codecontests-92-a-chips-odin | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
 | odin | codecontests-931-a-friends-meeting-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | odin | codecontests-990-a-commentary-boxes-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
@@ -1051,7 +1051,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | python | ex-knapsack-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | ex-ledger-python | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
 | python | ex-rectangles-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| python | humaneval-101-python | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
+| python | humaneval-101-python | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
 | python | humaneval-120-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | humaneval-126 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | humaneval-128-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -1083,15 +1083,15 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | python | mbpp-477-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | mbpp-557-python | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | python | mbpp-586-python | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| python | mbpp-606 | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| python | mbpp-606 | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | python | mbpp-614-python | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | python | mbpp-616-python | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | python | mbpp-623-python | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| python | mbpp-630-python | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| python | mbpp-630-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | python | mbpp-644-python | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
 | python | mbpp-732-python | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| python | mbpp-753-python | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| python | mbpp-759-python | ✅ |  | ✅ | ✅ |  | ❌ | ✅ | ✅ | ✅ |
+| python | mbpp-753-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| python | mbpp-759-python | ✅ | ✅ | ✅ | ✅ |  | ❌ | ✅ | ✅ | ✅ |
 | python | mbpp-769-python | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | python | mbpp-770-python | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | mbpp-788-python | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -1117,9 +1117,9 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | rust | codecontests-401-a-vanya-and-cards-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codecontests-443-a-anton-and-letters-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codecontests-476-a-dreamoon-and-stairs-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| rust | codecontests-479-a-expression-rust | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| rust | codecontests-479-a-expression-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | rust | codecontests-50-a-domino-piling-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| rust | codecontests-617-a-elephant-rust | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| rust | codecontests-617-a-elephant-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | rust | codecontests-677-a-vanya-and-fence-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codenet-p00357-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codenet-p00378-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -1136,25 +1136,25 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | rust | ex-basics-monitor-rush-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | ex-hamming-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | ex-majority-element-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| rust | humaneval-131-rust | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| rust | humaneval-131-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | rust | humaneval-140-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | humaneval-155-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| rust | humaneval-157-rust | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
+| rust | humaneval-157-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
 | rust | humaneval-158-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | humaneval-159-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | humaneval-35-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
-| rust | humaneval-43-rust | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| rust | humaneval-52-rust | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| rust | humaneval-82-rust | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| rust | mbpp-139-rust | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| rust | mbpp-414-rust | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| rust | mbpp-420-rust | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
-| rust | mbpp-458-rust | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| rust | humaneval-43-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| rust | humaneval-52-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| rust | humaneval-82-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| rust | mbpp-139-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| rust | mbpp-414-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| rust | mbpp-420-rust | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
+| rust | mbpp-458-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | rust | mbpp-614-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| rust | mbpp-644-rust | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
-| rust | mbpp-71-rust | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
+| rust | mbpp-644-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
+| rust | mbpp-71-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
 | rust | mbpp-770-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| rust | mbpp-782-rust | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
+| rust | mbpp-782-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
 | rust | mbpp-99-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | codecontests-1131-a-sea-battle-scala | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
 | scala | codecontests-1263-e-editor-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
