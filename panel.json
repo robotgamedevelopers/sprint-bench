@@ -1,7 +1,7 @@
 {
- "panel": "sprint-bench-panel-frontier-from-heavy-20261208",
- "digest": "80f1eadd96c109a9b1611fa32a52b724a58e4c53a2b183638370ea669bd3df4c",
- "version": "frontier-from-heavy-20261208",
+ "panel": "sprint-bench-panel-reserve-admissions-20261208",
+ "digest": "5438e31dc4034dab5ef758760cb9fe1ec98e0fadca7f6375f748f7f9c0a13adb",
+ "version": "reserve-admissions-20261208",
  "scoring_sha256": "39f56c4afafdfc58649caa74761d39d031665c51819b2703cd2cdbaebf6ec956",
  "cards": [
   {
@@ -505,7 +505,7 @@
    "base_files_sha256": "0ead0a9aac613d849188bdd8503daa2661b9987f975bbf42f52c966d310e7416",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/c2/codecontests-1238-g-adilbek-and-the-watering-system-c",
@@ -765,7 +765,7 @@
    "base_files_sha256": "45b706f2f6c81ea0a010e6c7bfe20c022e368c7e2b3cd7de673748279b4faa8b",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/c2/codecontests-1475-a-odd-divisor-c",
@@ -791,7 +791,7 @@
    "base_files_sha256": "3621e299c518c4943c235530890f192186b7a85286109e93267f4aa852e08d95",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/c2/codecontests-1490-a-dense-array-c",
@@ -1194,7 +1194,7 @@
    "base_files_sha256": "23bd35f70df94ec05b1ebfd9c2907ea799c58929f127bead4b80d11c5f5f460f",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/c2/codecontests-876-a-trip-for-meal-c",
@@ -1584,7 +1584,7 @@
    "base_files_sha256": "4e4818072ca6a33253072dc46809d1152661f8e44369faf01b1e2ca91c86b0d6",
    "owned": "knapsack.c",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/c2/ex-parallel-letter-frequency-c",
@@ -1779,7 +1779,7 @@
    "base_files_sha256": "62ff780682a203ca89eea7ce317db743eb18ab77ab2556a5479b6a216bcbb4ae",
    "owned": "cyclic_spectrum_identifiability.c",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/c2/sprint-math-matching-barrier-c",
@@ -1818,7 +1818,7 @@
    "base_files_sha256": "47a8c13a659fcd62203622994e6fb82508091e8412a7b3341faca9da3f7c3998",
    "owned": "main.c",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/c2/sprint-original-orientation-prefix-c",
@@ -2013,7 +2013,7 @@
    "base_files_sha256": "4534bb1f180ba313a58c41b69ea473b9f990e628f3a0f60f5176047c5ddfb449",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/cpp2/codecontests-1047-b-cover-points-cpp",
@@ -2091,7 +2091,7 @@
    "base_files_sha256": "d8f2f35840274fa1c87a67855ac4e2ff3553244a8df68f228623cd574df0f21a",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/cpp2/codecontests-1095-f-make-it-connected-cpp",
@@ -2286,7 +2286,7 @@
    "base_files_sha256": "4155b8e2dc681a3190da698c535a404665e548f621a350696481236d5561481f",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/cpp2/codecontests-1260-d-a-game-with-traps-cpp",
@@ -2403,7 +2403,7 @@
    "base_files_sha256": "f4f87fd7fe2612261310d39ac7b777ff6e1288efc9fc29bce2214ecc4ad0504c",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/cpp2/codecontests-1379-f2-chess-strikes-back-hard-version-cpp",
@@ -2429,7 +2429,7 @@
    "base_files_sha256": "8d527c94fe2c6e0ee074b7e5eb63e658f8f79bfa3b862c637c5cb3ee0f8d134a",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/cpp2/codecontests-14-e-camels-cpp",
@@ -2455,7 +2455,7 @@
    "base_files_sha256": "eb1ae291f33a47b7102f40addb73c26862863cc420f03bebc75a99b418264514",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/cpp2/codecontests-1400-d-zigzags-cpp",
@@ -2572,7 +2572,7 @@
    "base_files_sha256": "0b6b9c3b2e42b018f7b30d35e5b698876413e3d84ca30a5d7fcae32c3ffb0cc1",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/cpp2/codecontests-1475-a-odd-divisor-cpp",
@@ -2754,7 +2754,7 @@
    "base_files_sha256": "71d282ecabb65b3cd0f9489b6438b3b58ef451e5a61cd7d479e026bf5e4548af",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/cpp2/codecontests-1613-e-crazy-robot-cpp",
@@ -2819,7 +2819,7 @@
    "base_files_sha256": "87903c0149733ef948b6f85608679ae15caadc79415e08b63766c62a10120978",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/cpp2/codecontests-214-b-hometask-cpp",
@@ -2832,7 +2832,7 @@
    "base_files_sha256": "4327bec0ee43aa435fd21e14873a8dd51a9ccf66ec9940b8e57ac7c0feea0c01",
    "owned": "main.cpp",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/cpp2/codecontests-216-b-forming-teams-cpp",
@@ -3417,7 +3417,7 @@
    "base_files_sha256": "c64c7eaa8b81fa3c5dafe2a46c1dceb203876f58626cdc7f9a2a442bbe3e6c02",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/csharp2/codecontests-1019-e-raining-season-csharp",
@@ -3508,7 +3508,7 @@
    "base_files_sha256": "c1d7749ec237fbc688177791fbfed2241ce2711a95deac3d6b8c444a0fa379cb",
    "owned": "Solution.cs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/csharp2/codecontests-1054-h-epic-convolution-csharp",
@@ -3547,7 +3547,7 @@
    "base_files_sha256": "3e9fb379dd8a39826df4f1a975c2367ea5573aa9953d0e334b30ee4a4bb98cae",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/csharp2/codecontests-1091-a-new-year-and-the-christmas-ornament-csharp",
@@ -3651,7 +3651,7 @@
    "base_files_sha256": "d939cb26d2a0803831c4fb6dd0663f121f467b3ce4aec179412114321029df56",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/csharp2/codecontests-1149-b-three-religions-csharp",
@@ -3898,7 +3898,7 @@
    "base_files_sha256": "2c8395cabbd8e42acf902fcfca5432a9c3594e29a2acbbf06ff87f921ef0ce8e",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/csharp2/codecontests-1335-a-candies-and-two-sisters-csharp",
@@ -4041,7 +4041,7 @@
    "base_files_sha256": "885670c848df4cf5cda853eb048e892a9db3a07de4d5f51514b6f7e6e07d4cc5",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/csharp2/codecontests-1395-a-boboniu-likes-to-color-balls-csharp",
@@ -4379,7 +4379,7 @@
    "base_files_sha256": "9ca55506ceda93538a55084b4c980fa8e6df7966d94225220b688a71b14d699d",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/csharp2/codecontests-230-c-shifts-csharp",
@@ -4496,7 +4496,7 @@
    "base_files_sha256": "9e1650f44c820f5d292200f43107c84f88a40dec3987a143e22c4b6d93de9eb6",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/csharp2/codecontests-476-a-dreamoon-and-stairs-csharp",
@@ -4613,7 +4613,7 @@
    "base_files_sha256": "6da695565a4a802644e92c49389918a81b6c0cb4feb7e92d9bdc567422861e95",
    "owned": "Program.cs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/csharp2/codecontests-789-a-anastasia-and-pebbles-csharp",
@@ -5068,7 +5068,7 @@
    "base_files_sha256": "70d59f60fea8e1538fb37f0292379ef35468fdb0d4ada54274ce0c19e2bedf0c",
    "owned": "main.gd",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/gdscript/codecontests-1023-g-pisces-gdscript",
@@ -5224,7 +5224,7 @@
    "base_files_sha256": "d61ee3522f965182b672ebcdbdc4421fdff316a77e5067327214d13abac369e8",
    "owned": "main.gd",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/gdscript/codecontests-1129-d-isolation-gdscript",
@@ -5250,7 +5250,7 @@
    "base_files_sha256": "40df3908a775e88cef211f107473c570d28c014690f45ddeeb4ad8e1246abc05",
    "owned": "main.gd",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/gdscript/codecontests-1137-e-train-car-selection-gdscript",
@@ -5536,7 +5536,7 @@
    "base_files_sha256": "48080f604e2d056bc0355414154c692a0f4697be030943f6531a4e1b3d500dd2",
    "owned": "main.gd",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/gdscript/codecontests-1562-a-the-miracle-and-the-sleeper-gdscript",
@@ -5549,7 +5549,7 @@
    "base_files_sha256": "0c8ffdea2d7b963e82b523422863462e7d63107e7f0a74e23b134bbc80665867",
    "owned": "main.gd",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/gdscript/codecontests-1572-c-paint-gdscript",
@@ -5588,7 +5588,7 @@
    "base_files_sha256": "e0e2e5026ad90a0772dbb77070afaa91bd62d4e2d3325d1816f907854d875c81",
    "owned": "main.gd",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/gdscript/codecontests-230-c-shifts-gdscript",
@@ -5731,7 +5731,7 @@
    "base_files_sha256": "41e135e09a135b912c1d6043d4266e00ce51b0adb7abb3e0e2274ca4ba7bbd11",
    "owned": "main.gd",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/gdscript/codecontests-799-a-carrot-cakes-gdscript",
@@ -6511,7 +6511,7 @@
    "base_files_sha256": "b09173fbe262180cb094f54b60a070070998244e39a1cfc66dd80b8340946ac6",
    "owned": "solution.gd",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/gdscript/sprint-original-coupled-lift-gdscript",
@@ -6667,7 +6667,7 @@
    "base_files_sha256": "d54a64c803e002b048d8bda794ee060893bbdd93c422767ea87da4ee5f585460",
    "owned": "main.go",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/go2/codecontests-1313-e-concatenation-with-intersection-go",
@@ -6771,7 +6771,7 @@
    "base_files_sha256": "f93b0bc73e245345dbe14d7997f6af986c9363f638f3cde27ae5c274f9c6a56e",
    "owned": "main.go",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/go2/codecontests-1459-b-move-and-turn-go",
@@ -6823,7 +6823,7 @@
    "base_files_sha256": "b2face60d0beabb7e6d5195bbf6e4dca0da7c8886cc5622a27eee44ee9545640",
    "owned": "main.go",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/go2/codecontests-1580-d-subsequence-go",
@@ -6836,7 +6836,7 @@
    "base_files_sha256": "c058ac1eb47ad5c8fb704a83c6c06c2719dcea8cfbc926fe49526033fe253d63",
    "owned": "main.go",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/go2/codecontests-1619-b-squares-and-cubes-go",
@@ -6966,7 +6966,7 @@
    "base_files_sha256": "63b00d1695be239e8c1b862bde1f76f6096bed75089578e67daafd56ccd6172b",
    "owned": "main.go",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/go2/codecontests-610-a-pasha-and-stick-go",
@@ -7005,7 +7005,7 @@
    "base_files_sha256": "ad3cd989e60a61b2ea3e265d29dfc50a926a3aefcbce446d3021ea604e6be085",
    "owned": "main.go",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/go2/codecontests-714-e-sonya-and-problem-wihtout-a-legend-go",
@@ -7057,7 +7057,7 @@
    "base_files_sha256": "acc978555e1b900a77bdb4cf626c9e1213a856fea86a8181b97acbd6d6877ad2",
    "owned": "main.go",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/go2/codecontests-990-a-commentary-boxes-go",
@@ -8084,7 +8084,7 @@
    "base_files_sha256": "d66243cf51b477db914d58508f4c691032d002f66ac9250f258550ccf798cdc9",
    "owned": "matchingbarrier.go",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/go2/sprint-math-one-lie-identification-go",
@@ -8136,7 +8136,7 @@
    "base_files_sha256": "5452c591bb7f04f779aded2596b56f2d62366f8309c73dbb25844f78b845681b",
    "owned": "bottleneckshipment.go",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/goose2/codecontests-1010-e-store-goose",
@@ -8643,7 +8643,7 @@
    "base_files_sha256": "fcd2e453ead555cfc93eed798153647fe95c43bbad1aef1910550a5753226550",
    "owned": "main.goose",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/goose2/codecontests-1458-d-flip-and-reverse-goose",
@@ -8786,7 +8786,7 @@
    "base_files_sha256": "ee7c0c3477602e8eab9753fb8dc37369ca2c2965c931e20226561e4154536338",
    "owned": "main.goose",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/goose2/codecontests-4-a-watermelon-goose",
@@ -8812,7 +8812,7 @@
    "base_files_sha256": "cf25fa241bf080fcfa84e0436600cd596624e621ee55bb05d217aed654fa2cf6",
    "owned": "main.goose",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/goose2/codecontests-474-d-flowers-goose",
@@ -8903,7 +8903,7 @@
    "base_files_sha256": "9fd33c2b3cf465be5e3675ff80a584e06e290be34511029aa9c4b713a06e5c4f",
    "owned": "main.goose",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/goose2/codecontests-675-c-money-transfers-goose",
@@ -9007,7 +9007,7 @@
    "base_files_sha256": "b7181d9574188047eeebc33062682b362dc954f8ec868a9329cbadd1af6de0d9",
    "owned": "solution.goose",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/goose2/humaneval-115-goose",
@@ -9072,7 +9072,7 @@
    "base_files_sha256": "3c352bc85b5a731478ba9d0f70d9ec60674896480ad3fd3514b66df8f9d4a1a8",
    "owned": "solution.goose",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/goose2/humaneval-140-goose",
@@ -9098,7 +9098,7 @@
    "base_files_sha256": "a2767b6a69aa8cacee2c1965c5ffe73fdf9d785153de7ffa44717dc6fa3e82f3",
    "owned": "solution.goose",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/goose2/humaneval-159-goose",
@@ -9644,7 +9644,7 @@
    "base_files_sha256": "463ac7b58a52970b828973f6ea4757e63db53c3f579eead8b7e0d332be5d9b58",
    "owned": "solution.goose",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/goose2/sprint-math-cyclic-spectrum-identifiability-goose",
@@ -9800,7 +9800,7 @@
    "base_files_sha256": "ff1e39e58a80d958743298f437bd51eaf59a86542b4d85ce1e8e7844b4ebbd63",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/java2/codecontests-1216-f-wi-fi-java",
@@ -9839,7 +9839,7 @@
    "base_files_sha256": "f971d07c12104d9beb0df48858dd430775c181296e43e7ad68553f32dfc38fa4",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/java2/codecontests-1263-e-editor-java",
@@ -9930,7 +9930,7 @@
    "base_files_sha256": "5c812f4197d3b5dd1ee2b46706eed1f43d072b5ecab4a6fe5ad70e5c403f6772",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/java2/codecontests-1486-e-paired-payment-java",
@@ -9956,7 +9956,7 @@
    "base_files_sha256": "2b81f47208853a6512744f590574c330a0d59a0ae9db471f6b773e336b9ac9a6",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/java2/codecontests-1513-e-cost-equilibrium-java",
@@ -10021,7 +10021,7 @@
    "base_files_sha256": "7cea730325fafa2da6369db19d003728ec4d4344df205c5428385c7a36e98d9b",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/java2/codecontests-1572-c-paint-java",
@@ -10086,7 +10086,7 @@
    "base_files_sha256": "2d9d87c4988f59b9cfad8495ae7128c1811de833a0960e1694a00c21b00bc68e",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/java2/codecontests-1620-d-exact-change-java",
@@ -10203,7 +10203,7 @@
    "base_files_sha256": "3e30bd6ebb8e64857de45a897f02d0ce01d9be44ddfdaeb20a06b5346af3ca47",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/java2/codecontests-23-b-party-java",
@@ -10281,7 +10281,7 @@
    "base_files_sha256": "6b2d78098099df876f3f0b637757985c3fc078a190f4b748c57a3daf2418efc6",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/java2/codecontests-287-a-iq-test-java",
@@ -10320,7 +10320,7 @@
    "base_files_sha256": "0c8dd7362904af8736e5f7a2e42da98fa7b086d81ed55432560ca343f926af52",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/java2/codecontests-320-b-ping-pong-easy-version-java",
@@ -10463,7 +10463,7 @@
    "base_files_sha256": "4dece715455608d3c9c01f89e4fa703a107225b4b8146bc9f817160999012b64",
    "owned": "Main.java",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/java2/codecontests-398-d-instant-messanger-java",
@@ -11295,7 +11295,7 @@
    "base_files_sha256": "0e3963772e1134428e96e3cf25bd3c2415994801910eb74489d589991aac06ce",
    "owned": "solution.js",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/js2/cf-1371f-js",
@@ -11308,7 +11308,7 @@
    "base_files_sha256": "3112f3731836990b1e0edcf79e485ddbe264a75e45f9dfbc52398ab4a10d20ce",
    "owned": "solution.js",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/js2/codecontests-1065-e-side-transmutations-js",
@@ -11373,7 +11373,7 @@
    "base_files_sha256": "6f69590fc47defbb46a89e4b7d37c483d92aa34071bbd28301e21fe5162c7c60",
    "owned": "main.js",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/js2/codecontests-1202-f-you-are-given-some-letters-js",
@@ -11386,7 +11386,7 @@
    "base_files_sha256": "dd2b77e813d12fcca86bd7f9f0a0a819af11154f6f9e0df03dcd9e1924ec6a54",
    "owned": "main.js",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/js2/codecontests-1216-f-wi-fi-js",
@@ -11425,7 +11425,7 @@
    "base_files_sha256": "c3098b9cefacc649ea69dbf50aaeb569925a6fafeb212b875f8545be31eaab96",
    "owned": "main.js",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/js2/codecontests-1263-e-editor-js",
@@ -11568,7 +11568,7 @@
    "base_files_sha256": "ab7e86766cdd4edcdce29d281fe8e422016c9a387dff014cf6a1dc1bb0b20cc8",
    "owned": "main.js",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/js2/codecontests-1538-f-interesting-function-js",
@@ -11620,7 +11620,7 @@
    "base_files_sha256": "a885f5d5fee20f02ca67a54956db568464bbc932bb582d01647f75780bc8d1b3",
    "owned": "main.js",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/js2/codecontests-264-b-good-sequences-js",
@@ -12920,7 +12920,7 @@
    "base_files_sha256": "ae298c84b9297d9c4c532bdf33e1601d89dd4633186d431eb5b6bf823528a9c7",
    "owned": "main.kt",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/kotlin/codecontests-1037-g-a-game-on-strings-kotlin",
@@ -13167,7 +13167,7 @@
    "base_files_sha256": "ee2df79c0bb773f1952a0a989e41bf820d5682f18cdc48b673a12564232cb75f",
    "owned": "main.kt",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/kotlin/codecontests-1216-f-wi-fi-kotlin",
@@ -13258,7 +13258,7 @@
    "base_files_sha256": "d4565af641d6742de206fd877018c5c48d1860c9d06f5cfc1327bd87129d42d1",
    "owned": "main.kt",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/kotlin/codecontests-1313-e-concatenation-with-intersection-kotlin",
@@ -13349,7 +13349,7 @@
    "base_files_sha256": "0a248632053b5318e10bd884646eb1c7b4fc03248dab61eb5b457526a364f346",
    "owned": "main.kt",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/kotlin/codecontests-1370-e-binary-subsequence-rotation-kotlin",
@@ -13544,7 +13544,7 @@
    "base_files_sha256": "a02a660eb3e1b2001a49335ecc05a444278b61d8ae933b5d864b48d1f4e33b27",
    "owned": "main.kt",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/kotlin/codecontests-578-d-lcs-again-kotlin",
@@ -14636,7 +14636,7 @@
    "base_files_sha256": "939cdc8fbac1586dbc1d3fc4fc17372c679bb40a5cabe67e7db9529bfc657ed1",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "heavy"
   },
   {
    "card": "corpus/lobster2/codecontests-1149-d-abandoning-roads-lobster",
@@ -14688,7 +14688,7 @@
    "base_files_sha256": "51d8a51c382c58eefe723d29aef14eda4c329f7bf672204a6b758e271ea0e1e9",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/codecontests-1197-f-coloring-game-lobster",
@@ -14818,7 +14818,7 @@
    "base_files_sha256": "99bf3cd78cfba7c73f668103bf506e5ad6e08f82f6daed65612ca72c84d8bf07",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/codecontests-13-e-holes-lobster",
@@ -14831,7 +14831,7 @@
    "base_files_sha256": "b33626df8bc5666b0fcd97ded91cb6d029e964410276472e0de9e93b952590ac",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "frontier"
   },
   {
    "card": "corpus/lobster2/codecontests-1307-f-cow-and-vacation-lobster",
@@ -14987,7 +14987,7 @@
    "base_files_sha256": "322d82193fb27d36eb814a9d859f89c965db4f4695049ef7fce9c346e44d0b72",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/codecontests-1392-i-kevin-and-grid-lobster",
@@ -15026,7 +15026,7 @@
    "base_files_sha256": "3c459cacf4e248118e3ce5c07cf94b8dbfae11b2c866bd1c194e85b98205e8de",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/codecontests-1439-e-cheat-and-win-lobster",
@@ -15091,7 +15091,7 @@
    "base_files_sha256": "ead78b877b28056748c532375c8b9eaabbaf4097ff883e8318ea9b2a1874fe66",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "heavy"
   },
   {
    "card": "corpus/lobster2/codecontests-1455-f-string-and-operations-lobster",
@@ -15286,7 +15286,7 @@
    "base_files_sha256": "63c0675d02bd716a93a9c307618a1a4cf03847a6359798658528c958216ecb58",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/codecontests-1562-a-the-miracle-and-the-sleeper-lobster",
@@ -15312,7 +15312,7 @@
    "base_files_sha256": "cf0d0f7f7817d99a903a6f5bcb5362012998a4939d9123d2ebb3824a8a7fdd76",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/codecontests-1604-a-era-lobster",
@@ -15351,7 +15351,7 @@
    "base_files_sha256": "d9b4e1a4f2ae36dea9fa6d4084efb09df74b92eff648e3e161116ffc3d0b2876",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/codecontests-21-c-stripe-2-lobster",
@@ -15364,7 +15364,7 @@
    "base_files_sha256": "51043944999eba6a0ab67f1aada97a06a05fb5a7192c270bca975743438cb9d8",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "frontier"
   },
   {
    "card": "corpus/lobster2/codecontests-216-b-forming-teams-lobster",
@@ -15403,7 +15403,7 @@
    "base_files_sha256": "e4e2f18399041324755c2f40265d96e48e9d0fff6141b70df9bfe39da3c57419",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "frontier"
   },
   {
    "card": "corpus/lobster2/codecontests-235-c-cyclical-quest-lobster",
@@ -15507,7 +15507,7 @@
    "base_files_sha256": "4170729c16d2785fa4e615a44d8972b2513b6818fef12d4a295a5ecfe1e16d7c",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/codecontests-476-a-dreamoon-and-stairs-lobster",
@@ -15715,7 +15715,7 @@
    "base_files_sha256": "05e2af8a5331c8e997cb516c0401c8fc13b84cd700e5614919c8168af0d98e11",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/codecontests-865-d-buy-low-sell-high-lobster",
@@ -15910,7 +15910,7 @@
    "base_files_sha256": "e8d9389ca8e7e02d385264045be67077e1de7e0e2bd584f065ee53048e0da708",
    "owned": "main.lobster",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lobster2/sprint-math-matching-barrier-lobster",
@@ -16092,7 +16092,7 @@
    "base_files_sha256": "4bb8d245fd426df23086bf1826c9d7e59d0f8b5d6341da0f442b7a81f5b46795",
    "owned": "main.lua",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lua2/codecontests-1081-a-definite-game-lua",
@@ -16235,7 +16235,7 @@
    "base_files_sha256": "68a842e97cdb6e004c9f709376e1c246edac2b93d5f08a44ee64ca643d875bff",
    "owned": "main.lua",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lua2/codecontests-1142-d-foreigner-lua",
@@ -16508,7 +16508,7 @@
    "base_files_sha256": "5313e240e3c476d24d0f0910089eb53e1571e5d33951429bb64679f014419171",
    "owned": "main.lua",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lua2/codecontests-1328-a-divisibility-problem-lua",
@@ -16586,7 +16586,7 @@
    "base_files_sha256": "4d3a02e4f7a67550df769b15bb01fb7eef4edea33de0e5c8b0261716f48c217b",
    "owned": "main.lua",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lua2/codecontests-1371-f-raging-thunder-lua",
@@ -16742,7 +16742,7 @@
    "base_files_sha256": "d429c0bc2b571fe2bb6bdcd5e3a0ed7a377079e591de95a73e84b9d78aafa307",
    "owned": "main.lua",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lua2/codecontests-1455-g-forbidden-value-lua",
@@ -16872,7 +16872,7 @@
    "base_files_sha256": "0f13969f98fa827fd25afa886b7ea87796745be8bcb84fdf4219064e14da4f2b",
    "owned": "main.lua",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lua2/codecontests-1517-g-starry-night-camping-lua",
@@ -16924,7 +16924,7 @@
    "base_files_sha256": "687d8b95e087dc3b44ecfdc9985206dda18f65e7988144bc07421855c8f806c0",
    "owned": "main.lua",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lua2/codecontests-1534-g-a-new-beginning-lua",
@@ -17002,7 +17002,7 @@
    "base_files_sha256": "549dad7efb0f29cd5cdd9fd5a9c51a2687d09fa139907053d5453ae12fa20eea",
    "owned": "main.lua",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/lua2/codecontests-158-a-next-round-lua",
@@ -17717,7 +17717,7 @@
    "base_files_sha256": "1a098fb7e718388077cf7fd5fe20904ac8b07ce9d40bcbc2527839922becf086",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/codecontests-1036-g-sources-and-sinks-moo",
@@ -17873,7 +17873,7 @@
    "base_files_sha256": "f59ccba02961ff3982dddcd7617bb6fe6cd196bb5dafa1a9edee5203208a3cc2",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/codecontests-1114-a-got-any-grapes-moo",
@@ -18081,7 +18081,7 @@
    "base_files_sha256": "e9909ae5c424e8f1a8c42e79c6f22dae298bdfc50da95aa47059105f6cb83b0d",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/codecontests-1221-g-graph-and-numbers-moo",
@@ -18406,7 +18406,7 @@
    "base_files_sha256": "7e06235f9d4b7cc6c8ede9a1ffdc40dfa5bb327881fbc2ffc23a2cab550262d3",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/codecontests-145-a-lucky-conversion-moo",
@@ -18419,7 +18419,7 @@
    "base_files_sha256": "390e661d6b1fd8b776fe26856beca4321e2842d6205b903bf9592e762811c9da",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/codecontests-1451-a-subtract-or-divide-moo",
@@ -18562,7 +18562,7 @@
    "base_files_sha256": "72bf935db11b70e5d46c637915d351582d6386ab5aed15e0767cec076da85e1c",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/codecontests-1515-g-phoenix-and-odometers-moo",
@@ -18783,7 +18783,7 @@
    "base_files_sha256": "98677c567c27a845a9f60bad9fb1ef7ad2a77cf61c6e1d2f34e818ee4e18b8aa",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/codecontests-263-a-beautiful-matrix-moo",
@@ -18926,7 +18926,7 @@
    "base_files_sha256": "e30e37ab7040f8ea692919ae0dd06eaa24db549e5424f313dee148f905142612",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/codecontests-479-a-expression-moo",
@@ -18965,7 +18965,7 @@
    "base_files_sha256": "b7bd5cdd4dafd6869bd63924426d23a8ac9f7ef8f17e9bba52dd205efc9d6dfd",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/codecontests-520-a-pangram-moo",
@@ -19095,7 +19095,7 @@
    "base_files_sha256": "85cb16b4faaca34c6c4c8bb7304dd042cef883c0003b06dbd17c4a5e6f0f5705",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/codecontests-799-a-carrot-cakes-moo",
@@ -19199,7 +19199,7 @@
    "base_files_sha256": "4c0a904d737ea6fe2ac09cab14b265b7f8fa02c2180a59169745cb403d044fdc",
    "owned": "main.moo",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/moo2/codecontests-92-a-chips-moo",
@@ -19472,7 +19472,7 @@
    "base_files_sha256": "ed14ff7a15f157b35d6ebf3f7a31e35e30d2a3d3534b98e28dfc8722a7b1abff",
    "owned": "main/main.odin",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/odin/codecontests-1056-h-detect-robots-odin",
@@ -19758,7 +19758,7 @@
    "base_files_sha256": "b0d67780e2c97c10a146e69091c4d9f34386435ff9f1fb754e61c4ceaf1790b0",
    "owned": "main/main.odin",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/odin/codecontests-1263-e-editor-odin",
@@ -19849,7 +19849,7 @@
    "base_files_sha256": "25e1374693ac3325dbc89e632d854b8f5b28d9caa03b294ac64e9c1877043b34",
    "owned": "main/main.odin",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/odin/codecontests-1326-f2-wise-men-hard-version-odin",
@@ -19888,7 +19888,7 @@
    "base_files_sha256": "1d9f662f2eaaf6fdb3f3b1d8c93bad242b00a6c15cffcd3f8471f298661cfead",
    "owned": "main/main.odin",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/odin/codecontests-1353-f-decreasing-heights-odin",
@@ -20122,7 +20122,7 @@
    "base_files_sha256": "0b2c25e293f3f75bc9b19313dd8822fb3a354b4fda07d4853e14bc1ccd08915c",
    "owned": "main/main.odin",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/odin/codecontests-1475-a-odd-divisor-odin",
@@ -20200,7 +20200,7 @@
    "base_files_sha256": "de39ff3d1de650732985cfbad496482504eb6aec708be869652c63dcaf01513b",
    "owned": "main/main.odin",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/odin/codecontests-1519-f-chests-and-keys-odin",
@@ -20382,7 +20382,7 @@
    "base_files_sha256": "0697898029c17110957433b87daacc2fbe9167a582d01cf2429304c05d81ec88",
    "owned": "main/main.odin",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/odin/codecontests-1619-b-squares-and-cubes-odin",
@@ -20421,7 +20421,7 @@
    "base_files_sha256": "3d78001367a7d47fc2b7bc7857f17c2cfe7d272cdc6010250a5f9bc5c00321bb",
    "owned": "main/main.odin",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/odin/codecontests-21-c-stripe-2-odin",
@@ -20512,7 +20512,7 @@
    "base_files_sha256": "2b9d9296231f93347545ebe25ed6497e9358544cd07829b7130b2edd86144383",
    "owned": "main/main.odin",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/odin/codecontests-448-d-multiplication-table-odin",
@@ -21032,7 +21032,7 @@
    "base_files_sha256": "d9e2c61969808d672645c5dc201a434bb05ccd8b9dd64dc61d1d6baa7fbefdbe",
    "owned": "main.py",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/python2/codecontests-1055-e-segments-on-the-line-python",
@@ -21123,7 +21123,7 @@
    "base_files_sha256": "e105af032a2d486e4bfa16a03dd0f766f04d772661775766195832139dcacf04",
    "owned": "main.py",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/python2/codecontests-1185-g1-playlist-for-polycarp-easy-version-python",
@@ -21227,7 +21227,7 @@
    "base_files_sha256": "6a281e099b315ef9d8d31b04c6c7cbdde72228bf73f1b186b507f6aaba3a689c",
    "owned": "main.py",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/python2/codecontests-1353-f-decreasing-heights-python",
@@ -21279,7 +21279,7 @@
    "base_files_sha256": "156a72ad18050fb0a0a955c9033af662aabe9a47bc14d49d9e0bb1f034533530",
    "owned": "main.py",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/python2/codecontests-1428-e-carrots-for-rabbits-python",
@@ -21292,7 +21292,7 @@
    "base_files_sha256": "8841694cfaa11621c40098e28e9f6796cdf9beacd68f3d2be0b9d8ea11c2c7c7",
    "owned": "main.py",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/python2/codecontests-1433-g-reducing-delivery-cost-python",
@@ -21461,7 +21461,7 @@
    "base_files_sha256": "6f91a7f47938b163a4f3500cd0cc85775a24850bca575140df7c7d9c99feb6b8",
    "owned": "main.py",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/python2/codecontests-1552-f-telepanting-python",
@@ -21474,7 +21474,7 @@
    "base_files_sha256": "cfbf4334556c5c8201934b76c410d6b7687babe549360d4622e859af4ef0127d",
    "owned": "main.py",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/python2/codecontests-1575-l-longest-array-deconstruction-python",
@@ -21513,7 +21513,7 @@
    "base_files_sha256": "5f9c33588975e367e691863e70d6833586e75a80eec64c315e20c0dd3c68a852",
    "owned": "main.py",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/python2/codecontests-1619-b-squares-and-cubes-python",
@@ -23099,7 +23099,7 @@
    "base_files_sha256": "ecbdca8fd5dd6d7c6d6a528a08cc68a53eb5eabc52802640ea0cca1716246abf",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/rust2/codecontests-1208-h-red-blue-tree-rust",
@@ -23281,7 +23281,7 @@
    "base_files_sha256": "4a15bca15e486db5d2d3d3aa00828e7e02ee9e1c5127354b88282f581e9305b7",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/rust2/codecontests-1366-f-jog-around-the-graph-rust",
@@ -23385,7 +23385,7 @@
    "base_files_sha256": "8c88dd021fa667d4e671cd6cb644da4c4aefa9f620c51ede627d955959edfd4b",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/rust2/codecontests-1433-g-reducing-delivery-cost-rust",
@@ -23476,7 +23476,7 @@
    "base_files_sha256": "9ca4bdc65455fe645367c70c3a17271804e998416224dc92f018129239276d4e",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/rust2/codecontests-1458-a-row-gcd-rust",
@@ -23801,7 +23801,7 @@
    "base_files_sha256": "cc87e94cb7c7c329d0e33598d73299eaede6ea3d0196ffb54ea9f22a6316681a",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/rust2/codecontests-50-a-domino-piling-rust",
@@ -23827,7 +23827,7 @@
    "base_files_sha256": "7a4c301c5a2f523f9b0adff42650ff51b216bb3ac3a9936843ecd241a80946b6",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/rust2/codecontests-576-e-painting-edges-rust",
@@ -24451,7 +24451,7 @@
    "base_files_sha256": "01825b5ac4ec8596f8eae62b07a616ac919f6e621dbcdc0fe15c0943a445c2b4",
    "owned": "main.rs",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/rust2/stella-bottleneck-shipment-rust",
@@ -24477,7 +24477,7 @@
    "base_files_sha256": "f1cadbda87ba7d9f1bec65da3f328992a77380a5def853fe94bbc7221f93efc7",
    "owned": "main.scala",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/scala/codecontests-1108-f-mst-unification-scala",
@@ -24503,7 +24503,7 @@
    "base_files_sha256": "7895d4ac75ba7433609cb09592faacaf3e5f11684e44afaac6a3decf781e93bd",
    "owned": "main.scala",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/scala/codecontests-1131-a-sea-battle-scala",
@@ -24529,7 +24529,7 @@
    "base_files_sha256": "23e95dcb45db8dcdf54a19e4721588655587e15d20e7c79de9933076c044a628",
    "owned": "main.scala",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/scala/codecontests-1149-d-abandoning-roads-scala",
@@ -24607,7 +24607,7 @@
    "base_files_sha256": "de41755f61f231215ecfc046d2b41fdb4dce78b5bcb5caa2077dab34aba4c398",
    "owned": "main.scala",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/scala/codecontests-1210-g-mateusz-and-escape-room-scala",
@@ -24789,7 +24789,7 @@
    "base_files_sha256": "7fb6b19b7420b2088f7c2ffb4c2cb390b50be43d6506355b94e84e7d5344e284",
    "owned": "main.scala",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/scala/codecontests-1366-g-construct-the-string-scala",
@@ -24880,7 +24880,7 @@
    "base_files_sha256": "3e0ac2de7ff1e4f7a6e773179f28f560f9f1afdf03d4440a6986d0cb6352c397",
    "owned": "main.scala",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/scala/codecontests-1455-f-string-and-operations-scala",
@@ -25010,7 +25010,7 @@
    "base_files_sha256": "9a0ac75dbfa9bed16770ad948f96539618346daadb11c0c80ff2b50b3e4d3e03",
    "owned": "main.scala",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/scala/codecontests-1534-g-a-new-beginning-scala",
@@ -26037,7 +26037,7 @@
    "base_files_sha256": "303e2930fd09b7a0f34a435e34b8d602315e4fdeea0c38ec529677a3e08f77e2",
    "owned": "main.star",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/starlark/codecontests-1096-f-inversion-expectation-starlark",
@@ -26180,7 +26180,7 @@
    "base_files_sha256": "d7e4c41dbe2fbaa9e489edcc1a65d7b4db7c96ad54a69fada3d93b61131a0828",
    "owned": "main.star",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/starlark/codecontests-13-e-holes-starlark",
@@ -26271,7 +26271,7 @@
    "base_files_sha256": "40a44f0a57f4cf655bb4140fb6f22d88d87f0b4a7676dae4b9f5d3b13d9761ec",
    "owned": "main.star",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/starlark/codecontests-1515-g-phoenix-and-odometers-starlark",
@@ -26310,7 +26310,7 @@
    "base_files_sha256": "e7c0a51bff548b96ea70894c7e0e105544ed0ed84b289b9668291e2cdd5ef2fd",
    "owned": "main.star",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/starlark/codecontests-1527-c-sequence-pair-weight-starlark",
@@ -26414,7 +26414,7 @@
    "base_files_sha256": "d1c7a52d8eb42f9335c73ca758605f388eb12578fabbabcf9b33055e914f74bd",
    "owned": "main.star",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/starlark/codecontests-21-c-stripe-2-starlark",
@@ -26492,7 +26492,7 @@
    "base_files_sha256": "6b94961b3f50064908a9ffd665f3ce02ae7ad174c901c0ec6962c6c0013752c1",
    "owned": "main.star",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/starlark/codecontests-429-d-tricky-function-starlark",
@@ -26583,7 +26583,7 @@
    "base_files_sha256": "1c9d381dff3003823f0ecd9eb86d90c927405c8221b13d1db34d4788898dd08b",
    "owned": "main.star",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/starlark/codecontests-714-e-sonya-and-problem-wihtout-a-legend-starlark",
@@ -26687,7 +26687,7 @@
    "base_files_sha256": "57a65151012761da8a1849375cbab8effe6dabd8e24fe493538f0803a2476f85",
    "owned": "main.star",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/starlark/codecontests-931-a-friends-meeting-starlark",
@@ -27597,7 +27597,7 @@
    "base_files_sha256": "259bba1dccbf0c179cdf692b65b3d2eeb21a462e20adfdbaaa72abda6badea3b",
    "owned": "main.zig",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/zig/codecontests-1108-f-mst-unification-zig",
@@ -27714,7 +27714,7 @@
    "base_files_sha256": "8364dbb43162533a4de2b67a6b7071badecf3ec66dad090d68ca77025739c270",
    "owned": "main.zig",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/zig/codecontests-1167-a-telephone-number-zig",
@@ -27987,7 +27987,7 @@
    "base_files_sha256": "c17675668bb7526e11afaf125d3bd23f0b1c547d5d604e04a125e31f7fe34f93",
    "owned": "main.zig",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/zig/codecontests-1361-e-james-and-the-chase-zig",
@@ -28052,7 +28052,7 @@
    "base_files_sha256": "4f190749cabda7be0a7f1559d129d21c8ee2a57bf2e053179fadcd0a9fb7916f",
    "owned": "main.zig",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/zig/codecontests-1389-c-good-string-zig",
@@ -28208,7 +28208,7 @@
    "base_files_sha256": "35eba35ca45a399be36fc756ed6a6cf310171885d2931828056edbc535935cdc",
    "owned": "main.zig",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/zig/codecontests-1470-e-strange-permutation-zig",
@@ -28351,7 +28351,7 @@
    "base_files_sha256": "3bdb3171b896f2f5b5ec5a4e1603ed987ed05ede656116be4f8a9c83a69647b4",
    "owned": "main.zig",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/zig/codecontests-1540-e-tasty-dishes-zig",
@@ -28468,7 +28468,7 @@
    "base_files_sha256": "df8bcd77cec2ca052243b9dc00bfa53ca6198ec0045e722f7f588a72d55ba134",
    "owned": "main.zig",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/zig/codecontests-1608-e-the-cells-on-the-paper-zig",
@@ -28637,7 +28637,7 @@
    "base_files_sha256": "1c7c1d2f72b739a8ee41f57adbbf7ef2305d8a777618986c53933f7f7e65a9df",
    "owned": "main.zig",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/zig/codecontests-465-a-inc-arg-zig",
@@ -28754,7 +28754,7 @@
    "base_files_sha256": "b5214b12781eddf2aef3f50c754462597eaad0919cfc9bf6002090649640015a",
    "owned": "main.zig",
    "family": "corpus",
-   "catalog": "extra"
+   "catalog": "pro"
   },
   {
    "card": "corpus/zig/codecontests-578-d-lcs-again-zig",
@@ -30967,7 +30967,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-inky-parity-ac6fac003222",
-  "digest": "999fcf08f36bbbac788fe228b9037c0e963afcb4539bf52173108adffef3e770"
+  "panel": "sprint-bench-panel-frontier-from-heavy-20261208",
+  "digest": "80f1eadd96c109a9b1611fa32a52b724a58e4c53a2b183638370ea669bd3df4c"
  }
 }
