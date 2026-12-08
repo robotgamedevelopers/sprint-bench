@@ -297,14 +297,14 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | zig | codecontests-1379-f2-chess-strikes-back-hard-version-zig | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  |
 | zig | codecontests-1425-c-captain-of-knights-zig | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1433-g-reducing-delivery-cost-zig | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
-| zig | codecontests-1464-f-my-beautiful-madness-zig | ❌ | ✅ |  |  | ❌ | ❌ |  | ✅ |  |  |  |  |
+| zig | codecontests-1464-f-my-beautiful-madness-zig | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  |
 | zig | codecontests-1525-e-assimilation-iv-zig | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ |  |  | ✅ | ✅ |
 | zig | codecontests-1534-g-a-new-beginning-zig | ❌ | ✅ |  |  | ❌ | ✅ | ✅ | ✅ |  |  |  |  |
-| zig | codecontests-1586-i-omkar-and-mosaic-zig | ❌ | ✅ |  |  | ❌ | ❌ |  | ✅ |  |  |  |  |
+| zig | codecontests-1586-i-omkar-and-mosaic-zig | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  |
 | zig | codecontests-191-d-metro-scheme-zig | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
 | zig | codecontests-407-d-largest-submatrix-3-zig | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
 | zig | codecontests-463-b-caisa-and-pylons-zig | ❌ | ✅ |  |  | ✅ | ❌ | ✅ |  |  |  |  |  |
-| zig | codecontests-576-e-painting-edges-zig | ❌ | ✅ |  |  | ✅ | ❌ |  | ✅ |  |  |  |  |
+| zig | codecontests-576-e-painting-edges-zig | ❌ | ✅ |  |  | ✅ | ❌ | ✅ | ✅ |  |  |  |  |
 
 # Flash
 
