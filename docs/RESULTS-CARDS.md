@@ -333,8 +333,8 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | c | codecontests-443-a-anton-and-letters-c | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
 | c | codecontests-478-c-table-decorations-c | ✅ |  | ✅ | ✅ |  |  |  | ✅ | ✅ |
 | c | codecontests-677-a-vanya-and-fence-c | ✅ |  | ✅ | ✅ |  | ❌ |  | ✅ | ✅ |
-| c | codecontests-681-a-a-good-contest-c | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
-| c | codecontests-686-a-free-ice-cream-c | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
+| c | codecontests-681-a-a-good-contest-c | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| c | codecontests-686-a-free-ice-cream-c | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | c | codecontests-735-a-ostap-and-grasshopper-c | ✅ |  | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
 | c | codecontests-876-a-trip-for-meal-c | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ |  |
 | c | codecontests-879-a-borya-s-diagnosis-c | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
@@ -581,9 +581,9 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | go | humaneval-132-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | humaneval-134-go | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
 | go | humaneval-157-go | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
-| go | humaneval-18-go | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
-| go | humaneval-42-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| go | humaneval-43-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| go | humaneval-18-go | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
+| go | humaneval-42-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| go | humaneval-43-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | humaneval-73-go | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
 | go | humaneval-82-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | go | humaneval-89-go | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
@@ -757,7 +757,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | js | ex-majority-element-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | js | ex-rate-limiter-js | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
 | js | humaneval-101-js | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
-| js | humaneval-120-js | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
+| js | humaneval-120-js | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
 | js | humaneval-126-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | js | humaneval-128-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | js | humaneval-14-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
@@ -925,52 +925,52 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lua | codecontests-931-a-friends-meeting-lua | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | lua | codecontests-984-a-game-lua | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | lua | codecontests-990-a-commentary-boxes-lua | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  |
-| lua | ex-basics-monitor-rush-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| lua | ex-hamming-lua | ✅ |  | ✅ | ✅ |  |  |  | ✅ |  |
-| lua | ex-series-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| lua | humaneval-159-lua | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
-| lua | humaneval-35-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| lua | humaneval-52-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| moo | codecontests-1047-b-cover-points-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
-| moo | codecontests-1081-a-definite-game-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
-| moo | codecontests-1091-a-new-year-and-the-christmas-ornament-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
-| moo | codecontests-1107-b-digital-root-moo | ✅ |  | ✅ | ✅ |  | ❌ |  | ✅ |  |
-| moo | codecontests-1114-a-got-any-grapes-moo | ✅ |  | ✅ | ✅ |  | ❌ |  | ✅ |  |
-| moo | codecontests-112-a-petya-and-strings-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| moo | codecontests-1131-a-sea-battle-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| moo | codecontests-1167-a-telephone-number-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| moo | codecontests-1236-a-stones-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
-| moo | codecontests-1271-a-suits-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
-| moo | codecontests-1300-a-non-zero-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
-| moo | codecontests-1328-a-divisibility-problem-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| moo | codecontests-1392-a-omkar-and-password-moo | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
-| moo | codecontests-1459-b-move-and-turn-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| moo | codecontests-1490-a-dense-array-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
-| moo | codecontests-1525-a-potion-making-moo | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
-| moo | codecontests-1535-a-fair-playoff-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ |  |
-| moo | codecontests-1562-a-the-miracle-and-the-sleeper-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
-| moo | codecontests-158-a-next-round-moo | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
-| moo | codecontests-1581-b-diameter-of-graph-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| moo | codecontests-1604-a-era-moo | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
-| moo | codecontests-1619-b-squares-and-cubes-moo | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
-| moo | codecontests-168-a-wizards-and-demonstration-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
-| moo | codecontests-21-c-stripe-2-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ |  |
+| lua | ex-basics-monitor-rush-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| lua | ex-hamming-lua | ✅ |  | ✅ | ✅ |  |  |  | ✅ | ✅ |
+| lua | ex-series-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| lua | humaneval-159-lua | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| lua | humaneval-35-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| lua | humaneval-52-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| moo | codecontests-1047-b-cover-points-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| moo | codecontests-1081-a-definite-game-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| moo | codecontests-1091-a-new-year-and-the-christmas-ornament-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| moo | codecontests-1107-b-digital-root-moo | ✅ |  | ✅ | ✅ |  | ❌ |  | ✅ | ✅ |
+| moo | codecontests-1114-a-got-any-grapes-moo | ✅ |  | ✅ | ✅ |  | ❌ |  | ✅ | ✅ |
+| moo | codecontests-112-a-petya-and-strings-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| moo | codecontests-1131-a-sea-battle-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| moo | codecontests-1167-a-telephone-number-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| moo | codecontests-1236-a-stones-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| moo | codecontests-1271-a-suits-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| moo | codecontests-1300-a-non-zero-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| moo | codecontests-1328-a-divisibility-problem-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| moo | codecontests-1392-a-omkar-and-password-moo | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
+| moo | codecontests-1459-b-move-and-turn-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| moo | codecontests-1490-a-dense-array-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| moo | codecontests-1525-a-potion-making-moo | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
+| moo | codecontests-1535-a-fair-playoff-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
+| moo | codecontests-1562-a-the-miracle-and-the-sleeper-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| moo | codecontests-158-a-next-round-moo | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |
+| moo | codecontests-1581-b-diameter-of-graph-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| moo | codecontests-1604-a-era-moo | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
+| moo | codecontests-1619-b-squares-and-cubes-moo | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
+| moo | codecontests-168-a-wizards-and-demonstration-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| moo | codecontests-21-c-stripe-2-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | moo | codecontests-230-c-shifts-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| moo | codecontests-263-a-beautiful-matrix-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
+| moo | codecontests-263-a-beautiful-matrix-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | moo | codecontests-381-a-sereja-and-dima-moo | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
-| moo | codecontests-386-a-second-price-auction-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| moo | codecontests-386-a-second-price-auction-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | moo | codecontests-4-a-watermelon-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | moo | codecontests-401-a-vanya-and-cards-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | moo | codecontests-432-a-choosing-teams-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| moo | codecontests-460-a-vasya-and-socks-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
+| moo | codecontests-460-a-vasya-and-socks-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | moo | codecontests-463-b-caisa-and-pylons-moo | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | moo | codecontests-476-a-dreamoon-and-stairs-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | moo | codecontests-479-a-expression-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| moo | codecontests-50-a-domino-piling-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
+| moo | codecontests-50-a-domino-piling-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | moo | codecontests-520-a-pangram-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | moo | codecontests-610-a-pasha-and-stick-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | moo | codecontests-617-a-elephant-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| moo | codecontests-677-a-vanya-and-fence-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| moo | codecontests-677-a-vanya-and-fence-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | moo | codecontests-716-a-crazy-computer-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | moo | codecontests-735-a-ostap-and-grasshopper-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | moo | codecontests-799-a-carrot-cakes-moo | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
@@ -1279,7 +1279,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | zig | codecontests-1300-a-non-zero-zig | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ |  |
 | zig | codecontests-1445-b-elimination-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
 | zig | codecontests-1475-a-odd-divisor-zig | ✅ |  | ✅ | ❌ |  |  |  | ✅ |  |
-| zig | codecontests-158-a-next-round-zig | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ |  |
+| zig | codecontests-158-a-next-round-zig | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
 | zig | codecontests-1619-b-squares-and-cubes-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ |  |
 | zig | codecontests-168-a-wizards-and-demonstration-zig | ✅ |  | ✅ | ❌ |  | ✅ |  | ✅ |  |
 | zig | codecontests-381-a-sereja-and-dima-zig | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  |
