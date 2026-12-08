@@ -90,7 +90,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | csharp | codecontests-1142-d-foreigner-csharp | ❌ | ✅ |  |  | ❌ | ✅ | ✅ | ✅ |  |  |  |  |
 | csharp | codecontests-1279-f-new-year-and-handle-change-csharp | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-1334-g-substring-search-csharp | ❌ | ✅ |  |  | ✅ | ✅ |  | ✅ |  |  |  |  |
-| csharp | codecontests-1392-i-kevin-and-grid-csharp | ❌ | ✅ |  |  |  | ❌ |  | ✅ |  |  |  |  |
+| csharp | codecontests-1392-i-kevin-and-grid-csharp | ❌ | ✅ |  |  | ❌ | ❌ |  | ✅ |  |  |  |  |
 | csharp | codecontests-1455-g-forbidden-value-csharp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-1470-e-strange-permutation-csharp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-1508-f-optimal-encoding-csharp | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ❌ | ✅ |
@@ -125,17 +125,17 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | goose | codecontests-1129-d-isolation-goose | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
 | goose | codecontests-1137-e-train-car-selection-goose | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ |  |  | ✅ | ✅ |
 | goose | codecontests-1197-f-coloring-game-goose | ❌ |  | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
-| goose | codecontests-1451-a-subtract-or-divide-goose | ❌ | ✅ |  |  |  | ❌ |  |  |  |  |  |  |
+| goose | codecontests-1451-a-subtract-or-divide-goose | ❌ | ✅ |  |  | ✅ | ❌ |  |  |  |  |  |  |
 | goose | codecontests-1515-g-phoenix-and-odometers-goose | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
 | goose | codecontests-1562-a-the-miracle-and-the-sleeper-goose | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
 | goose | codecontests-230-c-shifts-goose | ❌ | ✅ |  |  |  | ❌ |  |  |  |  |  |  |
 | goose | codecontests-448-d-multiplication-table-goose | ❌ | ✅ |  |  |  | ❌ | ✅ |  |  |  |  |  |
 | goose | codecontests-617-a-elephant-goose | ❌ | ✅ |  |  |  | ❌ |  |  |  |  |  |  |
-| goose | humaneval-108-goose | ❌ | ✅ |  |  |  | ❌ | ✅ |  |  |  |  |  |
+| goose | humaneval-108-goose | ❌ | ✅ |  |  | ✅ | ❌ | ✅ |  |  |  |  |  |
 | goose | humaneval-134-goose | ❌ | ✅ |  |  |  | ❌ |  |  |  |  |  |  |
 | goose | humaneval-157-goose | ❌ | ✅ |  |  |  | ✅ | ✅ |  |  |  |  |  |
 | goose | mbpp-572-goose | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
-| goose | mbpp-99-goose | ❌ | ✅ |  |  |  | ❌ | ✅ |  |  |  |  |  |
+| goose | mbpp-99-goose | ❌ | ✅ |  |  | ✅ | ❌ | ✅ |  |  |  |  |  |
 | java | codecontests-1165-e-two-arrays-and-sum-of-functions-java | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
 | java | codecontests-1234-e-special-permutations-java | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
 | java | codecontests-1462-e1-close-tuples-easy-version-java | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
