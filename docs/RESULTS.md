@@ -52,11 +52,11 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Grok | 12 | 12 | 1 |
 | Sol 6.2 | 12 | 13 | 0 |
 | MiniMax M4 | 8 | 5 | 12 |
+| Muse Wonder | 6 | 2 | 17 |
 | Terra 6.1 | 4 | 21 | 0 |
 | Luna 6.0 | 2 | 23 | 0 |
 | Muse Spark 1.3 | 1 | 1 | 23 |
 | DeepSeek v4.1 Flash | 0 | 25 | 0 |
-| Muse Wonder | 0 | 0 | 25 |
 
 ## Frontier
 
@@ -67,4 +67,4 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Carbon | 5 | 5 | 0 |
 | Opus 5.5 | 2 | 8 | 0 |
 | Astra 6.2 | 1 | 9 | 0 |
-| Muse Wonder | 0 | 0 | 10 |
+| Muse Wonder | 1 | 4 | 5 |
