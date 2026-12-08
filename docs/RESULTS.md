@@ -26,9 +26,9 @@ Scores in these tables use the currently offered revisions. [Historical results 
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
+| Sol 6.2 | 220 | 0 | 30 |
 | DeepSeek v4.1 Flash | 219 | 0 | 31 |
 | Hydrogen | 219 | 0 | 31 |
-| Sol 6.2 | 219 | 0 | 31 |
 | Sonnet 5.5 | 216 | 3 | 31 |
 | Haiku 5.5 | 209 | 10 | 31 |
 | MiniMax M4 | 196 | 15 | 39 |

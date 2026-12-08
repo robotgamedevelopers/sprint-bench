@@ -153,7 +153,7 @@ Pro,kotlin,codecontests-1353-f-decreasing-heights-kotlin,fail,pass,,pass,pass,,p
 Pro,kotlin,codecontests-1366-g-construct-the-string-kotlin,fail,pass,pass,pass,pass,,pass,pass,pass,pass,,pass,pass,,,,,
 Pro,kotlin,codecontests-1370-e-binary-subsequence-rotation-kotlin,fail,pass,pass,pass,pass,,fail,pass,pass,pass,,pass,pass,,,,,
 Pro,kotlin,codecontests-555-e-case-of-computer-network-kotlin,fail,pass,pass,pass,pass,,pass,pass,pass,pass,,pass,pass,,,,,
-Pro,kotlin,humaneval-115-kotlin,,,,,,,,,,,,,,,,,,
+Pro,kotlin,humaneval-115-kotlin,,,,,,,,,pass,,,,,,,,,
 Pro,kotlin,humaneval-134-kotlin,fail,pass,pass,pass,pass,,pass,pass,pass,pass,,pass,pass,,,,,
 Pro,lobster,codecontests-1010-e-store-lobster,fail,pass,pass,pass,pass,,fail,fail,pass,pass,,pass,pass,pass,,,,
 Pro,lobster,codecontests-1019-e-raining-season-lobster,fail,pass,pass,pass,pass,,fail,fail,pass,pass,,pass,fail,,,,,
