@@ -4,14 +4,6 @@
 
 Each score uses the first attempt on that card. A completed attempt without a solution or a card timeout counts as a failure. Only the benchmark manager may authorize a redo after a documented external interruption. Not Attempted includes cards awaiting a verified grade. Medium effort unless otherwise specified.
 
-Active scores require evidence linking the served model to the original submission. A pending cell can have an earlier graded attempt. The [attribution ledger](history/model-attribution.csv) preserves those grades by edition, with [withdrawal counts by tier and model](history/model-attribution-counts.csv).
-
-Scores in these tables use the currently offered revisions. [Historical results by card revision](history/card-revisions.csv).
-
-Earlier Hydrogen grades are under review because the available records do not establish which model served those attempts. [Attribution ledger](history/hydrogen-attribution.csv).
-
-The [Neon attribution ledger](history/neon-attribution.csv) preserves grades under review.
-
 [Download CSV](https://github.com/robotgamedevelopers/sprint-bench/raw/refs/heads/main/docs/RESULTS.csv)
 
 ## Flash
