@@ -215,14 +215,14 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | moo | codecontests-1445-b-elimination-moo | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
 | moo | codecontests-145-a-lucky-conversion-moo | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
 | moo | codecontests-1453-f-even-harder-moo | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
-| moo | codecontests-1508-f-optimal-encoding-moo | ❌ | ✅ |  |  |  | ❌ |  | ✅ |  |  |  |  |
+| moo | codecontests-1508-f-optimal-encoding-moo | ❌ | ✅ |  |  |  | ❌ | ✅ | ✅ |  |  |  |  |
 | moo | codecontests-1519-f-chests-and-keys-moo | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
 | moo | codecontests-235-c-cyclical-quest-moo | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
 | moo | codecontests-478-c-table-decorations-moo | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
 | moo | codecontests-50-b-choosing-symbol-pairs-moo | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
 | moo | codecontests-789-a-anastasia-and-pebbles-moo | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
 | moo | codecontests-911-c-three-garlands-moo | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  |  |  |  |  |
-| odin | codecontests-1054-h-epic-convolution-odin | ❌ | ✅ |  |  |  | ❌ |  | ✅ |  |  |  |  |
+| odin | codecontests-1054-h-epic-convolution-odin | ❌ | ✅ |  |  |  | ❌ | ✅ | ✅ |  |  |  |  |
 | odin | codecontests-1056-h-detect-robots-odin | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1221-g-graph-and-numbers-odin | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1238-g-adilbek-and-the-watering-system-odin | ❌ | ✅ |  |  |  | ✅ | ✅ | ✅ |  |  |  |  |
@@ -236,32 +236,32 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | odin | codecontests-1586-i-omkar-and-mosaic-odin | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1608-e-the-cells-on-the-paper-odin | ❌ | ✅ |  |  |  | ✅ | ✅ | ✅ |  |  |  |  |
 | odin | codecontests-191-d-metro-scheme-odin | ❌ | ✅ |  |  |  | ✅ | ✅ | ✅ |  |  |  |  |
-| odin | codecontests-407-d-largest-submatrix-3-odin | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
-| python | codecontests-1029-e-tree-with-small-distances-python | ❌ | ✅ |  |  |  | ❌ | ✅ | ✅ |  |  |  |  |
+| odin | codecontests-407-d-largest-submatrix-3-odin | ❌ | ✅ |  |  |  | ✅ | ✅ | ✅ |  |  |  |  |
+| python | codecontests-1029-e-tree-with-small-distances-python | ❌ | ✅ |  |  | ❌ | ❌ | ✅ | ✅ |  |  |  |  |
 | python | codecontests-1181-d-irrigation-python | ❌ | ✅ |  |  | ❌ | ✅ | ✅ | ✅ |  |  |  |  |
-| python | codecontests-1327-f-and-segments-python | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
+| python | codecontests-1327-f-and-segments-python | ❌ | ✅ |  |  |  | ✅ | ✅ | ✅ |  |  |  |  |
 | python | codecontests-1420-c2-pok-mon-army-hard-version-python | ❌ | ✅ |  |  |  | ✅ | ✅ | ✅ |  |  |  |  |
 | python | codecontests-1428-e-carrots-for-rabbits-python | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  |
 | python | codecontests-1550-d-excellent-arrays-python | ❌ | ✅ |  |  |  | ✅ | ✅ | ✅ |  |  |  |  |
 | python | codecontests-1552-f-telepanting-python | ❌ | ✅ |  |  |  | ✅ | ✅ | ✅ |  |  |  |  |
 | python | codecontests-1582-f2-korney-korneevich-and-xor-hard-version-python | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
-| python | codecontests-1598-f-rbs-python | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
+| python | codecontests-1598-f-rbs-python | ❌ | ✅ |  |  |  | ✅ | ✅ | ✅ |  |  |  |  |
 | python | codecontests-238-d-tape-programming-python | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |  | ❌ | ✅ |
 | python | codecontests-429-d-tricky-function-python | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
 | python | codecontests-712-d-memory-and-scores-python | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | python | codecontests-794-e-choosing-carrot-python | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
 | python | codecontests-859-g-circle-of-numbers-python | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
-| rust | codecontests-1197-f-coloring-game-rust | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
+| rust | codecontests-1197-f-coloring-game-rust | ❌ | ✅ |  |  |  | ✅ | ✅ | ✅ |  |  |  |  |
 | rust | codecontests-1208-h-red-blue-tree-rust | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codecontests-1307-f-cow-and-vacation-rust | ❌ |  |  | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ❌ | ✅ |
 | rust | codecontests-1326-f2-wise-men-hard-version-rust | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
 | rust | codecontests-1361-e-james-and-the-chase-rust | ❌ | ✅ |  |  |  | ❌ |  | ✅ |  |  |  |  |
 | rust | codecontests-1379-f2-chess-strikes-back-hard-version-rust | ❌ | ✅ |  | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
-| rust | codecontests-1425-c-captain-of-knights-rust | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
-| rust | codecontests-1455-g-forbidden-value-rust | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
+| rust | codecontests-1425-c-captain-of-knights-rust | ❌ | ✅ |  |  |  | ✅ | ✅ | ✅ |  |  |  |  |
+| rust | codecontests-1455-g-forbidden-value-rust | ❌ | ✅ |  |  |  | ✅ | ✅ | ✅ |  |  |  |  |
 | rust | codecontests-1464-f-my-beautiful-madness-rust | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ❌ | ✅ |
 | rust | codecontests-487-e-tourists-rust | ❌ | ✅ |  |  |  | ✅ |  |  |  |  |  |  |
-| rust | codecontests-573-b-bear-and-blocks-rust | ❌ | ✅ |  |  |  | ✅ |  |  |  |  |  |  |
+| rust | codecontests-573-b-bear-and-blocks-rust | ❌ | ✅ |  |  |  | ✅ | ✅ |  |  |  |  |  |
 | rust | sprint-original-orientation-prefix-rust | ❌ | ✅ |  |  |  | ✅ |  |  |  |  |  |  |
 | scala | codecontests-1037-g-a-game-on-strings-scala | ❌ | ✅ |  |  |  | ❌ |  | ✅ |  |  |  |  |
 | scala | codecontests-1129-d-isolation-scala | ❌ | ✅ |  |  |  | ✅ |  |  |  | ✅ |  |  |
