@@ -5,7 +5,9 @@ time_limit: none
 
 # Club of war
 
-You have a multiplayer game with 4 players. Each player can swing and hit each other with a giant club. When the client hits, it impacts for 100ms in hit pause on the other player, before launching them across the room.
+Create a multiplayer fighting game with 4 players. 
+
+Each player can swing and hit each other with a giant club. When the client hits, it impacts for 50ms in hit pause on the other player, before launching them across the room.
 
 Network this game client/server so that each player can hit each other across the room with the club, while fairly resolving conflicts when two players hit each other at roughly the same time, and allowing blocking and parries -> opening to counter.
 
