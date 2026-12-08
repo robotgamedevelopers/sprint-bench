@@ -11,7 +11,7 @@ When you pick up and throw an object on your machine, everything you do happens 
 
 The game is real-time and the simulation must run real-time at 60HZ. The delay between players is RTT 250. Bandwidth is precious. You may only send a maximum of 256kilobits up and down per-machine.
 
-Make this all work and when objects are thrown, hit each other, they must all end up in the same resting positions on all machines, and the cubes smoothly and stably come to rest. Players must be able to stack cubes 20 high and they must be stable. Use box3d.
+Make this all work and when objects are thrown, hit each other, they must all end up in the same resting positions on all machines, and the cubes smoothly and stably come to rest. Players must be able to stack cubes 20 high and they must be stable.
 
 You have 1000 cubes in the level. Go.
 
