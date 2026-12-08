@@ -193,7 +193,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | lobster | codecontests-471-a-muh-and-sticks-lobster | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | lobster | codecontests-677-a-vanya-and-fence-lobster |  |  |  |  |  |  |  |  |  |  |  |  |
 | lobster | codecontests-859-a-declined-finalists-lobster | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| lobster | sprint-math-clock-ledger-gaps-lobster | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  | ❌ | ❌ |
+| lobster | sprint-math-clock-ledger-gaps-lobster |  |  |  |  |  |  |  |  |  |  |  |  |
 | lua | codecontests-1023-g-pisces-lua | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |
 | lua | codecontests-1054-h-epic-convolution-lua | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lua | codecontests-1056-h-detect-robots-lua | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ✅ |
@@ -260,7 +260,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | rust | codecontests-1361-e-james-and-the-chase-rust | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ✅ |
 | rust | codecontests-1379-f2-chess-strikes-back-hard-version-rust | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codecontests-1425-c-captain-of-knights-rust | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
-| rust | codecontests-1455-g-forbidden-value-rust | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| rust | codecontests-1455-g-forbidden-value-rust |  |  |  |  |  |  |  |  |  |  |  |  |
 | rust | codecontests-1464-f-my-beautiful-madness-rust | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ❌ | ✅ |
 | rust | codecontests-487-e-tourists-rust | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codecontests-573-b-bear-and-blocks-rust | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |

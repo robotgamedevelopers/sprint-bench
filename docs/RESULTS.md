@@ -26,18 +26,18 @@ Scores in these tables use the currently offered revisions. [Historical results 
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
-| DeepSeek v4.1 Flash | 230 | 0 | 20 |
-| Sol 6.2 | 220 | 0 | 30 |
-| Hydrogen | 219 | 0 | 31 |
-| Sonnet 5.5 | 216 | 3 | 31 |
-| Haiku 5.5 | 209 | 10 | 31 |
-| MiniMax M4 | 197 | 16 | 37 |
-| DeepSeek v4.0 Pro | 195 | 11 | 44 |
-| Grok | 188 | 29 | 33 |
-| Terra 6.1 | 149 | 70 | 31 |
-| Luna 6.0 | 107 | 112 | 31 |
+| DeepSeek v4.1 Flash | 228 | 0 | 22 |
+| Sol 6.2 | 218 | 0 | 32 |
+| Hydrogen | 217 | 0 | 33 |
+| Sonnet 5.5 | 214 | 3 | 33 |
+| Haiku 5.5 | 208 | 9 | 33 |
+| MiniMax M4 | 196 | 15 | 39 |
+| DeepSeek v4.0 Pro | 193 | 11 | 46 |
+| Grok | 187 | 28 | 35 |
+| Terra 6.1 | 148 | 69 | 33 |
+| Luna 6.0 | 107 | 110 | 33 |
 | Muse Spark 1.3 | 28 | 2 | 220 |
-| inky | 0 | 219 | 31 |
+| inky | 0 | 217 | 33 |
 
 ## Heavy
 

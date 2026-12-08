@@ -4,7 +4,7 @@
  "language": "lobster",
  "port_of": null,
  "problem_key": "sprint-math:clock-ledger-gaps",
- "revision": 1,
+ "revision": 2,
  "source_ids": [
   "sprint-math/clock-ledger-gaps"
  ]

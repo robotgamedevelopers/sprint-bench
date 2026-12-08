@@ -14,6 +14,10 @@ card.
 Results are identified by panel digest, card, revision and brief SHA-256 (the card file's bytes
 after the front matter). `VOID.tsv` is the same void list in machine-readable form.
 
+## Two Pro runtime requirements
+
+Forbidden Value (Rust), revision 2, states and enforces an 8 MiB main-thread stack in both the public and private runners. Clock Ledger Gaps (Lobster), revision 2, documents the default 100,000-byte limit on one ASCII print and adds public cases on both sides of that limit. Both editions retain their private inputs and expected answers. Prior results belong to revision 1.
+
 ## Runtime behavior on three contest ports
 
 Revision 2 of Moo Phoenix and Odometers documents the fixed-point range and call stack.
