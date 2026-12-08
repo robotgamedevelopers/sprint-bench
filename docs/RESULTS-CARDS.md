@@ -13,14 +13,14 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | Language | Card | Opus<br>5.5 | Fable<br>5.2 | Astra<br>6.2 | Carbon | Neon | Muse<br>Wonder | Hydrogen |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | any | connected-users-pages |  |  |  |  |  |  |  |
-| lobster | codecontests-1129-d-isolation-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1216-f-wi-fi-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-13-e-holes-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1370-e-binary-subsequence-rotation-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1508-f-optimal-encoding-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-21-c-stripe-2-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-230-c-shifts-lobster |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-865-d-buy-low-sell-high-lobster |  |  | ✅ |  |  |  |  |
+| lobster | codecontests-1129-d-isolation-lobster |  |  | ✅ | ✅ |  |  |  |
+| lobster | codecontests-1216-f-wi-fi-lobster |  |  | ✅ | ✅ | ✅ |  |  |
+| lobster | codecontests-13-e-holes-lobster |  |  | ✅ | ✅ |  |  |  |
+| lobster | codecontests-1370-e-binary-subsequence-rotation-lobster |  |  | ✅ | ✅ | ✅ |  |  |
+| lobster | codecontests-1508-f-optimal-encoding-lobster |  |  | ✅ | ✅ |  |  |  |
+| lobster | codecontests-21-c-stripe-2-lobster |  |  | ✅ | ✅ | ✅ |  |  |
+| lobster | codecontests-230-c-shifts-lobster |  |  | ✅ | ✅ | ✅ |  |  |
+| lobster | codecontests-865-d-buy-low-sell-high-lobster |  |  | ✅ | ✅ |  |  |  |
 | moo | codecontests-1515-g-phoenix-and-odometers-moo | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ |  |
 
 # Heavy
@@ -259,7 +259,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | rust | codecontests-1326-f2-wise-men-hard-version-rust | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | rust | codecontests-1361-e-james-and-the-chase-rust | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ✅ |
 | rust | codecontests-1379-f2-chess-strikes-back-hard-version-rust | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| rust | codecontests-1425-c-captain-of-knights-rust | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |  |  | ✅ |
+| rust | codecontests-1425-c-captain-of-knights-rust | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | rust | codecontests-1455-g-forbidden-value-rust | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | codecontests-1464-f-my-beautiful-madness-rust | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ❌ | ✅ |
 | rust | codecontests-487-e-tourists-rust | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -286,17 +286,17 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | starlark | codecontests-1538-f-interesting-function-starlark | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | codecontests-1552-f-telepanting-starlark | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | starlark | codecontests-1575-l-longest-array-deconstruction-starlark | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | codecontests-204-d-little-elephant-and-retro-strings-starlark | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |  |  | ✅ |
+| starlark | codecontests-204-d-little-elephant-and-retro-strings-starlark | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | starlark | codecontests-23-b-party-starlark | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | codecontests-317-d-game-with-powers-starlark | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | starlark | codecontests-712-d-memory-and-scores-starlark | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | codecontests-813-d-two-melodies-starlark | ❌ | ✅ |  | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | codecontests-883-a-automatic-door-starlark | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1103-d-professional-layer-zig | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  |  | ✅ |
-| zig | codecontests-1149-d-abandoning-roads-zig | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  |  | ✅ |
+| zig | codecontests-1149-d-abandoning-roads-zig | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | zig | codecontests-1237-e-balanced-binary-search-trees-zig | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| zig | codecontests-1353-f-decreasing-heights-zig | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ |  |  | ✅ |
-| zig | codecontests-1379-f2-chess-strikes-back-hard-version-zig | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ✅ |
+| zig | codecontests-1353-f-decreasing-heights-zig | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
+| zig | codecontests-1379-f2-chess-strikes-back-hard-version-zig | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1425-c-captain-of-knights-zig | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1433-g-reducing-delivery-cost-zig | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1464-f-my-beautiful-madness-zig | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |  |  | ✅ |
@@ -305,7 +305,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | zig | codecontests-1586-i-omkar-and-mosaic-zig | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  |  | ✅ |
 | zig | codecontests-191-d-metro-scheme-zig | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | zig | codecontests-407-d-largest-submatrix-3-zig | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| zig | codecontests-463-b-caisa-and-pylons-zig | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |  |  | ✅ |
+| zig | codecontests-463-b-caisa-and-pylons-zig | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | zig | codecontests-576-e-painting-edges-zig | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ |  |  | ✅ |
 
 # Flash

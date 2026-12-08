@@ -32,7 +32,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | Sonnet 5.5 | 247 | 3 | 0 |
 | Haiku 5.5 | 237 | 10 | 3 |
 | DeepSeek v4.0 Pro | 224 | 13 | 13 |
-| MiniMax M4 | 214 | 17 | 19 |
+| MiniMax M4 | 220 | 17 | 13 |
 | Grok | 202 | 46 | 2 |
 | Terra 6.1 | 156 | 94 | 0 |
 | Luna 6.0 | 112 | 138 | 0 |
@@ -65,8 +65,8 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
 | Astra 6.2 | 8 | 1 | 1 |
-| Neon | 1 | 0 | 9 |
-| Carbon | 0 | 1 | 9 |
+| Carbon | 8 | 1 | 1 |
+| Neon | 5 | 0 | 5 |
 | Fable 5.2 | 0 | 1 | 9 |
 | Hydrogen | 0 | 0 | 10 |
 | Muse Wonder | 0 | 1 | 9 |
