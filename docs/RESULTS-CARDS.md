@@ -29,23 +29,23 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | csharp | codecontests-1056-h-detect-robots-csharp | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ |  | ✅ | ✅ | ✅ |
 | goose | codecontests-1019-e-raining-season-goose | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
 | java | codecontests-1030-g-linear-congruential-generator-java | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ |  | ✅ |  | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
-| java | codecontests-128-e-birthday-java | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  | ❌ | ✅ | ✅ |
-| kotlin | codecontests-1361-e-james-and-the-chase-kotlin | ❌ | ✅ |  | ❌ | ❌ | ✅ | ✅ |  | ❌ | ✅ |  |  |  | ✅ | ✅ |  |
+| java | codecontests-128-e-birthday-java | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ |  | ✅ |  | ✅ |  | ❌ | ✅ | ✅ |
+| kotlin | codecontests-1361-e-james-and-the-chase-kotlin | ❌ | ✅ |  | ❌ | ❌ | ✅ | ✅ |  | ❌ | ✅ |  | ✅ |  | ✅ | ✅ |  |
 | lobster | codecontests-1054-h-epic-convolution-lobster | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |  | ✅ | ✅ | ✅ |
 | lobster | codecontests-1142-d-foreigner-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ |  | ❌ |  | ❌ |  | ❌ | ❌ | ✅ |
 | lobster | codecontests-1238-g-adilbek-and-the-watering-system-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ✅ | ✅ | ✅ |
-| lobster | codecontests-1307-f-cow-and-vacation-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |  |  | ❌ |  | ❌ |  | ❌ | ✅ | ✅ |
+| lobster | codecontests-1307-f-cow-and-vacation-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ |  | ❌ |  | ❌ |  | ❌ | ✅ | ✅ |
 | lobster | codecontests-1392-i-kevin-and-grid-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ❌ | ✅ | ❌ |
-| lobster | codecontests-1423-l-light-switches-lobster | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ |  |  |  | ❌ |  | ❌ |  | ✅ | ❌ | ❌ |
+| lobster | codecontests-1423-l-light-switches-lobster | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ |  | ✅ |  | ❌ |  | ❌ |  | ✅ | ❌ | ❌ |
 | lobster | codecontests-1453-f-even-harder-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ |  | ❌ |  | ❌ |  | ✅ | ✅ | ✅ |
 | lobster | codecontests-1470-e-strange-permutation-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |  | ❌ |  | ✅ | ✅ | ✅ |
 | lobster | codecontests-1486-e-paired-payment-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ❌ |  | ❌ | ❌ | ✅ |
-| lobster | codecontests-183-c-cyclic-coloring-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ |  |  |  | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
-| lobster | codecontests-223-e-planar-graph-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ |  |  |  | ❌ |  | ✅ |  | ✅ | ✅ | ✅ |
-| lobster | codecontests-29-d-ant-on-the-tree-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ |  |  |  | ❌ |  | ❌ |  | ✅ | ✅ | ✅ |
-| lobster | codecontests-594-e-cutting-the-line-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ |  |  |  |  |  | ❌ |  | ✅ | ✅ | ✅ |
+| lobster | codecontests-183-c-cyclic-coloring-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ |  | ✅ |  | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
+| lobster | codecontests-223-e-planar-graph-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ |  | ✅ |  | ❌ |  | ✅ |  | ✅ | ✅ | ✅ |
+| lobster | codecontests-29-d-ant-on-the-tree-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ |  | ✅ |  | ❌ |  | ❌ |  | ✅ | ✅ | ✅ |
+| lobster | codecontests-594-e-cutting-the-line-lobster | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ |  | ✅ |  |  |  | ❌ |  | ✅ | ✅ | ✅ |
 | lua | codecontests-1081-h-palindromic-magic-lua | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ |  |  | ✅ | ✅ |
-| moo | codecontests-1056-h-detect-robots-moo | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |  |  | ❌ |  | ✅ |  | ✅ | ✅ | ✅ |
+| moo | codecontests-1056-h-detect-robots-moo | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ❌ |  | ✅ |  | ✅ | ✅ | ✅ |
 | odin | codecontests-230-c-shifts-odin | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
 | python | codecontests-167-c-wizards-and-numbers-python | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ |  | ✅ |  | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
 | scala | codecontests-1172-e-nauuo-and-odt-scala | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ |  | ❌ | ✅ | ✅ |
@@ -83,7 +83,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | cpp | codecontests-161-d-distance-in-tree-cpp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | cpp | codecontests-212-e-it-restaurants-cpp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | cpp | codecontests-214-b-hometask-cpp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| cpp | codecontests-492-d-vanya-and-computer-game-cpp | ❌ | ✅ |  |  |  | ✅ | ✅ | ✅ |  |  |  |  |
+| cpp | codecontests-492-d-vanya-and-computer-game-cpp | ❌ | ✅ |  |  | ❌ | ✅ | ✅ | ✅ |  |  |  |  |
 | csharp | codecontests-1010-e-store-csharp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-1036-g-sources-and-sinks-csharp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | csharp | codecontests-1054-g-new-road-network-csharp | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
