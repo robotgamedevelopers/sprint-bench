@@ -15,7 +15,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | lobster | codecontests-1216-f-wi-fi-lobster | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ |
 | lobster | codecontests-13-e-holes-lobster | ✅ | ✅ | ❌ | ❌ | ✅ |  |
 | lobster | codecontests-1370-e-binary-subsequence-rotation-lobster | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ |
-| lobster | codecontests-1508-f-optimal-encoding-lobster | ❌ | ✅ | ❌ | ✅ | ✅ |  |
+| lobster | codecontests-1508-f-optimal-encoding-lobster | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ |
 | lobster | codecontests-21-c-stripe-2-lobster | ❌ | ❌ | ❌ | ❌ | ✅ |  |
 | lobster | codecontests-230-c-shifts-lobster | ✅ | ✅ | ❌ | ❌ | ✅ |  |
 | lobster | codecontests-865-d-buy-low-sell-high-lobster | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ |
@@ -49,7 +49,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | odin | codecontests-230-c-shifts-odin | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
 | python | codecontests-167-c-wizards-and-numbers-python | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
 | scala | codecontests-1172-e-nauuo-and-odt-scala | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ |  | ❌ | ✅ | ✅ |
-| zig | codecontests-1142-d-foreigner-zig | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ❌ |  | ✅ | ✅ | ✅ |
+| zig | codecontests-1142-d-foreigner-zig | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ❌ | ✅ | ✅ | ✅ | ✅ |
 
 # Pro
 

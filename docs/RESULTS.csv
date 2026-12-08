@@ -4,7 +4,7 @@ Frontier,lobster,codecontests-1129-d-isolation-lobster,,,,,,fail,,,,,pass,,,,pas
 Frontier,lobster,codecontests-1216-f-wi-fi-lobster,,,,,,fail,,,,,pass,,,,fail,fail,pass,pass
 Frontier,lobster,codecontests-13-e-holes-lobster,,,,,,pass,,,,,pass,,,,pass,fail,fail,
 Frontier,lobster,codecontests-1370-e-binary-subsequence-rotation-lobster,,,,,,fail,,,,,pass,,,,pass,fail,pass,fail
-Frontier,lobster,codecontests-1508-f-optimal-encoding-lobster,,,,,,fail,,,,,pass,,,,pass,fail,pass,
+Frontier,lobster,codecontests-1508-f-optimal-encoding-lobster,,,,,,fail,,,,,pass,,,,pass,fail,pass,pass
 Frontier,lobster,codecontests-21-c-stripe-2-lobster,,,,,,fail,,,,,pass,,,,fail,fail,fail,
 Frontier,lobster,codecontests-230-c-shifts-lobster,,,,,,pass,,,,,pass,,,,pass,fail,fail,
 Frontier,lobster,codecontests-865-d-buy-low-sell-high-lobster,,,,,,fail,,,,,pass,,,,pass,fail,fail,fail
@@ -33,7 +33,7 @@ Heavy,moo,codecontests-1056-h-detect-robots-moo,,fail,pass,pass,pass,pass,fail,f
 Heavy,odin,codecontests-230-c-shifts-odin,,fail,pass,pass,pass,pass,fail,pass,pass,pass,pass,pass,pass,,pass,pass,,pass
 Heavy,python,codecontests-167-c-wizards-and-numbers-python,,fail,pass,pass,pass,pass,fail,fail,pass,pass,pass,,pass,,pass,pass,,
 Heavy,scala,codecontests-1172-e-nauuo-and-odt-scala,,fail,pass,fail,pass,pass,fail,pass,pass,pass,pass,fail,pass,,pass,pass,,
-Heavy,zig,codecontests-1142-d-foreigner-zig,,fail,pass,pass,pass,pass,fail,fail,fail,pass,pass,pass,pass,,pass,fail,,
+Heavy,zig,codecontests-1142-d-foreigner-zig,,fail,pass,pass,pass,pass,fail,fail,fail,pass,pass,pass,pass,,pass,fail,,pass
 Pro,c,codecontests-1054-g-new-road-network-c,fail,pass,pass,pass,pass,,fail,pass,pass,pass,,pass,pass,,,,,
 Pro,c,codecontests-1103-d-professional-layer-c,fail,pass,,pass,pass,,fail,fail,pass,pass,,pass,pass,pass,,,,
 Pro,c,codecontests-1142-d-foreigner-c,fail,pass,pass,pass,pass,,fail,pass,pass,pass,,pass,pass,,,,,
