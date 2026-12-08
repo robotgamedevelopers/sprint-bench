@@ -262,11 +262,11 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | rust | codecontests-1464-f-my-beautiful-madness-rust | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ❌ | ✅ |
 | rust | codecontests-487-e-tourists-rust | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
 | rust | codecontests-573-b-bear-and-blocks-rust | ❌ | ✅ |  |  | ❌ | ✅ | ✅ |  |  |  |  |  |
-| rust | sprint-original-orientation-prefix-rust | ❌ | ✅ |  |  |  | ✅ | ✅ |  |  |  |  |  |
+| rust | sprint-original-orientation-prefix-rust | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
 | scala | codecontests-1037-g-a-game-on-strings-scala | ❌ | ✅ |  |  |  | ❌ | ✅ | ✅ |  |  |  |  |
 | scala | codecontests-1129-d-isolation-scala | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  | ✅ |  |  |
 | scala | codecontests-1149-b-three-religions-scala | ❌ | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |  |  |
-| scala | codecontests-1208-h-red-blue-tree-scala | ❌ | ✅ |  |  |  | ✅ | ✅ | ✅ |  |  |  |  |
+| scala | codecontests-1208-h-red-blue-tree-scala | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  |
 | scala | codecontests-1210-g-mateusz-and-escape-room-scala | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
 | scala | codecontests-1334-g-substring-search-scala | ❌ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | scala | codecontests-1366-f-jog-around-the-graph-scala | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  |
@@ -290,8 +290,8 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | starlark | codecontests-712-d-memory-and-scores-starlark | ❌ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |  |  |  |
 | starlark | codecontests-813-d-two-melodies-starlark | ❌ | ✅ |  | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | codecontests-883-a-automatic-door-starlark | ❌ | ✅ |  |  | ❌ | ✅ | ✅ | ✅ |  |  |  |  |
-| zig | codecontests-1103-d-professional-layer-zig | ❌ | ✅ |  |  |  | ❌ |  | ✅ |  |  |  |  |
-| zig | codecontests-1149-d-abandoning-roads-zig | ❌ | ✅ |  |  |  | ❌ |  | ✅ |  |  |  |  |
+| zig | codecontests-1103-d-professional-layer-zig | ❌ | ✅ |  |  |  | ❌ | ✅ | ✅ |  |  |  |  |
+| zig | codecontests-1149-d-abandoning-roads-zig | ❌ | ✅ |  |  |  | ❌ | ✅ | ✅ |  |  |  |  |
 | zig | codecontests-1237-e-balanced-binary-search-trees-zig | ❌ |  | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1353-f-decreasing-heights-zig | ❌ | ✅ |  |  |  | ❌ | ✅ |  |  |  |  |  |
 | zig | codecontests-1379-f2-chess-strikes-back-hard-version-zig | ❌ | ✅ |  |  |  | ❌ | ✅ | ✅ |  |  |  |  |
@@ -299,7 +299,7 @@ Each table tracks model performance for that tier. Models get the brief, starter
 | zig | codecontests-1433-g-reducing-delivery-cost-zig | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1464-f-my-beautiful-madness-zig | ❌ | ✅ |  |  | ❌ | ❌ |  | ✅ |  |  |  |  |
 | zig | codecontests-1525-e-assimilation-iv-zig | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ |  |  | ✅ | ✅ |
-| zig | codecontests-1534-g-a-new-beginning-zig | ❌ | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
+| zig | codecontests-1534-g-a-new-beginning-zig | ❌ | ✅ |  |  |  | ✅ | ✅ | ✅ |  |  |  |  |
 | zig | codecontests-1586-i-omkar-and-mosaic-zig | ❌ | ✅ |  |  |  | ❌ |  | ✅ |  |  |  |  |
 | zig | codecontests-191-d-metro-scheme-zig | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ |  | ✅ | ✅ |
 | zig | codecontests-407-d-largest-submatrix-3-zig | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |  | ✅ | ✅ | ✅ | ✅ | ✅ |
