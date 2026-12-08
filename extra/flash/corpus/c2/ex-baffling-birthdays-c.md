@@ -3,10 +3,10 @@ family: corpus
 slot: ex-baffling-birthdays-c
 language: c2
 corpus_language: c
-revision: 1
-base: 4352b2ba1d669c987c628393a5a015bc290d1f34
-base_files_sha256: 5881cc787844adba97855e26f510ab2465314afdb970cee83c784c0baad405b5
-cases_sha256: fe07397287f8b2a9bb12a4355a01f0eb46b086580827c45f1240512e56a3f468
+revision: 2
+base: c3fefb3dbfc4e5aef358bb81bc3d43e9bb7c3e8a
+base_files_sha256: b4441dfd774712086d146aeea118b137a55da4ef9afe6a9836cf851626ae246f
+cases_sha256: c11ae5048bc839d77021d7d34182d425ce2c7fdaba672766509aa9953a74dd46
 owned: baffling_birthdays.c
 licence: MIT
 notice: extra/flash/corpus/c2/ex-baffling-birthdays-c.base/NOTICE.md

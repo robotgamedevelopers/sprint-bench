@@ -3,10 +3,10 @@ family: corpus
 slot: codecontests-1423-l-light-switches-lobster
 language: lobster2
 corpus_language: lobster
-revision: 1
-base: 0df1b15a8a8ea1ea335d21ce4a288a0294082519
-base_files_sha256: 673b951fe109480317de20f15b6f1e87d2c51ce8f99188cd6cda0c25158516da
-cases_sha256: 2c51b08ac41d984b06a8bec3bc86b3aa2b17ddf35cdf5b8ee3bfa1690abb77eb
+revision: 2
+base: 70573651e9fa28606f3ade44bef2555a8ea94d1c
+base_files_sha256: 84861d96b7d6f4a27adf4c23280902502ba3edc19a8f29a49004ac6e9fd43c8f
+cases_sha256: 667182535f65bfecd15c2eec489d86bb20ac7b3e3df6e7591f62e1527f4b12f8
 owned: main.lobster
 licence: CC-BY-4.0
 notice: extra/heavy/corpus/lobster2/codecontests-1423-l-light-switches-lobster.base/NOTICE.md
@@ -62,6 +62,8 @@ Output
 ## Interface
 
 Write the whole Lobster program in `main.lobster`. Read the input from standard input. Print the answer to standard output. The judge compares whitespace-separated tokens. Use only the standard library. Edit only the file listed in PATHS.
+
+The starter supplies `read_input_line()` for each logical row of Input. It joins the runtime’s 999-byte fragments, including an exact-length final fragment, and removes the line ending. Use the input grammar to determine how many rows to read. Print long sequences in separate calls or raise `set_print_length` before printing a single string longer than 100,000 bytes. The supplied starter can be exercised before editing with `python3 tests/check_starter_input.py`.
 
 ## Checking
 

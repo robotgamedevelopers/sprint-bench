@@ -3,10 +3,10 @@ family: corpus
 slot: ex-baffling-birthdays-go
 language: go2
 corpus_language: go
-revision: 1
-base: 80ca8a099b87a36a3cf1602bf851dffe4103ac9f
-base_files_sha256: ca4a3d5d3740e917fad301655c458560962fb81ac900e9d3297f5f9f196c7327
-cases_sha256: 35b8ade59cd43e9f6bdcc1010c854b2b60a848dd0404206452e5fee1cbfa3f71
+revision: 2
+base: 9e9f429f34b78b438205b4ce3d7a216c50274bb0
+base_files_sha256: 2b818eb3a0913e88b001ea07ddd7e90079fa070f09fadc54702ee0eeac281e79
+cases_sha256: 7b86680fa6ad05c0c9c171f49de03e64443643fdde0f88d349679f80d054c87d
 owned: bafflingbirthdays.go
 licence: MIT
 notice: extra/flash/corpus/go2/ex-baffling-birthdays-go.base/NOTICE.md

@@ -3,9 +3,9 @@ family: corpus
 slot: codecontests-1392-i-kevin-and-grid-lobster
 language: lobster2
 corpus_language: lobster
-revision: 1
-base: 1a5a8da646095197b47647f6056de5b04dd23c8c
-base_files_sha256: 24600adb937ed5c54755d83466d592622647f22a11d5bb2cc92dd8db110b4b0a
+revision: 2
+base: e2c7b893eb97a40635062b7323961f6d926944fa
+base_files_sha256: 24e7e5a76134d7e3be59ed58c586735a21de11d0ee385aee25acb0fc3f450ae8
 cases_sha256: 48676b2dba7ed0caa99649ac93cb698e4cec8676d563ff668ce91a03f5f7730f
 owned: main.lobster
 licence: CC-BY-4.0
@@ -107,6 +107,8 @@ In the first example, the score for components with temperature smaller than 5 i
 ## Interface
 
 Write the whole Lobster program in `main.lobster`. Read the input from standard input. Print the answer to standard output. The judge compares whitespace-separated tokens. Use only the standard library. Edit only the file listed in PATHS.
+
+The starter supplies `read_input_line()` for each logical row of Input. It joins the runtime’s 999-byte fragments, including an exact-length final fragment, and removes the line ending. Use the input grammar to determine how many rows to read. Print long sequences in separate calls or raise `set_print_length` before printing a single string longer than 100,000 bytes. The supplied starter can be exercised before editing with `python3 tests/check_starter_input.py`.
 
 ## Checking
 

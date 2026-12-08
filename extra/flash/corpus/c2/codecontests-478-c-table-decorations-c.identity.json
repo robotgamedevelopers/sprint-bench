@@ -1,13 +1,13 @@
 {
- "aliases": [
-  "codecontests:478-c-table-decorations"
- ],
- "identity": "card-identity/1",
- "language": "c",
- "port_of": null,
- "problem_key": "codeforces:478C",
- "revision": 1,
- "source_ids": [
-  "codecontests/478-c-table-decorations"
- ]
+  "aliases": [
+    "codecontests:478-c-table-decorations"
+  ],
+  "identity": "card-identity/1",
+  "language": "c",
+  "port_of": null,
+  "problem_key": "codeforces:478C",
+  "revision": 2,
+  "source_ids": [
+    "codecontests/478-c-table-decorations"
+  ]
 }

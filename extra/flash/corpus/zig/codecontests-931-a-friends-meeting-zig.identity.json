@@ -1,13 +1,13 @@
 {
- "aliases": [
-  "codecontests:931-a-friends-meeting"
- ],
- "identity": "card-identity/1",
- "language": "zig",
- "port_of": "codeforces:931A@starlark#2",
- "problem_key": "codeforces:931A",
- "revision": 1,
- "source_ids": [
-  "codecontests/931-a-friends-meeting"
- ]
+  "aliases": [
+    "codecontests:931-a-friends-meeting"
+  ],
+  "identity": "card-identity/1",
+  "language": "zig",
+  "port_of": "codeforces:931A@starlark#2",
+  "problem_key": "codeforces:931A",
+  "revision": 2,
+  "source_ids": [
+    "codecontests/931-a-friends-meeting"
+  ]
 }

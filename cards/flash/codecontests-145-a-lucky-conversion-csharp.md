@@ -15,7 +15,7 @@ Petya is interested in the minimum number of operations that are needed to make 
 
 Input
 
-The first and the second line contains strings a and b, correspondingly. Strings a and b have equal lengths and contain only lucky digits. The strings are not empty, their length does not exceed 105.
+The first and the second line contains strings a and b, correspondingly. Strings a and b have equal lengths and contain only lucky digits. The strings are not empty, their length does not exceed 10^5.
 
 Output
 

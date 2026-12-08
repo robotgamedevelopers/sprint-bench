@@ -1,14 +1,14 @@
 {
- "identity": "card-identity/1",
- "problem_key": "codeforces:1131A",
- "language": "cpp",
- "revision": 1,
- "aliases": [
-  "codecontests:1131-a-sea-battle"
- ],
- "port_of": null,
- "source_ids": [
-  "codecontests/1131-a-sea-battle",
-  "https://codeforces.com/problemset/problem/1131/A"
- ]
+  "aliases": [
+    "codecontests:1131-a-sea-battle"
+  ],
+  "identity": "card-identity/1",
+  "language": "cpp",
+  "port_of": null,
+  "problem_key": "codeforces:1131A",
+  "revision": 2,
+  "source_ids": [
+    "codecontests/1131-a-sea-battle",
+    "https://codeforces.com/problemset/problem/1131/A"
+  ]
 }

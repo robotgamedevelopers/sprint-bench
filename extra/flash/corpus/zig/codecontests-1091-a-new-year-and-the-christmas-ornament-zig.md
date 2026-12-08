@@ -3,9 +3,9 @@ family: corpus
 slot: codecontests-1091-a-new-year-and-the-christmas-ornament-zig
 language: zig
 corpus_language: zig
-revision: 1
-base: d1186fe14308b22e243815128d8b6674febbce9a
-base_files_sha256: 836a2d16bd98a0ffc291089990b78c01f01942dd68aa0789ca07a06820b23395
+revision: 2
+base: 0b7244cc5741e723304c01328b02596c95ba2310
+base_files_sha256: 8bd971684162b2a4bac4c64cc02f32e3522b1e8db0a20002e42ecda146746ed5
 cases_sha256: b9b835654692ba92790f2d09180e445857e982aafe1057b916c5adacc0d2006d
 owned: main.zig
 licence: CC-BY-4.0
@@ -89,6 +89,8 @@ Write the whole program in `main.zig` (Zig 0.17.1, standard library only). It re
 The output is compared as whitespace-separated tokens.
 The source's time limit is 1000 ms per test (C speed); the check allows more and reports an overrun as a timeout. Use an algorithm that fits the limits in the statement.
 Exit with status 0. Print nothing but the answer.
+
+The starter reads the complete input into `input.items`. Its I/O context stays alive until the end of main. Short reads, including zero bytes, are permitted. `error.EndOfStream` ends the stream. The supplied starter can be exercised before editing with `python3 tests/check_starter_input.py`.
 
 ## Checking
 

@@ -3,10 +3,10 @@ family: corpus
 slot: mbpp-432-gdscript
 language: gdscript
 corpus_language: gdscript
-revision: 1
-base: c7970a82e2873fbc9164543333dbcec74ace2feb
-base_files_sha256: df126056c5cc1ab6534a3ea00687f8600bf5ab30f880611c918e6e42ecd6d1dd
-cases_sha256: a8b59b165424b0a1aace53dba0120544da4c172a861a5a4574a37215270cb7f0
+revision: 2
+base: 1ea4572fbb834df4eea4e868d330b98b3d8cf12c
+base_files_sha256: 1f75a8e83046ddf9277a4de351cb68d9f841f9b219cd73b9e2f26c6159ec3060
+cases_sha256: c3b54c2597f0730327822cfed1239edf6034d13c0d1184420de9b5524986b22e
 owned: solution.gd
 licence: Apache-2.0 AND CC-BY-4.0
 notice: extra/flash/corpus/gdscript/mbpp-432-gdscript.base/NOTICE.md

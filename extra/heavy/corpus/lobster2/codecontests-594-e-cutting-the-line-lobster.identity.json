@@ -1,13 +1,13 @@
 {
- "identity": "card-identity/1",
- "problem_key": "codeforces:594E",
- "language": "lobster",
- "revision": 1,
- "aliases": [
-  "codecontests:594-e-cutting-the-line"
- ],
- "port_of": null,
- "source_ids": [
-  "codecontests/594-e-cutting-the-line"
- ]
+  "aliases": [
+    "codecontests:594-e-cutting-the-line"
+  ],
+  "identity": "card-identity/1",
+  "language": "lobster",
+  "port_of": null,
+  "problem_key": "codeforces:594E",
+  "revision": 2,
+  "source_ids": [
+    "codecontests/594-e-cutting-the-line"
+  ]
 }

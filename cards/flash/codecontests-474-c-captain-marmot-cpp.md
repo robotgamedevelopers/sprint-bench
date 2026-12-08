@@ -16,7 +16,7 @@ Input
 
 The first line contains one integer n (1 ≤ n ≤ 100), the number of regiments.
 
-The next 4n lines contain 4 integers xi, yi, ai, bi ( - 104 ≤ xi, yi, ai, bi ≤ 10^4).
+The next 4n lines contain 4 integers xi, yi, ai, bi (-10^4 ≤ xi, yi, ai, bi ≤ 10^4).
 
 Output
 

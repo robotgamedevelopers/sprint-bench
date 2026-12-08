@@ -3,10 +3,10 @@ family: corpus
 slot: mbpp-439-starlark
 language: starlark
 corpus_language: starlark
-revision: 1
-base: 78fc770837113284956e9025d3344c66b7ab0afa
-base_files_sha256: af52c830653c5f85e76f1948e9361429f884b47ad2b3db5a83f0ebee968193c7
-cases_sha256: 2000a952674c27b366ebf0d2f88e33aeece7a11ac4de59873ade75cf276f7dc3
+revision: 2
+base: 8ed2e77bcdd8f9dc76e5d1de248b673762d82679
+base_files_sha256: 846fcce8ee6c7ec8009b5fb69ffb1bc00e35baf299649b3b63e289699a261453
+cases_sha256: c23f8799a7d3933abecd99ef5926eed2c3237148a73bdc7bfa9c85df4a4dad1c
 owned: solution.star
 licence: Apache-2.0 AND CC-BY-4.0
 notice: extra/flash/corpus/starlark/mbpp-439-starlark.base/NOTICE.md

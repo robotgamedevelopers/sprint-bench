@@ -3,9 +3,9 @@ family: corpus
 slot: codecontests-1475-a-odd-divisor-zig
 language: zig
 corpus_language: zig
-revision: 1
-base: 98f46b567cb596deefe68a7daeea2901861ed54a
-base_files_sha256: 425a26a891a4e3044855d144e2a43b23a30cb72f3a694f0c0d361036d33985d0
+revision: 2
+base: 4515a6481a35a4f9ffc52427541826631ab34c1e
+base_files_sha256: b00048816c0825f1f2d8707be6d80eb9ca112d48a01214b05db9ed6e2d7b7723
 cases_sha256: bbe2b5ad502dfbcb5feedb99e7acb02a6da79032696d25d1fe056baa9dc357c7
 owned: main.zig
 licence: CC-BY-4.0
@@ -75,6 +75,8 @@ Write the whole program in `main.zig` (Zig 0.17.1, standard library only). It re
 The output is compared as whitespace-separated tokens, ignoring letter case.
 The source's time limit is 2000 ms per test (C speed); the check allows more and reports an overrun as a timeout. Use an algorithm that fits the limits in the statement.
 Exit with status 0. Print nothing but the answer.
+
+The starter reads the complete input into `input.items`. Its I/O context stays alive until the end of main. Short reads, including zero bytes, are permitted. `error.EndOfStream` ends the stream. The supplied starter can be exercised before editing with `python3 tests/check_starter_input.py`.
 
 ## Checking
 

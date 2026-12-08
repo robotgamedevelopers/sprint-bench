@@ -3,10 +3,10 @@ family: corpus
 slot: mbpp-432-js
 language: js2
 corpus_language: js
-revision: 1
-base: e2613a1c7e89620a68cc31cd0deb31f8615c494b
-base_files_sha256: 9df3a35b3132b8b5db398935acee75716684e3798aada489ef3ba16dc2e03b67
-cases_sha256: ee38d7e99f3bb4f70812375ca846756e1d8d632e35002bca18e95b1251dec715
+revision: 2
+base: d315fdc102d9460dbc0512b11e7208adfc18a677
+base_files_sha256: 4b94c7a8363d151301b3ef7da44f3e9084816b06b1e0de3e7d9da57381e8f510
+cases_sha256: 8bf0807554ce7b3e23dd7d0198d809cc520ffe5615992830c2f7e4b4420244f4
 owned: solution.js
 licence: Apache-2.0 AND CC-BY-4.0
 notice: extra/flash/corpus/js2/mbpp-432-js.base/NOTICE.md

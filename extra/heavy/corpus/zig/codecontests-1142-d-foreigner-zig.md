@@ -3,9 +3,9 @@ family: corpus
 slot: codecontests-1142-d-foreigner-zig
 language: zig
 corpus_language: zig
-revision: 1
-base: 9dc639eda12ff2e72182348403eabe894cda5502
-base_files_sha256: e9931f25677f89cd6e342b48a9994dd68fb8ca5d135d1186cd6a730f8fe5833d
+revision: 2
+base: a9f0fae353c8e0d20bb561cc88d4ad029ebcc14b
+base_files_sha256: 93151604f7cd4d461bce4542ba7221b3b78208da73c8f2b356772d5640c9ccc0
 cases_sha256: a21f3dce17720c611e4fe4a30644a3ff9b9826bca201ba6d293862459842306e
 owned: main.zig
 licence: CC-BY-4.0
@@ -84,6 +84,8 @@ Write the whole program in `main.zig` (Zig 0.17.1, standard library only). It re
 The output is compared as whitespace-separated tokens.
 The source's time limit is 1000 ms per test (C speed); the check allows more and reports an overrun as a timeout. Use an algorithm that fits the limits in the statement.
 Exit with status 0. Print nothing but the answer.
+
+The starter reads the complete input into `input.items`. Its I/O context stays alive until the end of main. Short reads, including zero bytes, are permitted. `error.EndOfStream` ends the stream. The supplied starter can be exercised before editing with `python3 tests/check_starter_input.py`.
 
 ## Checking
 

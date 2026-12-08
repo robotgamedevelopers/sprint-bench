@@ -15,6 +15,8 @@ Return your result synchronously. Keep standard output free of diagnostics.
 
 ## Checking
 
+Both the public and held-out checks allow 120 seconds for the complete Node.js driver process, including startup and all function calls. A build is timed separately.
+
 `python3 tests/check.py` (Python 3.11 or newer) builds and runs the public driver (tests/gate_driver.cjs) on every case in `tests/check.json` and prints `RESULT pass <n>/<n>` when every case is right. A referee with further cases of the same functions, not in this tree, also scores the work, so implement everything the description promises, not only what the public cases pin down.
 
 Edit only the files in PATHS. Do not edit `tests/`, the other files, or the toolchain. Use the standard library only; nothing may use the network, the clock, or files outside the tree.

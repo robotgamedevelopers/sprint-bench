@@ -3,9 +3,9 @@ family: corpus
 slot: codecontests-1054-h-epic-convolution-lobster
 language: lobster2
 corpus_language: lobster
-revision: 1
-base: 15b54f34800195e0b14e244b22068b5c5639d369
-base_files_sha256: 19270e6bc471cb0c888d7e612764a4b43105f80c656b93f7ea73a1acead561e9
+revision: 2
+base: 1ec122550a1bab4b5dd3d7d0a2c585dad7c5dc7a
+base_files_sha256: 2c50b54597b68c6f3096073c7294a817be9a4b45ebcddb5ec39314143b83f387
 cases_sha256: a1d20dd910858df08f504ccb2afd01d9d3e00542551d085e42bdde47da92e0c6
 owned: main.lobster
 licence: CC-BY-4.0
@@ -86,6 +86,8 @@ In the second example, all summands are equal to 1.
 ## Interface
 
 Write the whole Lobster program in `main.lobster`. Read the input from standard input. Print the answer to standard output. The judge compares whitespace-separated tokens. Use only the standard library. Edit only the file listed in PATHS.
+
+The starter supplies `read_input_line()` for each logical row of Input. It joins the runtime’s 999-byte fragments, including an exact-length final fragment, and removes the line ending. Use the input grammar to determine how many rows to read. Print long sequences in separate calls or raise `set_print_length` before printing a single string longer than 100,000 bytes. The supplied starter can be exercised before editing with `python3 tests/check_starter_input.py`.
 
 ## Checking
 

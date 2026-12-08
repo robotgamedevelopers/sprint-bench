@@ -3,10 +3,10 @@ family: corpus
 slot: mbpp-432-go
 language: go2
 corpus_language: go
-revision: 1
-base: 2e804bda100db5a361b16e5b5354aa8e37e4f894
-base_files_sha256: b0b5c52caba377e493ad12e195a88ec2bc560ff5073f11b3bd5b165fcfd4ab9d
-cases_sha256: b737c8ab4706d9c64ef0464a65655639379b3df4b2cc4a469f31b0120bbaa427
+revision: 2
+base: ac8955ae0f01d8c99ba48ce574f9c186d4d55e5d
+base_files_sha256: add2d3e1232e811e21004d58d9f8c7e98305a5e2f2ffddd08c23ac3fef22b38f
+cases_sha256: e28785bb6a7aac0bebec4582062c39bc35440d0a0febe3e088a5717cf2c5f9be
 owned: task432.go
 licence: Apache-2.0 AND CC-BY-4.0
 notice: extra/flash/corpus/go2/mbpp-432-go.base/NOTICE.md

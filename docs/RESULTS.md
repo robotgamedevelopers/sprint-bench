@@ -12,53 +12,53 @@ Scores in these tables use the currently offered revisions. [Historical results 
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
-| Hydrogen | 1000 | 0 | 0 |
-| inky | 1000 | 0 | 0 |
-| DeepSeek v4.1 Flash | 997 | 3 | 0 |
-| Sonnet 5.5 | 997 | 3 | 0 |
-| Haiku 5.5 | 996 | 4 | 0 |
-| Terra 6.1 | 899 | 101 | 0 |
-| Grok | 891 | 85 | 24 |
-| Luna 6.0 | 842 | 158 | 0 |
-| Muse Spark 1.3 | 98 | 2 | 900 |
+| Hydrogen | 947 | 0 | 53 |
+| inky | 947 | 0 | 53 |
+| DeepSeek v4.1 Flash | 944 | 3 | 53 |
+| Haiku 5.5 | 944 | 3 | 53 |
+| Sonnet 5.5 | 944 | 3 | 53 |
+| Terra 6.1 | 880 | 67 | 53 |
+| Grok | 846 | 77 | 77 |
+| Luna 6.0 | 819 | 128 | 53 |
+| Muse Spark 1.3 | 95 | 1 | 904 |
 
 ## Pro
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
-| DeepSeek v4.1 Flash | 250 | 0 | 0 |
-| Sol 6.2 | 250 | 0 | 0 |
-| Hydrogen | 249 | 1 | 0 |
-| Sonnet 5.5 | 247 | 3 | 0 |
-| Haiku 5.5 | 237 | 10 | 3 |
-| DeepSeek v4.0 Pro | 224 | 13 | 13 |
-| MiniMax M4 | 220 | 17 | 13 |
-| Grok | 202 | 46 | 2 |
-| Terra 6.1 | 156 | 94 | 0 |
-| Luna 6.0 | 112 | 138 | 0 |
-| Muse Spark 1.3 | 30 | 2 | 218 |
-| inky | 0 | 250 | 0 |
+| DeepSeek v4.1 Flash | 219 | 0 | 31 |
+| Hydrogen | 219 | 0 | 31 |
+| Sol 6.2 | 219 | 0 | 31 |
+| Sonnet 5.5 | 216 | 3 | 31 |
+| Haiku 5.5 | 209 | 10 | 31 |
+| MiniMax M4 | 196 | 15 | 39 |
+| DeepSeek v4.0 Pro | 195 | 11 | 44 |
+| Grok | 188 | 29 | 33 |
+| Terra 6.1 | 149 | 70 | 31 |
+| Luna 6.0 | 107 | 112 | 31 |
+| Muse Spark 1.3 | 28 | 2 | 220 |
+| inky | 0 | 219 | 31 |
 
 ## Heavy
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
-| DeepSeek v4.0 Pro | 25 | 0 | 0 |
-| Hydrogen | 25 | 0 | 0 |
-| Neon | 25 | 0 | 0 |
-| Fable 5.2 | 23 | 2 | 0 |
-| Opus 5.5 | 23 | 2 | 0 |
-| Sonnet 5.5 | 22 | 3 | 0 |
-| Haiku 5.5 | 18 | 7 | 0 |
-| Muse Wonder | 18 | 6 | 1 |
-| Astra 6.2 | 13 | 12 | 0 |
-| Grok | 12 | 13 | 0 |
-| Sol 6.2 | 12 | 13 | 0 |
-| MiniMax M4 | 8 | 5 | 12 |
-| Terra 6.1 | 4 | 21 | 0 |
-| Luna 6.0 | 2 | 23 | 0 |
-| Muse Spark 1.3 | 1 | 1 | 23 |
-| DeepSeek v4.1 Flash | 0 | 25 | 0 |
+| DeepSeek v4.0 Pro | 12 | 0 | 13 |
+| Fable 5.2 | 12 | 0 | 13 |
+| Hydrogen | 12 | 0 | 13 |
+| Neon | 12 | 0 | 13 |
+| Opus 5.5 | 12 | 0 | 13 |
+| Sonnet 5.5 | 11 | 1 | 13 |
+| Astra 6.2 | 10 | 2 | 13 |
+| Muse Wonder | 10 | 1 | 14 |
+| Grok | 9 | 3 | 13 |
+| Haiku 5.5 | 9 | 3 | 13 |
+| Sol 6.2 | 9 | 3 | 13 |
+| MiniMax M4 | 4 | 5 | 16 |
+| Terra 6.1 | 4 | 8 | 13 |
+| Luna 6.0 | 1 | 11 | 13 |
+| DeepSeek v4.1 Flash | 0 | 12 | 13 |
+| Muse Spark 1.3 | 0 | 1 | 24 |
 
 ## Frontier
 

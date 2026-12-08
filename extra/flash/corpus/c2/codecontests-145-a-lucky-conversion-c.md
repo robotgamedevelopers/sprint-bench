@@ -3,7 +3,7 @@ family: corpus
 slot: codecontests-145-a-lucky-conversion-c
 language: c2
 corpus_language: c
-revision: 1
+revision: 2
 base: bede71356df5d3835f17eef0a628854081d0976e
 base_files_sha256: f4292524329a537d5d75f4bbe40ae802c739f2bdd5454b520b289f2987955182
 cases_sha256: 0a4a39a807cbc24ea6c189fe5fec4ed7bd708cfb3d165c61d2eb7fefab0b1237
@@ -35,7 +35,7 @@ Petya is interested in the minimum number of operations that are needed to make 
 
 Input
 
-The first and the second line contains strings a and b, correspondingly. Strings a and b have equal lengths and contain only lucky digits. The strings are not empty, their length does not exceed 105.
+The first and the second line contains strings a and b, correspondingly. Strings a and b have equal lengths and contain only lucky digits. The strings are not empty, their length does not exceed 10^5.
 
 Output
 

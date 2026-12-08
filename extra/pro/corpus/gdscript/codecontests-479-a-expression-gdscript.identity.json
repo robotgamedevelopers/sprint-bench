@@ -1,13 +1,13 @@
 {
- "aliases": [
-  "codecontests:479-a-expression"
- ],
- "identity": "card-identity/1",
- "language": "gdscript",
- "port_of": null,
- "problem_key": "codeforces:479A",
- "revision": 1,
- "source_ids": [
-  "codecontests/479-a-expression"
- ]
+  "aliases": [
+    "codecontests:479-a-expression"
+  ],
+  "identity": "card-identity/1",
+  "language": "gdscript",
+  "port_of": null,
+  "problem_key": "codeforces:479A",
+  "revision": 2,
+  "source_ids": [
+    "codecontests/479-a-expression"
+  ]
 }

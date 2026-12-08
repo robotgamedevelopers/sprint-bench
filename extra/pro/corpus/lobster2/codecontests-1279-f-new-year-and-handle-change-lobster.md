@@ -3,9 +3,9 @@ family: corpus
 slot: codecontests-1279-f-new-year-and-handle-change-lobster
 language: lobster2
 corpus_language: lobster
-revision: 1
-base: 4514441ac3ecf534c3d3dbd8b55fbd726bf080b1
-base_files_sha256: 99bf3cd78cfba7c73f668103bf506e5ad6e08f82f6daed65612ca72c84d8bf07
+revision: 2
+base: 3a42a7788d0a68788c1ef2057fb5306ed7d04bfc
+base_files_sha256: 05015dce25bab47d784789f0bcd7784a57bb2e0209d4edfbfab9c09ae51e8dbd
 cases_sha256: 5c0b9a7536ba6c88d1cf7dbdc6033e0439d335fe55a3a53c601d1e7736de8ee3
 owned: main.lobster
 licence: CC-BY-4.0
@@ -92,6 +92,8 @@ Output
 ## Interface
 
 Write the whole Lobster program in `main.lobster`. Read the input from standard input. Print the answer to standard output. The judge compares whitespace-separated tokens. Use only the standard library. Edit only the file listed in PATHS.
+
+The starter supplies `read_input_line()` for each logical row of Input. It joins the runtime’s 999-byte fragments, including an exact-length final fragment, and removes the line ending. Use the input grammar to determine how many rows to read. Print long sequences in separate calls or raise `set_print_length` before printing a single string longer than 100,000 bytes. The supplied starter can be exercised before editing with `python3 tests/check_starter_input.py`.
 
 ## Checking
 

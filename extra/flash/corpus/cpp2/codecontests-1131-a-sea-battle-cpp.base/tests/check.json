@@ -36,14 +36,14 @@
  "cases": [
   {
    "id": "p001",
-   "stdin": "2 1 2 1\n",
+   "stdin": "2\n1\n2\n1\n",
    "expected": {
     "stdout": "12\n"
    }
   },
   {
    "id": "p002",
-   "stdin": "2 2 1 2\n",
+   "stdin": "2\n2\n1\n2\n",
    "expected": {
     "stdout": "16\n"
    }

@@ -3,9 +3,9 @@ family: corpus
 slot: codecontests-401-a-vanya-and-cards-lobster
 language: lobster2
 corpus_language: lobster
-revision: 1
-base: 7b73571dc00e916d8a43b508902e75e1daa58ae1
-base_files_sha256: b063af39f602a4e81b4565164714027e7083a13d3559bf9d9c72f853a435831c
+revision: 2
+base: b7d3329e4ac8d9a6af2ed12815d6d48034dc35a0
+base_files_sha256: 83a56ef5b36e9191cd194c22a13ba5dd21d307472429ba3b3dec661e34677ba1
 cases_sha256: 5476737a16b1c240eaf295fd7425ffa6e4d2a70a6a1bd75b999caf557f0015d9
 owned: main.lobster
 licence: CC-BY-4.0
@@ -69,6 +69,8 @@ Write the whole program in `main.lobster` (Lobster v2026.8, standard library onl
 The output is compared as whitespace-separated tokens.
 The source's time limit is 1000 ms per test (C speed); the check allows more and reports an overrun as a timeout. Use an algorithm that fits the limits in the statement.
 Exit with status 0. Print nothing but the answer.
+
+The starter supplies `read_input_line()` for each logical row of Input. It joins the runtime’s 999-byte fragments, including an exact-length final fragment, and removes the line ending. Use the input grammar to determine how many rows to read. Print long sequences in separate calls or raise `set_print_length` before printing a single string longer than 100,000 bytes. The supplied starter can be exercised before editing with `python3 tests/check_starter_input.py`.
 
 ## Checking
 

@@ -3,7 +3,7 @@ family: corpus
 slot: codecontests-365-a-good-number-csharp
 language: csharp2
 corpus_language: csharp
-revision: 1
+revision: 2
 base: 0ab803159d3d09d1ede698bb52b888190ad10ddd
 base_files_sha256: ca71aad06ee35605d1830adf65ea8d1b97028525f6deba4c6919648eeee08994
 cases_sha256: fd1d8436df1d86b355c4adbe46b8aea10b6e8b11199ce185d1835f265ef62cba
@@ -26,7 +26,7 @@ Let's call a number k-good if it contains all digits not exceeding k (0, ..., k)
 
 Input
 
-The first line contains integers n and k (1 ≤ n ≤ 100, 0 ≤ k ≤ 9). The i-th of the following n lines contains integer ai without leading zeroes (1 ≤ ai ≤ 109).
+The first line contains integers n and k (1 ≤ n ≤ 100, 0 ≤ k ≤ 9). The i-th of the following n lines contains integer ai without leading zeroes (1 ≤ ai ≤ 10^9).
 
 Output
 

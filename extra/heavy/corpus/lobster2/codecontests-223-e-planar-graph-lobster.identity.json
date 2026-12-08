@@ -1,13 +1,13 @@
 {
- "identity": "card-identity/1",
- "problem_key": "codeforces:223E",
- "language": "lobster",
- "revision": 1,
- "aliases": [
-  "codecontests:223-e-planar-graph"
- ],
- "port_of": null,
- "source_ids": [
-  "codecontests/223-e-planar-graph"
- ]
+  "aliases": [
+    "codecontests:223-e-planar-graph"
+  ],
+  "identity": "card-identity/1",
+  "language": "lobster",
+  "port_of": null,
+  "problem_key": "codeforces:223E",
+  "revision": 2,
+  "source_ids": [
+    "codecontests/223-e-planar-graph"
+  ]
 }

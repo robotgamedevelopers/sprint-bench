@@ -72,47 +72,47 @@ func main() {
 		return `{"v":` + enc0(v) + "}"
 	})
 	one("p003", func() string {
-		v := p.MedianTrapezium(0, 0, 0)
+		v := p.MedianTrapezium(1, 1, 1)
 		return `{"v":` + enc0(v) + "}"
 	})
 	one("p004", func() string {
-		v := p.MedianTrapezium(-88, 0, 0)
+		v := p.MedianTrapezium(88, 1, 1)
 		return `{"v":` + enc0(v) + "}"
 	})
 	one("p005", func() string {
-		v := p.MedianTrapezium(-88, 0, -88)
+		v := p.MedianTrapezium(88, 1, 88)
 		return `{"v":` + enc0(v) + "}"
 	})
 	one("p006", func() string {
-		v := p.MedianTrapezium(1, 0, 1000000)
+		v := p.MedianTrapezium(1, 1, 1000000)
 		return `{"v":` + enc0(v) + "}"
 	})
 	one("p007", func() string {
-		v := p.MedianTrapezium(0, 999999, 1000000)
+		v := p.MedianTrapezium(1, 999999, 1000000)
 		return `{"v":` + enc0(v) + "}"
 	})
 	one("p008", func() string {
-		v := p.MedianTrapezium(0, 1000000, 999998)
+		v := p.MedianTrapezium(1, 1000000, 999998)
 		return `{"v":` + enc0(v) + "}"
 	})
 	one("p009", func() string {
-		v := p.MedianTrapezium(1000001, 0, 1000000)
+		v := p.MedianTrapezium(1000001, 1, 1000000)
 		return `{"v":` + enc0(v) + "}"
 	})
 	one("p010", func() string {
-		v := p.MedianTrapezium(1000000, 0, 1000000)
+		v := p.MedianTrapezium(1000000, 1, 1000000)
 		return `{"v":` + enc0(v) + "}"
 	})
 	one("p011", func() string {
-		v := p.MedianTrapezium(1000001, 1000000, 0)
+		v := p.MedianTrapezium(1000001, 1000000, 1)
 		return `{"v":` + enc0(v) + "}"
 	})
 	one("p012", func() string {
-		v := p.MedianTrapezium(0, 10000001, 1000000)
+		v := p.MedianTrapezium(1, 10000001, 1000000)
 		return `{"v":` + enc0(v) + "}"
 	})
 	one("p013", func() string {
-		v := p.MedianTrapezium(-88, 999999, 10000001)
+		v := p.MedianTrapezium(88, 999999, 10000001)
 		return `{"v":` + enc0(v) + "}"
 	})
 	one("p014", func() string {
@@ -120,19 +120,19 @@ func main() {
 		return `{"v":` + enc0(v) + "}"
 	})
 	one("p015", func() string {
-		v := p.MedianTrapezium(-88, 1000000, 1000000)
+		v := p.MedianTrapezium(88, 1000000, 1000000)
 		return `{"v":` + enc0(v) + "}"
 	})
 	one("p016", func() string {
-		v := p.MedianTrapezium(0, 10000002, 10000002)
+		v := p.MedianTrapezium(1, 10000002, 10000002)
 		return `{"v":` + enc0(v) + "}"
 	})
 	one("p017", func() string {
-		v := p.MedianTrapezium(9999999, 10000001, 0)
+		v := p.MedianTrapezium(9999999, 10000001, 1)
 		return `{"v":` + enc0(v) + "}"
 	})
 	one("p018", func() string {
-		v := p.MedianTrapezium(0, 10000001, 10000001)
+		v := p.MedianTrapezium(1, 10000001, 10000001)
 		return `{"v":` + enc0(v) + "}"
 	})
 	one("p019", func() string {
@@ -144,7 +144,7 @@ func main() {
 		return `{"v":` + enc0(v) + "}"
 	})
 	one("p021", func() string {
-		v := p.MedianTrapezium(-88, 10000000, 1000000)
+		v := p.MedianTrapezium(88, 10000000, 1000000)
 		return `{"v":` + enc0(v) + "}"
 	})
 	one("p022", func() string {

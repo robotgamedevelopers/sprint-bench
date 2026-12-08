@@ -3,9 +3,9 @@ family: corpus
 slot: codecontests-1019-e-raining-season-gdscript
 language: gdscript
 corpus_language: gdscript
-revision: 1
-base: cba91944dc2b620c4a14a478ce0b2db7664ca579
-base_files_sha256: 70d59f60fea8e1538fb37f0292379ef35468fdb0d4ada54274ce0c19e2bedf0c
+revision: 2
+base: c2e9c525d0a55d9931d7424653e88859c90517c2
+base_files_sha256: af7f5636d84e65dd901a0ec4c7aa6a85624b8b2735d33647b814d558b3629200
 cases_sha256: 20ca4a36d537580e22d7ae66da93deeec17b8eebe27eccb71a2a804cd3d5ee88
 owned: main.gd
 licence: CC-BY-4.0
@@ -73,6 +73,8 @@ Write the whole program in `main.gd` (GDScript (Godot 4.7.2 headless), standard 
 The output is compared as whitespace-separated tokens.
 The source's time limit is 3000 ms per test (C speed); the check allows more and reports an overrun as a timeout. Use an algorithm that fits the limits in the statement.
 Exit with status 0. Print nothing but the answer.
+
+The starter reads standard input as bytes and decodes the complete UTF-8 string. This preserves line separators, including blank lines. The supplied starter can be exercised before editing with `python3 tests/check_starter_input.py`.
 
 ## Checking
 

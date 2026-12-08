@@ -3,10 +3,10 @@ family: corpus
 slot: mbpp-432-goose
 language: goose2
 corpus_language: goose
-revision: 1
-base: b8d328b9131acaa168d84088725ee23e7b4314af
-base_files_sha256: 327d29a58d79c407e6089d986e2fe7db3d3693f4df7b1a8b843816c07d06a17f
-cases_sha256: 12ad1a67765b3c7913d14572942f72ed1e50ba61291baa1e5068aae3f7bf5793
+revision: 2
+base: 07e65fa25b5f5cab944881eb6751e8e77a7a9ffe
+base_files_sha256: ba09554f375998c6662f3e992a57e7464a9ce4d67e26f326c1304de7235f459d
+cases_sha256: 59721a9253f4df3b126222a8179ab22cde577b7a6bbef994f08191e99f97b63e
 owned: solution.goose
 licence: Apache-2.0 AND CC-BY-4.0
 notice: extra/flash/corpus/goose2/mbpp-432-goose.base/NOTICE.md

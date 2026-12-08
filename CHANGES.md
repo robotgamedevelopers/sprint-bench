@@ -14,6 +14,16 @@ card.
 Results are identified by panel digest, card, revision and brief SHA-256 (the card file's bytes
 after the front matter). `VOID.tsv` is the same void list in machine-readable form.
 
+## Lower-tier input, fixture and comparator repairs
+
+Revision 2 corrects 53 Flash, 31 Pro and 13 Heavy editions. It repairs starter input in 75 editions, including two whose private inputs also needed repair. Other changes align the written operations and input layouts with the task, enforce the declared domain and result type in function cards, and disclose and align Raging Thunder's public and private run budgets. The three HumanEval 115 editions keep the same solver-facing bytes and may replay attributable prior submissions.
+
+In an imported corpus brief, the introductory `tier` field records the source packet's authoring label. The catalog directory supplies the active tier in the runnable panel and determines the model roster. The native scorer checks the pinned interface, fixtures and budgets independently of the authoring label.
+
+Earlier grades belong to the superseded exact pins. Revised tier placement awaits qualification on the revised package. In particular, every revised Heavy card must again record a DeepSeek v4.1 Flash miss and a DeepSeek v4.0 Pro solve. The revised package preserves the earlier tier route while those results are outstanding.
+
+Historical evidence for 11 GDScript outcomes identifies where the starter merged input lines and records a separate diagnostic on the Hydrogen arithmetic error. Each original outcome is preserved in the by-revision results archive. [Historical GDScript annotations](docs/history/gdscript-starter-v1.csv). [Public evidence index for all 1,057 prior cells](docs/history/lower-tier-r1-evidence.csv).
+
 ## Connected Users, Sorted Pages, revision 2
 
 The 10-million-user workload now stays within its promised population. The brief gives the heartbeat and burst limits, defines freshness at response completion, and specifies a 10 ms nearest-rank p95 and a 30 ms maximum on the named hardware. Public examples cover return after expiry and a tie spanning a page boundary. Revision 1 results remain historical under their original package pin.

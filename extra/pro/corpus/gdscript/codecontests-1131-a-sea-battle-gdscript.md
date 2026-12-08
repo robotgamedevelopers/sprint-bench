@@ -3,9 +3,9 @@ family: corpus
 slot: codecontests-1131-a-sea-battle-gdscript
 language: gdscript
 corpus_language: gdscript
-revision: 1
-base: 15436d0fb942c7bef56bdf6f666c4bc950df37d9
-base_files_sha256: 40df3908a775e88cef211f107473c570d28c014690f45ddeeb4ad8e1246abc05
+revision: 2
+base: 3f2728f24c9ae2f2251b1fd629b1ea1791c148d9
+base_files_sha256: 27b64a0ce15bbd85bc9c35a6dbd3f184c46714a1ef4e8931216b1d405e13a4cb
 cases_sha256: eaac2ab4e74d2eee37142876ccfc1b12af0fa285e6a573085388841edced9378
 owned: main.gd
 licence: CC-BY-4.0
@@ -95,6 +95,8 @@ Write the whole program in `main.gd` (GDScript (Godot 4.7.2 headless), standard 
 The output is compared as whitespace-separated tokens.
 The source's time limit is 1000 ms per test (C speed); the check allows more and reports an overrun as a timeout. Use an algorithm that fits the limits in the statement.
 Exit with status 0. Print nothing but the answer.
+
+The starter reads standard input as bytes and decodes the complete UTF-8 string. This preserves line separators, including blank lines. The supplied starter can be exercised before editing with `python3 tests/check_starter_input.py`.
 
 ## Checking
 

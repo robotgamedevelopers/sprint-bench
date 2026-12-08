@@ -3,9 +3,9 @@ family: corpus
 slot: codecontests-1562-a-the-miracle-and-the-sleeper-gdscript
 language: gdscript
 corpus_language: gdscript
-revision: 1
-base: b085f84c5f362e26e6a8f5e3292499367f0e388a
-base_files_sha256: 0c8ffdea2d7b963e82b523422863462e7d63107e7f0a74e23b134bbc80665867
+revision: 2
+base: d298f425cd1a9154e037f8ea079f0dbc9cfc09b0
+base_files_sha256: 5167ebedb03008f6b147574a614a1503fa2e1ee6ed0f1640f344c7e735e676ba
 cases_sha256: 0695d6e91a3e986a8b12bdce308ea43bf354210cc3f5b671534f7c7c48d653f2
 owned: main.gd
 licence: CC-BY-4.0
@@ -70,6 +70,8 @@ Write the whole program in `main.gd` (GDScript (Godot 4.7.2 headless), standard 
 The output is compared as whitespace-separated tokens.
 The source's time limit is 1000 ms per test (C speed); the check allows more and reports an overrun as a timeout. Use an algorithm that fits the limits in the statement.
 Exit with status 0. Print nothing but the answer.
+
+The starter reads standard input as bytes and decodes the complete UTF-8 string. This preserves line separators, including blank lines. The supplied starter can be exercised before editing with `python3 tests/check_starter_input.py`.
 
 ## Checking
 

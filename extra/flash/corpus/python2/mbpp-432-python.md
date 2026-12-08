@@ -3,10 +3,10 @@ family: corpus
 slot: mbpp-432-python
 language: python2
 corpus_language: python
-revision: 1
-base: 9b889b389dde4d211f6c125128e40a5773e14247
-base_files_sha256: 089a0d76242b6b7a09e96103b4eb3c58c834c0498d216d3f0623046bae2810c7
-cases_sha256: 0a6692d5f8d377db76360a51d08c6346cea60b734d307a58df08240f68a3b816
+revision: 2
+base: f27de15400d5dca89ee9df287b80f9fcd95fbe77
+base_files_sha256: 9b734997643d8021e87a3d164ffc9e86e5bd73254ab4eff1ba2d6b5958aa5899
+cases_sha256: 63ff131e9bc793bb68037833c4baa4a9c26506f5d7f741430c89396c7842fc6a
 owned: 432.py
 licence: Apache-2.0 AND CC-BY-4.0
 notice: extra/flash/corpus/python2/mbpp-432-python.base/NOTICE.md

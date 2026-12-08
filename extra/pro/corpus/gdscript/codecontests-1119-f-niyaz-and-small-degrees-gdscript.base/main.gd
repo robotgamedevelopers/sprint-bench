@@ -3,11 +3,12 @@ extends SceneTree
 
 
 func _init() -> void:
-	var input: String = ""
+	var bytes := PackedByteArray()
 	while true:
-		var line: String = OS.read_string_from_stdin(1 << 20)
-		if line.is_empty():
+		var chunk := OS.read_buffer_from_stdin(1 << 16)
+		if chunk.is_empty():
 			break
-		input += line
+		bytes.append_array(chunk)
+	var input: String = bytes.get_string_from_utf8()
 	# TODO: solve the problem and print the answer
 	quit()
