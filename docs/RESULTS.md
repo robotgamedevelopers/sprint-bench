@@ -6,6 +6,8 @@ Each score uses the first attempt on that card. A completed attempt without a so
 
 Scores in these tables use the currently offered revisions. [Historical results by card revision](history/card-revisions.csv).
 
+Earlier Hydrogen grades are under review because the available records do not establish which model served those attempts. [Attribution ledger](history/hydrogen-attribution.csv).
+
 [Download CSV](https://github.com/robotgamedevelopers/sprint-bench/raw/refs/heads/main/docs/RESULTS.csv)
 
 ## Flash
@@ -13,7 +15,6 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
 | DeepSeek v4.1 Flash | 996 | 2 | 2 |
-| Hydrogen | 947 | 0 | 53 |
 | inky | 947 | 0 | 53 |
 | Haiku 5.5 | 945 | 2 | 53 |
 | Sonnet 5.5 | 944 | 3 | 53 |
@@ -21,6 +22,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | Grok | 869 | 77 | 54 |
 | Luna 6.0 | 853 | 129 | 18 |
 | Muse Spark 1.3 | 95 | 1 | 904 |
+| Hydrogen | 0 | 0 | 1000 |
 
 ## Pro
 
@@ -28,7 +30,6 @@ Scores in these tables use the currently offered revisions. [Historical results 
 |---|---:|---:|---:|
 | Sol 6.2 | 247 | 3 | 0 |
 | DeepSeek v4.1 Flash | 229 | 0 | 21 |
-| Hydrogen | 218 | 0 | 32 |
 | Sonnet 5.5 | 215 | 3 | 32 |
 | Haiku 5.5 | 209 | 9 | 32 |
 | Grok | 205 | 28 | 17 |
@@ -37,6 +38,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | Terra 6.1 | 177 | 72 | 1 |
 | Luna 6.0 | 116 | 119 | 15 |
 | Muse Spark 1.3 | 29 | 2 | 219 |
+| Hydrogen | 0 | 0 | 250 |
 | inky | 0 | 217 | 33 |
 
 ## Heavy
@@ -52,12 +54,12 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | MiniMax M4 | 14 | 6 | 5 |
 | DeepSeek v4.1 Flash | 11 | 11 | 3 |
 | Fable 5.2 | 10 | 0 | 15 |
-| Hydrogen | 10 | 0 | 15 |
 | Opus 5.5 | 10 | 0 | 15 |
 | Sonnet 5.5 | 10 | 0 | 15 |
 | Haiku 5.5 | 8 | 2 | 15 |
 | Muse Wonder | 8 | 1 | 16 |
 | Luna 6.0 | 2 | 17 | 6 |
+| Hydrogen | 0 | 0 | 25 |
 | Muse Spark 1.3 | 0 | 1 | 24 |
 
 ## Frontier
