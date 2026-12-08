@@ -66,4 +66,5 @@ Sol’s documented replacement attempts are identified by card in the [scoring r
 | Fable 5.2 | 4 | 2 | 4 |
 | Astra 6.2 | 1 | 9 | 0 |
 | Carbon | 0 | 0 | 10 |
+| Muse Wonder | 0 | 0 | 10 |
 | Opus 5.5 | 0 | 6 | 4 |
