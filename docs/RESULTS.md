@@ -17,16 +17,16 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | Hydrogen | 942 | 0 | 58 |
 | Haiku 5.5 | 940 | 2 | 58 |
 | Sonnet 5.5 | 939 | 3 | 58 |
-| Terra 6.1 | 927 | 67 | 6 |
+| Terra 6.1 | 930 | 67 | 3 |
 | Grok | 843 | 75 | 82 |
-| Luna 6.0 | 827 | 127 | 46 |
+| Luna 6.0 | 831 | 127 | 42 |
 | Muse Spark 1.3 | 95 | 1 | 904 |
 
 ## Pro
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
-| Sol 6.2 | 242 | 3 | 5 |
+| Sol 6.2 | 245 | 3 | 2 |
 | DeepSeek v4.1 Flash | 228 | 0 | 22 |
 | Hydrogen | 217 | 0 | 33 |
 | Sonnet 5.5 | 214 | 3 | 33 |
@@ -45,10 +45,10 @@ Scores in these tables use the currently offered revisions. [Historical results 
 |---|---:|---:|---:|
 | Neon | 23 | 0 | 2 |
 | DeepSeek v4.0 Pro | 21 | 0 | 4 |
+| Sol 6.2 | 19 | 4 | 2 |
 | Terra 6.1 | 16 | 8 | 1 |
+| Astra 6.2 | 12 | 1 | 12 |
 | MiniMax M4 | 12 | 6 | 7 |
-| Sol 6.2 | 12 | 2 | 11 |
-| Astra 6.2 | 11 | 1 | 13 |
 | DeepSeek v4.1 Flash | 11 | 11 | 3 |
 | Fable 5.2 | 10 | 0 | 15 |
 | Hydrogen | 10 | 0 | 15 |
@@ -57,7 +57,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | Grok | 8 | 2 | 15 |
 | Haiku 5.5 | 8 | 2 | 15 |
 | Muse Wonder | 8 | 1 | 16 |
-| Luna 6.0 | 1 | 11 | 13 |
+| Luna 6.0 | 1 | 13 | 11 |
 | Muse Spark 1.3 | 0 | 1 | 24 |
 
 ## Frontier
