@@ -18,7 +18,7 @@ Earlier Hydrogen grades are under review because the available records do not es
 | inky | 947 | 0 | 53 |
 | Haiku 5.5 | 945 | 2 | 53 |
 | Sonnet 5.5 | 944 | 3 | 53 |
-| Terra 6.1 | 931 | 67 | 2 |
+| Terra 6.1 | 933 | 67 | 0 |
 | Grok | 869 | 77 | 54 |
 | Luna 6.0 | 858 | 131 | 11 |
 | Muse Spark 1.3 | 95 | 1 | 904 |
@@ -35,7 +35,7 @@ Earlier Hydrogen grades are under review because the available records do not es
 | Grok | 205 | 28 | 17 |
 | MiniMax M4 | 197 | 15 | 38 |
 | DeepSeek v4.0 Pro | 194 | 11 | 45 |
-| Terra 6.1 | 177 | 72 | 1 |
+| Terra 6.1 | 178 | 72 | 0 |
 | Luna 6.0 | 119 | 123 | 8 |
 | Muse Spark 1.3 | 29 | 2 | 219 |
 | Hydrogen | 0 | 0 | 250 |

@@ -176,7 +176,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | kotlin | codecontests-1366-g-construct-the-string-kotlin | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | kotlin | codecontests-1370-e-binary-subsequence-rotation-kotlin | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | kotlin | codecontests-555-e-case-of-computer-network-kotlin | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| kotlin | humaneval-115-kotlin |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ | ✅ |
+| kotlin | humaneval-115-kotlin |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
 | kotlin | humaneval-134-kotlin | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | lobster | codecontests-1010-e-store-lobster | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
 | lobster | codecontests-1019-e-raining-season-lobster | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |  | ❌ |  | ✅ | ✅ |
@@ -723,7 +723,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | java | codecontests-990-a-commentary-boxes-java | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | java | ex-majority-element-java | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | java | humaneval-108-java | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| java | humaneval-115-java | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  |
+| java | humaneval-115-java | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | java | humaneval-117-java | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | java | humaneval-126-java | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
 | java | humaneval-128-java | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
@@ -1170,7 +1170,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | scala | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | scala | ex-hamming-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | scala | humaneval-108-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| scala | humaneval-115-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  |
+| scala | humaneval-115-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | scala | humaneval-117-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
 | scala | humaneval-126-scala | ✅ | ✅ | ✅ | ✅ |  | ❌ |  | ✅ | ✅ |
 | scala | humaneval-128-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
