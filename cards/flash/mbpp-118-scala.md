@@ -4,6 +4,8 @@
 
 Write a function to convert a string to a list of strings split on the space character.
 
+Split at every ASCII space (U+0020). Keep every empty field, including leading, adjacent and trailing empty fields. The empty string yields `[""]`. For example, `" a  "` yields `["", "a", "", ""]`.
+
 ## Interface
 
 Implement the following methods in `object Solution` in `Solution.scala` (Scala 3.10.1, standard library). Collections are immutable.

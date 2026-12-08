@@ -38,6 +38,7 @@ class RevisedScores(unittest.TestCase):
         self.board={('Frontier','example'):{'Test model':''}}
         self.receipt=dict(tier='Frontier',card='example',model='Test model',exact_pin=self.new,
                           outcome='pass',evidence_sha256='c'*64,reason='test receipt')
+        write(r/'docs/history/first-attempt-rulings.csv', [], self.receipt.keys())
 
     def check(self,rows):
         write(self.root/'scoring/first-attempt-rulings.csv',rows,self.receipt.keys())
@@ -47,6 +48,25 @@ class RevisedScores(unittest.TestCase):
         archive=self.root/'docs/history/card-revisions.csv'
         archive.write_text(archive.read_text().splitlines()[0]+'\n')
         with self.assertRaisesRegex(ValueError,'archived snapshot'):self.check([])
+
+    def test_historical_ruling_requires_matching_pin_outcome_and_digest(self):
+        path = self.root / 'docs/history/first-attempt-rulings.csv'
+        archive = self.root / 'docs/history/card-revisions.csv'
+        receipt = dict(self.receipt, exact_pin=self.old)
+        with archive.open(newline='') as stream:
+            archived = next(csv.DictReader(stream))
+        archived['evidence_sha256'] = receipt['evidence_sha256']
+        write(archive, [archived], archived.keys())
+        write(path, [receipt], receipt.keys())
+        self.check([])
+        for change in ({'exact_pin':self.new}, {'outcome':'fail'}, {'evidence_sha256':'d' * 64}):
+            with self.subTest(change=change):
+                write(path, [dict(receipt, **change)], receipt.keys())
+                with self.assertRaisesRegex(ValueError, 'Historical ruling'):
+                    self.check([])
+        write(path, [receipt, receipt], receipt.keys())
+        with self.assertRaisesRegex(ValueError, 'Historical ruling'):
+            self.check([])
 
     def test_late_original_is_archived_without_current_grade(self):
         archive=self.root/'docs/history/card-revisions.csv'

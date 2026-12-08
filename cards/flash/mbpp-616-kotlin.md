@@ -4,6 +4,8 @@
 
 Write a function which takes two tuples of the same length and performs the element wise modulo.
 
+For each pair of integers `a` and `b`, return `a − b × floor(a / b)`. Every divisor is nonzero. A nonzero result has the same sign as the divisor. For example, `[-2, 2]` and `[5, -5]` yield `[3, -3]`.
+
 ## Interface
 
 Implement the top-level functions in `Solution.kt`, package `solution`, using the Kotlin standard library (Kotlin 2.4+, JVM 21).

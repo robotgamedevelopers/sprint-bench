@@ -339,7 +339,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | c | codecontests-194-a-exams-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | c | codecontests-23-b-party-c | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
 | c | codecontests-263-a-beautiful-matrix-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| c | codecontests-386-a-second-price-auction-c | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
+| c | codecontests-386-a-second-price-auction-c |  |  |  |  |  |  |  |  |  |
 | c | codecontests-401-a-vanya-and-cards-c | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | c | codecontests-402-a-nuts-c | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
 | c | codecontests-443-a-anton-and-letters-c | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
@@ -463,7 +463,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | csharp | codecontests-194-a-exams-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-365-a-good-number-csharp |  | ✅ |  |  |  |  |  |  |  |
 | csharp | codecontests-381-a-sereja-and-dima-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| csharp | codecontests-386-a-second-price-auction-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
+| csharp | codecontests-386-a-second-price-auction-csharp |  |  |  |  |  |  |  |  |  |
 | csharp | codecontests-4-a-watermelon-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-448-d-multiplication-table-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  | ✅ | ✅ |
 | csharp | codecontests-465-a-inc-arg-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -856,7 +856,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | kotlin | mbpp-586-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | mbpp-606-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | mbpp-614-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-616-kotlin | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-616-kotlin |  |  |  |  |  |  |  |  |  |
 | kotlin | mbpp-622-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | mbpp-623-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | mbpp-644-kotlin | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
@@ -1012,7 +1012,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | odin | codecontests-1619-b-squares-and-cubes-odin | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
 | odin | codecontests-168-a-wizards-and-demonstration-odin | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |  | ✅ | ✅ |
 | odin | codecontests-381-a-sereja-and-dima-odin | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
-| odin | codecontests-386-a-second-price-auction-odin | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
+| odin | codecontests-386-a-second-price-auction-odin |  |  |  |  |  |  |  |  |  |
 | odin | codecontests-4-a-watermelon-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
 | odin | codecontests-448-d-multiplication-table-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-465-a-inc-arg-odin | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
@@ -1188,7 +1188,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | scala | humaneval-52-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | humaneval-82-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | humaneval-99-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-118-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| scala | mbpp-118-scala |  |  |  |  |  |  |  |  |  |
 | scala | mbpp-139-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | mbpp-251-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | mbpp-259-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -1295,7 +1295,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | zig | codecontests-1619-b-squares-and-cubes-zig |  | ✅ |  |  |  |  |  |  |  |
 | zig | codecontests-168-a-wizards-and-demonstration-zig |  | ✅ |  |  |  |  |  |  |  |
 | zig | codecontests-381-a-sereja-and-dima-zig |  | ✅ |  |  |  |  |  |  |  |
-| zig | codecontests-386-a-second-price-auction-zig |  | ✅ |  |  |  |  |  |  |  |
+| zig | codecontests-386-a-second-price-auction-zig |  |  |  |  |  |  |  |  |  |
 | zig | codecontests-4-a-watermelon-zig |  | ✅ |  |  |  |  |  |  |  |
 | zig | codecontests-448-d-multiplication-table-zig |  | ✅ |  |  |  |  |  |  |  |
 | zig | codecontests-465-a-inc-arg-zig |  | ✅ |  |  |  |  |  |  |  |

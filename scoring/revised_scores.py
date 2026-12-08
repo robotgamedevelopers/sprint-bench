@@ -69,6 +69,7 @@ def verify(root, scores):
         current[key] = active
         starter_hash[key] = row["base_files_sha256"]
     seen = set()
+    archived_evidence = {}
     snapshots = {key:{} for key in old}
     for row in archive:
         key = row["tier"], row["card"], int(row["revision"]), row["exact_pin"]
@@ -82,6 +83,17 @@ def verify(root, scores):
         elif not re.fullmatch(r"[a-f0-9]{64}", row["evidence_sha256"]):
             raise ValueError(f"Missing historical first-attempt receipt: {cell}")
         seen.add(cell)
+        archived_evidence[row["tier"], row["card"], row["exact_pin"], row["model"]] = (
+            row["outcome"], row["evidence_sha256"]
+        )
+    historical_rulings = root / "docs/history/first-attempt-rulings.csv"
+    previous_rulings = set()
+    for row in read_rows(historical_rulings):
+        key = row["tier"], row["card"], row["exact_pin"], row["model"]
+        if (key in previous_rulings or not re.fullmatch(r"[a-f0-9]{64}", row["evidence_sha256"]) or
+            archived_evidence.get(key) != (row["outcome"], row["evidence_sha256"])):
+            raise ValueError(f"Historical ruling differs from its archived score and evidence: {key}")
+        previous_rulings.add(key)
     for key, rows in snapshots.items():
         if grade_digest(rows) != old[key][1]:
             raise ValueError(f"Historical scores differ from the archived snapshot: {key}")

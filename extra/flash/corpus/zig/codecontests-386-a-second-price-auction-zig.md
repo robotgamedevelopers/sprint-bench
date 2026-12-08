@@ -3,10 +3,10 @@ family: corpus
 slot: codecontests-386-a-second-price-auction-zig
 language: zig
 corpus_language: zig
-revision: 2
+revision: 3
 base: a1224cbda9995792d4b833adc38b9fb75fc23bac
 base_files_sha256: 64d6c8ad9e88202f951932a688a7f7b15379d5766851fd797fb0fed4aba832de
-cases_sha256: 09c1ab3fe581d080f98d7e7f55d3d59a189191662a89d3287659e81e2b0d86a2
+cases_sha256: 92e95aa873144949cac8c7eb987f00a133fa53f307709352b26287295c819387
 owned: main.zig
 licence: CC-BY-4.0
 notice: extra/flash/corpus/zig/codecontests-386-a-second-price-auction-zig.base/NOTICE.md
