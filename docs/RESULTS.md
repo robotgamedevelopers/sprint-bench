@@ -30,8 +30,8 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | MiniMax M4 | 91 | 9 | 150 |
 | Grok | 90 | 2 | 158 |
 | DeepSeek v4.0 Pro | 86 | 6 | 158 |
-| Luna 6.0 | 53 | 77 | 120 |
-| Sol 6.2 | 48 | 0 | 202 |
+| Sol 6.2 | 77 | 0 | 173 |
+| Luna 6.0 | 67 | 80 | 103 |
 | Muse Spark 1.3 | 25 | 1 | 224 |
 | inky | 0 | 250 | 0 |
 
