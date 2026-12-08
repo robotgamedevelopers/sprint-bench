@@ -1,4 +1,4 @@
-# ![sprint bench](docs/sprint-bench.png)
+# ![sprint bench](sprint-bench.png)
 
 # Results
 
