@@ -3,9 +3,9 @@ family: corpus
 slot: codecontests-865-d-buy-low-sell-high-lobster
 language: lobster2
 corpus_language: lobster
-revision: 1
-base: 275fad813421675643fdc1cdc33655bc119ae9c2
-base_files_sha256: 6afba79b8e486944f02457b474b900ef828564570ac39b58ff5f3eb8ae3cad7f
+revision: 2
+base: 6237f54c41dc3453ceccb14a91d1c37b61cef4a9
+base_files_sha256: 392133648d2a8b4f6458b80454fe38c38eb57f2ee514b7c79c144c5fb57c8b1e
 cases_sha256: 2ba3f834766c4198ccb258a7cc67de9a868e570d9fb4a02743799cf768c04007
 owned: main.lobster
 licence: CC-BY-4.0
@@ -62,6 +62,8 @@ In the first example, buy a share at 5, buy another at 4, sell one at 9 and anot
 ## Interface
 
 Write the whole Lobster program in `main.lobster`. Read the input from standard input. Print the answer to standard output. The judge compares whitespace-separated tokens. Use only the standard library. Edit only the file listed in PATHS.
+
+The starter provides `read_input_line()`. Call it once for each row specified in Input. It joins the runtime’s 999-byte reads into a complete row and removes the line ending. A blank row and a read after EOF both return an empty string.
 
 ## Checking
 

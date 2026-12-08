@@ -3,9 +3,9 @@ family: corpus
 slot: codecontests-1129-d-isolation-lobster
 language: lobster2
 corpus_language: lobster
-revision: 1
-base: b33696a0e4a40cf16aa94947ffede5eaf13818c0
-base_files_sha256: 28fbbeb454075c23262e8d90146a0a0bcfe2ed8a921d072d03b564df3f83af6a
+revision: 2
+base: 649b1095df00947178f37a0b37fb9f68ddcc4173
+base_files_sha256: aa1ed8c5c02c30c0f48860827e252dace3f0d3cfdb300dbb757faca52e396e0a
 cases_sha256: 36dd8fa64294d55ae97f17e63cd619c6f9bbd6c4c26940c94d9f25d372e0de03
 owned: main.lobster
 licence: CC-BY-4.0
@@ -89,6 +89,8 @@ Division [[1], [1, 2]] is not possible because two distinct integers appear exac
 ## Interface
 
 Write the whole Lobster program in `main.lobster`. Read the input from standard input. Print the answer to standard output. The judge compares whitespace-separated tokens. Use only the standard library. Edit only the file listed in PATHS.
+
+The starter provides `read_input_line()`. Call it once for each row specified in Input. It joins the runtime’s 999-byte reads into a complete row and removes the line ending. A blank row and a read after EOF both return an empty string.
 
 ## Checking
 

@@ -3,9 +3,9 @@ family: corpus
 slot: codecontests-1508-f-optimal-encoding-lobster
 language: lobster2
 corpus_language: lobster
-revision: 1
-base: 80483ad507f52d200387e171180ba3a6990281e4
-base_files_sha256: bac7710c60382d9a74955ba4b5a8758dd30b6f2808a41d472ff754f7ece13fa1
+revision: 2
+base: 0035e93cf817991c29c5f169dc887143e4b41274
+base_files_sha256: 9cfa62f3b3af42f4eaefc168befe49adaf77e789209323dc359d11e99b09631a
 cases_sha256: 9678f2067c704db0e31a2ce385f89fdcd6c216e5ab68b2090c547f9ea0b0756b
 owned: main.lobster
 licence: CC-BY-4.0
@@ -132,6 +132,8 @@ For the first test case:
 ## Interface
 
 Write the whole Lobster program in `main.lobster`. Read the input from standard input. Print the answer to standard output. The judge compares whitespace-separated tokens. Use only the standard library. Edit only the file listed in PATHS.
+
+The starter provides `read_input_line()`. Call it once for each row specified in Input. It joins the runtime’s 999-byte reads into a complete row and removes the line ending. A blank row and a read after EOF both return an empty string. Print each answer row separately, or increase `set_print_length` before printing a single string longer than 100,000 bytes.
 
 ## Checking
 

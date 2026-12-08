@@ -6,7 +6,7 @@
  "language": "lobster",
  "port_of": null,
  "problem_key": "codeforces:1508F",
- "revision": 1,
+ "revision": 2,
  "source_ids": [
   "codecontests/1508-f-optimal-encoding"
  ]
