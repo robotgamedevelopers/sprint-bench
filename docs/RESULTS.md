@@ -48,6 +48,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Opus 5.5 | 24 | 1 | 0 |
 | Haiku 5.5 | 23 | 2 | 0 |
 | MiniMax M4 | 18 | 7 | 0 |
+| Terra 6.1 | 16 | 9 | 0 |
 | DeepSeek v4.1 Flash | 14 | 11 | 0 |
 | Luna 6.0 | 2 | 23 | 0 |
 | Astra 6.2 | 0 | 0 | 25 |
@@ -56,7 +57,6 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Muse Wonder 1.0 | 0 | 0 | 25 |
 | Neon | 0 | 0 | 25 |
 | Sol 6.2 | 0 | 0 | 25 |
-| Terra 6.1 | 0 | 0 | 25 |
 
 ## Frontier
 

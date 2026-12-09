@@ -60,7 +60,7 @@ def verify_attributions(root, scores):
         'Pro': confirmed,
         'Flash': {'DeepSeek v4.1 Flash', 'Grok', 'Haiku 5.5', 'Sonnet 5.5', 'Luna 6.0', 'Terra 6.1'},
         'Heavy': {'Grok', 'MiniMax M4', 'DeepSeek v4.0 Pro', 'DeepSeek v4.1 Flash', 'Haiku 5.5',
-                  'Sonnet 5.5', 'Opus 5.5', 'Fable 5.2', 'Luna 6.0'},
+                  'Sonnet 5.5', 'Opus 5.5', 'Fable 5.2', 'Luna 6.0', 'Terra 6.1'},
     }
     # A withdrawn (pin, model) can return only through an accepted attribution, never the archive.
     withdrawn = set()
