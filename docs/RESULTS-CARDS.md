@@ -287,7 +287,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | java | codecontests-22-b-bargaining-table-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | java | codecontests-282-c-xor-and-or-java | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | java | codecontests-358-d-dima-and-hares-java | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | humaneval-115-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | humaneval-115-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | humaneval-134-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lobster | codecontests-677-a-vanya-and-fence-lobster | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | moo | codecontests-145-a-lucky-conversion-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -344,8 +344,8 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | c | codenet-p00753-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | c | codenet-p00754-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | c | codenet-p00836-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| c | codenet-p01093-c | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| c | codenet-p01094-c | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| c | codenet-p01093-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| c | codenet-p01094-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | c | codenet-p01101-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | c | codenet-p01109-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | c | codenet-p01880-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -356,7 +356,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | c | ex-binary-search-tree-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | c | ex-custom-set-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | c | ex-parallel-letter-frequency-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| c | ex-queen-attack-c | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| c | ex-queen-attack-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | c | humaneval-108-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | c | mbpp-103-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | c | mbpp-292-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -475,7 +475,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | csharp | humaneval-117-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | humaneval-26-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | port-reliable-sequence | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| csharp | serialize-bit-writer-csharp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| csharp | serialize-bit-writer-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | codecontests-1081-a-definite-game-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | codecontests-1091-a-new-year-and-the-christmas-ornament-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | codecontests-1114-a-got-any-grapes-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -511,12 +511,12 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | gdscript | mbpp-388-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | mbpp-414-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | mbpp-420-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-432-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-432-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | mbpp-439-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | mbpp-454-gdscript | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | mbpp-477-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | mbpp-557-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-56-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-56-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | mbpp-572-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | mbpp-586-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | mbpp-606-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -526,13 +526,13 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | gdscript | mbpp-71-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | mbpp-732-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | mbpp-754-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-770-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-770-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | mbpp-782-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | mbpp-787-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | mbpp-803-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | mbpp-809-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | mbpp-90-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-99-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-99-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | port-reliable-packet-header | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | go | bapc-2021-lopsidedlineup-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | codecontests-1081-a-definite-game-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -571,31 +571,31 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | go | humaneval-43-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | humaneval-73-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | humaneval-82-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| go | humaneval-89-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| go | humaneval-89-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | mbpp-264-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | mbpp-292-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | mbpp-293-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | mbpp-311-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | mbpp-388-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | mbpp-414-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| go | mbpp-432-go | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
+| go | mbpp-432-go | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
 | go | mbpp-439-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | mbpp-454-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | mbpp-458-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | mbpp-477-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | mbpp-557-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| go | mbpp-56-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| go | mbpp-586-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| go | mbpp-56-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| go | mbpp-586-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | mbpp-614-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | mbpp-623-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | mbpp-71-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | mbpp-754-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | mbpp-770-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| go | mbpp-782-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| go | mbpp-787-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| go | mbpp-782-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| go | mbpp-787-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | mbpp-803-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | mbpp-809-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| go | mbpp-90-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| go | mbpp-90-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | mbpp-99-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | goose | codecontests-1054-a-elevator-or-stairs-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | goose | codecontests-1081-a-definite-game-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
@@ -629,21 +629,21 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | goose | humaneval-89-goose | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  |
 | goose | mbpp-139-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | goose | mbpp-264-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| goose | mbpp-292-goose | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| goose | mbpp-292-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | goose | mbpp-311-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | goose | mbpp-388-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | goose | mbpp-414-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | goose | mbpp-420-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | goose | mbpp-432-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | goose | mbpp-439-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| goose | mbpp-458-goose | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| goose | mbpp-458-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | goose | mbpp-477-goose | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  |
 | goose | mbpp-557-goose | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  |
 | goose | mbpp-56-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
-| goose | mbpp-606-goose | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  |
+| goose | mbpp-606-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | goose | mbpp-614-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | goose | mbpp-623-goose | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  |
-| goose | mbpp-644-goose | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
+| goose | mbpp-644-goose | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  |
 | goose | mbpp-732-goose | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | goose | mbpp-737-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | goose | mbpp-754-goose | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  |
@@ -700,7 +700,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | java | humaneval-126-java | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | java | humaneval-128-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | java | humaneval-131-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| java | humaneval-14-java | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| java | humaneval-14-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | java | humaneval-140-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | java | humaneval-155-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | java | humaneval-157-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -730,14 +730,14 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | js | codenet-p01093-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | js | codenet-p01094-js | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | js | codenet-p01101-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| js | codenet-p01109-js | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| js | codenet-p01109-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | js | codenet-p01880-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | js | codenet-p02004-js | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | js | codenet-p02260-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | js | ex-basics-monitor-rush-js | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
-| js | ex-rate-limiter-js | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| js | ex-rate-limiter-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | js | humaneval-101-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| js | humaneval-120-js | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
+| js | humaneval-120-js | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  |
 | js | humaneval-126-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | js | humaneval-128-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | js | humaneval-14-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -755,14 +755,14 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | js | mbpp-259-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | js | mbpp-264-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | js | mbpp-283-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| js | mbpp-293-js | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| js | mbpp-308-js | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| js | mbpp-293-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| js | mbpp-308-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | js | mbpp-310-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | js | mbpp-311-js | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | js | mbpp-414-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | js | mbpp-420-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | js | mbpp-432-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| js | mbpp-454-js | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| js | mbpp-454-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | js | mbpp-458-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | js | mbpp-472-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | js | mbpp-477-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -813,13 +813,13 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | kotlin | mbpp-388-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | mbpp-414-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | mbpp-420-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-439-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-439-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | mbpp-454-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | mbpp-458-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | mbpp-477-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | mbpp-557-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | mbpp-586-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-606-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-606-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | mbpp-614-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | mbpp-616-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | mbpp-622-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -828,7 +828,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | kotlin | mbpp-71-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | mbpp-732-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | mbpp-782-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-787-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-787-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | mbpp-788-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | kotlin | mbpp-90-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | mbpp-99-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -848,7 +848,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | lobster | codecontests-50-a-domino-piling-lobster | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | lobster | codecontests-92-a-chips-lobster | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  |
 | lobster | codecontests-931-a-friends-meeting-lobster | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  |
-| lobster | mbpp-572-lobster | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  |
+| lobster | mbpp-572-lobster | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | lua | codecontests-1047-b-cover-points-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lua | codecontests-1081-a-definite-game-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lua | codecontests-1091-a-new-year-and-the-christmas-ornament-lua | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -994,7 +994,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | odin | ex-hamming-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | odin | ex-majority-element-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | odin | mbpp-139-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| odin | mbpp-606-odin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| odin | mbpp-606-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | codecontests-1096-f-inversion-expectation-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | codecontests-1185-g1-playlist-for-polycarp-easy-version-python | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | python | codecontests-1433-g-reducing-delivery-cost-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -1023,7 +1023,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | python | humaneval-162 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | humaneval-18-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | humaneval-26 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| python | humaneval-42-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| python | humaneval-42-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | humaneval-73-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | humaneval-89-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | humaneval-99-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -1033,7 +1033,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | python | mbpp-251-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | mbpp-259-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | mbpp-264-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| python | mbpp-283-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| python | mbpp-283-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | mbpp-292-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | mbpp-308-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | mbpp-310-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -1046,7 +1046,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | python | mbpp-557-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | mbpp-586-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | mbpp-606 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| python | mbpp-614-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| python | mbpp-614-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | mbpp-616-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | mbpp-623-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | python | mbpp-630-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -1099,7 +1099,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | rust | ex-hamming-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | ex-majority-element-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | humaneval-131-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| rust | humaneval-140-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| rust | humaneval-140-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | humaneval-155-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | humaneval-157-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | rust | humaneval-158-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -1145,11 +1145,11 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | scala | humaneval-26-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | humaneval-35-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | humaneval-43-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | humaneval-52-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| scala | humaneval-52-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | humaneval-82-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | humaneval-99-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | mbpp-118-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-139-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| scala | mbpp-139-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | mbpp-251-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | mbpp-259-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | mbpp-292-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -1159,7 +1159,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | scala | mbpp-414-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | mbpp-420-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | mbpp-439-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-458-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| scala | mbpp-458-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | mbpp-557-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | mbpp-586-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | mbpp-606-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -1170,7 +1170,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | scala | mbpp-71-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | mbpp-732-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | mbpp-782-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-787-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| scala | mbpp-787-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | mbpp-788-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
 | scala | mbpp-90-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | scala | mbpp-99-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -1190,7 +1190,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | starlark | humaneval-128-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | humaneval-131-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | humaneval-134-starlark | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | humaneval-14-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | humaneval-14-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | humaneval-140-starlark | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | humaneval-155-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | humaneval-157-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -1207,7 +1207,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | starlark | mbpp-103-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-118-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-132-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-139-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-139-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-170-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-251-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-259-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -1215,25 +1215,25 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | starlark | mbpp-292-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-308-starlark | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-311-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-388-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-388-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-414-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-420-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-432-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-439-starlark | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-454-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-432-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-439-starlark | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-454-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-458-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-472-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-472-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-477-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-557-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-56-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-56-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-586-starlark | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-606-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-614-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-616-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-644-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-71-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-732-starlark | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-99-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-732-starlark | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-99-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | starlark-nexus-server-wall | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1047-b-cover-points-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1054-a-elevator-or-stairs-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -1264,6 +1264,6 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | zig | codecontests-931-a-friends-meeting-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | zig | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | zig | codecontests-990-a-commentary-boxes-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| zig | ex-hamming-zig | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ | ✅ |
+| zig | ex-hamming-zig | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | zig | humaneval-159-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | zig | mbpp-606-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
