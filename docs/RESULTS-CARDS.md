@@ -50,7 +50,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | lobster | codecontests-183-c-cyclic-coloring-lobster | ❌ | ✅ | ✅ |  |  |  |  |  | ✅ | ✅ |  |  |  | ✅ | ✅ | ✅ |
 | lobster | codecontests-223-e-planar-graph-lobster | ✅ | ✅ | ✅ |  |  |  |  |  | ✅ | ✅ |  |  |  | ✅ | ✅ |  |
 | lobster | codecontests-29-d-ant-on-the-tree-lobster | ✅ | ✅ | ✅ |  |  |  |  |  | ✅ |  |  |  |  | ✅ | ✅ |  |
-| lobster | codecontests-594-e-cutting-the-line-lobster | ❌ | ✅ | ✅ |  |  |  |  |  |  | ✅ |  |  |  | ✅ | ✅ |  |
+| lobster | codecontests-594-e-cutting-the-line-lobster | ❌ | ✅ | ✅ |  |  |  |  |  | ❌ | ✅ |  |  |  | ✅ | ✅ |  |
 | lua | codecontests-1081-h-palindromic-magic-lua | ❌ | ✅ | ✅ |  |  |  |  |  | ❌ | ✅ |  |  |  | ❌ | ✅ | ✅ |
 | moo | codecontests-1056-h-detect-robots-moo | ❌ | ✅ | ✅ |  |  |  |  |  | ❌ | ✅ |  |  |  | ✅ | ✅ | ✅ |
 | odin | codecontests-230-c-shifts-odin | ❌ | ✅ | ✅ |  |  |  |  |  | ✅ | ✅ |  |  |  | ✅ | ✅ | ✅ |
@@ -102,10 +102,10 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | csharp | codecontests-1508-f-optimal-encoding-csharp | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ❌ | ✅ |
 | csharp | codecontests-23-b-party-csharp | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-474-d-flowers-csharp | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
-| gdscript | codecontests-1019-e-raining-season-gdscript | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |  | ✅ |
+| gdscript | codecontests-1019-e-raining-season-gdscript | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | gdscript | codecontests-1119-f-niyaz-and-small-degrees-gdscript | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |  | ❌ |
 | gdscript | codecontests-1131-a-sea-battle-gdscript | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
-| gdscript | codecontests-1172-e-nauuo-and-odt-gdscript | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |  | ❌ |
+| gdscript | codecontests-1172-e-nauuo-and-odt-gdscript | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ❌ | ❌ |
 | gdscript | codecontests-1562-a-the-miracle-and-the-sleeper-gdscript | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | gdscript | codecontests-714-e-sonya-and-problem-wihtout-a-legend-gdscript | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | gdscript | codecontests-988-f-rain-and-umbrellas-gdscript | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
@@ -255,7 +255,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | zig | codecontests-1353-f-decreasing-heights-zig | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1379-f2-chess-strikes-back-hard-version-zig | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1425-c-captain-of-knights-zig | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
-| zig | codecontests-1464-f-my-beautiful-madness-zig | ❌ | ✅ | ❌ | ✅ |  |  |  |  | ✅ |  |  | ✅ |
+| zig | codecontests-1464-f-my-beautiful-madness-zig | ❌ | ✅ | ❌ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1525-e-assimilation-iv-zig | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1534-g-a-new-beginning-zig | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1586-i-omkar-and-mosaic-zig | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ❌ | ✅ |
