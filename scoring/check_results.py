@@ -5,15 +5,14 @@ import re
 from collections import Counter
 from pathlib import Path
 
+from protocol import verify_protocol
 from revised_scores import package_identity
 
 
-def verify_attributions(root, scores):
-    live = {(tier, card, model): outcome for (tier, card), marks in scores.items()
-            for model, outcome in marks.items() if outcome}
+def package_pins(root, tiers):
     # The public slot can differ from both the browse filename and the package filename.
     pins = {}
-    for tier in {tier for tier, _, _ in live}:
+    for tier in tiers:
         for identity in (root / 'extra' / tier.lower()).rglob('*.identity.json'):
             package = identity.with_suffix('').with_suffix('.md')
             meta, pin = package_identity(package)
@@ -21,6 +20,13 @@ def verify_attributions(root, scores):
             if key in pins:
                 raise ValueError(f'Duplicate public package slot: {key}')
             pins[key] = pin
+    return pins
+
+
+def verify_attributions(root, scores):
+    live = {(tier, card, model): outcome for (tier, card), marks in scores.items()
+            for model, outcome in marks.items() if outcome}
+    pins = package_pins(root, {tier for tier, _, _ in live})
 
     accepted = set()
     with (root / 'scoring/accepted-model-attributions.csv').open(newline='', encoding='utf-8') as stream:
@@ -171,6 +177,11 @@ def verify(docs):
     from revised_scores import verify as verify_revised
     verify_revised(docs.parent, by_card)
     verify_attributions(docs.parent, by_card)
+    live = {(tier, card, model): outcome for (tier, card), marks in by_card.items()
+            for model, outcome in marks.items() if outcome}
+    with (docs.parent / 'scoring/accepted-model-attributions.csv').open(newline='', encoding='utf-8') as stream:
+        attributed = {(r['tier'], r['card'], r['model']): r for r in csv.DictReader(stream)}
+    verify_protocol(docs.parent, live, package_pins(docs.parent, {t for t, _, _ in live}), attributed)
     with rulings.open(newline='') as stream:
         for row in csv.DictReader(stream):
             actual = by_card[row['tier'], row['card']][row['model']]
