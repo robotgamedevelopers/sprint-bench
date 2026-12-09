@@ -9,7 +9,7 @@ base_files_sha256: 709c61189f640d4d91deb3e12bf19cae7557fb330bc2e9344eac29fe871f1
 cases_sha256: 5128cd1ea0ada5f3a5d41275afac62a39a0dc37c9357af05dbcc18c2d295403d
 owned: main.lobster
 licence: CC-BY-4.0
-notice: extra/pro/corpus/lobster2/codecontests-21-c-stripe-2-lobster.base/NOTICE.md
+notice: extra/frontier/corpus/lobster2/codecontests-21-c-stripe-2-lobster.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.lobster

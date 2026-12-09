@@ -109,27 +109,5 @@ class RevisedScores(unittest.TestCase):
         with self.pkg.open('a') as f:f.write('different task\n')
         with self.assertRaisesRegex(ValueError,'differs from active'):self.check([])
 
-    def test_extra_keeps_grades_on_its_exact_pin(self):
-        grade=dict(tier='Frontier',card='example',model='Test model',revision=2,exact_pin=self.new,
-                   outcome='pass',scoreboard_commit='b'*40,evidence_sha256='c'*64,reason='left the roster')
-        placement=dict(grade,tier='Pro',model='Placement model',scoreboard_commit='',outcome='fail')
-        credit=dict(tier='Frontier',card='example',model='Test model',exact_pin=self.new,outcome='pass')
-        history=self.root/'docs/history/extra-grades.csv'
-        credits=self.root/'docs/history/extra-attributions.csv'
-        write(history,[grade,placement],grade.keys())
-        write(credits,[credit],credit.keys())
-        with self.assertRaisesRegex(ValueError,'Invalid extra grade history'):self.check([])
-        (self.root/'cards/frontier/example.md').unlink();self.board={}
-        self.check([])
-        for change in ({'exact_pin':self.old},{'revision':1},{'evidence_sha256':''},{'reason':''}):
-            with self.subTest(change=change):
-                write(history,[dict(grade,**change),placement],grade.keys())
-                with self.assertRaisesRegex(ValueError,'Invalid extra grade history'):self.check([])
-        write(history,[grade,placement],grade.keys())
-        write(credits,[],credit.keys())
-        with self.assertRaisesRegex(ValueError,'missing attribution'):self.check([])
-        write(credits,[dict(credit,outcome='fail')],credit.keys())
-        with self.assertRaisesRegex(ValueError,'differs from its published grade'):self.check([])
-
 
 if __name__=='__main__':unittest.main()

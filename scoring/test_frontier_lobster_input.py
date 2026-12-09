@@ -7,18 +7,7 @@ import subprocess
 import tempfile
 import unittest
 
-ROOT = Path(__file__).resolve().parents[1]
-# The eight Lobster cards revised together for Frontier; some now sit in Pro extras.
-SLOTS = (
-    "codecontests-1129-d-isolation-lobster",
-    "codecontests-1216-f-wi-fi-lobster",
-    "codecontests-13-e-holes-lobster",
-    "codecontests-1370-e-binary-subsequence-rotation-lobster",
-    "codecontests-1508-f-optimal-encoding-lobster",
-    "codecontests-21-c-stripe-2-lobster",
-    "codecontests-230-c-shifts-lobster",
-    "codecontests-865-d-buy-low-sell-high-lobster",
-)
+BASE = Path(__file__).resolve().parents[1] / "extra/frontier/corpus/lobster2"
 
 
 def max_rows(slot):
@@ -56,8 +45,7 @@ class FrontierLobsterInputTest(unittest.TestCase):
                         f"input was {len(data)} bytes, output was {len(run.stdout)} bytes")
 
     def test_all_starters(self):
-        starters = sorted(p for slot in SLOTS
-                          for p in ROOT.glob(f"extra/*/corpus/lobster2/{slot}.base/main.lobster"))
+        starters = sorted(BASE.glob("*.base/main.lobster"))
         self.assertEqual(len(starters), 8)
         with tempfile.TemporaryDirectory() as tmp:
             program = Path(tmp) / "main.lobster"

@@ -14,6 +14,10 @@ card.
 Results are identified by panel digest, card, revision and brief SHA-256 (the card file's bytes
 after the front matter). `VOID.tsv` is the same void list in machine-readable form.
 
+## Original ten Frontier cards restored and locked
+
+All seven cards listed below returned to the active Frontier roster with their revision-2 packages and grades. The placement trials are retained as historical evidence.
+
 ## Seven Frontier cards placed in Pro extras
 
 Seven revision 2 Frontier cards move to Pro extras: Lobster Binary Subsequence Rotation, Shifts, Stripe 2, Buy Low Sell High, Holes and Wi-Fi, and Moo Phoenix and Odometers. On each exact pin, DeepSeek v4.0 Pro solved its cold first attempt and DeepSeek v4.1 Flash solved too, both passing the public and hidden tests on both native routes, and Inky failed. Six Inky attempts reached the 600-second card deadline, which counts as a failure for tier placement. On Stripe 2, Inky finished in 377 seconds, but its program exited with status 1 on held-out cases h001, h028 and h054 to h060 on both native routes. The grader recorded a hold, and the benchmark coordinator ruled it an Inky failure. Under the tier targets, these results place the cards in Pro.

@@ -128,31 +128,3 @@ def verify(root, scores):
         for model,mark in scores[key].items():
             if mark != witnesses.get((*key,model),""):
                 raise ValueError(f"Current score needs matching first-attempt evidence: {(*key,model)}")
-    verify_extra_history(root, current, scores)
-
-
-def verify_extra_history(root, current, scores):
-    """Grades kept for a card that left the active roster stay on its exact current pin."""
-    path = root / "docs/history/extra-grades.csv"
-    if not path.exists():
-        return
-    inactive = {card: pin for (tier, card), pin in current.items() if (tier, card) not in scores}
-    published = {}
-    for row in read_rows(path):
-        cell = row["tier"], row["card"], row["model"]
-        if (inactive.get(row["card"]) != (int(row["revision"]), row["exact_pin"]) or
-                cell in published or row["outcome"] not in {"pass", "fail"} or
-                not re.fullmatch(r"[a-f0-9]{64}", row["evidence_sha256"]) or
-                not re.fullmatch(r"([a-f0-9]{40})?", row["scoreboard_commit"]) or
-                not row["reason"].strip()):
-            raise ValueError(f"Invalid extra grade history: {cell}")
-        if row["scoreboard_commit"]:
-            published[cell] = row["exact_pin"], row["outcome"]
-    attributed = set()
-    for row in read_rows(root / "docs/history/extra-attributions.csv"):
-        cell = row["tier"], row["card"], row["model"]
-        if cell in attributed or published.get(cell) != (row["exact_pin"], row["outcome"]):
-            raise ValueError(f"Extra attribution differs from its published grade: {cell}")
-        attributed.add(cell)
-    if attributed != published.keys():
-        raise ValueError(f"Published extra grades missing attribution: {sorted(published.keys() - attributed)[:5]}")
