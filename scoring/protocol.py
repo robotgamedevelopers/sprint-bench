@@ -31,8 +31,18 @@ ORIGINS = ('model', 'starter', 'none')
 ATTEMPT_FIELDS = ('tier', 'card', 'model', 'exact_pin', 'attempt_id', 'harness', 'requested_model',
                   'effort', 'toolchains', 'preflight', 'source_sha256', 'sealed_sha256', 'verdict',
                   'limit', 'native', 'code_origin', 'cause', 'resolution', 'replaces', 'breach',
-                  'receipt_sha256')
+                  'receipt_sha256', 'lane', 'sealed_utc')
 GRANDFATHER_FIELDS = ('kind', 'tier', 'card', 'model', 'exact_pin', 'outcome', 'commit')
+LANE_FIELDS = ('lane', 'manifest', 'manifest_sha256', 'host', 'toolchains', 'models', 'requested_model',
+               'effort', 'sealed_after', 'ruling', 'admitted_commit')
+INFLIGHT_CELL_FIELDS = ('lane', 'tier', 'card', 'model', 'exact_pin')
+
+# Lanes launched before the launcher existed (coordinator's ruling, 2026-12-09), by manifest
+# SHA-256. Closed: a lane leaves when its cells are published; none is ever added.
+ADMITTED_LANES = {
+    'emma-hydrogen-redo-20261209': '7455b75ed406e5fa2a838b21576266305d9a0088eb2b1b3e3925e26d0b41c4f5',
+    'aurora-wonder-heavy-20261209': '7a9898c6385b43421a02886551fc5ce867d1f5f0e42b6891d90785b027e95aad',
+}
 HEX = re.compile(r'[a-f0-9]{64}')
 BREACH = re.compile(r'breach:[1-6]\s+\S.*')
 
@@ -63,6 +73,77 @@ def file_hashes(text, what, cell):
     return value
 
 
+def toolchain_map(text):
+    try:
+        tools = json.loads(text or 'null')
+    except ValueError:
+        return None
+    if not isinstance(tools, dict) or not tools or not all(
+            isinstance(k, str) and k.strip() and isinstance(v, str) and v.strip() for k, v in tools.items()):
+        return None
+    return tools
+
+
+def utc(text):
+    from datetime import datetime
+    try:
+        stamp = datetime.fromisoformat(text.replace('Z', '+00:00'))
+    except (ValueError, AttributeError):
+        return None
+    return stamp if stamp.tzinfo else None
+
+
+def verify_lanes(root, by_id, read_at):
+    """Refuse an attempt from a lane that is not admitted, or outside what its lane admits."""
+    lanes = {}
+    for row in read_csv(root / 'scoring/inflight-lanes.csv', LANE_FIELDS):
+        lane = row['lane']
+        if lane in lanes or ADMITTED_LANES.get(lane) != row['manifest_sha256']:
+            raise ValueError(f'In-flight lane not admitted (closed list): {lane}')
+        try:
+            models = json.loads(row['models'])
+        except ValueError:
+            models = None
+        if (not row['host'].strip() or not toolchain_map(row['toolchains']) or not row['ruling'].strip()
+                or not isinstance(models, list) or not models or not row['effort'].strip()
+                or (row['sealed_after'] and not utc(row['sealed_after']))
+                or not re.fullmatch(r'[0-9a-f]{40}', row['admitted_commit'])):
+            raise ValueError(f'In-flight lane needs host, toolchains, models, effort, ruling and admitting commit: {lane}')
+        admitted = list(csv.DictReader(read_at(row['admitted_commit'], 'scoring/inflight-lanes.csv').splitlines()))
+        if not any(r['lane'] == lane and r['manifest_sha256'] == row['manifest_sha256'] for r in admitted):
+            raise ValueError(f'In-flight lane is not in the list at its admitting commit: {lane}')
+        lanes[lane] = dict(row, models=models)
+    cells = set()
+    for row in read_csv(root / 'scoring/inflight-cells.csv', INFLIGHT_CELL_FIELDS):
+        key = tuple(row[f] for f in INFLIGHT_CELL_FIELDS)
+        if row['lane'] not in lanes or key in cells:
+            raise ValueError(f'In-flight cell of an unlisted lane, or listed twice: {key}')
+        cells.add(key)
+    for lane in lanes.values():
+        at = read_at(lane['admitted_commit'], 'scoring/inflight-cells.csv')
+        admitted = {tuple(r[f] for f in INFLIGHT_CELL_FIELDS) for r in csv.DictReader(at.splitlines())}
+        if not {c for c in cells if c[0] == lane['lane']} <= admitted:
+            raise ValueError(f'In-flight cells added after admission: {lane["lane"]}')
+
+    for row in by_id.values():
+        if not row['lane']:
+            continue
+        cell = row['tier'], row['card'], row['model']
+        lane = lanes.get(row['lane'])
+        if lane is None:
+            raise ValueError(f'Attempt from a lane not on the in-flight list: {row["lane"]}: {cell}')
+        if (row['lane'], *cell, row['exact_pin']) not in cells:
+            raise ValueError(f'Cell is not in its in-flight lane: {cell}')
+        if row['model'] not in lane['models'] or row['effort'].lower() != lane['effort'].lower():
+            raise ValueError(f'In-flight attempt model or effort differs from its lane: {cell}')
+        if lane['requested_model'] and row['requested_model'] != lane['requested_model']:
+            raise ValueError(f'In-flight attempt launched a different model than its lane admits: {cell}')
+        if lane['sealed_after']:
+            sealed = utc(row['sealed_utc'])
+            if sealed is None or sealed <= utc(lane['sealed_after']):
+                raise ValueError(f'In-flight seal is not after its lane\'s cut-off: {cell}')
+
+
 def check_attempt(row):
     """Refuse one attempts.csv row that breaks the protocol on its own."""
     cell = row['tier'], row['card'], row['model']
@@ -74,15 +155,17 @@ def check_attempt(row):
     for field in ('harness', 'requested_model', 'effort'):
         if not row[field].strip():
             raise ValueError(f'Receipt lacks {field}: {cell}')
-    try:
-        tools = json.loads(row['toolchains'] or 'null')
-    except ValueError:
-        tools = None
-    if not isinstance(tools, dict) or not tools or not all(
-            isinstance(k, str) and k.strip() and isinstance(v, str) and v.strip() for k, v in tools.items()):
-        raise ValueError(f'Receipt lacks toolchain versions: {cell}')
-    if row['preflight'] != 'pass':
-        raise ValueError(f'Attempt did not pass pre-flight: {cell}')
+    if row['lane']:
+        # an admitted in-flight lane: no launcher, toolchains recorded once for the lane's host
+        if row['preflight'] != 'inflight' or row['toolchains'].strip():
+            raise ValueError(f'In-flight attempt must say preflight=inflight and leave toolchains to its lane: {cell}')
+        if verdict == 'fail' and row['code_origin'] != 'model':
+            raise ValueError(f'An in-flight fail needs model-written code graded red or a crash: {cell}')
+    else:
+        if not toolchain_map(row['toolchains']):
+            raise ValueError(f'Receipt lacks toolchain versions: {cell}')
+        if row['preflight'] != 'pass':
+            raise ValueError(f'Attempt did not pass pre-flight: {cell}')
     if not HEX.fullmatch(row['receipt_sha256']):
         raise ValueError(f'Attempt without a receipt hash: {cell}')
     if row['native'] not in NATIVE or row['code_origin'] not in ORIGINS:
@@ -174,11 +257,12 @@ def epoch_published(read):
     return cells, withdrawn
 
 
-def verify_protocol(root, live, pins, attributions, read_epoch=None):
+def verify_protocol(root, live, pins, attributions, read_epoch=None, read_at=None):
     """live: (tier, card, model) -> outcome; pins: (tier, card) -> exact pin;
     attributions: (tier, card, model) -> accepted attribution row."""
     attempts = read_csv(root / 'scoring/attempts.csv', ATTEMPT_FIELDS)
     standing, by_id = scored_attempts(attempts)
+    verify_lanes(root, by_id, read_at or (lambda commit, path: git_reader(root, commit)(path)))
 
     grandfather = read_csv(root / 'scoring/protocol-grandfathered.csv', GRANDFATHER_FIELDS)
     old_cells, old_withdrawals = {}, set()

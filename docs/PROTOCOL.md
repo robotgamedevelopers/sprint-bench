@@ -74,10 +74,23 @@ launcher's receipt:
 | `resolution` | For `hold` and `interrupted`: `rerun:<attempt_id>`, `rerun-queued` or `resolved:<text>`. |
 | `replaces`, `breach` | For a rerun of a pass or fail: the attempt it replaces and the section it broke. |
 | `receipt_sha256` | SHA-256 of the launcher's receipt in sprint-bench-solutions. |
+| `lane` | Empty for a launcher attempt; else the admitted in-flight lane. |
+| `sealed_utc` | When the solver's files were sealed (ISO 8601, UTC). |
 
 `scoring/protocol-grandfathered.csv` lists the cells and withdrawals already published when this
 protocol was adopted, with that commit. Nothing is added to it; a grandfathered cell whose grade
 or pin changes has to come back through `attempts.csv`.
+
+## In-flight lanes
+
+Lanes launched before the launcher (34833423) cannot have launcher receipts.
+`scoring/inflight-lanes.csv` names each admitted lane by its manifest SHA-256, its host, the host's
+toolchain versions (recorded once for the lane), its models and effort, any seal cut-off, the
+coordinator's ruling and the commit that admitted it; `scoring/inflight-cells.csv` lists its
+unpublished cells. The list is closed (`ADMITTED_LANES` in `scoring/protocol.py`) and only shrinks.
+A cell of a listed lane publishes with `preflight` = `inflight`, no per-run toolchains, a passed seal
+check, the launch model and effort in the receipt, and a model-code grade (green for a pass, red or a
+crash for a fail). Every other rule applies.
 
 ## Launching
 
