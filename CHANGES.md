@@ -15,6 +15,10 @@ Results are identified by panel digest, card, revision and brief SHA-256 (the ca
 after the front matter). `VOID.tsv` is the same void list in machine-readable form.
 
 
+## Crash detail on stdout
+
+The corpus judge (`scoring/corpus/check.py`) now quotes the last 400 bytes of a program's stdout when it exits nonzero with empty stderr. Lobster's VM reports errors such as "index 1000 out of range" on stdout, so these crashes no longer look silent. Only the failure text changes: no verdict, case or card changes, and no result is voided.
+
 ## Catalog CI and frozen input archives
 
 Sea Battle port identities now reference the installed C++ revision 2. Their own

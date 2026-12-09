@@ -316,7 +316,12 @@ def run_stdio(spec, root, env, scale):
             return 123
         have = p.stdout.decode("utf-8", "replace")
         if p.returncode != 0:
-            say(f"FAIL {cid}: exited with status {p.returncode}: {p.stderr.decode('utf-8', 'replace')[-300:]!r}")
+            detail = repr(p.stderr.decode("utf-8", "replace")[-300:])
+            if not p.stderr.strip():
+                # some runtimes (Lobster's VM) report a crash on stdout: quote its tail so the
+                # failure says why; the verdict is the same either way
+                detail += f"; stdout tail {p.stdout[-400:].decode('utf-8', 'replace')!r}"
+            say(f"FAIL {cid}: exited with status {p.returncode}: {detail}")
             continue
         if "stdout" in want:
             ok = stdout_equal(iface, want["stdout"], have)
