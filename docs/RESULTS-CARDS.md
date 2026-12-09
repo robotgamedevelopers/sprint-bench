@@ -37,7 +37,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | goose | codecontests-1019-e-raining-season-goose | ❌ | ✅ | ✅ |  |  |  |  |  | ✅ | ✅ |  |  |  | ✅ | ✅ | ✅ |
 | java | codecontests-1030-g-linear-congruential-generator-java | ❌ | ✅ | ✅ |  |  |  |  |  | ✅ | ✅ |  |  |  | ✅ | ✅ | ✅ |
 | java | codecontests-128-e-birthday-java | ❌ | ✅ |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |  |
-| kotlin | codecontests-1361-e-james-and-the-chase-kotlin |  | ✅ | ✅ |  |  |  |  |  |  | ✅ |  |  |  | ✅ | ✅ | ✅ |
+| kotlin | codecontests-1361-e-james-and-the-chase-kotlin | ✅ | ✅ | ✅ |  |  |  |  |  |  | ✅ |  |  |  | ✅ | ✅ | ✅ |
 | lobster | codecontests-1054-h-epic-convolution-lobster | ✅ | ✅ |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |  |
 | lobster | codecontests-1142-d-foreigner-lobster | ✅ | ✅ |  |  |  |  |  |  | ✅ | ✅ |  |  |  |  |  |  |
 | lobster | codecontests-1238-g-adilbek-and-the-watering-system-lobster | ✅ | ✅ |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |  |
@@ -103,7 +103,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | csharp | codecontests-23-b-party-csharp | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-474-d-flowers-csharp | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ❌ |  | ✅ | ✅ |
 | gdscript | codecontests-1019-e-raining-season-gdscript | ❌ | ✅ | ✅ | ✅ |  |  |  |  |  |  |  | ✅ |
-| gdscript | codecontests-1119-f-niyaz-and-small-degrees-gdscript | ❌ | ✅ |  | ✅ |  |  |  |  | ✅ |  |  | ❌ |
+| gdscript | codecontests-1119-f-niyaz-and-small-degrees-gdscript | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |  | ❌ |
 | gdscript | codecontests-1131-a-sea-battle-gdscript | ❌ | ✅ | ✅ | ✅ |  |  |  |  |  |  | ✅ | ✅ |
 | gdscript | codecontests-1172-e-nauuo-and-odt-gdscript | ❌ | ✅ |  | ✅ |  |  |  |  | ✅ |  |  | ❌ |
 | gdscript | codecontests-1562-a-the-miracle-and-the-sleeper-gdscript | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
@@ -259,7 +259,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | zig | codecontests-1525-e-assimilation-iv-zig | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1534-g-a-new-beginning-zig | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1586-i-omkar-and-mosaic-zig | ❌ | ✅ | ✅ | ✅ |  |  |  |  |  |  |  | ✅ |
-| zig | codecontests-191-d-metro-scheme-zig | ❌ | ✅ | ✅ | ❌ |  |  |  |  |  |  |  | ✅ |
+| zig | codecontests-191-d-metro-scheme-zig | ❌ | ✅ | ✅ | ❌ |  |  |  |  |  |  | ✅ | ✅ |
 | zig | codecontests-407-d-largest-submatrix-3-zig | ❌ | ✅ | ✅ | ✅ |  |  |  |  |  |  |  | ✅ |
 | zig | codecontests-576-e-painting-edges-zig | ❌ | ✅ | ✅ | ✅ |  |  |  |  |  |  | ✅ | ✅ |
 
