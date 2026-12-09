@@ -50,7 +50,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | lobster | codecontests-183-c-cyclic-coloring-lobster | ❌ | ✅ | ✅ |  |  |  |  |  | ✅ | ✅ |  |  |  | ✅ | ✅ | ✅ |
 | lobster | codecontests-223-e-planar-graph-lobster | ✅ | ✅ |  |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |
 | lobster | codecontests-29-d-ant-on-the-tree-lobster | ✅ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| lobster | codecontests-594-e-cutting-the-line-lobster |  |  |  |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |
+| lobster | codecontests-594-e-cutting-the-line-lobster | ❌ |  |  |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |
 | lua | codecontests-1081-h-palindromic-magic-lua | ❌ | ✅ | ✅ |  |  |  |  |  | ❌ | ❌ |  |  |  | ❌ | ✅ | ✅ |
 | moo | codecontests-1056-h-detect-robots-moo | ❌ | ✅ | ✅ |  |  |  |  |  | ❌ | ❌ |  |  |  | ✅ | ✅ | ✅ |
 | odin | codecontests-230-c-shifts-odin | ❌ | ✅ | ✅ |  |  |  |  |  | ✅ | ✅ |  |  |  | ✅ | ✅ | ✅ |
@@ -102,7 +102,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | csharp | codecontests-1508-f-optimal-encoding-csharp | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ❌ | ✅ |
 | csharp | codecontests-23-b-party-csharp | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-474-d-flowers-csharp | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ❌ |  | ✅ | ✅ |
-| gdscript | codecontests-1019-e-raining-season-gdscript | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
+| gdscript | codecontests-1019-e-raining-season-gdscript | ❌ | ✅ |  | ✅ |  |  |  |  |  |  |  |  |
 | gdscript | codecontests-1119-f-niyaz-and-small-degrees-gdscript | ❌ | ✅ |  |  |  |  |  |  | ✅ |  |  |  |
 | gdscript | codecontests-1131-a-sea-battle-gdscript | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
 | gdscript | codecontests-1172-e-nauuo-and-odt-gdscript | ❌ | ✅ |  |  |  |  |  |  | ✅ |  |  |  |
@@ -145,7 +145,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | java | codecontests-396-d-on-sum-of-number-of-inversions-in-permutations-java | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | java | codecontests-630-g-challenge-pennants-java | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | js | cf-1154f-js | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
-| js | cf-1371f-js | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
+| js | cf-1371f-js | ❌ | ✅ |  | ✅ |  |  |  |  |  |  |  |  |
 | js | codecontests-1149-b-three-religions-js | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | js | codecontests-1181-d-irrigation-js | ❌ | ✅ |  | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | js | codecontests-1187-f-expected-square-beauty-js | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
@@ -373,7 +373,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | cpp | codecontests-1101-e-polycarp-s-new-job-cpp | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | cpp | codecontests-1107-b-digital-root-cpp | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | cpp | codecontests-1118-b-tanya-and-candies-cpp | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
-| cpp | codecontests-1131-a-sea-battle-cpp | ✅ | ✅ |  |  |  |  |  |  |  |
+| cpp | codecontests-1131-a-sea-battle-cpp | ✅ | ✅ | ✅ |  |  |  |  |  |  |
 | cpp | codecontests-1165-e-two-arrays-and-sum-of-functions-cpp | ✅ | ✅ | ✅ |  |  | ❌ |  | ✅ |  |
 | cpp | codecontests-1216-d-swords-cpp | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | cpp | codecontests-1216-e1-numerical-sequence-easy-version-cpp | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
@@ -478,7 +478,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | csharp | serialize-bit-writer-csharp | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | gdscript | codecontests-1081-a-definite-game-gdscript | ✅ | ✅ | ✅ |  |  | ❌ |  | ✅ |  |
 | gdscript | codecontests-1091-a-new-year-and-the-christmas-ornament-gdscript | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
-| gdscript | codecontests-1114-a-got-any-grapes-gdscript | ✅ | ✅ |  |  |  |  |  |  |  |
+| gdscript | codecontests-1114-a-got-any-grapes-gdscript | ✅ | ✅ | ✅ |  |  |  |  |  |  |
 | gdscript | codecontests-1459-b-move-and-turn-gdscript | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | gdscript | codecontests-448-d-multiplication-table-gdscript | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | gdscript | codecontests-617-a-elephant-gdscript | ✅ | ✅ | ✅ |  |  | ❌ |  | ✅ |  |
@@ -1235,12 +1235,12 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | starlark | mbpp-732-starlark | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | starlark | mbpp-99-starlark | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | starlark | starlark-nexus-server-wall | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
-| zig | codecontests-1047-b-cover-points-zig | ✅ | ✅ |  |  |  |  |  |  |  |
-| zig | codecontests-1054-a-elevator-or-stairs-zig | ✅ | ✅ |  |  |  | ✅ |  |  |  |
-| zig | codecontests-1091-a-new-year-and-the-christmas-ornament-zig | ✅ | ✅ |  |  |  |  |  |  |  |
-| zig | codecontests-1114-a-got-any-grapes-zig | ✅ | ✅ |  |  |  | ✅ |  |  |  |
-| zig | codecontests-112-a-petya-and-strings-zig | ✅ | ✅ |  |  |  | ✅ |  |  |  |
-| zig | codecontests-1131-a-sea-battle-zig | ✅ | ✅ |  |  |  |  |  |  |  |
+| zig | codecontests-1047-b-cover-points-zig | ✅ | ✅ | ✅ |  |  |  |  |  |  |
+| zig | codecontests-1054-a-elevator-or-stairs-zig | ✅ | ✅ | ✅ |  |  | ✅ |  |  |  |
+| zig | codecontests-1091-a-new-year-and-the-christmas-ornament-zig | ✅ | ✅ | ✅ |  |  |  |  |  |  |
+| zig | codecontests-1114-a-got-any-grapes-zig | ✅ | ✅ | ✅ |  |  | ✅ |  |  |  |
+| zig | codecontests-112-a-petya-and-strings-zig | ✅ | ✅ | ✅ |  |  | ✅ |  |  |  |
+| zig | codecontests-1131-a-sea-battle-zig | ✅ | ✅ | ✅ |  |  |  |  |  |  |
 | zig | codecontests-1167-a-telephone-number-zig | ✅ | ✅ |  |  |  |  |  |  |  |
 | zig | codecontests-1236-a-stones-zig | ✅ | ✅ |  |  |  | ✅ |  |  |  |
 | zig | codecontests-1271-a-suits-zig | ✅ | ✅ |  |  |  |  |  |  |  |
