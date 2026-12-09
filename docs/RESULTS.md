@@ -17,7 +17,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Haiku 5.5 | 996 | 4 | 0 |
 | Terra 6.1 | 930 | 61 | 9 |
 | Luna 6.0 | 869 | 126 | 5 |
-| Hydrogen | 704 | 0 | 296 |
+| Hydrogen | 469 | 0 | 531 |
 | Muse Spark 1.3 | 0 | 0 | 1000 |
 
 ## Pro
