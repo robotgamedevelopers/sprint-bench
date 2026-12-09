@@ -62,10 +62,10 @@ Each score uses the first attempt on that card. A completed attempt without a so
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
-| Fable 5.2 | 9 | 0 | 1 |
-| Opus 5.5 | 9 | 0 | 1 |
-| Astra 6.2 | 9 | 0 | 1 |
+| Fable 5.2 | 10 | 0 | 0 |
+| Opus 5.5 | 9 | 1 | 0 |
+| Astra 6.2 | 10 | 0 | 0 |
 | Carbon | 0 | 0 | 10 |
 | Hydrogen | 0 | 0 | 10 |
-| Muse Wonder | 2 | 0 | 8 |
+| Muse Wonder | 2 | 1 | 7 |
 | Neon | 0 | 0 | 10 |
