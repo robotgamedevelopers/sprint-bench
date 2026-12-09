@@ -1,8 +1,8 @@
 {
- "panel": "sprint-bench-panel-109",
- "digest": "f6c21e908e84c0efbf95de2aa9c39b9c45d7e20dc0ad509664485464af6ecb91",
- "version": "109",
- "scoring_sha256": "245dc55807f6d7b0e7d7b7cdc1cf51a6753405a6b006207296de75ef8ff4ed41",
+ "panel": "sprint-bench-panel-110",
+ "digest": "174c60ec0007f5b02119d11248719f4498e66d45ec06180fc51610a36fd13814",
+ "version": "110",
+ "scoring_sha256": "891662be1947f47acab50e2d87ccdf47487f71d1588ade956c9842e9b283972a",
  "cards": [
   {
    "card": "c2/128-bit-integers-and-fixed-point",
@@ -1398,7 +1398,7 @@
   }
  ],
  "replaces": {
-  "panel": "sprint-bench-panel-108",
-  "digest": "2b9012252bf885a952c05075ef886c94021a573f9c41c6862f7791790262f70e"
+  "panel": "sprint-bench-panel-109",
+  "digest": "f6c21e908e84c0efbf95de2aa9c39b9c45d7e20dc0ad509664485464af6ecb91"
  }
 }

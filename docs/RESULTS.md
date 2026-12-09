@@ -33,7 +33,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Haiku 5.5 | 191 | 9 | 0 |
 | Terra 6.1 | 190 | 10 | 0 |
 | MiniMax M4 | 181 | 19 | 0 |
-| Luna 6.0 | 119 | 80 | 1 |
+| Luna 6.0 | 119 | 81 | 0 |
 | inky | 0 | 200 | 0 |
 | Muse Spark 1.3 | 0 | 0 | 200 |
 
