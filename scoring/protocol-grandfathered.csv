@@ -7577,7 +7577,6 @@ cell,Heavy,codecontests-1361-e-james-and-the-chase-kotlin,Neon,decbd0fb0304ada4b
 cell,Heavy,codecontests-1361-e-james-and-the-chase-kotlin,Opus 5.5,decbd0fb0304ada4bc3dc104ef84acf299ee5287bb00876992d1a6107ed5ea67,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Heavy,codecontests-1361-e-james-and-the-chase-kotlin,Sol 6.2,decbd0fb0304ada4bc3dc104ef84acf299ee5287bb00876992d1a6107ed5ea67,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Heavy,codecontests-1361-e-james-and-the-chase-kotlin,Sonnet 5.5,decbd0fb0304ada4bc3dc104ef84acf299ee5287bb00876992d1a6107ed5ea67,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
-cell,Heavy,codecontests-1361-e-james-and-the-chase-kotlin,Terra 6.1,decbd0fb0304ada4bc3dc104ef84acf299ee5287bb00876992d1a6107ed5ea67,fail,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Heavy,codecontests-1392-i-kevin-and-grid-lobster,Astra 6.2,5b63f5b11bf30e621421a77356f2173254b135b298319f3201aa719bd705ad79,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Heavy,codecontests-1392-i-kevin-and-grid-lobster,DeepSeek v4.0 Pro,5b63f5b11bf30e621421a77356f2173254b135b298319f3201aa719bd705ad79,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Heavy,codecontests-1392-i-kevin-and-grid-lobster,DeepSeek v4.1 Flash,5b63f5b11bf30e621421a77356f2173254b135b298319f3201aa719bd705ad79,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
@@ -7861,7 +7860,6 @@ cell,Pro,codecontests-1037-g-a-game-on-strings-moo,Hydrogen,360297f55224bb5dc836
 cell,Pro,codecontests-1037-g-a-game-on-strings-moo,MiniMax M4,360297f55224bb5dc83603075331aaac1e46d0606a05d78405046f5cd7a2d0e9,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1037-g-a-game-on-strings-moo,Sol 6.2,360297f55224bb5dc83603075331aaac1e46d0606a05d78405046f5cd7a2d0e9,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1037-g-a-game-on-strings-moo,Sonnet 5.5,360297f55224bb5dc83603075331aaac1e46d0606a05d78405046f5cd7a2d0e9,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
-cell,Pro,codecontests-1037-g-a-game-on-strings-moo,Terra 6.1,360297f55224bb5dc83603075331aaac1e46d0606a05d78405046f5cd7a2d0e9,fail,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1037-g-a-game-on-strings-moo,inky,360297f55224bb5dc83603075331aaac1e46d0606a05d78405046f5cd7a2d0e9,fail,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1037-g-a-game-on-strings-scala,DeepSeek v4.0 Pro,21658a86adaed67cd25bfb76d147449fa480d8d4949687fd218396046af0add3,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1037-g-a-game-on-strings-scala,DeepSeek v4.1 Flash,21658a86adaed67cd25bfb76d147449fa480d8d4949687fd218396046af0add3,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
@@ -8051,7 +8049,6 @@ cell,Pro,codecontests-1137-e-train-car-selection-lua,DeepSeek v4.1 Flash,edba186
 cell,Pro,codecontests-1137-e-train-car-selection-lua,Grok,edba186dbbef3bd0d1ead24656e4ffc489dd0c86aadf92ccae39dc9117a4fff1,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1137-e-train-car-selection-lua,Haiku 5.5,edba186dbbef3bd0d1ead24656e4ffc489dd0c86aadf92ccae39dc9117a4fff1,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1137-e-train-car-selection-lua,Hydrogen,edba186dbbef3bd0d1ead24656e4ffc489dd0c86aadf92ccae39dc9117a4fff1,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
-cell,Pro,codecontests-1137-e-train-car-selection-lua,Luna 6.0,edba186dbbef3bd0d1ead24656e4ffc489dd0c86aadf92ccae39dc9117a4fff1,fail,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1137-e-train-car-selection-lua,MiniMax M4,edba186dbbef3bd0d1ead24656e4ffc489dd0c86aadf92ccae39dc9117a4fff1,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1137-e-train-car-selection-lua,Sol 6.2,edba186dbbef3bd0d1ead24656e4ffc489dd0c86aadf92ccae39dc9117a4fff1,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1137-e-train-car-selection-lua,Sonnet 5.5,edba186dbbef3bd0d1ead24656e4ffc489dd0c86aadf92ccae39dc9117a4fff1,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
@@ -8166,7 +8163,6 @@ cell,Pro,codecontests-1202-f-you-are-given-some-letters-js,DeepSeek v4.1 Flash,4
 cell,Pro,codecontests-1202-f-you-are-given-some-letters-js,Grok,48a66d6002c9046c1aa2ed903b5af1f7cc7347f30e83ee0c7c1b37c5bcf6f689,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1202-f-you-are-given-some-letters-js,Haiku 5.5,48a66d6002c9046c1aa2ed903b5af1f7cc7347f30e83ee0c7c1b37c5bcf6f689,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1202-f-you-are-given-some-letters-js,Hydrogen,48a66d6002c9046c1aa2ed903b5af1f7cc7347f30e83ee0c7c1b37c5bcf6f689,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
-cell,Pro,codecontests-1202-f-you-are-given-some-letters-js,Luna 6.0,48a66d6002c9046c1aa2ed903b5af1f7cc7347f30e83ee0c7c1b37c5bcf6f689,fail,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1202-f-you-are-given-some-letters-js,MiniMax M4,48a66d6002c9046c1aa2ed903b5af1f7cc7347f30e83ee0c7c1b37c5bcf6f689,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1202-f-you-are-given-some-letters-js,Sol 6.2,48a66d6002c9046c1aa2ed903b5af1f7cc7347f30e83ee0c7c1b37c5bcf6f689,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1202-f-you-are-given-some-letters-js,Sonnet 5.5,48a66d6002c9046c1aa2ed903b5af1f7cc7347f30e83ee0c7c1b37c5bcf6f689,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
@@ -8501,7 +8497,6 @@ cell,Pro,codecontests-1366-g-construct-the-string-lua,Hydrogen,b070b5a48b067be3d
 cell,Pro,codecontests-1366-g-construct-the-string-lua,MiniMax M4,b070b5a48b067be3d8a4c23be10fd94fa70fc5c2c4142d5955a1ee9295de9030,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1366-g-construct-the-string-lua,Sol 6.2,b070b5a48b067be3d8a4c23be10fd94fa70fc5c2c4142d5955a1ee9295de9030,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1366-g-construct-the-string-lua,Sonnet 5.5,b070b5a48b067be3d8a4c23be10fd94fa70fc5c2c4142d5955a1ee9295de9030,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
-cell,Pro,codecontests-1366-g-construct-the-string-lua,Terra 6.1,b070b5a48b067be3d8a4c23be10fd94fa70fc5c2c4142d5955a1ee9295de9030,fail,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1366-g-construct-the-string-lua,inky,b070b5a48b067be3d8a4c23be10fd94fa70fc5c2c4142d5955a1ee9295de9030,fail,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1370-e-binary-subsequence-rotation-kotlin,DeepSeek v4.0 Pro,cc9fbeae4cbb369349f32c114fadc2b4f2208307285daae3268748a96f1c9640,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1370-e-binary-subsequence-rotation-kotlin,DeepSeek v4.1 Flash,cc9fbeae4cbb369349f32c114fadc2b4f2208307285daae3268748a96f1c9640,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
@@ -8511,7 +8506,6 @@ cell,Pro,codecontests-1370-e-binary-subsequence-rotation-kotlin,Hydrogen,cc9fbea
 cell,Pro,codecontests-1370-e-binary-subsequence-rotation-kotlin,MiniMax M4,cc9fbeae4cbb369349f32c114fadc2b4f2208307285daae3268748a96f1c9640,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1370-e-binary-subsequence-rotation-kotlin,Sol 6.2,cc9fbeae4cbb369349f32c114fadc2b4f2208307285daae3268748a96f1c9640,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1370-e-binary-subsequence-rotation-kotlin,Sonnet 5.5,cc9fbeae4cbb369349f32c114fadc2b4f2208307285daae3268748a96f1c9640,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
-cell,Pro,codecontests-1370-e-binary-subsequence-rotation-kotlin,Terra 6.1,cc9fbeae4cbb369349f32c114fadc2b4f2208307285daae3268748a96f1c9640,fail,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1370-e-binary-subsequence-rotation-kotlin,inky,cc9fbeae4cbb369349f32c114fadc2b4f2208307285daae3268748a96f1c9640,fail,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1370-e-binary-subsequence-rotation-lua,DeepSeek v4.0 Pro,9dade6b0c77eea4eaea59d0bf8653211ff05fe94d1b5802805da3ef0f4064a0f,fail,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1370-e-binary-subsequence-rotation-lua,DeepSeek v4.1 Flash,9dade6b0c77eea4eaea59d0bf8653211ff05fe94d1b5802805da3ef0f4064a0f,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
@@ -8622,7 +8616,6 @@ cell,Pro,codecontests-1433-g-reducing-delivery-cost-lobster,DeepSeek v4.1 Flash,
 cell,Pro,codecontests-1433-g-reducing-delivery-cost-lobster,Grok,f0e46263fe76e38ae268e619824c7acc3606f66f3bf2f2ac52d8f277e79ac267,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1433-g-reducing-delivery-cost-lobster,Haiku 5.5,f0e46263fe76e38ae268e619824c7acc3606f66f3bf2f2ac52d8f277e79ac267,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1433-g-reducing-delivery-cost-lobster,Hydrogen,f0e46263fe76e38ae268e619824c7acc3606f66f3bf2f2ac52d8f277e79ac267,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
-cell,Pro,codecontests-1433-g-reducing-delivery-cost-lobster,Luna 6.0,f0e46263fe76e38ae268e619824c7acc3606f66f3bf2f2ac52d8f277e79ac267,fail,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1433-g-reducing-delivery-cost-lobster,MiniMax M4,f0e46263fe76e38ae268e619824c7acc3606f66f3bf2f2ac52d8f277e79ac267,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1433-g-reducing-delivery-cost-lobster,Sol 6.2,f0e46263fe76e38ae268e619824c7acc3606f66f3bf2f2ac52d8f277e79ac267,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1433-g-reducing-delivery-cost-lobster,Sonnet 5.5,f0e46263fe76e38ae268e619824c7acc3606f66f3bf2f2ac52d8f277e79ac267,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
@@ -8706,7 +8699,6 @@ cell,Pro,codecontests-1455-f-string-and-operations-lua,DeepSeek v4.1 Flash,28373
 cell,Pro,codecontests-1455-f-string-and-operations-lua,Grok,283735c07f9835898fc873741cdf0c66105ffcea56b9115e12178cda4bef9f43,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1455-f-string-and-operations-lua,Haiku 5.5,283735c07f9835898fc873741cdf0c66105ffcea56b9115e12178cda4bef9f43,fail,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1455-f-string-and-operations-lua,Hydrogen,283735c07f9835898fc873741cdf0c66105ffcea56b9115e12178cda4bef9f43,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
-cell,Pro,codecontests-1455-f-string-and-operations-lua,Luna 6.0,283735c07f9835898fc873741cdf0c66105ffcea56b9115e12178cda4bef9f43,fail,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1455-f-string-and-operations-lua,MiniMax M4,283735c07f9835898fc873741cdf0c66105ffcea56b9115e12178cda4bef9f43,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1455-f-string-and-operations-lua,Sol 6.2,283735c07f9835898fc873741cdf0c66105ffcea56b9115e12178cda4bef9f43,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1455-f-string-and-operations-lua,Sonnet 5.5,283735c07f9835898fc873741cdf0c66105ffcea56b9115e12178cda4bef9f43,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
@@ -9080,7 +9072,6 @@ cell,Pro,codecontests-1566-g-four-vertices-odin,Hydrogen,2e35b7a4a9380342be10496
 cell,Pro,codecontests-1566-g-four-vertices-odin,MiniMax M4,2e35b7a4a9380342be104960177a7f86738de1780d291080cf2fc50764a8b444,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1566-g-four-vertices-odin,Sol 6.2,2e35b7a4a9380342be104960177a7f86738de1780d291080cf2fc50764a8b444,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1566-g-four-vertices-odin,Sonnet 5.5,2e35b7a4a9380342be104960177a7f86738de1780d291080cf2fc50764a8b444,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
-cell,Pro,codecontests-1566-g-four-vertices-odin,Terra 6.1,2e35b7a4a9380342be104960177a7f86738de1780d291080cf2fc50764a8b444,fail,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1566-g-four-vertices-odin,inky,2e35b7a4a9380342be104960177a7f86738de1780d291080cf2fc50764a8b444,fail,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1572-c-paint-go,DeepSeek v4.0 Pro,61408e07a9f77605586b9b06841459207c0741a08bbe4317403e2c672e30a28f,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-1572-c-paint-go,DeepSeek v4.1 Flash,61408e07a9f77605586b9b06841459207c0741a08bbe4317403e2c672e30a28f,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
@@ -9384,7 +9375,6 @@ cell,Pro,codecontests-39-e-what-has-dirichlet-got-to-do-with-that-java,Hydrogen,
 cell,Pro,codecontests-39-e-what-has-dirichlet-got-to-do-with-that-java,MiniMax M4,8cc8f0a6b16f048a747a98479a00b47948386dc9fb325bc4992a316d3f500823,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-39-e-what-has-dirichlet-got-to-do-with-that-java,Sol 6.2,8cc8f0a6b16f048a747a98479a00b47948386dc9fb325bc4992a316d3f500823,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-39-e-what-has-dirichlet-got-to-do-with-that-java,Sonnet 5.5,8cc8f0a6b16f048a747a98479a00b47948386dc9fb325bc4992a316d3f500823,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
-cell,Pro,codecontests-39-e-what-has-dirichlet-got-to-do-with-that-java,Terra 6.1,8cc8f0a6b16f048a747a98479a00b47948386dc9fb325bc4992a316d3f500823,fail,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-39-e-what-has-dirichlet-got-to-do-with-that-java,inky,8cc8f0a6b16f048a747a98479a00b47948386dc9fb325bc4992a316d3f500823,fail,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-396-d-on-sum-of-number-of-inversions-in-permutations-java,DeepSeek v4.0 Pro,2ddb27953cbcbb88213bb724955c30478441bbc365b90ae9f6fd3bf3d8e041ae,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
 cell,Pro,codecontests-396-d-on-sum-of-number-of-inversions-in-permutations-java,DeepSeek v4.1 Flash,2ddb27953cbcbb88213bb724955c30478441bbc365b90ae9f6fd3bf3d8e041ae,pass,6c7986747f013ec4e4425746ec8837f08afff6f8
