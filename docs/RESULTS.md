@@ -74,5 +74,6 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Terra 6.1 | 8 | 1 | 0 |
 | Sonnet 5.5 | 7 | 2 | 0 |
 | Luna 6.0 | 5 | 4 | 0 |
+| Grok | 0 | 0 | 9 |
 | Muse Ember 1.0 | 0 | 0 | 9 |
 | Muse Spark 1.3 | 0 | 0 | 9 |
