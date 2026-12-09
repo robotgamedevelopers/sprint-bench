@@ -1,1 +1,1 @@
-tier,card,model,exact_pin,attempt_id,harness,requested_model,effort,toolchains,preflight,source_sha256,sealed_sha256,verdict,limit,native,code_origin,cause,resolution,replaces,breach,receipt_sha256
+tier,card,model,exact_pin,attempt_id,harness,requested_model,effort,toolchains,preflight,source_sha256,sealed_sha256,verdict,limit,native,code_origin,cause,resolution,replaces,breach,receipt_sha256,lane,sealed_utc
