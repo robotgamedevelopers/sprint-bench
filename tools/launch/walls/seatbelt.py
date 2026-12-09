@@ -73,6 +73,23 @@ def profile(reads, writes):
     return '\n'.join(lines), params
 
 
+def wall_env(home: Path, tmp: Path, env_text: str) -> dict:
+    """The solver's environment: HOME and every temp path inside the attempt. TMPDIR serves python, bash, the JDK,
+    go, cargo, node and dotnet; TMP and TEMP the rest; TMPPREFIX is where zsh writes heredocs (it ignores TMPDIR, and
+    its default /tmp/zsh is outside the wall). Then the lane's KEY=VALUE lines; SSH_AUTH_SOCK is always removed."""
+    env = {'HOME': str(home), 'TMPDIR': str(tmp) + '/', 'TMP': str(tmp), 'TEMP': str(tmp), 'TMPPREFIX': str(tmp / 'zsh'),
+           'LANG': 'en_US.UTF-8', 'USER': os.environ.get('USER', 'solver')}
+    for line in env_text.splitlines():
+        if line.strip() and not line.lstrip().startswith('#'):
+            k, _, v = line.partition('=')
+            env[k.strip()] = v.strip().replace('${ATTEMPT}', str(home.parent)).replace('${HOME}', str(home))
+    for k in ('TMPDIR', 'TMP', 'TEMP', 'TMPPREFIX'):
+        if not env[k].startswith(str(tmp)):
+            raise SystemExit(f'seatbelt: {k} must stay inside the attempt ({env[k]})')
+    env.pop('SSH_AUTH_SOCK', None)
+    return env
+
+
 def main(argv):
     if '--' not in argv:
         raise SystemExit('seatbelt: usage: seatbelt.py --attempt <work> --read <dir> ... -- <command>')
@@ -88,7 +105,7 @@ def main(argv):
     command = argv[cut + 1:]
     attempt = Path(os.path.realpath(a.attempt)).parent
     home = attempt / 'home'
-    tmp = attempt / 'tmp'
+    tmp = Path(os.path.realpath(attempt / 'tmp')) if (attempt / 'tmp').exists() else attempt / 'tmp'
     home.mkdir(exist_ok=True); tmp.mkdir(exist_ok=True)
     reads = [os.path.realpath(r) for r in a.read]
     for seed in a.seed:
@@ -98,12 +115,7 @@ def main(argv):
             for p in [home / dest, *(home / dest).rglob('*')]:
                 p.chmod(p.stat().st_mode | 0o200)
     text, params = profile(reads, [str(attempt)])
-    env = {'HOME': str(home), 'TMPDIR': str(tmp), 'LANG': 'en_US.UTF-8', 'USER': os.environ.get('USER', 'solver')}
-    for line in Path(a.env_file).read_text().splitlines():
-        if line.strip() and not line.lstrip().startswith('#'):
-            k, _, v = line.partition('=')
-            env[k.strip()] = v.strip().replace('${ATTEMPT}', str(attempt)).replace('${HOME}', str(home))
-    env.pop('SSH_AUTH_SOCK', None)
+    env = wall_env(home, tmp, Path(a.env_file).read_text())
     harness_home = None
     runs_harness = bool(a.login) and 'codex-exec' in command  # the codex adapter's marker argument
     if runs_harness:
