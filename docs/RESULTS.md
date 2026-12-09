@@ -25,10 +25,10 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
 | DeepSeek v4.1 Flash | 199 | 1 | 0 |
+| DeepSeek v4.0 Pro | 178 | 8 | 14 |
 | Sonnet 5.5 | 173 | 2 | 25 |
 | Haiku 5.5 | 167 | 6 | 27 |
 | Grok | 166 | 20 | 14 |
-| DeepSeek v4.0 Pro | 152 | 8 | 40 |
 | MiniMax M4 | 152 | 13 | 35 |
 | Hydrogen | 0 | 0 | 200 |
 | inky | 0 | 200 | 0 |
