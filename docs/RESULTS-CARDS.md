@@ -62,13 +62,13 @@ Scores in these tables use the currently offered revisions. [Historical results 
 
 | Language | Card | inky | DeepSeek<br>v4.1<br>Flash | DeepSeek<br>v4.0 Pro | Sonnet 5.5 | Luna<br>6.0 | Terra<br>6.1 | Sol<br>6.2 | Hydrogen | Grok | Muse<br>Spark<br>1.3 | MiniMax<br>M4 | Haiku 5.5 |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| c | codecontests-23-b-party-c | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
-| kotlin | codecontests-1131-a-sea-battle-kotlin | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
-| lobster | codecontests-145-a-lucky-conversion-lobster | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
-| lobster | codecontests-401-a-vanya-and-cards-lobster | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
-| lobster | codecontests-50-b-choosing-symbol-pairs-lobster | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
-| lobster | codecontests-984-a-game-lobster | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
-| zig | codecontests-471-a-muh-and-sticks-zig | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
+| c | codecontests-23-b-party-c | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | codecontests-1131-a-sea-battle-kotlin | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| lobster | codecontests-145-a-lucky-conversion-lobster | ❌ | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  | ✅ | ✅ |
+| lobster | codecontests-401-a-vanya-and-cards-lobster | ❌ | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  | ✅ | ✅ |
+| lobster | codecontests-50-b-choosing-symbol-pairs-lobster | ❌ | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  | ✅ | ✅ |
+| lobster | codecontests-984-a-game-lobster | ❌ | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  | ✅ | ✅ |
+| zig | codecontests-471-a-muh-and-sticks-zig | ❌ | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  | ✅ | ✅ |
 | c | codecontests-1054-g-new-road-network-c | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | c | codecontests-1103-d-professional-layer-c | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | c | codecontests-1142-d-foreigner-c | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
