@@ -222,7 +222,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | rust | codecontests-1326-f2-wise-men-hard-version-rust | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | rust | codecontests-1361-e-james-and-the-chase-rust | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ❌ | ✅ |
 | rust | codecontests-1379-f2-chess-strikes-back-hard-version-rust | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
-| rust | codecontests-1425-c-captain-of-knights-rust | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ❌ |  | ✅ | ✅ |
+| rust | codecontests-1425-c-captain-of-knights-rust | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | rust | codecontests-1455-g-forbidden-value-rust | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | rust | codecontests-1464-f-my-beautiful-madness-rust | ❌ | ✅ | ❌ | ✅ |  |  |  |  | ✅ |  | ❌ | ✅ |
 | rust | codecontests-487-e-tourists-rust | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
