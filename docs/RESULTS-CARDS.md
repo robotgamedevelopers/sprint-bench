@@ -287,7 +287,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | java | codecontests-22-b-bargaining-table-java | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | java | codecontests-282-c-xor-and-or-java | ✅ | ✅ | ❌ | ✅ |  | ✅ |  | ✅ | ✅ |
 | java | codecontests-358-d-dima-and-hares-java | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
-| kotlin | humaneval-115-kotlin | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
+| kotlin | humaneval-115-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | kotlin | humaneval-134-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | lobster | codecontests-677-a-vanya-and-fence-lobster | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | moo | codecontests-145-a-lucky-conversion-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -323,7 +323,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | c | codecontests-1581-b-diameter-of-graph-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | c | codecontests-194-a-exams-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | c | codecontests-263-a-beautiful-matrix-c | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| c | codecontests-386-a-second-price-auction-c | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
+| c | codecontests-386-a-second-price-auction-c | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | c | codecontests-401-a-vanya-and-cards-c | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | c | codecontests-402-a-nuts-c | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
 | c | codecontests-443-a-anton-and-letters-c | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
@@ -442,7 +442,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | csharp | codecontests-194-a-exams-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-365-a-good-number-csharp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-381-a-sereja-and-dima-csharp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| csharp | codecontests-386-a-second-price-auction-csharp | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
+| csharp | codecontests-386-a-second-price-auction-csharp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-4-a-watermelon-csharp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-448-d-multiplication-table-csharp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-465-a-inc-arg-csharp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
@@ -695,7 +695,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | java | codecontests-990-a-commentary-boxes-java | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | java | ex-majority-element-java | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | java | humaneval-108-java | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| java | humaneval-115-java | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
+| java | humaneval-115-java | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | java | humaneval-117-java | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | java | humaneval-126-java | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
 | java | humaneval-128-java | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
@@ -973,7 +973,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | odin | codecontests-1619-b-squares-and-cubes-odin | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
 | odin | codecontests-168-a-wizards-and-demonstration-odin | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-381-a-sereja-and-dima-odin | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
-| odin | codecontests-386-a-second-price-auction-odin | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
+| odin | codecontests-386-a-second-price-auction-odin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | odin | codecontests-4-a-watermelon-odin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ❌ |
 | odin | codecontests-448-d-multiplication-table-odin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | odin | codecontests-465-a-inc-arg-odin | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
@@ -1130,7 +1130,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | scala | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | scala | ex-hamming-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | scala | humaneval-108-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| scala | humaneval-115-scala | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
+| scala | humaneval-115-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | scala | humaneval-117-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | scala | humaneval-126-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | scala | humaneval-128-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
@@ -1251,7 +1251,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | zig | codecontests-1619-b-squares-and-cubes-zig | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | zig | codecontests-168-a-wizards-and-demonstration-zig | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | zig | codecontests-381-a-sereja-and-dima-zig | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| zig | codecontests-386-a-second-price-auction-zig | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
+| zig | codecontests-386-a-second-price-auction-zig | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | zig | codecontests-4-a-watermelon-zig | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | zig | codecontests-448-d-multiplication-table-zig | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | zig | codecontests-465-a-inc-arg-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
