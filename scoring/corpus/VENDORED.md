@@ -4,9 +4,11 @@ The upstream baseline is `cardgen/runtime/check.py` from mas-bandwidth/sprint-co
 `29961499220f5c014d6fe1eeb57502600c22c2c6`. Its SHA-256 is
 `0c410df41e4ef062b06517655a7a496bd08d23351472198be9af240a6be37b37`.
 The benchmark copy adds an absolute-error comparison for scalar float functions that explicitly
-declare `tolerance_kind` as `absolute`. Other functions keep the original comparison.
+declare `tolerance_kind` as `absolute`. Other functions keep the original comparison. When a stdio
+program exits nonzero with empty stderr, its failure line also quotes the last 400 bytes of its stdout
+(Lobster's VM reports crashes there); this changes the detail text only, never a verdict.
 
-- Benchmark copy SHA-256: `a19e8eb7c4a618648edbe0d4557f3ee701768ea90b73a5c104c715f7c8a1a144`
+- Benchmark copy SHA-256: `51b18dc56b2cdbdbd8b525db6fa628556f3957ee3362a064de1123d6ad98087f`
 - Licence: AGPL-3.0-or-later (its SPDX header), Copyright mas-bandwidth, the same licence as this
   repository. Every corpus card's base tree also carries a copy as `tests/check.py`.
 
