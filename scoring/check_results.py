@@ -54,7 +54,8 @@ def verify_attributions(root, scores):
                 raise ValueError(f'Invalid attribution proof reference: {cell}')
             accepted.add(cell)
     # Glenn confirmed model attribution for these archived Pro-roster runs.
-    confirmed = {'Grok', 'DeepSeek v4.1 Flash', 'DeepSeek v4.0 Pro'}
+    confirmed = {'Grok', 'DeepSeek v4.1 Flash', 'DeepSeek v4.0 Pro',
+                 'Haiku 5.5', 'Sonnet 5.5', 'MiniMax M4'}
     archive = root / 'docs/history/model-attribution.csv'
     if archive.exists():
         with archive.open(newline='') as stream:

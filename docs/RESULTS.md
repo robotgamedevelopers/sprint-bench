@@ -27,14 +27,14 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | DeepSeek v4.0 Pro | 152 | 8 | 40 |
 | DeepSeek v4.1 Flash | 186 | 0 | 14 |
 | Grok | 166 | 20 | 14 |
-| Haiku 5.5 | 0 | 0 | 200 |
+| Haiku 5.5 | 167 | 6 | 27 |
 | Hydrogen | 0 | 0 | 200 |
 | inky | 0 | 200 | 0 |
 | Luna 6.0 | 0 | 0 | 200 |
-| MiniMax M4 | 0 | 0 | 200 |
+| MiniMax M4 | 152 | 13 | 35 |
 | Muse Spark 1.3 | 0 | 0 | 200 |
 | Sol 6.2 | 0 | 0 | 200 |
-| Sonnet 5.5 | 0 | 0 | 200 |
+| Sonnet 5.5 | 171 | 2 | 27 |
 | Terra 6.1 | 0 | 0 | 200 |
 
 ## Heavy
