@@ -29,7 +29,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Sonnet 5.5 | 197 | 3 | 0 |
 | DeepSeek v4.0 Pro | 191 | 9 | 0 |
 | Haiku 5.5 | 191 | 9 | 0 |
-| MiniMax M4 | 180 | 19 | 1 |
+| MiniMax M4 | 181 | 19 | 0 |
 | Hydrogen | 0 | 0 | 200 |
 | inky | 0 | 200 | 0 |
 | Luna 6.0 | 0 | 0 | 200 |
