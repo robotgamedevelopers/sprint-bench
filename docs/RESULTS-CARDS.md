@@ -18,15 +18,15 @@ Scores in these tables use the currently offered revisions. [Historical results 
 
 | Language | Card | Opus<br>5.5 | Fable<br>5.2 | Astra<br>6.2 | Carbon | Neon | Muse<br>Wonder 1.0 | Hydrogen | Sol<br>6.2 | Terra<br>6.1 | Luna<br>6.0 | Muse Spark<br>1.3 | Muse Ember<br>1.0 | Haiku<br>5.5 | Sonnet<br>5.5 | Grok |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| lobster | codecontests-1129-d-isolation-lobster | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |  |
+| lobster | codecontests-1129-d-isolation-lobster | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |
 | lobster | codecontests-1216-f-wi-fi-lobster | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |  |
-| lobster | codecontests-13-e-holes-lobster | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ❌ |  |
-| lobster | codecontests-1370-e-binary-subsequence-rotation-lobster | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  |  | ✅ | ✅ |  |
-| lobster | codecontests-1508-f-optimal-encoding-lobster | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  |  | ❌ | ✅ |  |
-| lobster | codecontests-21-c-stripe-2-lobster | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |  |
-| lobster | codecontests-230-c-shifts-lobster | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ |  |
-| lobster | codecontests-865-d-buy-low-sell-high-lobster | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  |  | ✅ | ✅ |  |
-| moo | codecontests-1515-g-phoenix-and-odometers-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |  |  | ✅ | ❌ |  |
+| lobster | codecontests-13-e-holes-lobster | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ❌ | ✅ |
+| lobster | codecontests-1370-e-binary-subsequence-rotation-lobster | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  |  | ✅ | ✅ | ✅ |
+| lobster | codecontests-1508-f-optimal-encoding-lobster | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  |  | ❌ | ✅ | ✅ |
+| lobster | codecontests-21-c-stripe-2-lobster | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |
+| lobster | codecontests-230-c-shifts-lobster | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |
+| lobster | codecontests-865-d-buy-low-sell-high-lobster | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |  |  | ✅ | ✅ | ✅ |
+| moo | codecontests-1515-g-phoenix-and-odometers-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |  |  | ✅ | ❌ | ✅ |
 
 # Heavy
 
