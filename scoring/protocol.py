@@ -42,6 +42,10 @@ GRANDFATHER_FIELDS = ('kind', 'tier', 'card', 'model', 'exact_pin', 'outcome', '
 LANE_FIELDS = ('lane', 'manifest', 'manifest_sha256', 'host', 'toolchains', 'models', 'requested_model',
                'effort', 'sealed_after', 'ruling', 'admitted_commit')
 INFLIGHT_CELL_FIELDS = ('lane', 'tier', 'card', 'model', 'exact_pin')
+# A recorded receipt field shown wrong by evidence (never by editing the receipt): scoring/receipt-corrections.csv.
+CORRECTION_FIELDS = ('tier', 'card', 'model', 'exact_pin', 'attempt_id', 'field', 'recorded', 'effective_not_before',
+                     'evidence', 'ruling')
+CORRECTABLE = ('started',)
 
 # Lanes launched before the launcher existed (coordinator's ruling, 2026-12-09), by manifest
 # SHA-256. Closed: a lane leaves when its cells are published; none is added except on Glenn's own order.
@@ -156,6 +160,31 @@ def verify_lanes(root, by_id, read_at):
             sealed = utc(row['sealed_utc'])
             if sealed is None or sealed <= utc(lane['sealed_after']):
                 raise ValueError(f'In-flight seal is not after its lane\'s cut-off: {cell}')
+    verify_corrections(root, by_id, lanes)
+
+
+def verify_corrections(root, by_id, lanes):
+    """Refuse a receipt correction that names no attempt, a field that cannot be corrected, no evidence or ruling, a
+    corrected start earlier than the recorded one, or one after the attempt's own seal. The lane cut-off still applies to
+    the seal (verify_lanes). Only an attempt with a correction row has its recorded start replaced, by the corrected value."""
+    seen = set()
+    for row in read_csv(root / 'scoring/receipt-corrections.csv', CORRECTION_FIELDS):
+        key = (row['attempt_id'], row['field'])
+        attempt = by_id.get(row['attempt_id'])
+        cell = row['tier'], row['card'], row['model']
+        if (key in seen or attempt is None or (attempt['tier'], attempt['card'], attempt['model'], attempt['exact_pin'])
+                != (*cell, row['exact_pin'])):
+            raise ValueError(f'Receipt correction for no recorded attempt, or listed twice: {cell}')
+        seen.add(key)
+        effective, recorded = utc(row['effective_not_before']), utc(row['recorded'])
+        if (row['field'] not in CORRECTABLE or effective is None or recorded is None
+                or not row['evidence'].strip() or not row['ruling'].strip()):
+            raise ValueError(f'Receipt correction needs a correctable field, both times, evidence and a ruling: {cell}')
+        sealed = utc(attempt['sealed_utc'])
+        if effective <= recorded:
+            raise ValueError(f'A start correction only moves a placeholder later, never earlier: {cell}')
+        if sealed is not None and effective > sealed:
+            raise ValueError(f'Corrected start is after the attempt\'s own seal: {cell}')
 
 
 def check_attempt(row):

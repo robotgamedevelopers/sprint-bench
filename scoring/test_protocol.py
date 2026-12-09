@@ -5,7 +5,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from protocol import (ADMITTED_LANES, ATTEMPT_FIELDS, EPOCH, GRANDFATHER_FIELDS, GRANDFATHER_ORIGIN, INFLIGHT_CELL_FIELDS,
+from protocol import (ADMITTED_LANES, ATTEMPT_FIELDS, CORRECTION_FIELDS, EPOCH, GRANDFATHER_FIELDS, GRANDFATHER_ORIGIN, INFLIGHT_CELL_FIELDS,
                       LANE_FIELDS, verify_protocol)
 
 PIN = 'a' * 64
@@ -311,6 +311,21 @@ class InFlight(Base):
     def test_lane_row_must_name_host_toolchains_and_ruling(self):
         for field in ('host', 'toolchains', 'ruling', 'models', 'effort', 'admitted_commit'):
             self.lane_refused('needs host, toolchains', [inflight()], lanes=[lane_row(**{field: ''})])
+
+    def test_receipt_correction_of_a_start(self):
+        def fix(**over):
+            row = dict(tier='Flash', card='card-1', model='Model', exact_pin=PIN, attempt_id='att-1', field='started',
+                       recorded='2026-12-09T15:30:00Z', effective_not_before='2026-12-09T15:36:37Z',
+                       evidence='work dir ctime 15:36:39Z', ruling='Coordinator 2026-12-09')
+            row.update(over)
+            self.write('scoring/receipt-corrections.csv', CORRECTION_FIELDS, [row])
+        lanes = [lane_row(sealed_after='2026-12-09T15:36:00Z')]
+        fix(); self.lane([inflight()], lanes=lanes)
+        fix(attempt_id='att-9'); self.lane_refused('no recorded attempt', [inflight()], lanes=lanes)
+        fix(field='sealed_utc'); self.lane_refused('correctable field', [inflight()], lanes=lanes)
+        fix(evidence=''); self.lane_refused('correctable field', [inflight()], lanes=lanes)
+        fix(effective_not_before='2026-12-09T15:29:00Z'); self.lane_refused('never earlier', [inflight()], lanes=lanes)
+        fix(effective_not_before='2026-12-09T16:30:00Z'); self.lane_refused('after the attempt', [inflight()], lanes=lanes)
 
     def test_cell_outside_its_lane(self):
         self.lane_refused('not in its in-flight lane', [inflight()], cells=[lane_cell(exact_pin='f' * 64)])
