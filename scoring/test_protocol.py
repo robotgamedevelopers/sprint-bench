@@ -5,7 +5,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from protocol import (ADMITTED_LANES, ATTEMPT_FIELDS, CORRECTION_FIELDS, EPOCH, GRANDFATHER_FIELDS, GRANDFATHER_ORIGIN, INFLIGHT_CELL_FIELDS,
+from protocol import (ADMITTED_LANES, ATTEMPT_FIELDS, CORRECTION_FIELDS, DELETED_OWN_FILE as DELETED, EPOCH, GRANDFATHER_FIELDS, GRANDFATHER_ORIGIN, INFLIGHT_CELL_FIELDS,
                       LANE_FIELDS, verify_protocol)
 
 PIN = 'a' * 64
@@ -85,6 +85,25 @@ class Protocol(Base):
         self.refused('crash: that is a fail', attempts=[attempt(**hold, native='crash')])
         self.refused('red: that is a fail', attempts=[attempt(**hold, native='red')])
         self.check([attempt(**hold, native='none')])
+
+    def test_denial_hold_on_red_code_needs_the_cited_event_and_a_rerun(self):
+        ev = 'sandbox-denial: heredoc temp dir denied; event: zsh:1: can\'t create temp file for here document: operation not permitted; events_sha256: ' + 'e' * 64
+        held = attempt(attempt_id='att-0', verdict='hold', native='red', cause=ev, resolution='rerun:att-1')
+        self.check([held, attempt()])
+        self.refused('that is a fail', attempts=[dict(held, cause='sandbox-denial: heredoc temp dir denied'), attempt()])
+        self.refused('that is a fail', attempts=[dict(held, cause=ev.replace('sandbox-denial', 'our-kill')), attempt()])
+        self.refused('that is a fail', attempts=[dict(held, resolution='resolved:kept'), attempt()])
+
+    def test_deleted_own_file_fail_without_native(self):
+        self.live = {CELL: 'fail'}
+        cause = DELETED + ': the model deleted main.scala; event: item_4 file_change delete; events_sha256: ' + 'e' * 64 + '; normal end (GAVE-UP)'
+        row = attempt(verdict='fail', native='none', source_sha256='{}', sealed_sha256='{}', cause=cause)
+        self.check([row])
+        self.refused('deleted-own-file fail', attempts=[dict(row, sealed_sha256=SRC, source_sha256=SRC)])
+        self.refused('deleted-own-file fail', attempts=[dict(row, cause=cause.replace('; normal end (GAVE-UP)', ''))])
+        self.refused('deleted-own-file fail', attempts=[dict(row, cause=DELETED + ': the model deleted main.scala; normal end')])
+        self.refused('red or crash native', attempts=[dict(row, cause='')])
+        self.refused('Cause or resolution', attempts=[attempt(cause='our-kill: x')])
 
     def test_hold_and_interruption_need_rerun_or_resolution(self):
         self.live = {}

@@ -58,6 +58,13 @@ ADMITTED_LANES = {
     'rowan-grok-frontier-20261209': 'a31b075c6afdb7c033c8971a781dec1ef012d7ef3972a691a78a30e44ca83bbc',
 }
 HEX = re.compile(r'[a-f0-9]{64}')
+# Narrow, cited exceptions (coordinator 2026-12-09):
+# - a hold on red or crashing model code is admitted only for a sandbox denial that broke the solver's own commands, citing
+#   the denial event line and the events file's SHA-256, with a rerun that supersedes it; the real native verdict is kept;
+# - a fail with no native grade is admitted only when the model deleted its own owned file and ended normally, citing the
+#   delete event and the events file's SHA-256, with the seal showing no owned file.
+CITED_EVENT = re.compile(r'event: \S.*; events_sha256: [a-f0-9]{64}')
+DELETED_OWN_FILE = 'model-deleted-owned-file'
 BREACH = re.compile(r'breach:[1-6]\s+\S.*')
 BREACH_CITED = re.compile(r'breach:[1-6]\s+\S')
 # The commit that introduced scoring/protocol-grandfathered.csv. A breach withdrawal of a pre-protocol
@@ -221,7 +228,12 @@ def check_attempt(row):
             raise ValueError(f'Sealed bytes differ from the solver\'s files: {cell}')
         if verdict == 'pass' and (not source or row['native'] != 'green' or row['code_origin'] != 'model'):
             raise ValueError(f'A pass needs model-written code graded green: {cell}')
-        if verdict == 'fail' and row['native'] not in ('red', 'crash'):
+        deleted = verdict == 'fail' and row['cause'].partition(':')[0] == DELETED_OWN_FILE
+        if deleted and (row['native'] != 'none' or sealed or not CITED_EVENT.search(row['cause'])
+                        or 'normal end' not in row['cause']):
+            raise ValueError(f'A deleted-own-file fail needs no native grade, no sealed file, the cited delete event and a '
+                             f'normal end: {cell}')
+        if verdict == 'fail' and not deleted and row['native'] not in ('red', 'crash'):
             raise ValueError(f'A fail needs a red or crash native grade: {cell}')
         if verdict == 'timeout' and not row['limit'].strip():
             raise ValueError(f'A timeout must name its limit: {cell}')
@@ -230,7 +242,8 @@ def check_attempt(row):
         kind, _, detail = row['cause'].partition(':')
         if kind not in HOLD_CAUSES or not detail.strip():
             raise ValueError(f'Hold without a named cause from {HOLD_CAUSES}: {cell}')
-        if row['code_origin'] == 'model' and row['native'] in ('red', 'crash'):
+        if row['code_origin'] == 'model' and row['native'] in ('red', 'crash') and not (
+                kind == 'sandbox-denial' and CITED_EVENT.search(detail) and row['resolution'].startswith('rerun:')):
             raise ValueError(f'Hold on model-written code that is {row["native"]}: that is a fail: {cell}')
     if verdict == 'interrupted':
         kind, _, detail = row['cause'].partition(':')
@@ -241,7 +254,7 @@ def check_attempt(row):
         if not (res == 'rerun-queued' or (res.startswith('rerun:') and res[6:].strip())
                 or (res.startswith('resolved:') and res[9:].strip())):
             raise ValueError(f'{verdict.capitalize()} neither rerun nor resolved: {cell}')
-    elif row['cause'] or row['resolution']:
+    elif row['resolution'] or (row['cause'] and not (verdict == 'fail' and row['cause'].partition(':')[0] == DELETED_OWN_FILE)):
         raise ValueError(f'Cause or resolution on a {verdict}: {cell}')
     if bool(row['replaces']) != bool(row['breach']) or (row['breach'] and not BREACH.fullmatch(row['breach'])):
         raise ValueError(f'A replacement must cite the protocol breach (breach:<section> <what>): {cell}')
