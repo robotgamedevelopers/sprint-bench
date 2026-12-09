@@ -9,7 +9,7 @@ base_files_sha256: b48770c2d9c75ed7bbfcf8b0d2d6d5442b20e5ac7ea1d6a61ef61e08231b3
 cases_sha256: a2d30150d97ca99ec639517d7ddd1843e455f639d10a2a4c00875cf6d723b95d
 owned: main.cpp
 licence: CC-BY-SA-4.0
-notice: extra/reserve/corpus/cpp2/bapc-2020-c-cpp.base/NOTICE.md
+notice: extra/heavy/corpus/cpp2/bapc-2020-c-cpp.base/NOTICE.md
 ---
 tier: pro
 PATHS: main.cpp
