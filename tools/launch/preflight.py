@@ -96,13 +96,18 @@ def toolchain_versions(packet: Packet, wall) -> dict:
             raise Refused(f'toolchain: {" ".join(probe["cmd"])} does not run inside the wall '
                           f'(exit {rc}): {(out or "").strip()[:200]}')
         version = found.group(1)
-        if 'min' in probe and tuple(map(int, version.split('.'))) < tuple(map(int, probe['min'].split('.'))):
+        if 'min' in probe and version_key(version) < version_key(probe['min']):
             raise Refused(f'toolchain: {probe["cmd"][0]} {version} is older than {probe["min"]}')
         if not re.fullmatch(r'\d+(\.\d+)+.*', version):
             # a probe that proves the tool runs but prints no number: pin the binary instead
             version = binary_digest(probe['cmd'][0], wall)
         versions[probe['cmd'][0]] = version
     return versions
+
+
+def version_key(text: str) -> tuple:
+    """Numeric components in order: 1.26.10 -> (1, 26, 10); odin's dev-2026-11 and 2026.11 -> (2026, 11)."""
+    return tuple(int(x) for x in re.findall(r'\d+', text))
 
 
 def binary_digest(tool, wall) -> str:
