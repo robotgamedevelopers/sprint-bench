@@ -128,6 +128,18 @@ class Launcher(unittest.TestCase):
         FakeWall.script = {'python3 -c': (3, '')}
         self.refused('exposes paths outside this card')
 
+    def test_read_only_sdk_docs_do_not_break_the_attempt(self):
+        import os, stat
+        docs = self.tmp / 'docs'
+        (docs / 'modules').mkdir(parents=True)
+        (docs / 'modules' / 'std.lobster').write_text('// docs\n')
+        for p in [docs / 'modules' / 'std.lobster', docs / 'modules', docs]:
+            p.chmod(stat.S_IRUSR | (stat.S_IXUSR if p.is_dir() else 0))
+        self.addCleanup(lambda: [p.chmod(0o755) for p in (docs, docs / 'modules')])
+        with _Capture():
+            self.assertEqual(self.run_launch(**{'--sdk-docs': str(docs)}), 0)
+        self.assertFalse((self.tmp / 'out/preflight').exists())
+
     def test_sdk_docs_required(self):
         FakeWall.script = {'lobster --help': (0, 'Usage: lobster [options] file')}
         self.refused('SDK docs', **{'--packet': str(LOBSTER), '--tier': 'Pro'})

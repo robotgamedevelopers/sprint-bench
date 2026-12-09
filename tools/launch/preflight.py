@@ -83,6 +83,11 @@ def prepare_work(packet: Packet, work: Path, sdk_docs: Path | None) -> None:
     shutil.copy2(packet.brief, work / 'CARD.md')
     if sdk_docs:
         shutil.copytree(sdk_docs, work / 'sdk-docs')
+        # The copy keeps the source's modes; a read-only docs tree would make the attempt undeletable
+        # (the pre-flight scratch is removed after the checks), so the copy is made owner-writable.
+        for p in [work / 'sdk-docs', *(work / 'sdk-docs').rglob('*')]:
+            if not p.is_symlink():
+                p.chmod(p.stat().st_mode | 0o200)
 
 
 def toolchain_versions(packet: Packet, wall) -> dict:
