@@ -17,7 +17,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Haiku 5.5 | 996 | 4 | 0 |
 | Terra 6.1 | 938 | 62 | 0 |
 | Luna 6.0 | 873 | 127 | 0 |
-| Hydrogen | 234 | 0 | 766 |
+| Hydrogen | 474 | 0 | 526 |
 | Muse Spark 1.3 | 0 | 0 | 1000 |
 
 ## Pro
@@ -28,7 +28,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | DeepSeek v4.1 Flash | 199 | 1 | 0 |
 | Sol 6.2 | 198 | 2 | 0 |
 | Sonnet 5.5 | 197 | 3 | 0 |
-| Hydrogen | 194 | 4 | 2 |
+| Hydrogen | 196 | 4 | 0 |
 | DeepSeek v4.0 Pro | 191 | 9 | 0 |
 | Haiku 5.5 | 191 | 9 | 0 |
 | MiniMax M4 | 181 | 19 | 0 |
@@ -47,7 +47,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Neon | 25 | 0 | 0 |
 | Sonnet 5.5 | 25 | 0 | 0 |
 | Astra 6.2 | 24 | 1 | 0 |
-| Hydrogen | 24 | 0 | 1 |
+| Hydrogen | 24 | 1 | 0 |
 | Opus 5.5 | 24 | 1 | 0 |
 | Haiku 5.5 | 23 | 2 | 0 |
 | Sol 6.2 | 19 | 6 | 0 |
