@@ -5,7 +5,8 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from protocol import ATTEMPT_FIELDS, EPOCH, GRANDFATHER_FIELDS, verify_protocol
+from protocol import (ADMITTED_LANES, ATTEMPT_FIELDS, EPOCH, GRANDFATHER_FIELDS, INFLIGHT_CELL_FIELDS,
+                      LANE_FIELDS, verify_protocol)
 
 PIN = 'a' * 64
 CELL = ('Flash', 'card-1', 'Model')
@@ -17,12 +18,13 @@ def attempt(**over):
                harness='codex-cli 0.167.2', requested_model='model-id', effort='medium',
                toolchains=json.dumps({'go': 'go1.25.1'}), preflight='pass', source_sha256=SRC,
                sealed_sha256=SRC, verdict='pass', limit='', native='green', code_origin='model',
-               cause='', resolution='', replaces='', breach='', receipt_sha256='c' * 64)
+               cause='', resolution='', replaces='', breach='', receipt_sha256='c' * 64,
+               lane='', sealed_utc='')
     row.update(over)
     return row
 
 
-class Protocol(unittest.TestCase):
+class Base(unittest.TestCase):
     def setUp(self):
         tmp = TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
@@ -41,16 +43,26 @@ class Protocol(unittest.TestCase):
             w.writeheader()
             w.writerows(rows)
 
-    def check(self, attempts=(), grandfather=(), withdrawals=()):
+    def check(self, attempts=(), grandfather=(), withdrawals=(), lanes=(), cells=(), admitted=None):
         self.write('scoring/attempts.csv', ATTEMPT_FIELDS, attempts)
+        self.write('scoring/inflight-lanes.csv', LANE_FIELDS, lanes)
+        self.write('scoring/inflight-cells.csv', INFLIGHT_CELL_FIELDS, cells)
+        at = {'scoring/inflight-lanes.csv': (self.root / 'scoring/inflight-lanes.csv').read_text(),
+              'scoring/inflight-cells.csv': (self.root / 'scoring/inflight-cells.csv').read_text()}
+        at.update(admitted or {})
+        self.read_at = lambda commit, path: at[path]
         self.write('scoring/protocol-grandfathered.csv', GRANDFATHER_FIELDS, grandfather)
         self.write('docs/history/withdrawn-grades.csv', ('tier', 'card', 'model', 'exact_pin'), withdrawals)
-        verify_protocol(self.root, self.live, self.pins, self.attributed, read_epoch=self.epoch.__getitem__)
+        verify_protocol(self.root, self.live, self.pins, self.attributed, read_epoch=self.epoch.__getitem__,
+                        read_at=lambda commit, path: self.read_at(commit, path))
 
     def refused(self, pattern, **kw):
         with self.assertRaisesRegex(ValueError, pattern):
             self.check(**kw)
 
+
+
+class Protocol(Base):
     # --- a clean record passes
     def test_clean_attempt_publishes(self):
         self.check([attempt()])
@@ -198,6 +210,95 @@ class Protocol(unittest.TestCase):
 
     def test_duplicate_grandfather_row(self):
         self.refused('duplicate grandfather', grandfather=[self.gf(), self.gf()])
+
+
+
+LANE = 'aurora-wonder-heavy-20261209'
+
+
+def lane_row(**over):
+    row = dict(lane=LANE, manifest='space:/var/tmp/m.json', manifest_sha256=ADMITTED_LANES[LANE],
+               host='space', toolchains=json.dumps({'go': '1.26.11'}), models=json.dumps(['Model']),
+               requested_model='', effort='medium', sealed_after='', ruling='Coordinator 2026-12-09',
+               admitted_commit='e' * 40)
+    row.update(over)
+    return row
+
+
+def lane_cell(**over):
+    row = dict(lane=LANE, tier='Flash', card='card-1', model='Model', exact_pin=PIN)
+    row.update(over)
+    return row
+
+
+def inflight(**over):
+    return attempt(**dict(dict(lane=LANE, preflight='inflight', toolchains='', harness='wonder subagent',
+                               requested_model='model-id', sealed_utc='2026-12-09T16:00:00Z'), **over))
+
+
+class InFlight(Base):
+    def lane(self, attempts, lanes=None, cells=None, **kw):
+        return self.check(attempts, lanes=[lane_row()] if lanes is None else lanes,
+                          cells=[lane_cell()] if cells is None else cells, **kw)
+
+    def lane_refused(self, pattern, attempts, **kw):
+        with self.assertRaisesRegex(ValueError, pattern):
+            self.lane(attempts, **kw)
+
+    def test_inflight_pass_and_crash_fail_publish(self):
+        self.lane([inflight()])
+        self.live = {CELL: 'fail'}
+        self.lane([inflight(verdict='fail', native='crash')])
+
+    def test_unlisted_lane_is_refused(self):
+        self.lane_refused('not on the in-flight list', [inflight(lane='stella-codex-reruns')])
+        self.lane_refused('not on the in-flight list', [inflight()], lanes=[], cells=[])
+
+    def test_lane_not_admitted_in_code_is_refused(self):
+        self.lane_refused('not admitted', [inflight()], lanes=[lane_row(lane='new-lane')], cells=[])
+        self.lane_refused('not admitted', [inflight()], lanes=[lane_row(manifest_sha256='0' * 64)])
+
+    def test_lane_row_must_name_host_toolchains_and_ruling(self):
+        for field in ('host', 'toolchains', 'ruling', 'models', 'effort', 'admitted_commit'):
+            self.lane_refused('needs host, toolchains', [inflight()], lanes=[lane_row(**{field: ''})])
+
+    def test_cell_outside_its_lane(self):
+        self.lane_refused('not in its in-flight lane', [inflight()], cells=[lane_cell(exact_pin='f' * 64)])
+
+    def test_inflight_seal_check(self):
+        self.lane_refused('Seal check missing', [inflight(sealed_sha256='')])
+        self.lane_refused('Sealed bytes differ', [inflight(sealed_sha256=json.dumps({'main.go': 'd' * 64}))])
+
+    def test_inflight_receipt_states_model_and_effort(self):
+        self.lane_refused('lacks requested_model', [inflight(requested_model='')])
+        self.lane_refused('lacks effort', [inflight(effort='')])
+        self.lane_refused('model or effort differs', [inflight(effort='high')])
+        self.lane_refused('different model', [inflight()], lanes=[lane_row(requested_model='other-id')])
+
+    def test_inflight_grade_is_model_code(self):
+        self.lane_refused('A pass needs', [inflight(code_origin='starter')])
+        self.live = {CELL: 'fail'}
+        self.lane_refused('in-flight fail needs model-written code', [inflight(verdict='fail', native='red',
+                                                                               code_origin='starter')])
+
+    def test_no_per_run_toolchains_and_no_launcher_preflight(self):
+        self.lane_refused('preflight=inflight', [inflight(toolchains=json.dumps({'go': '1.26'}))])
+        self.lane_refused('preflight=inflight', [inflight(preflight='pass')])
+        self.refused('pre-flight', attempts=[attempt(preflight='inflight')])
+
+    def test_seal_cutoff(self):
+        lanes = [lane_row(sealed_after='2026-12-09T15:24:00Z')]
+        self.lane_refused('cut-off', [inflight(sealed_utc='2026-12-09T14:19:00Z')], lanes=lanes)
+        self.lane_refused('cut-off', [inflight(sealed_utc='')], lanes=lanes)
+        self.lane([inflight(sealed_utc='2026-12-09T15:30:00Z')], lanes=lanes)
+
+    def test_list_only_shrinks(self):
+        empty = 'lane,manifest_sha256\n'
+        self.lane_refused('at its admitting commit', [inflight()],
+                          admitted={'scoring/inflight-lanes.csv': empty})
+        cells_then = ','.join(INFLIGHT_CELL_FIELDS) + '\n'
+        self.lane_refused('added after admission', [inflight()],
+                          admitted={'scoring/inflight-cells.csv': cells_then})
 
 
 if __name__ == '__main__':
