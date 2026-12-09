@@ -15,6 +15,18 @@ Results are identified by panel digest, card, revision and brief SHA-256 (the ca
 after the front matter). `VOID.tsv` is the same void list in machine-readable form.
 
 
+## Catalog CI and frozen input archives
+
+Sea Battle port identities now reference the installed C++ revision 2. Their own
+briefs, starters, cases and exact pins are unchanged, so this reference correction
+does not invalidate port grades. The capacity test includes language-neutral `any`
+cards alongside the 18 runtime languages.
+
+The historical 100-card and 500-card schedules regain missing frozen inputs from
+their recorded revisions. Both published manifests remain byte-identical. Source
+commits and pins are listed in `docs/history/frozen-input-restorations-20261209.csv`;
+the existing void policy continues to apply to superseded revisions.
+
 ## Two Pro runtime requirements
 
 Forbidden Value (Rust), revision 2, states and enforces an 8 MiB main-thread stack in both the public and private runners. Clock Ledger Gaps (Lobster), revision 2, documents the default 100,000-byte limit on one ASCII print and adds public cases on both sides of that limit. Both editions retain their private inputs and expected answers. Prior results belong to revision 1.

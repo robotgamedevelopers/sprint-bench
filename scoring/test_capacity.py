@@ -62,7 +62,9 @@ class CapacityTest(unittest.TestCase):
             self.assertEqual(catalog.card_files("extra", root), [reserve])
 
     def test_full_and_partial_panels(self):
-        self.assertEqual((len(catalog.LANGUAGES), catalog.TARGET), (18, 1000))
+        # Language-neutral cards use "any" alongside the 18 runtime languages.
+        self.assertEqual((len(catalog.LANGUAGES - {"any"}), catalog.TARGET), (18, 1000))
+        self.assertIn("any", catalog.LANGUAGES)
         self.assertEqual(Counter(catalog.READY_LIMITS.values()), {56: 10, 55: 8})
         self.assertEqual(Counter(catalog.RELEASE_100_LIMITS.values()), {6: 10, 5: 8})
         for tier in catalog.TIERS:
@@ -71,7 +73,8 @@ class CapacityTest(unittest.TestCase):
                 catalog.check_capacity(["go"] * 2000, tier)
                 continue
             full = [lang for lang, limit in limits.items() for _ in range(limit)]
-            capacity = 1000 if tier == "pro" else 0
+            # Pro also admits 55 language-neutral cards beyond the runtime quotas.
+            capacity = 1055 if tier == "pro" else 0
             self.assertEqual(len(full), capacity)
             catalog.check_capacity(full, tier)
             with self.assertRaisesRegex(ValueError, f"more than {capacity}"):
