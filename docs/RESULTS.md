@@ -44,6 +44,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | DeepSeek v4.0 Pro | 25 | 0 | 0 |
 | Fable 5.2 | 25 | 0 | 0 |
 | Grok | 25 | 0 | 0 |
+| Neon | 25 | 0 | 0 |
 | Sonnet 5.5 | 25 | 0 | 0 |
 | Astra 6.2 | 24 | 1 | 0 |
 | Hydrogen | 24 | 0 | 1 |
@@ -56,7 +57,6 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Luna 6.0 | 2 | 23 | 0 |
 | Muse Spark 1.3 | 0 | 0 | 25 |
 | Muse Wonder 1.0 | 0 | 0 | 25 |
-| Neon | 0 | 0 | 25 |
 
 ## Frontier
 
@@ -67,6 +67,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Fable 5.2 | 9 | 0 | 0 |
 | Hydrogen | 9 | 0 | 0 |
 | Muse Wonder 1.0 | 9 | 0 | 0 |
+| Neon | 9 | 0 | 0 |
 | Opus 5.5 | 9 | 0 | 0 |
 | Sol 6.2 | 9 | 0 | 0 |
 | Haiku 5.5 | 8 | 1 | 0 |
@@ -75,4 +76,3 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Luna 6.0 | 5 | 4 | 0 |
 | Muse Ember 1.0 | 0 | 0 | 9 |
 | Muse Spark 1.3 | 0 | 0 | 9 |
-| Neon | 0 | 0 | 9 |
