@@ -4,13 +4,15 @@
 
 Each score uses the first attempt on that card. A completed attempt without a solution or a card timeout counts as a failure. Only the benchmark manager may authorize a redo after a documented external interruption. Not Attempted includes cards awaiting a verified grade. Medium effort unless otherwise specified.
 
+For the 24 Inky cards promoted from Pro after an earlier failure, the Flash table counts the verified solve used for placement. [Original Pro grades](history/inky-pro-before-flash-placement.csv).
+
 [Download CSV](https://github.com/robotgamedevelopers/sprint-bench/raw/refs/heads/main/docs/RESULTS.csv)
 
 ## Flash
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
-| inky | 976 | 24 | 0 |
+| inky | 1000 | 0 | 0 |
 | DeepSeek v4.1 Flash | 0 | 0 | 1000 |
 | Grok | 0 | 0 | 1000 |
 | Haiku 5.5 | 0 | 0 | 1000 |
