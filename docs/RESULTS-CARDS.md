@@ -281,8 +281,8 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | gdscript | codecontests-799-a-carrot-cakes-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | goose | codecontests-448-d-multiplication-table-goose | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | goose | codecontests-617-a-elephant-goose | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ❌ |
-| goose | mbpp-572-goose | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
-| goose | mbpp-99-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| goose | mbpp-572-goose | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
+| goose | mbpp-99-goose | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | java | codecontests-1165-e-two-arrays-and-sum-of-functions-java | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | java | codecontests-22-b-bargaining-table-java | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | java | codecontests-282-c-xor-and-or-java | ✅ | ✅ | ❌ | ✅ |  | ✅ |  | ✅ | ✅ |
@@ -359,8 +359,8 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | c | ex-queen-attack-c | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | c | humaneval-108-c | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | c | mbpp-103-c | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| c | mbpp-292-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| c | mbpp-92-c | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| c | mbpp-292-c | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| c | mbpp-92-c | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | cpp | bapc-2019-g-cpp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | cpp | codecontests-1003-d-coins-and-queries-cpp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | cpp | codecontests-1011-a-stages-cpp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
@@ -418,7 +418,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | cpp | codecontests-677-a-vanya-and-fence-cpp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | cpp | codecontests-959-a-mahmoud-and-ehab-and-the-even-odd-game-cpp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | cpp | humaneval-159-cpp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| cpp | reliable-packet-header-cpp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| cpp | reliable-packet-header-cpp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-10-a-power-consumption-calculation-csharp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-1028-a-find-square-csharp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | csharp | codecontests-1054-a-elevator-or-stairs-csharp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
@@ -474,8 +474,8 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | csharp | humaneval-115-csharp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | csharp | humaneval-117-csharp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | csharp | humaneval-26-csharp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| csharp | port-reliable-sequence | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| csharp | serialize-bit-writer-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| csharp | port-reliable-sequence | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| csharp | serialize-bit-writer-csharp | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | gdscript | codecontests-1081-a-definite-game-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | gdscript | codecontests-1091-a-new-year-and-the-christmas-ornament-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | gdscript | codecontests-1114-a-got-any-grapes-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
@@ -503,37 +503,37 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | gdscript | humaneval-73-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | gdscript | humaneval-82-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | gdscript | humaneval-89-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-139-gdscript | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-264-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-292-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-293-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-311-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-388-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-414-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-420-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-139-gdscript | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-264-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-292-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-293-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-311-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-388-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-414-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-420-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | gdscript | mbpp-432-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-439-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-454-gdscript | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-477-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-557-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-56-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-572-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-586-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-606-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-614-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-623-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-644-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-71-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-732-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-754-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-770-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-782-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-787-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-803-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-809-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-90-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | mbpp-99-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | port-reliable-packet-header | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-439-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-454-gdscript | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-477-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-557-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-56-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-572-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-586-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-606-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-614-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-623-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-644-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-71-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-732-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-754-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-770-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-782-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-787-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-803-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-809-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-90-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| gdscript | mbpp-99-gdscript | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| gdscript | port-reliable-packet-header | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | go | bapc-2021-lopsidedlineup-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | go | codecontests-1081-a-definite-game-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | go | codecontests-1389-c-good-string-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
@@ -572,31 +572,31 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | go | humaneval-73-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | go | humaneval-82-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | go | humaneval-89-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| go | mbpp-264-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| go | mbpp-292-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| go | mbpp-293-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| go | mbpp-311-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| go | mbpp-388-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| go | mbpp-414-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| go | mbpp-264-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| go | mbpp-292-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| go | mbpp-293-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| go | mbpp-311-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| go | mbpp-388-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| go | mbpp-414-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | go | mbpp-432-go | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ | ✅ |
-| go | mbpp-439-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| go | mbpp-454-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| go | mbpp-458-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| go | mbpp-477-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| go | mbpp-557-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| go | mbpp-56-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| go | mbpp-586-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| go | mbpp-614-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| go | mbpp-623-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| go | mbpp-71-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| go | mbpp-754-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| go | mbpp-770-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| go | mbpp-782-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| go | mbpp-787-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| go | mbpp-803-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| go | mbpp-809-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| go | mbpp-90-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| go | mbpp-99-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| go | mbpp-439-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| go | mbpp-454-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| go | mbpp-458-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| go | mbpp-477-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| go | mbpp-557-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| go | mbpp-56-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| go | mbpp-586-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| go | mbpp-614-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| go | mbpp-623-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| go | mbpp-71-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| go | mbpp-754-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| go | mbpp-770-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| go | mbpp-782-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| go | mbpp-787-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| go | mbpp-803-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| go | mbpp-809-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| go | mbpp-90-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| go | mbpp-99-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | goose | codecontests-1054-a-elevator-or-stairs-goose | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | goose | codecontests-1081-a-definite-game-goose | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ❌ |
 | goose | codecontests-1091-a-new-year-and-the-christmas-ornament-goose | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ |  |
@@ -627,32 +627,32 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | goose | humaneval-73-goose | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | goose | humaneval-82-goose | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
 | goose | humaneval-89-goose | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
-| goose | mbpp-139-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
-| goose | mbpp-264-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| goose | mbpp-292-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| goose | mbpp-311-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
-| goose | mbpp-388-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| goose | mbpp-414-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
-| goose | mbpp-420-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| goose | mbpp-139-goose | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ❌ |
+| goose | mbpp-264-goose | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| goose | mbpp-292-goose | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| goose | mbpp-311-goose | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ❌ |
+| goose | mbpp-388-goose | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| goose | mbpp-414-goose | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ❌ |
+| goose | mbpp-420-goose | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | goose | mbpp-432-goose | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| goose | mbpp-439-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| goose | mbpp-458-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| goose | mbpp-477-goose | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
-| goose | mbpp-557-goose | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
-| goose | mbpp-56-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
-| goose | mbpp-606-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
-| goose | mbpp-614-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
-| goose | mbpp-623-goose | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
-| goose | mbpp-644-goose | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
-| goose | mbpp-732-goose | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
-| goose | mbpp-737-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
-| goose | mbpp-754-goose | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
-| goose | mbpp-770-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
-| goose | mbpp-782-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| goose | mbpp-787-goose | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
-| goose | mbpp-803-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
-| goose | mbpp-809-goose | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
-| goose | mbpp-90-goose | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
+| goose | mbpp-439-goose | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| goose | mbpp-458-goose | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| goose | mbpp-477-goose | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
+| goose | mbpp-557-goose | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
+| goose | mbpp-56-goose | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ❌ |
+| goose | mbpp-606-goose | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ❌ |
+| goose | mbpp-614-goose | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ❌ |
+| goose | mbpp-623-goose | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
+| goose | mbpp-644-goose | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
+| goose | mbpp-732-goose | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
+| goose | mbpp-737-goose | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ❌ |
+| goose | mbpp-754-goose | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
+| goose | mbpp-770-goose | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ❌ |
+| goose | mbpp-782-goose | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| goose | mbpp-787-goose | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
+| goose | mbpp-803-goose | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ❌ |
+| goose | mbpp-809-goose | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ❌ |
+| goose | mbpp-90-goose | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
 | java | codecontests-1097-a-gennady-and-a-card-game-java | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | java | codecontests-1263-e-editor-java | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | java | codecontests-131-a-caps-lock-java | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
@@ -750,32 +750,32 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | js | mbpp-103-js | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | js | mbpp-118-js | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | js | mbpp-132-js | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| js | mbpp-170-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| js | mbpp-251-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| js | mbpp-259-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| js | mbpp-264-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| js | mbpp-283-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| js | mbpp-293-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| js | mbpp-308-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| js | mbpp-310-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| js | mbpp-311-js | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
-| js | mbpp-414-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| js | mbpp-420-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| js | mbpp-170-js | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| js | mbpp-251-js | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| js | mbpp-259-js | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| js | mbpp-264-js | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| js | mbpp-283-js | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| js | mbpp-293-js | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| js | mbpp-308-js | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| js | mbpp-310-js | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| js | mbpp-311-js | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
+| js | mbpp-414-js | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| js | mbpp-420-js | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | js | mbpp-432-js | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| js | mbpp-454-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| js | mbpp-458-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| js | mbpp-472-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| js | mbpp-477-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| js | mbpp-557-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| js | mbpp-586-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| js | mbpp-616-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| js | mbpp-623-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| js | mbpp-644-js | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
-| js | mbpp-732-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| js | mbpp-753-js | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ❌ |
-| js | mbpp-754-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| js | mbpp-770-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| js | mbpp-788-js | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| js | mbpp-454-js | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| js | mbpp-458-js | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| js | mbpp-472-js | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| js | mbpp-477-js | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| js | mbpp-557-js | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| js | mbpp-586-js | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| js | mbpp-616-js | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| js | mbpp-623-js | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| js | mbpp-644-js | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
+| js | mbpp-732-js | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| js | mbpp-753-js | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
+| js | mbpp-754-js | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| js | mbpp-770-js | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| js | mbpp-788-js | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | kotlin | bapc-2024-jumbledscoreboards-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | kotlin | codecontests-1389-c-good-string-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | kotlin | codecontests-1619-b-squares-and-cubes-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
@@ -803,36 +803,36 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | kotlin | humaneval-82-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | kotlin | humaneval-99-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | kotlin | mbpp-118-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-132-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-139-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-251-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-259-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-292-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-293-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-308-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-388-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-414-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-420-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-439-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-454-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-458-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-477-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-557-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-586-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-606-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-614-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-132-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-139-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-251-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-259-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-292-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-293-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-308-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-388-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-414-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-420-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-439-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-454-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-458-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-477-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-557-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-586-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-606-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-614-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | kotlin | mbpp-616-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-622-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-623-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-644-kotlin | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-71-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-732-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-782-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-787-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-788-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
-| kotlin | mbpp-90-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | mbpp-99-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | port-reliable-sequence-buffer | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-622-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-623-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-644-kotlin | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-71-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-732-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-782-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-787-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-788-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ❌ |
+| kotlin | mbpp-90-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | mbpp-99-kotlin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | port-reliable-sequence-buffer | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | lobster | codecontests-1091-a-new-year-and-the-christmas-ornament-lobster | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
 | lobster | codecontests-1114-a-got-any-grapes-lobster | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
 | lobster | codecontests-112-a-petya-and-strings-lobster | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ |  |
@@ -848,7 +848,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | lobster | codecontests-50-a-domino-piling-lobster | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ❌ |
 | lobster | codecontests-92-a-chips-lobster | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
 | lobster | codecontests-931-a-friends-meeting-lobster | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ❌ |
-| lobster | mbpp-572-lobster | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
+| lobster | mbpp-572-lobster | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ❌ |
 | lua | codecontests-1047-b-cover-points-lua | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | lua | codecontests-1081-a-definite-game-lua | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | lua | codecontests-1091-a-new-year-and-the-christmas-ornament-lua | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
@@ -958,7 +958,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | moo | ex-basics-monitor-rush-moo | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | moo | humaneval-108-moo | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | moo | humaneval-131-moo | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| moo | port-fixed-sqrt | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| moo | port-fixed-sqrt | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1091-a-new-year-and-the-christmas-ornament-odin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1114-a-got-any-grapes-odin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1131-a-sea-battle-odin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
@@ -993,8 +993,8 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | odin | ex-basics-monitor-rush-odin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | odin | ex-hamming-odin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | odin | ex-majority-element-odin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| odin | mbpp-139-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| odin | mbpp-606-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| odin | mbpp-139-odin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| odin | mbpp-606-odin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | python | codecontests-1096-f-inversion-expectation-python | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ | ✅ |
 | python | codecontests-1185-g1-playlist-for-polycarp-easy-version-python | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
 | python | codecontests-1433-g-reducing-delivery-cost-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
@@ -1029,34 +1029,34 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | python | humaneval-99-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | python | mbpp-103-python | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
 | python | mbpp-118-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| python | mbpp-170-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| python | mbpp-251-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| python | mbpp-259-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| python | mbpp-264-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| python | mbpp-283-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| python | mbpp-292-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| python | mbpp-308-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| python | mbpp-310-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| python | mbpp-311-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
-| python | mbpp-388-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| python | mbpp-420-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| python | mbpp-170-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| python | mbpp-251-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| python | mbpp-259-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| python | mbpp-264-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| python | mbpp-283-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| python | mbpp-292-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| python | mbpp-308-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| python | mbpp-310-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| python | mbpp-311-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ❌ |
+| python | mbpp-388-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| python | mbpp-420-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | python | mbpp-432-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| python | mbpp-458-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| python | mbpp-477-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| python | mbpp-557-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| python | mbpp-586-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| python | mbpp-606 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| python | mbpp-614-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| python | mbpp-616-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| python | mbpp-623-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| python | mbpp-630-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| python | mbpp-644-python | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
-| python | mbpp-732-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| python | mbpp-753-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| python | mbpp-759-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| python | mbpp-769-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| python | mbpp-770-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| python | mbpp-788-python | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| python | mbpp-458-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| python | mbpp-477-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| python | mbpp-557-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| python | mbpp-586-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| python | mbpp-606 | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| python | mbpp-614-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| python | mbpp-616-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| python | mbpp-623-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| python | mbpp-630-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| python | mbpp-644-python | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
+| python | mbpp-732-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| python | mbpp-753-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| python | mbpp-759-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| python | mbpp-769-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| python | mbpp-770-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| python | mbpp-788-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | rust | codecontests-1047-b-cover-points-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | rust | codecontests-1054-a-elevator-or-stairs-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | rust | codecontests-1107-b-digital-root-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
@@ -1108,16 +1108,16 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | rust | humaneval-43-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | rust | humaneval-52-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | rust | humaneval-82-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| rust | mbpp-139-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| rust | mbpp-414-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| rust | mbpp-420-rust | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
-| rust | mbpp-458-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| rust | mbpp-614-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| rust | mbpp-644-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| rust | mbpp-71-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| rust | mbpp-770-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| rust | mbpp-782-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| rust | mbpp-99-rust | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| rust | mbpp-139-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| rust | mbpp-414-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| rust | mbpp-420-rust | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
+| rust | mbpp-458-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| rust | mbpp-614-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| rust | mbpp-644-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| rust | mbpp-71-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| rust | mbpp-770-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| rust | mbpp-782-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| rust | mbpp-99-rust | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | scala | codecontests-1131-a-sea-battle-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | scala | codecontests-1263-e-editor-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | scala | codecontests-1619-b-squares-and-cubes-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
@@ -1149,31 +1149,31 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | scala | humaneval-82-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | scala | humaneval-99-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | scala | mbpp-118-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| scala | mbpp-139-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-251-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-259-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-292-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-293-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-308-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
-| scala | mbpp-388-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-414-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-420-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-439-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-458-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-557-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-586-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-606-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-614-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-622-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-623-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-644-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-71-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-732-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-782-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-787-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-788-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ❌ |
-| scala | mbpp-90-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| scala | mbpp-99-scala | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| scala | mbpp-139-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| scala | mbpp-251-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| scala | mbpp-259-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| scala | mbpp-292-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| scala | mbpp-293-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| scala | mbpp-308-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ❌ |
+| scala | mbpp-388-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| scala | mbpp-414-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| scala | mbpp-420-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| scala | mbpp-439-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| scala | mbpp-458-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| scala | mbpp-557-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| scala | mbpp-586-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| scala | mbpp-606-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| scala | mbpp-614-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| scala | mbpp-622-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| scala | mbpp-623-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| scala | mbpp-644-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| scala | mbpp-71-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| scala | mbpp-732-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| scala | mbpp-782-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| scala | mbpp-787-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| scala | mbpp-788-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ❌ |
+| scala | mbpp-90-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| scala | mbpp-99-scala | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | starlark | cf-1154f-starlark | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
 | starlark | codecontests-1216-f-wi-fi-starlark | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
 | starlark | codecontests-1458-a-row-gcd-starlark | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
@@ -1206,35 +1206,35 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | starlark | humaneval-82-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-103-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-118-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-132-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-139-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-170-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-251-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-259-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-283-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-292-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-308-starlark | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-311-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-388-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-414-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-420-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-132-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-139-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-170-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-251-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-259-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-283-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-292-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-308-starlark | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-311-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-388-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-414-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-420-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-432-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-439-starlark | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-454-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-458-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-472-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-477-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-557-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-56-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-586-starlark | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-606-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-614-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-616-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-644-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-71-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-732-starlark | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-99-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | starlark-nexus-server-wall | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-454-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-458-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-472-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-477-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-557-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-56-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-586-starlark | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-606-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-614-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-616-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-644-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-71-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-732-starlark | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-99-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | starlark-nexus-server-wall | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1047-b-cover-points-zig | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1054-a-elevator-or-stairs-zig | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1091-a-new-year-and-the-christmas-ornament-zig | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
@@ -1266,4 +1266,4 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | zig | codecontests-990-a-commentary-boxes-zig | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | zig | ex-hamming-zig | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
 | zig | humaneval-159-zig | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| zig | mbpp-606-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| zig | mbpp-606-zig | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
