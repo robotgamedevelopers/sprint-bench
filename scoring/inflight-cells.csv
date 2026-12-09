@@ -555,3 +555,7 @@ rowan-grok-frontier-20261209,Frontier,codecontests-21-c-stripe-2-lobster,Grok,6e
 rowan-grok-frontier-20261209,Frontier,codecontests-230-c-shifts-lobster,Grok,0d3a207182eaf243875c55a71b0b24c6eb35c52e4e3179353dc01dc3567eda59
 rowan-grok-frontier-20261209,Frontier,codecontests-865-d-buy-low-sell-high-lobster,Grok,a94630077d721765beec2de32a64d60669934a2fb5309b275e3cc4c7750d284c
 rowan-grok-frontier-20261209,Frontier,codecontests-1515-g-phoenix-and-odometers-moo,Grok,9025e579acc1b17b2de3370081051a6a2124dd355a2f1eca6340f2781073b8e7
+emma-hydrogen-redo-20261209,Flash,port-fixed-sqrt,Hydrogen,5106f17065e039efa8ffe3b9636ff53ff8159ff3bb3653cc2d2eedf051696546
+emma-hydrogen-redo-20261209,Flash,port-reliable-packet-header,Hydrogen,0034f1ca4a77f9b67cf05cc98d45592ec72fcf2434e5254b74afdabd3f52a447
+emma-hydrogen-redo-20261209,Flash,port-reliable-sequence,Hydrogen,39b9a1f87ef1a73778e5c0382fcd1c70b1a1fbffa7d8ca278d2894b6406c520b
+emma-hydrogen-redo-20261209,Flash,port-reliable-sequence-buffer,Hydrogen,65637d0ee18b96047bb70448be7023cc19f728e37e81f8f7c5d5141f2015d5e8
