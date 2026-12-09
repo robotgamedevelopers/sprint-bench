@@ -58,7 +58,7 @@ def verify_attributions(root, scores):
                  'Haiku 5.5', 'Sonnet 5.5', 'MiniMax M4'}
     confirmed_by_tier = {
         'Pro': confirmed,
-        'Flash': {'DeepSeek v4.1 Flash', 'Grok', 'Haiku 5.5', 'Sonnet 5.5'},
+        'Flash': {'DeepSeek v4.1 Flash', 'Grok', 'Haiku 5.5', 'Sonnet 5.5', 'Luna 6.0'},
         'Heavy': {'Grok', 'MiniMax M4', 'DeepSeek v4.0 Pro', 'DeepSeek v4.1 Flash', 'Haiku 5.5',
                   'Sonnet 5.5', 'Opus 5.5', 'Fable 5.2'},
     }
