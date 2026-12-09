@@ -48,7 +48,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | lobster | codecontests-1470-e-strange-permutation-lobster | ✅ | ✅ | ✅ |  |  |  |  |  | ✅ |  |  |  |  | ✅ | ✅ |  |
 | lobster | codecontests-1486-e-paired-payment-lobster | ✅ | ✅ | ✅ |  |  |  |  |  | ✅ | ✅ |  |  |  | ✅ | ✅ |  |
 | lobster | codecontests-183-c-cyclic-coloring-lobster | ❌ | ✅ | ✅ |  |  |  |  |  | ✅ | ✅ |  |  |  | ✅ | ✅ | ✅ |
-| lobster | codecontests-223-e-planar-graph-lobster | ✅ | ✅ | ✅ |  |  |  |  |  |  | ✅ |  |  |  | ✅ | ✅ |  |
+| lobster | codecontests-223-e-planar-graph-lobster | ✅ | ✅ | ✅ |  |  |  |  |  | ✅ | ✅ |  |  |  | ✅ | ✅ |  |
 | lobster | codecontests-29-d-ant-on-the-tree-lobster | ✅ | ✅ | ✅ |  |  |  |  |  | ✅ |  |  |  |  | ✅ | ✅ |  |
 | lobster | codecontests-594-e-cutting-the-line-lobster | ❌ | ✅ | ✅ |  |  |  |  |  |  | ✅ |  |  |  | ✅ | ✅ |  |
 | lua | codecontests-1081-h-palindromic-magic-lua | ❌ | ✅ | ✅ |  |  |  |  |  |  | ❌ |  |  |  | ❌ | ✅ | ✅ |
@@ -105,7 +105,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | gdscript | codecontests-1019-e-raining-season-gdscript | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |  | ✅ |
 | gdscript | codecontests-1119-f-niyaz-and-small-degrees-gdscript | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |  | ❌ |
 | gdscript | codecontests-1131-a-sea-battle-gdscript | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
-| gdscript | codecontests-1172-e-nauuo-and-odt-gdscript | ❌ | ✅ |  | ✅ |  |  |  |  | ✅ |  |  | ❌ |
+| gdscript | codecontests-1172-e-nauuo-and-odt-gdscript | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |  | ❌ |
 | gdscript | codecontests-1562-a-the-miracle-and-the-sleeper-gdscript | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | gdscript | codecontests-714-e-sonya-and-problem-wihtout-a-legend-gdscript | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | gdscript | codecontests-988-f-rain-and-umbrellas-gdscript | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
@@ -156,7 +156,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | js | codecontests-1572-c-paint-js | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | js | codecontests-865-d-buy-low-sell-high-js | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | kotlin | codecontests-1036-g-sources-and-sinks-kotlin | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
-| kotlin | codecontests-1210-g-mateusz-and-escape-room-kotlin | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |  | ✅ |
+| kotlin | codecontests-1210-g-mateusz-and-escape-room-kotlin | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | kotlin | codecontests-1238-g-adilbek-and-the-watering-system-kotlin | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | kotlin | codecontests-1307-f-cow-and-vacation-kotlin | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |  | ✅ |
 | kotlin | codecontests-1353-f-decreasing-heights-kotlin | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
@@ -252,15 +252,15 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | starlark | codecontests-813-d-two-melodies-starlark | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | starlark | codecontests-883-a-automatic-door-starlark | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1237-e-balanced-binary-search-trees-zig | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
-| zig | codecontests-1353-f-decreasing-heights-zig | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |  | ✅ |
+| zig | codecontests-1353-f-decreasing-heights-zig | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1379-f2-chess-strikes-back-hard-version-zig | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1425-c-captain-of-knights-zig | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
-| zig | codecontests-1464-f-my-beautiful-madness-zig | ❌ | ✅ |  | ✅ |  |  |  |  | ✅ |  |  | ✅ |
+| zig | codecontests-1464-f-my-beautiful-madness-zig | ❌ | ✅ | ❌ | ✅ |  |  |  |  | ✅ |  |  | ✅ |
 | zig | codecontests-1525-e-assimilation-iv-zig | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1534-g-a-new-beginning-zig | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1586-i-omkar-and-mosaic-zig | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |  | ✅ |
 | zig | codecontests-191-d-metro-scheme-zig | ❌ | ✅ | ✅ | ❌ |  |  |  |  | ✅ |  | ✅ | ✅ |
-| zig | codecontests-407-d-largest-submatrix-3-zig | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |  | ✅ |
+| zig | codecontests-407-d-largest-submatrix-3-zig | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | zig | codecontests-576-e-painting-edges-zig | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 
 # Flash
