@@ -11,12 +11,12 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
 | Grok | 1000 | 0 | 0 |
+| Hydrogen | 1000 | 0 | 0 |
 | inky | 1000 | 0 | 0 |
 | Terra 6.1 | 1000 | 0 | 0 |
 | DeepSeek v4.1 Flash | 998 | 2 | 0 |
 | Sonnet 5.5 | 998 | 2 | 0 |
 | Haiku 5.5 | 996 | 4 | 0 |
-| Hydrogen | 996 | 0 | 4 |
 | Luna 6.0 | 991 | 9 | 0 |
 | Muse Spark 1.3 | 0 | 0 | 1000 |
 

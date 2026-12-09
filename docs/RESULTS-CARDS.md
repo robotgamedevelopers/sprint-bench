@@ -474,7 +474,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | csharp | humaneval-115-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | humaneval-117-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | humaneval-26-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| csharp | port-reliable-sequence | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| csharp | port-reliable-sequence | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | csharp | serialize-bit-writer-csharp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | codecontests-1081-a-definite-game-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | codecontests-1091-a-new-year-and-the-christmas-ornament-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -533,7 +533,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | gdscript | mbpp-809-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | mbpp-90-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | gdscript | mbpp-99-gdscript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| gdscript | port-reliable-packet-header | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| gdscript | port-reliable-packet-header | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | bapc-2021-lopsidedlineup-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | codecontests-1081-a-definite-game-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | go | codecontests-1389-c-good-string-go | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -832,7 +832,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | kotlin | mbpp-788-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | mbpp-90-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | kotlin | mbpp-99-kotlin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| kotlin | port-reliable-sequence-buffer | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| kotlin | port-reliable-sequence-buffer | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lobster | codecontests-1091-a-new-year-and-the-christmas-ornament-lobster | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lobster | codecontests-1114-a-got-any-grapes-lobster | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | lobster | codecontests-112-a-petya-and-strings-lobster | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
@@ -958,7 +958,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | moo | ex-basics-monitor-rush-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | moo | humaneval-108-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | moo | humaneval-131-moo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| moo | port-fixed-sqrt | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| moo | port-fixed-sqrt | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1091-a-new-year-and-the-christmas-ornament-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1114-a-got-any-grapes-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1131-a-sea-battle-odin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
