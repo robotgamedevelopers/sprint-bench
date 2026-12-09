@@ -117,7 +117,14 @@ def main(argv=None, wall_for=Wall):
     receipt['state'] = ('interrupted' if cut else 'timed-out' if rc is None else 'finished')
     if cut:
         receipt['cause'] = cut
+    receipt['owned'] = list(packet.owned)
     receipt.update(seal(work, packet.owned, out / 'sealed'))
+    missing = sorted(set(packet.owned) - set(receipt['sealed_sha256']))
+    if missing or not receipt['sealed_sha256']:
+        # Never a sealed attempt without every owned file: the grader decides from the events (a solver that
+        # deleted its own file and ended on its own is a fail; a harness that lost it is ours).
+        receipt['seal_check'] = f'refused: owned files missing from the solver tree: {missing or list(packet.owned)}'
+        receipt['missing_owned'] = missing or list(packet.owned)
     body = json.dumps(receipt, indent=1, sort_keys=True)
     (out / 'receipt.json').write_text(body)
     print(json.dumps({'receipt': str(out / 'receipt.json'),

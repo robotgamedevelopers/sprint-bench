@@ -88,6 +88,14 @@ class Launcher(unittest.TestCase):
         self.assertEqual((self.tmp / 'out/sealed/task458.go').read_bytes(), b'package main\n// solved\n')
 
     # --- environment
+    def test_solver_that_deletes_its_owned_file_is_not_sealed(self):
+        FakeWall.script = {'codex exec': lambda work: ((work / 'task458.go').unlink(), (0, 'GAVE-UP'))[1]}
+        with _Capture():
+            self.assertEqual(self.run_launch(), 0)
+        receipt = json.loads((self.tmp / 'out/receipt.json').read_text())
+        self.assertTrue(receipt['seal_check'].startswith('refused: owned files missing'), receipt['seal_check'])
+        self.assertEqual(receipt['missing_owned'], ['task458.go'])
+
     def test_no_wall(self):
         self.refused('no wall', **{'--wall': ' '})
 
@@ -361,6 +369,14 @@ class Intake(unittest.TestCase):
         (self.cell / 'receipt.json').write_text(json.dumps(r))
         (self.cell / 'sealed/task458.go').write_text('tampered')
         self.assertIn('differs from its receipt hash', self.run_intake()['not_input'][0][-1])
+
+    def test_empty_or_partial_owned_set_is_not_an_input(self):
+        r = json.loads((self.cell / 'receipt.json').read_text())
+        self.assertEqual(r['owned'], ['task458.go'])
+        for over, why in (({'sealed_sha256': {}, 'source_sha256': {}}, 'no owned file sealed'),
+                          ({'owned': ['task458.go', 'extra.go']}, 'differ from the owned set')):
+            (self.cell / 'receipt.json').write_text(json.dumps(r | over))
+            self.assertIn(why, self.run_intake()['not_input'][0][-1])
 
     def test_manifest_is_immutable_and_hash_checked(self):
         man = self.tmp / 'm.json'
