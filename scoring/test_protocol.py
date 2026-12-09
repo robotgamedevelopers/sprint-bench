@@ -5,7 +5,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from protocol import (ADMITTED_LANES, ATTEMPT_FIELDS, CORRECTION_FIELDS, DELETED_OWN_FILE as DELETED, EPOCH, GRANDFATHER_FIELDS, GRANDFATHER_ORIGIN, INFLIGHT_CELL_FIELDS,
+from protocol import (ADMITTED_LANES, ATTEMPT_FIELDS, CORRECTION_FIELDS, REGRADE_FIELDS, DELETED_OWN_FILE as DELETED, EPOCH, GRANDFATHER_FIELDS, GRANDFATHER_ORIGIN, INFLIGHT_CELL_FIELDS,
                       LANE_FIELDS, verify_protocol)
 
 PIN = 'a' * 64
@@ -205,6 +205,26 @@ class Protocol(Base):
 
     def test_grandfathered_cell_publishes_without_attempt(self):
         self.check(grandfather=[self.gf()])
+
+    def test_regrade_of_the_same_bytes(self):
+        def regrade(**over):
+            row = dict(tier='Flash', card='card-1', model='Model', exact_pin=PIN, source_sha256=SRC, referee_sha256='d' * 64,
+                       original_outcome='pass', original_grade_sha256='1' * 64, original_host='b2',
+                       defect='per-case time limit on one host under load', new_outcome='fail', regrade_grade_sha256='2' * 64,
+                       native_sha256='3' * 64, grading_host='space', ruling='Coordinator 2026-12-09')
+            row.update(over)
+            self.write('scoring/regrades.csv', REGRADE_FIELDS, [row])
+        self.attributed = {CELL: dict(source_sha256=SRC, grade_sha256='2' * 64, outcome='fail')}
+        self.live = {CELL: 'fail'}
+        regrade(); self.check(grandfather=[self.gf()])
+        regrade(source_sha256=json.dumps({'main.go': 'e' * 64}))
+        self.refused('Regrade bytes or grade differ', grandfather=[self.gf()])
+        regrade(original_host='')
+        self.refused('Regrade without', grandfather=[self.gf()])
+        regrade(original_outcome='fail')
+        self.refused('Regrade without', grandfather=[self.gf()])
+        (self.root / 'scoring/regrades.csv').unlink()
+        self.refused('changed since the epoch', grandfather=[self.gf()])
 
     def test_grandfather_row_from_another_commit(self):
         self.refused('another commit', grandfather=[self.gf(commit='0' * 40)])

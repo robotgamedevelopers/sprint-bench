@@ -38,7 +38,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | java | codecontests-1030-g-linear-congruential-generator-java | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
 | java | codecontests-128-e-birthday-java | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
 | kotlin | codecontests-1361-e-james-and-the-chase-kotlin | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
-| lobster | codecontests-1054-h-epic-convolution-lobster | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
+| lobster | codecontests-1054-h-epic-convolution-lobster | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
 | lobster | codecontests-1142-d-foreigner-lobster | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
 | lobster | codecontests-1238-g-adilbek-and-the-watering-system-lobster | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |
 | lobster | codecontests-1307-f-cow-and-vacation-lobster | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ |

@@ -50,8 +50,8 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Hydrogen | 24 | 1 | 0 |
 | Opus 5.5 | 24 | 1 | 0 |
 | Haiku 5.5 | 23 | 2 | 0 |
+| Terra 6.1 | 22 | 3 | 0 |
 | Sol 6.2 | 21 | 4 | 0 |
-| Terra 6.1 | 21 | 4 | 0 |
 | MiniMax M4 | 18 | 7 | 0 |
 | DeepSeek v4.1 Flash | 14 | 11 | 0 |
 | Luna 6.0 | 2 | 22 | 1 |

@@ -39,6 +39,11 @@ ATTEMPT_FIELDS = ('tier', 'card', 'model', 'exact_pin', 'attempt_id', 'harness',
                   'limit', 'native', 'code_origin', 'cause', 'resolution', 'replaces', 'breach',
                   'receipt_sha256', 'lane', 'sealed_utc')
 GRANDFATHER_FIELDS = ('kind', 'tier', 'card', 'model', 'exact_pin', 'outcome', 'commit')
+# A regrade corrects a grading error on an existing attempt (coordinator 2026-12-09): the same source bytes, the same referee,
+# both routes under the current classify(); it changes a grandfathered cell's outcome only through its own row here.
+REGRADE_FIELDS = ('tier', 'card', 'model', 'exact_pin', 'source_sha256', 'referee_sha256', 'original_outcome',
+                  'original_grade_sha256', 'original_host', 'defect', 'new_outcome', 'regrade_grade_sha256', 'native_sha256',
+                  'grading_host', 'ruling')
 LANE_FIELDS = ('lane', 'manifest', 'manifest_sha256', 'host', 'toolchains', 'models', 'requested_model',
                'effort', 'sealed_after', 'ruling', 'admitted_commit')
 INFLIGHT_CELL_FIELDS = ('lane', 'tier', 'card', 'model', 'exact_pin')
@@ -341,8 +346,22 @@ def verify_protocol(root, live, pins, attributions, read_epoch=None, read_at=Non
             raise ValueError(f'Grandfathered withdrawal was not recorded at the epoch: '
                              f'{sorted(old_withdrawals - epoch_withdrawn)[:3]}')
 
+    regrades = {}
+    for r in read_csv(root / 'scoring/regrades.csv', REGRADE_FIELDS):
+        key = r['tier'], r['card'], r['model']
+        if (key in regrades or key not in old_cells or r['exact_pin'] != old_cells[key]['exact_pin']
+                or r['original_outcome'] != old_cells[key]['outcome'] or r['new_outcome'] not in ('pass', 'fail')
+                or not all(HEX.fullmatch(r[f]) for f in ('referee_sha256', 'original_grade_sha256', 'regrade_grade_sha256', 'native_sha256'))
+                or not all(r[f].strip() for f in ('original_host', 'defect', 'grading_host', 'ruling'))):
+            raise ValueError(f'Regrade without its grandfathered cell, named original grade, host, defect and hashes: {key}')
+        attributed = attributions.get(key)
+        if (attributed is None or json.loads(attributed['source_sha256'] or '{}') != file_hashes(r['source_sha256'], 'source_sha256', key)
+                or attributed['grade_sha256'] != r['regrade_grade_sha256'] or attributed['outcome'] != r['new_outcome']):
+            raise ValueError(f'Regrade bytes or grade differ from the published attribution: {key}')
+        regrades[key] = r
     for key, row in old_cells.items():
-        if live.get(key) != row['outcome'] or pins.get(key[:2]) != row['exact_pin']:
+        expected = regrades[key]['new_outcome'] if key in regrades else row['outcome']
+        if live.get(key) != expected or pins.get(key[:2]) != row['exact_pin']:
             raise ValueError(f'Grandfathered cell changed since the epoch; remove its row and '
                              f'publish it through attempts.csv: {key}')
 
