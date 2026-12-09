@@ -41,10 +41,10 @@ Each score uses the first attempt on that card. A completed attempt without a so
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
-| DeepSeek v4.0 Pro | 21 | 0 | 4 |
+| DeepSeek v4.0 Pro | 25 | 0 | 0 |
 | MiniMax M4 | 17 | 0 | 8 |
 | Grok | 14 | 2 | 9 |
-| DeepSeek v4.1 Flash | 11 | 12 | 2 |
+| DeepSeek v4.1 Flash | 13 | 12 | 0 |
 | Fable 5.2 | 10 | 0 | 15 |
 | Opus 5.5 | 10 | 0 | 15 |
 | Sonnet 5.5 | 10 | 0 | 15 |
