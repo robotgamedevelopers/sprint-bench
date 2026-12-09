@@ -58,7 +58,7 @@ def verify_attributions(root, scores):
                  'Haiku 5.5', 'Sonnet 5.5', 'MiniMax M4'}
     confirmed_by_tier = {
         # Explicit-launch Pro attributions (Glenn, live 2026-12-09), each with a first-attempt ruling.
-        'Pro': confirmed | {'Luna 6.0'},
+        'Pro': confirmed | {'Luna 6.0', 'Sol 6.2'},
         'Flash': {'DeepSeek v4.1 Flash', 'Grok', 'Haiku 5.5', 'Sonnet 5.5', 'Luna 6.0', 'Terra 6.1'},
         'Heavy': {'Grok', 'MiniMax M4', 'DeepSeek v4.0 Pro', 'DeepSeek v4.1 Flash', 'Haiku 5.5',
                   'Sonnet 5.5', 'Opus 5.5', 'Fable 5.2', 'Luna 6.0', 'Terra 6.1', 'Sol 6.2', 'Astra 6.2'},
