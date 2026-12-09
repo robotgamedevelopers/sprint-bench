@@ -11,7 +11,7 @@
       exact_pin, files (the sealed bytes as text), model_label, requested_model, effort, returned_model, receipt
       path and sha256. Lists, never grades, the rest: timed out or interrupted (named, not fails), refused.
 
-A cell is a grader input only if: its receipt hashes to the manifest's receipt_sha256; preflight is "pass" with
+A cell is a grader input only if: every owned file is sealed (the receipt's owned set, or the packet's with --packets); its receipt hashes to the manifest's receipt_sha256; preflight is "pass" with
 toolchain versions recorded; state is "finished"; seal_check is "match" and every sealed file on disk hashes to
 sealed_sha256 == source_sha256; the receipt names harness, requested_model and effort. The returned model comes
 from <attempt>/run/provider-responses.jsonl when the harness reported one, else "unavailable": the explicit launch
@@ -52,6 +52,16 @@ def manifest(root: Path, out: Path, models) -> str:
     return sha(body)
 
 
+PACKETS = None  # a sprint-bench checkout (--packets) to read the owned set of receipts that predate receipt['owned']
+
+
+def owned_from_packet(r) -> list:
+    import re
+    (pkg,) = list((PACKETS / 'extra' / r['tier'].lower()).rglob(r['card'] + '.md'))
+    m = re.search(r'^owned: (.+)$', pkg.read_text(encoding='utf-8'), re.M)
+    return [p for p in re.split(r'[,\s]+', m.group(1)) if p] if m else []
+
+
 def returned_model(attempt: Path) -> str:
     p = attempt / 'run' / 'provider-responses.jsonl'
     seen = set()
@@ -82,6 +92,11 @@ def check(cell) -> dict:
         raise ValueError(f"not a finished attempt: {r.get('state')} {r.get('cause') or ''}".strip())
     if r.get('seal_check') != 'match' or r.get('sealed_sha256') != r.get('source_sha256'):
         raise ValueError('seal check missing or sealed bytes differ from the solver files')
+    owned = r.get('owned') or (owned_from_packet(r) if PACKETS else None)
+    if not r['sealed_sha256']:
+        raise ValueError('no owned file sealed (empty owned set)')
+    if owned is not None and set(r['sealed_sha256']) != set(owned):
+        raise ValueError(f"sealed files {sorted(r['sealed_sha256'])} differ from the owned set {sorted(owned)}")
     files = {}
     for name, h in r['sealed_sha256'].items():
         b = (attempt / 'sealed' / name).read_bytes()
@@ -124,10 +139,13 @@ def main(argv=None):
     m.add_argument('--model', action='append', default=[])
     i = sub.add_parser('inputs'); i.add_argument('manifest', type=Path); i.add_argument('sha256')
     i.add_argument('dest', type=Path); i.add_argument('--model', action='append', default=[])
+    i.add_argument('--packets', type=Path, help='sprint-bench checkout: owned sets for receipts without one')
     a = ap.parse_args(argv)
     if a.cmd == 'manifest':
         print(manifest(a.root, a.out, a.model))
     else:
+        global PACKETS
+        PACKETS = a.packets
         rep = inputs(a.manifest, a.sha256, a.dest, a.model)
         for row in rep['input']:
             print('INPUT', *row)
