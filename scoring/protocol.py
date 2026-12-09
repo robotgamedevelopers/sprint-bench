@@ -21,7 +21,7 @@ import re
 import subprocess
 
 # The main commit at which this protocol was adopted. Every grandfather row names it.
-EPOCH = '3ce5ee1ec55cb58421726c797e90974e3b2ac492'
+EPOCH = '6c7986747f013ec4e4425746ec8837f08afff6f8'
 
 HOLD_CAUSES = ('missing-toolchain', 'our-kill', 'sandbox-denial', 'missing-referee')
 INTERRUPTION_CAUSES = ('usage-limit', 'driver-restart')
