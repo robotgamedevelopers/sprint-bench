@@ -41,7 +41,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | lobster | codecontests-1054-h-epic-convolution-lobster | ✅ | ✅ |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |  |
 | lobster | codecontests-1142-d-foreigner-lobster | ✅ | ✅ |  |  |  |  |  |  | ✅ | ✅ |  |  |  |  |  |  |
 | lobster | codecontests-1238-g-adilbek-and-the-watering-system-lobster |  |  |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |  |
-| lobster | codecontests-1307-f-cow-and-vacation-lobster | ✅ | ✅ |  |  |  |  |  |  | ❌ | ✅ |  |  |  |  |  |  |
+| lobster | codecontests-1307-f-cow-and-vacation-lobster | ✅ | ✅ |  |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |
 | lobster | codecontests-1392-i-kevin-and-grid-lobster | ✅ | ✅ |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |  |
 | lobster | codecontests-1423-l-light-switches-lobster | ✅ | ✅ |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |  |
 | lobster | codecontests-1453-f-even-harder-lobster | ✅ | ✅ |  |  |  |  |  |  | ✅ |  |  |  |  |  |  |  |
