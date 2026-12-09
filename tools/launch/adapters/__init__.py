@@ -70,3 +70,8 @@ class Command(Adapter):
 
 
 ADAPTERS = {cls.name: cls for cls in (Command,)}
+
+
+from adapters.codex import Codex  # noqa: E402
+
+ADAPTERS[Codex.name] = Codex

@@ -97,6 +97,13 @@ class Launcher(unittest.TestCase):
         FakeWall.script = {'go env': (0, 'go1.21.0')}
         self.refused('older than 1.26')
 
+    def test_version_key_orders_dev_dates_and_plain_numbers(self):
+        from preflight import version_key
+        self.assertGreaterEqual(version_key('dev-2026-11'), version_key('2026.11'))
+        self.assertLess(version_key('dev-2026-10'), version_key('dev-2026-11'))
+        self.assertGreaterEqual(version_key('21'), version_key('21'))
+        self.assertLess(version_key('1.9'), version_key('1.26'))
+
     def test_tests_and_checker_present(self):
         packet = self.copy_packet(GO)
         shutil.rmtree(packet.with_suffix('.base') / 'tests')
@@ -194,6 +201,149 @@ class _Capture:
     @property
     def text(self):
         return self.buf.getvalue()
+
+
+class CodexAdapter(unittest.TestCase):
+    """The codex adapter: explicit model and effort, cold, checks allowed; interruptions named; no trace kept."""
+    def setUp(self):
+        tmp = TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.tmp = Path(tmp.name)
+        FakeWall.script = {}
+
+    def adapter(self):
+        from adapters.codex import Codex
+        return Codex({'harness_command': sys.executable, 'packet': str(GO), 'sdk_docs': None})
+
+    def launch(self):
+        work = self.tmp / 'out' / 'work'
+        work.parent.mkdir(parents=True)
+        return {'model': 'gpt-6.1-terra', 'effort': 'medium', 'prompt': str(work / 'CARD.md'), 'work': str(work)}
+
+    def test_argv_names_model_and_effort_and_allows_checks(self):
+        a, launch_ = self.adapter(), self.launch()
+        argv = a.argv(launch_)
+        a.check(argv, launch_)
+        self.assertEqual(argv[-2:], ['gpt-6.1-terra', 'medium'])
+        self.assertIn('codex-exec', argv)
+        prompt = (self.tmp / 'out/run/prompt.txt').read_text()
+        self.assertIn('python3 tests/check.py', prompt)
+        self.assertNotIn('---\nslot:', prompt)  # the brief, without the package front matter
+
+    def test_read_only_or_missing_model_refused(self):
+        a, launch_ = self.adapter(), self.launch()
+        argv = a.argv(launch_)
+        with self.assertRaisesRegex(Refused, 'checks'):
+            a.check(argv[:2] + [argv[2] + ' --sandbox read-only'] + argv[3:], launch_)
+        with self.assertRaisesRegex(Refused, 'attribution'):
+            a.check(argv[:-2] + ['gpt-6.1-terra', 'high'], launch_)
+
+    def test_interruptions_are_named_and_trace_is_dropped(self):
+        a, launch_ = self.adapter(), self.launch()
+        a.argv(launch_)
+        run = self.tmp / 'out/run'
+        resp = '{"type":"response.created","response":{"id":"r1","model":"gpt-6.1-terra","reasoning":{"effort":"medium"}}}'
+        for events, want in (('{"type":"turn.completed"}', ''),
+                             ('{"type":"error","message":"You have hit your usage limit"}', 'usage-limit: '),
+                             ('{"type":"turn.failed","error":{"message":"stream disconnected before completion"}}', 'driver-restart: ')):
+            (run / 'events.jsonl').write_text('{"type":"thread.started"}\n' + events + '\n')
+            (run / 'stderr.log').write_text('TRACE Authorization: Bearer secret\nx Received message ' + resp + '\n')
+            got = a.interruption(0 if not want else 1, '')
+            self.assertTrue(got.startswith(want) and (want or got == ''), got)
+            self.assertFalse((run / 'stderr.log').exists())
+            self.assertIn('gpt-6.1-terra', (run / 'provider-responses.jsonl').read_text())
+            self.assertNotIn('secret', (run / 'provider-responses.jsonl').read_text())
+
+    def test_launch_with_codex_harness(self):
+        out = self.tmp / 'cell'
+        argv = ['--packet', str(GO), '--tier', 'Flash', '--model', 'Terra 6.1', '--requested-model', 'gpt-6.1-terra',
+                '--effort', 'medium', '--harness', 'codex', '--harness-command', sys.executable,
+                '--wall', 'sandbox --write {work} --', '--out', str(out)]
+        with _Capture():
+            self.assertEqual(launch.main(argv, wall_for=FakeWall), 0)
+        receipt = json.loads((out / 'receipt.json').read_text())
+        self.assertEqual((receipt['harness'], receipt['preflight'], receipt['seal_check']), ('codex', 'pass', 'match'))
+        self.assertTrue(receipt['harness_version'].startswith('Python'))
+
+
+class SeatbeltWall(unittest.TestCase):
+    """The seatbelt wall prefix: nova-sandbox's allow-list profile, the attempt the only write."""
+    def test_profile_is_an_allow_list_with_one_write(self):
+        sys.path.insert(0, str(Path(__file__).resolve().parent / 'walls'))
+        import seatbelt
+        text, params = seatbelt.profile(['/opt/tc'], ['/x/attempt'])
+        self.assertIn('(deny default (with no-report))', text)
+        self.assertIn('(allow file-read* (subpath (param "READ0")))', text)
+        self.assertIn('(allow file-read* file-write* (subpath (param "WRITE0")))', text)
+        self.assertNotIn('(allow network*', text)
+        self.assertNotIn('(allow default', text)
+        self.assertEqual(params, ['READ0=/opt/tc', 'WRITE0=/x/attempt'])
+        with self.assertRaises(SystemExit):
+            seatbelt.profile(['/opt/t"c'], [])
+
+
+class Intake(unittest.TestCase):
+    """The shared grader intake: immutable manifest, only pre-flight-passed finished attempts, sealed bytes."""
+    def setUp(self):
+        tmp = TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.tmp = Path(tmp.name)
+        FakeWall.script = {}
+        self.root = self.tmp / 'attempts'
+        self.cell = self.root / 'Flash' / 'gpt-6.1-terra' / 'pin1'
+        argv = ['--packet', str(GO), '--tier', 'Flash', '--model', 'Terra 6.1', '--requested-model', 'gpt-6.1-terra',
+                '--effort', 'medium', '--harness', 'command',
+                '--harness-command', 'codex exec -m {model} -c effort={effort} --cd {work} {prompt}',
+                '--harness-version-command', 'echo codex-cli 0.167.2', '--wall', 'sandbox --write {work} --',
+                '--out', str(self.cell)]
+        with _Capture():
+            self.assertEqual(launch.main(argv, wall_for=FakeWall), 0)
+        import intake
+        self.intake = intake
+
+    def run_intake(self, models=()):
+        man = self.tmp / 'batch.json'
+        if man.exists():
+            man.chmod(0o644); man.unlink()
+        digest = self.intake.manifest(self.root, man, list(models))
+        return self.intake.inputs(man, digest, self.tmp / ('dest-%d' % len(list(self.tmp.glob('dest-*')))), list(models))
+
+    def test_finished_attempt_is_an_input_with_unavailable_returned_model(self):
+        rep = self.run_intake()
+        self.assertEqual(rep['not_input'], [])
+        self.assertEqual(rep['input'], [['Flash', 'gpt-6.1-terra', 'mbpp-458-go', 'unavailable']])
+        answer = json.loads(next(self.tmp.glob('dest-*/gpt-6.1-terra/*/answer.json')).read_text())
+        self.assertEqual(answer['files'], {'task458.go': 'package main\n// solved\n'})
+
+    def test_returned_model_must_match_when_reported(self):
+        (self.cell / 'run').mkdir()
+        (self.cell / 'run/provider-responses.jsonl').write_text('{"model": "gpt-6-luna"}\n')
+        self.assertIn('differs from the requested', self.run_intake()['not_input'][0][-1])
+        (self.cell / 'run/provider-responses.jsonl').write_text('{"model": "gpt-6.1-terra"}\n')
+        self.assertEqual(self.run_intake()['input'][0][-1], 'gpt-6.1-terra')
+
+    def test_not_finished_or_no_preflight_or_bad_seal_is_not_an_input(self):
+        r = json.loads((self.cell / 'receipt.json').read_text())
+        for over, why in (({'state': 'interrupted', 'cause': 'usage-limit: x'}, 'not a finished attempt: interrupted'),
+                          ({'preflight': 'refused'}, 'pre-flight did not pass'),
+                          ({'toolchains': {}}, 'pre-flight did not pass')):
+            (self.cell / 'receipt.json').write_text(json.dumps(r | over))
+            self.assertIn(why, self.run_intake()['not_input'][0][-1])
+        (self.cell / 'receipt.json').write_text(json.dumps(r))
+        (self.cell / 'sealed/task458.go').write_text('tampered')
+        self.assertIn('differs from its receipt hash', self.run_intake()['not_input'][0][-1])
+
+    def test_manifest_is_immutable_and_hash_checked(self):
+        man = self.tmp / 'm.json'
+        digest = self.intake.manifest(self.root, man, [])
+        with self.assertRaises(SystemExit):
+            self.intake.manifest(self.root, man, [])
+        with self.assertRaises(SystemExit):
+            self.intake.inputs(man, '0' * 64, self.tmp / 'd', [])
+        rep = self.intake.inputs(man, digest, self.tmp / 'd', [])
+        self.assertEqual(len(rep['input']), 1)
+        (self.cell / 'receipt.json').write_text((self.cell / 'receipt.json').read_text() + ' ')
+        self.assertIn('receipt changed', self.intake.inputs(man, digest, self.tmp / 'd2', [])['not_input'][0][-1])
 
 
 if __name__ == '__main__':
