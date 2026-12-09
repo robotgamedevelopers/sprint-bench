@@ -37,6 +37,8 @@ class FakeWall:
             return 1, 'RESULT fail 0/7\n'
         if argv[:2] == ['python3', '-c']:
             return 0, ''
+        if argv[:2] == ['/bin/sh', '-c'] and 'TEMP-OK' in argv[2]:
+            return 0, 'TEMP-OK\n'
         # the harness: write a solution into the work directory
         (self.work / 'task458.go').write_text('package main\n// solved\n')
         return 0, 'done\n'
@@ -117,6 +119,10 @@ class Launcher(unittest.TestCase):
         self.refused('gate cannot run inside the wall')
         FakeWall.script = {'python3 tests/check.py': (1, 'open main.go: Operation not permitted')}
         self.refused('gate cannot run inside the wall')
+
+    def test_temp_dir_must_be_writable_inside_the_wall(self):
+        FakeWall.script = {'/bin/sh -c': (1, "zsh:1: can't create temp file for here document: operation not permitted")}
+        self.refused('no writable temp directory')
 
     def test_other_cards_not_visible(self):
         FakeWall.script = {'python3 -c': (3, '')}
@@ -280,6 +286,17 @@ class SeatbeltWall(unittest.TestCase):
         self.assertEqual(params, ['READ0=/opt/tc', 'WRITE0=/x/attempt'])
         with self.assertRaises(SystemExit):
             seatbelt.profile(['/opt/t"c'], [])
+
+    def test_every_temp_path_is_inside_the_attempt(self):
+        sys.path.insert(0, str(Path(__file__).resolve().parent / 'walls'))
+        import seatbelt
+        env = seatbelt.wall_env(Path('/x/a/home'), Path('/x/a/tmp'), 'PATH=/tc/bin\nGOCACHE=${HOME}/go\n')
+        self.assertEqual((env['TMP'], env['TEMP'], env['TMPPREFIX']), ('/x/a/tmp', '/x/a/tmp', '/x/a/tmp/zsh'))
+        self.assertTrue(env['TMPDIR'].startswith('/x/a/tmp'))
+        self.assertEqual(env['GOCACHE'], '/x/a/home/go')
+        self.assertNotIn('SSH_AUTH_SOCK', env)
+        with self.assertRaises(SystemExit):
+            seatbelt.wall_env(Path('/x/a/home'), Path('/x/a/tmp'), 'TMPDIR=/tmp\n')
 
 
 class Intake(unittest.TestCase):

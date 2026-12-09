@@ -28,7 +28,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from preflight import (ROOT, Packet, Refused, Wall, check_isolated, check_packet,  # noqa: E402
-                       check_runs_in_wall, check_sdk_docs, prepare_work, seal, toolchain_versions)
+                       check_runs_in_wall, check_sdk_docs, check_temp_writable, prepare_work, seal,
+                       toolchain_versions)
 from adapters import ADAPTERS  # noqa: E402
 
 # Languages whose packets lean on docs a model may not know; the lane supplies them.
@@ -47,6 +48,7 @@ def preflight(packet, out, args, adapter, launch, wall_for=Wall):
     wall = wall_for(args.wall, scratch)
     check_packet(packet, scratch)
     check_sdk_docs(packet, scratch, SDK_DOCS_REQUIRED)
+    check_temp_writable(wall)
     versions = toolchain_versions(packet, wall)
     starter = check_runs_in_wall(packet, wall)
     check_isolated(wall, [ROOT / 'extra', ROOT / 'cards', *args.forbid])

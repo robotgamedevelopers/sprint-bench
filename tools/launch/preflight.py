@@ -148,6 +148,28 @@ def check_runs_in_wall(packet: Packet, wall) -> str:
     return verdict
 
 
+TEMP_PROBE = """set -e
+f=$(mktemp)
+rm -f "$f"
+cat <<SBTEMP >/dev/null
+heredoc
+SBTEMP
+if command -v zsh >/dev/null 2>&1; then zsh -fc 'cat <<SBTEMP >/dev/null
+heredoc
+SBTEMP'; fi
+python3 -c 'import tempfile; tempfile.NamedTemporaryFile().close()'
+echo TEMP-OK"""
+
+
+def check_temp_writable(wall) -> None:
+    """The solver's shells and tools need a writable temp directory inside the wall: a heredoc (sh, and zsh, which
+    uses TMPPREFIX rather than TMPDIR), mktemp and a python tempfile must all work there."""
+    rc, out = wall.run(['/bin/sh', '-c', TEMP_PROBE], timeout=120)
+    if rc != 0 or 'TEMP-OK' not in (out or ''):
+        raise Refused(f'temp: the wall has no writable temp directory (heredoc / mktemp / tempfile failed, exit {rc}): '
+                      f'{(out or "").strip()[-200:]}')
+
+
 def check_isolated(wall, forbidden) -> None:
     """Nothing outside this card is reachable: other cards, the solutions archive, the bench repo."""
     paths = [str(p) for p in forbidden]
