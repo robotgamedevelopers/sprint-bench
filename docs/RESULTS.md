@@ -15,9 +15,9 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | DeepSeek v4.1 Flash | 998 | 2 | 0 |
 | Sonnet 5.5 | 998 | 2 | 0 |
 | Haiku 5.5 | 996 | 4 | 0 |
+| Hydrogen | 939 | 0 | 61 |
 | Terra 6.1 | 930 | 61 | 9 |
 | Luna 6.0 | 869 | 126 | 5 |
-| Hydrogen | 705 | 0 | 295 |
 | Muse Spark 1.3 | 0 | 0 | 1000 |
 
 ## Pro
