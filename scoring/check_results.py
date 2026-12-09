@@ -62,7 +62,7 @@ def verify_attributions(root, scores):
             for row in csv.DictReader(stream):
                 for tier in ('Pro', 'Flash'):
                     cell = (tier, row['card'], row['model'])
-                    eligible = row['model'] in confirmed if tier == 'Pro' else row['model'] == 'DeepSeek v4.1 Flash'
+                    eligible = row['model'] in confirmed if tier == 'Pro' else row['model'] in {'DeepSeek v4.1 Flash', 'Grok'}
                     if (eligible and cell in live and row['exact_pin'] == pins.get(cell[:2])
                             and row['previous_outcome'] == live[cell]):
                         accepted.add(cell)
