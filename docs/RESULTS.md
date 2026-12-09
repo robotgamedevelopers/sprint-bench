@@ -69,3 +69,6 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Hydrogen | 0 | 0 | 10 |
 | Muse Wonder | 2 | 1 | 7 |
 | Neon | 0 | 0 | 10 |
+| Sol 6.2 | 10 | 0 | 0 |
+| Terra 6.1 | 0 | 0 | 10 |
+| Luna 6.0 | 0 | 0 | 10 |
