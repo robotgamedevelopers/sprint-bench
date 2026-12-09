@@ -149,15 +149,17 @@ def check_runs_in_wall(packet: Packet, wall) -> str:
 
 
 TEMP_PROBE = """set -e
-f=$(mktemp)
-rm -f "$f"
-cat <<SBTEMP >/dev/null
+d=$(mktemp -d)
+cat > "$d/f" <<'E'
 heredoc
-SBTEMP
-if command -v zsh >/dev/null 2>&1; then zsh -fc 'cat <<SBTEMP >/dev/null
+E
+grep -q heredoc "$d/f"
+if command -v zsh >/dev/null 2>&1; then zsh -fc 'cat > "$1/g" <<'"'"'E'"'"'
 heredoc
-SBTEMP'; fi
-python3 -c 'import tempfile; tempfile.NamedTemporaryFile().close()'
+E
+grep -q heredoc "$1/g"' zsh "$d"; fi
+python3 -c 'import tempfile; f = tempfile.NamedTemporaryFile(); f.write(b"x"); f.flush(); f.close()'
+rm -rf "$d"
 echo TEMP-OK"""
 
 
