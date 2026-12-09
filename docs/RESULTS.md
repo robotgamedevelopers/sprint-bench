@@ -68,7 +68,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Opus 5.5 | 9 | 0 | 0 |
 | Sol 6.2 | 9 | 0 | 0 |
 | Terra 6.1 | 8 | 1 | 0 |
-| Luna 6.0 | 5 | 3 | 1 |
+| Luna 6.0 | 5 | 4 | 0 |
 | Carbon | 0 | 0 | 9 |
 | Hydrogen | 0 | 0 | 9 |
 | Muse Ember 1.0 | 0 | 0 | 9 |

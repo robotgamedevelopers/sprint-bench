@@ -6,7 +6,7 @@ Frontier,lobster,codecontests-1370-e-binary-subsequence-rotation-lobster,,,,,,pa
 Frontier,lobster,codecontests-1508-f-optimal-encoding-lobster,,,,,,pass,fail,pass,pass,,,,,,pass,pass,,pass,
 Frontier,lobster,codecontests-21-c-stripe-2-lobster,,,,,,pass,pass,pass,pass,,,,,,pass,pass,,pass,
 Frontier,lobster,codecontests-230-c-shifts-lobster,,,,,,pass,pass,pass,pass,,,,,,pass,pass,,pass,
-Frontier,lobster,codecontests-865-d-buy-low-sell-high-lobster,,,,,,pass,,pass,pass,,,,,,pass,pass,,pass,
+Frontier,lobster,codecontests-865-d-buy-low-sell-high-lobster,,,,,,pass,fail,pass,pass,,,,,,pass,pass,,pass,
 Frontier,moo,codecontests-1515-g-phoenix-and-odometers-moo,,,,,,pass,fail,fail,pass,,,,,,pass,pass,,pass,
 Heavy,cpp,codecontests-1260-d-a-game-with-traps-cpp,,fail,pass,pass,pass,pass,,,,,,pass,pass,,pass,,,,
 Heavy,csharp,codecontests-1056-h-detect-robots-csharp,,fail,pass,pass,pass,pass,,,,,,fail,pass,,pass,,,,
