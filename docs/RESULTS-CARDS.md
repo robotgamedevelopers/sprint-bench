@@ -293,7 +293,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | moo | codecontests-145-a-lucky-conversion-moo | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | moo | codecontests-478-c-table-decorations-moo | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | moo | codecontests-50-b-choosing-symbol-pairs-moo | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| odin | codecontests-1335-a-candies-and-two-sisters-odin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  |
+| odin | codecontests-1335-a-candies-and-two-sisters-odin | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ❌ |
 | python | codecontests-429-d-tricky-function-python | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | starlark | codecontests-1096-f-inversion-expectation-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | codecontests-1538-f-interesting-function-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  |

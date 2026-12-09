@@ -188,7 +188,7 @@ Pro,odin,codecontests-1054-h-epic-convolution-odin,fail,pass,pass,pass,pass,,fai
 Pro,odin,codecontests-1056-h-detect-robots-odin,fail,pass,fail,pass,pass,,fail,fail,pass,,,pass,pass,,,,,,
 Pro,odin,codecontests-1238-g-adilbek-and-the-watering-system-odin,fail,pass,pass,pass,pass,,fail,pass,pass,,,fail,pass,,,,,,
 Pro,odin,codecontests-1313-e-concatenation-with-intersection-odin,fail,pass,pass,pass,pass,,,pass,pass,pass,,pass,pass,,,,,,
-Flash,odin,codecontests-1335-a-candies-and-two-sisters-odin,pass,pass,,pass,pass,,pass,,,,,,pass,,,,,,
+Flash,odin,codecontests-1335-a-candies-and-two-sisters-odin,pass,pass,,pass,pass,,pass,fail,,,,,pass,,,,,,
 Pro,odin,codecontests-1517-g-starry-night-camping-odin,fail,pass,pass,fail,pass,,fail,fail,pass,pass,,fail,pass,,,,,,
 Pro,odin,codecontests-1534-g-a-new-beginning-odin,fail,pass,pass,pass,pass,,fail,,pass,,,pass,pass,,,,,,
 Pro,odin,codecontests-1566-g-four-vertices-odin,fail,pass,pass,pass,pass,,fail,,pass,pass,,pass,pass,,,,,,
