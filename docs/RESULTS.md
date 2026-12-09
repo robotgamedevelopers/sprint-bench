@@ -32,8 +32,8 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | DeepSeek v4.0 Pro | 191 | 9 | 0 |
 | Haiku 5.5 | 191 | 9 | 0 |
 | MiniMax M4 | 181 | 19 | 0 |
-| Terra 6.1 | 162 | 7 | 31 |
-| Luna 6.0 | 94 | 27 | 79 |
+| Terra 6.1 | 162 | 2 | 36 |
+| Luna 6.0 | 94 | 23 | 83 |
 | inky | 0 | 200 | 0 |
 | Muse Spark 1.3 | 0 | 0 | 200 |
 
@@ -52,7 +52,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Haiku 5.5 | 23 | 2 | 0 |
 | Sol 6.2 | 19 | 4 | 2 |
 | MiniMax M4 | 18 | 7 | 0 |
-| Terra 6.1 | 16 | 4 | 5 |
+| Terra 6.1 | 16 | 3 | 6 |
 | DeepSeek v4.1 Flash | 14 | 11 | 0 |
 | Luna 6.0 | 2 | 14 | 9 |
 | Muse Spark 1.3 | 0 | 0 | 25 |
