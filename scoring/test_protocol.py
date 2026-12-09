@@ -5,7 +5,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from protocol import (ADMITTED_LANES, ATTEMPT_FIELDS, EPOCH, GRANDFATHER_FIELDS, INFLIGHT_CELL_FIELDS,
+from protocol import (ADMITTED_LANES, ATTEMPT_FIELDS, EPOCH, GRANDFATHER_FIELDS, GRANDFATHER_ORIGIN, INFLIGHT_CELL_FIELDS,
                       LANE_FIELDS, verify_protocol)
 
 PIN = 'a' * 64
@@ -50,9 +50,10 @@ class Base(unittest.TestCase):
         at = {'scoring/inflight-lanes.csv': (self.root / 'scoring/inflight-lanes.csv').read_text(),
               'scoring/inflight-cells.csv': (self.root / 'scoring/inflight-cells.csv').read_text()}
         at.update(admitted or {})
-        self.read_at = lambda commit, path: at[path]
+        self.read_at = lambda commit, path: at[(commit, path)] if (commit, path) in at else at[path]
         self.write('scoring/protocol-grandfathered.csv', GRANDFATHER_FIELDS, grandfather)
-        self.write('docs/history/withdrawn-grades.csv', ('tier', 'card', 'model', 'exact_pin'), withdrawals)
+        self.write('docs/history/withdrawn-grades.csv', ('tier', 'card', 'model', 'exact_pin', 'superseding_ruling'),
+                   [{'superseding_ruling': ''} | w for w in withdrawals])
         verify_protocol(self.root, self.live, self.pins, self.attributed, read_epoch=self.epoch.__getitem__,
                         read_at=lambda commit, path: self.read_at(commit, path))
 
@@ -207,6 +208,44 @@ class Protocol(Base):
                      grandfather=[self.gf(kind='withdrawal', outcome='')], withdrawals=[gone])
         self.epoch['docs/history/withdrawn-grades.csv'] += f'Flash,card-1,Model,{PIN}\n'
         self.check(grandfather=[self.gf(kind='withdrawal', outcome='')], withdrawals=[gone])
+
+    # --- breach withdrawal of a pre-protocol original (no attempts row)
+    def origin(self, *rows):
+        body = 'kind,tier,card,model,exact_pin,outcome,commit\n' + ''.join(
+            f"{r['kind']},{r['tier']},{r['card']},{r['model']},{r['exact_pin']},{r['outcome']},{r['commit']}\n" for r in rows)
+        return {(GRANDFATHER_ORIGIN, 'scoring/protocol-grandfathered.csv'): body}
+
+    def test_breach_withdrawal_of_an_original_grandfather_cell(self):
+        self.live = {}
+        cited = {'tier': 'Flash', 'card': 'card-1', 'model': 'Model', 'exact_pin': PIN,
+                 'superseding_ruling': 'Withdrawn: breach:1 no toolchain in the solver sandbox, checks not run'}
+        self.check(withdrawals=[cited], admitted=self.origin(self.gf()))  # row removed: passes
+
+    def test_breach_withdrawal_needs_the_citation(self):
+        self.live = {}
+        bare = {'tier': 'Flash', 'card': 'card-1', 'model': 'Model', 'exact_pin': PIN,
+                'superseding_ruling': 'Withdrawn: off-protocol dispatch, no section cited'}
+        self.refused('Withdrawal without', withdrawals=[bare], admitted=self.origin(self.gf()))
+
+    def test_breach_withdrawal_of_a_cell_not_on_the_original_list(self):
+        self.live = {}
+        cited = {'tier': 'Flash', 'card': 'card-1', 'model': 'Model', 'exact_pin': PIN,
+                 'superseding_ruling': 'breach:1 tests/ stripped from the packet'}
+        self.refused('Withdrawal without', withdrawals=[cited], admitted=self.origin(self.gf(card='card-2')))
+        self.refused('Withdrawal without', withdrawals=[cited], admitted=self.origin(self.gf(exact_pin='e' * 64)))
+
+    def test_breach_withdrawal_keeping_the_grandfather_row_is_refused(self):
+        self.live = {}
+        cited = {'tier': 'Flash', 'card': 'card-1', 'model': 'Model', 'exact_pin': PIN,
+                 'superseding_ruling': 'breach:1 tests/ stripped from the packet'}
+        self.refused('changed since the epoch', grandfather=[self.gf()], withdrawals=[cited],
+                     admitted=self.origin(self.gf()))
+
+    def test_breach_withdrawn_cell_republished_without_an_attempt_is_refused(self):
+        cited = {'tier': 'Flash', 'card': 'card-1', 'model': 'Model', 'exact_pin': PIN,
+                 'superseding_ruling': 'breach:1 tests/ stripped from the packet'}
+        self.refused('Published cell without a protocol attempt', withdrawals=[cited],
+                     admitted=self.origin(self.gf()))
 
     def test_duplicate_grandfather_row(self):
         self.refused('duplicate grandfather', grandfather=[self.gf(), self.gf()])
