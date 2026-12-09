@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Run one sprint-bench card end to end on a local machine.
 
-  ./run.sh cards/<language>/<feature>.md <solution-dir>
+  ./run.sh extra/<language>/<feature>.md <solution-dir>
   ./run.sh <language>/<feature> <solution-dir>
 
 It exports the card's pinned BASE commit of mas-bandwidth/schema, overlays
@@ -407,15 +407,15 @@ def main() -> int:
     card_arg, solution_arg = args[0], Path(args[1]).absolute()
     card_path = Path(card_arg)
     if not card_path.is_file():
-        card_path = ROOT / "cards" / (card_arg if card_arg.endswith(".md") else card_arg + ".md")
+        card_path = ROOT / "extra" / (card_arg if card_arg.endswith(".md") else card_arg + ".md")
     if not card_path.is_file() or not solution_arg.is_dir():
         print(f"card {card_path} or solution {solution_arg} not found", file=sys.stderr)
         return 2
     try:
         panel = panel_id()
         resolved = card_path.resolve(strict=True)
-        if (resolved.parent.parent != ROOT/"cards" or resolved.suffix != ".md"
-                or card_path.is_symlink() or not any(x["card"] == resolved.relative_to(ROOT/"cards").with_suffix("").as_posix()
+        if (resolved.parent.parent != ROOT/"extra" or resolved.suffix != ".md"
+                or card_path.is_symlink() or not any(x["card"] == resolved.relative_to(ROOT/"extra").with_suffix("").as_posix()
                                                      for x in json.loads((ROOT/"panel.json").read_bytes())["cards"])):
             raise ValueError("card does not belong to the verified scorer panel")
         meta = parse_card(resolved)

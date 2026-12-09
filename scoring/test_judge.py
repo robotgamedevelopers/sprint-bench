@@ -235,7 +235,7 @@ class HarnessFailureTest(unittest.TestCase):
     def run_one(self, command):
         import argparse
         import bench
-        card = panel.ROOT / "cards" / "python2" / "ranged-integers.md"
+        card = panel.ROOT / "extra" / "python2" / "ranged-integers.md"
         args = argparse.Namespace(harness_command=command, card_timeout=60, keep_candidates="")
         scored = []
         real = (run_card.schema_export, run_card.score_candidate, toolchains.hold_reason)

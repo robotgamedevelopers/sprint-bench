@@ -28,11 +28,18 @@ def sha(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
 
 
+LANGUAGE_ROOT = ROOT / "extra"
+
+
 def language_cards() -> list[Path]:
-    """The original language panel shares its parent directory with tier browse pages."""
-    tiers = {"flash", "pro", "heavy", "frontier", "beyond"}
-    return sorted(card for card in (ROOT / "cards").glob("*/*.md")
-                  if card.parent.name not in tiers)
+    """The original language panel: extra/<language>/<feature>.md.
+
+    extra/ also holds the tier packages and the Beyond cards, which are not
+    language cards.
+    """
+    others = {"flash", "pro", "heavy", "frontier", "reserve", "beyond"}
+    return sorted(card for card in LANGUAGE_ROOT.glob("*/*.md")
+                  if card.parent.name not in others)
 
 
 def card_rows() -> list[dict]:

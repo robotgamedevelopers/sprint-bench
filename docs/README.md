@@ -55,13 +55,13 @@ width, keeping the work in the cards rather than in any model's
 context, and reviews every result before it merges.
 
 sprint-bench is that same unit of work, published with its scoring:
-the cards under `cards/` are the ones that were run at full width and
+the cards under `extra/<language>/` are the ones that were run at full width and
 proven under the rule below, and anyone can re-run and re-score them
 locally with the runner in this repository.
 
 ## The proven rule
 
-Every card in `cards/` is **proven**: a genuine reference implementation,
+Every card in `extra/<language>/` is **proven**: a genuine reference implementation,
 written from the brief and the pinned BASE tree alone, turns both the
 card's public gate (`DONE-WHEN`) and the referee green, while the
 unmodified BASE tree fails both. Card bodies are published as they were
@@ -79,7 +79,7 @@ rule caught while the cards were made).
 
 ## Layout
 
-- `cards/<language>/<feature>.md` — the 174 proven cards. Front matter
+- `extra/<language>/<feature>.md` — the 174 proven cards. Front matter
   names the language, feature, slot, the pinned schema commit (`base`),
   and a canary GUID (below). The body is the brief a solver receives.
 - `scoring/` — the referee: the trial driver, per-language build/launch
@@ -153,7 +153,7 @@ failure, and the report counts fails, holds and timeouts separately.
 ## Running a card
 
 ```sh
-./run.sh cards/python2/ranged-integers.md /path/to/solution
+./run.sh extra/python2/ranged-integers.md /path/to/solution
 ./run.sh python2/ranged-integers /path/to/solution
 ```
 
@@ -224,7 +224,7 @@ failure that stopped it, and a stderr tail) before the final JSON
 verdict line, which stays last.
 
 **Coverage.** The shipped drivers score all 174 (language, slot) pairs:
-every card in `cards/` can be gated and refereed with what is in
+every card in `extra/<language>/` can be gated and refereed with what is in
 `scoring/`.
 
 ## Revisions and the panel
