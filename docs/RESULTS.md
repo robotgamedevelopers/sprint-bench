@@ -42,6 +42,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
 | DeepSeek v4.0 Pro | 21 | 0 | 4 |
+| Grok | 14 | 2 | 9 |
 | DeepSeek v4.1 Flash | 11 | 11 | 3 |
 | Fable 5.2 | 10 | 0 | 15 |
 | Opus 5.5 | 10 | 0 | 15 |
@@ -49,7 +50,6 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | MiniMax M4 | 9 | 1 | 15 |
 | Haiku 5.5 | 8 | 2 | 15 |
 | Astra 6.2 | 0 | 0 | 25 |
-| Grok | 0 | 0 | 25 |
 | Hydrogen | 0 | 0 | 25 |
 | Luna 6.0 | 0 | 0 | 25 |
 | Muse Spark 1.3 | 0 | 0 | 25 |

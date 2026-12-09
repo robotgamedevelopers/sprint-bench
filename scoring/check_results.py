@@ -59,7 +59,7 @@ def verify_attributions(root, scores):
     confirmed_by_tier = {
         'Pro': confirmed,
         'Flash': {'DeepSeek v4.1 Flash', 'Grok', 'Haiku 5.5', 'Sonnet 5.5'},
-        'Heavy': {'DeepSeek v4.0 Pro', 'DeepSeek v4.1 Flash', 'Haiku 5.5',
+        'Heavy': {'Grok', 'DeepSeek v4.0 Pro', 'DeepSeek v4.1 Flash', 'Haiku 5.5',
                   'Sonnet 5.5', 'Opus 5.5', 'Fable 5.2'},
     }
     archive = root / 'docs/history/model-attribution.csv'
