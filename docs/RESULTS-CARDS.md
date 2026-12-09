@@ -732,7 +732,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | js | codenet-p01101-js | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | js | codenet-p01109-js | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | js | codenet-p01880-js | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
-| js | codenet-p02004-js | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |
+| js | codenet-p02004-js | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | js | codenet-p02260-js | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | js | ex-basics-monitor-rush-js | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | js | ex-rate-limiter-js | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
@@ -1118,7 +1118,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | rust | mbpp-770-rust | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | rust | mbpp-782-rust | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | rust | mbpp-99-rust | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
-| scala | codecontests-1131-a-sea-battle-scala | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |
+| scala | codecontests-1131-a-sea-battle-scala | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | scala | codecontests-1263-e-editor-scala | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | scala | codecontests-1619-b-squares-and-cubes-scala | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | scala | codecontests-23-b-party-scala | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
