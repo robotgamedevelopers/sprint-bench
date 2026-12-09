@@ -67,12 +67,12 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Muse Wonder 1.0 | 9 | 0 | 0 |
 | Opus 5.5 | 9 | 0 | 0 |
 | Sol 6.2 | 9 | 0 | 0 |
+| Haiku 5.5 | 8 | 1 | 0 |
 | Terra 6.1 | 8 | 1 | 0 |
+| Sonnet 5.5 | 7 | 2 | 0 |
 | Luna 6.0 | 5 | 4 | 0 |
 | Carbon | 0 | 0 | 9 |
 | Hydrogen | 0 | 0 | 9 |
 | Muse Ember 1.0 | 0 | 0 | 9 |
 | Muse Spark 1.3 | 0 | 0 | 9 |
 | Neon | 0 | 0 | 9 |
-| Haiku 5.5 | 0 | 0 | 9 |
-| Sonnet 5.5 | 0 | 0 | 9 |
