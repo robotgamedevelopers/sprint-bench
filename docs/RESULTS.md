@@ -2,9 +2,7 @@
 
 # Results
 
-Each score uses the first attempt on that card. A completed attempt without a solution or a card timeout counts as a failure. Only the benchmark manager may authorize a redo after a documented external interruption. Not Attempted includes cards awaiting a verified grade. Medium effort unless otherwise specified.
-
-For the 24 Inky cards promoted from Pro after an earlier failure, the Flash table counts the verified solve used for placement. [Original Pro grades](history/inky-pro-before-flash-placement.csv).
+Each score uses the first attempt on that card. A completed attempt without a solution or a card timeout counts as a failure. Not Attempted includes cards awaiting a verified grade. Medium effort unless otherwise specified.
 
 [Download CSV](https://github.com/robotgamedevelopers/sprint-bench/raw/refs/heads/main/docs/RESULTS.csv)
 
@@ -61,8 +59,6 @@ For the 24 Inky cards promoted from Pro after an earlier failure, the Flash tabl
 | Terra 6.1 | 0 | 0 | 25 |
 
 ## Frontier
-
-The Frontier card set is locked at the original ten revision-2 cards.
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
