@@ -53,8 +53,8 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | MiniMax M4 | 18 | 7 | 0 |
 | Terra 6.1 | 16 | 9 | 0 |
 | DeepSeek v4.1 Flash | 14 | 11 | 0 |
-| Hydrogen | 9 | 0 | 16 |
 | Luna 6.0 | 2 | 23 | 0 |
+| Hydrogen | 0 | 0 | 25 |
 | Muse Spark 1.3 | 0 | 0 | 25 |
 | Muse Wonder 1.0 | 0 | 0 | 25 |
 
