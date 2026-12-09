@@ -14,15 +14,15 @@ Scores in these tables use the currently offered revisions. [Historical results 
 
 # Frontier
 
-| Language | Card | Opus<br>5.5 | Fable<br>5.2 | Astra<br>6.2 | Carbon | Neon | Muse<br>Wonder | Hydrogen | Sol<br>6.2 | Terra<br>6.1 | Luna<br>6.0 |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| any | connected-users-pages | ❌ | ✅ | ✅ |  |  | ❌ |  | ✅ |  |  |
-| lobster | codecontests-1129-d-isolation-lobster | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |  |
-| lobster | codecontests-1508-f-optimal-encoding-lobster | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |  |
+| Language | Card | Opus<br>5.5 | Fable<br>5.2 | Astra<br>6.2 | Carbon | Neon | Muse<br>Wonder 1.0 | Hydrogen | Sol<br>6.2 | Terra<br>6.1 | Luna<br>6.0 | Muse Spark<br>1.3 | Muse Ember<br>1.0 |
+|---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| any | connected-users-pages | ❌ | ✅ | ✅ |  |  | ❌ |  | ✅ |  |  |  |  |
+| lobster | codecontests-1129-d-isolation-lobster | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |  |  |  |
+| lobster | codecontests-1508-f-optimal-encoding-lobster | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |  |  |  |
 
 # Heavy
 
-| Language | Card | DeepSeek<br>v4.1<br>Flash | DeepSeek<br>v4.0 Pro | Opus<br>5.5 | Luna<br>6.0 | Terra<br>6.1 | Sol<br>6.2 | Hydrogen | Neon | MiniMax<br>M4 | Grok | Muse<br>Spark<br>1.3 | Astra<br>6.2 | Muse<br>Wonder | Haiku 5.5 | Sonnet 5.5 | Fable<br>5.2 |
+| Language | Card | DeepSeek<br>v4.1<br>Flash | DeepSeek<br>v4.0 Pro | Opus<br>5.5 | Luna<br>6.0 | Terra<br>6.1 | Sol<br>6.2 | Hydrogen | Neon | MiniMax<br>M4 | Grok | Muse<br>Spark<br>1.3 | Astra<br>6.2 | Muse<br>Wonder 1.0 | Haiku 5.5 | Sonnet 5.5 | Fable<br>5.2 |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | cpp | codecontests-1260-d-a-game-with-traps-cpp |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | csharp | codecontests-1056-h-detect-robots-csharp |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |

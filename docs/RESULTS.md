@@ -51,7 +51,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Hydrogen | 0 | 0 | 25 |
 | Luna 6.0 | 0 | 0 | 25 |
 | Muse Spark 1.3 | 0 | 0 | 25 |
-| Muse Wonder | 0 | 0 | 25 |
+| Muse Wonder 1.0 | 0 | 0 | 25 |
 | Neon | 0 | 0 | 25 |
 | Opus 5.5 | 0 | 0 | 25 |
 | Sol 6.2 | 0 | 0 | 25 |
@@ -67,8 +67,10 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Astra 6.2 | 3 | 0 | 0 |
 | Carbon | 0 | 0 | 3 |
 | Hydrogen | 0 | 0 | 3 |
-| Muse Wonder | 0 | 1 | 2 |
+| Muse Wonder 1.0 | 0 | 1 | 2 |
 | Neon | 0 | 0 | 3 |
 | Sol 6.2 | 3 | 0 | 0 |
 | Terra 6.1 | 0 | 0 | 3 |
 | Luna 6.0 | 0 | 0 | 3 |
+| Muse Spark 1.3 | 0 | 0 | 3 |
+| Muse Ember 1.0 | 0 | 0 | 3 |
