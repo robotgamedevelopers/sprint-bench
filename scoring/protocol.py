@@ -12,6 +12,12 @@ check_results.py calls verify_protocol(). It refuses, with a ValueError naming t
 - a timeout published as a fail outside the tier-placement limits;
 - a withdrawal with no recorded hold, interruption or breach;
 - a grandfather row that is stale, carries another commit, or was not published at that commit.
+
+A pre-protocol original has no attempts.csv row (it predates the launcher). It is withdrawn for a
+breach by removing its grandfather row in the same commit and adding a withdrawn-grades row whose
+superseding ruling cites the section it broke (breach:<1-6> <what>); the reason check accepts that
+row only if (tier, card, model, exact_pin) was a kind=cell row of the grandfather list at
+GRANDFATHER_ORIGIN. The rerun then publishes through attempts.csv as the cell's first attempt.
 """
 from __future__ import annotations
 
@@ -45,6 +51,10 @@ ADMITTED_LANES = {
 }
 HEX = re.compile(r'[a-f0-9]{64}')
 BREACH = re.compile(r'breach:[1-6]\s+\S.*')
+BREACH_CITED = re.compile(r'breach:[1-6]\s+\S')
+# The commit that introduced scoring/protocol-grandfathered.csv. A breach withdrawal of a pre-protocol
+# cell is checked against the list as it was there, never against the current file (its row is removed).
+GRANDFATHER_ORIGIN = '34833423ab03a3fb9898939f2cb165170a83519a'
 
 
 def tier_limit_fail(tier, model, limit):
@@ -309,10 +319,20 @@ def verify_protocol(root, live, pins, attributions, read_epoch=None, read_at=Non
             if isinstance(source, dict) and source != json.loads(row['sealed_sha256']):
                 raise ValueError(f'Attributed source differs from the sealed bytes: {key}')
 
+    origin_cells = None
     for row in read_csv_loose(root / 'docs/history/withdrawn-grades.csv'):
         key = row['tier'], row['card'], row['model']
         if (*key, row['exact_pin']) in old_withdrawals:
             continue
+        if BREACH_CITED.search(row.get('superseding_ruling') or ''):
+            if origin_cells is None:
+                reader = read_at or (lambda commit, path: git_reader(root, commit)(path))
+                origin_cells = {(r['tier'], r['card'], r['model'], r['exact_pin'])
+                                for r in csv.DictReader(reader(GRANDFATHER_ORIGIN,
+                                                               'scoring/protocol-grandfathered.csv').splitlines())
+                                if r['kind'] == 'cell'}
+            if (*key, row['exact_pin']) in origin_cells:
+                continue  # a pre-protocol original withdrawn for a cited breach
         reasons = [a for a in by_id.values() if (a['tier'], a['card'], a['model']) == key and
                    a['exact_pin'] == row['exact_pin'] and
                    (a['verdict'] in ('hold', 'interrupted') or a['attempt_id'] in
