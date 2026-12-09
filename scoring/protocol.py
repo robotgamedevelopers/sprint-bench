@@ -44,10 +44,14 @@ LANE_FIELDS = ('lane', 'manifest', 'manifest_sha256', 'host', 'toolchains', 'mod
 INFLIGHT_CELL_FIELDS = ('lane', 'tier', 'card', 'model', 'exact_pin')
 
 # Lanes launched before the launcher existed (coordinator's ruling, 2026-12-09), by manifest
-# SHA-256. Closed: a lane leaves when its cells are published; none is ever added.
+# SHA-256. Closed: a lane leaves when its cells are published; none is added except on Glenn's own order.
 ADMITTED_LANES = {
     'emma-hydrogen-redo-20261209': '7455b75ed406e5fa2a838b21576266305d9a0088eb2b1b3e3925e26d0b41c4f5',
     'aurora-wonder-heavy-20261209': '7a9898c6385b43421a02886551fc5ce867d1f5f0e42b6891d90785b027e95aad',
+    # Glenn's live order, 2026-12-09: Grok on the nine Frontier cards now, before the launcher can drive
+    # a Nexus AI. Same seal, receipt and model-code grade rules as the lanes above.
+    # The last exception: launch.py had no stage/finish mode on 2026-12-09; once it lands, every lane uses it.
+    'rowan-grok-frontier-20261209': 'a31b075c6afdb7c033c8971a781dec1ef012d7ef3972a691a78a30e44ca83bbc',
 }
 HEX = re.compile(r'[a-f0-9]{64}')
 BREACH = re.compile(r'breach:[1-6]\s+\S.*')
