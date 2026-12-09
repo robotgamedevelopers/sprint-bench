@@ -16,7 +16,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Sonnet 5.5 | 998 | 2 | 0 |
 | Haiku 5.5 | 996 | 4 | 0 |
 | Terra 6.1 | 926 | 61 | 13 |
-| Luna 6.0 | 869 | 126 | 5 |
+| Luna 6.0 | 869 | 127 | 4 |
 | Hydrogen | 0 | 0 | 1000 |
 | Muse Spark 1.3 | 0 | 0 | 1000 |
 

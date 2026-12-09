@@ -578,7 +578,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | go | mbpp-311-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | go | mbpp-388-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | go | mbpp-414-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
-| go | mbpp-432-go | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ | ✅ |
+| go | mbpp-432-go | ✅ | ✅ | ✅ | ❌ |  | ✅ |  | ✅ | ✅ |
 | go | mbpp-439-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | go | mbpp-454-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
 | go | mbpp-458-go | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
