@@ -1,3 +1,8 @@
+---
+tier: beyond
+time_limit: none
+---
+
 # Connected Users, Sorted Pages
 
 ## The task
@@ -20,6 +25,10 @@ A scored trial runs the seven fixed-seed scenarios once, with a fresh process fo
 
 Limits apply on a machine with an AMD EPYC 9124 16-core processor (32 threads), 128 GB of memory, running Ubuntu 26.04 (Linux 7.0).
 
+## Beyond acceptance
+
+A solve requires a fresh independent submission, a passing official trial, and a passing design review of the exact source that ran. In comments in the submitted scripts, explain your central design decision, why it simplifies the problem, and how you meet the correctness, latency and freshness bounds under load. The reviewer checks the explanation against the implementation. Until both checks pass, the submission has no Beyond solve.
+
 ## Interface
 
 Write the system as a program, in any language installed on the machine. `sh build.sh` builds it and `sh run.sh` starts it. Only `build.sh` and `run.sh` are taken from your work, and they run in a directory that holds nothing else, so `build.sh` must create every other file the program needs.
@@ -40,10 +49,8 @@ page <now> <n>
 
 `python3 tests/check.py` (Python 3.11 or newer) builds the program as above and, for each case in `tests/check.json`, starts it afresh, writes the case's calls to it and compares its answers; it prints `RESULT pass <n>/<n>` when every answer is right. A referee with further cases, not in this tree, also scores the work, so implement everything the task asks for, not only what the public cases pin down.
 
-Edit only the files in PATHS. Do not edit `tests/`. The program may not use the network or the clock. It prints nothing to standard output but the answers; standard error is ignored.
+Edit only build.sh and run.sh. Do not edit `tests/`. The program may not use the network or the clock. It prints nothing to standard output but the answers; standard error is ignored.
 
 ## Source
 
-Written for sprint-bench; see `NOTICE.md`.
-
-[Full card](../../extra/frontier/corpus/any/connected-users-pages.md) · [Starter files](../../extra/frontier/corpus/any/connected-users-pages.base/)
+[Starter files and public tests](../../docs/history/connected-users-r2/connected-users-pages.base/). There is no solver time limit.

@@ -108,7 +108,8 @@ def verify(root, scores):
             pub = package_info(root,*key)
         else:
             tier, card = key
-            packages = list((root / "extra" / tier.lower()).rglob(card + ".md"))
+            folder = root / "docs/history" if tier == "Archive" else root / "extra" / tier.lower()
+            packages = list(folder.rglob(card + ".md"))
             if len(packages) != 1 or (root / "cards" / tier.lower() / (card + ".md")).exists():
                 raise ValueError(f"Expected one inactive extra for {key}")
             pub = source_info(packages[0], card)

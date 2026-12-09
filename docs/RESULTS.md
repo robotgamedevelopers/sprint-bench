@@ -62,15 +62,15 @@ Each score uses the first attempt on that card. A completed attempt without a so
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
-| Fable 5.2 | 10 | 0 | 0 |
-| Opus 5.5 | 9 | 1 | 0 |
-| Astra 6.2 | 10 | 0 | 0 |
-| Carbon | 0 | 0 | 10 |
-| Hydrogen | 0 | 0 | 10 |
-| Muse Wonder 1.0 | 9 | 1 | 0 |
-| Neon | 0 | 0 | 10 |
-| Sol 6.2 | 10 | 0 | 0 |
-| Terra 6.1 | 0 | 0 | 10 |
-| Luna 6.0 | 0 | 0 | 10 |
-| Muse Spark 1.3 | 0 | 0 | 10 |
-| Muse Ember 1.0 | 0 | 0 | 10 |
+| Fable 5.2 | 9 | 0 | 0 |
+| Opus 5.5 | 9 | 0 | 0 |
+| Astra 6.2 | 9 | 0 | 0 |
+| Carbon | 0 | 0 | 9 |
+| Hydrogen | 0 | 0 | 9 |
+| Muse Wonder 1.0 | 9 | 0 | 0 |
+| Neon | 0 | 0 | 9 |
+| Sol 6.2 | 9 | 0 | 0 |
+| Terra 6.1 | 0 | 0 | 9 |
+| Luna 6.0 | 0 | 0 | 9 |
+| Muse Spark 1.3 | 0 | 0 | 9 |
+| Muse Ember 1.0 | 0 | 0 | 9 |
