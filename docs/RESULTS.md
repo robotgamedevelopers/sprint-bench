@@ -10,7 +10,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
-| inky | 894 | 24 | 82 |
+| inky | 976 | 24 | 0 |
 | DeepSeek v4.1 Flash | 0 | 0 | 1000 |
 | Grok | 0 | 0 | 1000 |
 | Haiku 5.5 | 0 | 0 | 1000 |
@@ -29,7 +29,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Grok | 0 | 0 | 200 |
 | Haiku 5.5 | 0 | 0 | 200 |
 | Hydrogen | 0 | 0 | 200 |
-| inky | 0 | 178 | 22 |
+| inky | 0 | 200 | 0 |
 | Luna 6.0 | 0 | 0 | 200 |
 | MiniMax M4 | 0 | 0 | 200 |
 | Muse Spark 1.3 | 0 | 0 | 200 |
