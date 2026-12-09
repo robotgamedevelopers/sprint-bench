@@ -51,8 +51,8 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | lobster | codecontests-223-e-planar-graph-lobster | ✅ | ✅ | ✅ |  |  |  |  |  | ✅ | ✅ |  |  |  | ✅ | ✅ |  |
 | lobster | codecontests-29-d-ant-on-the-tree-lobster | ✅ | ✅ | ✅ |  |  |  |  |  | ✅ |  |  |  |  | ✅ | ✅ |  |
 | lobster | codecontests-594-e-cutting-the-line-lobster | ❌ | ✅ | ✅ |  |  |  |  |  |  | ✅ |  |  |  | ✅ | ✅ |  |
-| lua | codecontests-1081-h-palindromic-magic-lua | ❌ | ✅ | ✅ |  |  |  |  |  | ❌ | ❌ |  |  |  | ❌ | ✅ | ✅ |
-| moo | codecontests-1056-h-detect-robots-moo | ❌ | ✅ | ✅ |  |  |  |  |  | ❌ | ❌ |  |  |  | ✅ | ✅ | ✅ |
+| lua | codecontests-1081-h-palindromic-magic-lua | ❌ | ✅ | ✅ |  |  |  |  |  | ❌ | ✅ |  |  |  | ❌ | ✅ | ✅ |
+| moo | codecontests-1056-h-detect-robots-moo | ❌ | ✅ | ✅ |  |  |  |  |  | ❌ | ✅ |  |  |  | ✅ | ✅ | ✅ |
 | odin | codecontests-230-c-shifts-odin | ❌ | ✅ | ✅ |  |  |  |  |  | ✅ | ✅ |  |  |  | ✅ | ✅ | ✅ |
 | python | codecontests-167-c-wizards-and-numbers-python | ✅ | ✅ | ✅ |  |  |  |  |  | ✅ | ✅ |  |  |  | ✅ | ✅ |  |
 | scala | codecontests-1172-e-nauuo-and-odt-scala | ❌ | ✅ | ✅ |  |  |  |  |  | ❌ | ✅ |  |  |  | ❌ | ✅ | ✅ |
@@ -175,7 +175,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | lua | codecontests-1054-h-epic-convolution-lua | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | lua | codecontests-1056-h-detect-robots-lua | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ❌ | ✅ |
 | lua | codecontests-1137-e-train-car-selection-lua | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
-| lua | codecontests-1326-f2-wise-men-hard-version-lua | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ❌ |  | ✅ | ✅ |
+| lua | codecontests-1326-f2-wise-men-hard-version-lua | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | lua | codecontests-1366-g-construct-the-string-lua | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | lua | codecontests-1370-e-binary-subsequence-rotation-lua | ❌ | ✅ | ❌ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | lua | codecontests-1455-f-string-and-operations-lua | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ❌ |
@@ -186,7 +186,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | moo | codecontests-1023-g-pisces-moo | ❌ | ✅ | ❌ | ✅ |  |  |  |  | ✅ |  | ❌ | ❌ |
 | moo | codecontests-1037-g-a-game-on-strings-moo | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ❌ |
 | moo | codecontests-1108-f-mst-unification-moo | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
-| moo | codecontests-1182-f-maximum-sine-moo | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ❌ |  | ✅ | ✅ |
+| moo | codecontests-1182-f-maximum-sine-moo | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | moo | codecontests-1216-f-wi-fi-moo | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | moo | codecontests-1445-b-elimination-moo | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | moo | codecontests-1453-f-even-harder-moo | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
@@ -194,7 +194,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | moo | codecontests-235-c-cyclical-quest-moo | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | moo | codecontests-789-a-anastasia-and-pebbles-moo | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | moo | codecontests-911-c-three-garlands-moo | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
-| odin | codecontests-1054-h-epic-convolution-odin | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ❌ |  | ✅ | ✅ |
+| odin | codecontests-1054-h-epic-convolution-odin | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1056-h-detect-robots-odin | ❌ | ✅ | ❌ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | odin | codecontests-1238-g-adilbek-and-the-watering-system-odin | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ❌ | ✅ |
 | odin | codecontests-1313-e-concatenation-with-intersection-odin | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
@@ -228,7 +228,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | rust | codecontests-487-e-tourists-rust | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | rust | codecontests-573-b-bear-and-blocks-rust | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | rust | sprint-original-orientation-prefix-rust | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
-| scala | codecontests-1037-g-a-game-on-strings-scala | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ❌ |  | ❌ | ❌ |
+| scala | codecontests-1037-g-a-game-on-strings-scala | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ❌ | ❌ |
 | scala | codecontests-1129-d-isolation-scala | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | scala | codecontests-1149-b-three-religions-scala | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | scala | codecontests-1208-h-red-blue-tree-scala | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
@@ -1179,7 +1179,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | starlark | codecontests-1458-a-row-gcd-starlark | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | starlark | codecontests-1527-c-sequence-pair-weight-starlark | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | starlark | codecontests-264-b-good-sequences-starlark | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
-| starlark | codecontests-429-d-tricky-function-starlark | ✅ | ✅ | ✅ |  |  | ❌ |  | ✅ |  |
+| starlark | codecontests-429-d-tricky-function-starlark | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | starlark | codecontests-774-e-big-number-and-remainder-starlark | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | starlark | codecontests-852-e-casinos-and-travel-starlark | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | starlark | codecontests-931-a-friends-meeting-starlark | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
