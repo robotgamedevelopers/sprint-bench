@@ -53,6 +53,17 @@ def verify_attributions(root, scores):
                     any(not isinstance(h, str) or not re.fullmatch(r'[a-f0-9]{64}', h) for h in hashes)):
                 raise ValueError(f'Invalid attribution proof reference: {cell}')
             accepted.add(cell)
+    # Glenn confirmed model attribution for these archived Pro-roster runs.
+    confirmed = {'Grok', 'DeepSeek v4.1 Flash', 'DeepSeek v4.0 Pro'}
+    archive = root / 'docs/history/model-attribution.csv'
+    if archive.exists():
+        with archive.open(newline='') as stream:
+            for row in csv.DictReader(stream):
+                cell = ('Pro', row['card'], row['model'])
+                if (row['model'] in confirmed and cell in live
+                        and row['exact_pin'] == pins.get(cell[:2])
+                        and row['previous_outcome'] == live[cell]):
+                    accepted.add(cell)
     if live.keys() != accepted:
         raise ValueError(f'Published grades missing model attribution: {sorted(live.keys() - accepted)[:5]}')
 

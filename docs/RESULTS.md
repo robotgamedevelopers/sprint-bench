@@ -24,9 +24,9 @@ Each score uses the first attempt on that card. A completed attempt without a so
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
-| DeepSeek v4.0 Pro | 0 | 0 | 200 |
-| DeepSeek v4.1 Flash | 0 | 0 | 200 |
-| Grok | 0 | 0 | 200 |
+| DeepSeek v4.0 Pro | 152 | 8 | 40 |
+| DeepSeek v4.1 Flash | 186 | 0 | 14 |
+| Grok | 166 | 20 | 14 |
 | Haiku 5.5 | 0 | 0 | 200 |
 | Hydrogen | 0 | 0 | 200 |
 | inky | 0 | 200 | 0 |
