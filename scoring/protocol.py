@@ -34,7 +34,7 @@ ATTEMPT_FIELDS = ('tier', 'card', 'model', 'exact_pin', 'attempt_id', 'harness',
                   'receipt_sha256')
 GRANDFATHER_FIELDS = ('kind', 'tier', 'card', 'model', 'exact_pin', 'outcome', 'commit')
 HEX = re.compile(r'[a-f0-9]{64}')
-BREACH = re.compile(r'breach:[1-6]\s+\S')
+BREACH = re.compile(r'breach:[1-6]\s+\S.*')
 
 
 def tier_limit_fail(tier, model, limit):
