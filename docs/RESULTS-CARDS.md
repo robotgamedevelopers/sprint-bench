@@ -187,7 +187,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | moo | codecontests-1037-g-a-game-on-strings-moo | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ❌ |
 | moo | codecontests-1108-f-mst-unification-moo | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | moo | codecontests-1182-f-maximum-sine-moo | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ❌ |  | ✅ | ✅ |
-| moo | codecontests-1216-f-wi-fi-moo | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ❌ |  | ✅ | ✅ |
+| moo | codecontests-1216-f-wi-fi-moo | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | moo | codecontests-1445-b-elimination-moo | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | moo | codecontests-1453-f-even-harder-moo | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | moo | codecontests-1519-f-chests-and-keys-moo | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
@@ -516,7 +516,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | gdscript | mbpp-454-gdscript | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | gdscript | mbpp-477-gdscript | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | gdscript | mbpp-557-gdscript | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
-| gdscript | mbpp-56-gdscript | ✅ | ✅ | ✅ |  |  | ❌ |  | ✅ |  |
+| gdscript | mbpp-56-gdscript | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | gdscript | mbpp-572-gdscript | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | gdscript | mbpp-586-gdscript | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | gdscript | mbpp-606-gdscript | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
@@ -526,7 +526,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | gdscript | mbpp-71-gdscript | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | gdscript | mbpp-732-gdscript | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | gdscript | mbpp-754-gdscript | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
-| gdscript | mbpp-770-gdscript | ✅ | ✅ | ✅ |  |  | ❌ |  | ✅ |  |
+| gdscript | mbpp-770-gdscript | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | gdscript | mbpp-782-gdscript | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | gdscript | mbpp-787-gdscript | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | gdscript | mbpp-803-gdscript | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
@@ -1180,7 +1180,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | starlark | codecontests-1527-c-sequence-pair-weight-starlark | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | starlark | codecontests-264-b-good-sequences-starlark | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | starlark | codecontests-429-d-tricky-function-starlark | ✅ | ✅ | ✅ |  |  | ❌ |  | ✅ |  |
-| starlark | codecontests-774-e-big-number-and-remainder-starlark | ✅ | ✅ | ✅ |  |  | ❌ |  | ✅ |  |
+| starlark | codecontests-774-e-big-number-and-remainder-starlark | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | starlark | codecontests-852-e-casinos-and-travel-starlark | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | starlark | codecontests-931-a-friends-meeting-starlark | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | starlark | humaneval-101-starlark | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
