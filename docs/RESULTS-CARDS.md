@@ -14,11 +14,11 @@ Scores in these tables use the currently offered revisions. [Historical results 
 
 # Frontier
 
-| Language | Card | Opus<br>5.5 | Fable<br>5.2 | Astra<br>6.2 | Carbon | Neon | Muse<br>Wonder 1.0 | Hydrogen | Sol<br>6.2 | Terra<br>6.1 | Luna<br>6.0 | Muse Spark<br>1.3 | Muse Ember<br>1.0 |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| any | connected-users-pages | ❌ | ✅ | ✅ |  |  | ❌ |  | ✅ |  |  |  |  |
-| lobster | codecontests-1129-d-isolation-lobster | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |  |  |  |
-| lobster | codecontests-1508-f-optimal-encoding-lobster | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |  |  |  |
+| Language | Card | Opus<br>5.5 | Fable<br>5.2 | Astra<br>6.2 | Carbon | Neon | Muse<br>Wonder 1.0 | Hydrogen | Sol<br>6.2 | Terra<br>6.1 | Luna<br>6.0 | Muse Spark<br>1.3 | Muse Ember<br>1.0 | DeepSeek<br>v4.0 Pro |
+|---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| any | connected-users-pages | ❌ | ✅ | ✅ |  |  | ❌ |  | ✅ |  |  |  |  | ❌ |
+| lobster | codecontests-1129-d-isolation-lobster | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |  |  |  | ✅ |
+| lobster | codecontests-1508-f-optimal-encoding-lobster | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |  |  |  |  |
 
 # Heavy
 

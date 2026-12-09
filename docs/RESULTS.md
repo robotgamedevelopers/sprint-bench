@@ -76,3 +76,4 @@ For the 24 Inky cards promoted from Pro after an earlier failure, the Flash tabl
 | Luna 6.0 | 0 | 0 | 3 |
 | Muse Spark 1.3 | 0 | 0 | 3 |
 | Muse Ember 1.0 | 0 | 0 | 3 |
+| DeepSeek v4.0 Pro | 1 | 1 | 1 |
