@@ -62,6 +62,12 @@ def verify_attributions(root, scores):
         'Heavy': {'Grok', 'MiniMax M4', 'DeepSeek v4.0 Pro', 'DeepSeek v4.1 Flash', 'Haiku 5.5',
                   'Sonnet 5.5', 'Opus 5.5', 'Fable 5.2'},
     }
+    # A withdrawn (pin, model) can return only through an accepted attribution, never the archive.
+    withdrawn = set()
+    withdrawals = root / 'docs/history/withdrawn-grades.csv'
+    if withdrawals.exists():
+        with withdrawals.open(newline='', encoding='utf-8') as stream:
+            withdrawn = {(row['exact_pin'], row['model']) for row in csv.DictReader(stream)}
     archive = root / 'docs/history/model-attribution.csv'
     if archive.exists():
         with archive.open(newline='') as stream:
@@ -70,6 +76,10 @@ def verify_attributions(root, scores):
                     cell = (tier, row['card'], row['model'])
                     if (row["model"] in models and cell in live and row['exact_pin'] == pins.get(cell[:2])
                             and row['previous_outcome'] == live[cell]):
+                        if (row['exact_pin'], row['model']) in withdrawn:
+                            if cell not in accepted:
+                                raise ValueError(f'Withdrawn grade republished from the archive: {cell}')
+                            continue
                         accepted.add(cell)
     if live.keys() != accepted:
         raise ValueError(f'Published grades missing model attribution: {sorted(live.keys() - accepted)[:5]}')

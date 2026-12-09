@@ -65,6 +65,25 @@ class ModelAttributions(unittest.TestCase):
         self.scores['Flash', 'port-sequence']['Model'] = 'fail'
         self.verify([dict(row, outcome='fail')])
 
+    def test_withdrawn_grade_cannot_return_from_archive(self):
+        self.scores['Flash', 'port-sequence'] = {'Grok': 'fail'}
+        archive = self.root / 'docs/history/model-attribution.csv'
+        archive.parent.mkdir(parents=True)
+        with archive.open('w', newline='') as f:
+            writer = csv.DictWriter(f, ['tier', 'card', 'model', 'exact_pin', 'previous_outcome'])
+            writer.writeheader()
+            writer.writerow(dict(tier='Flash', card='port-sequence', model='Grok',
+                                 exact_pin=self.row['exact_pin'], previous_outcome='fail'))
+        self.verify([])
+        with (self.root / 'docs/history/withdrawn-grades.csv').open('w', newline='') as f:
+            writer = csv.DictWriter(f, ['tier', 'card', 'model', 'exact_pin', 'previous_outcome'])
+            writer.writeheader()
+            writer.writerow(dict(tier='Flash', card='port-sequence', model='Grok',
+                                 exact_pin=self.row['exact_pin'], previous_outcome='fail'))
+        with self.assertRaisesRegex(ValueError, 'Withdrawn grade republished'):
+            self.verify([])
+        self.verify([dict(self.row, model='Grok', outcome='fail')])
+
 
 if __name__ == '__main__':
     unittest.main()
