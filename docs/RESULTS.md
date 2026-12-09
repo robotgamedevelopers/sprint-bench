@@ -67,5 +67,5 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Astra 6.2 | 9 | 0 | 1 |
 | Carbon | 0 | 0 | 10 |
 | Hydrogen | 0 | 0 | 10 |
-| Muse Wonder | 0 | 0 | 10 |
+| Muse Wonder | 2 | 0 | 8 |
 | Neon | 0 | 0 | 10 |
