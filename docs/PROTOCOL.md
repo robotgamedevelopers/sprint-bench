@@ -1,0 +1,86 @@
+# Attempt protocol
+
+These rules apply to every attempt in every lane, whatever the harness. Where an older
+note, brief or lane script disagrees with this page, this page wins. The checks in
+`scoring/protocol.py` (run by `scoring/check_results.py`) refuse to publish a result
+that breaks them, and `tools/launch/` refuses to start an attempt that would.
+
+## 1. Environment
+
+- **Cold.** Each solver session starts new and works on one card, with nothing carried over
+  from another card. Workers do not share context, queues or memory across cards.
+- **Exact pin.** The packet is the current package of the card (`exact_pin`), unmodified.
+- **Full public packet.** The solver sees the brief, the starter, `tests/` and the checker
+  (`tests/check.py` and its data). Nothing is stripped.
+- **Working toolchain.** The card's compiler or interpreter runs *inside the solver's sandbox*.
+  The launcher proves this before the attempt by running it inside the wall.
+- **SDK docs.** Any language docs the lane provides for the card's language are present.
+- **Checks allowed.** The solver may run its code, the tests and the checker as often as it likes.
+- **Nothing else visible.** No other card's solutions, transcripts or grades are reachable.
+
+## 2. Attribution
+
+The harness, model and effort are set explicitly at launch and written to the receipt,
+with the harness version and each toolchain's version. A launch with an explicit model
+and effort is the attribution; a harness that does not echo the model back does not undo it.
+
+## 3. Sealing
+
+The solver's files are sealed as raw bytes. The sealed bytes must hash-equal the files the
+solver left (SHA-256 per file). The receipt records both sets of hashes; they must match.
+
+## 4. Verdicts
+
+| Verdict | When |
+|---|---|
+| **pass** | Every case passes, on every grading route. |
+| **fail** | The solver ended on its own and its code is red: a wrong answer, a compile error, or a crash on any case on any route. A crash is a fail, never a hold. |
+| **timed out** | Reported by that name with the limit (for example "timed out at 2 h"). Never called a fail, with one scoped exception: for tier placement, inky's 10 min Flash limit and the 2 h Frontier limit count as fails. |
+| **hold** | Only for something plainly ours, with the cause named: `missing-toolchain`, `our-kill`, `sandbox-denial` (of something this page allows), `missing-referee`. |
+
+Every hold names its cause and detail, and ends in a rerun or a written resolution. A hold
+is never allowed when the native grade of model-written code shows a crash or a red case:
+that is a fail.
+
+## 5. Interruption
+
+A usage-limit cut-off or a driver restart is an **interruption**, not a verdict. The original
+is kept as it is, and a fresh cold rerun takes the cell.
+
+## 6. One attempt per cell
+
+The first attempt that ends in pass or fail is the cell's result. A rerun replaces it only when
+the original broke this protocol, and the ruling cites the section it broke
+(for example `breach:1 tests/ stripped from the packet`).
+
+## Records
+
+`scoring/attempts.csv` holds one row per attempt launched under this protocol, copied from the
+launcher's receipt:
+
+| Column | Meaning |
+|---|---|
+| `tier`, `card`, `model`, `exact_pin` | The cell and the package it ran on. |
+| `attempt_id` | Unique ID from the launcher. |
+| `harness`, `requested_model`, `effort` | Pinned at launch. |
+| `toolchains` | JSON object, tool to version, measured inside the wall. |
+| `preflight` | `pass` when every launcher check passed. |
+| `source_sha256`, `sealed_sha256` | JSON objects, file to SHA-256: the solver's files and the sealed bytes. |
+| `verdict` | `pass`, `fail`, `timeout`, `hold` or `interrupted`. |
+| `limit` | The time limit, for `timeout`. |
+| `native` | The native grade: `green`, `red`, `crash` or `none`. |
+| `code_origin` | `model`, `starter` or `none`: whose code the native grade judged. |
+| `cause` | For `hold`: one of the four causes, then `:` and the detail. For `interrupted`: `usage-limit` or `driver-restart`, then the detail. |
+| `resolution` | For `hold` and `interrupted`: `rerun:<attempt_id>`, `rerun-queued` or `resolved:<text>`. |
+| `replaces`, `breach` | For a rerun of a pass or fail: the attempt it replaces and the section it broke. |
+| `receipt_sha256` | SHA-256 of the launcher's receipt in sprint-bench-solutions. |
+
+`scoring/protocol-grandfathered.csv` lists the cells and withdrawals already published when this
+protocol was adopted, with that commit. Nothing is added to it; a grandfathered cell whose grade
+or pin changes has to come back through `attempts.csv`.
+
+## Launching
+
+Every lane starts attempts through `tools/launch/launch.py`. It runs the pre-flight checks,
+refuses the cell if any fails, runs the harness, seals the result and writes the receipt.
+Harness differences live in adapters under `tools/launch/adapters/`; the checks are shared.
