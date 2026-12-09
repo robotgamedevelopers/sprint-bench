@@ -74,3 +74,5 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Muse Ember 1.0 | 0 | 0 | 9 |
 | Muse Spark 1.3 | 0 | 0 | 9 |
 | Neon | 0 | 0 | 9 |
+| Haiku 5.5 | 0 | 0 | 9 |
+| Sonnet 5.5 | 0 | 0 | 9 |
