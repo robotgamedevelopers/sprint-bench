@@ -1217,7 +1217,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | starlark | mbpp-311-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-388-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-414-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | mbpp-420-starlark | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | mbpp-420-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-432-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-439-starlark | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-454-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
