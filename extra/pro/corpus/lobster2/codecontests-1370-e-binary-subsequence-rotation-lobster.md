@@ -1,3 +1,23 @@
+---
+family: corpus
+slot: codecontests-1370-e-binary-subsequence-rotation-lobster
+language: lobster2
+corpus_language: lobster
+revision: 2
+base: ff3ec3b3e1f347b5899c3243dae376ad6061c052
+base_files_sha256: 4e85f35241e4e93a26a836453626b97199fd1f14eab8416d4fd0c2af7e0db080
+cases_sha256: d0a4d4b9512989dafcdffdca68ce39d1c0e5ba7cd8a7ffac2a8af3a77e319cc3
+owned: main.lobster
+licence: CC-BY-4.0
+notice: extra/pro/corpus/lobster2/codecontests-1370-e-binary-subsequence-rotation-lobster.base/NOTICE.md
+---
+tier: heavy
+PATHS: main.lobster
+NEEDS: none
+TEST: python3 tests/check.py
+DONE-WHEN: python3 tests/check.py
+TAGS: lang=lobster2 source=codecontests/1370-e-binary-subsequence-rotation kind=spec-impl
+
 # Binary Subsequence Rotation (Lobster)
 
 Naman has two binary strings s and t of length n (a binary string is a string which only consists of the characters "0" and "1"). He wants to convert s into t using the following operation as few times as possible.
@@ -101,5 +121,3 @@ Run `python3 tests/check.py` to check the published examples.
 ## Source
 
 CodeContests, DeepMind (Li et al., "Competition-level code generation with AlphaCode", Science 378:1092, 2022), CC BY 4.0, https://github.com/google-deepmind/code_contests. Problem originally from Codeforces (https://codeforces.com/problemset/problem/1370/E), via codeforces-or-description2code. See `NOTICE.md`.
-
-[Full card](../../extra/frontier/corpus/lobster2/codecontests-1370-e-binary-subsequence-rotation-lobster.md) · [Starter files](../../extra/frontier/corpus/lobster2/codecontests-1370-e-binary-subsequence-rotation-lobster.base/)

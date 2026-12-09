@@ -9,7 +9,7 @@ base_files_sha256: 263a22d7ef871b702ba8cc6f1075a3e9dec13f38cbf065657ab230f32c35a
 cases_sha256: 08a7cfc174dafcae3ed8a6878b5f0420db9e5475d5f8828bc96d4a18476cdd94
 owned: main.lobster
 licence: CC-BY-4.0
-notice: extra/frontier/corpus/lobster2/codecontests-1216-f-wi-fi-lobster.base/NOTICE.md
+notice: extra/pro/corpus/lobster2/codecontests-1216-f-wi-fi-lobster.base/NOTICE.md
 ---
 tier: heavy
 PATHS: main.lobster

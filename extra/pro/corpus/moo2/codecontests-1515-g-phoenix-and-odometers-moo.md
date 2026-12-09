@@ -9,7 +9,7 @@ base_files_sha256: a2f52e7b96d1f21ca21c6341600f25c6d4a69aae802535cfaca664a609917
 cases_sha256: 1deb19a7fca48fe3c1e88d0ae6e9158a990c30a8de59179bb7b7e71f0de957e7
 owned: main.moo
 licence: CC-BY-4.0
-notice: extra/frontier/corpus/moo2/codecontests-1515-g-phoenix-and-odometers-moo.base/NOTICE.md
+notice: extra/pro/corpus/moo2/codecontests-1515-g-phoenix-and-odometers-moo.base/NOTICE.md
 ---
 tier: frontier
 PATHS: main.moo

@@ -14,6 +14,12 @@ card.
 Results are identified by panel digest, card, revision and brief SHA-256 (the card file's bytes
 after the front matter). `VOID.tsv` is the same void list in machine-readable form.
 
+## Seven Frontier cards placed in Pro extras
+
+Seven revision 2 Frontier cards move to Pro extras: Lobster Binary Subsequence Rotation, Shifts, Stripe 2, Buy Low Sell High, Holes and Wi-Fi, and Moo Phoenix and Odometers. On each exact pin, DeepSeek v4.0 Pro solved its cold first attempt and DeepSeek v4.1 Flash solved too, both passing the public and hidden tests on both native routes, and Inky failed. Six Inky attempts reached the 600-second card deadline, which counts as a failure for tier placement. On Stripe 2, Inky finished in 377 seconds, but its program exited with status 1 on held-out cases h001, h028 and h054 to h060 on both native routes. The grader recorded a hold, and the benchmark coordinator ruled it an Inky failure. Under the tier targets, these results place the cards in Pro.
+
+The packages, revisions and exact pins are unchanged. Pro extras are outside the active roster, which stays at 200 Pro cards. Active Frontier now has three cards: Isolation, Optimal Encoding and Connected Users. The 30 Frontier grades last published on these pins (Opus 5.5, Fable 5.2, Astra 6.2, Sol 6.2 and Muse Wonder) move with their rulings and attributions to [the extras grade history](docs/history/extra-grades.csv) and [its attributions](docs/history/extra-attributions.csv). That history also records the 21 placement results with their grade receipts and the Stripe 2 ruling. Revision 1 grades remain in the by-revision archive.
+
 ## Two Pro runtime requirements
 
 Forbidden Value (Rust), revision 2, states and enforces an 8 MiB main-thread stack in both the public and private runners. Clock Ledger Gaps (Lobster), revision 2, documents the default 100,000-byte limit on one ASCII print and adds public cases on both sides of that limit. Both editions retain their private inputs and expected answers. Prior results belong to revision 1.

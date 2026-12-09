@@ -9,7 +9,7 @@ base_files_sha256: 392133648d2a8b4f6458b80454fe38c38eb57f2ee514b7c79c144c5fb57c8
 cases_sha256: 2ba3f834766c4198ccb258a7cc67de9a868e570d9fb4a02743799cf768c04007
 owned: main.lobster
 licence: CC-BY-4.0
-notice: extra/frontier/corpus/lobster2/codecontests-865-d-buy-low-sell-high-lobster.base/NOTICE.md
+notice: extra/pro/corpus/lobster2/codecontests-865-d-buy-low-sell-high-lobster.base/NOTICE.md
 ---
 tier: heavy
 PATHS: main.lobster
