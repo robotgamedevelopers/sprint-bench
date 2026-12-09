@@ -57,7 +57,8 @@ def verify_attributions(root, scores):
     confirmed = {'Grok', 'DeepSeek v4.1 Flash', 'DeepSeek v4.0 Pro',
                  'Haiku 5.5', 'Sonnet 5.5', 'MiniMax M4'}
     confirmed_by_tier = {
-        'Pro': confirmed,
+        # Explicit-launch Pro attributions (Glenn, live 2026-12-09), each with a first-attempt ruling.
+        'Pro': confirmed | {'Luna 6.0'},
         'Flash': {'DeepSeek v4.1 Flash', 'Grok', 'Haiku 5.5', 'Sonnet 5.5', 'Luna 6.0', 'Terra 6.1'},
         'Heavy': {'Grok', 'MiniMax M4', 'DeepSeek v4.0 Pro', 'DeepSeek v4.1 Flash', 'Haiku 5.5',
                   'Sonnet 5.5', 'Opus 5.5', 'Fable 5.2', 'Luna 6.0', 'Terra 6.1', 'Sol 6.2', 'Astra 6.2'},
@@ -83,6 +84,23 @@ def verify_attributions(root, scores):
                         accepted.add(cell)
     if live.keys() != accepted:
         raise ValueError(f'Published grades missing model attribution: {sorted(live.keys() - accepted)[:5]}')
+
+
+def verify_summary_order(text):
+    """Glenn's rule: each tier table is sorted by successful cards, most first, then by model name."""
+    tier, rows = None, {}
+    for line in text.splitlines():
+        if line.startswith('## '):
+            tier = line[3:].strip()
+        elif (tier and line.startswith('| ') and line != '| Model | Successful | Failed | Not Attempted |'
+              and not line.startswith('|---')):
+            model, solves, *_ = (cell.strip() for cell in line.strip('|').split('|'))
+            rows.setdefault(tier, []).append((-int(solves), model.lower(), model))
+    for tier, ranked in rows.items():
+        if ranked != sorted(ranked):
+            expected = [model for *_, model in sorted(ranked)]
+            raise ValueError(f'{tier} summary is not sorted by successful cards, then model name: '
+                             f'expected {expected}')
 
 
 def verify(docs):
@@ -159,6 +177,7 @@ def verify(docs):
             if actual != row['outcome']:
                 raise ValueError(f"First-attempt ruling differs for {row['card']} / {row['model']}")
 
+    verify_summary_order((docs / 'RESULTS.md').read_text())
     seen = set()
     tier = None
     for line in (docs / 'RESULTS.md').read_text().splitlines():
