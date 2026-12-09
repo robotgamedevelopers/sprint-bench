@@ -62,6 +62,8 @@ For the 24 Inky cards promoted from Pro after an earlier failure, the Flash tabl
 
 ## Frontier
 
+The Frontier card set is locked at three cards: Connected Users, Isolation, and Optimal Encoding.
+
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
 | Fable 5.2 | 3 | 0 | 0 |
@@ -76,4 +78,3 @@ For the 24 Inky cards promoted from Pro after an earlier failure, the Flash tabl
 | Luna 6.0 | 0 | 0 | 3 |
 | Muse Spark 1.3 | 0 | 0 | 3 |
 | Muse Ember 1.0 | 0 | 0 | 3 |
-| DeepSeek v4.0 Pro | 1 | 1 | 1 |
