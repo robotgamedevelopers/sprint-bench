@@ -49,9 +49,9 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Haiku 5.5 | 23 | 2 | 0 |
 | MiniMax M4 | 18 | 7 | 0 |
 | DeepSeek v4.1 Flash | 14 | 11 | 0 |
+| Luna 6.0 | 2 | 23 | 0 |
 | Astra 6.2 | 0 | 0 | 25 |
 | Hydrogen | 0 | 0 | 25 |
-| Luna 6.0 | 0 | 0 | 25 |
 | Muse Spark 1.3 | 0 | 0 | 25 |
 | Muse Wonder 1.0 | 0 | 0 | 25 |
 | Neon | 0 | 0 | 25 |
