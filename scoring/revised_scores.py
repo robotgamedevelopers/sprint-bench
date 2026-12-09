@@ -61,20 +61,21 @@ def verify(root, scores):
     old = {}
     for row in read_rows(root / "scoring/score-revisions.csv"):
         key = (row["tier"], row["card"])
-        if key not in scores:
+        active_key = (row.get("current_tier") or key[0], key[1])
+        if active_key not in scores:
             raise ValueError(f"Revised card missing from current scores: {key}")
         previous = int(row["previous_revision"]), row["previous_pin"]
         active = int(row["revision"]), row["exact_pin"]
         if (active[0] != previous[0]+1 or active[1] == previous[1] or
             not all(re.fullmatch(r"[a-f0-9]{64}", p) for p in (active[1],previous[1]))):
             raise ValueError(f"Invalid revision transition for {key}")
-        if key in current and current[key] != previous:
+        if active_key in current and current[active_key] != previous:
             raise ValueError(f"Nonconsecutive revision history for {key}")
         if not re.fullmatch(r"[a-f0-9]{40}", row["previous_scoreboard_commit"]):
             raise ValueError(f"Invalid historical scoreboard commit for {key}")
         old[(*key,*previous)] = row["previous_scoreboard_commit"], row["previous_grades_sha256"]
-        current[key] = active
-        starter_hash[key] = row["base_files_sha256"]
+        current[active_key] = active
+        starter_hash[active_key] = row["base_files_sha256"]
     seen = set()
     archived_evidence = {}
     snapshots = {key:{} for key in old}
