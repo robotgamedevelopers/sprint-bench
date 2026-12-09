@@ -323,7 +323,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | c | codecontests-1581-b-diameter-of-graph-c | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | c | codecontests-194-a-exams-c | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | c | codecontests-263-a-beautiful-matrix-c | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
-| c | codecontests-386-a-second-price-auction-c | ✅ | ✅ | ✅ |  |  | ❌ |  | ✅ |  |
+| c | codecontests-386-a-second-price-auction-c | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | c | codecontests-401-a-vanya-and-cards-c | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | c | codecontests-402-a-nuts-c | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | c | codecontests-443-a-anton-and-letters-c | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
@@ -366,7 +366,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | cpp | codecontests-1011-a-stages-cpp | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | cpp | codecontests-1016-a-death-note-cpp | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | cpp | codecontests-1023-a-single-wildcard-pattern-matching-cpp | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
-| cpp | codecontests-1037-b-reach-median-cpp | ✅ | ✅ | ✅ |  |  | ❌ |  | ✅ |  |
+| cpp | codecontests-1037-b-reach-median-cpp | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | cpp | codecontests-1047-b-cover-points-cpp | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | cpp | codecontests-1054-a-elevator-or-stairs-cpp | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | cpp | codecontests-1057-b-ddos-cpp | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
@@ -442,7 +442,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | csharp | codecontests-194-a-exams-csharp | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | csharp | codecontests-365-a-good-number-csharp | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | csharp | codecontests-381-a-sereja-and-dima-csharp | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
-| csharp | codecontests-386-a-second-price-auction-csharp | ✅ | ✅ | ✅ |  |  | ❌ |  | ✅ |  |
+| csharp | codecontests-386-a-second-price-auction-csharp | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | csharp | codecontests-4-a-watermelon-csharp | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | csharp | codecontests-448-d-multiplication-table-csharp | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | csharp | codecontests-465-a-inc-arg-csharp | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
