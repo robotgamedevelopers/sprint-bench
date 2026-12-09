@@ -62,8 +62,6 @@ def verify(root, scores):
     for row in read_rows(root / "scoring/score-revisions.csv"):
         key = (row["tier"], row["card"])
         active_key = (row.get("current_tier") or key[0], key[1])
-        if active_key not in scores:
-            raise ValueError(f"Revised card missing from current scores: {key}")
         previous = int(row["previous_revision"]), row["previous_pin"]
         active = int(row["revision"]), row["exact_pin"]
         if (active[0] != previous[0]+1 or active[1] == previous[1] or
@@ -106,7 +104,14 @@ def verify(root, scores):
         if grade_digest(rows) != old[key][1]:
             raise ValueError(f"Historical scores differ from the archived snapshot: {key}")
     for key,active in current.items():
-        pub = package_info(root,*key)
+        if key in scores:
+            pub = package_info(root,*key)
+        else:
+            tier, card = key
+            packages = list((root / "extra" / tier.lower()).rglob(card + ".md"))
+            if len(packages) != 1 or (root / "cards" / tier.lower() / (card + ".md")).exists():
+                raise ValueError(f"Expected one inactive extra for {key}")
+            pub = source_info(packages[0], card)
         if (pub["revision"],pub["exact_pin"]) != active or pub["base_files_sha256"] != starter_hash[key]:
             raise ValueError(f"Public card differs from active score revision: {key}")
     witnesses = {}
@@ -119,7 +124,7 @@ def verify(root, scores):
             not re.fullmatch(r"[a-f0-9]{64}",row["evidence_sha256"])):
             raise ValueError(f"Wrong or duplicate first-attempt evidence on revised card: {cell}")
         witnesses[cell] = row["outcome"]
-    for key in current:
+    for key in current.keys() & scores.keys():
         for model,mark in scores[key].items():
             if mark != witnesses.get((*key,model),""):
                 raise ValueError(f"Current score needs matching first-attempt evidence: {(*key,model)}")

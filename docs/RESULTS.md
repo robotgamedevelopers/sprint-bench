@@ -10,32 +10,32 @@ Each score uses the first attempt on that card. A completed attempt without a so
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
-| inky | 910 | 27 | 91 |
-| DeepSeek v4.1 Flash | 0 | 0 | 1028 |
-| Grok | 0 | 0 | 1028 |
-| Haiku 5.5 | 0 | 0 | 1028 |
-| Hydrogen | 0 | 0 | 1028 |
-| Luna 6.0 | 0 | 0 | 1028 |
-| Muse Spark 1.3 | 0 | 0 | 1028 |
-| Sonnet 5.5 | 0 | 0 | 1028 |
-| Terra 6.1 | 0 | 0 | 1028 |
+| inky | 894 | 24 | 82 |
+| DeepSeek v4.1 Flash | 0 | 0 | 1000 |
+| Grok | 0 | 0 | 1000 |
+| Haiku 5.5 | 0 | 0 | 1000 |
+| Hydrogen | 0 | 0 | 1000 |
+| Luna 6.0 | 0 | 0 | 1000 |
+| Muse Spark 1.3 | 0 | 0 | 1000 |
+| Sonnet 5.5 | 0 | 0 | 1000 |
+| Terra 6.1 | 0 | 0 | 1000 |
 
 ## Pro
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
-| DeepSeek v4.0 Pro | 0 | 0 | 222 |
-| DeepSeek v4.1 Flash | 0 | 0 | 222 |
-| Grok | 0 | 0 | 222 |
-| Haiku 5.5 | 0 | 0 | 222 |
-| Hydrogen | 0 | 0 | 222 |
-| inky | 0 | 197 | 25 |
-| Luna 6.0 | 0 | 0 | 222 |
-| MiniMax M4 | 0 | 0 | 222 |
-| Muse Spark 1.3 | 0 | 0 | 222 |
-| Sol 6.2 | 0 | 0 | 222 |
-| Sonnet 5.5 | 0 | 0 | 222 |
-| Terra 6.1 | 0 | 0 | 222 |
+| DeepSeek v4.0 Pro | 0 | 0 | 200 |
+| DeepSeek v4.1 Flash | 0 | 0 | 200 |
+| Grok | 0 | 0 | 200 |
+| Haiku 5.5 | 0 | 0 | 200 |
+| Hydrogen | 0 | 0 | 200 |
+| inky | 0 | 178 | 22 |
+| Luna 6.0 | 0 | 0 | 200 |
+| MiniMax M4 | 0 | 0 | 200 |
+| Muse Spark 1.3 | 0 | 0 | 200 |
+| Sol 6.2 | 0 | 0 | 200 |
+| Sonnet 5.5 | 0 | 0 | 200 |
+| Terra 6.1 | 0 | 0 | 200 |
 
 ## Heavy
 
