@@ -11,7 +11,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
 | inky | 1000 | 0 | 0 |
-| DeepSeek v4.1 Flash | 989 | 2 | 9 |
+| DeepSeek v4.1 Flash | 998 | 2 | 0 |
 | Haiku 5.5 | 949 | 4 | 47 |
 | Sonnet 5.5 | 943 | 2 | 55 |
 | Grok | 865 | 79 | 56 |
@@ -24,7 +24,7 @@ Each score uses the first attempt on that card. A completed attempt without a so
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
-| DeepSeek v4.1 Flash | 186 | 0 | 14 |
+| DeepSeek v4.1 Flash | 199 | 1 | 0 |
 | Sonnet 5.5 | 173 | 2 | 25 |
 | Haiku 5.5 | 167 | 6 | 27 |
 | Grok | 166 | 20 | 14 |

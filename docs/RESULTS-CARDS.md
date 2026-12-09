@@ -106,9 +106,9 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | gdscript | codecontests-1119-f-niyaz-and-small-degrees-gdscript | ❌ | ✅ |  |  |  |  |  |  | ✅ |  |  |  |
 | gdscript | codecontests-1131-a-sea-battle-gdscript | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
 | gdscript | codecontests-1172-e-nauuo-and-odt-gdscript | ❌ | ✅ |  |  |  |  |  |  | ✅ |  |  |  |
-| gdscript | codecontests-1562-a-the-miracle-and-the-sleeper-gdscript | ❌ |  |  |  |  |  |  |  | ✅ |  |  |  |
-| gdscript | codecontests-714-e-sonya-and-problem-wihtout-a-legend-gdscript | ❌ |  |  |  |  |  |  |  |  |  |  |  |
-| gdscript | codecontests-988-f-rain-and-umbrellas-gdscript | ❌ |  |  |  |  |  |  |  | ✅ |  |  |  |
+| gdscript | codecontests-1562-a-the-miracle-and-the-sleeper-gdscript | ❌ | ✅ |  |  |  |  |  |  | ✅ |  |  |  |
+| gdscript | codecontests-714-e-sonya-and-problem-wihtout-a-legend-gdscript | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
+| gdscript | codecontests-988-f-rain-and-umbrellas-gdscript | ❌ | ✅ |  |  |  |  |  |  | ✅ |  |  |  |
 | gdscript | sprint-math-one-lie-identification-gdscript | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | go | codecontests-1149-d-abandoning-roads-go | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | go | codecontests-13-e-holes-go | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
@@ -163,14 +163,14 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | kotlin | codecontests-1366-g-construct-the-string-kotlin | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | kotlin | codecontests-1370-e-binary-subsequence-rotation-kotlin | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | kotlin | codecontests-555-e-case-of-computer-network-kotlin | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
-| lobster | codecontests-1389-c-good-string-lobster | ❌ |  |  |  |  |  |  |  |  |  |  |  |
+| lobster | codecontests-1389-c-good-string-lobster | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
 | lobster | codecontests-1433-g-reducing-delivery-cost-lobster | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | lobster | codecontests-1439-e-cheat-and-win-lobster | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ❌ |  | ✅ | ✅ |
 | lobster | codecontests-1535-a-fair-playoff-lobster | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ❌ |  | ✅ | ✅ |
 | lobster | codecontests-1581-b-diameter-of-graph-lobster | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | lobster | codecontests-1620-a-equal-or-not-equal-lobster | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ❌ |  | ✅ | ✅ |
 | lobster | codecontests-859-a-declined-finalists-lobster | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
-| lobster | sprint-math-clock-ledger-gaps-lobster | ❌ |  |  |  |  |  |  |  | ✅ |  |  |  |
+| lobster | sprint-math-clock-ledger-gaps-lobster | ❌ | ❌ |  |  |  |  |  |  | ✅ |  |  |  |
 | lua | codecontests-1023-g-pisces-lua | ❌ | ✅ | ❌ | ✅ |  |  |  |  | ✅ |  | ❌ | ✅ |
 | lua | codecontests-1054-h-epic-convolution-lua | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | lua | codecontests-1056-h-detect-robots-lua | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |  | ✅ |
@@ -223,7 +223,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | rust | codecontests-1361-e-james-and-the-chase-rust | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |  | ✅ |
 | rust | codecontests-1379-f2-chess-strikes-back-hard-version-rust | ❌ | ✅ |  | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | rust | codecontests-1425-c-captain-of-knights-rust | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ❌ |  | ✅ | ✅ |
-| rust | codecontests-1455-g-forbidden-value-rust | ❌ |  |  |  |  |  |  |  |  |  |  |  |
+| rust | codecontests-1455-g-forbidden-value-rust | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
 | rust | codecontests-1464-f-my-beautiful-madness-rust | ❌ | ✅ | ❌ | ✅ |  |  |  |  | ✅ |  | ❌ | ✅ |
 | rust | codecontests-487-e-tourists-rust | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | rust | codecontests-573-b-bear-and-blocks-rust | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
@@ -254,14 +254,14 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | zig | codecontests-1237-e-balanced-binary-search-trees-zig | ❌ | ✅ |  |  |  |  |  |  | ✅ |  |  |  |
 | zig | codecontests-1353-f-decreasing-heights-zig | ❌ | ✅ |  |  |  |  |  |  | ✅ |  |  |  |
 | zig | codecontests-1379-f2-chess-strikes-back-hard-version-zig | ❌ | ✅ |  |  |  |  |  |  | ✅ |  |  |  |
-| zig | codecontests-1425-c-captain-of-knights-zig | ❌ |  |  |  |  |  |  |  | ✅ |  |  |  |
-| zig | codecontests-1464-f-my-beautiful-madness-zig | ❌ |  |  |  |  |  |  |  |  |  |  |  |
-| zig | codecontests-1525-e-assimilation-iv-zig | ❌ |  |  |  |  |  |  |  | ✅ |  |  |  |
-| zig | codecontests-1534-g-a-new-beginning-zig | ❌ |  |  |  |  |  |  |  | ✅ |  |  |  |
-| zig | codecontests-1586-i-omkar-and-mosaic-zig | ❌ |  |  |  |  |  |  |  |  |  |  |  |
-| zig | codecontests-191-d-metro-scheme-zig | ❌ |  |  |  |  |  |  |  |  |  |  |  |
-| zig | codecontests-407-d-largest-submatrix-3-zig | ❌ |  |  |  |  |  |  |  |  |  |  |  |
-| zig | codecontests-576-e-painting-edges-zig | ❌ |  |  |  |  |  |  |  |  |  |  |  |
+| zig | codecontests-1425-c-captain-of-knights-zig | ❌ | ✅ |  |  |  |  |  |  | ✅ |  |  |  |
+| zig | codecontests-1464-f-my-beautiful-madness-zig | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
+| zig | codecontests-1525-e-assimilation-iv-zig | ❌ | ✅ |  |  |  |  |  |  | ✅ |  |  |  |
+| zig | codecontests-1534-g-a-new-beginning-zig | ❌ | ✅ |  |  |  |  |  |  | ✅ |  |  |  |
+| zig | codecontests-1586-i-omkar-and-mosaic-zig | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
+| zig | codecontests-191-d-metro-scheme-zig | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
+| zig | codecontests-407-d-largest-submatrix-3-zig | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
+| zig | codecontests-576-e-painting-edges-zig | ❌ | ✅ |  |  |  |  |  |  |  |  |  |  |
 
 # Flash
 
@@ -274,10 +274,10 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | cpp | codecontests-140-a-new-year-table-cpp | ✅ | ✅ | ✅ |  |  | ❌ |  | ✅ |  |
 | cpp | codecontests-161-d-distance-in-tree-cpp | ✅ | ✅ | ✅ |  |  | ❌ |  | ✅ |  |
 | csharp | codecontests-743-a-vladik-and-flights-csharp | ✅ | ✅ | ❌ |  |  | ❌ |  | ✅ |  |
-| gdscript | codecontests-1525-a-potion-making-gdscript | ✅ |  |  |  |  | ✅ |  |  |  |
-| gdscript | codecontests-21-c-stripe-2-gdscript | ✅ |  |  |  |  |  |  |  |  |
-| gdscript | codecontests-474-d-flowers-gdscript | ✅ |  |  |  |  | ✅ |  |  |  |
-| gdscript | codecontests-479-a-expression-gdscript | ✅ |  |  |  |  | ✅ |  |  |  |
+| gdscript | codecontests-1525-a-potion-making-gdscript | ✅ | ✅ |  |  |  | ✅ |  |  |  |
+| gdscript | codecontests-21-c-stripe-2-gdscript | ✅ | ✅ |  |  |  |  |  |  |  |
+| gdscript | codecontests-474-d-flowers-gdscript | ✅ | ✅ |  |  |  | ✅ |  |  |  |
+| gdscript | codecontests-479-a-expression-gdscript | ✅ | ✅ |  |  |  | ✅ |  |  |  |
 | gdscript | codecontests-799-a-carrot-cakes-gdscript | ✅ | ✅ | ✅ |  |  | ❌ |  | ✅ |  |
 | goose | codecontests-448-d-multiplication-table-goose | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | goose | codecontests-617-a-elephant-goose | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
@@ -289,7 +289,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | java | codecontests-358-d-dima-and-hares-java | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | kotlin | humaneval-115-kotlin | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | kotlin | humaneval-134-kotlin | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
-| lobster | codecontests-677-a-vanya-and-fence-lobster | ✅ |  |  |  |  |  |  |  |  |
+| lobster | codecontests-677-a-vanya-and-fence-lobster | ✅ | ✅ |  |  |  |  |  |  |  |
 | moo | codecontests-145-a-lucky-conversion-moo | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | moo | codecontests-478-c-table-decorations-moo | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | moo | codecontests-50-b-choosing-symbol-pairs-moo | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
@@ -297,8 +297,8 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | python | codecontests-429-d-tricky-function-python | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | starlark | codecontests-1096-f-inversion-expectation-starlark | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | starlark | codecontests-1538-f-interesting-function-starlark | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
-| zig | codecontests-1433-g-reducing-delivery-cost-zig | ✅ |  |  |  |  |  |  |  |  |
-| zig | codecontests-463-b-caisa-and-pylons-zig | ✅ |  |  |  |  |  |  |  |  |
+| zig | codecontests-1433-g-reducing-delivery-cost-zig | ✅ | ✅ |  |  |  |  |  |  |  |
+| zig | codecontests-463-b-caisa-and-pylons-zig | ✅ | ✅ |  |  |  |  |  |  |  |
 | c | codecontests-10-a-power-consumption-calculation-c | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | c | codecontests-1028-a-find-square-c | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | c | codecontests-1030-a-in-search-of-an-easy-problem-c | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
@@ -821,7 +821,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | kotlin | mbpp-586-kotlin | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | kotlin | mbpp-606-kotlin | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | kotlin | mbpp-614-kotlin | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
-| kotlin | mbpp-616-kotlin | ✅ |  |  |  |  | ✅ |  |  |  |
+| kotlin | mbpp-616-kotlin | ✅ | ✅ |  |  |  | ✅ |  |  |  |
 | kotlin | mbpp-622-kotlin | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | kotlin | mbpp-623-kotlin | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | kotlin | mbpp-644-kotlin | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
@@ -1148,7 +1148,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | scala | humaneval-52-scala | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | scala | humaneval-82-scala | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | scala | humaneval-99-scala | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
-| scala | mbpp-118-scala | ✅ |  |  |  |  | ✅ |  |  |  |
+| scala | mbpp-118-scala | ✅ | ✅ |  |  |  | ✅ |  |  |  |
 | scala | mbpp-139-scala | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | scala | mbpp-251-scala | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
 | scala | mbpp-259-scala | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
