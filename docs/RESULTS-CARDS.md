@@ -1234,7 +1234,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | starlark | mbpp-71-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-732-starlark | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ |
 | starlark | mbpp-99-starlark | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| starlark | starlark-nexus-server-wall | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| starlark | starlark-nexus-server-wall | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1047-b-cover-points-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1054-a-elevator-or-stairs-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | zig | codecontests-1091-a-new-year-and-the-christmas-ornament-zig | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
