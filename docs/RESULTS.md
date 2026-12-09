@@ -13,11 +13,11 @@ Each score uses the first attempt on that card. A completed attempt without a so
 | inky | 1000 | 0 | 0 |
 | DeepSeek v4.1 Flash | 989 | 2 | 9 |
 | Grok | 865 | 79 | 56 |
-| Haiku 5.5 | 0 | 0 | 1000 |
+| Haiku 5.5 | 941 | 4 | 55 |
 | Hydrogen | 0 | 0 | 1000 |
 | Luna 6.0 | 0 | 0 | 1000 |
 | Muse Spark 1.3 | 0 | 0 | 1000 |
-| Sonnet 5.5 | 0 | 0 | 1000 |
+| Sonnet 5.5 | 943 | 2 | 55 |
 | Terra 6.1 | 0 | 0 | 1000 |
 
 ## Pro
@@ -43,19 +43,19 @@ Each score uses the first attempt on that card. A completed attempt without a so
 |---|---:|---:|---:|
 | MiniMax M4 | 9 | 1 | 15 |
 | Astra 6.2 | 0 | 0 | 25 |
-| DeepSeek v4.0 Pro | 0 | 0 | 25 |
-| DeepSeek v4.1 Flash | 0 | 0 | 25 |
-| Fable 5.2 | 0 | 0 | 25 |
+| DeepSeek v4.0 Pro | 21 | 0 | 4 |
+| DeepSeek v4.1 Flash | 11 | 11 | 3 |
+| Fable 5.2 | 10 | 0 | 15 |
 | Grok | 0 | 0 | 25 |
-| Haiku 5.5 | 0 | 0 | 25 |
+| Haiku 5.5 | 8 | 2 | 15 |
 | Hydrogen | 0 | 0 | 25 |
 | Luna 6.0 | 0 | 0 | 25 |
 | Muse Spark 1.3 | 0 | 0 | 25 |
 | Muse Wonder 1.0 | 0 | 0 | 25 |
 | Neon | 0 | 0 | 25 |
-| Opus 5.5 | 0 | 0 | 25 |
+| Opus 5.5 | 10 | 0 | 15 |
 | Sol 6.2 | 0 | 0 | 25 |
-| Sonnet 5.5 | 0 | 0 | 25 |
+| Sonnet 5.5 | 10 | 0 | 15 |
 | Terra 6.1 | 0 | 0 | 25 |
 
 ## Frontier

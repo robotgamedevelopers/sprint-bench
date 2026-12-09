@@ -56,14 +56,19 @@ def verify_attributions(root, scores):
     # Glenn confirmed model attribution for these archived Pro-roster runs.
     confirmed = {'Grok', 'DeepSeek v4.1 Flash', 'DeepSeek v4.0 Pro',
                  'Haiku 5.5', 'Sonnet 5.5', 'MiniMax M4'}
+    confirmed_by_tier = {
+        'Pro': confirmed,
+        'Flash': {'DeepSeek v4.1 Flash', 'Grok', 'Haiku 5.5', 'Sonnet 5.5'},
+        'Heavy': {'DeepSeek v4.0 Pro', 'DeepSeek v4.1 Flash', 'Haiku 5.5',
+                  'Sonnet 5.5', 'Opus 5.5', 'Fable 5.2'},
+    }
     archive = root / 'docs/history/model-attribution.csv'
     if archive.exists():
         with archive.open(newline='') as stream:
             for row in csv.DictReader(stream):
-                for tier in ('Pro', 'Flash'):
+                for tier, models in confirmed_by_tier.items():
                     cell = (tier, row['card'], row['model'])
-                    eligible = row['model'] in confirmed if tier == 'Pro' else row['model'] in {'DeepSeek v4.1 Flash', 'Grok'}
-                    if (eligible and cell in live and row['exact_pin'] == pins.get(cell[:2])
+                    if (row["model"] in models and cell in live and row['exact_pin'] == pins.get(cell[:2])
                             and row['previous_outcome'] == live[cell]):
                         accepted.add(cell)
     if live.keys() != accepted:
