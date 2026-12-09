@@ -12,7 +12,7 @@ Originally built to help optimize [inky](https://github.com/robotgamedevelopers/
 | [Frontier](cards/frontier/) | Tasks that DeepSeek v4.0 Pro fails. |
 | [Beyond](cards/beyond/) | Good luck :) |
 
-Rules: First attempt only. Medium effort unless otherwise specified.
+Rules: First attempt only. Medium effort unless otherwise specified. Every attempt follows the [attempt protocol](docs/PROTOCOL.md).
 
 We are working hard to verify all cards. Here are the [results so far](docs/RESULTS.md).
 

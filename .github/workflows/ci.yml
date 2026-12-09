@@ -1,0 +1,26 @@
+name: ci
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # the protocol grandfather check reads the epoch commit
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Published results and the attempt protocol
+        run: python3 scoring/check_results.py
+      - name: Scoring unit tests
+        run: |
+          set -e
+          for t in scoring/test_*.py; do
+            echo "== $t"
+            PYTHONPATH=.:scoring python3 -m unittest -q "$t"
+          done
+      - name: Launcher unit tests
+        run: python3 -m unittest -q tools/launch/test_launch.py
