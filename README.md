@@ -10,7 +10,7 @@ Originally built to help optimize [inky](https://github.com/robotgamedevelopers/
 | [Pro](cards/pro/) | Tasks that inky fails, but DeepSeek v4.1 Flash solves. |
 | [Heavy](cards/heavy/) | Tasks that DeepSeek v4.1 Flash fails, but DeepSeek v4 Pro solves. |
 | [Frontier](cards/frontier/) | Tasks that DeepSeek v4.0 Pro fails. |
-| [Beyond](extra/beyond/) | Good luck :) |
+| [Beyond](cards/beyond/) | Good luck :) |
 
 Rules: First attempt only. Medium effort unless otherwise specified. Every attempt follows the [attempt protocol](docs/PROTOCOL.md).
 
