@@ -55,7 +55,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | moo | codecontests-1056-h-detect-robots-moo | ❌ | ✅ | ✅ |  |  |  |  |  | ❌ | ✅ |  |  |  | ✅ | ✅ | ✅ |
 | odin | codecontests-230-c-shifts-odin | ❌ | ✅ | ✅ |  |  |  |  |  | ✅ | ✅ |  |  |  | ✅ | ✅ | ✅ |
 | python | codecontests-167-c-wizards-and-numbers-python | ✅ | ✅ | ✅ |  |  |  |  |  | ✅ | ✅ |  |  |  | ✅ | ✅ |  |
-| scala | codecontests-1172-e-nauuo-and-odt-scala | ❌ | ✅ | ✅ |  |  |  |  |  | ❌ | ✅ |  |  |  | ❌ | ✅ | ✅ |
+| scala | codecontests-1172-e-nauuo-and-odt-scala | ❌ | ✅ | ✅ |  |  |  |  |  | ❌ | ✅ |  |  |  |  | ✅ | ✅ |
 | zig | codecontests-1142-d-foreigner-zig | ✅ | ✅ | ✅ |  |  |  |  |  | ✅ | ✅ |  |  |  | ✅ | ✅ |  |
 
 # Pro
@@ -228,7 +228,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | rust | codecontests-487-e-tourists-rust | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | rust | codecontests-573-b-bear-and-blocks-rust | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | rust | sprint-original-orientation-prefix-rust | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
-| scala | codecontests-1037-g-a-game-on-strings-scala | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ❌ | ❌ |
+| scala | codecontests-1037-g-a-game-on-strings-scala | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ❌ |  |
 | scala | codecontests-1129-d-isolation-scala | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | scala | codecontests-1149-b-three-religions-scala | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | scala | codecontests-1208-h-red-blue-tree-scala | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
