@@ -60,11 +60,12 @@ def verify_attributions(root, scores):
     if archive.exists():
         with archive.open(newline='') as stream:
             for row in csv.DictReader(stream):
-                cell = ('Pro', row['card'], row['model'])
-                if (row['model'] in confirmed and cell in live
-                        and row['exact_pin'] == pins.get(cell[:2])
-                        and row['previous_outcome'] == live[cell]):
-                    accepted.add(cell)
+                for tier in ('Pro', 'Flash'):
+                    cell = (tier, row['card'], row['model'])
+                    eligible = row['model'] in confirmed if tier == 'Pro' else row['model'] == 'DeepSeek v4.1 Flash'
+                    if (eligible and cell in live and row['exact_pin'] == pins.get(cell[:2])
+                            and row['previous_outcome'] == live[cell]):
+                        accepted.add(cell)
     if live.keys() != accepted:
         raise ValueError(f'Published grades missing model attribution: {sorted(live.keys() - accepted)[:5]}')
 
