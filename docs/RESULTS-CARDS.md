@@ -165,7 +165,7 @@ Scores in these tables use the currently offered revisions. [Historical results 
 | kotlin | codecontests-555-e-case-of-computer-network-kotlin | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | lobster | codecontests-1389-c-good-string-lobster | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | lobster | codecontests-1433-g-reducing-delivery-cost-lobster | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
-| lobster | codecontests-1439-e-cheat-and-win-lobster | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ❌ |  | ✅ | ✅ |
+| lobster | codecontests-1439-e-cheat-and-win-lobster | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | lobster | codecontests-1535-a-fair-playoff-lobster | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | lobster | codecontests-1581-b-diameter-of-graph-lobster | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |
 | lobster | codecontests-1620-a-equal-or-not-equal-lobster | ❌ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  | ✅ | ✅ |

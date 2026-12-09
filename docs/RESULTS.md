@@ -24,8 +24,8 @@ Each score uses the first attempt on that card. A completed attempt without a so
 
 | Model | Successful | Failed | Not Attempted |
 |---|---:|---:|---:|
+| Grok | 200 | 0 | 0 |
 | DeepSeek v4.1 Flash | 199 | 1 | 0 |
-| Grok | 199 | 1 | 0 |
 | Sonnet 5.5 | 197 | 3 | 0 |
 | DeepSeek v4.0 Pro | 191 | 9 | 0 |
 | Haiku 5.5 | 191 | 9 | 0 |
