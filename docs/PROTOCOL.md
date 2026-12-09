@@ -89,8 +89,9 @@ toolchain versions (recorded once for the lane), its models and effort, any seal
 coordinator's ruling and the commit that admitted it; `scoring/inflight-cells.csv` lists its
 unpublished cells. The list is closed (`ADMITTED_LANES` in `scoring/protocol.py`) and only shrinks,
 except on Glenn's own order: `rowan-grok-frontier-20261209` (Grok on the nine Frontier cards, his
-live ask of 2026-12-09) was admitted after the launcher because the launcher cannot drive a Nexus AI
-solver.
+live ask of 2026-12-09) was admitted after the launcher because the launcher had no stage/finish
+mode and so could not drive a Nexus AI solver. It is the last exception: once stage/finish lands,
+every further lane goes through the launcher.
 A cell of a listed lane publishes with `preflight` = `inflight`, no per-run toolchains, a passed seal
 check, the launch model and effort in the receipt, and a model-code grade (green for a pass, red or a
 crash for a fail). Every other rule applies.

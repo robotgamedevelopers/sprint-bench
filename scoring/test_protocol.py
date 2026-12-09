@@ -297,6 +297,17 @@ class InFlight(Base):
         self.lane_refused('not admitted', [inflight()], lanes=[lane_row(lane='new-lane')], cells=[])
         self.lane_refused('not admitted', [inflight()], lanes=[lane_row(manifest_sha256='0' * 64)])
 
+    def test_grok_frontier_admission_keeps_the_list_closed(self):
+        # Glenn's order admitted one lane by name after the launcher; the list stays closed to every other.
+        self.assertEqual(set(ADMITTED_LANES), {'emma-hydrogen-redo-20261209', 'aurora-wonder-heavy-20261209',
+                                               'rowan-grok-frontier-20261209'})
+        for name in ('rowan-grok-frontier-20261210', 'johnny-grok-frontier-20261209', 'stella-codex-reruns'):
+            self.lane_refused('not admitted', [inflight(lane=name)], lanes=[lane_row(lane=name)],
+                              cells=[lane_cell(lane=name)])
+        grok = 'rowan-grok-frontier-20261209'
+        self.lane_refused('not admitted', [inflight(lane=grok)],
+                          lanes=[lane_row(lane=grok, manifest_sha256='0' * 64)], cells=[lane_cell(lane=grok)])
+
     def test_lane_row_must_name_host_toolchains_and_ruling(self):
         for field in ('host', 'toolchains', 'ruling', 'models', 'effort', 'admitted_commit'):
             self.lane_refused('needs host, toolchains', [inflight()], lanes=[lane_row(**{field: ''})])
